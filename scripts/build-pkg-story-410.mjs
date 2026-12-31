@@ -98,7 +98,7 @@ const replacementCatalogGen = `function generateIslandsCatalog() {
 // PATCH 3: buildOpeningScene1 (Literary Opening & Diegetic Choices)
 // -------------------------------------------------------------
 const needleOpeningScene = `function buildOpeningScene1(cap, chosenFruit, chosenAffinity) {
-  const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Ilha Inicial', sea: 'East Blue', culture: 'Portuária', danger: 2, stance: 'Neutra' };
+  const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Ilha Inicial', sea: 'Mar do Leste', culture: 'Portuária', danger: 2, stance: 'Neutra' };
   const islName = startIsl.name || 'Ilha Inicial';
   const snap = (typeof collectFullContextSnapshot === 'function') ? collectFullContextSnapshot() : null;
   return {
@@ -107,7 +107,7 @@ const needleOpeningScene = `function buildOpeningScene1(cap, chosenFruit, chosen
     premise: \`\${cap} (17 anos) encara o horizonte salgado de \${islName} com o chapéu de fantasma em chamas firme na cabeça. Sem navio ainda, mas com boatos de uma embarcação "amaldiçoada" ancorada na enseada norte — e três futuros aliados espalhados pela ilha.\`,
     readSnapshot: snap,
     paragraphs: [
-      { speaker: 'Narrador', emotion: 'Atmosférico', text: \`A maré da manhã bate nas tábuas velhas de \${islName}. O cheiro de ferro, peixe salgado e pólvora antiga se mistura à neblina baixa do East Blue. Nenhum marinheiro nota o jovem moreno de 17 anos ajustando as faixas nos punhos — ainda não há cartaz com seu rosto.\` },
+      { speaker: 'Narrador', emotion: 'Atmosférico', text: \`A maré da manhã bate nas tábuas velhas de \${islName}. O cheiro de ferro, peixe salgado e pólvora antiga se mistura à neblina baixa do Mar do Leste. Nenhum marinheiro nota o jovem moreno de 17 anos ajustando as faixas nos punhos — ainda não há cartaz com seu rosto.\` },
       { speaker: cap, emotion: 'Confiante e brincalhão', text: \`Ei! Tá ouvindo esse vento? Dizem que tem um navio amaldiçoado encalhado depois do cais velho... e um cara teimoso falando sozinho com uma espada por lá. Bora ver quem aguenta meu punho primeiro!\` },
       { speaker: 'Narrador', emotion: 'Tensão crescente', text: \`Em silêncio nos becos do porto, a notícia de que a Marinha aperta a vigilância corre de boca em boca. Sua afinidade com \${chosenAffinity} ainda é apenas instinto cru de sobrevivência, e o destino da fruta \${chosenFruit} só se revelará quando você cruzar o convés do navio amaldiçoado.\` }
     ],
@@ -152,7 +152,7 @@ const needleOpeningScene = `function buildOpeningScene1(cap, chosenFruit, chosen
 mustContain(needleOpeningScene, 'needleOpeningScene');
 
 const replacementOpeningScene = `function buildOpeningScene1(cap, chosenFruit, chosenAffinity) {
-  const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'Portuária', danger: 2, stance: 'Neutra' };
+  const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Enseada da Bruma Serena', sea: 'Mar do Leste', culture: 'Portuária', danger: 2, stance: 'Neutra' };
   const islName = startIsl.name || 'Enseada da Bruma Serena';
   const snap = (typeof collectFullContextSnapshot === 'function') ? collectFullContextSnapshot() : null;
   return {
@@ -161,7 +161,7 @@ const replacementOpeningScene = `function buildOpeningScene1(cap, chosenFruit, c
     premise: \`\${cap} (17 anos) contempla o horizonte salgado de \${islName}. Sem navio próprio ainda, corre nas docas o rumor de um misterioso casco negro ancorado na enseada norte e de marinheiros habilidosos que recusam bandeiras comuns.\`,
     readSnapshot: snap,
     paragraphs: [
-      { speaker: 'Narrador', emotion: 'Atmosférico & Épico', text: \`A maré da manhã quebra de encontro aos esteios de madeira carcomida de \${islName}. O cheiro forte de maresia, peixe defumado e piche se mistura à neblina rasteira do East Blue. Nenhum estivador nota o jovem moreno de 17 anos ajustando as faixas de linho em torno dos nós dos dedos — seu rosto ainda não estampa os cartazes da Marinha.\` },
+      { speaker: 'Narrador', emotion: 'Atmosférico & Épico', text: \`A maré da manhã quebra de encontro aos esteios de madeira carcomida de \${islName}. O cheiro forte de maresia, peixe defumado e piche se mistura à neblina rasteira do Mar do Leste. Nenhum estivador nota o jovem moreno de 17 anos ajustando as faixas de linho em torno dos nós dos dedos — seu rosto ainda não estampa os cartazes da Marinha.\` },
       { speaker: cap, emotion: 'Confiante e desafiador', text: \`"Sentiu o vento virando? Quem passa a vida inteira no cais morre com cheiro de madeira podre. Tem um casco abandonado na enseada norte e gente talentosa por aí que ainda não sabe que vai navegar comigo. Vamos até o fim!"\` },
       { speaker: 'Narrador', emotion: 'Tensão crescente', text: \`Pelas vielas estreitas que sobem das docas, patrulhas da guarda costeira aumentam as revistas a barcos miúdos. Seu domínio de \${chosenAffinity} ainda é puro reflexo de sobrevivência, e os mistérios da fruta \${chosenFruit} aguardam ocultos sob a névoa do quebra-mar.\` }
     ],
@@ -231,8 +231,8 @@ const needleInitLogic = `      state.started = true;
       state.meta.crewName = 'Fantasma das Chamas';
       state.meta.shipName = 'Lavender (a conquistar no Arco 1)';
       const openingIsland = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : null;
-      state.meta.startingSea = openingIsland ? openingIsland.sea : 'East Blue';
-      state.meta.location = openingIsland ? openingIsland.name : 'East Blue — Ilha Inicial';
+      state.meta.startingSea = openingIsland ? openingIsland.sea : 'Mar do Leste';
+      state.meta.location = openingIsland ? openingIsland.name : 'Mar do Leste — Ilha Inicial';
       if (openingIsland) {
         state.currentIsland = { ...openingIsland };
         if (!Array.isArray(state.visitedIslands)) state.visitedIslands = [];
@@ -253,7 +253,7 @@ const replacementInitLogic = `      state.started = true;
       state.meta.crewName = 'Fantasma das Chamas';
       state.meta.shipName = 'Ainda sem navio (em busca do Lavender)';
       const openingIsland = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : null;
-      state.meta.startingSea = openingIsland ? openingIsland.sea : 'East Blue';
+      state.meta.startingSea = openingIsland ? openingIsland.sea : 'Mar do Leste';
       state.meta.location = openingIsland ? openingIsland.name : 'Enseada da Bruma Serena';
       if (openingIsland) {
         state.currentIsland = { ...openingIsland };
@@ -345,7 +345,7 @@ const replacementJogarPreview = `  const capDisplay = state.meta.captainName || 
       </div>
       <div class="p-2.5 rounded-lg bg-slate-900/90 border border-amber-400/35 text-[11px] text-amber-100 flex items-center justify-between">
         <div><strong class="text-amber-300">Rumo Estratégico:</strong> \${esc(state.meta.objective || 'Explorar as águas da enseada e consolidar a tripulação.')}</div>
-        <span class="text-[10px] text-slate-400 tabular-nums">East Blue</span>
+        <span class="text-[10px] text-slate-400 tabular-nums">Mar do Leste</span>
       </div>
     </div>\`;
   el.innerHTML = \`\${jqBanner}\${vidDialoguePreview}

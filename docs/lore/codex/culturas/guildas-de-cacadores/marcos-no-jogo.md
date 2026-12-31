@@ -1,7 +1,7 @@
 # Marcos no jogo: Guildas de Caçadores (Hunter x Hunter)
 
 ## MARCO-5-1 — A porta sem placa
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Gente sem bagagem está chegando em {ilha} e perguntando por uma porta sem placa. Quem pergunta já perdeu a primeira prova.
 [mestre] **Sinal:** O cais está cheio de candidato fazendo cara de quem não é candidato. No meio do caminho, {1} largou a prova para enfaixar o pé de um estivador. Encostado na parede, {2} anota alguma coisa e sorri.
 [mestre] **Fim padrão 1:** A porta de {ilha} era a do estivador machucado: passa quem parou para ajudar. São poucos. A Marinha pede a lista de nomes e recebe um papel com desenho de peixe.
@@ -13,11 +13,11 @@
 [mestre] **Lucrar 2:** Quem perde prova quer o dinheiro de volta
 [mestre] **Lucrar 3:** Vende tudo até o meio-dia. Metade dos clientes estava só treinando a queda.
 [mestre] **Assistir 2:** O bando aposta no mais forte. Ganha uma avó de bengala.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":24,"key":"5-1","culture":5,"n":1,"title":"A porta sem placa","region":"West Blue","figures":["CAN-LEORIO-PARADINIGHT","CAN-WING"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["people:fac-hun:2"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:4"]],"pior":["§Fim pior 1",["heat:fac-mar:1","people:fac-hun:-2"]],"ajudar":["§Ajudar 1","Ele grita com quem ajuda errado","dia","§Ajudar 4"],"atrapalhar":["Vender a dica da porta a candidato rico","Examinador anda sem crachá","nome","§Atrapalhar 4","paga"],"lucrar":["Abrir banca de atadura e água","§Lucrar 2","§Lucrar 3"],"assistir":["Apostar em quem passa","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":24,"key":"5-1","culture":5,"n":1,"title":"A porta sem placa","region":"Mar do Oeste","figures":["CAN-LEORIO-PARADINIGHT","CAN-WING"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["people:fac-hun:2"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:4"]],"pior":["§Fim pior 1",["heat:fac-mar:1","people:fac-hun:-2"]],"ajudar":["§Ajudar 1","Ele grita com quem ajuda errado","dia","§Ajudar 4"],"atrapalhar":["Vender a dica da porta a candidato rico","Examinador anda sem crachá","nome","§Atrapalhar 4","paga"],"lucrar":["Abrir banca de atadura e água","§Lucrar 2","§Lucrar 3"],"assistir":["Apostar em quem passa","§Assistir 2"]}} -->
 
 ## MARCO-5-2 — O leilão do cofre vazio
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · coleção: CULTURE_MILESTONES`
-[mestre] **Boato:** O maior leilão da Grand Line vai ser em {ilha}. Os convites são pretos, e ninguém quer ficar perto do cofre.
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · coleção: CULTURE_MILESTONES`
+[mestre] **Boato:** O maior leilão da Grande Linha vai ser em {ilha}. Os convites são pretos, e ninguém quer ficar perto do cofre.
 [mestre] **Sinal:** O martelo desce, o cofre abre, e dentro só tem uma aranha de papel. Trezentas pessoas ricas se olham. As portas já foram trancadas. {1} não olha para o cofre: olha para as mãos de cada garçom.
 [mestre] **Se o anterior mudou 1:** Os novatos da porta sem placa servem as mesas e contam as saídas.
 [mestre] **Se o anterior mudou 2:** Os novatos que compraram a dica servem as mesas e contam os anéis.
@@ -31,10 +31,10 @@
 [mestre] **Lucrar 1:** Comprar joia barata de quem está com medo
 [mestre] **Lucrar 3:** Uma duquesa troca o colar por um lugar perto da janela.
 [mestre] **Assistir 2:** {3} já está lá, comendo amendoim. Oferece um. Melhor não.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":25,"key":"5-2","culture":5,"n":2,"title":"O leilão do cofre vazio","region":"Grand Line","figures":["CAN-KURAPIKA","CAN-FEITAN-PORTOR","CAN-HISOKA-MOROW"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:4","heat:fac-hun:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:2"]],"pior":["§Fim pior 1",["shock:ataque:7","people:fac-mn:3","ferido:CAN-KURAPIKA"]],"ajudar":["§Ajudar 1","Tem garçom que não é garçom","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Trezentos ricos têm trezentos advogados","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Medo passa, recibo fica","§Lucrar 3"],"assistir":["Ficar no telhado, do lado da claraboia","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":25,"key":"5-2","culture":5,"n":2,"title":"O leilão do cofre vazio","region":"Grande Linha","figures":["CAN-KURAPIKA","CAN-FEITAN-PORTOR","CAN-HISOKA-MOROW"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:4","heat:fac-hun:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:2"]],"pior":["§Fim pior 1",["shock:ataque:7","people:fac-mn:3","ferido:CAN-KURAPIKA"]],"ajudar":["§Ajudar 1","Tem garçom que não é garçom","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Trezentos ricos têm trezentos advogados","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Medo passa, recibo fica","§Lucrar 3"],"assistir":["Ficar no telhado, do lado da claraboia","§Assistir 2"]}} -->
 
 ## MARCO-5-3 — A ilha das cartas dadas
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Em {ilha} só se entra com carta de metal, e só se sai com o baralho completo. Tem gente lá dentro há anos.
 [mestre] **Sinal:** Na praia, uma quadrilha revista quem chega e fica com as cartas. {1} dá uma das dele a uma menina que perdeu a sua. {2} põe a mão na testa. A carta dada brilha e vira duas.
 [mestre] **Se o anterior mudou 1:** As joias do leilão pagaram barco para tirar gente da ilha.
@@ -48,7 +48,7 @@
 [mestre] **Lucrar 3:** Fila de gente feliz e sem dinheiro. Um paga com uma carta em branco que esquenta à noite.
 [mestre] **Assistir 1:** Jogar cartas comuns na praia do outro lado
 [mestre] **Assistir 2:** O bando perde três partidas para um pescador que nunca quis entrar.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":26,"key":"5-3","culture":5,"n":3,"title":"A ilha das cartas dadas","region":"Grand Line","figures":["CAN-GON-FREECSS","CAN-KILLUA-ZOLDYCK","CAN-BISCUIT-KRUEGER"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-hun:2"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:3"]],"pior":["§Fim pior 1",["shock:ataque:4","people:fac-mn:2"]],"ajudar":["§Ajudar 1","São mais bocas que biscoito","comida","§Ajudar 4"],"atrapalhar":["Tomar carta de quem está cansado","Tem uma menina loira que não é menina","ferida","§Atrapalhar 4"],"lucrar":["Alugar bote na saída","Quem saiu a nado lembra o preço","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":26,"key":"5-3","culture":5,"n":3,"title":"A ilha das cartas dadas","region":"Grande Linha","figures":["CAN-GON-FREECSS","CAN-KILLUA-ZOLDYCK","CAN-BISCUIT-KRUEGER"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-hun:2"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:3"]],"pior":["§Fim pior 1",["shock:ataque:4","people:fac-mn:2"]],"ajudar":["§Ajudar 1","São mais bocas que biscoito","comida","§Ajudar 4"],"atrapalhar":["Tomar carta de quem está cansado","Tem uma menina loira que não é menina","ferida","§Atrapalhar 4"],"lucrar":["Alugar bote na saída","Quem saiu a nado lembra o preço","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-5-4 — Os três dias do porteiro
 `cultura: Guildas de Caçadores (Hunter x Hunter) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -103,7 +103,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":29,"key":"5-6","culture":5,"n":6,"title":"A fila da cadeira vazia","region":"Novo Mundo","figures":["CAN-GING-FREECSS","CAN-LEORIO-PARADINIGHT","CAN-CHROLLO-LUCILFER"],"t":{"at":"NM-401","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-hun:3"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:5"]],"pior":["§Fim pior 1",["shock:levante:5","people:fac-mn:3","people:fac-hun:-4"]],"ajudar":["Sentar em cima da urna até a contagem","Tem gente paga para derrubar cadeira","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Um deles esconde bem","nome","§Atrapalhar 4","paga"],"lucrar":["Alugar rede e travesseiro para a fila","A fila também vota em quem cobra caro","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## CAC-MAR-01 — A Balança Torta da Ilha Verde
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: East Blue · figuras: CAC-ORG-02, CAC-ORG-05 · coleção: CACADORES_MARCOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Leste · figuras: CAC-ORG-02, CAC-ORG-05 · coleção: CACADORES_MARCOS`
 [mestre] **Boato:** Contam que pescadores de {ilha} recusaram embarcar carga depois de descobrir um peso falso na balança do cais.
 [mestre] **Sinal:** Sacos de peixe secam parados em {ilha}; {1} testa os pesos de bronze enquanto {2} acalma a fila.
 [mestre] **Fim padrão 1:** Os corretores trocam o peso em {ilha} e o mercado volta devagar.
@@ -119,7 +119,7 @@
 [mestre] **Assistir 2:** Dá para ver cedo quanto vale uma balança honesta num porto pequeno.
 
 ## CAC-MAR-02 — O Leilão Silencioso de Yorknew
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · figuras: CAC-CAN-pakunoda, CAC-ORG-11 · coleção: CACADORES_MARCOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Oeste · figuras: CAC-CAN-pakunoda, CAC-ORG-11 · coleção: CACADORES_MARCOS`
 [mestre] **Boato:** Corretores dizem que um lote raro vai entrar em leilão fechado em {ilha} fora da vista dos jornais.
 [mestre] **Sinal:** Carruagens discretas cruzam os portões de {ilha}; {1} observa a fila da esquina enquanto {2} confere os convites.
 [mestre] **Fim padrão 1:** O lote sai vendido rápido em {ilha} e o salão fecha sem alarde.
@@ -135,7 +135,7 @@
 [mestre] **Assistir 2:** Vê-se logo quem comanda pelo dinheiro e quem comanda pelo medo.
 
 ## CAC-MAR-03 — A Travessia Calma de NGL
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · figuras: CAC-CAN-morel-mackernasey, CAC-ORG-18 · coleção: CACADORES_MARCOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · figuras: CAC-CAN-morel-mackernasey, CAC-ORG-18 · coleção: CACADORES_MARCOS`
 [mestre] **Boato:** Guias verdes alertam que um barco com fumaça de óleo forçou entrada nos canais de {ilha}.
 [mestre] **Sinal:** Moradores fecham suas redes em {ilha}; {1} aponta o vento parado enquanto {2} entrega máscaras simples.
 [mestre] **Fim padrão 1:** O barco recua devagar de {ilha} evitando choque aberto no recife.

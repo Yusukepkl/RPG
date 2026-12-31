@@ -10,7 +10,7 @@
 [mestre] **Escolha C 1:** Pagar um barril de sidra e sentar os dois na mesma mesa
 [mestre] **Escolha C 2:** Os dois vão tentar beber a parte do outro
 [mestre] **Escolha C 4:** No segundo copo, dividem o sino por estação do ano. No terceiro, não lembram qual estação é de quem.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":0,"id":"EVC-001","culture":0,"scope":"local","title":"O sino da festa do cais","regions":["East Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Os sobrinhos dele guardam o lugar","ferida","§Escolha A 4",2,["paz"]],"b":["§Escolha B 1","A praça inteira está com fome","nome","§Escolha B 4",-1],"c":["§Escolha C 1","§Escolha C 2","moedas","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":0,"id":"EVC-001","culture":0,"scope":"local","title":"O sino da festa do cais","regions":["Mar do Leste"],"figures":[],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Os sobrinhos dele guardam o lugar","ferida","§Escolha A 4",2,["paz"]],"b":["§Escolha B 1","A praça inteira está com fome","nome","§Escolha B 4",-1],"c":["§Escolha C 1","§Escolha C 2","moedas","§Escolha C 4",1]}} -->
 
 ## EVC-002 — O menino no coral que canta
 `cultura: Corsários (One Piece) · coleção: CULTURE_EVENTS`
@@ -30,7 +30,7 @@
 [mestre] **Escolha B 4:** A espada sai pela janela. O nome do bando fica lá dentro, escrito por alguém de charuto.
 [mestre] **Escolha C 1:** Vender a planta ao espadachim que ela contratou
 [mestre] **Escolha C 4:** Ele paga e entra sozinho. De manhã, ninguém na taverna fala com o bando.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":2,"id":"EVC-003","culture":0,"scope":"local","title":"A espada do inventário","regions":["Grand Line"],"figures":["CAN-SMOKER"],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Vão querer revistar o navio também","dia","§Escolha A 4",2],"b":["Entrar no depósito com ela, de noite","Fumaça não faz barulho","nome","§Escolha B 4",1,["heat:fac-mar:1"]],"c":["§Escolha C 1","Ele pode cobrar duas vezes","","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":2,"id":"EVC-003","culture":0,"scope":"local","title":"A espada do inventário","regions":["Grande Linha"],"figures":["CAN-SMOKER"],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Vão querer revistar o navio também","dia","§Escolha A 4",2],"b":["Entrar no depósito com ela, de noite","Fumaça não faz barulho","nome","§Escolha B 4",1,["heat:fac-mar:1"]],"c":["§Escolha C 1","Ele pode cobrar duas vezes","","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-004 — Febre no cais dos revestidores
 `cultura: Corsários (One Piece) · coleção: CULTURE_EVENTS`
@@ -59,7 +59,7 @@
 [mestre] **Escolha A 4:** O tenente faz perguntas até o amanhecer. Quando desce para ver, encontra a praia varrida e o barril vazio.
 [mestre] **Escolha B 4:** A roda silencia um segundo. {1} olha para o morro, só olha, e os botes dão meia-volta.
 [mestre] **Escolha C 4:** Pagam o dobro e não aceitam troco. Alguém do morro escreve o nome do navio.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":5,"id":"EVC-006","culture":0,"scope":"raro","title":"A promessa do barril","regions":["East Blue"],"figures":["CAN-SHANKS"],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Ele está com medo e com canhões","dia","§Escolha A 4",2],"b":["Avisar a festa sobre os botes","Estragar um brinde também é falta","","§Escolha B 4",1],"c":["Vender gelo e peixe para a festa","A patrulha anota quem atraca","nome","§Escolha C 4",0,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":5,"id":"EVC-006","culture":0,"scope":"raro","title":"A promessa do barril","regions":["Mar do Leste"],"figures":["CAN-SHANKS"],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Ele está com medo e com canhões","dia","§Escolha A 4",2],"b":["Avisar a festa sobre os botes","Estragar um brinde também é falta","","§Escolha B 4",1],"c":["Vender gelo e peixe para a festa","A patrulha anota quem atraca","nome","§Escolha C 4",0,["paga"]]}} -->
 
 ## EVC-073 — Noite dos Cascos Pintados
 `cultura: Corsários (One Piece) · coleção: CULTURE_EVENTS`
@@ -67,17 +67,17 @@
 [mestre] **Escolha A 4:** O barco velho fica escandaloso. {1} pinta também o nariz do contramestre.
 [mestre] **Escolha B 2:** Assobiar perto da calafetagem dá azar e custa rodada
 [mestre] **Escolha B 4:** Alguém do bando assobia. A doca inteira pede rum.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":72,"id":"EVC-073","culture":0,"scope":"festa","title":"Noite dos Cascos Pintados","regions":["East Blue"],"figures":["PESSOA-ADEMAR-PACHECO"],"t":{"sinal":"§Sinal","a":["Dar a tinta vermelha do paiol","Sobra menos para o casco do bando","casco","§Escolha A 4",1],"b":["Pintar com eles até tarde","§Escolha B 2","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":72,"id":"EVC-073","culture":0,"scope":"festa","title":"Noite dos Cascos Pintados","regions":["Mar do Leste"],"figures":["PESSOA-ADEMAR-PACHECO"],"t":{"sinal":"§Sinal","a":["Dar a tinta vermelha do paiol","Sobra menos para o casco do bando","casco","§Escolha A 4",1],"b":["Pintar com eles até tarde","§Escolha B 2","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## EVC-074 — Colheita da Laranja Salgada
 `cultura: Corsários (One Piece) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** As ruas estão laranja: bandeira, casca, criança. Batem tambor em barril vazio. No morro, um carro de fruta quebrou o eixo, e {1} senta em cima do último cesto para que não role.
 [mestre] **Escolha A 4:** Descem trinta cestos e {1}, que torceu o pé de tanto rir. Pagam em bolo.
 [mestre] **Escolha B 4:** O cozinheiro joga uma casca na água, e uma senhora de noventa anos lhe dá uma bronca que ele merece.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":73,"id":"EVC-074","culture":0,"scope":"festa","title":"Colheita da Laranja Salgada","regions":["East Blue"],"figures":["PESSOA-NESTOR-MOTTA"],"t":{"sinal":"§Sinal","a":["Descer os cestos no ombro","O morro é comprido","dia","§Escolha A 4",1],"b":["Dançar a colheita","Helena Padilha vai no cesto, nunca no mar","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":73,"id":"EVC-074","culture":0,"scope":"festa","title":"Colheita da Laranja Salgada","regions":["Mar do Leste"],"figures":["PESSOA-NESTOR-MOTTA"],"t":{"sinal":"§Sinal","a":["Descer os cestos no ombro","O morro é comprido","dia","§Escolha A 4",1],"b":["Dançar a colheita","Helena Padilha vai no cesto, nunca no mar","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## COR-EV-01 — Duelo de Pão e Sal na Taverna
-`cultura: Corsários (One Piece) · região: East Blue · tipo: encontro · figuras: COR-ORG-02 · coleção: CORSARIOS_EVENTOS`
+`cultura: Corsários (One Piece) · região: Mar do Leste · tipo: encontro · figuras: COR-ORG-02 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** No salão cheio de {ilha}, {1} bate a caneca exigindo revanche na queda de braço antes da maré descer.
 [mestre] **Escolha A 1:** Aceitar o desafio em silêncio e bancar a aposta da casa
 [mestre] **Escolha A 4:** A mesa range até o fim e termina em gargalhada franca, rendendo respeito imediato no balcão.
@@ -87,7 +87,7 @@
 [mestre] **Escolha C 4:** As moedas chegam depressa, mas o taverneiro torce o nariz e anota a dívida do convés.
 
 ## COR-EV-02 — Carga de Laranjas Derrubada no Cais
-`cultura: Corsários (One Piece) · região: East Blue · tipo: encontro · figuras: COR-ORG-03 · coleção: CORSARIOS_EVENTOS`
+`cultura: Corsários (One Piece) · região: Mar do Leste · tipo: encontro · figuras: COR-ORG-03 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** Um eixo cede na ladeira de {ilha} e frutas rolam pela pedra enquanto {1} tenta segurar as caixas sozinho.
 [mestre] **Escolha A 1:** Ajudar a recolher cada cesto antes da maré encher
 [mestre] **Escolha A 4:** Os braços doem pela ladeira, mas a colheita salva rende caixas frescas no porão.
@@ -97,7 +97,7 @@
 [mestre] **Escolha C 4:** A bolsa enche na hora, embora a vizinhança comente a falta de jeito o resto do dia.
 
 ## COR-EV-03 — Patrulha de Capa Branca na Neblina
-`cultura: Corsários (One Piece) · região: Grand Line · tipo: encontro · figuras: COR-CAN-koby · coleção: CORSARIOS_EVENTOS`
+`cultura: Corsários (One Piece) · região: Grande Linha · tipo: encontro · figuras: COR-CAN-koby · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** Um farol aponta direito para o trapiche de {ilha} e {1} desce a prancha conferindo cada bandeira com rigor.
 [mestre] **Escolha A 1:** Abrir o porão com calma e mostrar a carga declarada
 [mestre] **Escolha A 4:** A revista atrasa a saída, mas termina com aviso gentil sobre tempestades adiante.
@@ -107,7 +107,7 @@
 [mestre] **Escolha C 4:** O barco sai inteiro da bruma, mas o nome do casco entra no caderno do porto.
 
 ## COR-EV-04 — Chá Amargo no Bosque de Bolhas
-`cultura: Corsários (One Piece) · região: Grand Line · tipo: encontro · figuras: COR-CAN-silvers-rayleigh · coleção: CORSARIOS_EVENTOS`
+`cultura: Corsários (One Piece) · região: Grande Linha · tipo: encontro · figuras: COR-CAN-silvers-rayleigh · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** Debaixo das raízes úmidas de {ilha}, {1} gira uma caneca pequena enquanto observa os novatos passarem apressados.
 [mestre] **Escolha A 1:** Sentar para ouvir histórias velhas sem fazer perguntas invasivas
 [mestre] **Escolha A 4:** O silêncio confortável rende um conselho preciso sobre como firmar a vontade sob susto.
@@ -117,7 +117,7 @@
 [mestre] **Escolha C 4:** A risada curta corta o negócio na hora, deixando apenas um aviso sobre não apressar o mar.
 
 ## COR-EV-05 — Bruma Sem Som no Triângulo
-`cultura: Corsários (One Piece) · região: Grand Line · tipo: zona_perigosa · figuras: COR-ORG-15 · coleção: CORSARIOS_EVENTOS`
+`cultura: Corsários (One Piece) · região: Grande Linha · tipo: zona_perigosa · figuras: COR-ORG-15 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** Os sinos da proa calam de uma vez perto de {ilha}, e {1} aponta uma sombra parada onde deveria haver horizonte.
 [mestre] **Escolha A 1:** Manter as lamparinas acesas e conduzir a barca em fila calma
 [mestre] **Escolha A 4:** As mãos gelam no leme até o vento voltar, mas ninguém se perde na parede cinza.
@@ -127,7 +127,7 @@
 [mestre] **Escolha C 4:** Pedaços de ferro entram no porão, porém a demora quase prende a quilha na calmaria.
 
 ## COR-EV-06 — Alarme de Fuga na Fossa Submersa
-`cultura: Corsários (One Piece) · região: Grand Line · tipo: zona_perigosa · figuras: COR-ORG-19 · coleção: CORSARIOS_EVENTOS`
+`cultura: Corsários (One Piece) · região: Grande Linha · tipo: zona_perigosa · figuras: COR-ORG-19 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** O sino de ferro toca em alerta nas águas de {ilha}, enquanto {1} fecha os portões de corrente com o rosto tenso.
 [mestre] **Escolha A 1:** Ajudar a segurar as amarrações contra a corrente agitada
 [mestre] **Escolha A 4:** O esforço firme impede um bote fugitivo de virar sobre as pedras, rendendo passagem livre.
@@ -157,7 +157,7 @@
 [mestre] **Escolha C 4:** O choque levanta espuma até o telhado, terminando em respeito mútuo e braços doloridos.
 
 ## COR-EV-09 — Regata da Maré Baixa no Trapiche
-`original: sim · cultura: Corsários (One Piece) · região: East Blue · tipo: festa · figuras: COR-ORG-01 · coleção: CORSARIOS_EVENTOS`
+`original: sim · cultura: Corsários (One Piece) · região: Mar do Leste · tipo: festa · figuras: COR-ORG-01 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** Bandeiras de retalho estalam sobre o canal seco de {ilha}, e {1} levanta o apito de lata reclamando que falta um bote sério para abrir a bateria da tarde.
 [mestre] **Escolha A 1:** Inscrever o escaler do bando e remar na raça contra os pescadores
 [mestre] **Escolha A 4:** O suor corre no sal e os braços gritam, mas a chegada apertada arranca aplauso alto e rende peixe assado na mesa principal.
@@ -167,7 +167,7 @@
 [mestre] **Escolha C 4:** O bolso engorda rápido com moedas miúdas, porém o fiscal fecha a cara e anota a vela do navio no livro de queixas.
 
 ## COR-EV-10 — Goteira na Pensão da Salina
-`original: sim · cultura: Corsários (One Piece) · região: West Blue · tipo: crise · figuras: COR-ORG-25 · coleção: CORSARIOS_EVENTOS`
+`original: sim · cultura: Corsários (One Piece) · região: Mar do Oeste · tipo: crise · figuras: COR-ORG-25 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** A chuva fina encharca o telhado velho de {ilha}, e {1} equilibra bacias de zinco no corredor enquanto os hóspedes ameaçam recolher as sacolas sem pagar a diária.
 [mestre] **Escolha A 1:** Subir nas telhas molhadas com lona e ripa do próprio porão
 [mestre] **Escolha A 4:** O vento corta a mão e gasta madeira boa, mas o piso seca em tempo e a dona retribui com pão quente e carta de recado limpa.
@@ -177,7 +177,7 @@
 [mestre] **Escolha C 4:** A barganha seca fecha rápido, embora a rua inteira murmure que o bando cobra favor até quando o telhado chove em cima de idosa.
 
 ## COR-EV-11 — Óleo Acabando na Torre do Fiorde
-`original: sim · cultura: Corsários (One Piece) · região: North Blue · tipo: crise · figuras: COR-ORG-30 · coleção: CORSARIOS_EVENTOS`
+`original: sim · cultura: Corsários (One Piece) · região: Mar do Norte · tipo: crise · figuras: COR-ORG-30 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** A névoa fria engole a pedra da barra de {ilha}, e {1} balança a lata quase vazia enquanto dois cargueiros buzinam perdidos fora do recife.
 [mestre] **Escolha A 1:** Doar barrica de óleo de reserva e ajudar a subir a escada de ferro
 [mestre] **Escolha A 4:** O pavio arde alto a tempo de guiar os cascos pela fenda, deixando o porão mais leve e o faroleiro agradecido por uma estação inteira.
@@ -187,7 +187,7 @@
 [mestre] **Escolha C 4:** A moeda entra tinindo na caixa, mas o faroleiro guarda o nome do barco e fecha a porta da torre quando o vento virar contra.
 
 ## COR-EV-12 — Quilha Rachada na Baía da Serra
-`original: sim · cultura: Corsários (One Piece) · região: South Blue · tipo: encontro · figuras: COR-ORG-16 · coleção: CORSARIOS_EVENTOS`
+`original: sim · cultura: Corsários (One Piece) · região: Mar do Sul · tipo: encontro · figuras: COR-ORG-16 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** A serragem fresca cheira a resina no dique de {ilha}, onde {1} aponta uma trinca aberta num barco de pesca enquanto o dono discute preço com o fiscal.
 [mestre] **Escolha A 1:** Puxar serra e cavilha junto até o pôr do sol sem cobrar diária
 [mestre] **Escolha A 4:** As costas travam no serviço pesado, mas o conserto firme rende um desconto honesto e madeira curtida de sobra para o casco do bando.
@@ -197,7 +197,7 @@
 [mestre] **Escolha C 4:** O convés ganha madeira fina sem esperar fila, embora o pescador deixe o estaleiro de cabeça baixa e a fama azede na vila.
 
 ## COR-EV-13 — Relógio de Agulha Doida na Docagem
-`original: sim · cultura: Corsários (One Piece) · região: Grand Line · tipo: encontro · figuras: COR-ORG-06 · coleção: CORSARIOS_EVENTOS`
+`original: sim · cultura: Corsários (One Piece) · região: Grande Linha · tipo: encontro · figuras: COR-ORG-06 · coleção: CORSARIOS_EVENTOS`
 [mestre] **Sinal:** O mostrador gira sem parar sobre a bancada de {ilha}, e {1} bate a lupa no vidro reclamando que a tempestade de ferro da noite tirou cada agulha do rumo.
 [mestre] **Escolha A 1:** Esperar a calibração completa enquanto vigia a porta da oficina
 [mestre] **Escolha A 4:** A escala atrasa mais do que o previsto, porém o aparelho volta firme e traz uma anotação exata sobre a correnteza da próxima ilha.

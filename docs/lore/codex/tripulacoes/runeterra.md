@@ -5,7 +5,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 - Sem comentário de dados do jogo nas entradas novas.
 
 ## RUN-TRP-bando-de-miss-fortune-o-sereia — Bando da Maré-de-Chumbo
-`original: sim · capitão: Brígida Ferraz · navio: O Sereia · mar: East Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Brígida Ferraz · navio: O Sereia · mar: Mar do Leste · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Maré-de-Chumbo
 **Bandeira:** Pano azul-petróleo com um gatilho de bronze cruzando três moedas furadas
 **Tripulação:** Mestres de pólvora do trapiche, calafates espertos e atiradoras escolhidas na balança
@@ -13,7 +13,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-frota-de-gangplank-o-mortifero — Armada do Tonel-de-Estopim
-`original: sim · capitão: Gangplank · navio: O Mortífero · mar: East Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Gangplank · navio: O Mortífero · mar: Mar do Leste · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Tonel-de-Estopim
 **Bandeira:** Lona cor de ferrugem com um barril rachado cuspindo faísca branca
 **Tripulação:** Velhos artilheiros de cais, carpinteiros brutos e marujos fiéis à pólvora pesada
@@ -21,7 +21,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-tripulacao-de-jack-o-rei-das-aguas — Turma do Tablado-Salgado
-`original: sim · capitão: Jack · navio: O Vencedor · mar: East Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Jack · navio: O Vencedor · mar: Mar do Leste · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Tablado-Salgado
 **Bandeira:** Bandeira ocre com duas cordas de ringue atadas em nó cego
 **Tripulação:** Briguentos de soco limpo, sanfoneiros de beira de cais e estivadores parrudos
@@ -29,7 +29,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate — Sócios do Baralho-de-Chumbo
-`original: sim · capitão: Graves / Silvino Três-de-Paus · navio: O Ás de Ouros · mar: East Blue · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Graves / Silvino Três-de-Paus · navio: O Ás de Ouros · mar: Mar do Leste · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Baralho-de-Chumbo
 **Bandeira:** Pano cor de cinza molhada com dado rachado e chumbo partido ao meio
 **Tripulação:** Dois parceiros de língua afiada e um punhado de remadores que não fazem pergunta
@@ -37,7 +37,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-armada-do-bastiao-frota-de-noxus — Esquadra do Casco-de-Bigorna
-`original: sim · capitão: Swain / Ambessa · navio: O Quebra-Cais · mar: Grand Line · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Swain / Ambessa · navio: O Quebra-Cais · mar: Grande Linha · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Casco-de-Bigorna
 **Bandeira:** Faixa vermelha e ferro batido com três cunhas apontando para baixo
 **Tripulação:** Sargentos de convés, marinheiros de aríete e oficiais de cerco da serra
@@ -45,7 +45,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-esquadra-de-prata-armada-de-demacia — Flotilha da Lança-de-Cal
-`original: sim · capitão: Domício Barreto / Garen · navio: Orgulho de Demacia · mar: West Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Domício Barreto / Garen · navio: Orgulho de Demacia · mar: Mar do Oeste · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Lança-de-Cal
 **Bandeira:** Pano azul-claro com seta branca apontada para uma balança de latão
 **Tripulação:** Patrulha costeira de Bacia da Vela Alva e artilheiros de disciplina dura
@@ -53,7 +53,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-corsarios-de-prata-frota-de-ionia — Barqueiros da Garça-de-Vela
-`original: sim · capitão: Irelia / Karma · navio: Vela de Navori · mar: Grand Line · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Irelia / Karma · navio: Vela de Navori · mar: Grande Linha · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Garça-de-Vela
 **Bandeira:** Pano verde-musgo com uma folha comprida cortando duas marolas finas
 **Tripulação:** Timoneiros de canal estreito, espadachins de convés molhado e vigias de ilha
@@ -61,7 +61,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-guarda-costa-hextec-frota-de-piltover — Patrulha do Bico-de-Mercúrio
-`original: sim · capitão: Caitlyn / Jayce · navio: Farol do Progresso · mar: West Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Caitlyn / Jayce · navio: Farol do Progresso · mar: Mar do Oeste · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Bico-de-Mercúrio
 **Bandeira:** Estandarte marinho e creme com um compasso aberto sobre lanterna alta
 **Tripulação:** Inspetores de cais, caldeireiros de luva grossa e engenheiros de válvula
@@ -69,7 +69,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc — Gôndolas da Válvula-Cega
-`original: sim · capitão: Eulália Prates · navio: Fumaça Dourada · mar: West Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Eulália Prates · navio: Fumaça Dourada · mar: Mar do Oeste · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Válvula-Cega
 **Bandeira:** Pano verde-garrafa com uma chaminé dourada cuspindo anel de fumaça
 **Tripulação:** Capangas de máscara de couro, foguistas e vigias de duto
@@ -77,7 +77,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-dracares-avarosanos-frota-de-freljord — Dracares do Remo-de-Freixo
-`original: sim · capitão: Ashe / Braum · navio: Presa Branca · mar: North Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Ashe / Braum · navio: Presa Branca · mar: Mar do Norte · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Remo-de-Freixo
 **Bandeira:** Bandeira azul-frio com uma pinha seca riscada por duas linhas brancas
 **Tripulação:** Remadores de costa gelada, caçadores de foca e atiradores de arco longo
@@ -85,7 +85,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-invasores-da-garra-do-inverno — Corsários da Proa-de-Cutelo
-`original: sim · capitão: Sejuani / Olaf · navio: Quebra-Gelo · mar: North Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Sejuani / Olaf · navio: Quebra-Gelo · mar: Mar do Norte · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Proa-de-Cutelo
 **Bandeira:** Lona chumbo com uma garra de ferro curta riscada em tinta vermelha
 **Tripulação:** Remadores teimosos, saqueadores de fiorde e brigões de machado curto
@@ -93,7 +93,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna — Tripulação do Lampião-de-Alva
-`original: sim · capitão: Lucian / Senna · navio: Luz Branca · mar: Grand Line · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Lucian / Senna · navio: Luz Branca · mar: Grande Linha · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Lampião-de-Alva
 **Bandeira:** Pano branco-gelo com um vidro de farol cruzado por raio amarelo
 **Tripulação:** Guardas de farol experientes, Gwen e ajuda de passagem em porto confiável
@@ -101,7 +101,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-armada-da-nevoa-negra-frota-de-viego — Esquadra da Quilha-de-Salitre
-`original: sim · capitão: Viego / Hecarim · navio: Sovereign de Helia · mar: Grand Line · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Viego / Hecarim · navio: Sovereign de Helia · mar: Grande Linha · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Quilha-de-Salitre
 **Bandeira:** Trapo esverdeado sem bainha com um leme rachado ao meio
 **Tripulação:** Fantasma de convés, afogado sem nome e soldado de armadura enferrujada
@@ -109,7 +109,7 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 **Fonte:** criação do jogo
 
 ## RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke — Cobradores do Caderno-de-Arpão
-`original: sim · capitão: Pyke · navio: Lista de Ossos · mar: East Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
+`original: sim · capitão: Pyke · navio: Lista de Ossos · mar: Mar do Leste · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
 **Navio:** Caderno-de-Arpão
 **Bandeira:** Pano cor de cal com uma pena molhada espetada num anzol
 **Tripulação:** Ninguém fixo no convés — apenas nomes riscados a carvão no livro de bordo

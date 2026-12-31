@@ -21,8 +21,8 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 
 ## 1. Premissa: um oceano, uma era, nenhum multiverso
 
-- Existe **um só mundo**: o oceano de One Piece, com seus Blues, a Grand Line, a
-  Red Line e o Novo Mundo. Não há portais, dimensões paralelas, "outros universos"
+- Existe **um só mundo**: o oceano de One Piece, com seus Blues, a Grande Linha, a
+  Linha Vermelha e o Novo Mundo. Não há portais, dimensões paralelas, "outros universos"
   nem viajantes de outra realidade.
 - As obras de origem viram **tradições** deste mundo: ilhas, clãs, ordens, escolas
   e linhagens. Um shinobi nasceu num arquipélago de névoa; um alquimista estudou
@@ -35,7 +35,7 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 - **Tudo tem rank** na mesma escala: E, D, C, B, A, S, SS e SSS. Vale para
   personagens, técnicas, itens e frutas.
 - **O mar dita o perigo.** O mapa é o de One Piece, e cada região tem sua faixa de
-  rank: East Blue é o mais calmo, a Grand Line é perigosa e o Novo Mundo é
+  rank: Mar do Leste é o mais calmo, a Grande Linha é perigosa e o Novo Mundo é
   extremamente perigoso. Regiões, faixas e ilhas estão em
   [`mapa-e-ilhas.md`](/docs/lore/codex/ilhas/mapa-e-ilhas.md).
 - **Os personagens das obras vivem no mundo**, protagonistas e secundários, cada
@@ -494,7 +494,7 @@ rank segue a escala do jogo:
 | C | Veterano local, oficial jovem |
 | B | Referência de uma ilha |
 | A | Nome conhecido num mar inteiro |
-| S | Ameaça de Grand Line |
+| S | Ameaça de Grande Linha |
 | SS | Força do Novo Mundo |
 | SSS | Lenda viva; aparece quase só como rumor |
 
@@ -512,7 +512,7 @@ classe, afinidade e rank.
 
 | NPC | Hoje | Tipo | Tradição | Classe/Subclasse | Afinidade | Rank | Motivo de lore |
 |---|---|---|---|---|---|---|---|
-| NPC-001 Dário Mendonça | Comerciante de sal, Sal-Frio | Civil | Corsários (One Piece) | Profissão: comerciante de conservas | — | — | Gente de porto do East Blue. |
+| NPC-001 Dário Mendonça | Comerciante de sal, Sal-Frio | Civil | Corsários (One Piece) | Profissão: comerciante de conservas | — | — | Gente de porto do Mar do Leste. |
 | NPC-002 Verena Lacerda | Tesoureira, Porto de Cobre | Civil | Portos de Detetives (DC) | Profissão: tesoureira | — | — | Porto de contratos e auditoria; o mundo dos cartéis passa pela mesa dela. |
 | NPC-003 Kaori Takeda | Anciã shinobi, Névoa-Tinta | Combatente | Clãs de Selos (Naruto) | Especialista/Selador | Chakra (est. 4) | A | Guardiã de pergaminhos selados. |
 | NPC-004 Marisa Corrêa | Tenente da Marinha | Combatente | Corsários (One Piece) | Combatente/Espadachim | Haki (est. 2, só Observação) | C | Oficial jovem; Haki começando, como pede a regra de Haki tardio. |

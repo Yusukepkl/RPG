@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## GRI-SUB-reino-trevo-torres — Reino do Trevo e Torres Altas
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: B–S · coleção: GRIMORIOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: B–S · coleção: GRIMORIOS_SUBCULTURAS`
 **Governo:** Monarquia parlamentar sustentada por casas nobres, Parlamento Mágico e esquadrões de cavaleiros.
 **Costumes:** Abrir o grimório diante da torre na estação da colheita, saudar capitães com a mão no broche e separar bairros por berço.
 **Crenças:** Crença firme de que o número de folhas na capa marca a sorte, o mérito e o destino de cada pessoa.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** blackclover.fandom.com/wiki/Clover_Kingdom
 
 ## GRI-SUB-reino-diamante-minas — Fortalezas e Minas do Diamante
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · subcultura: Fortalezas e Minas do Diamante · tier: B–A · coleção: GRIMORIOS_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Reinos de Grimórios (Black Clover) · subcultura: Fortalezas e Minas do Diamante · tier: B–A · coleção: GRIMORIOS_SUBCULTURAS`
 **Governo:** Regime militar duro conduzido por generais pragmáticos e cientistas de gemas de mana.
 **Costumes:** Avaliar cada aprendiz por desempenho prático, usar capas escuras nas minas e trancar pedras brutas sob guarda dupla.
 **Crenças:** Fé fria na eficiência: quem não serve ao avanço do reino perde posto e abrigo.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** blackclover.fandom.com/wiki/Diamond_Kingdom
 
 ## GRI-SUB-reino-copas-aguas — Arquipélago das Águas de Copas
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Arquipélago das Águas de Copas · tier: B–S · coleção: GRIMORIOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · subcultura: Arquipélago das Águas de Copas · tier: B–S · coleção: GRIMORIOS_SUBCULTURAS`
 **Governo:** Monarquia pacífica guiada pela rainha e pelos cinco guardiões elementais em sintonia com a água limpa.
 **Costumes:** Traçar runas suaves no chão antes de cada viagem, agradecer a chuva da tarde e dividir peixe fresco com vizinhos.
 **Crenças:** Veneração do fluxo natural da mana que atravessa ilhas, correntes e florestas úmidas.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** blackclover.fandom.com/wiki/Spade_Kingdom
 
 ## GRI-SUB-vilas-esquecidas — Aldeias de Campo e Sem Magia
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Aldeias de Campo e Sem Magia · tier: E–C · coleção: GRIMORIOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · subcultura: Aldeias de Campo e Sem Magia · tier: E–C · coleção: GRIMORIOS_SUBCULTURAS`
 **Governo:** Conselhos simples de aldeia, padres idosos e associações de lavradores que vivem longe das torres.
 **Costumes:** Acordar com o galo, repartir a batata ruim na sopa sem desperdiçar e rir alto das histórias dos jovens.
 **Crenças:** Fé humilde no esforço do braço e na ajuda mútua acima de qualquer capa nobre.

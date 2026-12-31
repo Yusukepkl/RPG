@@ -79,7 +79,7 @@
 
 ## fruta-bara-bara-no-mi-divisao — Pera de Corte em Vão
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Parte o próprio corpo em pedaços soltos que fogem de lâmina e sabre, desde que os pés fiquem fincados no chão; quem conhece o truque já ouviu falar do jeito que Félix Palheta usa isso pra escapar de briga. No East Blue é raridade e no Mercado Negro quase ninguém tem pra vender.
+**Descrição:** Parte o próprio corpo em pedaços soltos que fogem de lâmina e sabre, desde que os pés fiquem fincados no chão; quem conhece o truque já ouviu falar do jeito que Félix Palheta usa isso pra escapar de briga. No Mar do Leste é raridade e no Mercado Negro quase ninguém tem pra vender.
 **História:** Surgiu em um caixote de pano colorido trazido por mascates que fugiam de cobrança portuária. Mudou de dono três vezes numa mesma noite antes de sumir dos registros do cais.
 **Descrição (2):** Pera torta azul-arroxeada cheia de voltinhas concêntricas que parecem nó de madeira rachada. Cheira a tinta velha e lona molhada de barraca.
 **traits:** Empurrão, pancada sem fio e água do mar ainda derrubam na hora. Pedaço levado pra longe ou amarrado deixa o resto do corpo manco e vulnerável.
@@ -87,7 +87,7 @@
 
 ## fruta-sube-sube-no-mi-liso — Fruta do Liso
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Deixa a pele lisa feito casca ensaboada, fazendo taco, bala raspada e corte torto escorregarem pro lado sem deixar roxo. Rara demais no East Blue e quase fora de alcance no Mercado Negro.
+**Descrição:** Deixa a pele lisa feito casca ensaboada, fazendo taco, bala raspada e corte torto escorregarem pro lado sem deixar roxo. Rara demais no Mar do Leste e quase fora de alcance no Mercado Negro.
 **História:** Foi tirada da arca de uma pirata de mar aberto que ria toda vez que a bala batia na própria bota e ricocheteava no barril do lado. Ninguém do porto sabe onde a embarcação acabou encalhando.
 **Descrição (2):** Azeitona graúda cor-de-rosa pálido que escorrega até de mão seca e suja de areia. Deixa brilho oleoso na mesa onde encosta.
 **traits:** Difícil até de segurar cabo de espada ou subir escada de corda molhada se esquecer de controlar o efeito. Fumaça, veneno e água salgada passam direto pela pele.
@@ -95,7 +95,7 @@
 
 ## fruta-bomu-bomu-no-mi-bomba — Fruta da Bomba
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Torna qualquer pedaço do corpo capaz de estourar como petardo grosso sem ferir a própria carne — até sopro ou pedrinha arremessada vira risco num corredor apertado. No East Blue só corre boato e no Mercado Negro vale fortuna.
+**Descrição:** Torna qualquer pedaço do corpo capaz de estourar como petardo grosso sem ferir a própria carne — até sopro ou pedrinha arremessada vira risco num corredor apertado. No Mar do Leste só corre boato e no Mercado Negro vale fortuna.
 **História:** Apareceu no fundo de um balaio de munição velha arrematado por um caçador de recompensa calado. Os homens da alfândega só descobriram do que se tratava depois que um espirro derrubou metade do telheiro de madeira.
 **Descrição (2):** Fruta redonda cor de carvão com veias laranjas acesas perto do cabo. Bate seca quando leva toque e deixa cheiro de enxofre no saco.
 **traits:** Não serve pra lutar em silêncio e ainda põe em risco o próprio barco se perto de barril de pólvora. Depois de muitos estouros seguidos, os ouvidos zumbem até a noite.
@@ -103,7 +103,7 @@
 
 ## fruta-kilo-kilo-no-mi-quilo — Fruta do Quilo
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Muda o próprio peso num piscar de olhos, indo leve feito pena com 1 kg até despencar com força de 10.000 kg no meio da queda. Praticamente inexistente no East Blue e disputa brava no Mercado Negro.
+**Descrição:** Muda o próprio peso num piscar de olhos, indo leve feito pena com 1 kg até despencar com força de 10.000 kg no meio da queda. Praticamente inexistente no Mar do Leste e disputa brava no Mercado Negro.
 **História:** Ficou famosa nas mãos de uma dupla de batedores que entravam pela chaminé do depósito e saíam arrombando o teto do cofre na descida. Acabou perdida num leilão secreto quando o barco do comprador virou.
 **Descrição (2):** Jaca pequena amarela e cinza que parece mudar de peso na mão conforme a inclinação da mesa. O cheiro doce enjoa quem segura por muito tempo.
 **traits:** Cair pesado sem calcanhar treinado ou em convés fino arrebenta tábua de casa e joga o usuário direto pro fundo do mar. Vira alvo fácil de vento forte quando tá leve demais.
@@ -111,7 +111,7 @@
 
 ## fruta-hana-hana-no-mi-flor — Mangaba de Palma Brotada
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Faz mãos, braços e até olhos brotarem em qualquer parede, mastro ou ombro que esteja ao alcance da vista — técnica que gente do mar liga a Amália Silveira quando fala em vozes baixas. Quase impossível de ver no East Blue e fora de catálogo comum no Mercado Negro.
+**Descrição:** Faz mãos, braços e até olhos brotarem em qualquer parede, mastro ou ombro que esteja ao alcance da vista — técnica que gente do mar liga a Amália Silveira quando fala em vozes baixas. Quase impossível de ver no Mar do Leste e fora de catálogo comum no Mercado Negro.
 **História:** Foi vista pela primeira vez desenhada no diário de um cartógrafo que descrevia um rochedo onde braços erguiam âncoras sozinhos. A fruta verdadeira só reapareceu décadas depois em mão de contrabandista de livros.
 **Descrição (2):** Mangaba rosada cheia de risquinhos em formato de pétala fechada, macia ao toque e de perfume floral forte. Nunca murcha fora da sombra.
 **traits:** Qualquer corte ou pancada nos membros brotados volta inteiro pro corpo verdadeiro na hora. Água salgada desfaz todos os brotos e deixa o usuário de joelhos.
@@ -119,7 +119,7 @@
 
 ## fruta-doru-doru-no-mi-cera — Fruta da Cera
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Solta cera quente pelos braços que esfria rápido e endurece feito chapa de ferro, servindo pra levantar parede, molde, chave falsa ou couraça de improviso. Rara no East Blue e muito disputada no Mercado Negro.
+**Descrição:** Solta cera quente pelos braços que esfria rápido e endurece feito chapa de ferro, servindo pra levantar parede, molde, chave falsa ou couraça de improviso. Rara no Mar do Leste e muito disputada no Mercado Negro.
 **História:** Veio de uma fundição de sinos que fechou depois que o mestre parou de usar cobre e passou a vender cópias perfeitas de fechadura em cera branca. Os soldados levaram o estoque inteiro mas nunca acharam o molde mestre.
 **Descrição (2):** Marmelo claro quase cor de sebo de vela, com caroços pretos que parecem pavio queimado. Derrete de leve quando encostado em caneca quente, mas não estraga.
 **traits:** Fogo forte, braseiro de cozinha e óleo quente amolecem tudo depressa e deixam quem usa indefeso. Usar demais seca o corpo e dá sede grossa.
@@ -127,7 +127,7 @@
 
 ## fruta-baku-baku-no-mi-mastigacao — Fruta da Mastigação
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Mastiga madeira, corrente, canhão e quase qualquer sucata, cuspindo tudo reajustado ou grudado no próprio braço por um tempo curto. Rara demais no East Blue e cobiçada por ferreiro pirata no Mercado Negro.
+**Descrição:** Mastiga madeira, corrente, canhão e quase qualquer sucata, cuspindo tudo reajustado ou grudado no próprio braço por um tempo curto. Rara demais no Mar do Leste e cobiçada por ferreiro pirata no Mercado Negro.
 **História:** Apareceu na cozinha de um navio-prisão onde os prisioneiros sumiam com dobradiça e prato de ferro sem deixar rastro. Quando o cozinheiro caiu no mar durante motim, o fruto reapareceu na maré baixa da ilha vizinha.
 **Descrição (2):** Coco largo de cor parda com três covas bem fundas lembrando boca aberta e cheiro ácido de ferrugem. Não quebra nem sob martelada de carpinteiro.
 **traits:** O estômago grita o dia todo de fome e a junção de peças estranhas pesa no corpo inteiro. Coisa envenenada ou muito quente ainda faz mal por dentro.
@@ -135,7 +135,7 @@
 
 ## fruta-mane-mane-no-mi-imitacao — Fruta da Imitação
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Grava rosto, porte e voz de qualquer pessoa que levar um toque direto na bochecha, deixando assumir a figura inteira só encostando a mão na própria cara. No East Blue quase ninguém acredita e no Mercado Negro some em leilão fechado.
+**Descrição:** Grava rosto, porte e voz de qualquer pessoa que levar um toque direto na bochecha, deixando assumir a figura inteira só encostando a mão na própria cara. No Mar do Leste quase ninguém acredita e no Mercado Negro some em leilão fechado.
 **História:** Trocou de mãos em bastidores de teatro ambulante onde um ator conseguiu vender o mesmo bilhete de embarque com cinco caras diferentes. Quando a guarda cercou o porto, só encontraram a peruca e um caroço vazio.
 **Descrição (2):** Cajá de casca lisa dividida em manchas de tons diferentes que mudam de lado conforme a luz do lampião. Tem aroma doce e suave.
 **traits:** Não copia poder, cicatriz de treino nem jeito de brigar; um deslize de costume entrega a farsa em meio minuto. Pra bater com força no próprio estilo, é preciso voltar ao rosto original.
@@ -143,7 +143,7 @@
 
 ## fruta-supa-supa-no-mi-lamina — Fruta da Lâmina
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Vira braço, perna e até peito em aço afiado feito navalha de barbeiro naval, cortando pedra mole e corrente velha num golpe limpo. Raríssima no East Blue e disputa brava de assassinos no Mercado Negro.
+**Descrição:** Vira braço, perna e até peito em aço afiado feito navalha de barbeiro naval, cortando pedra mole e corrente velha num golpe limpo. Raríssima no Mar do Leste e disputa brava de assassinos no Mercado Negro.
 **História:** Ficou famosa depois que um guarda-costas desarmado parou uma emboscada de seis homens dentro de um beco sem tirar a capa dos ombros. Só perceberam a fruta quando as pedras do chão ficaram retalhadas em fatias.
 **Descrição (2):** Carambola prateada cheia de quinas cortantes que rasgam pano de saco se não for embrulhada em couro grosso. Cheira a ferro frio recém-amolado.
 **traits:** Difícil de nadar e até de afagar amigo sem machucar sem querer; golpe pesado demais entorta a lâmina e cobra dor aguda no osso. Fogo contínuo e água do mar atrapalham na hora.
@@ -151,7 +151,7 @@
 
 ## fruta-toge-toge-no-mi-espinho — Fruta do Espinho
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Faz espinhos duros feito ferro brotarem de qualquer parte do corpo, ótimo pra virar abraço e empurrão em ferida feia ou abrir caminho no meio de turba. Rara no East Blue e procurada no Mercado Negro por guardas e corsários.
+**Descrição:** Faz espinhos duros feito ferro brotarem de qualquer parte do corpo, ótimo pra virar abraço e empurrão em ferida feia ou abrir caminho no meio de turba. Rara no Mar do Leste e procurada no Mercado Negro por guardas e corsários.
 **História:** Saiu de um caixote de ferragens trazido da rota de deserto por uma comerciante quieta que nunca pagava proteção a gangue de cais. Quando um bandido tentou arrancar a bolsa dela, voltou pra casa com a camisa em tiras.
 **Descrição (2):** Pequi verde-cinzento ouriçado de pontas firmes que perfuram luva de pano comum. Solta resina clara com cheiro amargo quando encosta em água.
 **traits:** Estraga rede, cordame e sofá de cabine toda vez que alguém encosta descuidado. Puxa cansaço nos ombros e perde toda a dureza na água salgada.
@@ -159,7 +159,7 @@
 
 ## fruta-ori-ori-no-mi-jaula — Fruta da Jaula
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Qualquer pessoa que passar pelo braço ou pelo corpo do usuário sai presa em algemas e tiras de ferro que fecham sozinhas no tornozelo e no pulso. Muito rara no East Blue e cara mesmo no Mercado Negro.
+**Descrição:** Qualquer pessoa que passar pelo braço ou pelo corpo do usuário sai presa em algemas e tiras de ferro que fecham sozinhas no tornozelo e no pulso. Muito rara no Mar do Leste e cara mesmo no Mercado Negro.
 **História:** Correu por mãos de carceragem em três presídios insulares diferentes antes de escapar dentro do fundo falso de um barril de vinagre. Um capitão da Marinha chegou a pagar resgate só pra tirá-la da rota pirata.
 **Descrição (2):** Romã escura cercada por duas faixas de casca dura que lembram anel de cadeado. As sementes fazem barulho de chave tilintando dentro do fruto.
 **traits:** Gente muito forte ainda entorta ou arrebenta as barras com calma. O truque depende de contato curto ou passagem limpa — atirador de longe escapa fácil.
@@ -167,7 +167,7 @@
 
 ## fruta-bane-bane-no-mi-mola — Fruta da Mola
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Torna pernas e antebraços em molas grossas capazes de quicar em parede e disparar o corpo em velocidade bruta pra atravessar pátio inteiro. Difícil de ver no East Blue e cobiçada por batedores no Mercado Negro.
+**Descrição:** Torna pernas e antebraços em molas grossas capazes de quicar em parede e disparar o corpo em velocidade bruta pra atravessar pátio inteiro. Difícil de ver no Mar do Leste e cobiçada por batedores no Mercado Negro.
 **História:** Estava enfiada no porão de uma oficina de camas e carroças onde o dono nunca usava escada pra alcançar a prateleira de cima. Desapareceu no dia em que um valentão local comprou todo o estoque de ferro da rua.
 **Descrição (2):** Vagem enrolada em espiral apertada, dura feito mola de relógio velho. Quando solta da mesa, quica duas vezes antes de parar quieta.
 **traits:** No meio do salto fica difícil mudar de rumo — quem espera no ponto certo acerta o usuário de frente sem esforço. O choque no joelho dói dias depois de briga longa.
@@ -175,7 +175,7 @@
 
 ## fruta-noro-noro-no-mi-lentidao — Fruta da Lentidão
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Solta um feixe pálido que deixa pessoa, bala ou barco pequeno se arrastando devagar por trinta segundos seguidos — tempo de sobra pra encaixar um golpe inteiro ou sumir da esquina. No East Blue só vira conversa de bar e no Mercado Negro atrai trapaceiro rico.
+**Descrição:** Solta um feixe pálido que deixa pessoa, bala ou barco pequeno se arrastando devagar por trinta segundos seguidos — tempo de sobra pra encaixar um golpe inteiro ou sumir da esquina. No Mar do Leste só vira conversa de bar e no Mercado Negro atrai trapaceiro rico.
 **História:** Foi vista na mão de um capitão trapaceiro que sempre ganhava corrida de bote fazendo o adversário remar em passo arrastado sem ninguém provar nada. O truque caiu quando um espelho velho devolveu o feixe na cara dele.
 **Descrição (2):** Caqui lilás-acinzentado com pintas claras que parecem poeira parada no ar. Até o aroma demora mais do que devia pra subir do prato.
 **traits:** Qualquer superfície espelhada ou chapa polida rebate o feixe de volta pro dono. Enquanto tá devagar, o alvo ainda junta todo o impacto e recebe tudo de uma vez quando os trinta segundos acabam.
@@ -183,7 +183,7 @@
 
 ## fruta-doa-doa-no-mi-porta — Fruta da Porta
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Abre portas de madeira, pedra, corpo inimigo e até no meio do ar vazio, encurtando caminho por trás da parede ou fugindo de cerco fechado. Praticamente sumida do East Blue e segredo valioso no Mercado Negro.
+**Descrição:** Abre portas de madeira, pedra, corpo inimigo e até no meio do ar vazio, encurtando caminho por trás da parede ou fugindo de cerco fechado. Praticamente sumida do Mar do Leste e segredo valioso no Mercado Negro.
 **História:** Apareceu no bolso de um barman mudo que nunca deixava ninguém esperar bebida e sumia do balcão sem trancar o cadeado. Os espiões do porto descobriram a graça quando acharam dobradiça desenhada numa parede maciça.
 **Descrição (2):** Cupuaçu quadrado de lados quase retos, com uma nervura central em formato de maçaneta gasta. Bate oco no centro mesmo pesado na palma.
 **traits:** Fugir pro lado do ar vazio exige fôlego firme e não esconde pegada no chão de volta. Abrir porta no próprio barco em alto-mar é pedir pra afundar.
@@ -191,7 +191,7 @@
 
 ## fruta-awa-awa-no-mi-bolha — Fruta da Bolha
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Espalha espuma grossa de sabão que limpa até a força dos braços de quem leva o banho e deixa o corpo liso demais pra segurar arma. Quase ninguém encontra no East Blue e no Mercado Negro chama atenção de espiões.
+**Descrição:** Espalha espuma grossa de sabão que limpa até a força dos braços de quem leva o banho e deixa o corpo liso demais pra segurar arma. Quase ninguém encontra no Mar do Leste e no Mercado Negro chama atenção de espiões.
 **História:** Veio escondida dentro de uma barrica de sabão de sebo destinada ao navio de uma frota de vigilância. Quando a lavadeira deixou cair no tanque, nenhuma bota conseguia mais parar em pé no convés o resto da tarde.
 **Descrição (2):** Maracujá branco-azul de casca brilhante que espuma sozinha quando esfregada no pano molhado. Cheira a sabão fresco e folha de limoeiro.
 **traits:** Água doce em abundância lava a espuma inteira e devolve o controle pro inimigo em segundos. Vira perigo pra própria tripulação em convés estreito e molhado.
@@ -199,7 +199,7 @@
 
 ## fruta-beri-beri-no-mi-baga — Fruta da Baga
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Solta o corpo inteiro em bolas redondas do tamanho de fruta grande que flutuam e desviam de porrete, chute e pancada cega antes de voltar ao lugar. Rara no East Blue e curiosidade cara no Mercado Negro.
+**Descrição:** Solta o corpo inteiro em bolas redondas do tamanho de fruta grande que flutuam e desviam de porrete, chute e pancada cega antes de voltar ao lugar. Rara no Mar do Leste e curiosidade cara no Mercado Negro.
 **História:** Ficou conhecida numa batida de patrulha onde um oficial gorducho ria enquanto os porretes e as pedradas passavam no meio das esferas sem acertar nada. Acabou roubada de um depósito durante uma chuva forte.
 **Descrição (2):** Jabuticaba enorme cercada por dezenas de bolinhas grudadas que giram livres se alguém empurra com o dedo. Tem gosto adocicado e casca firme.
 **traits:** Cada bola separada ainda pode ser agarrada, chutada longe ou jogada dentro de um balde de água salgada. Não protege contra corte bem certeiro na cabeça se ela cair desprevenida.
@@ -207,7 +207,7 @@
 
 ## fruta-sabi-sabi-no-mi-ferrugem — Fruta da Ferrugem
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Come ferro, corrente e espada boa ao simples toque da palma, virando aço temperado em pó ruivo num piscar de olhos. No East Blue quase ninguém acredita e no Mercado Negro vale um navio pequeno.
+**Descrição:** Come ferro, corrente e espada boa ao simples toque da palma, virando aço temperado em pó ruivo num piscar de olhos. No Mar do Leste quase ninguém acredita e no Mercado Negro vale um navio pequeno.
 **História:** Surgiu na bolsa de um inspetor de estaleiro que sempre condenava âncoras velhas antes mesmo de olhar de perto. Quando um ferreiro exigiu prova, a bigorna nova se desfez em cascalho laranja na frente da vila inteira.
 **Descrição (2):** Noz marrom-alaranjada coberta de pó fino que tinge a pele de cor de telha velha e deixa cheiro de prego molhado. Rola pesada em qualquer prateleira.
 **traits:** Não serve contra pedra, madeira dura ou golpe de punho limpo. Mão encharcada em água salgada esfria o efeito na hora e deixa os dedos rachando.
@@ -215,7 +215,7 @@
 
 ## fruta-shari-shari-no-mi-roda — Fruta da Roda
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Vira braços e pernas em rodas grossas que giram forte, transformando corrida em disparada barulhenta e pancada de ombro em tranco de carroça. Raríssima no East Blue e procurada no Mercado Negro por gente que gosta de velocidade curta.
+**Descrição:** Vira braços e pernas em rodas grossas que giram forte, transformando corrida em disparada barulhenta e pancada de ombro em tranco de carroça. Raríssima no Mar do Leste e procurada no Mercado Negro por gente que gosta de velocidade curta.
 **História:** Encontrada no galpão de um fabricante de carrinhos de carga depois que um aprendiz desceu a ladeira do cais sem carroça nenhuma, levantando faísca nas pedras da rua. Os fiscais guardaram o achado num caixote de areia.
 **Descrição (2):** Goiaba achatada cheia de sulcos radiais que imitam raios de roda de madeira. Gira devagar no próprio eixo quando apoiada em tábua inclinada.
 **traits:** Em areia fofa, lama grossa ou escada estreita o giro só derrapa e torce o tornozelo. Faz tanto barulho na pedra que qualquer emboscada vai pro ralo.
@@ -223,7 +223,7 @@
 
 ## fruta-yomi-yomi-no-mi-ressurreicao — Ameixa do Retorno Frio
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Guarda um segundo fôlego depois da morte e abre passagem pro frio raso do além capaz de gelar lâmina e osso de quem encosta — poder que muitos no mar associam às histórias de Valério Figueiredo. No East Blue vira conversa de taberna e no Mercado Negro quase ninguém viu de verdade.
+**Descrição:** Guarda um segundo fôlego depois da morte e abre passagem pro frio raso do além capaz de gelar lâmina e osso de quem encosta — poder que muitos no mar associam às histórias de Valério Figueiredo. No Mar do Leste vira conversa de taberna e no Mercado Negro quase ninguém viu de verdade.
 **História:** Descoberta dentro do estojo de um músico de bordo cujo barco passou anos perdido numa neblina sem vento. Quem tocou a casca fria achou que fosse pedra de gelo de montanha até ver as pintas da fruta.
 **Descrição (2):** Ameixa escura coberta por uma névoa fina de geada que nunca derrete nem em sol de meio-dia. Não apodrece mesmo fora de baú fechado.
 **traits:** O retorno à vida só acontece uma vez e não recompõe carne já perdida antes de a alma voltar. O frio do toque cansa o próprio coração em trocas longas.
@@ -231,7 +231,7 @@
 
 ## fruta-kage-kage-no-mi-sombra — Cacau do Rastro Roubado
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Arranca a sombra alheia com as próprias mãos pra dobrar, empurrar ou enfiar dentro de boneco e carcaça quieta, fazendo gente sem dono virar lacaio torto por um tempo. No East Blue dá arrepio só de ouvir e no Mercado Negro some rápido em mão de corsário grande.
+**Descrição:** Arranca a sombra alheia com as próprias mãos pra dobrar, empurrar ou enfiar dentro de boneco e carcaça quieta, fazendo gente sem dono virar lacaio torto por um tempo. No Mar do Leste dá arrepio só de ouvir e no Mercado Negro some rápido em mão de corsário grande.
 **História:** Correu por um cemitério de barcos encalhados num banco de névoa perpétua onde marinheiros juravam que as próprias sombras atrasavam dois passos atrás da bota. Um sucateiro vendeu a peça sem olhar pra trás.
 **Descrição (2):** Cacau comprido preto-fosco com gomos fundos que parecem costura de pano grosso. Cheira a porão frio e folha úmida caída no chão.
 **traits:** Quem perde a sombra derrete no sol direto e perde força se alguém manda embora o dono. Sal de mar ou banho de onda salgada corta a amarra das sombras na hora.
@@ -239,7 +239,7 @@
 
 ## fruta-horo-horo-no-mi-fantasma — Fruta do Fantasma
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Solta vultos brancos ocos que atravessam escudo e arrancam toda a vontade de brigar de quem leva o susto gelado — jeito de lutar que no cais já ligam ao nome de Júlia Pinheiro. Quase desconhecida no East Blue e cara no Mercado Negro.
+**Descrição:** Solta vultos brancos ocos que atravessam escudo e arrancam toda a vontade de brigar de quem leva o susto gelado — jeito de lutar que no cais já ligam ao nome de Júlia Pinheiro. Quase desconhecida no Mar do Leste e cara no Mercado Negro.
 **História:** Apareceu no sótão de um solar velho à beira da baía, onde ladrões entravam corajosos pela janela e saíam ajoelhados chorando sem levar nem um talher. O vigia noturno deu a fruta em pagamento de dívida antiga.
 **Descrição (2):** Pitaia pálida quase translúcida, com escamas moles que balançam sem vento. Quando balançada perto do ouvido, devolve um suspiro curto e frio.
 **traits:** Enquanto o dono deixa o corpo largado pra soltar os vultos longe, qualquer um acerta o tronco indefeso com facilidade. Gente que já tá sem esperança nenhuma quase não sente o baque.
@@ -247,7 +247,7 @@
 
 ## fruta-suke-suke-no-mi-invisibilidade — Fruta da Invisibilidade
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Apaga da vista o próprio corpo e tudo que as mãos seguram com firmeza — adaga, manto, barril ou companheiro agarrado no braço. No East Blue é sonho de ladrão e no Mercado Negro sobe de preço toda lua nova.
+**Descrição:** Apaga da vista o próprio corpo e tudo que as mãos seguram com firmeza — adaga, manto, barril ou companheiro agarrado no braço. No Mar do Leste é sonho de ladrão e no Mercado Negro sobe de preço toda lua nova.
 **História:** Foi parar numa gaiola de contrabando de tecidos depois que o fiscal conferiu três vezes o mesmo saco vazio sem entender por que o cesto pesava dez quilos. O carregador que mordeu a polpa só voltou a aparecer no domingo seguinte.
 **Descrição (2):** Lichia de casca clara tão fina que quase dá pra enxergar o caroço cinza através da pele. Fica difícil achar numa cesta de outras frutas.
 **traits:** Não esconde barulho de bota, pegada na lama, cheiro de suor nem respingo de chuva nas costas. Gente de ouvido fino ou cheiro aguçado ainda acerta na primeira.
@@ -255,7 +255,7 @@
 
 ## fruta-nikyu-nikyu-no-mi-pata — Pomo do Coice Manso
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Cria almofadas firmes na palma que rebatem golpe de espada, ar comprimido, pessoa e até dor cansada pro lado que quiser mandar — técnica lembrada sempre que alguém conta sobre Hermínio Galvão. Raríssima no East Blue e quase fora de alcance no Mercado Negro.
+**Descrição:** Cria almofadas firmes na palma que rebatem golpe de espada, ar comprimido, pessoa e até dor cansada pro lado que quiser mandar — técnica lembrada sempre que alguém conta sobre Hermínio Galvão. Raríssima no Mar do Leste e quase fora de alcance no Mercado Negro.
 **História:** Encontrada no interior de um baú de orações resgatado de uma capela afundada em ilha varrida por maré alta. Quem tentou arremessar a fruta no saco viu o próprio baú voar pro outro lado do pátio.
 **Descrição (2):** Pomo macio branco-rosado com quatro pequenas covinhas em curva sobre uma marca central que lembra pegada de urso. Cheira a pó de pedra e brisa salgada.
 **traits:** O empurrão da dor não apaga a ferida — se ninguém pega a bolha, ela sobra ou cobra em dobro de quem segurou. O alcance do ar reboteado cansa ombro e peito depressa.
@@ -263,7 +263,7 @@
 
 ## fruta-ope-ope-no-mi-operacao — Figo do Bisturi de Ar
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Estica ao redor de si um quarto invisível de chão e ar onde cada peça, lâmina e corpo troca de lugar sem cortar sangue, obedecendo à mão firme como mesa de cirurgião. No East Blue não se vê quase nunca e no Mercado Negro é a fruta mais disputada entre poderosos.
+**Descrição:** Estica ao redor de si um quarto invisível de chão e ar onde cada peça, lâmina e corpo troca de lugar sem cortar sangue, obedecendo à mão firme como mesa de cirurgião. No Mar do Leste não se vê quase nunca e no Mercado Negro é a fruta mais disputada entre poderosos.
 **História:** Circulou em rumores de um hospital de ilha em quarentena onde médicos perdidos trocaram tudo por um único fruto antes de o porto queimar. Voltou à tona décadas depois num leilão secreto entre corsários.
 **Descrição (2):** Figo grande em formato de coração achatado, vermelho-vivo com anéis escuros bem marcados na pele fina. Pulsa de leve sob o polegar como pulso de gente viva.
 **traits:** Abrir espaço grande demais ou trocar coisa pesada suga o fôlego inteiro e pode deixar o dono de cama dias seguidos. Fora da área marcada, não faz milagre nenhum.
@@ -271,7 +271,7 @@
 
 ## fruta-jiki-jiki-no-mi-magnetismo — Fruta do Magnetismo
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Puxa e arremessa toneladas de ferro, corrente, âncora e arma alheia como se fossem palha no vento — força famosa nas histórias sobre Cássio Ventura. Quase impossível de achar no East Blue e disputada a bala no Mercado Negro.
+**Descrição:** Puxa e arremessa toneladas de ferro, corrente, âncora e arma alheia como se fossem palha no vento — força famosa nas histórias sobre Cássio Ventura. Quase impossível de achar no Mar do Leste e disputada a bala no Mercado Negro.
 **História:** Surgiu em um cemitério de galeões onde os pregos saíam sozinhos das tábuas e grudavam no teto do paiol todas as noites. Um sucateiro esperto levou a fruta escondida num saco de couro grosso.
 **Descrição (2):** Castanha cinza-azulada de casca áspera, sempre cheia de limalha fina e cisco de ferro grudado nas quinas. Deixa as agulhas de bússola loucas a dez passos.
 **traits:** Em mar aberto sem sucata de ferro por perto perde quase toda a graça. Atrai bala perdida pra própria direção se errar o lado do empurrão, e cobra cansaço brutal nas têmporas.
@@ -279,7 +279,7 @@
 
 ## fruta-doku-doku-no-mi-veneno — Fruta do Veneno
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Cospe e cobre o corpo com venenos líquidos, vapores ardidos e respingos corrosivos que derretem couro e param batalhão inteiro em corredor estreito. No East Blue dá pavor até nos mercadores e no Mercado Negro sai por fortuna fechada.
+**Descrição:** Cospe e cobre o corpo com venenos líquidos, vapores ardidos e respingos corrosivos que derretem couro e param batalhão inteiro em corredor estreito. No Mar do Leste dá pavor até nos mercadores e no Mercado Negro sai por fortuna fechada.
 **História:** Saiu do fundo de uma galeria de esgoto de presídio cercado por água parada, onde até rato fugia de chegar perto da grade. Os guardas que recolheram o fruto usavam luva de madeira untada em cera.
 **Descrição (2):** Cabaça roxa-escura suando gotas oleosas que deixam marca amarela em pedra porosa. Solta bafo ácido que arde na garganta ao menor rasgo.
 **traits:** A pele aguenta veneno por fora, mas engolir demais do próprio líquido ainda estraga o estômago e prende na latrina por horas. Vento contrário joga o vapor direto em cima da própria tripulação.
@@ -287,7 +287,7 @@
 
 ## fruta-horu-horu-no-mi-hormonio — Fruta do Hormônio
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Perfura pele com os dedos pra empurrar remédio vivo pelo sangue: estanca cansaço, puxa vigor extra, acelera cura ou muda porte do corpo na marra. Praticamente desconhecida no East Blue e cara mesmo nos porões do Mercado Negro.
+**Descrição:** Perfura pele com os dedos pra empurrar remédio vivo pelo sangue: estanca cansaço, puxa vigor extra, acelera cura ou muda porte do corpo na marra. Praticamente desconhecida no Mar do Leste e cara mesmo nos porões do Mercado Negro.
 **História:** Apareceu num barco de boticários clandestinos que cruzava ilhas de inverno curando mineiro exausto em dez minutos antes de cobrar metade do salário. O navio afundou num recife e a caixa foi dar na praia de areia preta.
 **Descrição (2):** Graviola cor-de-vinho cheia de espigões macios que esguicham líquido morno ao toque forte. Tem aroma doce misturado a cravo e cânfora.
 **traits:** Forçar cura ou vigor demais arrisca cortar anos de saúde do alvo em troca de poucas horas de fôlego. Não faz efeito sem alcançar a pele nua de quem precisa.
@@ -295,7 +295,7 @@
 
 ## fruta-choki-choki-no-mi-tesoura — Fruta da Tesoura
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Transforma as mãos em tesouras grossas de ferro capazes de picotar pedra, parede e chapa de casco como folha fina de papel. Rara no East Blue e vendida por preço alto entre invasores no Mercado Negro.
+**Descrição:** Transforma as mãos em tesouras grossas de ferro capazes de picotar pedra, parede e chapa de casco como folha fina de papel. Rara no Mar do Leste e vendida por preço alto entre invasores no Mercado Negro.
 **História:** Ficou conhecida no arsenal de um bando de rebeldes que abriu caminho numa muralha de forte cortando tiras de granito e enrolando como tapete. A peça reapareceu numa alfaiataria falida anos depois.
 **Descrição (2):** Lima cor de aço oxidado dividida em duas abas bem fundas que batem com estalo metálico quando apertadas. Cheira a pedra de amolar molhada.
 **traits:** O material cortado só fica mole nas mãos do dono por alguns segundos antes de endurecer de volta. Lutar à distância curta contra fogo ou atirador exige cuidado dobrado.
@@ -303,7 +303,7 @@
 
 ## fruta-gura-gura-no-mi-tremor — Coco do Chão Aberto
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Solta ondas de tremor pelo ar, pelo chão e pela água, abrindo rachadura em ilha, levantando onda grossa e partindo casco grosso em poucos golpes. Quase inimaginável no East Blue e objeto de guerra no Mercado Negro.
+**Descrição:** Solta ondas de tremor pelo ar, pelo chão e pela água, abrindo rachadura em ilha, levantando onda grossa e partindo casco grosso em poucos golpes. Quase inimaginável no Mar do Leste e objeto de guerra no Mercado Negro.
 **História:** Sempre que reaparece, ninguém escreve o nome no caderno de carga: só se sabe que dois portos grandes precisaram reconstruir os molhes depois da última disputa pela fruta. A última trilha sumiu em águas de temporal.
 **Descrição (2):** Coco branco-acinzentado atravessado por trincas estreitas que parecem vidro rachado prestes a soltar. Zune baixinho quando pousado perto de caneca d'água.
 **traits:** Usar em cima do próprio barco racha a quilha de casa tão fácil quanto a do inimigo. Cobra preço enorme nos ombros e vira alvo imediato de frota inteira que sentir o tremor.
@@ -311,7 +311,7 @@
 
 ## fruta-fuwa-fuwa-no-mi-flutuacao — Fruta da Flutuação
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Tira o peso do chão de qualquer barril, pedra, âncora ou navio inteiro que as mãos tocarem, deixando tudo boiar no ar ao comando do braço. No East Blue só se ouve em cantiga e no Mercado Negro atrai capitão ambicioso.
+**Descrição:** Tira o peso do chão de qualquer barril, pedra, âncora ou navio inteiro que as mãos tocarem, deixando tudo boiar no ar ao comando do braço. No Mar do Leste só se ouve em cantiga e no Mercado Negro atrai capitão ambicioso.
 **História:** Viu-se num relatório antigo de patrulha que jurou ter avistado uma chalupa cheia de carga navegando dois palmos acima das ondas sem vela nenhuma. A fruta só surgiu em leilão secreto meio século depois.
 **Descrição (2):** Acerola graúda dourada que flutua dois dedos acima da mesa quando o quarto fica sem vento. Pesa quase nada mesmo enrolada em pano úmido.
 **traits:** Só segura coisa sem vida — gente viva e bicho caem direto no chão. Se o usuário desmaia ou cai na água salgada, tudo que tava lá em cima despenca de uma vez.
@@ -319,7 +319,7 @@
 
 ## fruta-woshu-woshu-no-mi-lavagem — Fruta da Lavagem
 `original: sim · tipo: Paramecia · tier: A · preço: 605000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Lava e torce corpo e maldade alheia feito roupa em bacia de pedra, deixando bandido perigoso dobrado no varal e manso por um tempo curto. Rara no East Blue e mal compreendida até no Mercado Negro.
+**Descrição:** Lava e torce corpo e maldade alheia feito roupa em bacia de pedra, deixando bandido perigoso dobrado no varal e manso por um tempo curto. Rara no Mar do Leste e mal compreendida até no Mercado Negro.
 **História:** Guardada no cesto de vime de uma lavadeira aposentada de fortaleza naval que sempre mandava os recrutas brigões voltarem pra casa cheirando a sabão de coco e sem vontade de arrumar confusão. Sumiu após a morte da velha.
 **Descrição (2):** Marmelo claro e macio cheio de dobras suaves que lembram lençol enxaguado. Cheira a água limpa de chuva e folha de manjericão.
 **traits:** O efeito amansa o coração só enquanto dura a secagem — pirata velho e teimoso recupera a ruindade assim que seca direito. Precisa agarrar o alvo com as duas mãos.
@@ -327,7 +327,7 @@
 
 ## fruta-mato-mato-no-mi-alvo — Fruta do Alvo
 `original: sim · tipo: Paramecia · tier: A · preço: 610000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Marca quem leva um toque direto da palma e faz qualquer pedra, adaga ou bala jogada pela mesma mão perseguir o alvo até bater nele ou em obstáculo no meio. Rara no East Blue e procurada por atiradores tortos no Mercado Negro.
+**Descrição:** Marca quem leva um toque direto da palma e faz qualquer pedra, adaga ou bala jogada pela mesma mão perseguir o alvo até bater nele ou em obstáculo no meio. Rara no Mar do Leste e procurada por atiradores tortos no Mercado Negro.
 **História:** Apareceu no fundo de um baú de conchas de um mergulhador solitário que nunca mais errou uma carta jogada da varanda do porto. Os filhos venderam a peça por um barco de pesca depois que ele jurou nunca mais apertar mão de ninguém.
 **Descrição (2):** Pitanga vermelho-vivo com três anéis brancos em alvo perfeito de um lado só. Fica virando na mesa até apontar pro lado de quem tocou primeiro.
 **traits:** Só guarda uma marca por mão — lavar o toque ou encostar em outra pessoa apaga o alvo anterior. Se o alvo se esconde atrás de rocha firme ou paredão, o projétil arrebenta na parede.
@@ -335,7 +335,7 @@
 
 ## fruta-fuku-fuku-no-mi-roupa — Fruta da Roupa
 `original: sim · tipo: Paramecia · tier: A · preço: 615000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Transforma folha seca, pedrinha ou graveto em casaco, chapéu, capa de chuva ou disfarce inteiro só apoiando em cima da cabeça de quem vai vestir. Raríssima no East Blue e útil demais pra espiões no Mercado Negro.
+**Descrição:** Transforma folha seca, pedrinha ou graveto em casaco, chapéu, capa de chuva ou disfarce inteiro só apoiando em cima da cabeça de quem vai vestir. Raríssima no Mar do Leste e útil demais pra espiões no Mercado Negro.
 **História:** Saiu da sacola de um alfaiate errante que atravessava bloqueio portuário vestindo farda impecável feita com duas folhas de bananeira. A guarda só descobriu o truque quando uma chuva forte não salvou a mentira do sargento falso.
 **Descrição (2):** Cupuaçu miúdo envolto por fibras finas cruzadas que lembram trama de tecido rústico. Nunca junta fiapo nem desbota no sol.
 **traits:** As roupas somem na hora se o usuário cai desmaiado ou se alguém tira a peça com calma e joga fora. Não aguenta corte de espada melhor que pano comum.
@@ -343,7 +343,7 @@
 
 ## fruta-hobi-hobi-no-mi-brinquedo — Fruta do Brinquedo
 `original: sim · tipo: Paramecia · tier: A · preço: 620000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Transforma qualquer pessoa tocada num boneco pequeno e apaga o nome dela da memória de todo mundo em volta, deixando o corpo obedecer ordens até o dono perder a consciência. No East Blue quase ninguém acredita e no Mercado Negro dá arrepio em chefão de sindicato.
+**Descrição:** Transforma qualquer pessoa tocada num boneco pequeno e apaga o nome dela da memória de todo mundo em volta, deixando o corpo obedecer ordens até o dono perder a consciência. No Mar do Leste quase ninguém acredita e no Mercado Negro dá arrepio em chefão de sindicato.
 **História:** Veio escondida dentro de uma caixa de soldadinhos de madeira vendida por um negociante calado numa feira de inverno. Ninguém lembra quem comprou o primeiro lote — só que a cidade acordou com três famílias a menos sem sentir falta.
 **Descrição (2):** Nêspera colorida de gomos bem redondos e brilho de verniz velho, que lembra bola pintada de feira. Cheira a tinta fresca e açúcar queimado.
 **traits:** Um único susto grande ou pancada que faça o usuário apagar desfaz todas as transformações juntas no mesmo segundo e joga a cidade inteira contra quem usava a fruta.
@@ -351,7 +351,7 @@
 
 ## fruta-bari-bari-no-mi-barreira — Tangerina do Muro Claro
 `original: sim · tipo: Paramecia · tier: A · preço: 625000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Ergue paredes transparentes duras feito vidro grosso quando cruza os dedos, segurando bala de canhão, golpe forte e onda alta sem sair do lugar. Rara no East Blue e muito disputada no Mercado Negro por guardas de tesouro.
+**Descrição:** Ergue paredes transparentes duras feito vidro grosso quando cruza os dedos, segurando bala de canhão, golpe forte e onda alta sem sair do lugar. Rara no Mar do Leste e muito disputada no Mercado Negro por guardas de tesouro.
 **História:** Apareceu no bolso de um chefe de rixa de porto que ria enquanto seis machados quebravam no nada à frente da testa dele. Acabou cedida em troca de uma escuna usada quando o dono cansou de vigiar cais.
 **Descrição (2):** Tangerina verde-clara lisa com gomos retos formando placas quadradas que parecem telha de vidro. Deixa passar luz mas não deixa entrar gota d'água.
 **traits:** Só sustenta uma área curta de barreira de cada vez e solta se os dedos descruzarem. Barulho alto, fumaça e empurrão por trás da parede continuam passando livre.
@@ -359,7 +359,7 @@
 
 ## fruta-nui-nui-no-mi-costura — Fruta da Costura
 `original: sim · tipo: Paramecia · tier: A · preço: 630000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Passa linha invisível e agulha fina por chão, porta, manto e corpo inimigo, costurando dois lados juntos pra travar movimento ou descosturando tábua inteira sem martelo. Quase nunca vista no East Blue e valorizada no Mercado Negro por sabotadores.
+**Descrição:** Passa linha invisível e agulha fina por chão, porta, manto e corpo inimigo, costurando dois lados juntos pra travar movimento ou descosturando tábua inteira sem martelo. Quase nunca vista no Mar do Leste e valorizada no Mercado Negro por sabotadores.
 **História:** Encontrada no cesto de costura de uma vela-mestra de ilha pequena que consertava rasgos de lona em pleno vendaval e ainda prendia marujos brigões pelo colarinho na parede. Vendeu o fruto quando a vista cansou.
 **Descrição (2):** Uva grande prateada ligada por fios curtos que lembram ponto de alinhavo na casca dura. Tem cheiro suave de algodão novo.
 **traits:** Alguém forte o bastante ainda rasga o ponto na marra, e um corte limpo com faca solta tudo de uma vez. Pede calma e tempo pra costurar alvo rápido.
@@ -367,7 +367,7 @@
 
 ## fruta-giro-giro-no-mi-visao — Fruta da Visão
 `original: sim · tipo: Paramecia · tier: A · preço: 635000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Enxerga através de parede grossa, roupa e até baú trancado, alcançando milhares de quilômetros longe como uma luneta sem vidro — força que lembra o olho agudo de quem faz vigia longe, mas sem misturar com Visão de outra tradição. Quase impossível de ver no East Blue e cobiçada por reis no Mercado Negro.
+**Descrição:** Enxerga através de parede grossa, roupa e até baú trancado, alcançando milhares de quilômetros longe como uma luneta sem vidro — força que lembra o olho agudo de quem faz vigia longe, mas sem misturar com Visão de outra tradição. Quase impossível de ver no Mar do Leste e cobiçada por reis no Mercado Negro.
 **História:** Saiu do aposento de uma espiã de palácio que lia carta fechada do outro lado do porto e vendia aviso de temporal dois dias antes das nuvens chegarem. Acabou trocada por passagem livre em um cargueiro de sal.
 **Descrição (2):** Amora grande cinza-azulada com um risco brilhante bem no centro que parece pupila aberta. Fica sempre úmida feito lágrima limpa.
 **traits:** Não dá vantagem direta na troca de socos e deixa dor de cabeça funda depois de espionar longe demais. Segredos fortes e dor de gente olhada demais acabam voltando pra quem vê.
@@ -375,7 +375,7 @@
 
 ## fruta-ato-ato-no-mi-arte — Fruta da Arte
 `original: sim · tipo: Paramecia · tier: A · preço: 640000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Joga borrão grosso que torce navio, espada e rosto de gente em pintura torta e colorida, deixando arma imprestável e chão impossível de pisar direito. Quase nunca vista no East Blue e esquisitice cara no Mercado Negro.
+**Descrição:** Joga borrão grosso que torce navio, espada e rosto de gente em pintura torta e colorida, deixando arma imprestável e chão impossível de pisar direito. Quase nunca vista no Mar do Leste e esquisitice cara no Mercado Negro.
 **História:** Apareceu no ateliê de uma pintora de bandeiras que se irritou com o preço da tinta e começou a transformar os barris da doca em manchas amarelas. Os inspetores levaram tudo depois que o próprio cais perdeu metade dos degraus.
 **Descrição (2):** Caqui manchado de azul, vermelho e amarelo sem ordem nenhuma, torto de um lado como quadro escorrido. Deixa ponta de tinta nos dedos mesmo depois de lavado.
 **traits:** O encanto cai todo de uma vez se o usuário leva susto grande ou desmaia, devolvendo espada e barco ao normal. Gente de sangue frio ainda acerta o dono mesmo vendo tudo torto.
@@ -383,7 +383,7 @@
 
 ## fruta-jake-jake-no-mi-jaqueta — Fruta da Jaqueta
 `original: sim · tipo: Paramecia · tier: A · preço: 645000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Desdobra o próprio corpo inteiro como um casaco grosso de pano e couro; quem veste — por livre vontade ou na força — perde o comando dos braços e empresta o tamanho pro usuário. Rara no East Blue e esquisita até pro Mercado Negro.
+**Descrição:** Desdobra o próprio corpo inteiro como um casaco grosso de pano e couro; quem veste — por livre vontade ou na força — perde o comando dos braços e empresta o tamanho pro usuário. Rara no Mar do Leste e esquisita até pro Mercado Negro.
 **História:** Ficou famosa depois que dois irmãos brigões venceram um torneio inteiro de cais vestindo um só corpo dentro de um casaco remendado. A farsa só acabou quando o fecho de latão travou no meio da chuva.
 **Descrição (2):** Jambo vermelho-escuro com costura reta subindo de ponta a ponta feita fenda de paletó. A casca dobra sem rasgar quando esmagada.
 **traits:** Sem alguém forte pra vestir, o usuário vira um pano molhado no chão impossível de correr ou fugir de fogo. Dá briga séria de confiança dentro de qualquer bando.
@@ -391,7 +391,7 @@
 
 ## fruta-pamu-pamu-no-mi-ruptura — Maracujá de Estouro Fundo
 `original: sim · tipo: Paramecia · tier: A · preço: 650000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Incha braço, chão, porta e qualquer peça sem vida até estourar com força bruta, cobrindo o espaço inteiro de estilhaço e barulho de canhão. Rara no East Blue e perigosa demais até no Mercado Negro.
+**Descrição:** Incha braço, chão, porta e qualquer peça sem vida até estourar com força bruta, cobrindo o espaço inteiro de estilhaço e barulho de canhão. Rara no Mar do Leste e perigosa demais até no Mercado Negro.
 **História:** Descoberta em um arsenal de cascos velhos onde o porteiro jurava que os canhões rachavam sozinhos quando ele batia a mão com força demais na culatra. Um contrabandista roubou o fruto numa caixa forrada de lã.
 **Descrição (2):** Maracujá roxo estufado ao máximo, com veias grossas claras esticando a casca até quase arrebentar. Vibra baixinho quando alguém bate na mesa perto.
 **traits:** Só funciona no próprio corpo ou em coisa sem vida — gente e bicho escapam do inchaço direto. Em porão apertado, o estouro derruba teto em cima de quem disparou.
@@ -399,7 +399,7 @@
 
 ## fruta-sui-sui-no-mi-nado — Fruta do Nado
 `original: sim · tipo: Paramecia · tier: A · preço: 655000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Deixa mergulhar e dar braçada limpa através de pedra, parede de castelo e convés sólido como se tudo fosse água calma, surgindo atrás da guarda sem aviso. Quase nunca aparece no East Blue e vale ouro no Mercado Negro.
+**Descrição:** Deixa mergulhar e dar braçada limpa através de pedra, parede de castelo e convés sólido como se tudo fosse água calma, surgindo atrás da guarda sem aviso. Quase nunca aparece no Mar do Leste e vale ouro no Mercado Negro.
 **História:** Viu-se pela primeira vez quando um ladrão de joias sumiu direto pelo piso de mármore da alfândega deixando duas ondinhas de pó na pedra seca. Os guardas só souberam do nome da fruta meses depois em briga de bar.
 **Descrição (2):** Melão azul-claro liso com ondas brancas desenhadas em volta que lembram marola rasa. Parece molhado mesmo quando seco com pano limpo.
 **traits:** Não serve na água verdadeira — se cair no mar, afunda igual qualquer usuário. Prender o fôlego lá dentro ainda cansa o peito e sai com poeira grossa denunciando o caminho.
@@ -407,7 +407,7 @@
 
 ## fruta-hira-hira-no-mi-bandeira — Fruta da Bandeira
 `original: sim · tipo: Paramecia · tier: A · preço: 660000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Quem morde essa fruta faz barra de ferro, tábua e espada esvoaçarem como lona bamba ao vento, sem perder o peso nem o fio quando voltam a endurecer. Exige fôlego contínuo para segurar o tecido no ar, e um banho de mar desfaz tudo na hora; no East Blue só se ouve boato dela no Mercado Negro.
+**Descrição:** Quem morde essa fruta faz barra de ferro, tábua e espada esvoaçarem como lona bamba ao vento, sem perder o peso nem o fio quando voltam a endurecer. Exige fôlego contínuo para segurar o tecido no ar, e um banho de mar desfaz tudo na hora; no Mar do Leste só se ouve boato dela no Mercado Negro.
 **História:** Um carpinteiro de cais vendeu a caixa onde ela dormia depois de ver a própria bigorna balançar no varal durante uma ressaca. Passou por duas galés de contrabando até cair no fundo de um baú de velas emendadas.
 **Descrição (2):** Fruta achatada feito travesseiro de popa, com casca cinza-clara cheia de vincos que ondulam mesmo parada na mesa. Tem cheiro de lona seca e sal grosso.
 **traits:** Guarda-se enrolada em pano cru longe da maresia; quem encosta demais nota o pulso tremular por um instante.
@@ -447,7 +447,7 @@
 
 ## fruta-ito-ito-no-mi-fio — Fruta do Fio
 `original: sim · tipo: Paramecia · tier: A · preço: 685000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Brota das mãos uma rede de fios quase invisíveis que fatiam mastro, costuram gente como boneco e até armam cópias de linha por pouco tempo. Exige pulso firme para não emaranhar a própria tripulação e não sustenta nada debaixo d'água; no East Blue só cruza o balcão do Mercado Negro em leilão fechado.
+**Descrição:** Brota das mãos uma rede de fios quase invisíveis que fatiam mastro, costuram gente como boneco e até armam cópias de linha por pouco tempo. Exige pulso firme para não emaranhar a própria tripulação e não sustenta nada debaixo d'água; no Mar do Leste só cruza o balcão do Mercado Negro em leilão fechado.
 **História:** Vendedores de tecido juram que ela caiu de uma caixa de carretéis num barco de seda que atracou sem timoneiro. Os dois sócios que disputaram o achado apareceram amarrados ao mesmo cabeço, em silêncio absoluto.
 **Descrição (2):** Fruta oval e enxuta, de casca rosa-pálida enrolada em relevos compridos que parecem meada de linha fina. Não pinga suco nem quando se aperta a ponta.
 **traits:** Puxa fio solto de qualquer camisa perto; negociantes desconfiam na hora de quem carrega luvas demais ao redor dela.

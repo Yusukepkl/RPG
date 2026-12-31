@@ -5,11 +5,11 @@
 import { normalizarRegiao } from './pessoas-regras.mjs';
 
 const COND_POR_REGIAO = {
-  'East Blue': { minRank: 'E', minFame: 0 },
-  'West Blue': { minRank: 'E', minFame: 0 },
-  'North Blue': { minRank: 'D', minFame: 5 },
-  'South Blue': { minRank: 'D', minFame: 5 },
-  'Grand Line': { minRank: 'C', minFame: 15 },
+  'Mar do Leste': { minRank: 'E', minFame: 0 },
+  'Mar do Oeste': { minRank: 'E', minFame: 0 },
+  'Mar do Norte': { minRank: 'D', minFame: 5 },
+  'Mar do Sul': { minRank: 'D', minFame: 5 },
+  'Grande Linha': { minRank: 'C', minFame: 15 },
   'Ilha dos Homens-Peixe': { minRank: 'C', minFame: 20 },
   'Ilhas do Céu': { minRank: 'C', minFame: 20 },
   'Novo Mundo': { minRank: 'A', minFame: 40 },
@@ -96,7 +96,7 @@ export function montarEventosEMarcos(d) {
       if (reg.mapeada) neutrosMarcos.marMapeado += 1;
       const figs = figurasDe(t.cab);
       if (!figs.length) neutrosMarcos.semFiguras += 1;
-      const baseCond = COND_POR_REGIAO[reg.regiao] || COND_POR_REGIAO['East Blue'];
+      const baseCond = COND_POR_REGIAO[reg.regiao] || COND_POR_REGIAO['Mar do Leste'];
 
       marcos.push({
         id: t.id,
@@ -136,7 +136,7 @@ export function montarEventosEMarcos(d) {
       const figs = figurasDe(t.cab);
       if (!figs.length) neutrosEventos.semFiguras += 1;
 
-      const baseCond = COND_POR_REGIAO[reg.regiao] || COND_POR_REGIAO['East Blue'];
+      const baseCond = COND_POR_REGIAO[reg.regiao] || COND_POR_REGIAO['Mar do Leste'];
       const extraFame = (tipo === 'zona_perigosa' || tipo === 'invasao-vazio') ? 10 : 0;
 
       eventos.push({

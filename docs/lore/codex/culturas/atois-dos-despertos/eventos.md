@@ -2,18 +2,18 @@
 
 ## Resumo
 - Seis ganchos de cena ligados ao despertar do Gene-X, preconceito nos portos, refúgios de jovens, tempestades magnéticas e caçadores.
-- Três eventos locais no **East Blue**, **Ilha dos Homens-Peixe** e **Grand Line**, com foco em criança assustada, família e feira comunitária.
-- Dois eventos regionais na **Grand Line** e no **Novo Mundo**, mexendo com rotas de refugiados e tempestades de ferro no atol.
-- Um evento raro no **South Blue** movido por luto e engano de mercenários, sem busca por objeto nem resgate grátis.
+- Três eventos locais no **Mar do Leste**, **Ilha dos Homens-Peixe** e **Grande Linha**, com foco em criança assustada, família e feira comunitária.
+- Dois eventos regionais na **Grande Linha** e no **Novo Mundo**, mexendo com rotas de refugiados e tempestades de ferro no atol.
+- Um evento raro no **Mar do Sul** movido por luto e engano de mercenários, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras do Refúgio e da cultura na região-base certa.
-- Nenhum evento repete Gerson Valadares no East Blue, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
+- Nenhum evento repete Gerson Valadares no Mar do Leste, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
 - O capitão entra quando um refúgio pede abrigo, um caçador de despertos aparece no porto ou uma tempestade magnética prende o navio no atol.
 - Todo evento oferece três caminhos com risco e preço concretos, sem decidir pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda acolhimento nos refúgios, ação de caçadores de despertos, rotas seguras e manchetes.
-- Ranks respeitam o teto de cada mar: **E–C** no East Blue, **D–B** no South Blue, **B–A** na Ilha dos Homens-Peixe, **B–S** na Grand Line e **A–SSS** no Novo Mundo.
+- Ranks respeitam o teto de cada mar: **E–C** no Mar do Leste, **D–B** no Mar do Sul, **B–A** na Ilha dos Homens-Peixe, **B–S** na Grande Linha e **A–SSS** no Novo Mundo.
 
 ## Local 1 — O clarão no farol velho
-**Escopo:** Local · **Região:** East Blue (Atol da Maré Rasa) · **Faixa de rank:** E–C.
+**Escopo:** Local · **Região:** Mar do Leste (Atol da Maré Rasa) · **Faixa de rank:** E–C.
 
 **Envolvidos:** Um garoto de treze anos (`ID: a definir`, **Lucas-Maré**, rank E) despertou um dom de clarões cegantes durante um temporal e se trancou no farol desativado com medo de machucar alguém. Sua mãe pede calma, enquanto um grupo de moradores assustados (civis liderados por um vigia rank D) quer chamar caçadores de fora para tirá-lo da ilha.
 
@@ -24,24 +24,24 @@
 - **Apoiar os moradores para isolar o farol até chegar ajuda oficial:** risco de caçadores de despertos comprados aparecerem antes da guarda limpa; preço em desconfiança dos refúgios da cultura.
 - **Oferecer passagem discreta para mãe e filho até um porto mais calmo:** risco de a vila bloquear o abastecimento de água na saída; preço em boca extra a bordo e desvio curto de rota.
 
-**Consequências:** Ajudar acalma o garoto, devolve o farol ao normal e rende gratidão silenciosa das famílias do atol. Atrapalhar abre espaço para caçadores rondarem o East Blue. Ignorar faz um barco bater nos recifes por causa do clarão descontrolado.
+**Consequências:** Ajudar acalma o garoto, devolve o farol ao normal e rende gratidão silenciosa das famílias do atol. Atrapalhar abre espaço para caçadores rondarem o Mar do Leste. Ignorar faz um barco bater nos recifes por causa do clarão descontrolado.
 
 ## Local 2 — A garota da fenda azul
 **Escopo:** Local · **Região:** Ilha dos Homens-Peixe (Atol Abissal da Fenda Azul) · **Faixa de rank:** B–A.
 
 **Envolvidos:** Uma jovem desperta humana (`ID: a definir`, **Clara-Funda**, rank B), cujo dom permite respirar sob pressão abissal, pediu abrigo numa vila de homens-peixe para fugir de um casamento arranjado. Emissários da família vindos da superfície (escolta rank B) exigem devolvê-la alegando dívida de contrato.
 
-**Como chega ao capitão:** Encontro na praça de coral: a jovem segura uma rede de pesca ao lado de moradores homens-peixe enquanto os emissários agitam papéis selados de um porto da Grand Line.
+**Como chega ao capitão:** Encontro na praça de coral: a jovem segura uma rede de pesca ao lado de moradores homens-peixe enquanto os emissários agitam papéis selados de um porto da Grande Linha.
 
 **Três caminhos:**
-- **Atestar na junta local que o contrato não vale sob a Red Line:** risco de briga rápida com a escolta dos emissários no cais; preço em atrito com uma família mercante rica lá em cima.
+- **Atestar na junta local que o contrato não vale sob a Linha Vermelha:** risco de briga rápida com a escolta dos emissários no cais; preço em atrito com uma família mercante rica lá em cima.
 - **Pagar a multa de rescisão para encerrar a perseguição legal:** risco de os emissários voltarem pedindo mais no mês seguinte; preço alto em moedas, mas resolve sem violência.
 - **Entregar a jovem aos emissários em troca de passagem rápida:** risco de os moradores do atol fecharem o cais inteiro ao navio; preço em má fama imediata na Ilha dos Homens-Peixe.
 
 **Consequências:** Ajudar firma a permanência da garota e garante guias confiáveis nos recifes abissais. Atrapalhar azeda o clima entre superfície e fundo do mar. Ignorar termina em fuga da jovem para o escuro das fendas, deixando o porto em alerta.
 
 ## Local 3 — Feira aberta no Refúgio
-**Escopo:** Local · **Região:** Grand Line — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S.
+**Escopo:** Local · **Região:** Grande Linha — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S.
 
 **Envolvidos:** **Noturno** (rank A) e **Bruno Geada** (rank B), com apoio de **Davi Cardoso** (`NPC-013`), montaram uma feira aberta de frutas e artesanato no cais para mostrar aos pescadores vizinhos que os jovens despertos não são monstros. Três agitadores pagos por caçadores (rank B) misturam pó de coceira e boatos de veneno nas barracas para causar pânico.
 
@@ -55,7 +55,7 @@
 **Consequências:** Ajudar transforma a feira em sucesso e garante abrigo médico e comida farta no Refúgio. Atrapalhar espalha medo nas ilhas vizinhas e reforça o discurso dos caçadores. Ignorar encerra a feira sob empurrões, deixando as barracas destruídas.
 
 ## Regional 1 — Neblina sobre os barcos de abrigo
-**Escopo:** Regional · **Região:** Grand Line — Paraíso (rotas entre atóis e portos neutros) · **Faixa de rank:** B–S.
+**Escopo:** Regional · **Região:** Grande Linha — Paraíso (rotas entre atóis e portos neutros) · **Faixa de rank:** B–S.
 
 **Envolvidos:** Caçadores de despertos (rank B–A) cercaram três barcos pequenos que levavam jovens do **Refúgio dos Despertos** (`fac-x`) para longe de uma ilha sob batida. **Tempestade** (rank S) ergueu neblina fechada e ventos fortes para segurar o cerco e pede navios neutros que dispersem os passageiros em portos diferentes.
 
@@ -83,9 +83,9 @@
 **Consequências:** Ajudar salva os navios, acalma a disputa e abre reparos especializados no atol. Atrapalhar acende choque armado entre mercantes e Irmandade, fechando a rota por semanas. Ignorar deixa dois cascos perdidos e aumenta o custo de seguros no setor.
 
 ## Raro 1 — Um brinde no túmulo do ferreiro
-**Escopo:** Raro · **Região:** South Blue (porto mineiro tranquilo) · **Faixa de rank:** D–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
+**Escopo:** Raro · **Região:** Mar do Sul (porto mineiro tranquilo) · **Faixa de rank:** D–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Bento Arruda** (Grand Line, rank S) desceu num porto simples apenas para deixar uma garrafa no túmulo de um velho amigo ferreiro e beber em silêncio na taverna. Um bando de mercenários locais (rank B) confundiu seu barco com o de um desertor procurado e cercou a porta exigindo que ele saia de mãos erguidas.
+**Envolvidos:** **Bento Arruda** (Grande Linha, rank S) desceu num porto simples apenas para deixar uma garrafa no túmulo de um velho amigo ferreiro e beber em silêncio na taverna. Um bando de mercenários locais (rank B) confundiu seu barco com o de um desertor procurado e cercou a porta exigindo que ele saia de mãos erguidas.
 
 **Como chega ao capitão:** Encontro na rua de terra batida: um homem baixo, peludo e mal-humorado acende um charuto no balcão sem olhar para trás, enquanto seis mercenários engatilham bestas na calçada.
 
@@ -94,4 +94,4 @@
 - **Tirar a dona da taverna e os copos caros de perto do balcão:** risco de esbarrar num mercenário nervoso na porta; preço em perder tempo de almoço, mas evitar que o lugar acabe em cinzas.
 - **Ficar quieto na mesa do fundo e assistir de longe:** risco de uma cadeira voar perto da cabeça; preço em sair sem ganho nenhum, só com boa história para contar no próximo cais.
 
-**Consequências:** Ajudar a corrigir o engano evita sangue e deixa o boato seco sobre "um velho de garras que bebeu de graça por respeito". Atrapalhar termina com seis bestas cortadas em tiras em segundos e manchete assustada no South Blue. Ignorar encerra tudo rápido: os mercenários fogem sem armas e Bento Arruda zarpa antes da noite.
+**Consequências:** Ajudar a corrigir o engano evita sangue e deixa o boato seco sobre "um velho de garras que bebeu de graça por respeito". Atrapalhar termina com seis bestas cortadas em tiras em segundos e manchete assustada no Mar do Sul. Ignorar encerra tudo rápido: os mercenários fogem sem armas e Bento Arruda zarpa antes da noite.

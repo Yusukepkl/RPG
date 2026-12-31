@@ -4,7 +4,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## CON-BST-mosca-cabeca-amaldicoada — Mosca-Cabeça das Docas
-`mar: West Blue · bioma: portuaria · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: portuaria · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Aparece rondando becos sujos antes de qualquer briga grande no cais.
 **Lore confirmada:** Maldição fraca nascida de irritação miúda; incomoda civis e assusta crianças.
 **Ecologia:** Prefere sombras úmidas de armazéns velhos.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Fly_Head
 
 ## CON-BST-lobo-divino-sombra — Lobo de Sombra dos Portões
-`mar: West Blue · bioma: urbana · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: urbana · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Dois vultos esguios correm pelos muros sem fazer barulho de pata.
 **Lore confirmada:** Shikigami fiel e ágil moldado de sombra para caça e proteção.
 **Ecologia:** Surge apenas sob comando de evocadores habilitados.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Divine_Dogs
 
 ## CON-BST-nuvem-sapo-tinta — Sapo de Tinta com Língua Longa
-`mar: West Blue · bioma: portuaria · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: portuaria · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Sai do chão escuro para agarrar ferramentas e puxar alvos para longe.
 **Lore confirmada:** Criatura invocada de sombra útil para resgate e distração rápida.
 **Ecologia:** Trabalha bem em cais largos e pontes estreitas.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Toad
 
 ## CON-BST-elefante-maximo-sombra — Elefante de Água Sombria
-`mar: Grand Line · bioma: ruinas · tier: S · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Grande Linha · bioma: ruinas · tier: S · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Sua tromba despeja uma enxurrada inteira no meio da praça seca.
 **Lore confirmada:** Shikigami volumoso usado para quebrar barricadas e apagar incêndios grandes.
 **Ecologia:** Exige grande espaço e foco pesado do usuário.
@@ -48,7 +48,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Max_Elephant
 
 ## CON-BST-maldicao-do-cais-afogado — Assombração do Cais Afogado
-`mar: West Blue · bioma: portuaria · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: portuaria · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Sobe da água escura segurando restos de corda atrás de marinheiros bêbados.
 **Lore confirmada:** Nasce do medo de morrer afogado sozinho longe de casa.
 **Ecologia:** Aparece em neblina baixa perto de trapiches abandonados.
@@ -59,7 +59,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/conventos-de-barreiras
 
 ## CON-BST-dedo-de-cinza-vivente — Espectro da Cinza Guardada
-`mar: Grand Line · bioma: ruinas · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Grande Linha · bioma: ruinas · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Surge sempre perto de caixas velhas abertas sem licença.
 **Lore confirmada:** Entidade atraída por restos de relíquias poderosas deixadas sem selo.
 **Ecologia:** Vagueia perto de santuários descuidados e mercados clandestinos.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Borralho
 
 ## CON-BST-espirito-da-mare-funda — Espírito da Maré Funda
-`mar: Grand Line · bioma: oceano · tier: SS · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Grande Linha · bioma: oceano · tier: SS · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Nascido do pavor humano das ondas altas e dos naufrágios sem retorno.
 **Lore confirmada:** Criatura poderosa que cria enxurradas e feras aquáticas em seu próprio território.
 **Ecologia:** Ronda ilhas isoladas e restos da Cratera de Shibuya.
@@ -103,7 +103,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Alburno
 
 ## CON-BST-mariposa-da-febre — Mariposa de Poeira Ruim
-`mar: West Blue · bioma: urbana · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: urbana · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Asas pálidas deixam poeira que causa tosse e pesadelo durante a noite.
 **Lore confirmada:** Maldição leve criada por doenças longas em bairros sem esgoto.
 **Ecologia:** Voa em volta de lampiões velhos nos becos úmidos.
@@ -125,7 +125,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Transfigured_Human
 
 ## CON-BST-dragao-arco-iris-maldito — Dragão Pálido das Barreiras
-`mar: Grand Line · bioma: montanha · tier: S · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`mar: Grande Linha · bioma: montanha · tier: S · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Uma cobra comprida de escamas foscas atravessa as cortinas quando o sino falha.
 **Lore confirmada:** Fera antiga de alta resistência invocada ou liberta em grandes crises.
 **Ecologia:** Aparece perto de santuários muito antigos e fendas abertas.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Rainbow_Dragon
 
 ## CON-BST-lacraia-de-pavio — Lacraia-de-Pavio
-`original: sim · mar: East Blue · bioma: pântano de cera · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pântano de cera · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Barqueiro novato jura que vela esquecida na beira do charco sai andando de costas para acender a palha da choça.
 **Lore confirmada:** Maldição miúda feita de sebo derretido e pavio trançado, nascida do medo infantil de apagar a lamparina de noite. Não busca sangue; busca chama alheia para engolir e continuar morna.
 **Ecologia:** Esconde-se sob pranchas encharcadas e tocos pingando parafina velha em pântanos rasos. Caça insetos de fogo e lamparinas baixas deixadas no chão dos embarcadouros.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-gaita-de-marisco — Gaita-de-Marisco
-`original: sim · mar: East Blue · bioma: canal estreito · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: canal estreito · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pescador que passa na garganta de pedra na vazante ouve sanfona furada chamando o nome da sogra do fundo da água.
 **Lore confirmada:** Bivalve comum inchado por resíduo de conversa amarga jogada ao mar da ponte dos mercadores. Abre e fecha as valvas para imitar assovios humanos e distrair remadores descuidados.
 **Ecologia:** Agarra-se a estacas verdes e cascos parados nos canais estreitos de corrente lenta. Filtra lodo e restos de peixe salgado que descem dos trapiches.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-cuco-de-badalo — Cuco-de-Badalo
-`original: sim · mar: East Blue · bioma: sino quebrado · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: sino quebrado · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Sineiro velho diz que ave de bico metálico dorme dentro do sino rachado e bate a própria cabeça no bronze quando morre gente na vila.
 **Lore confirmada:** Ave costeira endurecida por eco preso em sinos abandonados; o peito oco guarda resíduo de badalada errada. Ela repete o último toque antes de atacar olhos e ouvidos de quem entra no campanário.
 **Ecologia:** Faz ninho em rachaduras de sinos caídos e vigas cheias de ferrugem doce. Come besouros de madeira e lascas de sal crocante presas nas cordas podres.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-rato-de-pergaminho — Rato-de-Pergaminho
-`original: sim · mar: East Blue · bioma: torre vazia · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: torre vazia · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Escrivão preguiçoso põe a culpa nesse roedor sempre que desaparece folha de dívida ou mapa de imposto na guarita velha.
 **Lore confirmada:** Maldição pequena moldada de traças, poeira de arquivo e rancor de dívida antiga. Roe tinta fresca e carrega pedaços de papel selado no dorso até rasgar toda a proteção de uma porta.
 **Ecologia:** Ocupa sótãos abertos, frestas de degraus carcomidos e baús sem tranca em torres desativadas. Alimenta-se de cola de peixe, barbante encerado e selos úmidos.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-centopeia-de-laje — Centopeia-de-Laje
-`original: sim · mar: East Blue · bioma: cripta costeira · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: cripta costeira · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Coveiro de beira-mar avisa para nunca calçar bota sem chacoalhar depois de enterrar afogado com moeda no bolso.
 **Lore confirmada:** Praga criada pela umidade presa entre pedras de jazigo e murmúrios de luto sem desabafo. Corre por debaixo das lajes soltas e crava patas ásperas na canela de quem pisa devagar.
 **Ecologia:** Vive nos corredores baixos de criptas batidas por respingo de maré alta. Caça larvas de sal, caranguejos de túmulo e ratos comuns que descem à escada.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-borboleta-de-piche — Borboleta-de-Piche
-`original: sim · mar: East Blue · bioma: caverna de piche · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: caverna de piche · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Marinheiro conta que as paredes da gruta preta descolam pedaços quando alguém acende cachimbo lá dentro.
 **Lore confirmada:** Inseto nascido do mormaço de caldeirões de calafate derramados dentro de fendas antigas. Bate asas grossas de betume mole que grudam na lanterna e apagam a saída de quem entra curioso.
 **Ecologia:** Fica parada em frestas quentes acima das poças de piche escuro. Bebe vapor oleoso e restos de insetos mortos na superfície negra.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-tatu-de-encosta — Tatu-de-Encosta
-`original: sim · mar: East Blue · bioma: encosta seca · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: encosta seca · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pastores dizem que uma pedra redonda rola ladeira abaixo quando a chuva falha e quebra a perna de quem atravessa a trilha.
 **Lore confirmada:** Maldição couraçada moldada por terra rachada e raiva de lavrador que perdeu roça inteira ao vento seco. Enrola-se em bola e desce pelos taludes esmagando postes de cerca e marcos de barreira.
 **Ecologia:** Abre tocas compridas em barreiros de barro duro e encostas sem grama. Come raízes torradas, tijolo de sal e tiras de pano ritual perdidas pelos monges.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-caranguejo-de-lamparina — Caranguejo-de-Lamparina
-`original: sim · mar: East Blue · bioma: cemitério de barcas · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: cemitério de barcas · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** No pântano dos cascos podres, tem siri carregando vidrinho aceso nas costas para atrair bote ladrão até o banco de areia.
 **Lore confirmada:** Crustáceo parasitado por resíduo de vigia cansado que adormeceu no posto. A casca acumula cacos de lanterna e brilho pálido esverdeado que engana quem procura cais de longe.
 **Ecologia:** Anda em bandos pequenos entre costelas quebradas de barcos encalhados. Devora óleo de baleia ralo, cordas mofadas e mariscos miúdos presos ao zinco.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-bagre-de-turibulo — Bagre-de-Turíbulo
-`original: sim · mar: East Blue · bioma: claustro alagado · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: claustro alagado · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Noviço expulso do convento jura que o peixe barbudo do tanque antigo cospe fumaça de incenso pela goela antes de puxar a perna do banhista.
 **Lore confirmada:** Bagre crescido demais na água parada onde monges lavavam braseiros e cinza de vela. Suas barbatanas arrastam fuligem aromática que embota o faro e o equilíbrio de quem pisa no fundo escuro.
 **Ecologia:** Mora sob arcadas submersas e cisternas abertas de claustros alagados. Engole velas afundadas, sapos pequenos e pão velho jogado na reza.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-salamandra-de-salobre — Salamandra-de-Salobre
-`original: sim · mar: East Blue · bioma: mangue salobro · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: mangue salobro · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pescador de garrafa diz que lagartixa gorda do mangue gruda no remo e só larga depois que bebe o suor do braço inteiro.
 **Lore confirmada:** Anfíbio moldado por caldo grosso de lodo, sal amargo e mau humor de quem rema contra a maré. Solta muco frio que faz mãos e cabos escorregarem bem na hora da manobra.
 **Ecologia:** Fica meio enterrada entre raízes aéreas onde a água doce encontra a salgada. Caça camarões de beira, mosquitos e rãs distraídas na sombra da tarde.
@@ -246,7 +246,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-pulga-de-sino — Pulga-de-Sino
-`original: sim · mar: West Blue · bioma: sino quebrado · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: sino quebrado · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Aprendiz de sacristia coça a nuca o dia todo quando esquece de varrer a poeira verde que cai da borda do sino velho.
 **Lore confirmada:** Praga diminuta formada de resíduo de reza apressada e azinhavre raspado. Salta em nuvem sobre o pescoço de quem passa e solta um estalo curto no ouvido que estraga a calma do ofício.
 **Ecologia:** Reproduz-se em rachaduras secas de sinos rachados e cordas empoeiradas. Bebe suor salgado e migalhas de cera raspada dos castiçais.
@@ -257,7 +257,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-enguia-de-cera-fria — Enguia-de-Cera-Fria
-`original: sim · mar: West Blue · bioma: pântano de cera · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: pântano de cera · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Coletor de sebo conta que o brejo cria cobra branca sem olho que se enrola no balde quente para endurecer o braço do dono.
 **Lore confirmada:** Maldição fina nascida de milhares de velas apagadas antes da hora nos velórios de porto. Enrola-se no tornozelo sob a água turva e derrama camada rija de cera gelada para travar a fuga.
 **Ecologia:** Nada entre troncos moles e valas onde se despeja resto de velaria velha. Se alimenta de gordura parada, girinos lentos e fios de algodão soltos.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-gaivota-de-mortalha — Gaivota-de-Mortalha
-`original: sim · mar: West Blue · bioma: neblina parada · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: neblina parada · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Quem escuta riso de ave em meio à cerração densa sabe que logo cai retalho de linho podre direto sobre o prato de comida.
 **Lore confirmada:** Ave de mar tomada por retalhos de pano fúnebre jogado ao mar sem rito. Plana sem bater asa dentro do nevoeiro grosso e tenta cobrir o rosto de remadores para roubar peixe e lanterna.
 **Ecologia:** Paira sobre ancoradouros fechados onde a névoa nunca levanta de manhã. Come vísceras descartadas, peixe morto e sobras de oferenda nos trapiches.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-aranha-de-tear-mudo — Aranha-de-Tear-Mudo
-`original: sim · mar: West Blue · bioma: torre vazia · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: torre vazia · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Guardião de almoxarifado jura que aranha branca da torre costura a boca das mochilas para ninguém levar corda sem pedir licença.
 **Lore confirmada:** Tecedora de resíduo nascida de fios de bordado arrebentados e silêncio longo de quartos trancados. Tece cortinas secas de seda amarga que sugam o calor da pele e travam trinco enferrujado.
 **Ecologia:** Ocupa vigas altas, cantos de escada espiral e janelas tapiadas em torres desabitadas. Prende mariposas, lacraias pequenas e recados de papel soltos pelo vento.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-mexilhao-de-lacre — Mexilhão-de-Lacre
-`original: sim · mar: West Blue · bioma: recife de vidro · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: recife de vidro · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Menino de praia evita encostar no caco verde do recife porque a concha vermelha sela a ponta do dedo igual cera de carta velha.
 **Lore confirmada:** Marisco de recife coberto por goma espessa criada de vidro moído e lacre descartado de alfândega. Fecha-se sobre qualquer corda ou casco que raspe a rocha e deixa marca rija quase impossível de tirar.
 **Ecologia:** Vive agrupado em fraturas cortantes onde ondas batem vidro derretido por naufrágio antigo. Nutre-se de plâncton fino e ferrugem em pó.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-ourico-de-breu — Ouriço-de-Breu
-`original: sim · mar: West Blue · bioma: caverna de piche · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: caverna de piche · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Calafate velho diz que bola de espinhos preta rola da maré para furar o fundo de canoa mal selada antes mesmo da viagem.
 **Lore confirmada:** Equinodermo inchado por poças grossas de piche e rancor de marinheiro que perdeu bota no lodo. Dispara espinhos ocos cheios de betume morno quando alguém pisa perto ou ilumina sua toca.
 **Ecologia:** Finca-se em rochas lisas na boca das cavernas de piche onde entra água de ressaca. Raspa crostas de óleo endurecido e restos de caranguejo esmagado.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-cormorao-de-calafate — Cormorão-de-Calafate
-`original: sim · mar: West Blue · bioma: cemitério de barcas · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: cemitério de barcas · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Ladrão de madeira garante que um pássaro preto bate bico no mastro caído igual carpinteiro zangado até o visitante cair no charco.
 **Lore confirmada:** Ave mergulhadora deformada por restos de obra inacabada e frustração de construtor falido. Usa o bico comprido e serrilhado para arrancar pregos, soltar amarras e derrubar quem sobe nos cascos podres.
 **Ecologia:** Pousa nas proas partidas do cemitério de barcas e caça peixes magros nos canais enlameados. Constrói ninho trançado de estopa alcatroada e pregos tortos.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-lesma-de-cinzeiro — Lesma-de-Cinzeiro
-`original: sim · mar: West Blue · bioma: claustro alagado · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: claustro alagado · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Servente do convento conta que o rastro cinza no degrau amanhece sempre formando círculo sem ninguém ter passado de giz.
 **Lore confirmada:** Molusco lento que se alimenta da cinza fria derrubada das tigelas de oferenda no pátio alagado. Deixa trilha pegajosa com leve poder de entortar leitura de barreira simples feita às pressas.
 **Ecologia:** Arrasta-se por muretas baixas, colunas limosas e bordas de tanque em dias de garoa fina. Come cinza de pinho, folhas podres e lodo ralo.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-escorpiao-de-restinga — Escorpião-de-Restinga
-`original: sim · mar: West Blue · bioma: encosta seca · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: encosta seca · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Vigia de estrada diz que bicho cor de areia segura papelzinho dobrado no ferrão e acerta o pulso de quem lê aviso alheio.
 **Lore confirmada:** Artrópode endurecido por rancor de juramento quebrado na encosta onde exilados jogam amuletos velhos. Sua cauda seca pinga veneno fino que provoca tremor nas mãos e impede de fechar nós firmes ou traçar selos.
 **Ecologia:** Esconde-se sob pedras mornas e arbustos retorcidos da encosta árida. Caça lagartos secos, besouros e ratos que chegam pela trilha poeirenta.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-garca-de-alcatrao — Garça-de-Alcatrão
-`original: sim · mar: West Blue · bioma: mangue salobro · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: mangue salobro · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pescador que arma rede no crepúsculo jura ver pernilta imóvel pingando tinta preta direto na água para cegar o cardume.
 **Lore confirmada:** Garça grande impregnada de fuligem pesada e pesar silencioso de pescadores que perderam a colheita do rio. Fica parada por horas fingindo ser tronco queimado até fisgar presa com o bico preto e gosmento.
 **Ecologia:** Ronda lagoas salobras e barrancos estreitos cercados de raiz alta. Caça tainhas lentas, cobras d'água e filhotes descuidados que cruzam a lâmina escura.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-libelula-de-ferrugem — Libélula-de-Ferrugem
-`original: sim · mar: West Blue · bioma: canal estreito · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: canal estreito · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Remador que passa sob o arco baixo reclama de inseto de asa barulhenta que fura o chapéu de palha igual agulha quente.
 **Lore confirmada:** Inseto criado pela névoa salina que enferruja correntes antigas no canal estreito. Suas asas batem em ritmo metálico que enerva o timoneiro e atrai limalha solta de lanterna e faca.
 **Ecologia:** Paira sobre pontes baixas e canais onde se lava corrente de âncora. Caça mosquitos grandes e raspa pó de ferro da água parada.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-polvo-de-urna — Polvo-de-Urna
-`original: sim · mar: West Blue · bioma: cripta costeira · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: cripta costeira · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Ladrão de túmulo que vira o jarro pesado na água rasa leva abraço gelado que cheira a tinta de cartório e incenso morto.
 **Lore confirmada:** Polvo pequeno encasulado no barro de urnas funerárias jogadas às grutas da maré. Carrega o pote nas costas como armadura e esguicha água negra impregnada de cinza de osso para fugir.
 **Ecologia:** Instala-se em nichos submersos das criptas onde ondas trazem oferendas velhas. Devora siri mole, mexilhão rachado e restos de cera caídos da escadaria.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-corvo-de-nevoeiro — Corvo-de-Nevoeiro
-`original: sim · mar: North Blue · bioma: neblina parada · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: neblina parada · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Vigia de farol do norte diz que ave de asa encharcada imita sino de doca para fazer barco cansado encostar na laje errada.
 **Lore confirmada:** Corvo gordo criado por anos de bruma fria e saudade de marujo sumido em gelo fino. Absorve o eco de vozes humanas na cerração e solta grito rouco quando encontra lanterna sozinha.
 **Ecologia:** Reúne-se em paus de cerca e velas podres sobre enseadas geladas sem vento. Come carniça de praia, restos de peixe salgado e corda ensebada.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-foca-de-cera-branca — Foca-de-Cera-Branca
-`original: sim · mar: North Blue · bioma: pântano de cera · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: pântano de cera · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Caçador do norte garante que um bicho gordo dorme entre os barris de sebo e derruba quem chega perto batendo o peito frio.
 **Lore confirmada:** Maldição aninhada em graxa de baleia derramada e vigília longa sob chuva fria. Tem couro grosso como vela de altar e rola em silêncio sobre o lodo gelado para esmagar botes baixos.
 **Ecologia:** Habita baías turvas onde fábricas antigas despejam espuma branca e gordura rija. Come arenques lentos, mariscos mortos e resto de pavio embebido.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-traca-de-vidraca — Traça-de-Vidraça
-`original: sim · mar: North Blue · bioma: recife de vidro · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: recife de vidro · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Meninos que catam garrafa na praia juram que casca translúcida pisca igual lente de luneta antes de cortar a ponta do nariz.
 **Lore confirmada:** Inseto frágil criado de cacos moídos e reflexo frio de lua sobre espuma congelada. Voa em círculos curtos quando sente luz de vela e deixa lasquinhas transparentes no vidro dos lampiões.
 **Ecologia:** Fica parada em dobras de rocha translúcida nos recifes frios. Rói algas secas com crosta de sal e poeira fina de concha.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-morsa-de-casco-partido — Morsa-de-Casco-Partido
-`original: sim · mar: North Blue · bioma: cemitério de barcas · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: cemitério de barcas · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Salvadores de sucata dizem que casco podre de barco grande mexe sozinho e bufa vapor quando alguém arranca uma tábua boa.
 **Lore confirmada:** Fera marinha coberta de pregos velhos, cracas grossas e ressentimento de naufrágio sem socorro. Usa presas curvas para enganchar e puxar para baixo o ferro que os catadores tentam levar.
 **Ecologia:** Deita-se no meio de esqueletos de navios encalhados em praias de gelo ralo. Alimenta-se de mexilhões grossos, lulas lentas e madeira apodrecida com lodo.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-lagarto-de-cal — Lagarto-de-Cal
-`original: sim · mar: North Blue · bioma: cripta costeira · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: cripta costeira · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Zelador de ossário acorda com a parede caiada cheia de pata branca onde não existe janela nem escada.
 **Lore confirmada:** Réptil pálido nascido de reboco velho, poeira de osso e silêncio frio de corredor fechado. Corre pelos tetos baixos e deixa cair cal seca nos olhos de quem segura tocha lá embaixo.
 **Ecologia:** Mora em rachaduras secas de abóbadas costeiras bem acima da maré. Caça moscas de tumba, traças e pequenos insetos de madeira fria.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-besouro-de-badalo — Besouro-de-Badalo
-`original: sim · mar: North Blue · bioma: sino quebrado · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: sino quebrado · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Quem dorme perto do campanário caído escuta castanhola de ferro a noite toda como se alguém treinasse chamada de vigília.
 **Lore confirmada:** Besouro encouraçado cuja carapaça ressoa igual bronze barato quando ele bate o abdômen no chão frio. Nasce do incômodo constante de vigias que odiavam o toque da madrugada.
 **Ecologia:** Abriga-se sob sinos tombados e madeiramento rachado com gelo nas bordas. Come fungos de madeira podre e fiapos de corda encharcada.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-bacalhau-de-claustro — Bacalhau-de-Claustro
-`original: sim · mar: North Blue · bioma: claustro alagado · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: claustro alagado · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Cozinheiro de abrigo antigo recusa pescar no pátio inundado porque diz que peixe de lá tem dente quadrado e gosto de vela apagada.
 **Lore confirmada:** Peixe de água gelada deformado pelos tanques velhos de noviciado, onde restos de sal e cera se juntam há décadas. Morde com força tudo que brilha no fundo escuro, seja moeda caída ou fivela de cinto.
 **Ecologia:** Circula em cardume pequeno entre colunas caídas dos claustros tomados pela enchente. Caça rãs paradas, minhocas de lodo e caranguejos de pedra.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-raposa-de-breu-frio — Raposa-de-Breu-Frio
-`original: sim · mar: North Blue · bioma: torre vazia · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: torre vazia · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Caçador de peles conta que um bicho de cauda negra entra na vigia deserta só para roubar pederneira e deixar marca de dente na tábua do mapa.
 **Lore confirmada:** Canídeo magro formado por vigília gélida e raiva de soldado esquecido em posto sem lenha. Anda sem fazer ruído pelas vigas altas e empurra lampiões apagados ou baús para derrubar quem sobe a escada.
 **Ecologia:** Dorme no alto de torres sem telhado onde o vento traz cheiro de piche e mar. Caça roedores gordos, aves dormindo e bolsas de couro com ranço.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-jabuti-de-marmore — Jabuti-de-Mármore
-`original: sim · mar: South Blue · bioma: encosta seca · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: encosta seca · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pedreiro preguiçoso sentou para almoçar num bloco liso do morro e a pedra virou a esquina carregando o pão dele nas costas.
 **Lore confirmada:** Quelônio de casco calcário inchado por pó de jazigo caído e calor parado da encosta ensolarada. Usa o peso para travar trilhas estreitas e só recua quando o barulho cessa por completo.
 **Ecologia:** Vagueia em ziguezague por encostas secas de pedra branca e mato baixo. Mastiga cactos amargos, musgo de muro e talos de papel molhado deixados em oferta.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-jacare-de-estopa — Jacaré-de-Estopa
-`original: sim · mar: South Blue · bioma: mangue salobro · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mangue salobro · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Mulher que lava roupa na boca do mangue avisa para nunca cutucar saco de estopa boiando quieto perto do tronco oco.
 **Lore confirmada:** Réptil pesado envolvido por lona podre e restos de fardo de comércio perdido em tempestade antiga. Mistura-se ao lixo do barranco e abocanha remo, rede cheia ou perna descuidada de quem desce ao barro.
 **Ecologia:** Espera imóvel em canais salobros cheios de fardos desmanchados e raízes entrelaçadas. Devora peixes grandes, porcos do mato desgarrados e patos lerdos.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-sanguessuga-de-piche — Sanguessuga-de-Piche
-`original: sim · mar: South Blue · bioma: caverna de piche · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: caverna de piche · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Rapaz que lava os pés na poça negra do túnel sobe a escada com meia preta que não solta nem puxando com faca.
 **Lore confirmada:** Parasita mole nascido do vapor morno de piche parado e impaciência de minerador cansado. Gruda na pele nua para sugar calor e deixa uma crosta escura e viscosa que demora a soltar.
 **Ecologia:** Esconde-se sob pedras mornas na beira de lagoas de betume dentro de cavernas costeiras. Alimenta-se de peixes cegos, sapos escuros e gado que desce para fugir do sol.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-tucano-de-bronze — Tucano-de-Bronze
-`original: sim · mar: South Blue · bioma: sino quebrado · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: sino quebrado · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Morador da serra garante que uma ave colorida de bico duro fura sino novo por pura implicância toda manhã de domingo.
 **Lore confirmada:** Ave tropical cujo bico endureceu com pó de liga metálica e gritos de feira brigada ao pé da igreja. Usa a ponta pesada para partir talismãs de madeira e arrancar pregos soltos das vigas do sino.
 **Ecologia:** Faz morada em frestas quentes de sinos rachados em capelas abandonadas. Come sementes duras, frutas podres e insetos gordos atraídos pelo cobre velho.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-pelicano-de-cerracao — Pelicano-de-Cerração
-`original: sim · mar: South Blue · bioma: neblina parada · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: neblina parada · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Barqueiro de mangue jura que papo cinza atravessa a neblina voando baixo só para engolir lanterna acesa junto com o isco.
 **Lore confirmada:** Pelicano deformado por medo de apagar o sinal de retorno na maré parada. Guarda fumaça grossa e peixe morto dentro da bolsa elástica, vomitando névoa morna e fedorenta quando alguém tenta afastá-lo.
 **Ecologia:** Descansa em balsas vazias e boias velhas engolidas pela cerração costeira. Pescando às cegas, abocanha tainhas, restos de peixe e objetos brilhantes caídos na água.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-cavalo-marinho-de-caco — Cavalo-Marinho-de-Caco
-`original: sim · mar: South Blue · bioma: recife de vidro · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: recife de vidro · tier: E · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pescador de arame mostra os dedos picados e culpa um bichinho de vidro verde que finge ser alga brilhante até a mão encostar.
 **Lore confirmada:** Peixe pequeno cuja pele se fundiu a areia vitrificada e respingos de praga mansa de recife. Usa as bordas finas como navalha discreta para soltar fios de linha e abrir pequenos cortes em mergulhadores.
 **Ecologia:** Segura-se pela cauda enrolada em galhos de coral cobertos de caco azulado. Come microcrustáceos e larvas de camarão que passam na espuma morna.
@@ -532,7 +532,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-jararaca-de-cera — Jararaca-de-Cera
-`original: sim · mar: South Blue · bioma: pântano de cera · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: pântano de cera · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Apanhadores de lenha evitam toras pingando parafina porque cobra amarela daquele lugar quase não respira antes de dar o bote.
 **Lore confirmada:** Víbora moldada por calor parado e remorso de promessa feita sob vela acesa. A pele lisa quase não mostra sombra sobre o chão encerado e a picada deixa o membro rígido e gelado como toco de sebo.
 **Ecologia:** Esconde-se sob montes de velas velhas descartadas e moitas secas nas bordas do pântano. Caça preás, sapos e pássaros que descem atrás de larvas.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-prea-de-canal — Preá-de-Canal
-`original: sim · mar: South Blue · bioma: canal estreito · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: canal estreito · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Lavadeira garante que um rato gordo atravessa a água carregando nó de fita molhada e rói apenas a corda que segura a cesta cheia.
 **Lore confirmada:** Roedor inchado por fofoca de beira de vala e restos de comida podre acumulados na água estreita. Em bando pequeno, corta amarras de bote e puxa mantimentos para galerias secas sob a muralha.
 **Ecologia:** Escava buracos em barrancos úmidos dos canais estreitos próximos a feiras velhas. Come talos de cana, raízes doces, restos de peixe e barbante seboso.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-raia-de-espuma-fria — Raia-de-Espuma-Fria
-`original: sim · mar: Grand Line · bioma: recife de vidro · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: recife de vidro · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Piloto de recife avisa para segurar o leme firme quando a espuma alva para de estourar e desliza inteira para debaixo do casco.
 **Lore confirmada:** Raia larga forjada por estilhaços de vidro marinho e temor de barcos encalhados no escuro. Plana logo abaixo da lâmina d'água deixando rastro branco gélido que corta cascos finos e solta ferrão de vidro quebrado.
 **Ecologia:** Caça em canais claros cercados de pontas de vidro natural e restos de navios de carga. Alimenta-se de peixes de recife, lulas pequenas e ouriços quebrados.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-coruja-de-torre-calada — Coruja-de-Torre-Calada
-`original: sim · mar: Grand Line · bioma: torre vazia · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: torre vazia · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Mensageiro que tenta passar por cima do muro velho perde o fôlego e o grito assim que duas pupilas redondas piscam na janela sem grade.
 **Lore confirmada:** Maldição de rapina crescida no silêncio rígido de torres onde exorcistas cumpriram jejum e castigo. Seu bater de asas abafa todo som à volta, deixando o invasor sem ouvir até o próprio grito antes das garras chegarem.
 **Ecologia:** Mora nos andares quebrados de torres antigas batidas pelo vento salgado. Caça ratos grandes, aves noturnas e invasores isolados que acendem lanterna no pátio.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-cobra-de-corrente — Cobra-de-Corrente
-`original: sim · mar: Grand Line · bioma: canal estreito · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: canal estreito · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Timoneiro veterano conta que o elo enferrujado esticado entre dois rochedos afunda sozinho para enrolar no leme de quem entra sem pagar pedágio ao rio.
 **Lore confirmada:** Serpente aquática nascida de amarras perdidas e raiva de tripulações presas na maré contrária. Imita corrente de âncora submersa e aperta a popa até torcer a madeira seca do barco.
 **Ecologia:** Esconde-se nas gargantas fundas onde a corrente corre forte entre paredes lisas. Abocanha peixes grandes, tábuas arrastadas e ferragens que escapam das embarcações.
@@ -587,7 +587,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-tartaruga-de-cera-negra — Tartaruga-de-Cera-Negra
-`original: sim · mar: Grand Line · bioma: pântano de cera · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pântano de cera · tier: D · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Coletor de resina jura que uma pedra preta fumega em silêncio no meio do charco quando chove fino sobre as velas quebradas.
 **Lore confirmada:** Quelônio de casco grosso embebido em fuligem antiga e cera queimada em vigília de naufrágio. Solta gotas espessas de fumaça fria ao fechar as patas, confundindo o rumo de botes na várzea.
 **Ecologia:** Arrasta-se entre canais rasos cheios de coto de vela e musgo pegajoso. Rói raízes encharcadas, camarões de lodo e restos de pavio escuro.
@@ -598,7 +598,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-urubu-de-campanario — Urubu-de-Campanário
-`original: sim · mar: Grand Line · bioma: sino quebrado · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: sino quebrado · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Soldado da escolta avisa para nunca recolher corda caída debaixo do sino partido se um urubu de peito cinza estiver contando voltas no telhado.
 **Lore confirmada:** Ave de rapina enorme criada por velórios sem padre e badaladas interrompidas por cerco ou temporal. Carrega sinetas velhas nas garras para imitar toque de alarme e atrair marujos feridos para longe da cobertura.
 **Ecologia:** Faz ninho no vão oco de sinos gigantes rachados em ilhas abandonadas. Come carniça fresca, bichos menores esmagados pela queda e couro ensebado.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-lontra-de-cripta — Lontra-de-Cripta
-`original: sim · mar: Grand Line · bioma: cripta costeira · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: cripta costeira · tier: C · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Pescador que procura moeda no alagado da capela diz que um bicho manso entrega anel quebrado só para puxar a sacola inteira para dentro do buraco.
 **Lore confirmada:** Lontra esguia endurecida por poças geladas de ossário onde o povo joga presentes aos mortos. Rouba objetos de metal, chaves e selos de papel antes de desaparecer pelas galerias de maré.
 **Ecologia:** Escava passagens ligando cisternas submersas às galerias secas da cripta. Alimenta-se de peixes cegos, ovos de tartaruga e siri mole.
@@ -620,7 +620,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-baiacu-de-piche — Baiacu-de-Piche
-`original: sim · mar: Grand Line · bioma: caverna de piche · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: caverna de piche · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Grumete avisa para nunca cutucar bola preta que boia perto do paredão oleoso antes de verificar se tem olho amarelo por cima.
 **Lore confirmada:** Peixe inchado nascido do caldo negro derramado por caldeiras de breu dentro das fendas da maré. Quando assustado, infla com gás quente e explode uma chuva grudenta de piche ardente pelos espinhos curtos.
 **Ecologia:** Flutua preguiçoso em poças fundas na metade escura das cavernas costeiras. Engole larvas de betume, crustáceos mortos e gotas de graxa.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-hiena-de-calica — Hiena-de-Caliça
-`original: sim · mar: Grand Line · bioma: encosta seca · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: encosta seca · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Carreteiro de morro garante que um riso rouco sai das pedras secas toda vez que cai mula velha na vala das ruínas.
 **Lore confirmada:** Carniceira de pelo empoeirado nascida de cemitérios antigos onde muralhas de cal ruíram ao vento quente. Quebra ossos duros e até tijolos de proteção com a mandíbula curta antes de recuar para a sombra.
 **Ecologia:** Caça em pares pelas encostas áridas e descampados de muro tombado. Come carniça, restos de burro morto e selos de argila caídos da trilha.
@@ -642,7 +642,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-lagosta-de-proa — Lagosta-de-Proa
-`original: sim · mar: Grand Line · bioma: cemitério de barcas · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: cemitério de barcas · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Carpinteiro jura que o esporão de navio partido abre e fecha de noite para mastigar o casco de quem atraca sem lanterna na popa.
 **Lore confirmada:** Crustáceo gigante incrustado de madeira podre, cravo enferrujado e amargura de marinheiros que afundaram sem nome. Esconde-se sob proas viradas e corta cordas grossas de ferro gasto com a pinça chata.
 **Ecologia:** Faz toca nos porões alagados de barcos antigos encalhados em areia firme. Devora polvos, tubarões pequenos e restos de carregamento salgado.
@@ -653,7 +653,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-crocodilo-de-cisterna — Crocodilo-de-Cisterna
-`original: sim · mar: Grand Line · bioma: claustro alagado · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: claustro alagado · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Abade caolho só entra na galeria baixa depois de jogar três pedras pesadas para ter certeza de que o degrau submerso não vai piscar.
 **Lore confirmada:** Réptil de pele pálida moldado em décadas de oração amarga dentro de reservatórios antigos inundados pela maré. Imita coluna tombada na água imóvel e salta inteiro sobre quem pisa na borda escura sem testar o piso.
 **Ecologia:** Ocupa salas submersas e cisternas largas de conventos afundados. Caça javalis perdidos, garças grandes e marujos descuidados em busca de abrigo.
@@ -664,7 +664,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-sucuri-de-raiz-podre — Sucuri-de-Raiz-Podre
-`original: sim · mar: Grand Line · bioma: mangue salobro · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: mangue salobro · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Guia de pântano conta que a raiz grossa que cruza a vala aperta quem para para amarrar a bota e não solta até ouvir o estalo da costela.
 **Lore confirmada:** Serpente pesada fundida com raízes de mangue apodrecidas e luto de barqueiros sumidos na vazante. Se enrola imóvel sob a água parada e esmaga botes e bestas grandes num aperto seco e contínuo.
 **Ecologia:** Espera nos cruzamentos mais fundos do mangue onde a água quase não anda. Caça jacarés menores, veados do mato e bois desgarrados da pastagem.
@@ -675,7 +675,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CON-BST-albatroz-de-bruma — Albatroz-de-Bruma
-`original: sim · mar: Grand Line · bioma: neblina parada · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: neblina parada · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_BESTIARIO`
 **Rumor:** Marujo velho afirma que ave de asa comprida quase sempre aparece logo antes do navio perder o rumo e bater em banco de areia fantasma.
 **Lore confirmada:** Albatroz enorme tomado por névoa espessa e desespero de viajantes perdidos sem bússola. Seu bater de asas empurra cortina branca fechada em volta do mastro e confunde o ouvido até a tripulação errar a própria proa.
 **Ecologia:** Plana sem esforço sobre mares calmos e corredores de cerração permanente. Caça peixes de superfície, aves exaustas e sobras lançadas de convés parado.

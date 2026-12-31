@@ -378,7 +378,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Erguer a perna inteira prende a sustentação num só calcanhar, criando risco grave de queda feia se o convés oscilar no instante errado. A carga concentrada também deixa o braço alto e as costas sem defesa firme durante a subida.
 **Contramedida:** Bater rápido no pé de apoio ou empurrar lateralmente a cintura derruba o golpe antes do osso ganhar altura. Afastar um passo curto e cortar a parte traseira da coxa pune o recuo lento da perna pesada.
 **Assinatura em cena:** O joelho risca o ar com um brilho denso cor de ferrugem nova que puxa fiapos de corda e respingos em direção ao impacto. O estrondo sobe oco até o alto do mastro e faz a madeira sob o pé tremer por um fôlego.
-**Quem usa:** Rogério Campos e duelistas pesados do West Blue
+**Quem usa:** Rogério Campos e duelistas pesados do Mar do Oeste
 **Fonte:** criação do jogo
 
 ## CAC-TEC-043 — Pulso de Forja em Ferida
@@ -531,7 +531,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Exige contato bem próximo e produz desconforto nos próprios dedos se disparada contra ferro descoberto sem isolamento. Gente com tolerância alta a choques ou casaco espesso de lã sente apenas um beliscão irritante.
 **Contramedida:** Vestir luvas de couro seco, segurar cabo de madeira ou afastar o braço com vara curta neutraliza o contato elétrico. Manter o corpo seco fora das poças impede o salto curto da descarga.
 **Assinatura em cena:** Um estalido azul e fino salta do indicador até a roupa alheia, eriçando os pelos do pulso em volta. Um cheiro breve de ar queimado mistura-se à brisa do cais antes de se dissipar.
-**Quem usa:** Caio Vasques em treino contido e espiões do West Blue
+**Quem usa:** Caio Vasques em treino contido e espiões do Mar do Oeste
 **Fonte:** criação do jogo
 
 ## CAC-TEC-060 — Lã de Abafar Estalo
@@ -1053,7 +1053,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Por causa do voto de nunca mirar na carne humana, atravessa a mão do adversário sem arranhar e perde força se usado contra lutadores de punhos nus. Uma arma amarrada firme ao pulso arrasta o próprio conjurador para frente.
 **Contramedida:** Guardar a lâmina na bainha antes do bote ou lutar apenas com corpo livre anula o efeito do anzol. Soltar uma peça falsa na frente atrai o gancho e dá tempo para entrar de lado.
 **Assinatura em cena:** Dois ganchos cinza-prata cortam o ar quase mudos até morder o metal com faísca curta e som de corrente esticada. A intenção fria só pressiona objetos, passando suave pela roupa e pela pele.
-**Quem usa:** Simão Veríssimo e caçadores táticos do East Blue
+**Quem usa:** Simão Veríssimo e caçadores táticos do Mar do Leste
 **Fonte:** criação do jogo
 
 ## CAC-TEC-118 — Leque de Papel de Navalha
@@ -1404,7 +1404,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Custo e limite:** Só devolve o barulho mais recente e pesado, apagando pistas miúdas ou vozes baixas que ocorreram depois. Superfícies reconstruídas ou encharcadas em lodo distorcem o som até virar apenas chiado rouco.
 **Contramedida:** Bater repetidas vezes com martelo pesado no mesmo ponto depois da briga cobre o som original com ruído inútil. Quebrar ou queimar a peça apaga de vez qualquer lembrança acústica da madeira.
 **Assinatura em cena:** A palma espalmada vibra de leve contra a tábua enquanto o ar ao redor abafa o som do cais por um fôlego inteiro. Um eco oco e distante nasce dentro da própria madeira sem soltar lasca alguma.
-**Quem usa:** Íris Juíza e fiscais experientes do West Blue
+**Quem usa:** Íris Juíza e fiscais experientes do Mar do Oeste
 **Fonte:** criação do jogo
 
 ## CAC-TEC-157 — Troca de Peso por Um Fôlego

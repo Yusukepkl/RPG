@@ -205,11 +205,11 @@ const rulesAuthorityCode = `
       violations.push({ code: 'LOCK-NO-DICE', msg: 'Trava noDiceCombat: decisões são resolvidas por consequência lógica e custo real, nunca por dados.' });
     }
 
-    // 4. Haki restrito no East Blue (exceto explosão involuntária crítica)
-    const curSea = (s && s.meta && s.meta.startingSea) || 'East Blue';
+    // 4. Haki restrito no Mar do Leste (exceto explosão involuntária crítica)
+    const curSea = (s && s.meta && s.meta.startingSea) || 'Mar do Leste';
     const isEast = /east/i.test(curSea);
     if (isEast && /dominar\\s+haki|usar\\s+ryuo|armamento\\s+avan[çc]ado|vis[ãa]o\\s+do\\s+futuro/i.test(raw) && locks.hakiLearnedLaterArc) {
-      violations.push({ code: 'LOCK-NO-EARLY-HAKI', msg: 'Trava hakiLearnedLaterArc: domínio técnico de Haki é inacessível no East Blue.' });
+      violations.push({ code: 'LOCK-NO-EARLY-HAKI', msg: 'Trava hakiLearnedLaterArc: domínio técnico de Haki é inacessível no Mar do Leste.' });
     }
 
     // 5. Reivindicação remota de títulos / assento Shichibukai-Yonkou
@@ -489,7 +489,7 @@ const mod05 = `// === UVP MODULE 05: 5 MOTORES SISTÊMICOS INTEGRADOS (UVP_SYSTE
     }
 
     // 2. Port Ecology
-    const sea = (state.meta && state.meta.startingSea) || 'East Blue';
+    const sea = (state.meta && state.meta.startingSea) || 'Mar do Leste';
     const baseMult = typeof getSeaEconomyMultiplier === 'function' ? getSeaEconomyMultiplier(sea) : 1.0;
     const heat = (state.marineHeat && state.marineHeat.level) || 1;
     e.portEcology.priceIndex = Number((baseMult + (heat * 0.04) + ((n % 3) * 0.02)).toFixed(2));
@@ -789,7 +789,7 @@ mod06SpeakActive = `function speakActiveSceneOrOpening() {
     const count = playSceneAudioQueue();
     return count > 0;
   }
-  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'East Blue', sea: 'East Blue' });
+  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'Mar do Leste', sea: 'Mar do Leste' });
   const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
   const raw = sc
     ? \`\${sc.title || 'Cena atual'}. \${sc.premise || ''}\`
@@ -930,7 +930,7 @@ mod07Advance = mustReplace(
       }
     }
     if (window.UVP_EXPANSAO_COLOSSAL) {
-      const sea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
+      const sea = (state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
       window.UVP_EXPANSAO_COLOSSAL.revealByWorldContext('Cena ' + nextScene, sea);
       if (state.currentScene && !state.currentScene._expansaoEcoAdded && Array.isArray(state.currentScene.paragraphs)) {
         state.currentScene.paragraphs.push({

@@ -2,18 +2,18 @@
 
 ## Resumo
 - Seis ganchos de cena ligados a barreiras, votos, armas amaldiçoadas e contenção de medo acumulado nos portos.
-- Três eventos locais em docas, estaleiros e mercados (**West Blue** e **Grand Line**), prontos para paradas curtas.
-- Dois eventos regionais que mudam quarentenas, rotas e segurança no **West Blue** e na **Grand Line**.
-- Um evento raro no **North Blue** com passagem breve de um feiticeiro do Novo Mundo por objetivo próprio.
+- Três eventos locais em docas, estaleiros e mercados (**Mar do Oeste** e **Grande Linha**), prontos para paradas curtas.
+- Dois eventos regionais que mudam quarentenas, rotas e segurança no **Mar do Oeste** e na **Grande Linha**.
+- Um evento raro no **Mar do Norte** com passagem breve de um feiticeiro do Novo Mundo por objetivo próprio.
 - Envolve o **Convento das Maldições**, os **Monges da Maré Cinza**, o renegado **Irmão Caelo** e maldições livres.
 - A tripulação toma conhecimento por encontro no cais, boato de estaleiro ou manchete no jornal.
 - Cada evento traz três caminhos com risco e preço claros, deixando a decisão inteira na mão do capitão.
 - Ajudar, atrapalhar ou ignorar muda preços de reparo, bloqueios noturnos, manchetes e postura das facções.
-- Nenhum evento repete a relíquia do rei no South Blue nem usa marcos do Chapéu de Palha ou segredos de arcos futuros.
-- Ranks seguem o limite de cada mar: **E–B** no West Blue, **D–B** no North Blue e **B–S** na Grand Line.
+- Nenhum evento repete a relíquia do rei no Mar do Sul nem usa marcos do Chapéu de Palha ou segredos de arcos futuros.
+- Ranks seguem o limite de cada mar: **E–B** no Mar do Oeste, **D–B** no Mar do Norte e **B–S** na Grande Linha.
 
 ## Local 1 — Tiras molhadas no beco do sal
-**Escopo:** Local · **Região:** West Blue (Porto das Tiras de Papel) · **Faixa de rank:** E–B.
+**Escopo:** Local · **Região:** Mar do Oeste (Porto das Tiras de Papel) · **Faixa de rank:** E–B.
 
 **Envolvidos:** **Rina Ozawa** (rank C) e **Gorobei** (rank C), pelo Convento das Maldições (`fac-juju`), precisam colar novos selos de papel num beco alagado onde marinheiros sumiram. O dono de um armazém vizinho (civil, apoiado por capangas rank D) manda arrancar as tiras porque espantam clientes da sua taverna.
 
@@ -27,7 +27,7 @@
 **Consequências:** Ajudar limpa o beco e rende amuletos simples de aviso para a tripulação. Atrapalhar fecha metade do cais por três noites depois de ataques no escuro. Ignorar deixa o caso resolvido tarde demais, com o armazém interditado e preços de estalagem mais altos.
 
 ## Local 2 — Estaleiro depois das seis
-**Escopo:** Local · **Região:** Grand Line — Paraíso (porto próximo ao Atol de Cinza-Branca, `LOC-006`) · **Faixa de rank:** B–S.
+**Escopo:** Local · **Região:** Grande Linha — Paraíso (porto próximo ao Atol de Cinza-Branca, `LOC-006`) · **Faixa de rank:** B–S.
 
 **Envolvidos:** **Saburo Arai** (rank A) recebeu encargo do Convento para exorcizar uma maldição nascida de acidentes num estaleiro antes das seis da tarde — hora em que seu voto de expediente vira. O dono do estaleiro (civil, com vigias rank C) tenta esconder os registros das mortes para não perder a licença naval.
 
@@ -41,11 +41,11 @@
 **Consequências:** Ajudar garante trabalho rápido dos carpinteiros e boa reputação junto aos Monges da Maré Cinza. Atrapalhar obriga o estaleiro a fechar sob investigação e dobra o preço de madeira no porto. Ignorar deixa o galpão limpo, mas os registros somem e o boato afasta clientes por semanas.
 
 ## Local 3 — O embrulho frio na sucata
-**Escopo:** Local · **Região:** Grand Line — Paraíso (porto neutro de leilões) · **Faixa de rank:** B–S.
+**Escopo:** Local · **Região:** Grande Linha — Paraíso (porto neutro de leilões) · **Faixa de rank:** B–S.
 
 **Envolvidos:** **Ayumi Hasegawa** (rank A) rastreia uma lança amaldiçoada roubada de um depósito do Convento. Um bando de sucateiros armados (rank B–C) guarda a peça enrolada em lona sem saber que o metal atrai pragas espirituais para o galpão todas as noites.
 
-**Como chega ao capitão:** Encontro ao buscar peças de reposição: pregos soltos tremem sobre uma mesa de ferro, o cachorro do ferro-velho se recusa a entrar e uma lanceira de óculos pergunta quem comprou caixas do West Blue.
+**Como chega ao capitão:** Encontro ao buscar peças de reposição: pregos soltos tremem sobre uma mesa de ferro, o cachorro do ferro-velho se recusa a entrar e uma lanceira de óculos pergunta quem comprou caixas do Mar do Oeste.
 
 **Três caminhos:**
 - **Ajudar Maki a cercar o galpão e tomar a arma:** risco de confronto duro em corredor cheio de ferro-velho e maldições pequenas soltas; preço em equipamento riscado e inimizade dos sucateiros.
@@ -55,21 +55,21 @@
 **Consequências:** Ajudar devolve a arma ao Convento e livra o mercado de ataques noturnos. Atrapalhar solta uma praga no quarteirão e força patrulhas rígidas no porto. Ignorar faz Maki recuperar a peça sozinha destruindo metade do galpão, elevando o preço de ferro no cais.
 
 ## Regional 1 — Toque de recolher do véu
-**Escopo:** Regional · **Região:** West Blue (Porto das Tiras de Papel e Cais do Boneco de Pedra) · **Faixa de rank:** E–B.
+**Escopo:** Regional · **Região:** Mar do Oeste (Porto das Tiras de Papel e Cais do Boneco de Pedra) · **Faixa de rank:** E–B.
 
 **Envolvidos:** O **Convento das Maldições** (`fac-juju`) ergueu quarentena noturna em dois portos depois que naufrágios seguidos encheram a baía de pavor denso. Sindicatos mercantes querem furar o véu para não perder carga perecível, enquanto agentes do renegado **Irmão Caelo** (`ANT-05`, rank B em campo) sabotam postes de barreira para espalhar pânico.
 
-**Como chega ao capitão:** Manchete no jornal anuncia "nevoeiro tóxico trava o West Blue"; no porto, capitães xingam guardas de barreira que barram qualquer saída depois do sino.
+**Como chega ao capitão:** Manchete no jornal anuncia "nevoeiro tóxico trava o Mar do Oeste"; no porto, capitães xingam guardas de barreira que barram qualquer saída depois do sino.
 
 **Três caminhos:**
 - **Patrulhar os postes da barreira com o Convento até o amanhecer:** risco de emboscada dos seguidores de Caelo e contato com maldições soltas; preço em noite sem sono e atraso de entrega.
-- **Escoltar um mercante furando o véu pela brecha sul:** risco de a barreira desabar sobre o canal e atrair criaturas contra o casco; preço em pagamento gordo, mas bloqueio do Convento em todo o West Blue.
+- **Escoltar um mercante furando o véu pela brecha sul:** risco de a barreira desabar sobre o canal e atrair criaturas contra o casco; preço em pagamento gordo, mas bloqueio do Convento em todo o Mar do Oeste.
 - **Negociar comboio diurno seguro entre mercantes e monges:** risco de ambos os lados exigirem garantias caras; preço em tempo de conversa e compromisso de escolta sem pagamento adiantado.
 
-**Consequências:** Ajudar o Convento fecha a crise em dois dias e normaliza fretes no West Blue. Atrapalhar rompe o véu, gerando semana inteira de medo, manchete grande e alta nos preços. Ignorar deixa Caelo quebrar um posto inteiro, mantendo taxas de quarentena altas nos dois portos.
+**Consequências:** Ajudar o Convento fecha a crise em dois dias e normaliza fretes no Mar do Oeste. Atrapalhar rompe o véu, gerando semana inteira de medo, manchete grande e alta nos preços. Ignorar deixa Caelo quebrar um posto inteiro, mantendo taxas de quarentena altas nos dois portos.
 
 ## Regional 2 — Navios vazios na névoa cinza
-**Escopo:** Regional · **Região:** Grand Line — Paraíso (rota entre Atol de Cinza-Branca e portos vizinhos) · **Faixa de rank:** B–S.
+**Escopo:** Regional · **Região:** Grande Linha — Paraíso (rota entre Atol de Cinza-Branca e portos vizinhos) · **Faixa de rank:** B–S.
 
 **Envolvidos:** **Haruki Endo** (rank B), **Kaito Taniguchi** (rank B) e os **Monges da Maré Cinza** (`ORG-007`, sob **Haruki Nishi**, `NPC-009`, rank A) seguem o rastro de corpos deformados deixado por **Torquês** (rank S) em barcos de passagem. No meio da busca, **Daisuke Taniguchi** (rank S) surge contratado por terceiros para roubar uma urna selada do mosteiro durante o caos.
 
@@ -78,12 +78,12 @@
 **Três caminhos:**
 - **Sinalizar o paradeiro dos barcos e reforçar a guarda da urna:** risco de encarar Daisuke Taniguchi ou distrações de Torquês (inimigos de topo na região); preço em risco alto de ferida grave e reparos pesados.
 - **Aproveitar o desvio de guarda para saquear os barcos abandonados:** risco de topar com restos de maldição viva no porão; preço em carga amaldiçoada difícil de vender e má fama no Paraíso.
-- **Acompanhar a escolta civil desviando da rota afetada:** risco de tempestade fora da linha do Log Pose; preço em mais dias de mar e mantimentos extras.
+- **Acompanhar a escolta civil desviando da rota afetada:** risco de tempestade fora da linha do Ponteiro de Rota; preço em mais dias de mar e mantimentos extras.
 
-**Consequências:** Ajudar impede o roubo da urna e empurra Torquês para fora das rotas comerciais, reabrindo o tráfego. Atrapalhar espalha pânico na Grand Line e faz a Marinha exigir vistoria espiritual em cada escala. Ignorar resulta na perda da urna para o contratante de Daisuke Taniguchi e em fretes caríssimos no trecho.
+**Consequências:** Ajudar impede o roubo da urna e empurra Torquês para fora das rotas comerciais, reabrindo o tráfego. Atrapalhar espalha pânico na Grande Linha e faz a Marinha exigir vistoria espiritual em cada escala. Ignorar resulta na perda da urna para o contratante de Daisuke Taniguchi e em fretes caríssimos no trecho.
 
 ## Raro 1 — O anel no cemitério de gelo
-**Escopo:** Raro · **Região:** North Blue (cemitério de navios congelados perto de um porto de pesca) · **Faixa de rank:** D–B no mar (visitante **SS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
+**Escopo:** Raro · **Região:** Mar do Norte (cemitério de navios congelados perto de um porto de pesca) · **Faixa de rank:** D–B no mar (visitante **SS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
 **Envolvidos:** **Takumi Ogawa** (Novo Mundo, rank SS) veio até um banco de cascos presos no gelo recuperar um anel de voto de um antigo colega do Convento. Uma maldição errante (rank B) acordou no frio em volta do objeto e pescadores locais tentam resgatar um barco preso na mesma baía.
 

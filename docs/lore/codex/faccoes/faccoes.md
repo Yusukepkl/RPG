@@ -13,7 +13,7 @@
 [mestre] **Segredos:** Livro-caixa provando desvio naval (MYS-005).
 **Conflitos internos:** Bancos tradicionais vs. financiadores oportunistas de frotas piratas.
 **Métodos:** Bloqueio de crédito, embargo de seguro e arbitragem jurídica.
-**Planos futuros:** Auditar rotas de seguro para a Grand Line e blindar LOC-002 contra intervenção externa.
+**Planos futuros:** Auditar rotas de seguro para a Grande Linha e blindar LOC-002 contra intervenção externa.
 <!-- dados: {"_col":"DB.organizations","_ord":0,"id":"ORG-001","name":"Conselho da Balança de Prata","ideology":"§Ideologia","leader":"NPC-002 (Verena Lacerda).","territories":"LOC-002 e agências em LOC-011.","econPower":"Muito Alto (S).","milPower":"Moderado (C).","secretNote":"§Nota secreta","fields":{"Ideologia":"§Ideologia (2)","Objetivos":"§Objetivos","História":"§História","Hierarquia":"§Hierarquia","Liderança":"NPC-002 (Verena Lacerda).","Integrantes relevantes":"Corretores e guardas civis.","Recursos":"§Recursos","Territórios":"LOC-002 e agências em LOC-011.","Poder econômico":"Muito Alto (S).","Poder militar":"Moderado (C).","Influência política":"Alta (A).","Relações diplomáticas":"§Relações diplomáticas","Inimigos":"Caloteiros armados e agiotas piratas.","Aliados":"Mercadores legais dos Quatro Blues.","Segredos":"§Segredos","Conflitos internos":"§Conflitos internos","Métodos":"§Métodos","Planos futuros":"§Planos futuros"}} -->
 
 ## ORG-002 — Guilda da Pena Cinza
@@ -36,14 +36,14 @@
 ## ORG-003 — Rede do Lacre de Chumbo
 `coleção: DB.organizations`
 **Ideologia:** O lucro está no espaço vazio entre a lei e a necessidade.
-**Líder:** Desconhecida publicamente (rumores apontam 3 corretores no West Blue).
+**Líder:** Desconhecida publicamente (rumores apontam 3 corretores no Mar do Oeste).
 **Territórios:** Presente de forma invisível em LOC-001, LOC-002, LOC-012.
 [mestre] **Nota secreta:** Possui pelo menos um informante pago dentro de um comando regional da Marinha (MYS-005).
 **Ideologia (2):** O lucro está no espaço vazio entre a lei e a necessidade.
 **Objetivos:** Controlar contrabando de mapas, documentos falsos, peças raras e fugas discretas.
 **História:** Nasceu de ex-atravessadores após o aumento de impostos na Tradição Antiga.
 **Hierarquia:** Células estanques ("Lacres") sem sede fixa conhecida.
-**Liderança:** Desconhecida publicamente (rumores apontam 3 corretores no West Blue).
+**Liderança:** Desconhecida publicamente (rumores apontam 3 corretores no Mar do Oeste).
 **Recursos:** Cofres distribuídos, barcos pequenos rápidos e subornos portuários.
 **Territórios (2):** Presente de forma invisível em LOC-001, LOC-002, LOC-012.
 **Relações:** Evita confronto direto com Almirantes e Imperador.
@@ -86,7 +86,7 @@
 **Conflitos internos:** Ala neutra comercial vs. ala radical que quer armar revoltas externas.
 **Métodos:** Controle de cota de aço, embargos e defesa por artilharia fixa.
 **Planos futuros:** Negociar pacto permanente de grãos e proteger o veio profundo da cratera.
-<!-- dados: {"_col":"DB.organizations","_ord":4,"id":"ORG-005","name":"Guilda da Forja Livre","ideology":"§Ideologia","leader":"NPC-005 (Heitor Viana).","territories":"LOC-004.","econPower":"Muito Alto no setor bélico/naval (A).","milPower":"Alto em defesa de ilha (A-).","secretNote":"§Nota secreta","fields":{"Ideologia":"§Ideologia (2)","Objetivos":"§Objetivos","História":"§História","Hierarquia":"§Hierarquia","Liderança":"NPC-005 (Heitor Viana).","Integrantes":"§Integrantes","Recursos":"Alto-fornos, ferro, carvão e pólvora.","Territórios":"LOC-004.","Poder econômico":"Muito Alto no setor bélico/naval (A).","Poder militar":"Alto em defesa de ilha (A-).","Influência política":"Alta no South Blue (A).","Relações":"§Relações","Inimigos":"§Inimigos","Aliados":"ORG-009 (NPC-011).","Segredos":"§Segredos","Conflitos internos":"§Conflitos internos","Métodos":"§Métodos","Planos futuros":"§Planos futuros"}} -->
+<!-- dados: {"_col":"DB.organizations","_ord":4,"id":"ORG-005","name":"Guilda da Forja Livre","ideology":"§Ideologia","leader":"NPC-005 (Heitor Viana).","territories":"LOC-004.","econPower":"Muito Alto no setor bélico/naval (A).","milPower":"Alto em defesa de ilha (A-).","secretNote":"§Nota secreta","fields":{"Ideologia":"§Ideologia (2)","Objetivos":"§Objetivos","História":"§História","Hierarquia":"§Hierarquia","Liderança":"NPC-005 (Heitor Viana).","Integrantes":"§Integrantes","Recursos":"Alto-fornos, ferro, carvão e pólvora.","Territórios":"LOC-004.","Poder econômico":"Muito Alto no setor bélico/naval (A).","Poder militar":"Alto em defesa de ilha (A-).","Influência política":"Alta no Mar do Sul (A).","Relações":"§Relações","Inimigos":"§Inimigos","Aliados":"ORG-009 (NPC-011).","Segredos":"§Segredos","Conflitos internos":"§Conflitos internos","Métodos":"§Métodos","Planos futuros":"§Planos futuros"}} -->
 
 ## ORG-006 — Rede do Abrigo Verde
 `coleção: DB.organizations`
@@ -113,7 +113,7 @@
 **Ideologia:** Doutrina da Cinza Medida — domínio emocional é a primeira barreira contra o abismo.
 [mestre] **Nota secreta:** Alicerce submerso do Campanário da Memória Esquecida sob a lagoa (MYS-001).
 **Ideologia (2):** Doutrina da Cinza Medida — domínio emocional é a primeira barreira contra o abismo.
-**Objetivos:** Monitorar energia amaldiçoada na Grand Line e apoiar espiritualmente GL-013.
+**Objetivos:** Monitorar energia amaldiçoada na Grande Linha e apoiar espiritualmente GL-013.
 **História:** Remonta à Memória Esquecida/III (preserva lendas dos Sete Campanários).
 **Hierarquia:** Abade-Guardião → Anciãos de Barreira → Exorcistas → Aprendizes.
 **Recursos:** Lagoa filtrante, sinos de cinza e ervas calmantes.
@@ -173,7 +173,7 @@
 [mestre] **Nota secreta:** Parte das informações vem de ex-soldados desiludidos.
 **Ideologia (2):** Nem todo tirano navega sob bandeira preta; alguém precisa vigiar o cais à noite.
 **Objetivos:** Conter crimes violentos, extorsões e tráfico em portos grandes onde a Marinha fecha os olhos.
-**História:** Pequenas ligas urbanas nascidas em cidades portuárias do West Blue e Grand Line.
+**História:** Pequenas ligas urbanas nascidas em cidades portuárias do Mar do Oeste e Grande Linha.
 **Hierarquia:** Células urbanas pequenas sem comando central unificado.
 **Liderança:** Descentralizada (ver VOL09 — vigilante ambíguo Bruno/Sombra do Cais).
 **Recursos:** Equipamento leve, cordas, máscaras e apoio popular silencioso.

@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## SEL-SUB-folha-costeira — Vilas da Folha Costeira
-`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Vilas da Folha Costeira · tier: C–B · coleção: SELOS_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · subcultura: Vilas da Folha Costeira · tier: C–B · coleção: SELOS_SUBCULTURAS`
 **Governo:** Conselho de anciões e chefe eleito equilibram patrulha costeira, escolta paga e guarda de arquivos.
 **Costumes:** Cumprimentar o vizinho antes de abrir o comércio, tirar sandálias sujas no tatame e deixar lanterna acesa em noite de chuva.
 **Crenças:** Fé prática na chama da comunidade: uma casa só aguenta o inverno se proteger a casa ao lado.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** naruto.fandom.com/wiki/Konohagakure
 
 ## SEL-SUB-nevoa-sangrenta — Ilhas da Névoa Fria e Espadachins
-`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Ilhas da Névoa Fria e Espadachins · tier: B–A · coleção: SELOS_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · subcultura: Ilhas da Névoa Fria e Espadachins · tier: B–A · coleção: SELOS_SUBCULTURAS`
 **Governo:** Câmara reservada de veteranos e capitães de esquadrão vigia canais encobertos por bruma permanente.
 **Costumes:** Falar baixo mesmo na taverna, conferir duas vezes o nó da balsa e nunca perguntar o nome verdadeiro de quem paga o peixe.
 **Crenças:** Crença severa de que o mar esconde quem hesita e só respeita lâmina limpa e silêncio firme.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** naruto.fandom.com/wiki/Kirigakure
 
 ## SEL-SUB-areia-das-dunas — Portos da Areia Seca
-`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Portos da Areia Seca · tier: B–S · coleção: SELOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Clãs de Selos (Naruto) · subcultura: Portos da Areia Seca · tier: B–S · coleção: SELOS_SUBCULTURAS`
 **Governo:** Conselho de chefes das cisternas dividido com a guarda do deserto e mestres de marionetes.
 **Costumes:** Guardar cada gota de água com tampa de cera, caminhar com pano leve no nariz e respeitar a sombra alheia.
 **Crenças:** Veneração dos ventos que limpam pegadas e respeito solene aos guardiões enterrados sob as dunas.
@@ -74,7 +74,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** naruto.fandom.com/wiki/Iwagakure
 
 ## SEL-SUB-cla-hyuga-uchiha — Linhagens dos Olhos Antigos
-`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Linhagens dos Olhos Antigos · tier: B–SS · coleção: SELOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Clãs de Selos (Naruto) · subcultura: Linhagens dos Olhos Antigos · tier: B–SS · coleção: SELOS_SUBCULTURAS`
 **Governo:** Ramos principais e secundários fechados sob regras severas de casamento, arquivo e etiqueta de salão.
 **Costumes:** Ajoelhar sobre o tatame alinhado ao sol, manter o tom de voz imóvel mesmo irritado e guardar o brasão da casa limpo.
 **Crenças:** Orgulho antigo de linhagem e temor silencioso de que um olho mal guiado derrube o clã inteiro.

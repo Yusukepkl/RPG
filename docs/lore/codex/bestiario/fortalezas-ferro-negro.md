@@ -4,7 +4,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## FER-BST-troll-de-caverna — Troll das Encostas Frias
-`mar: North Blue · bioma: montanha · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Mar do Norte · bioma: montanha · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Ronda cavernas escuras perto de vilas isoladas buscando gado distraído.
 **Lore confirmada:** Fera bruta peluda que teme luz forte e círculos bem feitos de sal.
 **Ecologia:** Vive em grutas úmidas fora das estradas principais.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** berserk.fandom.com/wiki/Troll
 
 ## FER-BST-kelpie-de-rio — Kelpie da Água Turva
-`mar: North Blue · bioma: pantano · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Mar do Norte · bioma: pantano · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Parece um cavalo magro esperando viajante cansado perto da ponte velha.
 **Lore confirmada:** Fera aquática traiçoeira que puxa descuidados para o fundo frio.
 **Ecologia:** Esconde-se em rios parados cobertos de névoa rala.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** berserk.fandom.com/wiki/Kelpie
 
 ## FER-BST-ogro-da-encosta — Ogro das Pedras Cinzentas
-`mar: Grand Line · bioma: montanha · tier: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Grande Linha · bioma: montanha · tier: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Empurra pedregulhos enormes para barrar trilhas altas quando acorda irritado.
 **Lore confirmada:** Gigante lento mas muito resistente encontrado perto do abismo.
 **Ecologia:** Abriga-se sob desfiladeiros úmidos longe do porto.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** berserk.fandom.com/wiki/Ogre
 
 ## FER-BST-incubus-noturno — Mariposa da Vigília Cinza
-`mar: Grand Line · bioma: ruinas · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Grande Linha · bioma: ruinas · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Pousa quieta nos telhados úmidos trazendo pesadelos a quem dorme sem fogueira.
 **Lore confirmada:** Criatura noturna leve atraída por medo e isolamento.
 **Ecologia:** Ronda ruínas antigas como a Torre da Convicção.
@@ -70,7 +70,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-BST-cavalo-de-guerra-blindado — Cavalo de Carga Blindado
-`mar: North Blue · bioma: urbana · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Mar do Norte · bioma: urbana · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Aguenta marcha longa na neve puxando carroças de ferro sem reclamar.
 **Lore confirmada:** Montaria forte criada em Midland para pontes e comboios.
 **Ecologia:** Vive em estábulos quentes dentro das muralhas.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-BST-corvo-de-carne-campo — Corvo Cinza de Vigia
-`mar: North Blue · bioma: floresta · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Mar do Norte · bioma: floresta · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Pousa nos escudos fincados na colina observando o vento virar.
 **Lore confirmada:** Ave silenciosa comum na Baía das Espadas Enterradas.
 **Ecologia:** Voa em bandos pequenos ao amanhecer.
@@ -92,7 +92,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-BST-serpente-de-lama — Serpente de Lama do Abismo
-`mar: Grand Line · bioma: pantano · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`mar: Grande Linha · bioma: pantano · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Confunde-se com barro frio perto de poços velhos esperando passos lentos.
 **Lore confirmada:** Réptil escorregadio comum nos fundos alagados do abismo.
 **Ecologia:** Habita galerias escuras úmidas.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-BST-besouro-de-escoria — Besouro-de-Escória
-`original: sim · mar: North Blue · bioma: forja · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: forja · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Aprendiz de ferreiro jura que cascalho quente ganha perna e furta prego novo quando o fole para de assoprar.
 **Lore confirmada:** Inseto cascudo atraído pelo cheiro de óleo queimado e limalha fresca das oficinas de muralha. Ele raspa o resto de carvão vitrificado das grelhas sem atacar quem trabalha de botas grossas.
 **Ecologia:** Faz tocas ralas sob o piso rachado ao lado de bigornas antigas e fornos que nunca esfriam por inteiro. Divide o espaço com ratos de oficina e foge do primeiro jato de água na têmpera.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-rato-de-bainha — Rato-de-Bainha
-`original: sim · mar: North Blue · bioma: quartel · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: quartel · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Recruta dorminhoco culpa o bicho pelo cinto comido na madrugada, mesmo quando o rasgo tem cara de faca cega.
 **Lore confirmada:** Roedor cinzento que aprendeu a lamber sebo, gordura de couro e graxa salgada de bainhas e selas no depósito das tropas. Não passa de praga de quartel, mas estraga equipamento caro numa única noite calma.
 **Ecologia:** Vive atrás de caixotes de ração seca e frestas de pedra onde não bate correnteza de vento. Procura sempre as salas de armaria depois que os soldados apagam as candeias.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-tico-de-chamine — Tico-de-Chaminé
-`original: sim · mar: East Blue · bioma: porto · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: porto · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Velho de trapiche diz que quando esse pássaro começa a ciscar na amurada é porque navio de minério vem com buraco no casco.
 **Lore confirmada:** Ave miúda de penas empastadas de óleo e pó de carvão que acompanha embarcações vindas das fundições do norte. Vive de grão caído e bichos de cordame podre sem incomodar marinheiro acordado.
 **Ecologia:** Aninha-se em buracos de chaminé baixa e sob os toldos manchados dos armazéns portuários. Desce ao cais na hora do descarregamento para catar farinha e caroço entre sacas.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-craca-de-ferrolho — Craca-de-Ferrolho
-`original: sim · mar: West Blue · bioma: cais · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: cais · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Calafate bêbado garante que essas conchas mastigam ferro puro e engordam com ferrugem de navio de guerra.
 **Lore confirmada:** Molusco teimoso que se prende com força descomunal nos parafusos submersos de comportas, correntes e placas metálicas de embarcação parada. Não come o aço, mas cria crosta dura que trava dobradiça e leme.
 **Ecologia:** Forma colônias densas nas estacas úmidas e boias de sinalização de mares frios. Cresce mais rápido onde a água parada junta restos de tinta e óleo de casco.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-lagartixa-de-giz — Lagartixa-de-Giz
-`original: sim · mar: South Blue · bioma: falésia · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: falésia · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Vigia de farol conta que esse bichinho branco vira pedra quando bate o sol e só respira na neblina.
 **Lore confirmada:** Pequeno réptil pálido que se camufla perfeitamente nas paredes de pedra calcária e nos rabiscos rituais feitos pelos rezadores de muralha. Come traça e formiga de açúcar sem oferecer ameaça real.
 **Ecologia:** Prefere fendas secas ao pé de torres costeiras e pedras aquecidas no meio da tarde. Só aparece no piso quando o vento salgado esfria a rocha no fim do dia.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-mariposa-de-sebo — Mariposa-de-Sebo
-`original: sim · mar: North Blue · bioma: caverna · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: caverna · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Mineiro novato tem medo de apagar a vela porque jura que a mariposa bebe a luz e devolve azar na volta.
 **Lore confirmada:** Inseto noturno gordinho de asas oleosas que vive nas galerias antigas onde guardam tochas e potes de gordura animal. Ela se joga contra qualquer chama tentando raspar a cera morna da borda.
 **Ecologia:** Sai das frestas do teto ao anoitecer em nuvens lentas que rodeiam lampiões de patrulha. Põe ovos em panos velhos empapados de graxa esquecidos no fundo dos túneis.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-tatuzinho-de-rebite — Tatuzinho-de-Rebite
-`original: sim · mar: East Blue · bioma: estaleiro · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: estaleiro · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Aprendiz desatento jura que martelou um bicho no lugar do parafuso porque a bolinha rolou e correu para debaixo da bancada.
 **Lore confirmada:** Crustáceo terrestre pequeno de costas acinzentadas e arredondadas que imita cabeça de rebite quando se fecha em bola. Inofensivo para gente, mas adora madeira úmida de quilha esquecida no seco.
 **Ecologia:** Agrupa-se debaixo de pranchas apodrecidas, serragem molhada e cestos de ferragem nos pátios de construção naval. Sai somente depois da chuva fina da madrugada.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-sanguessuga-de-calha — Sanguessuga-de-Calha
-`original: sim · mar: West Blue · bioma: pantano · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: pantano · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Soldado de guarda baixa diz que bicho de vala pula sozinho para dentro da bota mesmo em estrada seca.
 **Lore confirmada:** Verme preto achatado que prospera nos fossos de água parada e nos ralos de cantaria ao pé das fortalezas antigas. Fura pele mole sem avisar e larga apenas quando fica roliço de sangue.
 **Ecologia:** Espera imóvel em folhas podres e lama rasa de trincheira enquanto o gado ou a ronda cruza o trecho. Prefere dias abafados logo depois do degelo ou da chuvarada.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-gafanhoto-de-cinza — Gafanhoto-de-Cinza
-`original: sim · mar: South Blue · bioma: deserto · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: deserto · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Caravaneiro conta que a praga voa em nuvem seca só para comer a costura das tendas e deixar os homens no vento.
 **Lore confirmada:** Inseto saltador pardo que sobrevive nas planícies esturricadas onde vento de sal encontra restos de fogueira velha. Ele rói capim seco, corda de sisal e pano encardido quando falta mato.
 **Ecologia:** Reúne-se nas moitas baixas em volta de postos de parada e acampamentos abandonados. Viaja sempre a favor da brisa quente da tarde sem sair de perto do solo.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-caramujo-de-salmoura — Caramujo-de-Salmoura
-`original: sim · mar: North Blue · bioma: costa · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Salineiro avisa que pisar descalço na crosta desse caramujo dá corte que arde até a lua virar.
 **Lore confirmada:** Molusco costeirinho de carapaça espessa e esbranquiçada que acumula cristais duros de sal nos anéis do dorso. Não ataca ninguém, mas transforma a faixa de maré baixa em tapete áspero.
 **Ecologia:** Vive grudado em poças rasas junto a tanques de evaporação e muros quebrados que recebem respingo constante. Alimenta-se de limo fino e resto de peixe podre.
@@ -246,7 +246,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-percevejo-de-feno — Percevejo-de-Feno
-`original: sim · mar: East Blue · bioma: estabulo · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: estabulo · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Cavalariço rabugento diz que o cheiro desse bicho azeda até a água do bebedouro da égua velha.
 **Lore confirmada:** Inseto chato cor de palha queimada que esconde nas mantas de carga e nos fardos mal secos de forragem. Quando esmagado por acidente, solta líquido fedido que espanta cavalo novo.
 **Ecologia:** Mora no escuro do assoalho de cocheiras e dentro de alforjes velhos cheios de farelo. Move-se devagar na hora em que o sol bate na janela baixa do estábulo.
@@ -257,7 +257,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-mosca-de-escada-umida — Mosca-de-Escada-Úmida
-`original: sim · mar: South Blue · bioma: ruinas · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: ruinas · tier: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Romeiro cansado conta que nuvem dessa mosca ronda o porão onde guardam o livro de sentenças velhas.
 **Lore confirmada:** Pequeno díptero de asas cinzentas cobertas de pó fino que prolifera em degraus encharcados de capela caída e porão frio. Não pica, mas entra no nariz e embaça a chama baixa das tochas.
 **Ecologia:** Forma cortinas densas ao lado de infiltrações de musgo e poças paradas de água de chuva. Costuma ficar parada no ar sem fazer barulho forte até alguém passar de rompante.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-siri-de-ancora — Siri-de-Âncora
-`original: sim · mar: North Blue · bioma: recife · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: recife · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Pescador de fundo avisa que a âncora pesou mais não foi de lodo, e sim de siri briguento montado no braço de ferro.
 **Lore confirmada:** Crustáceo rijo de pinças tortas e carapaça escura salpicada de verde que se esconde dentro de elos grossos e cascos naufragados. Quando surpreendido fora da água, agarra bota e corda sem soltar fácil.
 **Ecologia:** Habita recifes frios perto de antigos ancoradouros de guerra onde sobram pedaços de ferro no fundo. Come moluscos quebrados e iscas que caem das barcaças paradas.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-furao-de-carreta — Furão-de-Carreta
-`original: sim · mar: North Blue · bioma: fortaleza · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fortaleza · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Almoxarife jura que o bicho aprendeu a roubar queijo duro dentro de baú trancado e ainda fecha a tampa na saída.
 **Lore confirmada:** Pequeno carnívoro magro de pelagem pardo-acinzentada que acompanha carroções de suprimento entre uma guarnição e outra. Ele caça ratos de grão, mas também devora couro macio, sebo e salame esquecido.
 **Ecologia:** Faz cama de trapos velhos embaixo dos assentos das carroças e nos vãos de muralha junto às despensas. Ativo de madrugada, quando o turno da cozinha desliga o fogão.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-coruja-de-sino-mudo — Coruja-de-Sino-Mudo
-`original: sim · mar: West Blue · bioma: ruinas · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: ruinas · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Vigia de turno noturno diz que quando a coruja pousa no badalo sem mover a cabeça, alguém vai esquecer a senha na troca.
 **Lore confirmada:** Ave de rapina silenciosa que escolhe campanários partidos e torres de vigia onde o bronze não toca mais. Protege o ninho mergulhando rápido sobre quem tenta subir a escada de corda no escuro.
 **Ecologia:** Voa rente aos telhados quebrados de ruínas costeiras procurando ratos, morcegos e insetos gordos. Passa o dia inteiro parada dentro de nichos de pedra sem deixar rastro de pena no chão.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-vibora-de-cascalho — Víbora-de-Cascalho
-`original: sim · mar: South Blue · bioma: pedreira · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: pedreira · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Canteiro experiente manda bater a picareta duas vezes no bloco antes de sentar para comer o pão.
 **Lore confirmada:** Cobra curta e grossa de pele acinzentada cheia de pintas escuras que imitam granito britado. Quase nunca persegue gente, mas dá bote seco quando mão ou bota fecha a saída do vão onde ela dorme.
 **Ecologia:** Esconde-se sob pilhas de pedra cortada, carrinhos tombados e frestas secas de minas a céu aberto. Sai no começo da manhã apenas para esquentar o dorso na laje morna.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-texugo-de-raiz-fria — Texugo-de-Raiz-Fria
-`original: sim · mar: North Blue · bioma: floresta · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: floresta · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Lenhador de encosta conta que o bicho briga até com machado se alguém meter a bota perto da toca cheia de bolota.
 **Lore confirmada:** Mamífero compacto de peito largo, unhas grossas e faixa branca marcada da testa ao focinho. Cava galerias fundo entre raízes antigas e defende o buraco com mordidas firmes mesmo contra cão de caça.
 **Ecologia:** Habita bosques úmidos e encostas de pinheiro perto de vilas isoladas de mineração. Come minhocas, raízes macias, ovos caídos e carcaças pequenas que acha na lama.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-morcego-de-poco — Morcego-de-Poço
-`original: sim · mar: East Blue · bioma: caverna · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: caverna · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Quem joga pedra em poço de mina parada ouve aplauso molhado antes de sair uma nuvem preta pela boca de tijolo.
 **Lore confirmada:** Morcego maior que o comum, de asas largas cor de couro velho e orelha fendida para captar eco em corredor fundo. Costuma atacar o rosto de intruso em bando curto quando a luz bate direto no ninho.
 **Ecologia:** Pendura-se em colônias nas bocas secas de minas abandonadas e cisternas velhas de castelo. Sai à boca da noite para caçar besouros grandes e mariposas perto da água.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-aranha-de-correia — Aranha-de-Correia
-`original: sim · mar: West Blue · bioma: deposito · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: deposito · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Seleiro novo jurou que o rolo de barbante engrossado caiu da prateleira sozinho até sentir oito patas quentes na nuca.
 **Lore confirmada:** Aracnídeo achatado de pernas grossas e teia espessa como fio de lã crua que infesta sótãos de armaria e depósitos fechados. Caça traças, ratos jovens e lagartixas descuidadas com bote rápido.
 **Ecologia:** Constrói redes baixas entre fardos de couro velho, bainhas guardadas e rodas paradas de carroça. Gosta de cantos escuros com poeira acumulada e sem corrente de vento.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-gaivota-de-estaca — Gaivota-de-Estaca
-`original: sim · mar: East Blue · bioma: costa · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Estivador avisa que deixar carne salgada destampada no cais é pagar pedágio direto para a gaivota de bico torto.
 **Lore confirmada:** Ave costeira maior e mais atrevida que a comum, marcada por bico serrilhado manchado de cinza e asa rígida. Não tem medo de grito nem de bastão de madeira quando sente cheiro de peixe ou sebo.
 **Ecologia:** Pousa em filas nas estacas velhas de ancoradouro, boias de ferro e muros altos voltados ao vento. Trabalha em dupla para distrair o cozinheiro enquanto outra bicada rasga o saco de mantimentos.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-enguia-de-grade — Enguia-de-Grade
-`original: sim · mar: North Blue · bioma: canal · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: canal · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Limpador de bueiro conta que a grade de ferro geme no frio porque o peixe preto fica se esfregando para afiar os dentes.
 **Lore confirmada:** Peixe serpenteado e escorregadio que habita canais fechados, galerias de escoamento e fossas de comportas de muralha. Ele morde com força quem enfia a mão sem vara de ferro na água turva.
 **Ecologia:** Esconde-se atrás de tijolos caídos e barras enferrujadas onde o lixo da cozinha se acumula devagar. Prefere sair à noite para devorar rãs, ratos afogados e resto de tripa.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-mastim-de-ronda-seca — Mastim-de-Ronda-Seca
-`original: sim · mar: North Blue · bioma: fortaleza · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fortaleza · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Mercenário dispensado diz que esses cachorros reconhecem cheiro de deserção antes mesmo do sargento abrir o livro de chamada.
 **Lore confirmada:** Cão alto de peito fundo, orelha curta e pelo áspero cinzento criado nas muralhas do norte para escoltar patrulhas noturnas. Quando fica solto ou abandonado após um cerco, vira animal arisco de matilha pequena.
 **Ecologia:** Dorme em valas secas e galpões tombados próximos a estradas militares. Caça lebres, javalis jovens e carcaças em grupo organizado ao amanhecer.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-escorpiao-de-espora — Escorpião-de-Espora
-`original: sim · mar: South Blue · bioma: deserto · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: deserto · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Mercador do sul sempre sacode a bota três vezes porque jura que esse bicho gosta de viajar dentro do calçado quente.
 **Lore confirmada:** Escorpião grande de ferrão recurvado e pinças estreitas cor de areia queimada que ronda acampamentos fortificados de estrada seca. O ferrão tem veneno quente o bastante para derrubar um adulto da sela por uma noite.
 **Ecologia:** Abriga-se sob escudos largados, selas no chão e lajes rachadas ao lado de bebedouros salgados. Anda sempre após o pôr do sol procurando besouros e lagartixas pequenas.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-sapo-de-trincheira — Sapo-de-Trincheira
-`original: sim · mar: West Blue · bioma: pantano · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: pantano · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Recruta de guarda confunde o coaxo grave com ronco de oficial e leva bronca até descobrir a poça embaixo do estrado.
 **Lore confirmada:** Anfíbio pesado de costas verrucosas cor de barro cinzento que incha o papo para dar grito rouco nas valas inundadas. Solta secreção amarga nas glândulas do pescoço que queima olho e boca de bicho curioso.
 **Ecologia:** Vive enterrado na lama fina de trincheiras antigas e margens lodosas de fossos sem peixe. Come besouros aquáticos, minhocas gordas e até passarinho caído na beira.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-tatu-de-laje — Tatu-de-Laje
-`original: sim · mar: East Blue · bioma: ilha_alta · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: ilha_alta · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Pastor de morro garante que o bicho aguenta golpe de enxada nas costas e ainda sai cavando embaixo da pedra.
 **Lore confirmada:** Animal escavador de chapas dorsais achatadas e cinzentas que se confundem com telhas velhas quando ele para no meio da trilha. Não morde nem persegue, mas derruba muro de arrimo cavando túnel por baixo.
 **Ecologia:** Prefere terrenos altos e secos de encosta batida pelo vento onde a grama rala cobre lajes de calcário. Alimenta-se de cupim, larva de raiz e besouro de esterco.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-pica-pau-de-coronha — Pica-Pau-de-Coronha
-`original: sim · mar: North Blue · bioma: floresta · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: floresta · tier: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Besteiro conta que o pássaro odeia madeira limpa e escolhe logo o arco de melhor nogueira para testar o bico.
 **Lore confirmada:** Ave de bico longo escuro e penugem cor de cascalho que bate com ritmo duro em troncos secos e vigas velhas de acampamento. Quando entra em depósito aberto, fura coronhas, remos e escudos de madeira procurando larva.
 **Ecologia:** Vive em bosques frios cheios de árvores mortas e troncos caídos perto de acampamentos madeireiros. Passa o dia inteiro martelando alto até o vento esfriar no fim da tarde.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-javali-de-sal-grosso — Javali-de-Sal-Grosso
-`original: sim · mar: North Blue · bioma: costa · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Salineiro juramenta que um javali daqueles rasgou a barriga de dois cães só porque o dono derramou um saco de sal na areia.
 **Lore confirmada:** Porco bravo encorpado cujo pelo duro fica empastado de sal marinho até virar crosta rígida nos ombros e no peito. Busca salmoura em dunas frias e avança em linha reta contra quem se mete entre ele e a costa.
 **Ecologia:** Ronda faixas litorâneas de mato baixo e dunas cinzentas próximas a antigas salinas abandonadas. Come raízes salobras, peixe encalhado e restos de algas duras.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-abutre-de-cerco — Abutre-de-Cerco
-`original: sim · mar: Grand Line · bioma: campo_de_batalha · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: campo_de_batalha · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Corneteiro experiente nem precisa de luneta para saber onde teve briga: basta contar os pontos pretos virando acima da névoa.
 **Lore confirmada:** Ave carniceira de envergadura larga, pescoço pelado vermelho-cinza e bico feito para rasgar couro grosso de correia e gibão. Segue exércitos em marcha por dias esperando sobras de acampamento e montarias caídas.
 **Ecologia:** Aninha-se em penhascos frios e mastros partidos longe das vilas vivas. Desce em círculos lentos assim que o cheiro de sangue ou fogueira apagada sobe no vento.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-lagarto-de-fornalha — Lagarto-de-Fornalha
-`original: sim · mar: North Blue · bioma: vulcanica · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: vulcanica · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Fundidor conta que achou o réptil tirando soneca dentro da grelha apagada e tomou uma chicotada de rabo quente na canela.
 **Lore confirmada:** Réptil pesado de dorso coberto por placas foscas cor de basalto que guarda calor por horas depois de sair da cinza quente. Ataca quando alguém pisa perto da fenda onde aquece os ovos.
 **Ecologia:** Ocupa encostas secas de rocha preta, saídas de vapor e chaminés caídas de fundições costeiras. Caça besouros cascudos, ratos de pedra e aves distraídas.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-hiena-de-charneca — Hiena-de-Charneca
-`original: sim · mar: South Blue · bioma: estepe · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: estepe · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Carroceiro avisa que rir na estrada vazia dá azar, ainda mais quando o riso volta torto de trás do mato alto.
 **Lore confirmada:** Predador de ombros altos, mandíbula grossa e pelagem rala manchada de cinza e ocre que acompanha comboios de carga por léguas inteiras. A mordida quebra fêmur de cavalo e arranca roda mal presa de caixote.
 **Ecologia:** Vaga em pequenos grupos pelas planícies secas e trilhas militares depois do entardecer. Prefere roubar resto de ração e isolar animal doente antes de encarar humano armado.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-jararaca-da-areia-salgada — Jararaca-da-Areia-Salgada
-`original: sim · mar: Grand Line · bioma: deserto · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: deserto · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Soldado de sabre torto diz que o chão se mexe antes da espada sair da bainha quando a areia fica branca demais.
 **Lore confirmada:** Cobra fina e veloz que se enterra inteira sob crostas de sal seco em planícies costeiras escaldantes. Dá bote curto e repetido na altura do joelho assim que sente vibração de bota pesada.
 **Ecologia:** Habita depressões áridas onde lagoas secas deixaram camadas duras de sal e poeira. Caça ratos do deserto, lagartixas e aves pousadas no fim da tarde.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-ariranha-de-eclusa — Ariranha-de-Eclusa
-`original: sim · mar: West Blue · bioma: rio · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: rio · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Guardião de dique jura que a ariranha puxou a cunha de madeira da barragem só para pegar as trutas que desciam na cheia.
 **Lore confirmada:** Mamífero ribeirinho comprido e teimoso que aprendeu a desmontar travas frouxas de comporta e estragar cordas de barcaça pequena. Tem dentes curtos muito fortes e briga ferozmente quando encurralada embaixo da ponte.
 **Ecologia:** Constrói tocas dentro de paredões de pedra velha com saída direta para baixo da linha d’água. Vive de peixes gordos, mariscos de rio e caranguejos de lodo.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-gaviao-de-parapeito — Gavião-de-Parapeito
-`original: sim · mar: North Blue · bioma: ilha_alta · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: ilha_alta · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Batedor conta que o gavião derruba pombo-correio em voo e ainda leva o recado amarrado no pé para o próprio ninho.
 **Lore confirmada:** Ave de rapina cinza-azulada com peito rajado e olhar agudo que se instalou nos parapeitos altos das fortalezas do norte. Treinada naturalmente pelo vento forte, mergulha quase na vertical para apanhar presas pequenas e mensageiros.
 **Ecologia:** Faz ninho em fendas de ameia vazia e topos de penhascos batidos por nevasca seca. Caça pombos, lebres e ticos-de-chaminé ao longo das rotas entre torres.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-caranguejo-de-quilha-rota — Caranguejo-de-Quilha-Rota
-`original: sim · mar: East Blue · bioma: recife · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: recife · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Marinheiro de convés diz que quando o casco parece andar sozinho no raso é porque esse gigante resolveu mudar de casa.
 **Lore confirmada:** Crustáceo pesado de carapaça alargada e cheia de cracas que gosta de arrastar tábuas quebradas de naufrágio como cobertura dorsal. Sua pinça maior corta corda de cânhamo e amassa latão fino.
 **Ecologia:** Rasteja em enseadas pedregosas cheias de restos de barcaça velha e âncoras partidas. Come peixe morto, algas duras e mexilhões que solta batendo a pinça na pedra.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-toupeira-de-escora — Toupeira-de-Escora
-`original: sim · mar: North Blue · bioma: caverna · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: caverna · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Velho capataz avisa que teto novo não cai sozinho — cai porque a toupeira cavou ninho justamente onde o pau aponta na rocha.
 **Lore confirmada:** Escavador cego do tamanho de um leitão pequeno, com mãos em pá cheias de calos e focinho rosado duro. Abre passagens longas por trás das escoras de madeira das minas, soltando poeira e drenando água por cima da galeria.
 **Ecologia:** Mora em túneis fundos sem saída para o sol onde o barro úmido encosta no veio de ferro. Alimenta-se de minhocas grandes, fungos moles e insetos de galeria.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-vespa-de-breu — Vespa-de-Breu
-`original: sim · mar: West Blue · bioma: estaleiro · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: estaleiro · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Calafate sério jura que o enxame mistura serragem com piche quente só para fazer casa que nem chuva apaga.
 **Lore confirmada:** Vespa negra comprida de asas foscas que faz colmeias duras e escuras grudadas em tonéis de piche e vigas quentes de galpão. Muito territorial, ataca em grupo compacto qualquer pessoa que bata martelo perto demais.
 **Ecologia:** Ocupa estaleiros cobertos, docas secas e depósitos cheios de barril de resina e corda alcatroada. Caça moscas grandes e aranhas para alimentar as larvas escondidas no favo duro.
@@ -532,7 +532,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-doninha-de-cal — Doninha-de-Cal
-`original: sim · mar: Grand Line · bioma: ruinas · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ruinas · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Faxineiro de templo velho diz que essa bicha pula na tigela de cal só para deixar pegada branca onde não deve.
 **Lore confirmada:** Mustelídeo ágil e agressivo de pelo creme sujo que ocupa depósitos de argamassa, cisternas e capelas antigas em ruínas. Ataca olhos e garganta de presas bem maiores quando fica sem espaço para correr.
 **Ecologia:** Vive em buracos estreitos atrás de altares rachados e pilhas de tijolo branco. Come pombos, morcegos, ratos e lagartixas que se escondem entre escombros.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-arraia-de-lama-fria — Arraia-de-Lama-Fria
-`original: sim · mar: South Blue · bioma: mar_aberto · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mar_aberto · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Bote de contrabando rasga o silêncio da baía quando o remo esbarra numa laje que resolve nadar para o fundo.
 **Lore confirmada:** Arraia de disco largo e dorso acinzentado cheio de grãos de areia que dorme enterrada nos canais rasos da costa. O ferrão serrilhado perto da base da cauda rasga carne funda e deixa veneno frio que dói por dias.
 **Ecologia:** Frequenta baías abrigadas de maré mansa, barras de rio e fozes frias onde a lama esconde mariscos e peixes chatos. Movimenta-se mais à noite acompanhando o fluxo da enchente.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-centopeia-de-cinza-quente — Centopeia-de-Cinza-Quente
-`original: sim · mar: Grand Line · bioma: vulcanica · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: vulcanica · tier: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Batedor conta que acordou com o cinto andando na cintura e viu um rastro fumegante correndo para baixo da pedra.
 **Lore confirmada:** Miriápode espesso de dorso acobreado e patas avermelhadas que vive debaixo de lenha meio queimada e lajes quentes perto de fendas secas. Sua mordida queima como brasa viva e trava o músculo atingido por horas.
 **Ecologia:** Habita campos vulcânicos apagados, ruínas incendiadas e arredores de antigos fornos de guerra. Sai sempre depois da chuva morna para caçar escorpiões e lagartos pequenos.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-bode-de-escarpa — Bode-de-Escarpa
-`original: sim · mar: North Blue · bioma: montanha · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: montanha · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Guia de passo alto avisa que nesse barranco quem manda é o bode de chifre torto — se olhar demais para o capim dele, você desce sem corda.
 **Lore confirmada:** Animal montanhês largo e firme de cascos rachados como pinça e chifres grossos curvos para trás. Vive nos paredões gelados acima das minas e empurra batedor distraído abismo abaixo com uma única cabeçada baixa.
 **Ecologia:** Move-se em pequenos grupos silenciosos pelas cornijas estreitas de rocha escura e neblina. Come líquen áspero, capim duro e musgo salino das frestas úmidas.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-lince-de-trincheira — Lince-de-Trincheira
-`original: sim · mar: North Blue · bioma: floresta · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: floresta · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Soldado de folga diz que o bicho anda por cima da neve sem afundar e só aparece quando o vigia já está cochilando na árvore.
 **Lore confirmada:** Felino de patas enormes e tufos pretos nas orelhas que passou a caçar nos bosques ao redor de velhas valas de cerco. Espera imóvel sobre galhos grossos e salta direto nas costas de patrulheiros isolados.
 **Ecologia:** Prefere matas densas de pinheiro e ruínas de acampamento cobertas de neve suja. Caça lebres, cervos jovens, corvos baixos e cães soltos de ronda.
@@ -587,7 +587,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-jacare-de-fosso-salgado — Jacaré-de-Fosso-Salgado
-`original: sim · mar: Grand Line · bioma: pantano · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pantano · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Barqueiro de pântano avisa que tronco flutuando contra a corrente merece paulada no focinho antes de encostar o remo.
 **Lore confirmada:** Réptil encouraçado que prospera nas águas salobras em volta de muralhas arruinadas e docas engolidas pelo mangue. Gira com o corpo inteiro assim que fecha os dentes em perna de bicho ou prancha fina de bote.
 **Ecologia:** Ocupa fossos largos, canais de várzea e brejos rasos onde cavalos desgarrados ou javalis costumam beber água. Passa dias inteiros quase submerso com só o olho e o nariz acima do lodo.
@@ -598,7 +598,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-urso-de-pedreira — Urso-de-Pedreira
-`original: sim · mar: North Blue · bioma: pedreira · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: pedreira · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Mineiro velho conta que deixou um barril de gordura perto do carrinho e no dia seguinte achou o aro de ferro esticado como arame.
 **Lore confirmada:** Urso encorpado de pelo marrom-acinzentado endurecido por poeira de pedra que toma conta de cavernas e lavras abandonadas. Fica ainda mais violento depois de sentir cheiro de carne defumada ou sal de cozinha.
 **Ecologia:** Usa fendas secas de pedreiras desativadas como toca de inverno e ronda vales frios em busca de raízes, peixe de rio e gado solto. Marca território arranhando escoras grossas de madeira.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-condor-de-viga — Condor-de-Viga
-`original: sim · mar: Grand Line · bioma: ilha_alta · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ilha_alta · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Carpinteiro de ponte quebrada garante que essa ave arrancou um cabresto de mula inteira e soltou lá embaixo só para rachar os ossos.
 **Lore confirmada:** Ave gigantesca de asas escuras largas e pescoço claro que faz ninho entre travessas podres de pontes altas e torres de ferro arruinadas. Usa a queda em rocha dura para abrir carcaças que o bico não fura sozinho.
 **Ecologia:** Plana horas sem bater asa aproveitando o ar quente que sobe dos desfiladeiros e encostas costeiras. Disputa carniça com abutres menores e ataca qualquer intruso perto dos filhotes.
@@ -620,7 +620,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-cacao-de-malha — Cação-de-Malha
-`original: sim · mar: West Blue · bioma: mar_aberto · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: mar_aberto · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Timoneiro conta que a quilha raspou num banco de pedra que não estava na carta, até a barbatana riscar o flanco de bombordo.
 **Lore confirmada:** Tubarão pesado de focinho rombudo e couro cinzento áspero como lixa de carpinteiro que acompanha navios de transporte buscando lixo e peixe ferido. Sua pele dura entorta arpão fino e rasga rede de pesca comum.
 **Ecologia:** Patrulha correntes frias, bancos de areia fundos e canais de passagem entre portos mercantes. Caça atuns, focas distraídas e cardumes espantados pelo barulho dos cascos.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-escaravelho-de-ossario — Escaravelho-de-Ossário
-`original: sim · mar: Grand Line · bioma: ruinas · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ruinas · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Escrevente de capela juramenta que uma pedra redonda saiu rolando do altar e abriu seis patas para morder o pé do acólito.
 **Lore confirmada:** Besouro encouraçado do tamanho de um escudo redondo pequeno, de dorso cor de osso queimado e mandíbulas em tesoura capazes de cortar correia de couro grosso. Ele constrói galerias sob campos de enterro e templos abandonados.
 **Ecologia:** Vive em enxames esparsos sob lajes caídas e salões escuros cheios de poeira antiga. Alimenta-se de madeira podre, pano sepulcral, osso moído e restos orgânicos de ruína.
@@ -642,7 +642,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-chacal-de-areia-dura — Chacal-de-Areia-Dura
-`original: sim · mar: South Blue · bioma: deserto · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: deserto · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Mercador velho jura que esses bichos não fogem de pedra porque sabem exatamente quantos passos o homem aguenta antes de cair de sede.
 **Lore confirmada:** Canídeo magro de pernas longas, pelagem cor de areia queimada e foco firme em cansar presas pelo calor. Caça em pequenos grupos silenciosos que rodeiam acampamentos de caravana esperando a fogueira baixar.
 **Ecologia:** Percorre dunas firmes, leitos secos de rio e estradas costeiras de terra batida. Alimenta-se de cabras desgarradas, lagartos grandes e sobras de acampamentos militares.
@@ -653,7 +653,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-salamandra-de-cadinho — Salamandra-de-Cadinho
-`original: sim · mar: Grand Line · bioma: vulcanica · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: vulcanica · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Mestre de fundição avisa que deixar o cadinho aberto de madrugada é convite para bicho de barriga alaranjada beber metal quente.
 **Lore confirmada:** Anfíbio pesado de pele grossa e brilhante cor de fuligem com placas vermelhas nos flancos que suporta calor intenso ao redor de fumarolas e poços de lava fria. Esguicha muco fervente quando pressionado por ferro ou pedra.
 **Ecologia:** Vive em cavernas úmidas aquecidas por veios vulcânicos próximos a antigas ferrarias de montanha. Come besouros de escória, aranhas grandes e moluscos de fonte termal.
@@ -664,7 +664,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-garca-de-balanca — Garça-de-Balança
-`original: sim · mar: East Blue · bioma: pantano · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pantano · tier: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Pescador novato jura que a estátua de pau no meio do brejo mexeu o pescoço e furou o chapéu dele em cheio.
 **Lore confirmada:** Ave pernalta alta de penas cinza-fumaça e bico comprido em estilete que guarda um equilíbrio impressionante em terrenos lodosos. Quando sente ameaça perto da ninhada, dispara o pescoço como flecha visando olhos e garganta.
 **Ecologia:** Instala-se em brejos salgados, mangues abertos e estuários calmos perto de antigas barreiras de pesca. Alimenta-se de enguias, sapos gordos, cobras d’água e roedores pequenos.
@@ -675,7 +675,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-bufalo-de-laje-fria — Búfalo-de-Laje-Fria
-`original: sim · mar: Grand Line · bioma: estepe · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: estepe · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Veterano de estrada diz que uma manada dessas entorta linha de pique inteiro sem nem reduzir o passo no barro.
 **Lore confirmada:** Bovino maciço de pele espessa como escudo de carvalho, pelo escuro nos ombros e chifres largos dobrados para a frente como vigas. Ele baixa a cabeça quando sente cheiro de sangue ou barulho de tambor e avança direto contra carroças.
 **Ecologia:** Vagueia por campos de vento forte, pastos salgados e planaltos gelados onde poucas tropas ousam acampar. Come capim áspero, cascas de raiz seca e líquen duro.
@@ -697,7 +697,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-lobo-de-raiz-amarga — Lobo-de-Raiz-Amarga
-`original: sim · mar: North Blue · bioma: floresta · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: floresta · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Rezador de giz avisa que se o cachorro começar a tremer perto do tronco torto, é melhor riscar o círculo antes da primeira estrela.
 **Lore confirmada:** Lobo de porte descomunal, peito coberto por pelos cinza-esverdeados emaranhados de musgo e mandíbula marcada por cicatrizes velhas. Costuma rondar clareiras antigas e sepulturas onde raízes secas seguram cheiro de ferro e osso.
 **Ecologia:** Age solitário ou em par nos bosques gelados ao redor de antigas fortalezas arruinadas. Caça javalis, veados grandes e patrulhas que se afastam demais da fogueira.
@@ -719,7 +719,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## FER-BST-albatroz-de-muralha — Albatroz-de-Muralha
-`original: sim · mar: Grand Line · bioma: costa · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: costa · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_BESTIARIO`
 **Rumor:** Marinheiro conta que esse gigante branco não desvia de mastro nenhum e derruba vela inteira quando acha que o barco invadiu o penhasco.
 **Lore confirmada:** Ave marinha de asas enormes e peito largo reforçado por osso duro que faz colônia em rochedos quase verticais. Defende o território atirando o próprio corpo em mergulho rasante contra convés, gávea e vigias.
 **Ecologia:** Voa por léguas acima da espuma fria em busca de lulas, peixes de superfície e carcaças de baleia pequena. Volta sempre aos mesmos paredões varridos pelo temporal.

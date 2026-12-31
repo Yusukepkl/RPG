@@ -24,7 +24,7 @@ async function t(name, fn) {
 await t('LME-01 marcos (63) e eventos (192) de expansão das culturas + Runeterra estão carregados com condições', () => {
   const res = run(`
     const st = UVP_LORE_MOTOR.stats();
-    const ebEv = UVP_CULTURE_ENGINE.codexEvents({ sea: 'East Blue', rank: 'E', fame: 0 });
+    const ebEv = UVP_CULTURE_ENGINE.codexEvents({ sea: 'Mar do Leste', rank: 'E', fame: 0 });
     const nmLow = UVP_CULTURE_ENGINE.codexEvents({ sea: 'Novo Mundo', rank: 'E', fame: 0 });
     const nmHigh = UVP_CULTURE_ENGINE.codexEvents({ sea: 'Novo Mundo', rank: 'S', fame: 60 });
     const runM = UVP_CULTURE_ENGINE.codexMilestones({ sea: 'Novo Mundo', rank: 'S', fame: 60 }).filter(m => /Runeterra/i.test(m.culture));
@@ -32,7 +32,7 @@ await t('LME-01 marcos (63) e eventos (192) de expansão das culturas + Runeterr
   `);
   assert.equal(res.st.milestones, 63);
   assert.equal(res.st.events, 192);
-  assert.ok(res.ebEv > 0, 'East Blue tem eventos para rank E e fama 0');
+  assert.ok(res.ebEv > 0, 'Mar do Leste tem eventos para rank E e fama 0');
   assert.equal(res.nmLow, 0, 'Novo Mundo exige rank/fama compatível (progressão lenta)');
   assert.ok(res.nmHigh > 0, 'Novo Mundo libera eventos com rank S e fama 60');
   assert.ok(res.runM > 0, 'Runeterra tem marcos no Novo Mundo');
@@ -41,7 +41,7 @@ await t('LME-01 marcos (63) e eventos (192) de expansão das culturas + Runeterr
 await t('LME-02 escolha em evento do códex cobra custo real e registra consequência', () => {
   const res = run(`
     UVP_CHARACTER_CREATION.startCampaign({ name: 'Lia', age: 20, description: 'Bota salgada.', classId: 'vigia', subclass: 'Batedor', mode: 'so_afinidade', affinityId: 'haki', seed: 'lme-02' });
-    const ev = UVP_CULTURE_ENGINE.codexEventHere({ sea: 'East Blue', rank: 'E', fame: 0 });
+    const ev = UVP_CULTURE_ENGINE.codexEventHere({ sea: 'Mar do Leste', rank: 'E', fame: 0 });
     const berriesBefore = state.meta.berries;
     const act = UVP_CULTURE_ENGINE.actOnCodexEvent(ev.id, 'c');
     return {
@@ -82,7 +82,7 @@ await t('LME-04 save antigo sem codexResults/codexEventsSeen abre sem perder la�
     delete C.codexResults;
     delete C.codexEventsSeen;
     delete C.codexLog;
-    const evs = UVP_CULTURE_ENGINE.codexEvents({ sea: 'East Blue', rank: 'E', fame: 0 });
+    const evs = UVP_CULTURE_ENGINE.codexEvents({ sea: 'Mar do Leste', rank: 'E', fame: 0 });
     return { bondKept: C.bonds[1], evsCount: evs.length };
   `);
   assert.equal(res.bondKept, 2);

@@ -4,9 +4,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## TKI-BST-dinossauro-paozu — Lagartão de Grota do Riacho
-`original: sim · mar: East Blue · bioma: floresta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: floresta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Avança pelos riachos atrás de peixe gordo pisando em tudo e sacudindo o capim alto.
-**Lore confirmada:** Réptil grande e teimoso comum nos vales molhados do East Blue.
+**Lore confirmada:** Réptil grande e teimoso comum nos vales molhados do Mar do Leste.
 **Ecologia:** Ronda matas fechadas perto de curva calma de rio.
 **Sinais de alerta:** Pegadas largas de três dedos afundadas na lama da margem.
 **Fraqueza:** Sair de lado da investida e deixar naco de carne seca longe da barraca.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-tigre-ladrao-estrada — Tigre de Bigodes das Estradas
-`mar: East Blue · bioma: floresta · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`mar: Mar do Leste · bioma: floresta · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Exige parte do almoço de viajantes assustados antes de sumir no mato.
 **Lore confirmada:** Predador esperto e barulhento das trilhas secundárias.
 **Ecologia:** Esconde-se atrás de pedras grandes nas estradas rurais.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-BST-peixe-gigante-kame — Peixe Gigante de Praia
-`mar: East Blue · bioma: oceano · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`mar: Mar do Leste · bioma: oceano · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Salta acima da onda derrubando botes leves quando brinca na maré cheia.
 **Lore confirmada:** Peixe enorme saboroso muito procurado para festas na Ilha Kame.
 **Ecologia:** Nada em águas fundas fora dos recifes rasos.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-BST-tubarao-de-torneio — Tubarão de Anel Fechado
-`mar: Grand Line · bioma: oceano · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`mar: Grande Linha · bioma: oceano · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Ronda o canal em torno do atol esperando qualquer náufrago apressado.
 **Lore confirmada:** Predador veloz atraído por estrondos nas águas fundas.
 **Ecologia:** Circula a costa externa do Atol da Arena Fechada.
@@ -59,7 +59,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-dragao-shenlong-lenda — Serpe de Chuva das Sete Pedras
-`original: sim · mar: Grand Line · bioma: flutuante · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: flutuante · tier: SSS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Canções antigas falam de uma serpente celeste que fecha o horizonte inteiro quando alguém reúne as pedras certas.
 **Lore confirmada:** Figura de mito amarrada às sete pedras guardadas longe de porto comum.
 **Ecologia:** Não caça, não faz ninho e não cruza rota normal de barco.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-tartaruga-marinha-sabia — Tartaruga Marinha Sábia
-`mar: East Blue · bioma: costeira · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`mar: Mar do Leste · bioma: costeira · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Caminha devagar pelas praias reclamando com bom humor de jovens barulhentos.
 **Lore confirmada:** Animal manso e muito velho ligado à casa do mestre na praia.
 **Ecologia:** Descansa em enseadas rasas da Ilha Kame.
@@ -103,7 +103,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-BST-sapo-de-capsula — Sapo Saltador de Jardim
-`mar: Grand Line · bioma: urbana · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`mar: Grande Linha · bioma: urbana · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Aparece em pátios molhados da Capital do Oeste após chuvas rápidas.
 **Lore confirmada:** Bichinho manso querido pelas crianças das oficinas.
 **Ecologia:** Habita lagoas pequenas e jardins claros.
@@ -114,7 +114,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-BST-javali-de-chifres-ouro — Javali de Chifres Dourados
-`mar: East Blue · bioma: montanha · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`mar: Mar do Leste · bioma: montanha · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Abre trilha firme entre troncos secos procurando raízes doces.
 **Lore confirmada:** Animal vigoroso criado livre nos campos de Paozu.
 **Ecologia:** Vive abaixo da linha das nuvens frias.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-BST-siri-martelo-de-laje — Siri-Martelo de Laje
-`original: sim · mar: East Blue · bioma: pátio de pedra · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pátio de pedra · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Novato jura que um crustáceo miúdo quebra telha de templo só porque bate a pinça no ritmo do gongo da manhã.
 **Lore confirmada:** Siri de terra úmida que mora nos rejuntes dos pátios de treino e troca de casca no pé dos degraus. Não derruba ninguém, mas estala a pinça grossa quando o calor de muita gente descalça incomoda o ninho.
 **Ecologia:** Ocupa frestas com musgo entre lajotas antigas perto de tanques de lavar pano. Come migalha de bolinho de arroz, larva de formiga e resto de sal grosso deixado pelo suor dos aprendizes.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-pica-bambu-de-no — Pica-Bambu de Nó
-`original: sim · mar: East Blue · bioma: bambuzal · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: bambuzal · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Monges velhos dizem que a ave aprende a copiar a respiração de quem erra o golpe e vive caçoando do pulso frouxo de aprendiz.
 **Lore confirmada:** Pássaro pequeno de bico curvo e peito cor de argila que perfura o gomo do bambu oco para catar larva gorda. O oco ressoa tanto que duas batidas dele assustam cavalo de carroça.
 **Ecologia:** Aninha em touceiras altas perto de córrego raso, fugindo da hora quente do meio-dia. Alimenta-se de besouro de casca fina, broto mole e seiva azeda.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-gaivota-tampa-de-panela — Gaivota-Tampa de Panela
-`original: sim · mar: East Blue · bioma: coqueiral · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: coqueiral · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Todo cozinheiro de praia afirma que o bicho tem olho para marmita aberta antes mesmo do vapor sair do cesto.
 **Lore confirmada:** Ave costeira de bico achatado e peito largo que dorme nos coqueiros inclinados sobre o cais. Fica gorda de tanto furtar peixe frito e sova o ar com as asas para espantar concorrente menor.
 **Ecologia:** Vive em colônia barulhenta entre palmas secas de coqueiro na beira da praia. Come siri-mole, miúdo de rede e o que cai de panela aberta.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-calango-poeira-seca — Calango de Poeira Seca
-`original: sim · mar: East Blue · bioma: arena seca · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: arena seca · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Gente da feira conta que o lagarto engole brasa de aura e cospe areia fina no olho de quem abaixa a guarda no ringue.
 **Lore confirmada:** Réptil magro de couro cor de telha que toma sol no centro das arenas de terra batida. Corre em zigue-zague erguendo nuvem de pó e chicoteia a canela alheia com a cauda dura quando encurralado.
 **Ecologia:** Escava toca rasa sob arquibancada de madeira e pedras de demarcação. Caça grilo de areia, escorpião novo e besouro tostado pelo sol.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-bagre-esponja-do-lago — Bagre-Esponja do Lago
-`original: sim · mar: East Blue · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Banhistas falam de um peixe barrigudo que bebe a água morna toda do poço e chupa o vigor de quem mergulha com fome.
 **Lore confirmada:** Bagre de pele lisa e grossa adaptado a fontes termais rasas de ilha vulcânica calma. Não drena força nenhuma, mas incha a barriga de água quente para travar na fenda do fundo e solta jato fedorento se puxado à força.
 **Ecologia:** Repousa no lodo morno entre raízes submersas de lagoa de vapor. Aspira camarão de pedra, musgo mole e folha cozida pelo calor.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-lagosta-brasa-baixa — Lagosta de Brasa Baixa
-`original: sim · mar: East Blue · bioma: recife · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: recife · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Pescador teimoso jura que a casca vermelha queima o dedo mesmo fora d'água e afunda rede de algodão só com o calor.
 **Lore confirmada:** Crustáceo pesado de recife raso cujas costas têm sulcos cor de carvão aceso quando agitado. Esfrega as antenas grossas para soltar estalo no lodo e defende toca com pinça curta de corte limpo.
 **Ecologia:** Mora sob placas de coral morto na maré baixa e sai de madrugada atrás de mexilhão quebrado e caranguejo-ermitão. Suporta sol forte por curtas caminhadas na pedra úmida.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-gamba-furta-faixa — Gambá Furta-Faixa
-`original: sim · mar: East Blue · bioma: costa · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Toda vila costeira conhece o ladrão listrado que carrega cinturão, sandália e biscoito do varal para fora do cercado.
 **Lore confirmada:** Mamífero de pelo áspero e cauda prensil habituado ao vai e vem de pescadores e aprendizes na praia. Gosta de tecido com cheiro de sal e suor, que arrasta para forrar buraco de raiz.
 **Ecologia:** Dorme em tronco oco acima da linha de maré alta e desce no lusco-fusco para catar caranguejo-violinista, fruta caída e sobras de peixe salgado.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-cabra-sineta-de-encosta — Cabra-Sineta de Encosta
-`original: sim · mar: East Blue · bioma: montanha de vento · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: montanha de vento · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Quem sobe a serra carregando lata de água diz que a cabra toca um sino no pescoço invisível antes de derrubar a gente no barranco.
 **Lore confirmada:** Ruminante musculoso de chifres retorcidos cujo osso oco do queixo vibra com o vento da subida e produz som metálico baixo. Defende trilha estreita com cabeçada seca que aproveita o embalo da ladeira.
 **Ecologia:** Anda em pequenos grupos entre capim ralo e pedra solta onde o vento seca o suor na hora. Mastiga líquen duro, raiz amarga e broto de urze.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-morcego-brasa-de-poco — Morcego de Poço Seco
-`original: sim · mar: East Blue · bioma: caverna funda · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: caverna funda · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Garimpeiros de cal falam de um bando que apaga lamparina com a asa para morder o pescoço de quem procura atalho no escuro.
 **Lore confirmada:** Morcego robusto de orelhas recortadas que dorme nos tetos mais altos de cisternas abandonadas e cavernas de calcário. Não busca pescoço, mas ataca clarão quente que espanta os insetos noturnos do qual vive.
 **Ecologia:** Agrupa-se em nichos secos longe da corrente fria de água subterrânea. Sai em bando raso ao cair da noite caçando mariposa, besouro e mosca-d'água.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-garca-nuvem-baixa — Garça de Nuvem Baixa
-`original: sim · mar: East Blue · bioma: nuvem baixa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: nuvem baixa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Vigias de farol contam que a ave branca plana parada no nevoeiro e fura madeira de mastro se alguém assobiar para ela.
 **Lore confirmada:** Garça de pernas escuras e pescoço muito longo que usa as correntes úmidas de cerração alta para boiar quase sem bater asa. Protege pouso nas rochas enevoadas com bicada reta e precisa.
 **Ecologia:** Nidifica em arbustos retorcidos no topo de ilhas envoltas em névoa matinal. Caça rã de poça alta, cobra fina e inseto de bruma.
@@ -246,7 +246,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-tatu-peso-de-barra — Tatu de Peso-Falso
-`original: sim · mar: West Blue · bioma: arena seca · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: arena seca · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Aprendiz desatento jura que deixou o disco de treino na areia e a pedra levantou perna e saiu andando.
 **Lore confirmada:** Tatu redondo de carapaça escura polida pela areia quente, tão pesado quanto um bloco de ferro pequeno quando encolhido. Dorme meio enterrado nos cantos da arena e rola curto quando esbarram nele.
 **Ecologia:** Habita terrenos secos com cascalho solto fora do centro pisoteado das lutas. Come cupim, raiz tenra e besouro enterrado.
@@ -257,9 +257,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-caracol-tigela-de-patio — Caracol-Tigela de Pátio
-`original: sim · mar: West Blue · bioma: pátio de pedra · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: pátio de pedra · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Zelador reclama que o bicho bebe a água da tigela de lavar pincel e deixa rastro duro que derruba lutador apressado.
-**Lore confirmada:** Molusco grande de concha chata e grossa, comum nos muros úmidos dos pátios do West Blue. O muco que ele solta ao secar vira película escorregadia em pedra quente e brilhosa.
+**Lore confirmada:** Molusco grande de concha chata e grossa, comum nos muros úmidos dos pátios do Mar do Oeste. O muco que ele solta ao secar vira película escorregadia em pedra quente e brilhosa.
 **Ecologia:** Sai depois de chuva fina ou quando jogam balde d'água no chão de treino. Raspa lodo verde, musgo macio e resto de tinta natural dos murais.
 **Sinais de alerta:** Faixa brilhosa desenhada em curva no meio da laje e estalo leve quando a sola pega em uma concha parada.
 **Fraqueza:** Polvilhar cinza de fogão ou sal grosso em volta das bordas afasta o bicho sem ferir ninguém.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-lesma-folha-de-coqueiro — Lesma-Cabo de Coqueiro
-`original: sim · mar: West Blue · bioma: coqueiral · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: coqueiral · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Colhedor diz que agarrou corda solta no tronco para subir e a corda grudou na palma inteira.
 **Lore confirmada:** Lesma comprida e parda que passa o dia esticada nos sulcos da casca do coqueiro. Sua pele produz cola pegajosa contra o vento forte, ruim de tirar do dedo sem areia seca.
 **Ecologia:** Vive em fileira nos coqueiros de praia batida pela brisa constante. Alimenta-se de fungo da casca, orvalho salgado e flor caída.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-graxaim-duna-rala — Graxaim de Duna Rala
-`original: sim · mar: West Blue · bioma: deserto arenoso · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: deserto arenoso · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Tropeiro garante que o bicho segue cheiro de panela por meio dia e finge manca só para distrair o vigia.
 **Lore confirmada:** Canídeo magro de orelhas compridas e pelo cor de aveia que caça sozinho nas bordas arenosas. Não ataca gente de frente, mas testa bolsa aberta, sela frouxa e saco de carne seca durante a sesta.
 **Ecologia:** Abriga-se sob raiz retorcida de arbusto espinhoso onde a sombra aguenta até o fim da tarde. Come calango, ovo de ave do chão e sobras de acampamento.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-tainha-fogo-frio — Tainha de Bolha Quente
-`original: sim · mar: West Blue · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Garotos do cais juram que a tainha cospe água fervendo para assustar quem entra de mansinho na lagoa.
 **Lore confirmada:** Peixe rápido de dorso prateado que habita bordas mornas onde água fria do rio mistura com veio de fonte quente. Ao se assustar, dá um golpe seco de rabo e espirra a água da superfície direto no rosto do intruso.
 **Ecologia:** Nada em pequenos cardumes entre raízes de junco e pedras claras. Filtra lodo fino, larva de mosquito e alga macia.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-ourico-agulha-de-sal — Ouriço-Agulha de Sal
-`original: sim · mar: West Blue · bioma: recife · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: recife · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Pescador novato fala que o bicho dispara espinho se você bate o pé na água e deixa o calcanhar branco de sal o mês inteiro.
 **Lore confirmada:** Ouriço de espinhos compridos e quebradiços que retêm crosta mineral clara na ponta. Não dispara nada, mas se parte dentro da pele no instante em que alguém apoia o peso em cima.
 **Ecologia:** Agrupa-se nas fendas fundas de coral batido pela arrebentação forte. Raspa alga dura e resto calcário durante a maré alta.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-aguia-telha-solta — Águia de Telha Solta
-`original: sim · mar: West Blue · bioma: falésia alta · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: falésia alta · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Carregadores do penhasco dizem que a ave solta pedra na cabeça de quem sobe rindo e não paga dízimo de migalha.
 **Lore confirmada:** Ave de rapina atarracada que faz ninho em beirais estreitos de falésia ventosa. Não mira pedra por maldade; ao decolar apressada, os dedos grossos empurram lasca solta ladeira abaixo sobre quem sobe a escada.
 **Ecologia:** Caça ratos de pedra, lagartixa e filhote de gaivota ao longo dos paredões costeiros. Aproveita colunas de ar quente da tarde para subir sem esforço.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-bode-rajada-curta — Bode de Rajada Curta
-`original: sim · mar: West Blue · bioma: montanha de vento · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: montanha de vento · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Viajante conta que o bicho segura o ar no peito até ficar redondo e sopra vento capaz de varrer mochila para o abismo.
 **Lore confirmada:** Bode selvagem de pescoço largo e pulmões fundos habituado ao vento ralo das cristas. Bufo forte no focinho espanta lobo pequeno e poeira de olho, e a cabeçada curta empurra invasor para fora da pedra.
 **Ecologia:** Circula em pares pelos platôs varridos de vento perto de pequenas nascentes frias. Come casca de arbusto seco e capim duro.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-cascavel-de-caco-seco — Cascavel de Caco Seco
-`original: sim · mar: West Blue · bioma: caverna funda · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: caverna funda · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Aprendizes juram que o guizo dela soa igual a caco de jarro quebrado para enganar quem entra no escuro atrás de relíquia.
 **Lore confirmada:** Víbora grossa de escamas cinza-rosadas que vive na boca seca de grutas quentes onde ninguém pisa. O chocalho áspero vibra contra o chão calcário e imita o tilintar de cerâmica seca balançando.
 **Ecologia:** Dorme enrodilhada em pilhas de pedra morna perto da entrada da caverna e sai no começo da noite para caçar rato, morcego caído e calango.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-marreco-espuma-alta — Marreco de Espuma Alta
-`original: sim · mar: West Blue · bioma: costa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Barqueiro velho garante que esse pato aguenta onda de ressaca na cara sem mexer uma pena e afunda remo de curioso.
 **Lore confirmada:** Ave aquática musculosa de bico duro como madeira seca e peito largo forrado de penugem oleosa. Mergulha direto na arrebentação para arrancar crustáceo pequeno e ataca remo ou mão parada que passe perto do ninho na pedra.
 **Ecologia:** Ocupa enseadas batidas de vento frio e faz ninho escondido atrás de pedras grandes na maré baixa. Come marisco, larva marinha e alga de casca.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-corvo-de-telhado-frio — Corvo de Telhado Frio
-`original: sim · mar: North Blue · bioma: pátio de pedra · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: pátio de pedra · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Novatos do norte juram que o bicho junta caco de sino e esconde no telhado para fazer o treino acabar mais cedo.
 **Lore confirmada:** Ave preta de pescoço curto e bico grosso que se aquece junto às chaminés dos templos de inverno. Adora objeto brilhante ou quente de mão recém-esfregada, que carrega para as calhas mais altas.
 **Ecologia:** Mora em colônia pequena sob beirais de ardósia nos pátios frios. Come semente caída, besouro dormente e migalha de pão duro jogada perto da cozinha.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-rato-cabo-de-bambu — Rato de Nó Frio
-`original: sim · mar: North Blue · bioma: bambuzal · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: bambuzal · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Carpinteiros dizem que a criatura rói a corda dos bonecos de treino só para deixar os lutadores socando o vento.
 **Lore confirmada:** Roedor peludo de cauda curta que escava cama de palha dentro de colmos rachados pela geada. Precisa roer fibra dura o tempo todo e acaba estragando punho de vassoura, cesta de arroz e saco de corda.
 **Ecologia:** Esconde-se sob tapetes grossos de folha seca nos bambuzais altos de encosta fria. Nutre-se de raiz doce, broto novo e farelo seco.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-pato-vapor-branco — Pato de Vapor Branco
-`original: sim · mar: North Blue · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Dizem que esse pato não sente frio porque engole névoa fervendo e sopra fumaça pelo nariz quando briga.
 **Lore confirmada:** Ave d'água de plumagem densa que passa o inverno nos lagos termais rodeados de neve rala. Ao emergir da água quente no ar gelado, o bafo denso sai em duas fitas brancas pelas narinas.
 **Ecologia:** Nada junto às nascentes onde o fundo permanece sem gelo o ano todo. Come alga escura, girino de água morna e minúsculo caracol.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-raposa-areia-cinza — Raposa de Areia Cinza
-`original: sim · mar: North Blue · bioma: deserto arenoso · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: deserto arenoso · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Batedores de caravana falam que o bicho some no vento seco e rouba a sola da bota de quem dorme sem fogueira.
 **Lore confirmada:** Raposa de patas peludas e pelo cor de cinza fria que mora nos desertos de vento do norte. Mastiga couro macio pelo cheiro de gordura animal e enterra o que não consegue engolir logo.
 **Ecologia:** Escava túnel profundo sob laje de pedra onde o calor do dia segura a noite fria. Caça ratos do campo, besouro de areia e passarinho que dorme no chão.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-coruja-beiral-de-vento — Coruja de Beiral Alto
-`original: sim · mar: North Blue · bioma: falésia alta · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: falésia alta · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Pilotos de balão afirmam que ela fica imóvel no nevoeiro esperando o pavio do aquecedor para dar o bote no rosto.
 **Lore confirmada:** Coruja clara de asas largas e olhos fundos que nidifica nas reentrâncias altas dos paredões frios. Não ataca balão por raiva, mas desce rápido contra sombra que confunde com ave rival rondando o ninho.
 **Ecologia:** Caça no começo da noite ao longo das bordas de pedra onde ratos e morcegos se escondem do vento. Regurgita bolotas secas cheias de osso miúdo.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-lontra-de-bruma-baixa — Lontra de Nuvem Fria
-`original: sim · mar: North Blue · bioma: nuvem baixa · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: nuvem baixa · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Velhos do topo da serra dizem que a criatura desliza sobre o nevoeiro e vira o balde d'água só para beber o reflexo da lua.
 **Lore confirmada:** Lontra escura de focinho largo que habita os riachos suspensos escondidos pela cerração espessa das ilhas altas do norte. Aproveita musgo encharcado para escorregar de barriga entre uma poça e outra.
 **Ecologia:** Vive em pares em tocas abertas entre raízes frias onde a nuvem baixa nunca seca. Pesca truta miúda, larvas e caranguejo de rio alto.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-texugo-casca-dura — Texugo de Casca Dura
-`original: sim · mar: North Blue · bioma: caverna funda · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: caverna funda · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Carregadores de minério juram que o bicho aguenta marreta nas costas sem piscar e morde a bota até arrancar o salto.
 **Lore confirmada:** Mamífero baixo e largo de couro grosso no dorso, comum nas galerias secas sob as montanhas do norte. Quando encurralado, abaixa a cabeça, trava as patas na pedra e não solta o que abocanhou.
 **Ecologia:** Escava covas em camadas de barro firme dentro de grutas abrigadas do vento. Come minhoca grossa, raiz enterrada, larva e ovo de ave.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-carneiro-tamba-de-serra — Carneiro de Passo Seco
-`original: sim · mar: North Blue · bioma: montanha de vento · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: montanha de vento · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Guias de montanha garantem que o carneiro sabe o peso exato de quem atravessa a ponte e empurra só quem tá devendo favor.
 **Lore confirmada:** Carneiro pesado de lã cinza embaraçada e chifres largos em arco, dono dos desfiladeiros gelados onde o vento sopra de lado. Testa qualquer novato que bloqueia a trilha batendo as patas e disparando um arranque curto.
 **Ecologia:** Circula em grupo pequeno entre fendas de rocha abrigadas de nevasca. Come capim seco de fresta, musgo duro e broto salino.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-foca-tambor-de-cais — Foca-Tambor de Costão
-`original: sim · mar: North Blue · bioma: costa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Pescadores falam que ela bate o peito na pedra para chamar onda grande e engolir barco que encosta sem licença.
 **Lore confirmada:** Foca grande de papo elástico que ressoa grave quando batido pelas nadadeiras da frente. Usa o barulho para marcar pedra boa de sol e afastar outras focas e barcos ruidosos na época fria.
 **Ecologia:** Ocupa lajes escuras de costão exposto à rebentação gelada. Alimenta-se de bacalhau pequeno, lula de fundo e arenque.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-lagarto-frio-de-ringue — Iguana de Tablado Cinza
-`original: sim · mar: North Blue · bioma: arena seca · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: arena seca · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Juram em taberna que a fera fica dura feito pedra quando venta forte e quebra a mão de quem treina nela sem olhar.
 **Lore confirmada:** Réptil pesado de dorso cinza-ardósia e crista baixa que busca as areias batidas das arenas de inverno assim que o sol abre um vão. Quando esfria, endurece o couro e vira um toco vivo que mal se mexe e chicoteia ao menor toque.
 **Ecologia:** Passa as manhãs escuras sob tábuas velhas de arquibancada e sobe para a terra seca no pico do sol. Come folha rala, grilo e resto de fruta deixada na plateia.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-besouro-noz-de-palma — Besouro-Noz de Palma
-`original: sim · mar: South Blue · bioma: coqueiral · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: coqueiral · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Criança do cais aposta moeda dizendo que esse besouro estala mais alto que tapa de mestre quando bate na janela de madeira.
 **Lore confirmada:** Inseto grande e redondo de élitros marrom-brilhantes que se esconde nas fibras secas do pé das palmeiras. Voa pesado em linha torta ao entardecer e cai no prato ou na testa de quem conversa sob as copas.
 **Ecologia:** Deposita larvas dentro de troncos podres de coqueiro e se nutre de seiva fermentada e coco rachado.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-camarao-sino-da-poca — Camarão-Sino da Poça
-`original: sim · mar: South Blue · bioma: recife · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: recife · tier: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Dizem que o bichinho toca um sino embaixo da água quando vai virar maré ruim e acorda quem dormiu no arrecife.
 **Lore confirmada:** Camarão pequeno transparente com mancha alaranjada nas costas que fecha uma pinça maior com tanta rapidez que solta estalo metálico nítido. Repete o som quando muda a temperatura da poça ou passa pé grande perto.
 **Ecologia:** Habita buracos rasos de coral claro na beira de lagoas mornas. Alimenta-se de plâncton, detritos finos e pedacinhos de estrela-do-mar.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-ganso-sapateiro-de-arena — Ganso-Sapateiro de Pátio
-`original: sim · mar: South Blue · bioma: pátio de pedra · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: pátio de pedra · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Todo mestre do sul avisa que o pátio não precisa de porteiro porque o ganso cobra entrada em beliscão no calcanhar.
 **Lore confirmada:** Ave de pescoço alto e patas chatas que adotou os pátios lavados dos templos tropicais como poleiro. Bate os pés largos no chão em ritmo apressado quando avista estranho fora do horário de aula.
 **Ecologia:** Circula em pequenos bandos perto de bicas d'água e cozinhas abertas. Come capim macio, inseto de calçada e grão sobrado da peneira.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-quero-quero-de-tablado — Quero-Quero de Tablado
-`original: sim · mar: South Blue · bioma: arena seca · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: arena seca · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Lutador novo sai dizendo que há um passarinho bravo que guarda o centro do ringue melhor que juiz de barba branca.
 **Lore confirmada:** Ave pernalta de esporão fino na curva da asa que escolhe a areia batida fora de época de torneio para chocar ovos camuflados. Defende o perímetro inteiro com voos rasantes e grito que tira a concentração de qualquer dupla.
 **Ecologia:** Mantém ninho raso com pedrinhas secas nas áreas abertas de campo curto e areia dura. Come minhoca, formiga e larva de besouro.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-macaco-cesto-de-bambu — Macaco-Cesto de Bambu
-`original: sim · mar: South Blue · bioma: bambuzal · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: bambuzal · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Velhos da mata contam que o bando rouba mochila inteira e devolve só o cesto vazio depois de comer até a corda de sal.
 **Lore confirmada:** Primata pequeno de braços compridos e pelo castanho-dourado que vive trançando galhos no alto dos bambuzais tropicais. Imita nó simples com curiosidade teimosa e abre fivela ou tampa de cuia sem quebrar nada.
 **Ecologia:** Salta entre as copas verdes em grupos familiares procurando fruta, broto novo e ovo de ave. Desce ao chão só onde o caminho está livre.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-pelicano-saco-quente — Pelicano de Saco Quente
-`original: sim · mar: South Blue · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: lago quente · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Barqueiro de lagoa garante que a ave enche o papo de água morna e despeja tudo em cima do fogo para roubar peixe assado.
 **Lore confirmada:** Pelicano de peito largo e bolsa elástica rosada adaptado a lagos mornos de ilha costeira. Enche a bolsa com água quente e peixinhos de uma só vez e, se apressa a decolagem, espirra um banho morno em quem está embaixo.
 **Ecologia:** Descansa em grupos preguiçosos sobre bancos de lama clara fora da zona de vapor mais denso. Alimenta-se de piaba, camarão e tilápia miúda.
@@ -532,7 +532,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-tamandua-da-duna-clara — Tamanduá da Duna Clara
-`original: sim · mar: South Blue · bioma: deserto arenoso · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: deserto arenoso · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Tropeiros contam que o bicho abraça saco de farinha achando que é cupinzeiro e rasga até lona dupla em dois segundos.
 **Lore confirmada:** Tamanduá claro de garras grossas voltadas para trás, acostumado a abrir cupinzeiros cozidos pelo sol nas dunas do sul. Quando acuado por cão ou gente afobada, ergue nas patas de trás e abraça com força suficiente para rasgar gibão.
 **Ecologia:** Vagueia sozinho ao entardecer pelas faixas onde a areia clara mistura com mato seco. Come cupim, formiga graúda e larva de chão.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-albatroz-de-fenda-seca — Albatroz de Fenda Seca
-`original: sim · mar: South Blue · bioma: falésia alta · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: falésia alta · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Pescadores falam que a envergadura dessa ave tampa o sol da tarde e rouba vento da vela de bote pequeno perto da rocha.
 **Lore confirmada:** Ave oceânica enorme de asas estreitas e peito branco que aproveita o ar quente refletido pelas falésias secas do sul. Não derruba barco, mas desce firme no paredão se sentir cheiro de sardinha ou peixe salgado em cesto aberto.
 **Ecologia:** Volta às mesmas fendas altas fora do alcance das ondas para pôr um único ovo. Planando horas sobre o mar aberto, agarra lula e peixe-voador.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-tucano-nuvem-de-sal — Tucano de Nuvem de Sal
-`original: sim · mar: South Blue · bioma: nuvem baixa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: nuvem baixa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Dizem que esse pássaro guarda sal puro dentro do bico oco para temperar fruta alta antes de comer.
 **Lore confirmada:** Tucano de bico leve serrilhado e peito amarelo claro que habita matas baixas cobertas pela neblina salgada do sul. Raspa crosta branca das folhas altas para ajudar na digestão e defende a árvore favorita dando estaladas secas com o bico.
 **Ecologia:** Dorme dentro de buracos fundos em tronco alto envolto em névoa. Alimenta-se de figo silvestre, flor carnuda e inseto lento.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-moreia-cinto-de-couro — Moreia Cinto-de-Couro
-`original: sim · mar: South Blue · bioma: costa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: costa · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Mergulhador velho conta que confundiu o bicho enrolado no casco afundado com cinto de couro novo e saiu sem dois dedos.
 **Lore confirmada:** Moreia grossa de pele escura e sem escamas, comprida como um cabo de amarra, que se enfia em buracos sob o cais e em rochas costeiras. Morde para defender o esconderijo e só solta quando torcida com gancho.
 **Ecologia:** Vive escondida em frestas de pedra cobertas de craca onde a água circula devagar. Sai à noite para apanhar polvo miúdo, siri e peixe distraído.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-louva-a-deus-de-bambu-fino — Louva-a-Deus de Bambu Fino
-`original: sim · mar: Grand Line · bioma: bambuzal · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: bambuzal · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Dizem que o inseto corta folha no meio no mesmo instante em que um aluno erra a passada no bosque.
 **Lore confirmada:** Louva-a-deus comprido cor de bambu seco com pernas dianteiras serrilhadas que ficam imóveis horas seguidas no colmo. Reage ao deslocamento brusco de ar de golpes de treino e dispara o bote em qualquer coisa miúda que treme perto.
 **Ecologia:** Vive camuflado entre nós verdes e folhas estreitas de matas altas úmidas. Caça gafanhoto, mariposa e aranha pequena.
@@ -587,7 +587,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-caranguejo-concha-de-sino — Caranguejo Concha-de-Sino
-`original: sim · mar: Grand Line · bioma: coqueiral · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: coqueiral · tier: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Carregadores de cais garantem que o caranguejo avisa quando tempestade de aura está vindo ao tilintar a concha oca no tronco.
 **Lore confirmada:** Caranguejo-ermitão grande que prefere carapaça fina de caramujo antigo, cujo oco vibra claro ao menor tremor do solo. Quando uma onda de ki balança as raízes, dezenas deles batem uns nos outros na corrida para dentro da toca.
 **Ecologia:** Mora sob raízes arejadas de coqueiros fora da maré normal. Come coco apodrecido, folha úmida e peixe trazido pela ressaca.
@@ -598,7 +598,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-polvo-bolha-de-recife — Polvo de Bolha Clara
-`original: sim · mar: Grand Line · bioma: recife · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: recife · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Mergulhadores do canal juram que o polvo solta bolha brilhosa com gosto de ferrugem para cegar quem chega perto demais do buraco.
 **Lore confirmada:** Polvo de pele maleável e ventosas alaranjadas habituado a recifes quentes que trocam de corrente sem aviso. Em vez de tinta escura, solta nuvem espessa de muco cheio de bolhas ácidas que ardem no olho debaixo d'água.
 **Ecologia:** Vive entocado em frestas de pedra porosa onde a maré muda o sal do dia para a noite. Caça camarão, marisco pequeno e caranguejo de casca fina.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-gaviao-de-laje-quente — Gavião de Laje Quente
-`original: sim · mar: Grand Line · bioma: pátio de pedra · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pátio de pedra · tier: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Lutadores antigos dizem que a ave escolhe o telhado da academia para olhar quem levanta calor no punho antes de mergulhar atrás da faixa.
 **Lore confirmada:** Gavião compacto de plumagem cor de brasa seca que aproveita o ar quente subindo das lajes escuras dos pátios de treino. Atraído pelo movimento rápido de faixas soltas, mergulha tentando arrancar qualquer tira clara que tremule no chão.
 **Ecologia:** Pousa em sinos mudos e colunas rachadas perto de espaços abertos. Caça lagarto grande, pardal e ratazana de pátio.
@@ -620,7 +620,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-escorpiao-poeira-de-cobre — Escorpião de Poeira de Cobre
-`original: sim · mar: Grand Line · bioma: deserto arenoso · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: deserto arenoso · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Garimpeiros das dunas contam que o ferrão tem calor de brasa viva e racha o jarro de barro no instante em que bate no chão.
 **Lore confirmada:** Escorpião largo do tamanho de uma palma aberta, de carapaça cor de cobre oxidado que brilha seca ao entardecer. Enterra-se onde o calor se acumula no meio da duna e ataca quando sente vibração funda de passo ou salto de ki.
 **Ecologia:** Sai depois do pôr do sol para caçar besouro cascudo, lagarto e camundongo de duna. Durante o dia, desce palmos na areia fresca.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-salamandra-de-fenda-vapor — Salamandra de Caldeira Clara
-`original: sim · mar: Grand Line · bioma: lago quente · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: lago quente · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Velhos guardiões garantem que a lagartixa gigante bebe água fervendo e cura corte fresco só encostando a barriga mole na pedra.
 **Lore confirmada:** Anfíbio comprido de pele branca-amarelada sem escamas que mora dentro de bolsões de vapor em lagoas termais profundas. Tolera água quente que pelaria gente comum e solta muco espesso para proteger o corpo quando o nível baixa.
 **Ecologia:** Desliza pelo fundo pedregoso onde a fonte sulfurosa se mistura com água pluvial. Come caranguejo-cego, peixe pequeno e lesma d'água.
@@ -642,7 +642,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-morcego-bruma-de-falesia — Morcego-Pipa de Falésia
-`original: sim · mar: Grand Line · bioma: falésia alta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: falésia alta · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Vigias do penhasco dizem que o bicho abre as asas iguais a pano de pipa e engana gaivota inteira antes de empurrá-la da borda.
 **Lore confirmada:** Morcego de envergadura larga e membranas cinza-claras, especializado em pegar rajadas verticais ao lado de paredões altos. Plana parado feito pipa presa em linha e cai rápido sobre quem se pendura em cordas perto do ninho.
 **Ecologia:** Forma grupos espalhados em rachaduras ventosas bem acima do alcance da espuma. Caça insetos de corrente alta, pardal e filhote de ave marinha.
@@ -653,7 +653,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-touro-poeira-de-arena — Touro de Poeira da Arena
-`original: sim · mar: Grand Line · bioma: arena seca · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: arena seca · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Apostadores falam de um touro selvagem solto de vez em quando na areia fechada que aguenta soco de aura no meio da testa sem dobrar o joelho.
 **Lore confirmada:** Bovino pesado de pele cinza grossa e cupim duro, criado solto nas ilhas áridas perto dos atóis de luta. O crânio chato absorve pancada reta com facilidade e o bicho cresce de verdade quando sente cheiro de suor e barulho de torcida.
 **Ecologia:** Roda planícies secas com mato ralo em manadas pequenas lideradas por um macho velho cheio de cicatrizes. Come capim duro e folha espinhosa.
@@ -664,9 +664,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-enguia-trovao-de-costa — Enguia de Espuma Zumbidora
-`original: sim · mar: Grand Line · bioma: costa · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: costa · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Pescador de cabo duro garante que o bicho dorme debaixo da arrebentação e acorda soltando faísca que entorta ferro de âncora.
-**Lore confirmada:** Enguia grossa e comprida de pele azulada escorregadia que concentra carga bruta no corpo quando a tempestade aperta na costa da Grand Line. Ao tocar água salgada revirada, descarga curta adormece peixes e trava perna de mergulhador.
+**Lore confirmada:** Enguia grossa e comprida de pele azulada escorregadia que concentra carga bruta no corpo quando a tempestade aperta na costa da Grande Linha. Ao tocar água salgada revirada, descarga curta adormece peixes e trava perna de mergulhador.
 **Ecologia:** Esconde-se sob lajões costeiros e bueiros naturais onde a onda quebra com força constante. Caça peixe grande, siri e polvo novo.
 **Sinais de alerta:** Zumbido fino no cabelo molhado e peixes miúdos boiando atordoados dentro da espuma rasa.
 **Fraqueza:** Botas isoladas de borracha ou couro seco fora d'água e usar vara de madeira bem seca impedem a descarga de subir pelo braço.
@@ -675,9 +675,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## TKI-BST-cervo-vento-de-nuvem — Cervo de Vão de Nuvem
-`original: sim · mar: Grand Line · bioma: nuvem baixa · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: nuvem baixa · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_BESTIARIO`
 **Rumor:** Monges de altura contam que o cervo caminha sobre a névoa fina e some inteiro no instante em que alguém levanta aura para medir força.
-**Lore confirmada:** Cervo ágil de pelo branco-acinzentado e galhada leve que habita os corredores de bruma entre ilhas altas da Grand Line. Os cascos estreitos agarram musgo escorregadio em saltos curtos, e o faro agudo sente calor de ki a distância larga.
+**Lore confirmada:** Cervo ágil de pelo branco-acinzentado e galhada leve que habita os corredores de bruma entre ilhas altas da Grande Linha. Os cascos estreitos agarram musgo escorregadio em saltos curtos, e o faro agudo sente calor de ki a distância larga.
 **Ecologia:** Move-se sozinho ou em pares pelos bosques molhados que mergulham na nuvem baixa. Mastiga broto tenro, líquen macio e musgo fresco.
 **Sinais de alerta:** Galhos finos cedendo silenciosamente em meio à bruma e o som curto de casco raspando pedra úmida longe da trilha.
 **Fraqueza:** Abaixar a própria presença e esperar parado sem acender fogo deixa a criatura passar quase rente sem reação violenta.

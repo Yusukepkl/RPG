@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## CON-TRP-barca-do-veu-fechado — Barca do Véu Fechado
-`capitão: Manabu Ishikawa / Instrutores · navio: Lanterna Baixa · mar: West Blue · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
+`capitão: Manabu Ishikawa / Instrutores · navio: Lanterna Baixa · mar: Mar do Oeste · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
 **Navio:** Lanterna Baixa
 **Bandeira:** Bandeira preta lisa com risco vertical branco no centro
 **Tripulação:** Exorcistas jovens, médicos de apoio e um levantador de cortina.
@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Tokyo_Jujutsu_High
 
 ## CON-TRP-galeota-dos-exorcistas — Galeota dos Sinos de Ferro
-`capitão: Keiko Nishida / Guardiãs · navio: Sino de Cinza · mar: West Blue · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
+`capitão: Keiko Nishida / Guardiãs · navio: Sino de Cinza · mar: Mar do Oeste · tier: A · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
 **Navio:** Sino de Cinza
 **Bandeira:** Pano cinza escuro com sino dourado simples sem badalo
 **Tripulação:** Sacerdotisas, arqueiras e vigias de neblina.
@@ -28,7 +28,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Mei_Mei
 
 ## CON-TRP-patrulha-da-tumba — Patrulha das Tumbas Altas
-`capitão: Guardas de Yorimasa · navio: Selo de Pedra · mar: Grand Line · tier: SS · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
+`capitão: Guardas de Yorimasa · navio: Selo de Pedra · mar: Grande Linha · tier: SS · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
 **Navio:** Selo de Pedra
 **Bandeira:** Pano branco gasto com círculo preto fechado
 **Tripulação:** Monges silenciosos e sentinelas de barreira.
@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Kazuma Fukuda_Geto
 
 ## CON-TRP-corsarios-do-talisma — Corsários do Talismã Partido
-`capitão: Caçadores Livres · navio: Fita Vermelha · mar: Grand Line · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
+`capitão: Caçadores Livres · navio: Fita Vermelha · mar: Grande Linha · tier: B · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_TRIPULACOES`
 **Navio:** Fita Vermelha
 **Bandeira:** Pano azul escuro com três tiras brancas cruzadas
 **Tripulação:** Barqueiros práticos e especialistas em sal e fogo.

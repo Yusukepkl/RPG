@@ -6,7 +6,7 @@
 [mestre] **Escolha A 4:** Ele volta de cabeça molhada e julga com muita dignidade, sentado. A menina ganhou.
 [mestre] **Escolha B 4:** O mestre que perde discorda com o cotovelo. As crianças acham o melhor momento da festa.
 [mestre] **Escolha C 4:** Dá bom dinheiro. A menina de faixa branca tira a faixa.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":42,"id":"EVC-043","culture":7,"scope":"local","title":"O juiz sumiu","regions":["East Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Achar o juiz pelas tavernas","Alguém pagou a bebida dele","dia","§Escolha A 4",2,["paz"]],"b":["Apitar a final","Quem perde escolhe o culpado","ferida","§Escolha B 4",1],"c":["Aceitar aposta na briga dos mestres","Tem criança olhando","","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":42,"id":"EVC-043","culture":7,"scope":"local","title":"O juiz sumiu","regions":["Mar do Leste"],"figures":[],"t":{"sinal":"§Sinal","a":["Achar o juiz pelas tavernas","Alguém pagou a bebida dele","dia","§Escolha A 4",2,["paz"]],"b":["Apitar a final","Quem perde escolhe o culpado","ferida","§Escolha B 4",1],"c":["Aceitar aposta na briga dos mestres","Tem criança olhando","","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-044 — Uma carta no sétimo dia
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: CULTURE_EVENTS`
@@ -22,7 +22,7 @@
 [mestre] **Escolha A 4:** O cofre volta molhado. {2} conta as moedas em voz alta, para todos ouvirem, e a areia aplaude.
 [mestre] **Escolha B 4:** {2} nada mais rápido do que ele rema. {1} pergunta se alguém reparou no salto.
 [mestre] **Escolha C 4:** O homem paga em moeda miúda. Muito miúda, de criança.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":44,"id":"EVC-045","culture":7,"scope":"local","title":"O cofre de pedras","regions":["East Blue"],"figures":["CAN-YAMCHA","CAN-VIDEL"],"t":{"sinal":"§Sinal","a":["Cortar o caminho do bote","Ele tem dois ajudantes","ferida","§Escolha A 4",2,["paz"]],"b":["Avisar a moça no intervalo","O homem já está remando","","§Escolha B 4",1],"c":["Exigir metade para ficar calado","É o telhado de uma escola","nome","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":44,"id":"EVC-045","culture":7,"scope":"local","title":"O cofre de pedras","regions":["Mar do Leste"],"figures":["CAN-YAMCHA","CAN-VIDEL"],"t":{"sinal":"§Sinal","a":["Cortar o caminho do bote","Ele tem dois ajudantes","ferida","§Escolha A 4",2,["paz"]],"b":["Avisar a moça no intervalo","O homem já está remando","","§Escolha B 4",1],"c":["Exigir metade para ficar calado","É o telhado de uma escola","nome","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-046 — Relâmpago na nuvem
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: CULTURE_EVENTS`
@@ -47,14 +47,14 @@
 [mestre] **Escolha B 1:** Explicar aos dois com quem estão falando
 [mestre] **Escolha B 4:** Acham a melhor piada da noite. {1} se levanta, e a piada acaba.
 [mestre] **Escolha C 4:** O capitão acorda na areia, ao lado dos outros dois. O quadro da taverna está salvo.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":47,"id":"EVC-048","culture":7,"scope":"raro","title":"Mau humor fora de rota","regions":["Grand Line"],"figures":["CAN-VEGETA"],"t":{"sinal":"§Sinal","a":["Tirar a clientela pela cozinha","Os dois estão no caminho","ferida","§Escolha A 4",2],"b":["§Escolha B 1","O aviso parece piada","","§Escolha B 4",1],"c":["Rir junto","A altura é assunto sério","ferida","§Escolha C 4",-2]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":47,"id":"EVC-048","culture":7,"scope":"raro","title":"Mau humor fora de rota","regions":["Grande Linha"],"figures":["CAN-VEGETA"],"t":{"sinal":"§Sinal","a":["Tirar a clientela pela cozinha","Os dois estão no caminho","ferida","§Escolha A 4",2],"b":["§Escolha B 1","O aviso parece piada","","§Escolha B 4",1],"c":["Rir junto","A altura é assunto sério","ferida","§Escolha C 4",-2]}} -->
 
 ## EVC-087 — Lavagem do Tablado
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** A ilha inteira esfrega o tablado das lutas com água do mar. {1} comanda de vassoura em punho e não poupa canela suja. Limpo o chão, falta a cal para refazer as linhas.
 [mestre] **Escolha A 4:** {1} risca a linha de olho fechado, reta. Deixa o capitão riscar a outra. Fica torta, e ele a mantém.
 [mestre] **Escolha B 4:** Alguém sobe de bota. A vassourada se ouve no porto.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":86,"id":"EVC-087","culture":7,"scope":"festa","title":"Lavagem do Tablado","regions":["East Blue"],"figures":["PESSOA-HEBER-DIAS"],"t":{"sinal":"§Sinal","a":["Buscar cal no armazém","O armazém cobra preço de festa","moedas","§Escolha A 4",1],"b":["Esfregar junto","De bota, não","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":86,"id":"EVC-087","culture":7,"scope":"festa","title":"Lavagem do Tablado","regions":["Mar do Leste"],"figures":["PESSOA-HEBER-DIAS"],"t":{"sinal":"§Sinal","a":["Buscar cal no armazém","O armazém cobra preço de festa","moedas","§Escolha A 4",1],"b":["Esfregar junto","De bota, não","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## EVC-088 — Corrida das Escadas de Nuvem
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: CULTURE_EVENTS`
@@ -64,7 +64,7 @@
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":87,"id":"EVC-088","culture":7,"scope":"festa","title":"Corrida das Escadas de Nuvem","regions":["Ilhas do Céu"],"figures":["PESSOA-YARA-FONSECA"],"t":{"sinal":"§Sinal","a":["Fazer uma tira nova com couro da vela","A vela vai sentir","casco","§Escolha A 4",1],"b":["Subir também","Pular degrau é trapaça","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## TKI-EV-01 — Peixe Grande na Areia
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-ORG-01 · coleção: KI_EVENTOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · tipo: encontro · figuras: TKI-ORG-01 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** Um peixe enorme sacode o balde na beira de {ilha} enquanto {1} pede força para puxar a rede.
 [mestre] **Escolha A 1:** Segurar a ponta da corda junto com os jovens
 [mestre] **Escolha A 4:** A rede sai cheia garantindo almoço animado para toda a vila.
@@ -74,7 +74,7 @@
 [mestre] **Escolha C 4:** O peixe foge e todos reclamam rindo da boca seca.
 
 ## TKI-EV-02 — Bolinho Quente na Arquibancada
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-ORG-06 · coleção: KI_EVENTOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · tipo: encontro · figuras: TKI-ORG-06 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** O sino vibra suave em {ilha} enquanto {1} vende espetos quentes ao lado da entrada da arena.
 [mestre] **Escolha A 1:** Comprar uma porção e perguntar quem está em forma
 [mestre] **Escolha A 4:** O lanche bom vem acompanhado de ótimos palpites de luta.
@@ -94,7 +94,7 @@
 [mestre] **Escolha C 4:** Um salto rápido desvia da mão deixando o intruso no chão.
 
 ## TKI-EV-04 — Chuva Leve na Ilha Verde
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · tipo: encontro · figuras: TKI-CAN-androide-17 · coleção: KI_EVENTOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grande Linha · tipo: encontro · figuras: TKI-CAN-androide-17 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** De chapéu seco sob árvore larga em {ilha}, {1} vigia tranquilamente cervos raros bebendo na lagoa.
 [mestre] **Escolha A 1:** Desligar lanternas fortes e andar em passo baixo
 [mestre] **Escolha A 4:** O respeito à mata rende aceno calmo e aviso de caminho seguro.
@@ -124,7 +124,7 @@
 [mestre] **Escolha C 4:** Uma rajada seca rasga a capa e cansa toda a equipe.
 
 ## TKI-EV-07 — Rachadura na Arena Antiga
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · tipo: zona_perigosa · figuras: TKI-ORG-19 · coleção: KI_EVENTOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grande Linha · tipo: zona_perigosa · figuras: TKI-ORG-19 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** Ondas fortes batem contra a pedra lisa de {ilha}, onde {1} observa marcas fundas na borda do canal.
 [mestre] **Escolha A 1:** Reforçar amarras do barco longe dos recifes baixos
 [mestre] **Escolha A 4:** O casco escapa sem risco quando a corrente gira.
@@ -134,7 +134,7 @@
 [mestre] **Escolha C 4:** A pedra escorregadia torce o tornozelo sem recompensa.
 
 ## TKI-EV-08 — Bolo Doce e Risada Alta
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-CAN-majin-buu · coleção: KI_EVENTOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · tipo: encontro · figuras: TKI-CAN-majin-buu · coleção: KI_EVENTOS`
 [mestre] **Sinal:** Um cheiro doce vem da padaria em {ilha} enquanto {1} aplaude contente diante de uma mesa cheia de bolos.
 [mestre] **Escolha A 1:** Dividir uma fatia quente sem demonstrar medo bobo
 [mestre] **Escolha A 4:** A gargalhada alta enche a rua inteira de bom humor.
@@ -144,7 +144,7 @@
 [mestre] **Escolha C 4:** A cara emburrada quase derruba as cadeiras da calçada.
 
 ## TKI-EV-09 — A Corda do Sino Frouxo
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: festa · figuras: TKI-ORG-07 · coleção: KI_EVENTOS`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · tipo: festa · figuras: TKI-ORG-07 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** A praça de {ilha} cheira a arroz frito e cal seca para a festa do pátio, mas {1} franze a testa diante do sino mudo porque o cabo mestre desfiou antes da batida da alvorada. Uma fila de aprendizes já balança o pé esperando o sinal para soltar as faixas.
 [mestre] **Escolha A 1:** Subir na viga com cabo novo do navio e refazer o nó firme
 [mestre] **Escolha A 4:** O sino estoura limpo sobre o cais e a praça aplaude antes de partir os pães; o barco perde uma amarra boa de reserva.
@@ -154,7 +154,7 @@
 [mestre] **Escolha C 4:** Entram umas moedas rápidas na sacola antes que {1} corte a corda com um golpe seco e mande o bando descer sem olhar para trás.
 
 ## TKI-EV-10 — O Molde Quente na Bigorna
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-ORG-30 · coleção: KI_EVENTOS`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · tipo: encontro · figuras: TKI-ORG-30 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** Um estalo quente e cheiro de óleo queimado escapam da oficina aberta em {ilha}. {1} segura um par de braçadeiras fumegantes com a tenaz torta e xinga o vento salgado que entortou a têmpera bem antes da encomenda da maré cheia.
 [mestre] **Escolha A 1:** Manter o fole andando no mesmo ritmo enquanto o ferro esfria no balde
 [mestre] **Escolha A 4:** O metal fecha sem trinca e {1} oferece ajuste grátis numa peça do convés; a fumaça deixa as mangas pretas de fuligem e o braço doído.
@@ -164,7 +164,7 @@
 [mestre] **Escolha C 4:** A pele arde na hora e o riso seco da oficina inteira sai mais caro que qualquer pomada comprada no mercado do cais.
 
 ## TKI-EV-11 — O Trenó Parado na Vala
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: North Blue · tipo: crise · figuras: TKI-ORG-29 · coleção: KI_EVENTOS`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Norte · tipo: crise · figuras: TKI-ORG-29 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** A nevasca fecha a curva acima de {ilha} e o eixo de madeira de um trenó de correio cede no meio da trilha branca. {1} agarra o saco de couro contra o peito enquanto o vento gelado sopra papéis e peças pequenas para perto do barranco.
 [mestre] **Escolha A 1:** Amarrar uma prancha reserva sob o eixo e puxar o trenó até o abrigo
 [mestre] **Escolha A 4:** As encomendas chegam secas no galpão e a vila paga com lenha e peixe defumado; o frio rasga os lábios e gasta corda do barco.
@@ -174,7 +174,7 @@
 [mestre] **Escolha C 4:** A carga vale menos do que parece e os moradores fecham o portão da hospedaria para a tripulação antes do anoitecer.
 
 ## TKI-EV-12 — Chiado Estranho na Hélice
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · tipo: encontro · figuras: TKI-ORG-12 · coleção: KI_EVENTOS`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grande Linha · tipo: encontro · figuras: TKI-ORG-12 · coleção: KI_EVENTOS`
 [mestre] **Sinal:** O trapiche de {ilha} treme quando uma lancha branca de teste ronca fora de compasso antes de encostar. {1} encosta o ouvido na chapa quente, trava o leme com o pé e aponta uma limalha fina suja de óleo escuro presa na rosca da hélice.
 [mestre] **Escolha A 1:** Desmontar o eixo no sol forte usando a caixa de ferramentas do navio
 [mestre] **Escolha A 4:** Aparece um pino gasto limado de propósito e {1} agradece cedendo uma peça sobressalente limpa; as mãos saem cortadas de rebarba.

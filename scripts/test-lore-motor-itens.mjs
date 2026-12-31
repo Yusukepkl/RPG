@@ -59,7 +59,7 @@ await t('LMI-03 loja, compra, saque e preço portuário funcionam com itens do c
   `);
   assert.ok(res.shopLen > 0, 'loja deve ter itens');
   assert.ok(res.codexInShop >= 1, 'loja deve incluir itens do códex');
-  assert.equal(res.highInEarlyShop, 0, 'East Blue não pode vender item A/S/SS/SSS');
+  assert.equal(res.highInEarlyShop, 0, 'Mar do Leste não pode vender item A/S/SS/SSS');
   assert.equal(res.boughtOk, true, 'compra de item do códex deve funcionar');
   assert.equal(res.priceOk, true, 'UVP_ECON_ENGINE.codexItemPrice deve devolver preço');
   assert.equal(res.seaFindOk, true, 'achado no mar deve funcionar');

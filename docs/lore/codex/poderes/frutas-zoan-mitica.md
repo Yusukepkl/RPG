@@ -624,7 +624,7 @@
 
 ## fruta-gomu-gomu-no-mi-hito-hito-nika — Fruta da Borracha
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3500000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Transforma músculos e ossos em matéria elástica que estica punho, absorve pancada e entorta até disparo comum; quando amadurece ao máximo, dobra o chão ao redor num ritmo solto de brincadeira feroz. É raríssima no East Blue, custa um abismo até no Mercado Negro e cai sem força em água do mar ou pedra-do-mar.
+**Descrição:** Transforma músculos e ossos em matéria elástica que estica punho, absorve pancada e entorta até disparo comum; quando amadurece ao máximo, dobra o chão ao redor num ritmo solto de brincadeira feroz. É raríssima no Mar do Leste, custa um abismo até no Mercado Negro e cai sem força em água do mar ou pedra-do-mar.
 **História:** Corre em cantiga de taverna que esse fruto some de cofre militar como enguia ensaboada, sempre voltando à costa em caixote de fruta comum. Ninguém prova por onde passou antes do último cais.
 **Descrição (2):** Pequena e roxa-escuro quase preta, marcada por espirais largas e fundo arredondado que parece bexiga de seiva seca. Estica de leve se alguém torcer o cabo e tem gosto tão ruim que trava a língua.
 **traits:** Não vale exibir em porto com escolta pesada, pois o desenho das espirais corre em cartaz sigiloso de alto comando. Cobra fôlego imenso quando o usuário força o corpo além da conta.
@@ -632,7 +632,7 @@
 
 ## fruta-hito-hito-no-mi-modelo-daibutsu — Fruta do Humano, Modelo Daibutsu
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Ergue o corpo até tamanho de casa de cais, revestido de metal dourado duro que dispara ondas de choque das palmas abertas. Quase nunca cruza o East Blue, bate preço impossível até no Mercado Negro e cede à água do mar ou Kairoseki.
+**Descrição:** Ergue o corpo até tamanho de casa de cais, revestido de metal dourado duro que dispara ondas de choque das palmas abertas. Quase nunca cruza o Mar do Leste, bate preço impossível até no Mercado Negro e cede à água do mar ou Kairoseki.
 **História:** Dizem que surgiu num templo velho derribado por ressaca em mar fechado e passou anos trancada num cofre de chumbo longe de olhos curiosos. Chegou ao mercado paralelo sem papel nem nome de dono.
 **Descrição (2):** Bola pesada cor de cobre polido, coberta de pequenos caroços em fileiras certinhas que lembram penteado de estátua antiga. Brilha mesmo sob céu nublado e esquenta a madeira onde fica encostada.
 **traits:** Peso de bigorna para carregar na mochila; em navio comum só serve se o convés aguentar a forma cheia. Um único palmão em porto movimentado vira notícia no jornal antes do anoitecer.
@@ -640,7 +640,7 @@
 
 ## fruta-inu-inu-no-mi-modelo-kyubi-no-kitsune — Fruta do Cão, Modelo Kyubi no Kitsune
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Dá forma de raposa de pelagem clara e permite copiar rosto, porte e roupa de qualquer pessoa vista de perto, ideal pra infiltração e emboscada. Mal aparece no East Blue, sai fora do alcance até no Mercado Negro e perde o disfarce em água do mar ou pedra-do-mar.
+**Descrição:** Dá forma de raposa de pelagem clara e permite copiar rosto, porte e roupa de qualquer pessoa vista de perto, ideal pra infiltração e emboscada. Mal aparece no Mar do Leste, sai fora do alcance até no Mercado Negro e perde o disfarce em água do mar ou pedra-do-mar.
 **História:** Apareceu no camarim de um barco-teatro que foi abandonado num estreito cheio de neblina. Dois atores juraram ter guardado o fruto dentro da caixa de perucas, mas cada um descreve a peça com cor diferente.
 **Descrição (2):** Alongada em forma de manga pequena, tem película laranja-queimado com três voltas brancas em volta da cintura e cabo peludo. Muda de cheiro conforme quem segura, indo de canela a fumaça fria.
 **traits:** Gente de polícia e espionagem desconfia na hora ao ouvir relato de sósia perfeito no porto. Mesmo sendo ótima pra enganar guarda, qualquer molhada de onda lava o truque no meio da cena.
@@ -649,7 +649,7 @@
 ## fruta-hebi-hebi-no-mi-modelo-yamata-no-orochi — Fruta da Cobra, Modelo Yamata no Orochi
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
 **Nome:** Fruta da Cobra, Modelo Yamata no Orochi
-**Descrição:** Brota pescoços longos com várias cabeças de serpente de uma vez e entrega fôlegos reservas que deixam o dono de pé mesmo depois de golpe feio. É raridade quase invisível no East Blue, caríssima no Mercado Negro e apaga na água do mar ou Kairoseki.
+**Descrição:** Brota pescoços longos com várias cabeças de serpente de uma vez e entrega fôlegos reservas que deixam o dono de pé mesmo depois de golpe feio. É raridade quase invisível no Mar do Leste, caríssima no Mercado Negro e apaga na água do mar ou Kairoseki.
 **História:** Veio embrulhada em palha de arroz dentro de uma barrica que trazia saquê azedo do leste distante. O estivador que abriu a tampa jurou que viu o fruto rolar sozinho pra trás dos tonéis.
 **Descrição (2):** Verde-oliva comprida e cheia de gomos curvos que saem do mesmo talo em direções diferentes. Mostra espirais escuras em cada ponta e deixa a mão pegajosa com seiva de gosto amargo.
 **traits:** Difícil de manter escondida por causa dos vários gomos que rasgam pano fino. Mesmo com várias vidas reservas, cada perda castiga a mente e cobra preço alto do corpo.
@@ -657,7 +657,7 @@
 
 ## fruta-inu-inu-no-mi-modelo-okuchi-no-makami — Fruta do Cão, Modelo Okuchi no Makami
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Veste o usuário em forma de lobo robusto de pelagem clara que sopra rajadas de gelo e endurece o pelo em frio seco. Raríssima no East Blue, quase sem preço no Mercado Negro e desarmada por água do mar ou pedra-do-mar.
+**Descrição:** Veste o usuário em forma de lobo robusto de pelagem clara que sopra rajadas de gelo e endurece o pelo em frio seco. Raríssima no Mar do Leste, quase sem preço no Mercado Negro e desarmada por água do mar ou pedra-do-mar.
 **História:** Contam que desceu de um monte nevado numa cesta de oferenda que ninguém recolheu por três invernos. Um contrabandista trocou a cesta inteira por corda alcatroada sem nem levantar o pano de cima.
 **Descrição (2):** Redonda e branco-azulada, traz tufos finos que lembram geada fresca em volta do talo e espirais prateadas bem marcadas. Deixa o vidro de garrafa próxima embaçado em poucos segundos.
 **traits:** Conserva comida perto dela sem precisar de sal extra, mas estraga papel molhado por causa da condensação constante. Qualquer baforada branca em praia quente entrega a fruta na hora.
@@ -665,7 +665,7 @@
 
 ## fruta-hito-hito-no-mi-modelo-onyudo — Fruta do Humano, Modelo Onyudo
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Engrossa os ombros até forma de ermitão gigante capaz de varrer convés inteiro com golpes largos de bastão ou punho limpo. Mal se vê no East Blue, estoura o bolso até no Mercado Negro e afrouxa sob água do mar ou Kairoseki.
+**Descrição:** Engrossa os ombros até forma de ermitão gigante capaz de varrer convés inteiro com golpes largos de bastão ou punho limpo. Mal se vê no Mar do Leste, estoura o bolso até no Mercado Negro e afrouxa sob água do mar ou Kairoseki.
 **História:** Achada embaixo de uma ponte de pedra quebrada por cheia onde um guardião solitário cobrava passagem em farinha. Quando a enchente baixou, sobrou apenas a fruta intacta entre duas tábuas velhas.
 **Descrição (2):** Pálida e arredondada feito cabeça de alho enorme, traz anéis cinzas e uma risca preta circular no alto que lembra coroa raspada. Cheira a incenso apagado e pedra molhada de rio.
 **traits:** Ocupa bom espaço no baú e racha facilmente tábua fina se cair do beliche. Em ilha pequena costuma assustar civil só pela silhueta que cresce no meio da rua.
@@ -673,7 +673,7 @@
 
 ## fruta-uma-uma-no-mi-modelo-pegaso — Fruta do Cavalo, Modelo Pégaso
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Faz crescer asas largas de pena clara nas costas de quem come, garantindo voo rápido e travessia longa sobre falésia ou enseada. É achado raríssimo no East Blue, fora de orçamento até no Mercado Negro e perde o céu perto de água do mar ou pedra-do-mar.
+**Descrição:** Faz crescer asas largas de pena clara nas costas de quem come, garantindo voo rápido e travessia longa sobre falésia ou enseada. É achado raríssimo no Mar do Leste, fora de orçamento até no Mercado Negro e perde o céu perto de água do mar ou pedra-do-mar.
 **História:** Saiu de um paiol de feno em uma fazenda costeira que criava cavalos pra patrulha rural. Um garoto guardou no alforje achando ser pera doce e só largou quando viu a peça leve quase sair voando na ventania.
 **Descrição (2):** Pera branca e muito leve com sulcos em formato de pena estendida dos dois lados e espirais azuladas na base. Cheira a grama seca ao sol e deixa penugem rala grudada na dobra do bolso.
 **traits:** Ótima para escapar de cerco, mas a envergadura enorme impede manobra boa dentro de beco estreito ou cabine baixa. Queda por fraqueza em cima do mar vira sentença rápida.
@@ -681,7 +681,7 @@
 
 ## fruta-batto-batto-no-mi-modelo-vampiro — Fruta do Morcego, Modelo Vampiro
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Concede corpo leve de morcego de presas finas que puxa o vigor quente do alvo no contato e devolve fôlego a músculos cansados. Raríssima no East Blue, caríssima no Mercado Negro e totalmente cortada em água do mar ou Kairoseki.
+**Descrição:** Concede corpo leve de morcego de presas finas que puxa o vigor quente do alvo no contato e devolve fôlego a músculos cansados. Raríssima no Mar do Leste, caríssima no Mercado Negro e totalmente cortada em água do mar ou Kairoseki.
 **História:** Guardada durante décadas num relógio de parede parado dentro da mansão abandonada de um antigo corsário. Quando os saqueadores abriram a caixa do pêndulo, acharam só a fruta limpa entre molas enferrujadas.
 **Descrição (2):** Pequena e roxo-vinho com pele esticada e lisa, marcada por dois vincos finos na ponta que lembram presas fechadas. Mantém o tato mais morno à noite e cheira a uva passada em barril velho.
 **traits:** Exige cuidado em guarda seca, pois o cheiro doce atrai inseto no porão. Qualquer ferida pálida deixada em duelo de porto espalha boato feio contra a tripulação inteira.
@@ -689,7 +689,7 @@
 
 ## fruta-inu-inu-no-mi-modelo-tanuki — Fruta do Cão, Modelo Tanuki
 `original: sim · tipo: Zoan Mítica · tier: SS · preço: 3999999999 · coleção: FRUITS_CATALOG`
-**Descrição:** Dá forma redonda de guaxinim brincalhão e anima por pouco tempo objetos desenhados ou escritos em folha seca, ótimo truque de distração e carga. Raríssima no East Blue, custa fortuna no Mercado Negro e desfaz os desenhos em água do mar ou pedra-do-mar.
+**Descrição:** Dá forma redonda de guaxinim brincalhão e anima por pouco tempo objetos desenhados ou escritos em folha seca, ótimo truque de distração e carga. Raríssima no Mar do Leste, custa fortuna no Mercado Negro e desfaz os desenhos em água do mar ou pedra-do-mar.
 **História:** Foi encontrada dentro de um caderno de contas de uma mercearia falida no cais de madeira. O comerciante contou que deixou a fruta sobre uma folha em branco e encontrou um bule desenhado andando na mesa.
 **Descrição (2):** Castanha e peludinha como kiwi gordo, tem uma máscara mais escura em volta de duas espirais perto do cabo. Cheira a folha pisada e noz verde, rolando com som fofo em cima de esteira.
 **traits:** Os truques de papel molham e se desmancham na primeira chuva forte ou borrifo de onda. Fora de combate vira isca certeira para negociante excêntrico e estelionatário de porto.

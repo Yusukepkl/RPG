@@ -16,7 +16,7 @@
 **Ambições:** Comprar uma segunda escuna de carga para aposentar o joelho ruim em terra.
 **Objetivos imediatos:** Cobrar uma fatura atrasada de 140.000 B$ de um atravessador em LOC-002.
 **Objetivos de longo prazo:** Consolidar uma rota própria de conservas entre LOC-001 e LOC-012.
-**História pessoal:** Começou carregando caixas aos 14 anos; sobreviveu a dois naufrágios menores no East Blue.
+**História pessoal:** Começou carregando caixas aos 14 anos; sobreviveu a dois naufrágios menores no Mar do Leste.
 **Passado familiar:** Esposa falecida há 7 anos por febre; filha única estuda contabilidade em LOC-002.
 **Relações:** Amigo cético de NPC-004 (Tenente Marisa); mantém negócios cautelosos com NPC-006 (Kiko).
 **Rivalidades:** Um mercador de peixe congelado que usa pesos adulterados.
@@ -26,7 +26,7 @@
 **Fraquezas:** Joelho esquerdo lesionado e recusa obstinada em usar crédito bancário abusivo.
 **Combate:** Apenas autodefesa com porrete de madeira pesada (Tier E).
 **Equipamentos:** Balança de latão, livro-caixa impermeável e canivete de corda.
-**Reputação:** Excelente entre pescadores do East Blue; irrelevante fora dele.
+**Reputação:** Excelente entre pescadores do Mar do Leste; irrelevante fora dele.
 **Recursos:** 1 escuna velha, depósito pequeno em LOC-001 e 420.000 B$ em caixa.
 **Influência:** Local moderada (consegue adiar ou acelerar um despacho de carga em LOC-001).
 **Situação atual:** Preparando carregamento em LOC-001 para seguir rumo a LOC-002.
@@ -60,7 +60,7 @@
 **Fraquezas:** Excesso de confiança na lógica — subestima decisões impulsivas ou movidas por fanatismo.
 **Combate:** Não combatente (protegida por guarda portuária e pistoleiros contratados).
 **Equipamentos:** Sinete oficial de cobre, relógio de bolso preciso e pistola compacta de tiro único.
-**Reputação:** Temida e respeitada no West Blue e entre mercadores da Grand Line.
+**Reputação:** Temida e respeitada no Mar do Oeste e entre mercadores da Grande Linha.
 **Recursos:** Acesso a cofres institucionais, rede de mensageiros rápidos e propriedade no anel alto de LOC-002.
 **Influência:** Alta no plano financeiro regional (pode congelar crédito de qualquer frota).
 **Situação atual:** Sob pressão discreta de auditores do Governo Mundial.
@@ -83,7 +83,7 @@
 **Medos:** Ver os jovens de LOC-003 abandonarem as ilhas e os arquivos de selo se perderem para sempre.
 **Ambições:** Unificar o acesso aos canais de LOC-003 sem desencadear guerra entre os 7 clãs.
 **Objetivos imediatos:** Impedir que o clã mais impetuoso abra à força a gruta da Dinastia Koryo.
-**Objetivos de longo prazo:** Treinar um sucessor capaz de negociar com a Grand Line sem vender os segredos de selamento.
+**Objetivos de longo prazo:** Treinar um sucessor capaz de negociar com a Grande Linha sem vender os segredos de selamento.
 **História pessoal:** Sobreviveu a três escaramuças costeiras durante a juventude; perdeu o marido em uma missão de escolta naval.
 **Passado familiar:** Descendente de escribas sobreviventes de outrora.
 **Relações:** Mentora distante de NPC-008 (ferreiro Renji); troca cartas codificadas com NPC-007.
@@ -96,11 +96,11 @@
 **Combate:** Shinobi veterana de contenção/restrição (Tier B+; perigosa em ambiente fechado/neblina).
 **Equipamentos:** Agulhas de ardósia seladas, pergaminhos impermeáveis e sino de alerta silencioso.
 **Poderes:** SYS-003 (Chakra/Selos — nível especialista em Fuinjutsu defensivo).
-**Reputação:** Lenda discreta no North Blue; desconhecida no East Blue.
+**Reputação:** Lenda discreta no Mar do Norte; desconhecida no Mar do Leste.
 **Recursos:** Acesso a cofres de pergaminho e fidelidade de ~40 patrulheiros.
 **Situação atual:** Tentando conter vazamentos internos sobre a câmara submersa.
 **Possíveis desenvolvimentos:** Pode entregar uma cópia parcial do arquivo de outrora sob juramento, ou cair em traição interna caso os jovens rompam o acordo.
-<!-- dados: {"_col":"DB.npcs","_ord":2,"id":"NPC-003","type":"NPC","name":"Anciã Kaori Takeda","role":"Representante Shinobi de Névoa-Tinta","fullName":"Kaori Takeda","age":"63 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Kaori Takeda","Idade":"63 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Caminho da Lâmina Muda.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"Alta dentro do North Blue clânico.","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
+<!-- dados: {"_col":"DB.npcs","_ord":2,"id":"NPC-003","type":"NPC","name":"Anciã Kaori Takeda","role":"Representante Shinobi de Névoa-Tinta","fullName":"Kaori Takeda","age":"63 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Kaori Takeda","Idade":"63 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Caminho da Lâmina Muda.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"Alta dentro do Mar do Norte clânico.","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
 
 ## base-NPC-004 — Tenente Marisa Corrêa
 `tipo: NPC · coleção: DB.npcs`
@@ -110,7 +110,7 @@
 **Resumo público:** Conscienciosa, cansada de burocracia, corajosa e dividida entre o dever e a realidade local.
 [mestre] **Nota secreta:** Já ignorou propositalmente um carregamento ilegal de remédios porque sabia que eram para uma criança doente.
 **Aparência:** Altura média, pele parda, cabelos curtos presos sob quepe naval, pequeno corte cicatrizado no queixo.
-**Vestimentas:** Uniforme padrão da Marinha do East Blue, bem cuidado apesar da maresia.
+**Vestimentas:** Uniforme padrão da Marinha do Mar do Leste, bem cuidado apesar da maresia.
 **Características marcantes:** Lê o diário de inspeção em voz baixa enquanto caminha pelo píer.
 **Personalidade (2):** Conscienciosa, cansada de burocracia, corajosa e dividida entre o dever e a realidade local.
 **Temperamento:** Objetivo e firme, mas acolhedor com civis comuns.
@@ -120,7 +120,7 @@
 **Objetivos imediatos:** Identificar quem está desembarcando caixas sem manifesto na maré baixa.
 **Objetivos de longo prazo:** Chegar a Capitã sem perder a integridade moral.
 **História pessoal:** Ingressou na Marinha para sustentar os pais pescadores após uma tempestade destruir o barco da família.
-**Passado familiar:** Família simples de vila costeira próxima ao East Blue central.
+**Passado familiar:** Família simples de vila costeira próxima ao Mar do Leste central.
 **Relações:** Respeito mútuo com NPC-001 (Dário); correspondência fria com o comando regional.
 **Rivalidades:** Um inspetor superior que só aparece para cobrar taxas extras.
 [mestre] **Segredos:** Já ignorou propositalmente um carregamento ilegal de remédios porque sabia que eram para uma criança doente.
@@ -160,8 +160,8 @@
 **Fraquezas:** Problemas respiratórios crônicos agravados pela fuligem e dificuldade em delegar decisões.
 **Combate:** Força física bruta de ferreiro veterano com marreta de cabo curto (Tier C).
 **Equipamentos:** Marreta de forja, óculos de bronze e apito de turno da cratera.
-**Reputação:** Grande respeitabilidade no South Blue; visto como obstáculo por setores do Governo Mundial.
-**Recursos:** Controle indireto dos maiores alto-fornos do South Blue e 900 milicianos.
+**Reputação:** Grande respeitabilidade no Mar do Sul; visto como obstáculo por setores do Governo Mundial.
+**Recursos:** Controle indireto dos maiores alto-fornos do Mar do Sul e 900 milicianos.
 **Influência:** Alta no mercado mundial de aço naval e pólvora.
 **Situação atual:** Negociando preço de blindagens sob ameaça de bloqueio naval.
 **Possíveis desenvolvimentos:** Pode se tornar patrono industrial de quem resolver a crise de grãos ou enfrentar um golpe interno dentro da própria guilda.
@@ -171,7 +171,7 @@
 `tipo: NPC · coleção: DB.npcs`
 **Onde está:** Tentando descobrir quem mandou o bilhete que salvou sua vida em há algum tempo.
 **Personalidade:** Charmoso, oportunista, covarde diante de violência real e brilhante em ler desespero alheio.
-**Ambição:** Juntar 30.000.000 B$, mudar de rosto/nome e abrir uma pousada legal no East Blue.
+**Ambição:** Juntar 30.000.000 B$, mudar de rosto/nome e abrir uma pousada legal no Mar do Leste.
 **Resumo público:** Charmoso, oportunista, covarde diante de violência real e brilhante em ler desespero alheio.
 [mestre] **Nota secreta:** Sobreviveu ao Incidente do Cais de Vidro (há algum tempo) porque saiu 10 minutos antes após receber um bilhete anônimo (MYS-007).
 **Aparência:** Magro, sorriso fácil, cabelos oleosos penteados para trás, um brinco de ouro pequeno na orelha direita.
@@ -181,20 +181,20 @@
 **Temperamento:** Nervoso sob silêncio longo; sempre tenta preencher o ar com piadas secas.
 **Crenças:** Nenhuma fixa; superstitiona moedas dobradas.
 **Medos:** Ser pego tanto pela Marinha quanto pelos donos verdadeiros das falsificações que repassa.
-**Ambições:** Juntar 30.000.000 B$, mudar de rosto/nome e abrir uma pousada legal no East Blue.
+**Ambições:** Juntar 30.000.000 B$, mudar de rosto/nome e abrir uma pousada legal no Mar do Leste.
 **Objetivos imediatos:** Desovar um lote suspeito de "frutas raras" (falsificações alquímicas) antes que descubram.
 **História pessoal:** Ex-escrivão expulso de banco por adulterar recibos; sobreviveu vendendo boatos confiáveis.
 **Passado familiar:** Nunca conheceu o pai; mãe costureira no cais alagadiço de LOC-002.
 **Relações:** Deve favores à ORG-003; tenta evitar cruzar com NPC-002.
 **Alianças:** Rede informal de atravessadores e informantes portuários.
-**Rivalidades:** Caçadores de fraude e um leiloeiro rival do West Blue.
+**Rivalidades:** Caçadores de fraude e um leiloeiro rival do Mar do Oeste.
 [mestre] **Segredos:** Sobreviveu ao Incidente do Cais de Vidro (há algum tempo) porque saiu 10 minutos antes após receber um bilhete anônimo (MYS-007).
 **Contradições internas:** Trai informações com facilidade, mas ainda envia metade do lucro para a mãe doente em segredo.
 **Competências:** Falsificação de lacres, avaliação rápida de raridades, fuga urbana e leitura emocional.
 **Fraquezas:** Pânico sob ameaça física direta e vício em apostas de dados.
 **Combate:** Nenhum (corre e joga pó de cal nos olhos).
 **Equipamentos:** Lupa de bolso, três passaportes falsos e pequeno vidro de fumaça irritante.
-**Reputação:** Conhecido como "fonte útil mas venenosa" no submundo do West Blue.
+**Reputação:** Conhecido como "fonte útil mas venenosa" no submundo do Mar do Oeste.
 **Recursos:** 1.800.000 B$ escondidos em três cofres alugados e rede de garotos de recado.
 **Situação atual:** Tentando descobrir quem mandou o bilhete que salvou sua vida em há algum tempo.
 **Possíveis desenvolvimentos:** Pode ser peça-chave de um escândalo no Anel Zero, informante arrependido ou vítima de queima de arquivo.
@@ -227,7 +227,7 @@
 **Combate:** Magia defensiva e selos de papel (Tier B).
 **Equipamentos:** Grimório de Três Folhas (arquivo e contenção), lente de aumento e chave hidráulica de nível.
 **Poderes:** SYS-005 (Grimório/Magia — especialidade em preservação, luz e barreiras leves).
-**Reputação:** Uma das maiores eruditas vivas da Grand Line.
+**Reputação:** Uma das maiores eruditas vivas da Grande Linha.
 **Recursos:** Acesso aos arquivos de LOC-005 e respeito de centenas de ex-alunos espalhados pelos mares.
 **Influência:** Alta no meio acadêmico, diplomático e cartográfico.
 **Situação atual:** Investigando a queda suspeita de um elevador hidráulico no mês passado.
@@ -261,7 +261,7 @@
 **Fraquezas:** Pouco tato social e teimosia em vender apenas para quem julga digno.
 **Equipamentos:** Martelo de balanceamento, pedras de amolar raras e katana simples de aço frio.
 **Poderes:** SYS-003 (fluxo mínimo de chakra usado apenas para testar tensão do aço).
-**Reputação:** Cultuada entre espadachins do North Blue.
+**Reputação:** Cultuada entre espadachins do Mar do Norte.
 **Recursos:** Oficina pequena na encosta de LOC-003 e reservas limitadas de aço fino.
 **Situação atual:** Pesquisando ligas com resistência a choque energético.
 **Possíveis desenvolvimentos:** Pode forjar ou reparar armas únicas sob condições narrativas exigentes.
@@ -293,9 +293,9 @@
 **Combate:** Especialista em contenção e véus (Tier A defensivo; B ofensivo).
 **Equipamentos:** Sino de cinza baixa e incenso mineral de contenção.
 **Poderes:** SYS-004 (Energia Amaldiçoada — barreiras e supressão de área).
-**Reputação:** Venerado nas ilhas de feitiçaria da Grand Line.
+**Reputação:** Venerado nas ilhas de feitiçaria da Grande Linha.
 **Recursos:** Mosteiro de LOC-006 e 90 sentinelas monges.
-**Influência:** Espiritual e tática na zona central da Grand Line.
+**Influência:** Espiritual e tática na zona central da Grande Linha.
 **Situação atual:** Reforçando rituais noturnos após vibrações anômalas recentes.
 **Possíveis desenvolvimentos:** Pode orientar personagens sobre como resistir a maldições ou sacrificar o próprio selo para conter uma brecha.
 **harmonizationNote:** Nome fixado como Haruki Nishi (sem colisão com CH-0002 Muneo Iwashita).
@@ -307,7 +307,7 @@
 **Personalidade:** Brilhante, irônico, um pouco paranoico e ferozmente apaixonado por mapas verdadeiros.
 **Ambição:** Mapear a rota segura completa entre as 3 Ilhas Secretas conhecidas por boatos.
 **Resumo público:** Brilhante, irônico, um pouco paranoico e ferozmente apaixonado por mapas verdadeiros.
-[mestre] **Nota secreta:** Possui metade de uma coordenada riscada apontando para uma ilha próxima ao Calm Belt (MYS-002).
+[mestre] **Nota secreta:** Possui metade de uma coordenada riscada apontando para uma ilha próxima ao Cinturão da Calmaria (MYS-002).
 **Aparência:** Olheiras profundas, dedos manchados de nanquim azul, jaqueta remendada cheia de tubos de couro.
 **Vestimentas:** Colete de explorador com bolsos para bússolas e botas impermeáveis gastas.
 **Características marcantes:** Desenha correntes marítimas com o dedo no ar enquanto pensa.
@@ -321,13 +321,13 @@
 **História pessoal:** Foi expulso de uma agência cartográfica oficial após se recusar a apagar uma pequena ilha do desenho.
 **Relações:** Protegido discretamente por NPC-007 (Beatriz); evita qualquer agente naval.
 **Rivalidades:** Cartógrafos oficiais que vendem mapas truncados.
-[mestre] **Segredos:** Possui metade de uma coordenada riscada apontando para uma ilha próxima ao Calm Belt (MYS-002).
+[mestre] **Segredos:** Possui metade de uma coordenada riscada apontando para uma ilha próxima ao Cinturão da Calmaria (MYS-002).
 **Contradições internas:** Quer que o mundo inteiro saiba a verdade, mas vende cópias parciais para pagar comida.
 **Competências:** Navegação celestial, leitura de correntes anômalas, desenho técnico e sobrevivência marítima.
 **Fraquezas:** Pobreza crônica, insônia e tendência a falar demais quando empolgado.
 **Combate:** Muito baixo (pistola velha e conhecimento de fuga).
 **Equipamentos:** Sextante de latão, bússola de dois ponteiros (escondida!) e tubos impermeáveis.
-**Reputação:** "Louco ou gênio" entre navegadores da Grand Line.
+**Reputação:** "Louco ou gênio" entre navegadores da Grande Linha.
 **Influência:** Informacional (valioso para quem deseja navegar fora das rotas oficiais).
 **Situação atual:** Escondido entre os níveis 1 e 2 de LOC-005.
 **Possíveis desenvolvimentos:** Pode ser contratado como navegador temporário, capturado por rivais ou revelar a coordenada decisiva de um arco inteiro.
@@ -359,7 +359,7 @@
 **Fraquezas:** Sobrecarga física constante e recusa em abandonar pacientes mesmo sob ataque.
 **Combate:** Nenhum (defesa com bisturi/sedativos apenas em último caso).
 **Equipamentos:** Maleta cirúrgica completa, frascos de anestésico e caderno de ervas.
-**Reputação:** Quase intocável no South Blue — até piratas costumam respeitar sua bandeira médica.
+**Reputação:** Quase intocável no Mar do Sul — até piratas costumam respeitar sua bandeira médica.
 **Recursos:** Clínica simples em LOC-004 e estoque variável de remédios.
 **Situação atual:** Enfrentando escassez sazonal de ervas limpas.
 **Possíveis desenvolvimentos:** Pode pedir ajuda discreta para buscar suprimentos ou cuidar de ferimentos permanentes graves na tripulação.
@@ -401,7 +401,7 @@
 
 ## base-NPC-013 — Davi Cardoso
 `tipo: NPC · coleção: DB.npcs`
-**Onde está:** Monitorando boatos de um caçador especializado rondando o West Blue.
+**Onde está:** Monitorando boatos de um caçador especializado rondando o Mar do Oeste.
 **Personalidade:** Protetor, cauteloso, firme nas reuniões mas gentil com crianças e feridos.
 **Ambição:** Garantir que as crianças mutantes do refúgio cresçam sem medo de serem caçadas como troféus.
 **Resumo público:** Protetor, cauteloso, firme nas reuniões mas gentil com crianças e feridos.
@@ -415,7 +415,7 @@
 **Ambições:** Garantir que as crianças mutantes do refúgio cresçam sem medo de serem caçadas como troféus.
 **Objetivos imediatos:** Negociar uma remessa discreta de ferro e remédios sem deixar rastro de rota.
 **Objetivos de longo prazo:** Criar uma segunda rota de evacuação marítima de emergência.
-**História pessoal:** Fugiu de uma perseguição no West Blue aos 19 anos; encontrou LOC-008 por acidente em uma tempestade.
+**História pessoal:** Fugiu de uma perseguição no Mar do Oeste aos 19 anos; encontrou LOC-008 por acidente em uma tempestade.
 **Passado familiar:** Perdeu contato com os pais para não colocá-los em perigo.
 **Relações:** Contato de confiança com NPC-011 (Dra. Sílvia).
 **Rivalidades:** Mercenários e colecionadores clandestinos do Novo Mundo.
@@ -427,7 +427,7 @@
 **Poderes:** SYS-006 (Fator Mutante moderado: percepção acústica ampliada + resistência física leve; sem poder destrutivo exagerado).
 **Reputação:** Inexistente no mundo aberto (e ele quer que continue assim).
 **Recursos:** 45 voluntários e toda a rede de passarelas de LOC-008.
-**Situação atual:** Monitorando boatos de um caçador especializado rondando o West Blue.
+**Situação atual:** Monitorando boatos de um caçador especializado rondando o Mar do Oeste.
 **Possíveis desenvolvimentos:** Pode se tornar abrigo seguro temporário para fugitivos ou precisar evacuar toda a vila às pressas.
 <!-- dados: {"_col":"DB.npcs","_ord":12,"id":"NPC-013","type":"NPC","name":"Davi Cardoso","role":"Coordenador do Refúgio de Raiz-Dura","fullName":"Davi Lucas Cardoso","age":"37 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Davi Lucas Cardoso","Idade":"37 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"Paciente e desconfiado de forasteiros.","Valores":"§Valores","Crenças":"Pacto do Sangue Mutável.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"Rede do Abrigo Verde (ORG-006).","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"Lutador ágil de emboscada (Tier B).","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"Comunitária local.","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
 
@@ -467,7 +467,7 @@
 ## base-CHAR-001 — Caio Valença
 `tipo: CHAR · coleção: DB.chars`
 **Papel:** Rival / Capitão Independente em Ascensão
-**Onde está:** Navegando entre o West Blue e a entrada da Grand Line.
+**Onde está:** Navegando entre o Mar do Oeste e a entrada da Grande Linha.
 **Personalidade:** Estratégico, orgulhoso sem ser tolo, curioso sobre história antiga e seletivo sobre quem confia.
 **Ambição:** Mapear rotas independentes e conquistar nome real sem virar peça de Imperador nem cão de Corsário do Governo.
 **Resumo público:** Estratégico, orgulhoso sem ser tolo, curioso sobre história antiga e seletivo sobre quem confia.
@@ -478,11 +478,11 @@
 **Personalidade (2):** Estratégico, orgulhoso sem ser tolo, curioso sobre história antiga e seletivo sobre quem confia.
 **Temperamento:** Calculista em público, impulsivo apenas quando ferem sua tripulação.
 **Valores:** Liberdade própria sem se curvar a imperadores ou almirantes; desprezo por crueldade gratuita contra civis.
-**Medos:** Repetir o erro do irmão mais velho, que morreu tentando cruzar a Grand Line sem preparo nem informação.
+**Medos:** Repetir o erro do irmão mais velho, que morreu tentando cruzar a Grande Linha sem preparo nem informação.
 **Ambições:** Mapear rotas independentes e conquistar nome real sem virar peça de Imperador nem cão de Corsário do Governo.
-**Objetivos imediatos:** Reunir suprimentos em LOC-002 e validar um mapa parcial da entrada da Grand Line.
+**Objetivos imediatos:** Reunir suprimentos em LOC-002 e validar um mapa parcial da entrada da Grande Linha.
 **Objetivos de longo prazo:** Descobrir o que causou o naufrágio da frota do irmão perto da fronteira do Novo Mundo.
-**História pessoal:** Começou como imediato de um pequeno barco mercante no South Blue; formou seu próprio bando pequeno aos 22 anos.
+**História pessoal:** Começou como imediato de um pequeno barco mercante no Mar do Sul; formou seu próprio bando pequeno aos 22 anos.
 **Passado familiar:** Família de carpinteiros navais; irmão desaparecido há 4 anos.
 **Relações:** Conhece NPC-005 de vista; mantém respeito competitivo com outros capitães independentes.
 **Alianças:** Pequena tripulação leal (6 pessoas, nenhuma lendária).
@@ -494,9 +494,9 @@
 **Combate:** Rival escalável (começa Tier C e evolui organicamente por treinamento e cicatrizes reais).
 **Equipamentos:** Espada de bom aço temperado, luneta antiga e diário do irmão.
 **Poderes:** Nenhum no início (candidato futuro a Haki básico apenas em arcos avançados, nunca grátis).
-**Reputação:** Recompensa inicial modesta em crescimento fora do East Blue.
+**Reputação:** Recompensa inicial modesta em crescimento fora do Mar do Leste.
 **Recursos:** 1 brigue bem cuidado e fundos apertados.
-**Situação atual:** Navegando entre o West Blue e a entrada da Grand Line.
+**Situação atual:** Navegando entre o Mar do Oeste e a entrada da Grande Linha.
 **Possíveis desenvolvimentos:** Pode ser aliado circunstancial, rival recorrente, ou acabar derrotado e transformado por uma perda séria longe da câmera.
 <!-- dados: {"_col":"DB.chars","_ord":0,"id":"CHAR-001","type":"CHAR","name":"Caio Valença","role":"§Papel","fullName":"Caio Henrique Valença","age":"24 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Caio Henrique Valença","Idade":"24 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Pragmatismo do mar.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"Pequena e crescente.","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
 
@@ -537,4 +537,4 @@
 **Possíveis desenvolvimentos:** Seu arco acompanha a criação futura e rigorosa da única Manopla Arcana (1/1), preservando integralmente a trava canônica de que ela não está pronta no início da campanha.
 **Harmonização canônica:** Decisão canônica confirmada: Helena Mourão (27a) atua como mentora técnica e autora do protótipo descartado em LOC-012. A tripulante canônica Mina Forja-Fina (19a, vaga #5 · Prodígio da Manopla) herda e concluirá a única Manopla Arcana (1/1) em arcos futuros.
 **harmonizationNote:** Decisão canônica confirmada: Helena Mourão (27a) atua como mentora técnica e autora do protótipo descartado em LOC-012. A tripulante canônica Mina Forja-Fina (19a, vaga #5 · Prodígio da Manopla) herda e concluirá a única Manopla Arcana (1/1) em arcos futuros.
-<!-- dados: {"_col":"DB.chars","_ord":1,"id":"CHAR-002","type":"CHAR","name":"Helena Mourão","role":"§Papel","fullName":"Helena Duarte Mourão","age":"27 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Helena Duarte Mourão","Idade":"27 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"§Crenças","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"Filha de relojoeiros do East Blue.","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"§Influência","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos","Harmonização canônica":"§Harmonização canônica"},"harmonizationNote":"§harmonizationNote","linkedCrewCanon":"Mina Forja-Fina (19a)"} -->
+<!-- dados: {"_col":"DB.chars","_ord":1,"id":"CHAR-002","type":"CHAR","name":"Helena Mourão","role":"§Papel","fullName":"Helena Duarte Mourão","age":"27 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Helena Duarte Mourão","Idade":"27 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"§Crenças","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"Filha de relojoeiros do Mar do Leste.","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"§Influência","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos","Harmonização canônica":"§Harmonização canônica"},"harmonizationNote":"§harmonizationNote","linkedCrewCanon":"Mina Forja-Fina (19a)"} -->

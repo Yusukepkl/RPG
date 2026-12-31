@@ -6,7 +6,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 ## DET-HIS-01 — A Era dos Primeiros Cartéis da Neblina
 `cultura: Portos de Detetives (DC / Vertigo) · era: era-01 · coleção: DETETIVES_HISTORIA`
 **Era:** era-01
-**Resumo:** Mercadores ricos e antigos capitães ergueram docas altas de pedra no West Blue cercando a Baía da Gárgula.
+**Resumo:** Mercadores ricos e antigos capitães ergueram docas altas de pedra no Mar do Oeste cercando a Baía da Gárgula.
 **Guerras e viradas:** O excesso de impostos criou gangues de armazém que logo compraram juízes e fiscais.
 **Quedas e cicatrizes:** Pequenos bairros de pescadores ficaram presos entre dívidas e proteção paga.
 **Figuras marcantes:** Famílias mercantis antigas e primeiros juízes do porto.

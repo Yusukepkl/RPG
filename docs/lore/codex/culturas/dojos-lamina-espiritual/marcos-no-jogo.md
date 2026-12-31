@@ -1,7 +1,7 @@
 # Marcos no jogo: Dojôs da Lâmina Espiritual (Bleach)
 
 ## MARCO-4-1 — O sino que tocou para um vivo
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · coleção: CULTURE_MILESTONES`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Norte · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Em {ilha}, uma aprendiz tocou o sino dos mortos para um homem que respirava. O homem levantou, e agora querem julgar a moça.
 [mestre] **Sinal:** Um marinheiro muito vivo come arroz ao lado do próprio caixão. A aprendiz que o acordou espera sentada, de cabeça baixa. {1} lhe trouxe um bolo de peixe com geleia, e {2} lê o regulamento pela terceira vez.
 [mestre] **Fim padrão 1:** {2} acha a emenda falsa no regulamento de {ilha}, e a aprendiz sai livre. O ancião que escreveu a emenda pede licença de saúde.
@@ -13,10 +13,10 @@
 [mestre] **Lucrar 1:** Vender almofada e chá para quem veio ver
 [mestre] **Lucrar 3:** O julgamento se arrasta, e o chá também. {3} deve três xícaras.
 [mestre] **Assistir 1:** Sentar atrás do caixão, onde sobrou lugar
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":18,"key":"4-1","culture":4,"n":1,"title":"O sino que tocou para um vivo","region":"North Blue","figures":["CAN-ORIHIME-INOUE","CAN-URYU-ISHIDA","CAN-IKKAKU-MADARAME"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",[]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:levante:4","heat:fac-mar:1"]],"ajudar":["Procurar quem viu o marinheiro respirar","Ancião não gosta de testemunha","dia","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","O homem que voltou conhece meio mundo","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Tribunal tem hora para acabar","§Lucrar 3"],"assistir":["§Assistir 1","O marinheiro oferece arroz. Está bom."]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":18,"key":"4-1","culture":4,"n":1,"title":"O sino que tocou para um vivo","region":"Mar do Norte","figures":["CAN-ORIHIME-INOUE","CAN-URYU-ISHIDA","CAN-IKKAKU-MADARAME"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",[]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:levante:4","heat:fac-mar:1"]],"ajudar":["Procurar quem viu o marinheiro respirar","Ancião não gosta de testemunha","dia","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","O homem que voltou conhece meio mundo","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Tribunal tem hora para acabar","§Lucrar 3"],"assistir":["§Assistir 1","O marinheiro oferece arroz. Está bom."]}} -->
 
 ## MARCO-4-2 — As espadas que não dormem
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Estão vendendo espada barata em {ilha}. Corta que é uma beleza, e o dono não dorme mais.
 [mestre] **Sinal:** O cais está cheio de gente de olho aberto demais, cada um abraçado a uma espada nova. A água congelou em volta de uma gruta. {1} mede o gelo com o pé e diz que aquele frio não é dele.
 [mestre] **Se o anterior mudou 1:** O marinheiro que voltou do caixão contou onde fica a gruta.
@@ -30,10 +30,10 @@
 [mestre] **Atrapalhar 4:** {3} paga com uma das espadas. De noite, ela arranha a bainha.
 [mestre] **Lucrar 3:** O metal queima de tão gelado. O ferreiro da vila cruza a rua para não olhar.
 [mestre] **Assistir 1:** Vigiar o sono dos que já largaram a espada
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":19,"key":"4-2","culture":4,"n":2,"title":"As espadas que não dormem","region":"Grand Line","figures":["CAN-TOSHIRO-HITSUGAYA","CAN-RUKIA-KUCHIKI","ANT-04","CAN-RENJI-ABARAI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-mar:1"]],"melhor":["§Fim melhor 1",["paz","fora:ANT-04"]],"pior":["§Fim pior 1",["shock:ataque:6","ferido:CAN-TOSHIRO-HITSUGAYA"]],"ajudar":["§Ajudar 1","Quem não dorme há dias não sente dor","ferida","§Ajudar 4"],"atrapalhar":["Avisar o vendedor que a patrulha vem aí","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Catar o metal frio que a maré deixa","Ferreiro honesto não compra","§Lucrar 3"],"assistir":["§Assistir 1","Uma cidade roncando faz barulho de mar."]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":19,"key":"4-2","culture":4,"n":2,"title":"As espadas que não dormem","region":"Grande Linha","figures":["CAN-TOSHIRO-HITSUGAYA","CAN-RUKIA-KUCHIKI","ANT-04","CAN-RENJI-ABARAI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-mar:1"]],"melhor":["§Fim melhor 1",["paz","fora:ANT-04"]],"pior":["§Fim pior 1",["shock:ataque:6","ferido:CAN-TOSHIRO-HITSUGAYA"]],"ajudar":["§Ajudar 1","Quem não dorme há dias não sente dor","ferida","§Ajudar 4"],"atrapalhar":["Avisar o vendedor que a patrulha vem aí","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Catar o metal frio que a maré deixa","Ferreiro honesto não compra","§Lucrar 3"],"assistir":["§Assistir 1","Uma cidade roncando faz barulho de mar."]}} -->
 
 ## MARCO-4-3 — O gato que come registros
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** O Governo quer anotar o nome de toda espada em {ilha}. Toda noite, some uma página do livro.
 [mestre] **Sinal:** Um agente de terno branco guarda um livro enorme com a cara de quem não dorme. No mastro acima dele, {1} lambe a pata em forma de gato. Tem um pedaço de papel no bigode.
 [mestre] **Se o anterior mudou 1:** Quem voltou a dormir depois da gruta espalha a história do gato rindo.
@@ -46,7 +46,7 @@
 [mestre] **Lucrar 1:** Levar espada para fora da ilha, dentro de atum
 [mestre] **Lucrar 3:** O peixe mais caro da história da ilha. Chega fedendo e afiado.
 [mestre] **Assistir 2:** O gato pisca para o bando. Gato não pisca assim.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":20,"key":"4-3","culture":4,"n":3,"title":"O gato que come registros","region":"Grand Line","figures":["CAN-YORUICHI-SHIHOIN","CAN-KISUKE-URAHARA","CAN-RUKIA-KUCHIKI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-gov-cp:1"]],"melhor":["§Fim melhor 1",["paz","heat:fac-gov-cp:1","people:fac-rev:1"]],"pior":["§Fim pior 1",["shock:levante:4","people:fac-gov-cp:2","fora:CAN-YORUICHI-SHIHOIN"]],"ajudar":["Fazer barulho na baía na hora certa","O barulho tem o nome do bando","nome","§Ajudar 4"],"atrapalhar":["Contar ao agente que o gato fala","Ninguém corre mais que esse gato","ferida","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Atum que tilinta chama atenção","§Lucrar 3"],"assistir":["Deitar no convés e vigiar o mastro","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":20,"key":"4-3","culture":4,"n":3,"title":"O gato que come registros","region":"Grande Linha","figures":["CAN-YORUICHI-SHIHOIN","CAN-KISUKE-URAHARA","CAN-RUKIA-KUCHIKI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-gov-cp:1"]],"melhor":["§Fim melhor 1",["paz","heat:fac-gov-cp:1","people:fac-rev:1"]],"pior":["§Fim pior 1",["shock:levante:4","people:fac-gov-cp:2","fora:CAN-YORUICHI-SHIHOIN"]],"ajudar":["Fazer barulho na baía na hora certa","O barulho tem o nome do bando","nome","§Ajudar 4"],"atrapalhar":["Contar ao agente que o gato fala","Ninguém corre mais que esse gato","ferida","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Atum que tilinta chama atenção","§Lucrar 3"],"assistir":["Deitar no convés e vigiar o mastro","§Assistir 2"]}} -->
 
 ## MARCO-4-4 — A lei mais velha do pátio
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -98,7 +98,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":23,"key":"4-6","culture":4,"n":6,"title":"A voz da cadeira","region":"Inferno","figures":["CAN-SOSUKE-AIZEN","CAN-ICHIGO-KUROSAKI","CAN-BYAKUYA-KUCHIKI","CAN-KENPACHI-ZARAKI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-gov:1"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:9","heat:fac-gov:2","ferido:CAN-BYAKUYA-KUCHIKI"]],"ajudar":["§Ajudar 1","A voz não precisa de ouvido","ferida","§Ajudar 4"],"atrapalhar":["Sentar e ouvir a proposta do preso","Ele já sabia que o bando vinha","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","O mapa tem a letra do preso","§Lucrar 3"],"assistir":["Ficar no corredor, cantando alto","§Assistir 2"]}} -->
 
 ## DOJ-MAR-01 — O Velório das Lanternas Molhadas
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · figuras: DOJ-CAN-isane-kotetsu, DOJ-ORG-04 · coleção: DOJOS_MARCOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Leste · figuras: DOJ-CAN-isane-kotetsu, DOJ-ORG-04 · coleção: DOJOS_MARCOS`
 [mestre] **Boato:** Contam que um nevoeiro frio parou sobre os canais de {ilha} apagando as luzes do velório inteiro.
 [mestre] **Sinal:** Barcos baixos alinham lanternas brancas em {ilha}; {1} confere os amuletos enquanto {2} acende pires de óleo.
 [mestre] **Fim padrão 1:** A vigília de {ilha} atravessa a noite sem perdas e os pescadores retomam a maré.
@@ -114,7 +114,7 @@
 [mestre] **Assistir 2:** Dá para sentir quanto peso um adeus bem feito carrega no mar.
 
 ## DOJ-MAR-02 — A Disputa da Forja Silenciosa
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · figuras: DOJ-CAN-soifon, DOJ-ORG-12 · coleção: DOJOS_MARCOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Norte · figuras: DOJ-CAN-soifon, DOJ-ORG-12 · coleção: DOJOS_MARCOS`
 [mestre] **Boato:** Ferreiros dizem que carregadores estranhos tentaram comprar aço raro de {ilha} antes da manhã.
 [mestre] **Sinal:** Bigornas param em silêncio em {ilha}; {1} observa do telhado enquanto {2} fecha o depósito de barras.
 [mestre] **Fim padrão 1:** O aço de {ilha} segue dividido entre contratos antigos sem briga aberta.
@@ -146,7 +146,7 @@
 [mestre] **Assistir 2:** Mesmo em terras ásperas alguns ainda guardam palavra dada.
 
 ## DOJ-MAR-04 — O Sino de Cinza no Portal
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · figuras: DOJ-CAN-shunsui-kyoraku, DOJ-ORG-28 · coleção: DOJOS_MARCOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · figuras: DOJ-CAN-shunsui-kyoraku, DOJ-ORG-28 · coleção: DOJOS_MARCOS`
 [mestre] **Boato:** Marinheiros juram ter ouvido o sino antigo de {ilha} bater sem nenhum vento forte.
 [mestre] **Sinal:** Cinza fina cai parada sobre as lajes de {ilha}; {1} inclina o chapéu atento enquanto {2} checa as trancas.
 [mestre] **Fim padrão 1:** Os guardas reforçam as rondas de {ilha} esperando a maré baixar.

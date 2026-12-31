@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## CON-SUB-escola-de-toquio-cais — Mosteiro Costeiro de Tókio
-`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mosteiro Costeiro de Tókio · tier: C–A · coleção: CONVENTOS_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mosteiro Costeiro de Tókio · tier: C–A · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Reitoria prática ligada ao corpo docente e aos exorcistas de campo que patrulham o porto.
 **Costumes:** Conferir o nível da névoa antes do jantar, registrar cada chamado em caderno numerado e nunca deixar aprendiz sair sozinho.
 **Crenças:** Fé realista de que salvar um inocente hoje evita uma maldição mais forte na próxima lua.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Tokyo_Jujutsu_High
 
 ## CON-SUB-escola-de-quioto-nevoa — Convento da Colégio do Sino Calado
-`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Colégio do Sino Calado · tier: C–B · coleção: CONVENTOS_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Colégio do Sino Calado · tier: C–B · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Direção tradicional alinhada às velhas famílias e às regras rígidas de grau e linhagem.
 **Costumes:** Reverenciar os sinos antes de entrar no pátio, falar sem pressa com veteranos e guardar talismãs dobrados em pano escuro.
 **Crenças:** Respeito à ordem antiga: quem ignora os ritos abre espaço para o desastre coletivo.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Kyoto_Jujutsu_High
 
 ## CON-SUB-clero-tengen-tumbas — Clero das Tumbas e Guardiões
-`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Clero das Tumbas e Guardiões · tier: A–SS · coleção: CONVENTOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Clero das Tumbas e Guardiões · tier: A–SS · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Câmara fechada de monges dedicados a manter estáveis as grandes barreiras costeiras do mundo.
 **Costumes:** Caminhar descalço sobre a laje fria, manter votos de silêncio por semanas e jamais acender fogo aberto no subsolo.
 **Crenças:** Veneração silenciosa à figura imortal que segura a trama das cortinas contra o colapso.
@@ -46,7 +46,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Yorimasa
 
 ## CON-SUB-cla-zenin-marcial — Casa Zenin dos Portos Armados
-`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Zenin dos Portos Armados · tier: B–S · coleção: CONVENTOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Zenin dos Portos Armados · tier: B–S · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Chefia patriarcal severa decidida pelo domínio das técnicas herdadas e pela força do braço.
 **Costumes:** Treinar armas brancas todo amanhecer, medir convidados pelo poder e trancar arquivos atrás de três chaves.
 **Crenças:** Convicção dura de que só o sangue forte merece conduzir o depósito de ferramentas malditas.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Zenin_Clan
 
 ## CON-SUB-cla-gojo-luz — Casa Gojo da Vigília Clara
-`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Gojo da Vigília Clara · tier: A–SSS · coleção: CONVENTOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Gojo da Vigília Clara · tier: A–SSS · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Casa discreta sustentada pelo prestígio único de seu líder e por acordos de proteção diplomática.
 **Costumes:** Manter os portões quase sempre quietos, pagar dívidas sem alarde e evitar aparecer em disputas pequenas.
 **Crenças:** Ideia de equilíbrio natural: o nascimento de um prodígio raro muda o peso de todo o oceano.
@@ -74,12 +74,12 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Gojo_Clan
 
 ## CON-SUB-cla-kamo-sangue — Casa Kamo do Sangue Antigo
-`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Kamo do Sangue Antigo · tier: B–A · coleção: CONVENTOS_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Kamo do Sangue Antigo · tier: B–A · coleção: CONVENTOS_SUBCULTURAS`
 **Governo:** Conselho conservador de linhagem que ocupa cadeiras decisivas junto ao Alto Conselho.
 **Costumes:** Respeitar a árvore da família acima de amizades pessoais, manter panos vermelhos nas festas e cuidar de bolsas seladas.
 **Crenças:** Valorização da pureza ritual e do dever herdado como espinha dorsal da segurança portuária.
 **Tribos e grupos:** Manipuladores de sangue, escribas formais, juízes religiosos e guardas de túnica vermelha.
-**Cidades e portos:** Santuário de Kamo e tribunais internos do West Blue.
+**Cidades e portos:** Santuário de Kamo e tribunais internos do Mar do Oeste.
 **Festas:** Vigília do Estandarte Carmesim e leitura anual dos nomes antigos.
 **Culinária:** Caldos encorpados de raízes vermelhas, chá forte de hibisco seco e bolos de arroz.
 **Roupas:** Quimonos vermelhos e pretos alinhados com faixas largas e mangas presas por botão.

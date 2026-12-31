@@ -1,9 +1,9 @@
 # Marcos da Cultura: Clãs de Selos & Névoa Costeira
 
 ## Resumo
-- Seis grandes marcos em ordem que movem os clãs de selos pelo North Blue, Grand Line e Novo Mundo, mesmo sem o capitão.
+- Seis grandes marcos em ordem que movem os clãs de selos pelo Mar do Norte, Grande Linha e Novo Mundo, mesmo sem o capitão.
 - Inspiram-se nas viradas clássicas da tradição ninja reimaginadas para ilhas de névoa, rotas navais, eclusas e arquivos de selo.
-- Começam no bloqueio da ponte do North Blue e avançam até a guerra fria contra a Irmandade do Saco de Cinzas e o pacto entre ilhas no Novo Mundo.
+- Começam no bloqueio da ponte do Mar do Norte e avançam até a guerra fria contra a Irmandade do Saco de Cinzas e o pacto entre ilhas no Novo Mundo.
 - Cruzam diretamente com a **Marinha**, a **Rede do Lacre**, os **Reinos de Grimórios** e os **Dojôs da Lâmina Espiritual**.
 - Todo marco traz sinais prévios (boato, manchete e detalhe de cais) para a tripulação decidir se vai ou ignora.
 - Nenhum marco obriga participação: se o capitão seguir outro rumo, o desfecho padrão roda e altera mapas e facções.
@@ -13,31 +13,31 @@
 - Blocos de até 300 palavras pensados para consulta direta da IA narradora em campanha.
 
 ## Marco 1 — A quebra da Ponte da Névoa
-**Região:** North Blue (Ponte da Geada Cinzenta e Arquipélago de Névoa-Tinta) · **Faixa de rank:** D–B · **Envolvidos:** **Genji Sakuma** (B), **Hanae Tanabe** (C), **Kaori Takeda** (`NPC-003`, A, Ordem dos Selos Ocultos) e um cartel naval ligado à **Rede do Lacre**.
+**Região:** Mar do Norte (Ponte da Geada Cinzenta e Arquipélago de Névoa-Tinta) · **Faixa de rank:** D–B · **Envolvidos:** **Genji Sakuma** (B), **Hanae Tanabe** (C), **Kaori Takeda** (`NPC-003`, A, Ordem dos Selos Ocultos) e um cartel naval ligado à **Rede do Lacre**.
 **Antes no mundo:** Início da campanha; o cartel contrata desertores da névoa para monopolizar o pedágio entre as ilhas frias.
-**Sinais antes:** *Boato:* barqueiros juram que a ponte nova nunca abre sem sangue no gelo. *Manchete:* "NEVOEIRO FECHA TRÊS DOCAS NO NORTH BLUE". *No porto:* guardas da Ordem queimam cartas de embarque molhadas de salmoura.
+**Sinais antes:** *Boato:* barqueiros juram que a ponte nova nunca abre sem sangue no gelo. *Manchete:* "NEVOEIRO FECHA TRÊS DOCAS NO MAR DO NORTE". *No porto:* guardas da Ordem queimam cartas de embarque molhadas de salmoura.
 **Sem o capitão:** O cartel tenta trair Genji Sakuma na inauguração; Genji Sakuma e Hanae Tanabe caem levando o chefe do cartel, e a Ordem retoma a ponte.
 **Outros 2 desfechos:** (1) Genji Sakuma escapa ferido com Hanae Tanabe e passa a cobrar proteção em rotas vizinhas; (2) o cartel vence com reforço da Rede do Lacre e dobra taxas no canal.
 **Entradas e preços:** *Ajudar:* apoiar a Ordem contra o cartel, pagando com combate duro na neblina. *Atrapalhar:* sabotar os pilares da ponte, atraindo caçada dos clãs. *Lucrar:* furar o bloqueio vendendo lenha e sal caros, perdendo confiança local. *Assistir:* esperar a poeira baixar, pagando dias extras ancorado.
-**O que muda depois:** Se a Ordem vence, o tráfego do North Blue normaliza e Kaori sobe em prestígio; Genji Sakuma e Hanae Tanabe somem ou viram desertores foragidos.
+**O que muda depois:** Se a Ordem vence, o tráfego do Mar do Norte normaliza e Kaori sobe em prestígio; Genji Sakuma e Hanae Tanabe somem ou viram desertores foragidos.
 
 ## Marco 2 — Os exames do cais fechado
-**Região:** Grand Line — Paraíso (ilhas de floresta dos clãs) · **Faixa de rank:** B–S · **Envolvidos:** **Seiji Okada** (S), **Renzo Shimada** (B), **Koji Hayakawa** (B), **Yumi Morita** (B), **Nabil Darwish** (S) e agentes infiltrados de **Kyosuke Sawada** (SS, atuando por enviados B–A) junto à **Polícia Secreta do Governo** observando de longe.
+**Região:** Grande Linha — Paraíso (ilhas de floresta dos clãs) · **Faixa de rank:** B–S · **Envolvidos:** **Seiji Okada** (S), **Renzo Shimada** (B), **Koji Hayakawa** (B), **Yumi Morita** (B), **Nabil Darwish** (S) e agentes infiltrados de **Kyosuke Sawada** (SS, atuando por enviados B–A) junto à **Polícia Secreta do Governo** observando de longe.
 **Antes no mundo:** Marco 1 resolvido; a Ordem convoca provas conjuntas entre ilhas para testar jovens e negociar escoltas com reinos vizinhos.
-**Sinais antes:** *Boato:* navios cheios de aprendizes de três ilhas diferentes atracam sob escolta pesada. *Manchete:* "CLÃS ABREM PROVAS DE SELO NA GRAND LINE". *No porto:* selos frescos de alerta cobrem até postes de amarração.
+**Sinais antes:** *Boato:* navios cheios de aprendizes de três ilhas diferentes atracam sob escolta pesada. *Manchete:* "CLÃS ABREM PROVAS DE SELO NA GRANDE LINHA". *No porto:* selos frescos de alerta cobrem até postes de amarração.
 **Sem o capitão:** Os enviados de Kyosuke Sawada sabotam a etapa final no porto; Nabil Darwish perde o controle por minutos, Seiji Okada e Renzo Shimada contêm o estrago e o conselho descobre a infiltração.
 **Outros 2 desfechos:** (1) A sabotagem é exposta antes do gongo e Nabil Darwish sai aliado firme das ilhas de floresta; (2) parte do arquivo de selos é roubada e vai parar na Polícia Secreta do Governo.
 **Entradas e preços:** *Ajudar:* vigiar o perímetro contra infiltrados, arriscando ferida grave. *Atrapalhar:* vender passes falsos para espiões, comprando briga com Seiji Okada. *Lucrar:* apostar nas provas e vender remédios, pagando multa se pego. *Assistir:* acompanhar da muralha, perdendo chance de aliança.
 **O que muda depois:** Renzo Shimada ganha fama de estrategista; Nabil Darwish muda de postura hostil para aliado confiável; Kyosuke Sawada vira alvo prioritário no Paraíso.
 
 ## Marco 3 — O pacto das areias e das flores
-**Região:** Grand Line — Paraíso (Reino das Dunas de Areia Viva) · **Faixa de rank:** B–S · **Envolvidos:** **Nabil Darwish** (S), **Takeshi Oshiro** (S), **Seiji Okada** (S) e piratas de **Reinos de Grimórios** (magos renegados rank B–A) tentando roubar o reservatório de água selada.
+**Região:** Grande Linha — Paraíso (Reino das Dunas de Areia Viva) · **Faixa de rank:** B–S · **Envolvidos:** **Nabil Darwish** (S), **Takeshi Oshiro** (S), **Seiji Okada** (S) e piratas de **Reinos de Grimórios** (magos renegados rank B–A) tentando roubar o reservatório de água selada.
 **Antes no mundo:** Marco 2 concluído; a seca aperta no trecho central e magos desertores oferecem chuva artificial em troca de controle das eclusas.
 **Sinais antes:** *Boato:* mercadores dizem que as comportas do deserto estão guardadas dia e noite. *Manchete:* "MAGOS RENEGADOS AMEAÇAM ECLUSAS DAS DUNAS". *No porto:* nuvens baixas cheirando a ozônio giram sobre barris vazios.
 **Sem o capitão:** Os renegados invadem a barragem; Nabil Darwish segura a muralha de areia enquanto Guy e Seiji Okada quebram o cerco, selando pacto permanente entre as ilhas de selo e o deserto.
 **Outros 2 desfechos:** (1) A barragem racha e o porto seco passa semanas racionando água; (2) os renegados fogem levando plantas das eclusas, que reaparecem nas mãos da Marinha.
 **Entradas e preços:** *Ajudar:* defender as comportas sob chuva mágica, pagando dano no equipamento. *Atrapalhar:* abrir uma comporta lateral para forçar rendição, virando inimigo de Nabil Darwish. *Lucrar:* transportar água doce de ilhas vizinhas a preço alto, sofrendo boicote posterior. *Assistir:* zarpar antes da tempestade, perdendo abrigo futuro no deserto.
-**O que muda depois:** Nabil Darwish consolida liderança na Grand Line; rotas entre ilhas de floresta e deserto ficam seguras e baratas.
+**O que muda depois:** Nabil Darwish consolida liderança na Grande Linha; rotas entre ilhas de floresta e deserto ficam seguras e baratas.
 
 ## Marco 4 — A caçada da capa de nuvens
 **Região:** Novo Mundo (rotas entre ilhas de selo e portos neutros) · **Faixa de rank:** A–SSS · **Envolvidos:** **Goro Ishida** (SS), **Daigo Mizuno** (S), **Tetsuo Kagawa** (SS) e escoltas da **Marinha** tentando interceptar a **Irmandade do Saco de Cinzas**.
@@ -64,4 +64,4 @@
 **Sem o capitão:** Naruto e Nabil Darwish convencem o conselho a abrir rotas comerciais e aposentar a caça cega a desertores menores, enquanto a Marinha aceita reconhecer a autonomia das ilhas.
 **Outros 2 desfechos:** (1) A cúpula quebra após provocação militar e as ilhas se fecham em isolamento armado; (2) Sasuke impõe um acordo duro sem participação da Marinha, criando tensão naval.
 **Entradas e preços:** *Ajudar:* garantir segurança no cais durante a assinatura, pagando vigília exaustiva. *Atrapalhar:* vazar segredos antigos na mesa, derrubando a paz. *Lucrar:* fechar contratos de frete exclusivos na abertura das rotas, pagando taxas adiantadas. *Assistir:* esperar o resultado e navegar no novo mapa.
-**O que muda depois:** O North Blue e as ilhas de selo do Novo Mundo abrem comércio estável; a Ordem dos Selos Ocultos troca perseguição interna por defesa conjunta do mar.
+**O que muda depois:** O Mar do Norte e as ilhas de selo do Novo Mundo abrem comércio estável; a Ordem dos Selos Ocultos troca perseguição interna por defesa conjunta do mar.

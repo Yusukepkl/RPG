@@ -1,7 +1,7 @@
 # Códex de Poder: Conventos de Barreiras & Votos (Energia Amaldiçoada)
 
 ## Resumo
-- Cultura de escolas de feitiçaria e santuários no **West Blue**, na **Grand Line**, no **Portal do Inferno** e no **Inferno**.
+- Cultura de escolas de feitiçaria e santuários no **Mar do Oeste**, na **Grande Linha**, no **Portal do Inferno** e no **Inferno**.
 - **Energia Amaldiçoada (`Juryoku`)** nasce de emoções negativas (medo, luto, raiva); vazada por civis em portos cheios, fermenta em **maldições** invisíveis.
 - Feiticeiros contêm essa energia dentro do corpo para reforçar golpes, erguer barreiras e ativar uma **Técnica Inata** única gravada desde a infância.
 - Assinatura na prosa: cheiro de ferro na boca, sombra no lugar errado, lanterna que escurece sem vento e cansaço que pesa na alma.
@@ -53,7 +53,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 | **1** | Desperto | Enxerga maldições, contém o vazamento emocional e reforça punhos ou uma arma simples. | Meses de disciplina emocional e controle de fluxo (ou imbuindo uma lâmina diariamente). |
 | **2** | Treinado | Fluxo corporal uniforme sem atraso, **Cortinas**, barreiras básicas e uso constante da **Técnica Inata**. | Anos de convento e exorcismos reais; a técnica nasce na infância, mas dominá-la cobra prática dura. |
 | **3** | Veterano | Extensões da técnica, **Votos Vinculantes** estratégicos, técnicas antidomínio e possível **Lampejo Negro**. | Anos enfrentando maldições inteligentes; o primeiro Lampejo Negro eleva permanentemente o domínio do fluxo. |
-| **4** | Mestre | **Técnica Reversa** (cura própria e raramente de outros), Reversão de Técnica, subtração de selos ou Domínio incompleto. | Muitos só despertam Técnica Reversa à beira da morte ou em batalhas duras da Grand Line. |
+| **4** | Mestre | **Técnica Reversa** (cura própria e raramente de outros), Reversão de Técnica, subtração de selos ou Domínio incompleto. | Muitos só despertam Técnica Reversa à beira da morte ou em batalhas duras da Grande Linha. |
 | **5** | Lendário *(topo)* | **Expansão de Domínio** completa (ou barreira aberta), múltiplos votos em luta ou Restrição Celestial / manipulação da alma no auge. | Apenas uma fração mínima chega aqui, forjada no Novo Mundo ou junto ao Inferno. |
 
 `[adaptação]` **Ritmo na narração:** sem salto de anos; técnica inata não se troca; fechar Domínio deixa a técnica apagada por momentos decisivos (forçar cura cerebral para resetá-la causa lesão severa); Lampejo Negro nunca é escolha garantida.
@@ -64,7 +64,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 - **Traços especiais:** casos raríssimos nascem com energia de textura áspera ou eletrificada, difícil de bloquear com reforço comum.
 - **Restrição Celestial (`Ten'yo Jubaku`):** voto de nascimento irremovível. Ter **zero absoluto** de energia em troca de corpo de aço, sentidos aguçados e invisibilidade a barreiras/domínios tem **apenas dois registros históricos** (Daisuke Taniguchi e Ayumi Hasegawa). O inverso (corpo gravemente debilitado por alcance imenso) é igualmente raro.
 - **Técnica Reversa e Domínio:** curar terceiros com Energia Positiva tem apenas três usuários vivos na wiki; a maioria dos veteranos nunca completa um Domínio letal; abrir mais de uma vez ao dia ou usar barreira aberta pertence ao rank SSS.
-- **Relíquias:** maldições de medos coletivos e objetos indestrutíveis (como os dedos de Reizan) são ameaças de Grand Line, Novo Mundo e Inferno.
+- **Relíquias:** maldições de medos coletivos e objetos indestrutíveis (como os dedos de Reizan) são ameaças de Grande Linha, Novo Mundo e Inferno.
 
 ## Quem afeta quem — Maldições, Barreiras e Anulações
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Jujutsu Kaisen Wiki:
@@ -75,20 +75,20 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Restrição Celestial (energia zero):** atravessa barreiras sem alarme e não é reconhecida pelo acerto garantido da maioria dos domínios fechados; ainda precisa de Ferramenta Amaldiçoada ou aço consagrado para exorcizar maldições.
 - **Outras anulações `[adaptação]`:** **Voto quebrado** desliga a técnica ligada a ele por um tempo; **Kairouseki, água do mar e Anti-Magia não desligam Energia Amaldiçoada**. Demônios, apóstolos e homúnculos de outras culturas seguem a mesma vulnerabilidade das maldições.
 
-## Personagens — West Blue e Grand Line
+## Personagens — Mar do Oeste e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#23-jujutsu-kaisen-conventos-de-barreiras--votos) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Rina Ozawa | Combatente/Duelista | Energia Amaldiçoada (est. 2) | C | West Blue | Estudante de interior; martelo, pregos e boneco de palha. |
-| Gorobei | Combatente/Brutamontes | — (corpo amaldiçoado) | C | West Blue | Corpo feito por feitiçaria que pensa e sente. |
-| Haruki Endo | Combatente/Lutador | Energia Amaldiçoada (est. 3) | B | Grand Line | Jovem forte demais que carrega um rei amaldiçoado dentro de si. |
-| Kaito Taniguchi | Especialista/Invocador | Energia Amaldiçoada (est. 3, sombras) | B | Grand Line | Invoca feras de sombra; sério e protetor. |
-| Saburo Arai | Combatente/Duelista | Energia Amaldiçoada (est. 4) | A | Grand Line | Ex-funcionário de escritório; luta por hora marcada. |
-| Tadashi Honma | Combatente/Lutador | Energia Amaldiçoada (est. 4) | A | Grand Line | Lutador excêntrico que troca de lugar com um bater de palmas. |
-| Ayumi Hasegawa | Combatente/Lanceira | — (restrição celestial) | A | Grand Line | Nasceu sem energia; compensa com corpo e armas amaldiçoadas. |
-| Torquês | Combatente (maldição) | Energia Amaldiçoada (est. 4) | S | Grand Line | Maldição que remodela a carne de quem toca. |
-| Daisuke Taniguchi | Vigia/Caçador | — (restrição celestial) | S | Grand Line | Assassino de aluguel sem energia, que caça feiticeiros. |
+| Rina Ozawa | Combatente/Duelista | Energia Amaldiçoada (est. 2) | C | Mar do Oeste | Estudante de interior; martelo, pregos e boneco de palha. |
+| Gorobei | Combatente/Brutamontes | — (corpo amaldiçoado) | C | Mar do Oeste | Corpo feito por feitiçaria que pensa e sente. |
+| Haruki Endo | Combatente/Lutador | Energia Amaldiçoada (est. 3) | B | Grande Linha | Jovem forte demais que carrega um rei amaldiçoado dentro de si. |
+| Kaito Taniguchi | Especialista/Invocador | Energia Amaldiçoada (est. 3, sombras) | B | Grande Linha | Invoca feras de sombra; sério e protetor. |
+| Saburo Arai | Combatente/Duelista | Energia Amaldiçoada (est. 4) | A | Grande Linha | Ex-funcionário de escritório; luta por hora marcada. |
+| Tadashi Honma | Combatente/Lutador | Energia Amaldiçoada (est. 4) | A | Grande Linha | Lutador excêntrico que troca de lugar com um bater de palmas. |
+| Ayumi Hasegawa | Combatente/Lanceira | — (restrição celestial) | A | Grande Linha | Nasceu sem energia; compensa com corpo e armas amaldiçoadas. |
+| Torquês | Combatente (maldição) | Energia Amaldiçoada (est. 4) | S | Grande Linha | Maldição que remodela a carne de quem toca. |
+| Daisuke Taniguchi | Vigia/Caçador | — (restrição celestial) | S | Grande Linha | Assassino de aluguel sem energia, que caça feiticeiros. |
 
 ## Personagens — Novo Mundo e Inferno
 Figuras de topo da cultura amaldiçoada (fora da região-base, só por evento raro com motivo próprio):
@@ -100,7 +100,7 @@ Figuras de topo da cultura amaldiçoada (fora da região-base, só por evento ra
 | Reizan | — (maldição) | Energia Amaldiçoada (est. 5) | SSS | Inferno (selado) | Rei das maldições; corpo selado no Inferno e dedos espalhados pelo mundo. |
 
 ## Síntese cultural, costumes e zonas — Conventos de Barreiras
-Nos portos fechados do West Blue e nas ilhas próximas ao Portal do Inferno, os Conventos de Barreiras tratam o silêncio noturno como questão de sobrevivência. Quando o sino de cobre toca ao pôr do sol, janelas recebem tiras de papel encerado, barracas fecham sem discussão e pescadores caminham em duplas sem gritar nomes sobre a água parada.
+Nos portos fechados do Mar do Oeste e nas ilhas próximas ao Portal do Inferno, os Conventos de Barreiras tratam o silêncio noturno como questão de sobrevivência. Quando o sino de cobre toca ao pôr do sol, janelas recebem tiras de papel encerado, barracas fecham sem discussão e pescadores caminham em duplas sem gritar nomes sobre a água parada.
 
 O vestuário combina sobriedade monástica e praticidade portuária: uniformes escuros de botão fechado, sandálias ou botas de borracha silenciosas, luvas grossas para mexer em relíquias antigas e pequenas caixas de incenso presas à cintura. Nas mesas simples dos conventos e hospedarias, servem-se caldos claros de legumes com gengibre, bolinhos de trigo cozidos no vapor, chá preto bem forte para atravessar turnos noturnos e conservas secas para patrulhas no nevoeiro.
 

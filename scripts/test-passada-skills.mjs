@@ -114,7 +114,7 @@ await t('PER-02 o índice de memória com cache dá as mesmas notas do índice f
   const sb = boot();
   run(sb, start('skills'));
   run(sb, PLAY(15));
-  const Q = `(() => { UVP_VECTOR_MEMORY.rebuildIndex('teste'); return ['espadachim no cais', 'manopla arcana', 'East Blue'].map(q => UVP_VECTOR_MEMORY.search(q, { forGm: true, topK: 8 }).map(h => [h.id, h.score])); })()`;
+  const Q = `(() => { UVP_VECTOR_MEMORY.rebuildIndex('teste'); return ['espadachim no cais', 'manopla arcana', 'Mar do Leste'].map(q => UVP_VECTOR_MEMORY.search(q, { forGm: true, topK: 8 }).map(h => [h.id, h.score])); })()`;
   const warm = run(sb, Q);
   const save = vm.runInContext('JSON.stringify(state)', sb);
   const cold = boot();

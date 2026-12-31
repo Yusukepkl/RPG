@@ -21,7 +21,7 @@ Em quem nunca treinou, o sinal aparece no olho exato para peso e composição: o
 
 ## Treinado
 **Em cena:** Círculos já costurados em luvas, mangas ou cabos dispensam o giz lento; um toque na tábua fecha fresta de casco, levanta muralha baixa de pedra ou puxa estacas do cais num estrondo curto.
-**Treino no dia a dia:** Anos de bancada e estudo sob engenheiros do South Blue, limpando graxa de engrenagens e calculando o peso exato de cada reforma antes de bater a palma.
+**Treino no dia a dia:** Anos de bancada e estudo sob engenheiros do Mar do Sul, limpando graxa de engrenagens e calculando o peso exato de cada reforma antes de bater a palma.
 
 ## Veterano
 **Em cena:** O toque desfaz a lâmina do inimigo em pedaços moles ou solta faísca seca de ar em corredor fechado; a transmutação corre fluida no meio do balanço do barco, com estalos azuis saltando entre os dedos.

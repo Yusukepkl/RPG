@@ -4,7 +4,7 @@ Marcos históricos de expansão desta cultura no formato de jogo (todas as linha
 
 
 ## COR-MAR-01 — A Regata do Mastro Partido
-`cultura: Corsários (One Piece) · região: East Blue · figuras: COR-CAN-koby, COR-ORG-01 · coleção: CORSARIOS_MARCOS`
+`cultura: Corsários (One Piece) · região: Mar do Leste · figuras: COR-CAN-koby, COR-ORG-01 · coleção: CORSARIOS_MARCOS`
 [mestre] **Boato:** Dizem que a regata anual de {ilha} vai decidir quem controla o preço da madeira de reparo até o próximo inverno.
 [mestre] **Sinal:** Barcos pequenos balançam pintados de fresco no canal de {ilha}, enquanto {1} confere o cordame da patrulha e {2} anota o peso das âncoras.
 [mestre] **Fim padrão 1:** O vento vira na metade da prova em {ilha} e um bote humilde leva o troféu por pouco; o conselho segura a taxa de madeira.
@@ -20,7 +20,7 @@ Marcos históricos de expansão desta cultura no formato de jogo (todas as linha
 [mestre] **Assistir 2:** Dá para ver cada truque de leme e notar quem tem coragem antes mesmo de cruzar a baía.
 
 ## COR-MAR-02 — A Seca das Cisternas Antigas
-`cultura: Corsários (One Piece) · região: Grand Line · figuras: COR-CAN-vivi-nefertari, COR-ORG-05 · coleção: CORSARIOS_MARCOS`
+`cultura: Corsários (One Piece) · região: Grande Linha · figuras: COR-CAN-vivi-nefertari, COR-ORG-05 · coleção: CORSARIOS_MARCOS`
 [mestre] **Boato:** Caravanas voltam secas dos poços de {ilha} contando que a água baixou sem mudar o calor da tarde.
 [mestre] **Sinal:** Filas compridas aguardam diante do tanque vazio de {ilha}; {1} fala calmo com os anciões enquanto {2} examina o cano rachado.
 [mestre] **Fim padrão 1:** Os operários de {ilha} remendam o duto principal com barro e bronze, trazendo água suficiente para aguentar até a próxima chuva.
@@ -36,7 +36,7 @@ Marcos históricos de expansão desta cultura no formato de jogo (todas as linha
 [mestre] **Assistir 2:** A poeira assenta e mostra quem defende o povo e quem espera lucrar com a sede.
 
 ## COR-MAR-03 — O Leilão do Casco Proibido
-`cultura: Corsários (One Piece) · região: Grand Line · figuras: COR-CAN-silvers-rayleigh, COR-ORG-12 · coleção: CORSARIOS_MARCOS`
+`cultura: Corsários (One Piece) · região: Grande Linha · figuras: COR-CAN-silvers-rayleigh, COR-ORG-12 · coleção: CORSARIOS_MARCOS`
 [mestre] **Boato:** Corre entre os becos de {ilha} que um casco antigo de madeira rara vai ser vendido sem registro no meio da noite.
 [mestre] **Sinal:** Lanternas verdes acendem na garagem escondida de {ilha}; {1} observa o fundo da sala sem pressa enquanto {2} confere o livro de lances.
 [mestre] **Fim padrão 1:** A venda fecha rápido sob olhos tensos em {ilha}, e o casco deixa a baía antes que a patrulha perceba o movimento.

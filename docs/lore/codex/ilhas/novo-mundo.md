@@ -3548,7 +3548,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Ditado local:** "No Infinito Calado, a tempestade grita lá fora e a conta chega aqui dentro."
 **Subcultura:** Clero das Tumbas e Guardiões
 **Clima:** Frio limpo e seco no alto dos degraus, com bruma branca subindo ao anoitecer
-**Vizinhos e rotas:** Ponto mais guardado no Novo Mundo ligado às rotas de inspeção da Grand Line
+**Vizinhos e rotas:** Ponto mais guardado no Novo Mundo ligado às rotas de inspeção da Grande Linha
 **Rivalidades:** Frieza diplomática com conselheiros conservadores e alerta permanente contra ladrões de relíquia
 
 ## atlas-fortaleza-das-mil-petalas-e-da-arena-de-ferro — Fortaleza das Mil Pétalas e da Arena de Ferro
@@ -3663,7 +3663,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Gente comum.**
 
-1. **Ítalo**, carpinteiro de barcos sem prego. Quer terminar um casco feito só de madeira e cavilha de osso pra poder entrar e sair sem estalo. Segredo: vende croquis dos portões do atol pra pagar remédio da mãe no West Blue.
+1. **Ítalo**, carpinteiro de barcos sem prego. Quer terminar um casco feito só de madeira e cavilha de osso pra poder entrar e sair sem estalo. Segredo: vende croquis dos portões do atol pra pagar remédio da mãe no Mar do Oeste.
 2. **Raquel**, professora das crianças despertas. Quer dar rotina normal pros jovens que fugiram de caçadores no Mar Azul. Segredo: protege um garoto cujo poder ainda oscila e derrete fechaduras quando ele fica com medo.
 3. **André**, operador de doca de madeira. Quer manter os navios de suprimento ancorados sem conflito diplomático. Segredo: sabe que dois agentes disfarçados desembarcaram ontem num barco de casco de osso.
 
@@ -3698,7 +3698,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 1. **Marcos**, entregador de mantimentos pesados. Quer descarregar meia tonelada de carne e arroz no cais e sair antes que a poeira de treino quebre o mastro. Segredo: usa molas de Dial escondidas nas botas só pra aguentar andar sob a gravidade da ilha.
 2. **Paula**, geóloga teimosa. Quer coletar amostra da rocha densa da cratera sem virar pó numa onda de choque. Segredo: mediu vibrações na rocha que indicam um metal muito antigo, mais velho que qualquer mapa, enterrado no fundo.
-3. **Júnior**, lutador ambulante. Quer sobreviver cinco minutos caminhando no fundo da cratera sem cair de joelhos. Segredo: veio escondido depois de perder o torneio do East Blue pra tentar recomeçar do zero.
+3. **Júnior**, lutador ambulante. Quer sobreviver cinco minutos caminhando no fundo da cratera sem cair de joelhos. Segredo: veio escondido depois de perder o torneio do Mar do Leste pra tentar recomeçar do zero.
 
 **Com poder.** **Vasco Caires (obra: Dragon Ball)** · Capitão/Lutador · Ki (estágio 5, voo veloz, aura de combate avassaladora e rajadas concentradas capazes de partir ilhas) · rank SSS. Príncipe guerreiro de orgulho feroz que despreza truque sujo e desculpa; não liga pra política de pirata nem tesouro, mas reconhece na hora quem aguenta ficar de pé diante da pressão dele sem tremer o queixo.
 

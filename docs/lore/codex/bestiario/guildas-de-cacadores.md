@@ -4,7 +4,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## CAC-BST-urso-raposa-baleia — Urso-Raposa das Encostas
-`mar: East Blue · bioma: floresta · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Mar do Leste · bioma: floresta · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Protege os filhotes com grito grosso quando alguém corta árvore velha perto demais.
 **Lore confirmada:** Animal forte e desconfiado típico das matas da Ilha da Baleia.
 **Ecologia:** Vive em tocas fundas de raiz sob árvores altas.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** hunterxhunter.fandom.com/wiki/Foxbear
 
 ## CAC-BST-sapo-da-ilha-pantano — Sapo Engolidor do Pântano
-`mar: Grand Line · bioma: pantano · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Grande Linha · bioma: pantano · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Salta da lama rasa engolindo mochilas inteiras antes do candidato perceber.
 **Lore confirmada:** Anfíbio enorme paciente que espera passos barulhentos na água turva.
 **Ecologia:** Esconde-se em charcos rasos durante as provas de campo.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/guildas-de-cacadores
 
 ## CAC-BST-kiriko-metamorfose — Trocador de Rosto das Grotas
-`original: sim · mar: Grand Line · bioma: floresta · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: floresta · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Muda voz, postura e cara inteira para medir o caráter de quem se perde na serra fechada.
 **Lore confirmada:** Espécie esperta que há gerações ajuda os examinadores da guilda a peneirar candidato.
 **Ecologia:** Prefere mata enevoada perto de encruzilhada de prova e cabana velha.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-formiga-soldado-mar — Formiga Soldado da Costa
-`mar: Grand Line · bioma: floresta · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Grande Linha · bioma: floresta · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Marcha em silêncio absoluto defendendo cada túnel perto do palácio abandonado.
 **Lore confirmada:** Remanescente blindado muito forte vindo das antigas colônias invasoras.
 **Ecologia:** Ronda apenas ruínas fechadas em NGL.
@@ -48,7 +48,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** hunterxhunter.fandom.com/wiki/Chimera_Ant
 
 ## CAC-BST-formiga-alquimista — Formiga Alquimista
-`mar: Grand Line · bioma: ruinas · tier: S · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Grande Linha · bioma: ruinas · tier: S · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Mistura seivas venenosas nas galerias baixas do palácio sem sol.
 **Lore confirmada:** Subespécie astuta que prefere armadilha a confronto aberto.
 **Ecologia:** Abriga-se sob pedras úmidas perto da antiga câmara real.
@@ -59,7 +59,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/guildas-de-cacadores
 
 ## CAC-BST-dragao-de-lago-verde — Lagarto Alado do Lago Verde
-`mar: Grand Line · bioma: pantano · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Grande Linha · bioma: pantano · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Desliza quieto sobre lagoas rasas assustando pescadores distraídos.
 **Lore confirmada:** Réptil ágil de escamas firmes adaptado a rios tropicais.
 **Ecologia:** Vive em mangues fundos longe dos grandes cais.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/guildas-de-cacadores
 
 ## CAC-BST-passaro-de-ferro-kakin — Ave de Bico Duro de Kakin
-`mar: Grand Line · bioma: montanha · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Grande Linha · bioma: montanha · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Usada por batedores imperiais para vigiar docas de longe.
 **Lore confirmada:** Ave forte domesticada capaz de carregar pequenos pergaminhos pesados.
 **Ecologia:** Vive nos penhascos acima do Porto Imperial.
@@ -103,7 +103,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/guildas-de-cacadores
 
 ## CAC-BST-macaco-de-leilao — Macaco Esperto de Leilão
-`mar: West Blue · bioma: urbana · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`mar: Mar do Oeste · bioma: urbana · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Bate carteiras e troca moedas brilhantes por doces na praça de Yorknew.
 **Lore confirmada:** Pequeno primata treinado às vezes por bandos de beco.
 **Ecologia:** Vive sobre toldos e telhados do cais antigo.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/guildas-de-cacadores
 
 ## CAC-BST-garca-bico-de-tesoura — Garça Bico-de-Tesoura
-`original: sim · mar: East Blue · bioma: pantano · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pantano · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Barqueiro velho jura que a ave corta linha de espinhel só de birra quando o pescador chega atrasado.
 **Lore confirmada:** Pernalta cinzenta de bico fino e borda serrilhada que patrulha charcos rasos atrás de camarão e enguia miúda. Quando encontra boia ou cordel esticado, dá bicada seca para testar se mexe feito cobra.
 **Ecologia:** Dorme em um pé só sobre tocos alagados e monta ninho de junco torto longe da maré cheia. Come sapinho, minhoca d'água e sobra de peixe caída da rede.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-caranguejo-de-balanca — Caranguejo-de-Balança
-`original: sim · mar: East Blue · bioma: costa de areia preta · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa de areia preta · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Feirante da Ilha da Balança Torta conta que o bicho carrega moeda falsa na garra maior para enganar aprendiz distraído.
 **Lore confirmada:** Crustáceo marrom-escuro com uma pinça bem mais pesada que a outra, comum nas praias de cascalho vulcânico. Recolhe concha lisa e lata polida para entulhar a boca da toca contra a rebentação.
 **Ecologia:** Cava túneis inclinados acima da linha da espuma e sai no crepúsculo para raspar craca e alga morta. Durante a troca de couraça, passa dias imóvel sob pedra chata.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-quati-furta-selo — Quati Furta-Selo
-`original: sim · mar: East Blue · bioma: mata fechada · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: mata fechada · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Novato que perde credencial de trilha na mata jura que não esqueceu na estalagem, foi o bicho de rabo anelado que levou.
 **Lore confirmada:** Pequeno mamífero atrevido de focinho comprido que fuça mochila aberta e adora objeto com cheiro de óleo de couro ou cera quente. Corre em bando curto e troca bugiganga entre galhos baixos.
 **Ecologia:** Abriga-se em tronco oco cercado por cipó espinhento perto de clareiras de caça. Vive de fruta caída, ovo de perdiz e sabão em barra esquecido em acampamento.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-vaga-lume-de-isca — Vaga-Lume de Isca
-`original: sim · mar: East Blue · bioma: lago salobro · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: lago salobro · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Guia novato confunde o brilho verde na margem com lanterna do posto e afunda o bote no meio do lodo salgado.
 **Lore confirmada:** Inseto graúdo de abdômen fosforescente que pisca em cadência lenta, quase igual ao sinal de barco parado. Voa em grupos baixos sobre o junco para atrair mosquito e mariposa de lago.
 **Ecologia:** Deposita larvas gelatinosas em raízes submersas de água morna e só emerge em noite abafada sem lua cheia. Afasta-se rápido quando a brisa do mar traz espuma fria.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-tatu-de-placa-chata — Tatu de Placa Chata
-`original: sim · mar: East Blue · bioma: savana seca · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: savana seca · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Caçador apressado tropeça no que parece laje enterrada e voa de boca no capim seco quando o bicho sai correndo.
 **Lore confirmada:** Herbívoro baixo de couraça larga e lisa cor de barro queimado, capaz de se enterrar rente ao solo duro em segundos. Usa a placa achatada para barrar bicada de ave carniceira e chute de cavalo.
 **Ecologia:** Abre galerias compridas sob cupinzeiro morto onde a terra segura fresco no meio da tarde. Mastiga raiz doce, formiga de solo e casca tenra de arbusto espinhoso.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-morcego-de-barro — Morcego de Barro
-`original: sim · mar: East Blue · bioma: caverna funda · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: caverna funda · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Quem dorme dentro de gruta seca acorda com a capa grudada numa lama cinzenta que cheira a fruta passada.
 **Lore confirmada:** Quiróptero de asas grossas que cobre o peito com argila fina antes de se pendurar em grupo no teto baixo. O barro segura a temperatura e disfarça o cheiro do bando diante de serpentes.
 **Ecologia:** Vive em bolsões longe da corrente de ar e sai depois do pôr do sol rumo a pomares e figueiras silvestres. Devolve semente por toda a trilha da encosta.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-traira-de-espuma — Traíra de Espuma
-`original: sim · mar: East Blue · bioma: canal fechado · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: canal fechado · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Remador que lava a mão na borda do canal volta sem o anel e com a palma marcada de dente torto.
 **Lore confirmada:** Peixe encorpado de boca larga que gera espuma rala batendo a cauda contra raízes alagadas para esconder o bote. Espera imóvel sob galho caído e ataca qualquer sombra brilhante na superfície.
 **Ecologia:** Prefere curvas fundas onde a corrente quase morre e restos de folhagem juntam insetos gordos. Suporta água morna e turva por semanas inteiras durante a estiagem.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-gaviao-de-falesia — Gavião de Falésia
-`original: sim · mar: East Blue · bioma: falesia · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: falesia · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Escalador que levanta chapéu vermelho perto do paredão ganha dois riscos limpos no couro cabeludo antes de ouvir o grito.
 **Lore confirmada:** Ave de rapina robusta que aproveita a corrente quente subida do mar para pairar parada rente ao abismo. Defende a faixa inteira de rocha e derruba corda bamba só para espantar curioso.
 **Ecologia:** Escolhe nichos altos cobertos por erva dura acima das ondas fortes e caça lagarto, gaivota nova e coelho de capoeira. Raro descer ao cais quando há peixe fresco longe dos barcos.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-jararaca-do-nevoeiro — Jararaca do Nevoeiro
-`original: sim · mar: East Blue · bioma: praia de neblina · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: praia de neblina · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Ninguém pisa em tronco lavado pelo mar antes da bruma abrir, porque metade da lenha seca de manhã vira dente na panturrilha.
 **Lore confirmada:** Víbora cinza-clara que copia a cor da madeira salgosa e sente o calor de passo humano por fossas ao lado do focinho. Permanece enrolada mesmo depois de o sol rasgar parte da névoa.
 **Ecologia:** Aloja-se entre sargaço seco e raízes mortas logo acima da faixa de arrebentação, caçando ratazana de praia e caranguejo pequeno. Durante maré de tempestade sobe para dunas baixas.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-javali-de-serra-verde — Javali de Serra Verde
-`original: sim · mar: East Blue · bioma: copa alta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: copa alta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Dizem que o bicho aprendeu a trepar galho grosso fugindo de cão de caça e agora derruba lenhador de surpresa.
 **Lore confirmada:** Suíno de porte rijo e cascos fendidos que escala raízes largas e troncos tombados nas matas de morro da Ilha da Baleia. Não voa nem pula alto, apenas caminha firme por rampas naturais de madeira coberta de musgo.
 **Ecologia:** Dorme em forquilhas baixas durante a cheia do córrego e fuça tubérculo, noz dura e besouro gordo no chão encharcado. Respeita silêncio de longe, mas investe reto se bloqueiam a trilha de volta.
@@ -246,9 +246,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-pombo-de-ferrugem — Pombo de Ferrugem
-`original: sim · mar: West Blue · bioma: desfiladeiro · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: desfiladeiro · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Todo mensageiro de garganta jura que o pombo carrega pó de ferro no papo só para derrubar aviso pendurado no fio.
-**Lore confirmada:** Ave cinza-avermelhada que bicava minério solto e caco de lata nas encostas de depósito do West Blue. Acabou ganhando asa mais pesada e hábito de arrancar barbante para forrar o ninho nas fendas.
+**Lore confirmada:** Ave cinza-avermelhada que bicava minério solto e caco de lata nas encostas de depósito do Mar do Oeste. Acabou ganhando asa mais pesada e hábito de arrancar barbante para forrar o ninho nas fendas.
 **Ecologia:** Agrupa-se em paredões estreitos protegidos de chuva direta e come semente de erva seca e farelo de cais. Segue caravana de carga para recolher parafuso caído e pão duro.
 **Sinais de alerta:** Ruído metálico leve quando a ave bate as penas secas e fio de recado cedendo em estalo miúdo.
 **Fraqueza:** Muro liso pintado de cal afasta o bando, e um chocalho de lata afunda a coragem do grupo inteiro.
@@ -257,7 +257,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-aranha-de-fio-seco — Aranha de Fio Seco
-`original: sim · mar: West Blue · bioma: caverna funda · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: caverna funda · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Ladrão de túnel conta que a teia não gruda na pele, ela estala no pescoço e avisa onde cada intruso pisa.
 **Lore confirmada:** Aracnídeo de pernas longas e abdômen miúdo que estica fios secos de canto a canto em corredores calcários. Não persegue ninguém; apenas sente vibração e corre para o fundo se o invasor for grande.
 **Ecologia:** Instala-se perto de frestas onde o vento empurra mosquito e traça, trocando de canto quando o ar fica úmido demais. Envolve a presa pequena num pacote seco pendurado abaixo da pedra.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-bagre-de-sucata — Bagre de Sucata
-`original: sim · mar: West Blue · bioma: canal fechado · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: canal fechado · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Catador da ilha de lixo garante que o bicho já cuspiu corrente de relógio inteira dentro da rede furada.
 **Lore confirmada:** Peixe de couro duro e bigodes longos que remexe o lodo industrial procurando larva e resto de graxa orgânica. Engole prego e fivela sem querer junto com a comida e guarda tudo no estômago até regurgitar.
 **Ecologia:** Suporta águas turvas paradas junto a comportas e pilhas de casco velho, respirando ar da superfície quando falta fôlego no fundo. Costuma encostar sob pranchas flutuantes durante o calor forte.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-rato-de-leiloeiro — Rato de Leiloeiro
-`original: sim · mar: West Blue · bioma: falesia · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: falesia · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Dizem que o bicho escuta o martelo bater na pedra e já sabe em qual porão vão guardar a seda nova antes mesmo do carregador.
 **Lore confirmada:** Roedor esperto de orelha arredondada que nidifica nos vãos de pedra acima dos armazéns portuários e reconhece cheiro de papel lacrado. Roe barbante, capa de couro e cera de selo para construir ninho macio.
 **Ecologia:** Vive em túneis secos entre encosta calcária e muro de depósito, saindo no horário em que o movimento da escada acalma. Disputa farelo e semente com pardais ao amanhecer.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-jacare-de-cinza — Jacaré de Cinza
-`original: sim · mar: West Blue · bioma: pantano · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: pantano · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Contrabandista jurava que era banco de lama seca até a tábua inteira respirar fundo e arrancar o remo pela metade.
 **Lore confirmada:** Réptil de dorso claro acinzentado que permanece enterrado na vaza mineral perto de desaguadouros frios. O tom pálido engana o olho sob céu nublado e guarda calor do sol com facilidade.
 **Ecologia:** Prefere mangues baixos onde garças e ratos d'água param para beber em silêncio. Caça em emboscada curta, dando um giro pesado na água rasa antes de recuar para o canal fundo.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-ourico-de-recife-cego — Ouriço de Recife Cego
-`original: sim · mar: West Blue · bioma: recife · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: recife · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Mergulhador apressado pisa no que acha que é musgo duro e sai do canal mancando com metade do calcanhar roxo.
 **Lore confirmada:** Equinodermo de espinhos quebradiços e ponta escura que forra fendas estreitas de coral morto. Quando a sombra encosta perto demais, balança os ferrões curtos na direção da água agitada.
 **Ecologia:** Fica agarrado à base de pedras por onde passa corrente rica em lodo e alga miúda. Nas marés muito baixas, fecha os espinhos em volta do próprio corpo para não ressecar.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-coruja-telhado-salgado — Coruja de Telhado Salgado
-`original: sim · mar: West Blue · bioma: copa alta · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: copa alta · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Vigiador noturno acha que é o fantasma do faroleiro chiando baixo quando a ave ajeita a asa sobre a madeira do beiral.
 **Lore confirmada:** Ave noturna de penas claras salpicadas de bege que troca o oco das árvores altas pelos beirais de cais sempre que sopra ventania fria. Voa em silêncio absoluto atrás de rato, lagartixa e morcego desgarrado.
 **Ecologia:** Dorme rente ao tronco de pinheiro salgado ou no sótão aberto de armazém antigo durante o dia inteiro. Limpa o arredor de pragas sem fazer barulho nem mexer em comida de mesa.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-cobra-de-lona — Cobra de Lona
-`original: sim · mar: West Blue · bioma: savana seca · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: savana seca · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Carregador de barraca jura que desenrolou o encerado velho e o próprio tecido subiu pelo cotovelo tentando estrangular o braço.
 **Lore confirmada:** Serpente larga e chata de pele áspera bege-pálida que se espalha entre palha seca e restos de pano de carga. Usa o corpo pesado para esmagar preá e lagarto antes de engolir inteiro sem pressa.
 **Ecologia:** Procura moitas ralas, lonas caídas de carroça e pedras que retêm calor após o pôr do sol. Movimenta-se pouco durante semanas depois de uma refeição grande.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-pelicano-de-sino — Pelicano de Sino
-`original: sim · mar: West Blue · bioma: praia de neblina · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: praia de neblina · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Marinheiro desavisado rema direto para a praia achando que achou a boia do cais, e dá de cara com um papo cheio de sardinha viva.
 **Lore confirmada:** Ave costeira de bolsa elástica e estalo sonoro grave na garganta quando engole ar antes do mergulho. O eco atravessa a neblina e soa quase igual ao sino curto de fundeadouro velho.
 **Ecologia:** Agrupa-se em bancos rasos de areia úmida e mergulha em fila quando o cardume sobe junto à espuma fria. Guarda a cria em ninhos rasos protegidos por tronco arrastado.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-lince-da-costa-negra — Lince da Costa Negra
-`original: sim · mar: West Blue · bioma: costa de areia preta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa de areia preta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Guia da trilha costeira avisa que o gato nunca deixa pegada funda, apenas o cheiro de sal quente sumindo atrás da pedra.
 **Lore confirmada:** Felino esguio de pelagem grafite com pintas pálidas nas patas que corre rente às rochas escuras atrás de ave marinha e lebre do mato. Segura o fôlego imóvel por muito tempo antes de dar salto seco.
 **Ecologia:** Ronda a faixa entre duna escura e encosta de pedregulho ao amanhecer e no fim da tarde. Marca pedras altas com unhada seca e evita aproximar-se de acampamento barulhento.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-gaivota-de-ardosia — Gaivota de Ardósia
-`original: sim · mar: North Blue · bioma: falesia · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: falesia · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Vigiador do norte garante que a ave só grita quando alguém esconde peixe salgado dentro da mala de couro.
 **Lore confirmada:** Ave marinha de asas largas cor de pedra molhada que aninha em degraus estreitos de rocha fria. Costuma arrancar nó de sacola frouxa e soltar concha dura lá de cima sobre lajes para quebrar o casco.
 **Ecologia:** Voando em correntes cortadas rente ao penhasco, recolhe marisco na maré vazante e disputa resto de limpeza com ratos de cais. Suporta nevasca fina sem deixar o ninho.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-esquilo-de-cascalho — Esquilo de Cascalho
-`original: sim · mar: North Blue · bioma: desfiladeiro · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: desfiladeiro · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Novato jura que pedrinha pulando sozinha no meio do trilho é sinal de espírito do penhasco querendo conversa.
 **Lore confirmada:** Pequeno roedor atarracado de pelo cinza-claro que se enfia entre lascas soltas e rola seixos ladeira abaixo quando se sente seguido. O truque assusta cabra selvagem e dá tempo de correr para a toca.
 **Ecologia:** Reúne sementes oleosas, raiz seca e musgo em despensas rasas longe da enxurrada. Passa os dias frios encolhido sob pedras aquecidas pelo pouco sol da tarde.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-salmao-de-bruma — Salmão de Bruma
-`original: sim · mar: North Blue · bioma: canal fechado · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: canal fechado · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Pescador de barra fechada conta que só vê o peixe quando o ar fica grosso a ponto de sumir a ponta da proa.
 **Lore confirmada:** Espécie de escamas prateadas foscas que sobe os canais estreitos sempre sob neblina fria para fugir de aves mergulhadoras. Nada rente às paredes submersas dando pulos curtos sobre troncos travados.
 **Ecologia:** Desova em leitos rasos de seixo limpo e come larva de inseto aquático levada pela maré de inverno. Ao final da subida, o corpo perde gordura e fica vulnerável a raposas costeiras.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-foca-de-musgo — Foca de Musgo
-`original: sim · mar: North Blue · bioma: praia de neblina · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: praia de neblina · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Quem deita para descansar em rocha verde na vazante acaba jogado dentro da onda gelada pela pedra que espirra.
 **Lore confirmada:** Mamífero marinho roliço de pelagem áspera que junta filamento de alga verde entre os pelos úmidos, ganhando aspecto de matacão coberto de limo. Toma ar longo em bancos neblinosos entre mergulhos curtos.
 **Ecologia:** Caça linguado, marisco e siri pequeno junto ao cascalho submerso. Em temporada fria, reúne grupos silenciosos que roncam baixo quando o vento vira para terra.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-marreca-de-alcatrao — Marreca de Alcatrão
-`original: sim · mar: North Blue · bioma: lago salobro · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: lago salobro · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Calafate rabugento reclama que essas aves roubam piche mole da beira do estaleiro para deixar as penas mais grossas.
 **Lore confirmada:** Ave aquática de bico chato e plumagem negra oleosa que seca bem depressa mesmo sob chuva gelada. Mergulha atrás de caramujo e raiz macia nas lagoas turvas cheias de galho podre.
 **Ecologia:** Forma casais discretos entre juncos mortos onde o gelo fino não encosta direito. Voa baixo em fila torta ao cair da tarde, quase raspando as velas recolhidas.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-carapau-de-ferro — Carapau de Ferro
-`original: sim · mar: North Blue · bioma: recife · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: recife · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Pescador novato volta do banco com o anzol dobrado em laço e conta história de chapa blindada mordendo sardinha.
 **Lore confirmada:** Peixe veloz de escudos ósseos rijos ao longo da linha lateral, adaptado ao atrito contra pedras afiadas de arrebentação. Bate em cardume apertado que desvia em uníssono ao sentir vibração na água.
 **Ecologia:** Ronda beiras rasas de recife batido onde crustáceos pequenos perdem apoio com a onda. Durante o crepúsculo aproxima-se das entradas de canal atrás de enguia jovem.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-toupeira-de-xisto — Toupeira de Xisto
-`original: sim · mar: North Blue · bioma: caverna funda · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: caverna funda · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Garimpeiro garante que o bicho escava galeria falsa só para ver batedor dar de cara na parede oca e despencar na vala.
 **Lore confirmada:** Escavador parrudo de garras em pá e pelos curtos cinzentos que sente diferença de vento pelo focinho úmido. Desliza por baixo do piso quebradiço das grutas atrás de larva cega e raiz doce.
 **Ecologia:** Vive longe da boca da caverna, reforçando túneis com terra batida e lasca de pedra. Quase não enxerga e sai à superfície somente quando infiltração forte alaga os corredores baixos.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-raposa-de-breu — Raposa de Breu
-`original: sim · mar: North Blue · bioma: costa de areia preta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa de areia preta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Guarda do posto noturno jura que deixou o fogo aceso e o jantar na panela, mas ao voltar só viu cinza limpa e rabo preto sumindo.
 **Lore confirmada:** Canídeo leve de pelagem carvão que se confunde inteiro contra o cascalho basáltico sob céu fechado. Aprende rápido o horário das fogueiras e furta carne seca enquanto a tripulação olha o mar.
 **Ecologia:** Escava covis sob raízes retorcidas de pinheiro torto atrás da linha da areia negra. Vive de ave ferida, ovo de tartaruga fria e carniça deixada pela ressaca forte.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-corvo-de-garra-dupla — Corvo de Garra Dupla
-`original: sim · mar: North Blue · bioma: copa alta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: copa alta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Caçador de recompensa jura que o pássaro memoriza cara de quem subiu na árvore e persegue a capa até o próximo porto.
 **Lore confirmada:** Ave negra encorpada com esporão extra no tarso que facilita prender galho escorregadio coberto de geada. Vive em casais longe da vila e observa gente estranha com paciência irritante antes de dar alerta.
 **Ecologia:** Constrói ninhos altos usando osso seco, galho fino e pedaço de arame achado em acampamento. Come inseto grande, filhote de lagarto e resto de caça abandonado no mato.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-sapo-de-geada — Sapo de Geada
-`original: sim · mar: North Blue · bioma: pantano · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: pantano · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Quem pega o bicho sem luva sai com o dedo branco duro de frio, mesmo no sol ralo do meio-dia.
 **Lore confirmada:** Anfíbio largo de pele grossa cinza-azulada que retarda o metabolismo durante o inverno, cobrindo o dorso com secreção pegajosa que resfria a superfície ao contato com o ar. Salta pesado quando pisa água rasa.
 **Ecologia:** Vive escondido entre musgo gelado e poça parada onde quase nenhum peixe aguenta. Caça besouro pesado e centopeia de lama usando língua curta e pegajosa.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-cupim-barro-vermelho — Cupim de Barro Vermelho
-`original: sim · mar: South Blue · bioma: savana seca · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: savana seca · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Viajante distraído encosta o remo no monte seco achando que é pilar de tijolo e volta com metade do cabo em pó antes do jantar.
 **Lore confirmada:** Inseto operário de cabeça escura que mistura saliva e terra rica em óxido para levantar torres duras feitas de concreto natural. Protege o fundo do ninho do sol forte e de fogo de capim.
 **Ecologia:** Constrói colônias altas espalhadas pelo cerrado seco onde a chuva escorre depressa. Processa madeira morta, folha dura e corda velha largada no chão poeirento.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-lagartixa-de-rolha — Lagartixa de Rolha
-`original: sim · mar: South Blue · bioma: mata fechada · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mata fechada · tier: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Dono de adega aberta jura que o bicho pula dentro da garrafa de óleo só para dormir tampando a boca inteira.
 **Lore confirmada:** Pequeno réptil de cauda curta e grossa cor de cortiça que entope o buraco de tronco onde descansa, bloqueando a entrada contra formiga e aranha. Quando puxada pela ponta, larga a cauda falsa e corre para o alto.
 **Ecologia:** Mora em frestas secas de casca grossa e caça pernilongo ao cair da noite sob folhas largas. Rara em clareira sem sombra constante.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-polvo-de-poca — Polvo de Poça Clara
-`original: sim · mar: South Blue · bioma: recife · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: recife · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Lavadeira costeira conta que a água rasinha ganha olho e furta sabão de pedra inteiro para esconder embaixo do coral.
 **Lore confirmada:** Molusco miúdo de pele maleável que muda para bege ou ferrugem em segundos conforme a laje onde se esconde. Usa tentáculos ágeis para catar siri jovem e tampinha brilhante nas poças deixadas pela vazante.
 **Ecologia:** Vive em buracos estreitos perto da arrebentação mansa e volta ao mar aberto quando a onda sobe forte. Prefere noites sem vento para deslizar de uma poça para outra.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-tamandua-de-canyon — Tamanduá de Desfiladeiro
-`original: sim · mar: South Blue · bioma: desfiladeiro · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: desfiladeiro · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Mateiro avisa para nunca bloquear a descida estreita do bicho, porque um abraço errado rasga couro de sela de ponta a ponta.
 **Lore confirmada:** Mamífero de focinho comprido e pelo duro cor de areia que escala rachaduras de arenito abrindo ninhos de formiga e cupim. Não enxerga bem de longe, mas fareja cheiro de inseto e suor a boa distância.
 **Ecologia:** Procura sombras profundas entre paredes altas durante o sol alto e sai no fim da tarde por trilhas fixas. Equilibra a cauda grossa contra a rocha quando apoia todo o peso nas patas traseiras.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-irara-de-pau-oco — Irara de Pau Oco
-`original: sim · mar: South Blue · bioma: copa alta · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: copa alta · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Quem guarda favo de mel embaixo do toldo acorda com a tábua lambida e nenhuma abelha inteira por perto.
 **Lore confirmada:** Mustelídeo comprido e ágil de garganta amarelada que pula de tronco a tronco atrás de mel silvestre, fruta madura e rato de galho. Esfrega o rosto nas folhas molhadas depois de passar perto de enxame bravo.
 **Ecologia:** Faz abrigo alto em ocos secos protegidos da ventania sul e raramente anda em bando grande. Durante chuva demorada fica recolhida lambendo a própria pata seca.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-siri-de-mangue-rosso — Siri de Mangue Rubro
-`original: sim · mar: South Blue · bioma: pantano · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: pantano · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Catador de raiz vermelha conta que o bicho junta em roda na lua nova só para cortar corda de tarrafa que passar raspando.
 **Lore confirmada:** Crustáceo largo de carapaça bordô que cava labirintos cheios de bolha entre raízes aéreas de mangue quente. Defende a toca levantando as duas garras vermelhas e estalando a ponta com força.
 **Ecologia:** Alimenta-se de folha apodrecida, larva e pequeno molusco agarrado ao lodo salgado. Durante a vazante cobre quilômetros curtos em silêncio buscando água limpa no tronco mais baixo.
@@ -532,7 +532,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-maritaca-bico-torto — Maritaca de Bico Torto
-`original: sim · mar: South Blue · bioma: mata fechada · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mata fechada · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Batedores evitam assobiar sinal na mata do sul porque o bando repete o toque errado e manda o colega direto para o brejo.
 **Lore confirmada:** Ave verde robusta de ponta do bico inclinada para o lado, ótima para partir coco duro e copiar apito agudo ouvido na trilha. Não entende o sentido das notas, apenas repete o som mais forte que pega ao vento.
 **Ecologia:** Voa em pequenos grupos ruidosos entre pomares silvestres e cumes ventosos, dormindo em palmeira velha fora da vista. Alimenta-se de semente dura, broto tenro e fruta verde.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-sucuri-de-lagoa-morna — Sucuri de Lagoa Morna
-`original: sim · mar: South Blue · bioma: lago salobro · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: lago salobro · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Canoa parada demais na lagoa rasa começa a pender pro lado e não é raiz podre subindo pelo casco.
 **Lore confirmada:** Serpente pesada verde-oliva com manchas redondas nas costas que usa água parada para sustentar o corpo grosso. Embosca capivara, ave grande e cachorro desgarrado puxando para o fundo lamacento.
 **Ecologia:** Habita braços mornos cheios de aguapé onde a corrente não carrega sedimento. Passa tardes inteiras com apenas as narinas fora d'água logo ao lado de galho caído.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-lobo-guara-areia-negra — Lobo-Guará de Areia Negra
-`original: sim · mar: South Blue · bioma: costa de areia preta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: costa de areia preta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Vigiador diz que as pernas compridas do bicho o deixam correr em cima do calor da praia sem queimar o coxim inteiro.
 **Lore confirmada:** Canídeo alto e esguio de pelagem ferrugem e patas escuras que patrulha restingas quentes longe da vila. Come fruto doce, lagarto, tatu jovem e ave que pousa baixo demais na duna negra.
 **Ecologia:** Anda quase sempre sozinho ao amanhecer e no entardecer fresco, deitando sob moita baixa durante o sol forte. Marca caminho raspando a areia seca e evita briga aberta com gente em grupo.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-urubu-rei-de-cal — Urubu-Rei de Cal
-`original: sim · mar: South Blue · bioma: falesia · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: falesia · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Guia sabe onde tem resto de naufrágio antes da fumaça subir só olhando qual ave branca desce em espiral na pedra clara.
 **Lore confirmada:** Ave carniceira enorme de penas claras no corpo e cabeça pintada em tons vivos, que aproveita ventos quentes de paredão calcário. Mantém costas limpas de carcaça pesada e evita gente em movimento.
 **Ecologia:** Aninha em saliências fundas longe de escalada simples e avista peixe morto flutuando a boa distância. Aterrissa devagar em bandos curtos, cedendo a vez ao macho maior.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-louva-a-deus-de-vidro — Louva-a-Deus de Vidro
-`original: sim · mar: Grand Line · bioma: mata fechada · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: mata fechada · tier: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Batedor novato jura que a folha inteira fechou os braços no meio do mato e cortou a aba do chapéu sem fazer vento.
 **Lore confirmada:** Inseto comprido de asas claras quase transparentes que fica imóvel durante horas imitando ramo molhado depois da chuva. Usa as patas dianteiras serrilhadas para fatiar libélula, lagarto miúdo e borboleta gorda.
 **Ecologia:** Mora em arbustos sombreados onde o sol atravessa picotado entre folhas largas. Troca de casca em silêncio ao cair da tarde e não tolera terra muito seca nem poeira alta.
@@ -587,9 +587,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-tartaruga-de-bussola — Tartaruga de Bússola
-`original: sim · mar: Grand Line · bioma: recife · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: recife · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Navegador experiente conta que o casco gira a agulha metálica toda vez que a velha tartaruga encosta debaixo do casco do barco.
-**Lore confirmada:** Quelônio de casco grosso com depósitos ricos em ferro mineral incrustados entre as placas, comuns nos atóis de corrente doida da Grand Line. Nada em linhas tortas desviando o magnetismo de boias próximas.
+**Lore confirmada:** Quelônio de casco grosso com depósitos ricos em ferro mineral incrustados entre as placas, comuns nos atóis de corrente doida da Grande Linha. Nada em linhas tortas desviando o magnetismo de boias próximas.
 **Ecologia:** Pasta esponja e alga dura nos bancos baixos de coral e sobe em praia escondida apenas para desovar durante a noite. Raramente se aproxima de doca barulhenta.
 **Sinais de alerta:** Agulha imantada tremendo sem tempestade à vista e sombra redonda cruzando devagar o fundo claro do recife.
 **Fraqueza:** Fora d'água é lenta e pesada; desviar o barco antes da arrebentação basta para deixar a rota limpa sem agredi-la.
@@ -598,7 +598,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-bugio-de-sino-oco — Bugio de Sino Oco
-`original: sim · mar: Grand Line · bioma: copa alta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: copa alta · tier: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Tripulação ancorada perto da mata acha que o barco do vizinho tá chamando turno, até ver o bicho encher a garganta em cima do mastro.
 **Lore confirmada:** Primata de peito largo e saco vocal duro que solta ressonância baixa capaz de atravessar toda a enseada. Imita o timbre oco de sino de vigia para espantar rival para fora do território verde.
 **Ecologia:** Vive no topo de árvores gigantes ao redor das baías abertas e quase nunca pisa no chão barrento. Alimenta-se de folha tenra, broto doce e castanha quebrada com pedra.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-vespa-de-ferro-frio — Vespa de Ferro Frio
-`original: sim · mar: Grand Line · bioma: desfiladeiro · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: desfiladeiro · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Examinador de trilha avisa que correr gritando na garganta atrai a colmeia inteira antes do corpo virar a esquina.
 **Lore confirmada:** Inseto robusto de tórax cinza-azulado que localiza presa pelo fôlego quente e pelo tremor de raiva ou medo no ar. Ataca em pequenos grupos coordenados quando alguém se aproxima demais das galerias penduradas na rocha.
 **Ecologia:** Ergue ninhos de papel mastigado debaixo de lajes sombreadas ao abrigo da garoa salgada. Alimenta-se de néctar espesso e captura lagarta grande para nutrir a cria.
@@ -620,7 +620,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-enguia-de-lodo-branco — Enguia de Lodo Branco
-`original: sim · mar: Grand Line · bioma: lago salobro · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: lago salobro · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Barqueiro atravessa o lago calmo usando remo alto, porque se encostar madeira na água leitosa ela volta estourada de dente.
 **Lore confirmada:** Peixe sinuoso de pele clara e elástica que expele muco esbranquiçado ao se sentir cercado, escondendo o corpo inteiro em poucos instantes. Morde rápido e segura girando o tronco até soltar naco de presa.
 **Ecologia:** Mora em sumidouros mornos onde o fundo caloso segura cheiro de enxofre fraco. Alimenta-se de ave aquática que desce para beber e de bagre lento preso na lama.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-jaguar-de-sopro-calmo — Jaguatirica de Sopro Calmo
-`original: sim · mar: Grand Line · bioma: praia de neblina · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: praia de neblina · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Caçador de licença diz que só viu a bicha depois de perceber que até a própria respiração tinha parado de fazer barulho na bruma.
 **Lore confirmada:** Felino ágil de manchas borradas cor de areia molhada que suprime a própria presença ao rastrear, tornando difícil notar seu avanço mesmo de perto. Escolhe sempre quem anda apressado olhando só o chão da trilha.
 **Ecologia:** Desce dos matagais úmidos ao amanhecer para caçar pato marinho e cutia nas faixas de nevoeiro cerrado. Enterra a sobra debaixo de folha encharcada e muda de faixa quando nota muitos cães.
@@ -642,7 +642,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-besouro-cofre-de-pedra — Besouro-Cofre de Pedra
-`original: sim · mar: Grand Line · bioma: caverna funda · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: caverna funda · tier: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Ladrão de gruta chutou uma caixinha mineral redonda achando que era relicário perdido e saiu com o pé inchado e sem a bota.
 **Lore confirmada:** Coleóptero redondo de carapaça calcificada que fecha patas e antenas para virar pedra dura sempre que nota sombra diferente. Engole minério solto para endurecer a crosta e só abre de novo quando o ar fica calmo.
 **Ecologia:** Vive espalhado por câmaras úmidas longe da maré, raspando musgo e insetos mortos nas paredes frias. Durante longas enchentes, trava numa fenda alta esperando o nível baixar sozinho.
@@ -653,7 +653,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-arraia-de-canal-morto — Arraia de Canal Morto
-`original: sim · mar: Grand Line · bioma: canal fechado · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: canal fechado · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Prático do estuário nunca deixa âncora cair direto no fundo escuro, porque às vezes o próprio fundo se levanta e leva a corrente inteira.
 **Lore confirmada:** Peixe chato enorme de dorso marrom-lodo que descansa sob camada fina de sedimento nos estreitos sem corrente. Quando pisado ou cutucado por ferro, chicoteia a cauda cheia de esporão serrilhado para cima.
 **Ecologia:** Prefere canais largos rodeados de mangue velho onde caranguejo, linguado e tartaruga nova atravessam devagar. Em dias muito nublados sobe quase à tona seguindo o cheiro de sangue no estuário.
@@ -664,7 +664,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-ave-lanca-mangue-negro — Ave-Lança de Mangue Negro
-`original: sim · mar: Grand Line · bioma: pantano · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pantano · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Guia das ilhas verdes diz que se você ouvir um estouro de bambu partido no meio do brejo, não olha pra cima — já pula pro lado.
 **Lore confirmada:** Ave pernalta de pescoço musculoso e bico estreito endurecido feito estaca, capaz de disparar bicada reta atravessando escudo fino de madeira. Caça peixe pesado e afasta invasores do ninho erguido sobre lodo fundo.
 **Ecologia:** Permanece parada no meio de raízes escuras sem mover uma pena sequer por horas inteiras. Cria filhotes longe da passagem de barcos e migra devagar quando a chuva seca demais o pântano.
@@ -675,7 +675,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## CAC-BST-escorpiao-de-falesia-rubra — Escorpião de Falésia Rubra
-`original: sim · mar: Grand Line · bioma: falesia · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: falesia · tier: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_BESTIARIO`
 **Rumor:** Escalador avisa que pedra vermelha brilhando de óleo não é veio de cobre — é a cauda esperando a mão apoiar no degrau.
 **Lore confirmada:** Aracnídeo avantajado de pinças largas e casca cor de tijolo que percorre paredões verticais à noite segurando o peso inteiro com garras curvadas. Injeta toxina que deixa o braço dormente para derrubar ave ou bode da borda.
 **Ecologia:** Esconde-se de dia sob lajes quentes aquecidas pelo sol da tarde e emerge quando a maresia esfria a rocha. Divide território apenas durante a estação seca.

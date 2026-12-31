@@ -111,7 +111,7 @@ await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de c
   const poder = g(`UVP_CODEX_UNICO.buscar('Audiência da Balança Seca', { cats: ['poderes'], topK: 3 })`);
   assert.ok(poder.some(h => h.id === 'JJ-036'));
   assert.ok(g(`UVP_CODEX_UNICO.buscar('Fenda Rubra verdade', { topK: 20 })`).every(h => !h.mestre), 'sem mestre por padrão');
-  const lista = g(`UVP_CODEX_UNICO.listar({ cat: 'ilhas', mar: 'East Blue', pagina: 2, porPagina: 10 })`);
+  const lista = g(`UVP_CODEX_UNICO.listar({ cat: 'ilhas', mar: 'Mar do Leste', pagina: 2, porPagina: 10 })`);
   assert.equal(lista.itens.length, 10);
   assert.ok(lista.total >= 352);
   const est = g('UVP_CODEX_UNICO.estado()');

@@ -4,7 +4,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## SER-BST-corvo-kasugai — Gralha de Recado da Serra
-`original: sim · mar: Grand Line · bioma: montanha · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: montanha · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Grita o mesmo aviso na janela até o espadachim pular da rede e calçar a bota.
 **Lore confirmada:** Ave esperta criada nas serras para levar recado curto entre vigias, estufas e vilas.
 **Ecologia:** Cruza vales fechados e telhados médicos da manhã até cair a noite.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-pardal-mensageiro — Pardal Mensageiro da Serra
-`mar: South Blue · bioma: floresta · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Mar do Sul · bioma: floresta · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Pia alto sacudindo as asas quando está com pressa para entregar recado.
 **Lore confirmada:** Pequena ave rara usada em missões discretas por espadachins atentos.
 **Ecologia:** Vive perto de pomares e escadas de glicínia.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Chuntaro
 
 ## SER-BST-aranha-demoniaca — Aranha Noturna da Teia
-`mar: Grand Line · bioma: floresta · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Grande Linha · bioma: floresta · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Pendura casulos claros nas copas das árvores esperando o sol cair.
 **Lore confirmada:** Criatura perigosa vista nas matas fechadas de Natagumo.
 **Ecologia:** Esconde-se sob folhas secas e troncos escuros.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-peixe-de-jarro-gyokko — Peixe de Jarro Sombrio
-`mar: Grand Line · bioma: pantano · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Grande Linha · bioma: pantano · tier: S · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Salta de vasos abandonados soltando espinhos venenosos na lama.
 **Lore confirmada:** Fera bizarra ligada às criações das Luas no pântano.
 **Ecologia:** Esconde-se em charcos rasos longe do sol direto.
@@ -48,7 +48,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-oni-do-pantano — Rastejador das Poças Frias
-`original: sim · mar: Grand Line · bioma: pantano · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pantano · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Afunda em poça de água rasa no meio do caminho e puxa pelo tornozelo quem olha só para a frente.
 **Lore confirmada:** Bicho noturno arisco que espera noite fechada para caçar em trilha alagada.
 **Ecologia:** Ronda baixios encharcados onde não crescem ervas amargas da serra.
@@ -70,7 +70,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-cao-da-serra — Cão Branco da Serra
-`mar: South Blue · bioma: montanha · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Mar do Sul · bioma: montanha · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Avisa o dono com latido grosso quando neblina traz passos estranhos.
 **Lore confirmada:** Cão forte e peludo criado por famílias carvoeiras no frio.
 **Ecologia:** Vive em varandas altas protegidas por cerca baixa.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-urso-negro-carvao — Urso Negro das Encostas
-`mar: South Blue · bioma: floresta · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Mar do Sul · bioma: floresta · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Derruba colmeias altas e foge do cheiro forte de fumaça de forno.
 **Lore confirmada:** Animal selvagem forte que evita gente quando respeitado.
 **Ecologia:** Ronda matas de bambu acima das aldeias.
@@ -92,7 +92,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-serpente-branca-kaburamaru — Serpente Branca dos Pomares
-`mar: Grand Line · bioma: floresta · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Grande Linha · bioma: floresta · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Desliza calma em volta dos ombros de vigias atentos avisando perigo.
 **Lore confirmada:** Serpente dócil e esperta criada como companheira de observação.
 **Ecologia:** Prefere ramos quentes e cestos claros de pano.
@@ -103,7 +103,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Kaburamaru
 
 ## SER-BST-javali-da-encosta — Javali Bravo da Encosta
-`mar: South Blue · bioma: montanha · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Mar do Sul · bioma: montanha · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Investe reto contra troncos ocos disputando raízes doces no outono.
 **Lore confirmada:** Fera rústica rápida encontrada fora das trilhas marcadas.
 **Ecologia:** Vive em encostas secas abaixo das nevascas.
@@ -114,7 +114,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-borboleta-do-veneno — Borboleta da Glicínia Negra
-`mar: South Blue · bioma: ruinas · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Mar do Sul · bioma: ruinas · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Solta pó fino arroxeado capaz de tontear quem balança lanterna perto demais.
 **Lore confirmada:** Inseto raro encontrado apenas dentro da Caverna da Glicínia Negra.
 **Ecologia:** Pousa em flores escuras longe da chuva.
@@ -125,7 +125,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-touro-de-pedra-vulcao — Touro de Pedra das Fornalhas
-`mar: South Blue · bioma: vulcanica · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`mar: Mar do Sul · bioma: vulcanica · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Dorme perto de cinzas mornas protegendo veios claros de areia solar.
 **Lore confirmada:** Besta encouraçada dócil se não for espantada por barulho alto.
 **Ecologia:** Ronda arredores da Ilha da Fornalha do Fogo Frio.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-BST-besouro-de-brasa-mansa — Besouro de Brasa Mansa
-`original: sim · mar: South Blue · bioma: forno frio · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: forno frio · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Dizem que entra dentro da cesta de carvão quente e devolve tudo virado em cinza antes da descida da ladeira.
 **Lore confirmada:** Inseto cascudo de dorso fosco que dorme entre tijolos mornos de carvoarias e come resíduo de resina queimada. Só morde dedo distraído quando é espremido no saco.
 **Ecologia:** Prefere bocas de fornalha apagadas e pilhas de lenha úmida sob telhado de barro. Sai ao anoitecer para raspar casca doce de troncos tombados e foge de chuva grossa.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-pica-pau-de-bigorna — Pica-Pau de Bigorna
-`original: sim · mar: South Blue · bioma: cedro · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: cedro · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Aprendiz novato jura que existe outro ferreiro escondido na mata batendo ferro o dia inteiro só para tirar sarro do compasso dele.
 **Lore confirmada:** Ave atarracada de bico cinzento e nuca ferruginosa que fura galho seco de cedro velho procurando larva gorda. O barulho seco ecoa longe pela encosta e atrasa recado de sino.
 **Ecologia:** Faz ninho oco em árvore morta acima dos pomares e desce ao chão apenas para engolir pedrinha que ajuda na digestão. Vive aos pares e expulsa gralha curiosa com bicada no rabo.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-mariposa-do-salitre — Mariposa do Salitre
-`original: sim · mar: South Blue · bioma: caverna · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: caverna · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Apaga lanterna de querosene batendo as asas na chama e deixa o mineiro procurando saída no tato.
 **Lore confirmada:** Inseto cinza-claro que bebe umidade mineral nas paredes internas de grutas costeiras. Quando corre luz forte por perto, o bando inteiro se joga contra o vidro até quebrar a cúpula.
 **Ecologia:** Agrupa-se em cantos sem corrente de ar e deposita ovos felpudos em rachadura calcária. Alimenta-se de bolor branco e nunca atravessa boca de túnel sob vento aberto.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-salamandra-de-cuia — Salamandra de Cuia
-`original: sim · mar: South Blue · bioma: cascata · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: cascata · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Quem bebe água de pedra sem olhar engole a bicha viva e passa a semana arrotando limo frio.
 **Lore confirmada:** Anfíbio liso de costas manchadas que vive escondido debaixo de pedras chatas atrás da cortina d'água. Engole girino e besouro afogado usando língua curta e pega mal na mão.
 **Ecologia:** Gosta de remanso gelado onde a espuma não arrasta tudo e sai para tomar sereno quando cai a garoa. Morre rápido se ficar no sol seco longe do musgo molhado.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-marta-fura-cesto — Marta Fura-Cesto
-`original: sim · mar: South Blue · bioma: serra · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: serra · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Rouba sabão de cinza, carne curada e até meia furada deixada no varal da varanda sem acordar o cachorro.
 **Lore confirmada:** Predador ágil de focinho afinado que escala parede de taipa e destrava trinco simples com o dente. Caça roedor de tulha, mas não perdoa dispensa destrancada na geada.
 **Ecologia:** Faz toca sob laje aquecida por raízes de pinheiro e muda de abrigo toda vez que nota armadilha armada. Costuma rodar em fila solitária ao longo de muros de pedra seca.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-caranguejo-ferreiro — Caranguejo-Ferreiro
-`original: sim · mar: South Blue · bioma: costa · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: costa · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Carrega lasca de ferro velho nas costas e corta cabo de ancoragem fino só para ficar com o anzol enferrujado.
 **Lore confirmada:** Crustáceo pesado da arrebentação que arrasta escória ferrosa caída de embarcações para encravar no casco rugoso. Usa a pinça direita chata feito martelo para quebrar concha dura.
 **Ecologia:** Enterra-se em enseadas de pedra preta perto de descarga de oficina costeira. Sai com a maré baixa recolhendo marisco e caco metálico brilhante.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-vibora-de-goteira — Víbora de Goteira
-`original: sim · mar: South Blue · bioma: neblina · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: neblina · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Enrola em beiral de casa vazia esperando o viajante encostar a mão molhada para torcer a capa.
 **Lore confirmada:** Cobra fina cor de telha úmida que bebe água acumulada em calhas e embosca passante e rato de telhado. O bote é curto, mas o veneno adormece o braço até o ombro.
 **Ecologia:** Dorme em fenda de beiral de madeira quando a serra esquenta e desce para sebes fechadas sob nevoeiro espesso. Detesta vento encanado e poeira de carvão.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-gaviao-cortador-de-corda — Gavião Cortador de Corda
-`original: sim · mar: South Blue · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Desce de lado sobre quem escala paredão atrás de ovo de gaivota e bica o cabo de cânhamo bem acima do nó.
 **Lore confirmada:** Ave de rapina atarracada de asas curtas que defende o penhasco com mergulhos rasantes para derrubar invasor antes que chegue à prateleira de pedra. A bica dela raramente rompe corda grossa, mas espanta escalador.
 **Ecologia:** Nidifica em fendas protegidas da chuva sul e caça lagartixa de rocha e pombo desgarrado. Reconhece chapéu de palha como ameaça depois que um bando passou pelo paredão.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-javali-de-cinza-quente — Javali de Cinza Quente
-`original: sim · mar: South Blue · bioma: vulcao · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: vulcao · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Esfrega o lombo em fenda morna até a pele virar pedra dura e derruba carroça inteira só para roubar batata-doce.
 **Lore confirmada:** Suíno parrudo adaptado a encostas de pedra preta que rola na cinza grossa para espantar carrapato e reforçar a couraça de gordura e barro seco. Investe em linha reta quando acuado perto do filhote.
 **Ecologia:** Vasculha raízes quentes e tubérculo salobre em bordas de cone adormecido. Bebe água morna sulfurosa sem passar mal e evita trilha onde há cachorro de pastoreio.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-enguia-de-fenda — Enguia de Fenda
-`original: sim · mar: South Blue · bioma: torrente · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: torrente · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Enrola na roda do moinho d'água até travar a engrenagem e depois puxa o dedo do carpinteiro que desce para limpar o eixo.
 **Lore confirmada:** Peixe longo de pele grossa e cabeça chata que caça contra a correnteza em canais estreitos de serra. Tem duas fileiras de dentes virados para trás que não soltam presa mesmo fora d'água.
 **Ecologia:** Ocupa reentrâncias de pedra onde o jato forte traz inseto e peixinho atordoado. Migra para o estuário salobro apenas quando o degelo entope a garganta do rio.
@@ -246,7 +246,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-garca-de-vapor — Garça de Vapor
-`original: sim · mar: South Blue · bioma: charco · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: charco · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Fica parada no meio do brejo soltando ar morno pelo bico até a névoa fechar e o pescador perder a trilha seca.
 **Lore confirmada:** Ave pernalta alta de penas enceradas que caça em charcos mornos perto de fontes rasas. Abre as asas para empurrar o vapor baixo e cegar sapo, peixe e até cão de caça antes de fisgar.
 **Ecologia:** Anda sozinha pelas bordas de juncos altos e nunca pousa em árvore podre. Troca de brejo quando a lama seca no fim do verão ou quando entram muitos barcos de fundo chato.
@@ -257,7 +257,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lontra-quebra-barco — Lontra Quebra-Barco
-`original: sim · mar: South Blue · bioma: neve · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: neve · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Empurra tora congelada contra o costado da canoa parada para comer o peixe salgado que vira na água.
 **Lore confirmada:** Mamífero ribeirinho robusto de pelo duplo que caça em grupos pequenos nas corredeiras geladas da serra alta. Aprendeu a bater pedra nos amarrados de rede e a virar bateia mal ancorada.
 **Ecologia:** Constrói entrada submersa em barranco congelado e forra a toca com capim seco. Passa a manhã escorregando no gelo duro atrás de truta e a tarde roubando sobra de pescaria.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-siri-da-espuma-preta — Siri da Espuma Preta
-`original: sim · mar: East Blue · bioma: costa · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Tinge o pano branco da vela com gosma escura quando alguém pisa no monte dele antes da alvorada.
 **Lore confirmada:** Crustáceo miúdo da maré baixa que junta lodo orgânico para pintar a própria carapaça e sumir no basalto molhado. Belisca dedo de pescador descalço sem fazer estrago sério.
 **Ecologia:** Esconde-se sob lascas de coral morto e raízes de mangue ralo. Anda em bandos ruidosos logo depois do recuo da maré para raspar algas tenras.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-coruja-do-telhado-molhado — Coruja do Telhado Molhado
-`original: sim · mar: East Blue · bioma: cedro · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: cedro · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Imita choro de gato molhado no beiral até o marujo sair de camisa para fechar o depósito e tomar susto.
 **Lore confirmada:** Ave noturna silenciosa de pena escura que caça camundongo entre lenheiros e galpões de secagem. Não gosta de gente berrando perto da cumeeira e bate asa na cara de quem sobe sem lanterna.
 **Ecologia:** Repousa encolhida sob telha torta de cedro durante o dia e varre quintais costeiros assim que o vento cai. Vomita bolotas de osso que marcam o ninho como aviso.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lesma-de-piche — Lesma de Piche
-`original: sim · mar: East Blue · bioma: charco · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: charco · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Mastiga sola de bota esquecida na lama e deixa um rastro que cola o pé do viajante na tábua do cais.
 **Lore confirmada:** Molusco grosso e escuro encontrado em pântano de água parada próximo a estaleiros velhos. Raspa musgo podre e restos de breu doce, secretando baba espessa quando alguém esbarra nela.
 **Ecologia:** Prefere tábuas apodrecidas e fundo de vala sombreada por taboa alta. Esconde-se sob casca de tronco durante o vento seco de meio-dia.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lagarto-de-borda — Lagarto de Borda
-`original: sim · mar: East Blue · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Solta a cauda na mão de quem tenta pegá-lo e o rabo fica batendo no chão distraindo o pescador até a marmita sumir.
 **Lore confirmada:** Réptil comprido de escamas ásperas e garras curvas que toma sol em fendas altas sobre o mar. Caça inseto grande e rouba peixe seco estendido em pedra lisa para curar.
 **Ecologia:** Ocupa faces aquecidas pelo sol da tarde longe do alcance do borrifo forte. Costuma deixar rastro de barriga nas poeiras brancas do topo do barranco.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-morcego-do-poco-salgado — Morcego do Poço Salgado
-`original: sim · mar: East Blue · bioma: caverna · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: caverna · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Chupa suor do rosto de quem dorme em gruta costeira e leva embora até o sal da pele antes de raiar o dia.
 **Lore confirmada:** Morcego pequeno de focinho enrugado que vive em colônias nas câmaras onde a maré deposita crosta salobra. Não ataca gente acordada, mas raspa ferida aberta atrás de sangue e sal.
 **Ecologia:** Pendura-se em frestas baixas longe da rebentação direta e voa ao entardecer para lamber pedra salgada na costa. Costuma sujar o chão com guano fedorento de peixe digerido.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-guaxinim-da-mare-baixa — Guaxinim da Maré Baixa
-`original: sim · mar: East Blue · bioma: torrente · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: torrente · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Lava até pedra suja antes de tentar comer e já destrancou baú de capitão bêbado só imitando o giro do trinco.
 **Lore confirmada:** Animal atarracado de pata habilidosa que ronda embocaduras de riacho serrano procurando camarão, ostra e sobra de rancho. Curioso demais para fugir ao primeiro grito, acaba mordendo quem entra no meio da briga pela comida.
 **Ecologia:** Dorme em tronco oco inclinado sobre a corrente e desce sempre pelas mesmas pedras secas. Quando junta dois ou três no cais de madeira, revira barril aberto em silêncio.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-tatu-de-serragem — Tatu de Serragem
-`original: sim · mar: East Blue · bioma: neblina · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: neblina · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Cava tanto por baixo da estrada velha que a mula inteira afunda até o peito na manhã de nevoeiro.
 **Lore confirmada:** Tatu grande de placas espessas e garras cavadeiras compridas que vive sob raízes de bosques úmidos perto da costa. Enrola o corpo em meia-bola dura quando surpreendido por cão ou lanterna forte.
 **Ecologia:** Abre túneis rasos ligando montes de folha podre onde acha cupim e larva de madeira. Sai de madrugada fechada e evita chão de pedra nua.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-jacare-de-valeta — Jacaré de Valeta
-`original: sim · mar: East Blue · bioma: cascata · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: cascata · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Fica debaixo do poço frio atrás da queda d'água esperando alguém lavar panela gordurosa para abocanhar o braço inteiro.
 **Lore confirmada:** Réptil de focinho largo e couro cor de limo que sobe da baixada até bacias profundas de cachoeiras calmas. Caça pato distraído e cabra nova que desce para beber na borda rasa.
 **Ecologia:** Alterna horas imóvel dentro da espuma lateral e saídas rápidas para o sol no banco de seixos. Defende a própria bacia contra qualquer animal do mesmo porte.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-grilo-de-casca-seca — Grilo de Casca Seca
-`original: sim · mar: West Blue · bioma: cedro · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: cedro · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Canta no meio da noite imitando o estalo de madeira rachando até o vigia levantar o machado para uma árvore vazia.
 **Lore confirmada:** Inseto robusto de asas coriáceas que raspa resina endurecida de cedros velhos. Quando aperta a seca, sai em bandos barulhentos que atrapalham quem dorme em barraca de lona.
 **Ecologia:** Esconde-se atrás de casca solta durante a tarde e salta de galho em galho depois do sereno. Serve de almoço fácil para aves pequenas e lagartixas.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-camarao-estalo-de-rocha — Camarão Estalo-de-Rocha
-`original: sim · mar: West Blue · bioma: costa · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Quebra vidro de garrafa submersa com um pipoco da pinça e já assustou guarda achando que era disparo de garrucha.
 **Lore confirmada:** Crustáceo pequeno de poça de maré equipado com garra desigual que fecha num estalo seco capaz de atordoar alevino. Em gente, no máximo deixa ponto roxo no dedo metido em fenda.
 **Ecologia:** Cava galeria curta debaixo de pedra chata em enseada calma e raramente deixa a própria toca. Fica mais agitado quando a água esquenta no sol do meio-dia.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-sapo-de-barro-azulado — Sapo de Barro Azulado
-`original: sim · mar: West Blue · bioma: charco · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: charco · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Cospe espuma amarga no olho de cachorro farejador e faz a matilha inteira fugir com o focinho na água.
 **Lore confirmada:** Anfíbio gordo de pele granulada que solta muco irritante quando mordido ou pisado. Costuma ficar semienterrado no lodo à espera de besouro e formiga-alada.
 **Ecologia:** Habita margem argilosa de poço parado onde a água seca quase toda no estio. Canta grave antes de temporal e enterra-se fundo no barro mole quando venta frio.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-texugo-fura-dique — Texugo Fura-Dique
-`original: sim · mar: West Blue · bioma: torrente · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: torrente · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Em uma noite abre rombo na represa de madeira só porque o barranco fazia barulho perto da cama dele.
 **Lore confirmada:** Mamífero compacto de peito largo e patas curvas feitos para rasgar barro compactado. Cava tocas compridas atrás de raizame ribeirinho, muitas vezes derrubando comportas velhas de horta.
 **Ecologia:** Prefere margens altas onde a enchente não alcança a entrada seca. Caça minhoca gorda, caranguejo de água doce e cobra miúda que dorme sob pedras soltas.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-andorinha-de-nevoa-salgada — Andorinha de Névoa Salgada
-`original: sim · mar: West Blue · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Constrói ninho de saliva e musgo exatamente onde o faroleiro precisa passar para acender a luz do rochedo.
 **Lore confirmada:** Ave ligeira de rabo bifurcado que corta o vento da arrebentação em bandos fechados atrás de mosquito e traça costeira. Defende as prateleiras de pedra com rasantes barulhentos na testa de quem sobe.
 **Ecologia:** Gruda tigelas rústicas de barro em fendas cobertas acima das ondas altas. Muda de paredão apenas depois de tempestade forte que arranca a borda de calcário.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-centopeia-de-basalto — Centopeia de Basalto
-`original: sim · mar: West Blue · bioma: caverna · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: caverna · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Entra dentro da bota seca no acampamento e castiga o descalço com duas agulhas frias antes que ele dê um grito.
 **Lore confirmada:** Artrópode comprido de placas pretas lustrosas que habita cascalho quente em cavernas perto da maré. Corre tanto de frente quanto recuando pelas paredes e injeta peçonha que lateja a noite inteira.
 **Ecologia:** Esconde-se sob lajes empilhadas com resto de peixe trazido por ratos de praia. Caça barata, lesma e lagartixa pequena usando antenas muito sensíveis ao ar parado.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-raposa-de-fumo-branco — Raposa de Fumo Branco
-`original: sim · mar: West Blue · bioma: neblina · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: neblina · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Cruza a estrada três vezes em frente ao carroceiro e, na quarta, o sujeito acorda com a bolsa vazia na valeta.
 **Lore confirmada:** Canídeo esguio de pelagem cinza-esbranquiçada que usa o vapor matinal da costa para sumir entre moitas baixas. Caça lebre e galinha de quintal aproveitando o momento em que o vento abafa o latido dos cães.
 **Ecologia:** Dorme em fenda coberta de samambaia no alto da encosta e patrulha estradas de pedra toda madrugada fechada. Rara vez briga com humano; prefere enganar cão novo fazendo zigue-zague no capim alto.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-bode-de-crista-escura — Bode de Crista Escura
-`original: sim · mar: West Blue · bioma: serra · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: serra · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Empurra mula carregada para fora da trilha estreita só para ter o direito de dormir na pedra mais seca do passo.
 **Lore confirmada:** Caprino selvagem de peito largo e cascos rachados que agarram qualquer ressalto de rocha. Macho adulto disputa passagem em crista apertada baixando chifres grossos estriados com força para partir tábua.
 **Ecologia:** Anda em pequenos bandos acima da linha dos cedros, roendo líquen duro e broto salgado trazido pelo vento do oeste. Passa a noite encostado em paredão virado para o lado contrário da chuva.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-traca-de-la-de-forja — Traça de Lã de Forja
-`original: sim · mar: North Blue · bioma: forno frio · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: forno frio · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Come avental de couro quente enquanto o ferreiro tira cochilo e só deixa as fivelas brilhando na banca.
 **Lore confirmada:** Larva felpuda e mariposa pequena atraídas por calor residual de chaminé velha e cheiro de óleo animal em aventais. Fura pano grosso de inverno quando o depósito fica sem arejamento.
 **Ecologia:** Põe ovos em cantos empoeirados atrás de foles parados e foge de luz de vela direta. Cresce depressa onde há fuligem úmida misturada a resto de cera.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-mexilhao-agulha — Mexilhão-Agulha
-`original: sim · mar: North Blue · bioma: costa · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: E · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Rasga barriga de bote de couro e sola fina de borracha de quem puxa canoa arrastando sobre pedra gelada.
 **Lore confirmada:** Molusco bivalve de concha estreita e borda cortante como lasca de caco que forma tapetes densos nas pedras do norte. Não se move depois de preso, mas a quina aberta corta fundo quem escorrega na lama.
 **Ecologia:** Prefere costões batidos por corrente fria cheia de plâncton e fecha bem a valva quando o vento gela na vazante. Aguenta dias coberto por camada fina de gelo salgado.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lebre-de-geada-grossa — Lebre de Geada Grossa
-`original: sim · mar: North Blue · bioma: neve · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: neve · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Desaparece pisada por pisada no branco da encosta e só é vista quando solta o coice na canela do cachorro.
 **Lore confirmada:** Roedor veloz de patas largas peludas que funcionam feito raquete na neve fofa. Vive enterrado em abrigo baixo sob arbusto gelado e foge dando voltas largas para confundir quem segue rastro.
 **Ecologia:** Roí casca tenra de bétula anã e capim congelado antes de amanhecer. Na estação mais fria o pelo vira branco sujo com ponta de orelha preta, sumindo a meio passo de distância.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-falcao-de-parede-branca — Falcão de Parede Branca
-`original: sim · mar: North Blue · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: falesia · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Mergulha sem fazer chiado no meio da nevada e arranca o chapéu quente da cabeça do vigia achando que é bicho peludo.
 **Lore confirmada:** Ave de rapina de peito salpicado e asas compridas adaptada ao vento cortante de paredões gelados. Caça gaivota jovem e lemingue, atacando também peça de pele que se mexa perto do ninho.
 **Ecologia:** Instala-se em ressaltos secos voltados para o abrigo do vento e vigia o canal horas a fio sem bater asa. Tolera presença humana distante, mas não deixa ninguém escalar a prateleira.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-truta-de-esporao — Truta de Esporão
-`original: sim · mar: North Blue · bioma: cascata · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: cascata · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Pula contra a queda d'água congelada e atravessa a bota de quem fica pescando no raso sem polaina.
 **Lore confirmada:** Peixe plateado de ventre grosso dotado de espinhos dorsais rígidos capazes de rasgar rede fina e palma distraída. Sobe corredeiras geladas em fila fechada atrás de desova segura.
 **Ecologia:** Descansa atrás de matacões onde o jato perde força e salta lances seguidos contra degraus de pedra lisa. Não suporta água turva nem lama trazida por deslizamento.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lobo-cinza-de-encosta — Lobo Cinza de Encosta
-`original: sim · mar: North Blue · bioma: serra · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: serra · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Anda sempre no rastro da carroça de peixe seco e uiva baixo para avisar os outros quando a lanterna apaga.
 **Lore confirmada:** Canídeo pesado de peito alto e pelo grosso que caça em alcateias disciplinadas pelas encostas secas do norte. Testa o cansaço de cavalo e boi por longas voltas antes de tentar fechar a mordida na perna.
 **Ecologia:** Demarca trilhas altas com urina e evita aldeia cercada por forno aceso e cão de guarda atento. Na nevada fechada desce mais perto dos trapiches seguindo o cheiro de gordura de baleia.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-urso-de-gruta-gelada — Urso de Gruta Gelada
-`original: sim · mar: North Blue · bioma: caverna · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: caverna · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Acorda mau-humorado no meio do inverno quando alguém faz fogueira na boca da furna e cospe vapor capaz de congelar o bigode do sujeito.
 **Lore confirmada:** Urso encorpado de focinho curto que escolhe cavernas secas de pedra calcária para cochilar os meses frios. Embora prefira evitar barulho, derruba parede de madeira se sentir cheiro de carne salgada ou mel.
 **Ecologia:** Passa o verão raspando fruta ácida e peixe na foz do rio, engordando muito antes de subir à caverna alta. Dorme leve quando o vento vira e sai irritado caso a água escorra no leito de folhas.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-gralha-branca-de-cerracao — Gralha Branca de Cerração
-`original: sim · mar: North Blue · bioma: neblina · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: neblina · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Empoleira no mastro e copia o assobio de amarração do contramestre até a tripulação soltar o cabo errado.
 **Lore confirmada:** Ave astuta de pena branco-suja e bico enegrecido que aprende trechos curtos de fala e assobio humano para atrair sobras. Voando em bando dentro da neblina, desorienta barqueiros que tentam seguir sineta de farol.
 **Ecologia:** Mora em escarpas baixas enevoadas onde encontra ovo alheio, molusco e migalha de porto. Ladrão nato, esconde botão brilhante e colher pequena em rachaduras altas.
@@ -532,7 +532,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-sanguessuga-de-estufa — Sanguessuga de Estufa
-`original: sim · mar: Grand Line · bioma: charco · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: charco · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Sobe pelo tornozelo de quem entra na vala morna e suga sangue até virar do tamanho de uma linguiça sem o sujeito sentir picada.
 **Lore confirmada:** Verme aquático elástico de ventosa dupla criado em excesso nas valas mornas de erveiros e pântanos rasos da região. Libera baba entorpecente antes de sugar e só larga quando fica redondo.
 **Ecologia:** Prefere água morna parada cheia de folha roxa apodrecida e raízes moles. Detecta movimento quente de pata e perna entrando no baixio pelo tremor na superfície.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-macaco-corta-corda — Macaco Corta-Corda
-`original: sim · mar: Grand Line · bioma: cedro · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: cedro · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Esconde uma lasca de pedra afiada na bochecha só para soltar rede de caça e derrubar cesto de pão na trilha.
 **Lore confirmada:** Primata de braços longos e face vermelha que aprendeu a mexer em nós simples e amarras de acampamento observando carregadores. Vive em bandos atrevidos nas copas de cedros altos e atira pinha quando expulso.
 **Ecologia:** Dorme enrolado em galho grosso longe de cobras e desce ao amanhecer para fuçar bagagem mal fechada. Come broto amargo, fruta dura e ovo de ave pequena.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-cobra-de-garoa-cinza — Cobra de Garoa Cinza
-`original: sim · mar: Grand Line · bioma: neblina · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: neblina · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Enrola na haste da lanterna apagada e acerta a garganta de quem assopra o pavio para acender de novo.
 **Lore confirmada:** Serpente veloz de escamas foscas que mudam de brilho conforme a umidade do ar. Prefere mato fechado sob chuva fina e dá bote certeiro em animais de sangue quente usando fosseta térmica bem apurada.
 **Ecologia:** Caça em arbusto baixo na altura do peito humano onde a garoa embaça visão de viajante. Engole macaco jovem e ave de chão inteiros e fica parada por dias depois da refeição.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-salamandra-de-escoria — Salamandra de Escória
-`original: sim · mar: Grand Line · bioma: vulcao · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: vulcao · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Engole brasa viva como se fosse amora e cospe barro fervente no rosto do ferreiro que pisa no ninho dela.
 **Lore confirmada:** Anfíbio pesado do tamanho de um bezerro novo coberto por placas grossas que seguram o calor interno de fontes sulfurosas. Lança jato de água e lama escaldante pelo papo dilatado quando ameaçada perto de poça quente.
 **Ecologia:** Vive enterrada até os olhos em fissuras vulcânicas úmidas e raramente sobe acima da borda fria da cratera. Come caranguejo cozido no vapor natural e besouro cascudo da cinza.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-escaravelho-de-ferrugem-quente — Escaravelho de Ferrugem Quente
-`original: sim · mar: Grand Line · bioma: forno frio · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: forno frio · tier: D · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Gruda no fole parado até o couro esquentar e cospe farinha metálica que enferruja prego novo em uma noite.
 **Lore confirmada:** Besouro de porte médio que raspa oxidação úmida de fornalhas velhas e bigornas largadas ao tempo. A secreção ácida do abdômen amolece sucata fraca e deixa marca marrom no couro curtido.
 **Ecologia:** Reúne-se em galpões úmidos perto de minas desativadas e evita calor direto de brasa viva. Quando o forno acende de verdade, o bando foge rastejando pelas frestas do telhado.
@@ -587,7 +587,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lagartixa-de-gotejamento — Lagartixa de Gotejamento
-`original: sim · mar: Grand Line · bioma: caverna · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: caverna · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Corre de ponta-cabeça no teto da galeria pingando água fria na nuca do viajante até ele levantar o lampião e perder o passo.
 **Lore confirmada:** Réptil pálido e ágil equipado com ventosas grossas capazes de segurar pedra escorregadia de calcário. Caça mariposas e besouros cegos saltando do teto sobre quem passa com chama aberta.
 **Ecologia:** Prefere câmaras com corrente subterrânea onde o teto nunca seca por completo. Troca de pele dentro de rachaduras fundas e devora a própria casca velha para não deixar rastro.
@@ -598,7 +598,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-pelicano-de-baia-cinza — Pelicano de Baía Cinza
-`original: sim · mar: Grand Line · bioma: costa · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: costa · tier: C · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Engole o balde inteiro de sardinha junto com o pano de prato e só voa de volta depois de esticar a bolsa em cima do trapiche.
 **Lore confirmada:** Ave costeira corpulenta de asa larga que caça em grupos pequenos cercados de neblina baixa. Quando pega gosto por embarcação pesqueira, disputa o lance da rede direto no convés batendo bico e asas.
 **Ecologia:** Pousa em lajedos banhados por corrente fria e defende espaço de descanso com estalo forte da mandíbula. Migra conforme cardumes de tainha saem da enseada abrigada.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-cabra-de-parede-solta — Cabra de Parede Solta
-`original: sim · mar: Grand Line · bioma: falesia · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: falesia · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Chuta pedra solta de propósito lá do alto para derrubar escalador antes mesmo de ele enxergar o topo da escarpa.
 **Lore confirmada:** Caprino musculoso de patas secas que vive em paredões quase verticais acima da espuma salgada. Não gosta de invasor perto das crias e desce em arrancadas curtas sacudindo xisto solto pela encosta.
 **Ecologia:** Lambe salitre mineral incrustado nas faces ventosas e mastiga erva dura de fenda estreita. Dorme agrupado contra saliências protegidas onde predador pesado não consegue pisar.
@@ -620,7 +620,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-jacare-de-correnteza — Jacaré de Correnteza
-`original: sim · mar: Grand Line · bioma: torrente · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: torrente · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Nada contra a água brava feito tronco vivo e já arrastou dois bois de carga antes de o vaqueiro alcançar o chicote.
 **Lore confirmada:** Réptil pesado de focinho afilado adaptado a corredeiras pedregosas onde espera peixe grande e bicho bebendo nas margens. Gira o corpo embaixo da água espumada para quebrar resistência de presa maior.
 **Ecologia:** Descansa encaixado entre lajes submersas onde a água acelera sem arrastá-lo. Cava barrancos de areia grossa acima da cheia para guardar ninho em época seca.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-aguia-de-queda-fria — Águia de Queda Fria
-`original: sim · mar: Grand Line · bioma: cascata · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: cascata · tier: B · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Esconde-se atrás da névoa da cachoeira e atravessa a cortina d'água direto no ombro de quem leva peixe fresco no cesto.
 **Lore confirmada:** Rapinante robusta de plumagem impermeável que patrulha gargantas estreitas cheias de espuma fria. A envergadura larga vence rajada vertical sem esforço e as garras seguram cabrito pequeno ou saco de carga.
 **Ecologia:** Constrói plataforma enorme de gravetos secos em nichos cobertos acima das quedas. Observa o poço parado onde peixe grande sobe para respirar e ataca antes que a corrente o leve.
@@ -642,7 +642,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-lince-de-neve-fina — Lince de Neve Fina
-`original: sim · mar: Grand Line · bioma: neve · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: neve · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Não deixa pegada nem sombra no branco da manhã; o primeiro aviso é o cheiro de ferida aberta no cangote da mula.
 **Lore confirmada:** Felino compacto de patas enormes almofadadas e orelhas peludas que caça no silêncio de altitudes geladas. Salta de laje alta sobre veado, cabra e viajante distraído que anda sem olhar para cima.
 **Ecologia:** Percorre cristas expostas sozinho, marcando fendas secas ao abrigo da nevasca. Tolera ventos cortantes dormindo enroscado na própria cauda grossa sobre pedra fria.
@@ -653,7 +653,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SER-BST-cervo-de-gaita — Cervo de Gaita
-`original: sim · mar: Grand Line · bioma: serra · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: serra · tier: A · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_BESTIARIO`
 **Rumor:** Sopra pelo chifre oco até a serra inteira parecer que está cantando, atraindo caçador novo direto para a beira do precipício.
 **Lore confirmada:** Cervídeo alto de pescoço largo e galhada porosa cheia de câmaras que ecoam o vento da encosta. O urro grave desorienta cães e cavalos em vales fechados, dando espaço para o bando escapar ou investir de lado.
 **Ecologia:** Vive em bosques altos acima da faixa de cultivo, roendo casca doce e broto amargo. Os machos velhos batem as galhadas em troncos ocos antes de enfrentar invasor na neblina.

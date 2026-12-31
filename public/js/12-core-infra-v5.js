@@ -1709,11 +1709,11 @@
 
     const fallbackIsl = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) && ALL_ISLANDS[0])
       ? ALL_ISLANDS[0]
-      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', culture: 'Corsários (One Piece)' };
+      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'Mar do Leste', culture: 'Corsários (One Piece)' };
     const rawIsl = overrideIsland || (s && s.currentIsland) || fallbackIsl;
     const islandCode = String(rawIsl.code || '').toUpperCase();
     const islandName = String(rawIsl.name || (s && s.meta && s.meta.location) || fallbackIsl.name).trim();
-    const sea = String(rawIsl.sea || (s && s.meta && s.meta.startingSea) || 'East Blue').trim();
+    const sea = String(rawIsl.sea || (s && s.meta && s.meta.startingSea) || 'Mar do Leste').trim();
 
     // Mapa único: só ilha de marco do atlas tem local da campanha (LOC-xxx).
     const atlasHit = atlasIsland(rawIsl);
@@ -2211,7 +2211,7 @@
     Object.freeze({
       id: 'pirata_grand_sea',
       label: 'Corsários dos Mares Indomáveis (Espírito One Piece)',
-      cultureMatch: /one piece|cl[aá]ssica|pirata|marinha|porto|east blue|grand line/i,
+      cultureMatch: /one piece|cl[aá]ssica|pirata|marinha|porto|Mar do Leste|Grande Linha/i,
       origin: 'Tradição náutica da Era Única forjada em rotas de sal, bandeiras livres e pactos de cais.',
       trait: 'Estética de velame remendado, cicatrizes de tempestade e promessas gravadas no convés.',
       hook: 'Um mapa de correntes alterado em segredo conecta este ponto a uma disputa por território marítimo.',
@@ -2398,7 +2398,7 @@
 
     const arch = pickArchetype(type, e);
     const displayName = sanitizeBgStr(String(e.name || e.item || e.title || keyName));
-    const sea = sanitizeBgStr(String(e.sea || (typeof state !== 'undefined' && state && state.meta && state.meta.startingSea) || 'East Blue'));
+    const sea = sanitizeBgStr(String(e.sea || (typeof state !== 'undefined' && state && state.meta && state.meta.startingSea) || 'Mar do Leste'));
     const existingRaw = sanitizeBgStr(
       e.loreSummary || e.background || e.summary || e.description || e.bio || e.desc || e.note || e.rumorNote || ''
     );
@@ -2495,7 +2495,7 @@
   function getWorldOverviewBackground(opts) {
     const o = opts || {};
     const s = o.state || (typeof state !== 'undefined' ? state : null);
-    const sea = (s && s.currentIsland && s.currentIsland.sea) || (s && s.meta && s.meta.startingSea) || 'East Blue';
+    const sea = (s && s.currentIsland && s.currentIsland.sea) || (s && s.meta && s.meta.startingSea) || 'Mar do Leste';
     const islName = (s && s.currentIsland && s.currentIsland.name) || (s && s.meta && s.meta.location) || 'Enseada da Bruma Serena';
     const day = Number((s && s.worldDay) || 1);
     const baseOverview = (typeof MASSIVE_WORLD_LORE !== 'undefined' && MASSIVE_WORLD_LORE.overview)
@@ -2598,7 +2598,7 @@
     if (!state.proceduralWorld || typeof state.proceduralWorld !== 'object') {
       state.proceduralWorld = {
         version: '7.0.0',
-        seed: hashProc32((state.meta && state.meta.startingSea || 'East Blue') + '|' + (state.meta && state.meta.location || 'Ilha Inicial')),
+        seed: hashProc32((state.meta && state.meta.startingSea || 'Mar do Leste') + '|' + (state.meta && state.meta.location || 'Ilha Inicial')),
         seq: 0,
         crewCandidates: [],
         encounters: [],
@@ -2636,8 +2636,8 @@
   function getProceduralContextSnapshot(opts) {
     const o = opts || {};
     const s = o.state || (typeof state !== 'undefined' ? state : null);
-    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'East Blue', tier: 'E', culture: 'Corsários (One Piece)' };
-    const sea = String(o.sea || isl.sea || (s && s.meta && s.meta.startingSea) || 'East Blue');
+    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'Mar do Leste', tier: 'E', culture: 'Corsários (One Piece)' };
+    const sea = String(o.sea || isl.sea || (s && s.meta && s.meta.startingSea) || 'Mar do Leste');
     const islandCode = String(o.islandCode || isl.code || 'EB-001');
     const islandName = String(o.islandName || isl.name || (s && s.meta && s.meta.location) || 'Ilha Inicial');
     const islandTier = String(isl.tier || 'E');
@@ -3569,7 +3569,7 @@
     if (typeof state === 'undefined' || !state) return [];
     const docs = [];
     const curDay = Number(state.worldDay || 1);
-    const curSea = String((state.currentIsland && state.currentIsland.sea) || (state.meta && state.meta.startingSea) || 'East Blue');
+    const curSea = String((state.currentIsland && state.currentIsland.sea) || (state.meta && state.meta.startingSea) || 'Mar do Leste');
     const curIslCode = String((state.currentIsland && state.currentIsland.code) || '');
 
     const addDoc = (d) => {
@@ -4423,7 +4423,7 @@
     const isl = st.currentIsland || {};
     return {
       cultura: isl.culture || '',
-      mar: isl.sea || (st.meta && st.meta.startingSea) || 'East Blue',
+      mar: isl.sea || (st.meta && st.meta.startingSea) || 'Mar do Leste',
       local: isl.name || (st.meta && st.meta.location) || ''
     };
   }

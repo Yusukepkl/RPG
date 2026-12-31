@@ -4,7 +4,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## GRI-BST-salamandra-de-fogo — Salamandra de Brasas
-`mar: Grand Line · bioma: vulcanica · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Grande Linha · bioma: vulcanica · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Dizem que um lagarto flamejante dorme dentro de fornalhas antigas esperando mestre digno.
 **Lore confirmada:** Espírito elemental de fogo imenso que responde apenas a vontades firmes.
 **Ecologia:** Aparece perto de vulcões ou ao lado de portadores de afinidade de chama.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** blackclover.fandom.com/wiki/Salamander
 
 ## GRI-BST-ondina-das-aguas — Ondina das Nascentes
-`mar: Grand Line · bioma: oceano · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Grande Linha · bioma: oceano · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Uma figura de água clara canta suave guiando barcos perdidos fora das tempestades.
 **Lore confirmada:** Espírito aquático guardião ligado ao equilíbrio do Reino de Copas.
 **Ecologia:** Vive junto a correntes limpas e fontes sagradas.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** blackclover.fandom.com/wiki/Undine
 
 ## GRI-BST-silfide-do-vento — Sílfide da Brisa Alta
-`mar: Grand Line · bioma: flutuante · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Grande Linha · bioma: flutuante · tier: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Um pequeno sopro verde gira rindo em volta de mastros velozes.
 **Lore confirmada:** Espírito de vento ágil e orgulhoso que amplia precisão e alcance.
 **Ecologia:** Acompanha escolhidos de afinidade vento entre torres e nuvens.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** blackclover.fandom.com/wiki/Sylph
 
 ## GRI-BST-gnomo-da-terra — Guardião Gnomo das Minas
-`mar: West Blue · bioma: montanha · tier: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: montanha · tier: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Mineiros juram ouvir marteladas suaves no fundo escuro onde ninguém desceu.
 **Lore confirmada:** Espírito tímido ligado a veios antigos de cristal e rocha limpa.
 **Ecologia:** Habita galerias profundas longe da ganância de capitais.
@@ -48,7 +48,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** blackclover.fandom.com/wiki/Earth_Spirit
 
 ## GRI-BST-javali-de-mana-alta — Javali de Mana Alta
-`mar: Grand Line · bioma: floresta · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Grande Linha · bioma: floresta · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Derruba cercas de aldeia correndo atrás de folhas carregadas de energia.
 **Lore confirmada:** Fera selvagem robusta criada em florestas densas próximas às zonas de mana.
 **Ecologia:** Ronda limites da Zona de Mana Grande em bandos pequenos.
@@ -59,7 +59,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-BST-corvo-da-torre — Corvo de Mensagem das Torres
-`mar: Grand Line · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Grande Linha · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Empoleira-se em janelas altas esperando migalhas e recados lacrados.
 **Lore confirmada:** Ave esperta doméstica criada pelos esquadrões para avisos diários.
 **Ecologia:** Vive nos telhados da Capital do Trevo e em vilas próximas.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-BST-serpente-de-cristal-mana — Serpente de Cristal das Minas
-`mar: West Blue · bioma: montanha · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: montanha · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Confunde-se com veios brilhantes na parede até saltar sobre a lanterna.
 **Lore confirmada:** Réptil blindado que absorve pequenas sobras de luz nas galerias.
 **Ecologia:** Encontrada em cavernas da Masmorra Flutuante do Diamante.
@@ -92,7 +92,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-BST-aguia-do-trevo — Águia Real das Torres
-`mar: Grand Line · bioma: montanha · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Grande Linha · bioma: montanha · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Plana alta vigiando as estradas de pedra da capital.
 **Lore confirmada:** Ave forte treinada por nobres para escolta e caça de pequenos ladrões.
 **Ecologia:** Aninha-se nos beirais altos do castelo real.
@@ -114,7 +114,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-BST-gargula-de-torre — Gárgula de Pedra Ativa
-`mar: West Blue · bioma: ruinas · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`mar: Mar do Oeste · bioma: ruinas · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Fica imóvel no alto do portal até alguém pisar fora do risco certo.
 **Lore confirmada:** Sentinela de pedra movida por mana antiga nas masmorras.
 **Ecologia:** Protege entradas da Masmorra Flutuante.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-BST-traca-de-lombada — Traça de Lombada
-`original: sim · mar: East Blue · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Dizem que basta esquecer um caderno úmido no depósito do cais para o bicho comer a capa e o recado junto.
 **Lore confirmada:** Inseto doméstico inchado que mastiga cola de peixe, barbante fino e tinta ainda fresca em livros de registro.
 **Ecologia:** Mora atrás de baús e estantes baixas de escritórios portuários, sempre onde o mofo amolece o papel.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-mariposa-de-sebo — Mariposa de Sebo Quente
-`original: sim · mar: East Blue · bioma: porto · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: porto · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Pescador de doca velha jura que a praga bebe azeite direto do lampião até deixar o trapiche no escuro.
 **Lore confirmada:** Mariposa robusta de asas largas atraída por cera derretida e pavios embebidos em gordura de barco.
 **Ecologia:** Reúne-se em enxames sob telheiros de guarda ao cair da tarde, lambendo pingos mornos das lanternas externas.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-escaravelho-de-lacra — Escaravelho de Lacre
-`original: sim · mar: East Blue · bioma: ruinas · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: ruinas · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Escrivão distraído conta que deixou um envelope fechado sobre a janela e o selo vermelho saiu andando sozinho.
 **Lore confirmada:** Besouro de carapaça lisa e avermelhada que coleta cera de carta e resina aromática para tapar a própria toca.
 **Ecologia:** Habita muros rachados de postos fiscais abandonados e sai no meio da manhã atrás de calor residual de selo.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-ratinho-de-tinteiro — Ratinho de Tinteiro
-`original: sim · mar: East Blue · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** No porão das capitanias, quem vê pegada azul na mesa já sabe que o mapa da manhã foi lambido até borrar.
 **Lore confirmada:** Roedor veloz de focinho afilado que se acostumou a lamber restos de pigmento metálico em oficinas de cópia.
 **Ecologia:** Dorme em ninhos feitos de aparas de papel e corda desfiada; corre em fila rente ao rodapé quando o lampião apaga.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-gaivota-de-sineta — Gaivota de Sineta
-`original: sim · mar: East Blue · bioma: costa · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Vigia novato já correu para a amurada achando que o sino da torre bateu aviso, e era só ave zombando do turno.
 **Lore confirmada:** Ave costeira barulhenta capaz de imitar badaladas metálicas graves e apitos de embarcação para espantar rivais da carniça.
 **Ecologia:** Faz ninho em cornijas de relógios públicos e faróis velhos, pescando sardinhas na rebentação rasa.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-sapo-de-poca-morna — Sapo de Poça Morna
-`original: sim · mar: East Blue · bioma: pantano · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pantano · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Quem lava bota em charco fumegante no fim da tarde sai mancando com o couro cozido no pé.
 **Lore confirmada:** Anfíbio atarracado que libera um fiapo constante de calor pela barriga para manter a desova aquecida em dias frios.
 **Ecologia:** Vive enterrado na lama de valas paradas e brejos baixos, comendo moscas, girinos e lesmas de margem.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-caranguejo-de-giz — Caranguejo de Giz
-`original: sim · mar: East Blue · bioma: recife · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: recife · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Pescador de praia jura que o bicho risca estrelas tortas na areia antes de fechar a pinça na corda da rede.
 **Lore confirmada:** Crustáceo pesado que reveste a carapaça com pó calcário endurecido, ficando branco opaco quando seca ao sol.
 **Ecologia:** Esconde-se em buracos de coral raso na maré cheia e avança sobre moluscos, cordas e armadilhas de vime quando a água recua.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-enguia-de-pavio — Enguia de Pavio
-`original: sim · mar: East Blue · bioma: lagoa · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: lagoa · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Marinheiro bêbado jura que viu uma tocha nadando pelo canal e pulou na água para salvar o lampião perdido.
 **Lore confirmada:** Peixe esguio de escamas oleosas que solta clarões curtos e quentes na ponta da cauda para atordoar camarões e espantar aves.
 **Ecologia:** Fica parada em fendas escuras de comportas e mangues doces, subindo só quando o crepúsculo apaga o reflexo da água.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-gorgulho-de-farinha — Gorgulho de Pão Alto
-`original: sim · mar: South Blue · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: urbana · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Basta um saco de farinha dormir destampado perto de forno quente que o bicho incha até levantar a tampa da masseira.
 **Lore confirmada:** Besouro minúsculo de cozinha que se multiplica e ganha porte de noz quando consome fermento atravessado por sobra de mana culinária.
 **Ecologia:** Vive enterrado em grãos, farelo e raspa de forno em depósitos da Baía do Forno Doce, longe da luz direta do pátio.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-galinha-de-brasa — Galinha de Brasa
-`original: sim · mar: South Blue · bioma: porto · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: porto · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Nas padarias da baía não se acende fogueira de madrugada: basta deixar a ave chocar em cima da pilha de carvão frio.
 **Lore confirmada:** Ave doméstica atarracada de crista alta cuja temperatura corporal sobe o suficiente para chamuscar palha seca em susto.
 **Ecologia:** Cisca sob balcões de farinha e pátios de lenha, comendo sementes duras e ciscos de carvão miúdo.
@@ -246,7 +246,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-besouro-de-moinho — Besouro de Pá de Moinho
-`original: sim · mar: South Blue · bioma: ilha_alta · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: ilha_alta · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Moleiro velho reconhece quando o bicho gruda na vela de pano porque o vento sopra firme e a pedra não gira igual.
 **Lore confirmada:** Inseto pesado de ventre chato que se agarra a madeirame em movimento para beber resina e sugar o fluxo do ar.
 **Ecologia:** Aglomera-se em colinas ventosas da região dos canais, preferindo vigas altas de moinho e vergas de barco fundeado.
@@ -257,7 +257,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-rouxinol-de-farolete — Rouxinol de Farolete
-`original: sim · mar: South Blue · bioma: costa · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: costa · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Barqueiro de canal diz que o pássaro dá um sopro na lanterna apagada e ela acende mais firme que antes.
 **Lore confirmada:** Ave pequena de peito claro que guarda ar quente no papo e aviva brasas fracas quando pousa perto de lampiões.
 **Ecologia:** Faz ninho em arbustos baixos sobre diques de trigo e acompanha balsas lentas no amanhecer frio.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-lontra-de-comporta — Lontra de Comporta
-`original: sim · mar: South Blue · bioma: lagoa · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: lagoa · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Todo inverno alguma comporta cede sem enchente, e os moradores juram que tem bicho de dente fino desparafusando madeira.
 **Lore confirmada:** Mamífero semiaquático astuto que remexe travas e empilha pedras para formar poças rasas cheias de peixe preso.
 **Ecologia:** Nada em canais calmos de transporte de grão, escondendo filhotes sob raízes grossas e tábuas soltas de ancoradouro.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-cera-viva-de-barril — Larva de Cera Doce
-`original: sim · mar: South Blue · bioma: porto · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: porto · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Ajudante de adega foi raspar o pingo dourado de uma pipa de mel e saiu sem a ponta da luva e sem metade da unha.
 **Lore confirmada:** Criatura mole translúcida que se disfarça de escorrimento doce em barris antigos para agarrar insetos e pequenas aves.
 **Ecologia:** Prolifera em porões abafados e armazéns de açúcar próximo ao mar, deslocando-se devagar pelas frestas do chão.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-morcego-de-prateleira — Morcego de Prateleira
-`original: sim · mar: West Blue · bioma: galeria · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: galeria · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Nas bibliotecas das torres, quem abre gaveta alta sem bater antes leva um tapa de asa empoeirada direto no nariz.
 **Lore confirmada:** Pequeno morcego insetívoro de orelhas dobradas que substitui grutas naturais por vãos entre estantes velhas.
 **Ecologia:** Dorme o dia inteiro preso em dobradiças de ferro e cruza salões vazios à noite caçando traças e besouros.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-aranha-de-costura — Aranha de Fio Encerado
-`original: sim · mar: West Blue · bioma: urbana · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: urbana · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Costureira velha diz que não falta linha em torre antiga: basta esperar a madrugada e colher o novelo no canto do batente.
 **Lore confirmada:** Aranha pálida de pernas longas que produz teias espessas e quase elásticas, fortes o bastante para travar folhas soltas ao vento.
 **Ecologia:** Instala-se entre vãos de janelas altas e oficinas de alfaiataria perto da Ilha das Duas Torres, fugindo de vento forte.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-lagartixa-de-tinta — Lagartixa de Tinta
-`original: sim · mar: West Blue · bioma: ruinas · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: ruinas · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Cartógrafo desconfiado diz que a costa da ilha anda mudando sozinha, e na verdade é o lagarto dormindo sobre a baía.
 **Lore confirmada:** Réptil doméstico tímido que muda o tom da pele para copiar linhas de mapas, reboco manchado e pedra pintada.
 **Ecologia:** Vive em fendas quentes de paredes voltadas para o sol, caçando formigas e moscas de papel perto de mesas.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-tartaruga-de-cal — Tartaruga de Laje
-`original: sim · mar: West Blue · bioma: costa · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** No trapiche das torres já tropeçaram em degrau novo que bufou e andou um palmo para longe.
 **Lore confirmada:** Quelônio de casco chato e esbranquiçado que acumula poeira calcária das escadarias costeiras para se misturar às pedras.
 **Ecologia:** Passa horas imóvel na parte seca das muralhas de cais, mastigando limo raspado e conchas moles quando a maré baixa.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-coruja-de-relogio — Coruja de Pêndulo
-`original: sim · mar: West Blue · bioma: urbana · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: urbana · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Toda vez que a torre atrasa o toque da meia-noite, o povo aponta para a ave que dorme enganchada na engrenagem.
 **Lore confirmada:** Ave de rapina noturna de penas cinzas que marca o tempo com estalos secos de bico em cadência firme.
 **Ecologia:** Ocupa sótãos de torres altas e depósitos de relojoaria, descendo às ruas só para pegar ratos e aves menores.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-tatu-de-escoria — Tatu de Escória
-`original: sim · mar: West Blue · bioma: caverna · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: caverna · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Mineiro novato achou que chutou uma bola de sucata velha e ela saiu rolando direto para dentro da galeria escura.
 **Lore confirmada:** Mamífero encouraçado de dorso cinza-ferrugem que rói lascas soltas de minério gasto e poeira de forja para endurecer as placas.
 **Ecologia:** Escava túneis curtos perto de montes de rejeito em minas de cristal e oficinas costeiras da região oeste.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-golem-de-giz-pequeno — Boneco de Giz de Sala
-`original: sim · mar: West Blue · bioma: ruinas · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: ruinas · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Estudantes juram que basta rabiscar um círculo torto no piso da masmorra velha que um boneco branco brota para apagar o risco a soco.
 **Lore confirmada:** Construto compacto feito de calcário compacto e giz endurecido que sobra ativo em salões de estudo esquecidos.
 **Ecologia:** Não come nem dorme; vagueia entre corredores marcados por riscos de chão antigos, refazendo traços apagados pelo tempo.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-toupeira-de-quartzo — Toupeira de Quartzo Cinza
-`original: sim · mar: West Blue · bioma: caverna · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: caverna · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Minerador veterano para o trabalho quando a parede devolve um raspado fundo mais rápido que o de uma picareta.
 **Lore confirmada:** Mamífero subterrâneo cego de focinho achatado e garras reforçadas por placas opacas de quartzo natural.
 **Ecologia:** Escava túneis estreitos atrás de bolhas de mana retidas em veios de cristal e larvas pálidas de galeria.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-centopeia-de-eixo-frio — Centopeia de Eixo Frio
-`original: sim · mar: West Blue · bioma: galeria · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: galeria · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Na ala funda das minas, há quem ouça corrente sendo arrastada no chão sem ninguém por perto, até o anel de ferro fechar na bota.
 **Lore confirmada:** Artrópode longo revestido de placas escuras ferruginosas que cresceu alimentado pela mana densa de corredores antigos.
 **Ecologia:** Enrosca-se em vigas enferrujadas e dutos de ar, caçando morcegos, ratos de mina e invasores solitários.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-formiga-de-poda — Formiga de Poda Dura
-`original: sim · mar: West Blue · bioma: floresta · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: floresta · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Acampamento descuidado em mata perto de torre acorda sem barraca, sem mapa e sem a alça de couro da mochila.
 **Lore confirmada:** Inseto social de mandíbula larga que serra fibra grossa, pergaminho e brotos jovens para alimentar o fungo do formigueiro.
 **Ecologia:** Constrói trilhas limpas em matas ralas ao redor de fortes antigos, trabalhando em fila quase sem descanso sob sombra úmida.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-vespa-de-estilete — Vespa de Estilete de Prata
-`original: sim · mar: West Blue · bioma: montanha · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: montanha · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Quem sobe a encosta batendo martelo no cinto acaba perseguido por agulhas zumbindo mais rápido que flecha curta.
 **Lore confirmada:** Vespa solitária de abdômen afiado que endurece o ferrão com pó mineral encontrado em fendas de xisto e sucata.
 **Ecologia:** Molda casulos cinzentos em beirais altos e vigas secas de fortalezas, caçando besouros e lagartas grandes.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-gralha-de-chaveiro — Gralha de Chaveiro
-`original: sim · mar: West Blue · bioma: urbana · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: urbana · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Carcereiro que larga o molho na janela fica olhando a própria chave voar para o telhado no bico de uma ave atrevida.
 **Lore confirmada:** Ave esperta e teimosa de penas pretas e mancha clara no ombro, fascinada por peças metálicas pequenas e barulho de ferrolho.
 **Ecologia:** Ocupa torres de vigia, muralhas de porto e telhados de cartório onde cata restos de comida e moedas soltas.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-raposa-de-ferrugem — Raposa de Ferrugem
-`original: sim · mar: North Blue · bioma: montanha · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: montanha · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Soldado de posto norte garante que o bicho mastiga cadeado de depósito até o aro cair em pó no gelo.
 **Lore confirmada:** Canídeo magro de pelo acobreado e dentes escuros que raspa crosta de óxido para forrar a própria saliva ácida.
 **Ecologia:** Ronda sucata militar, moinhos velhos e muros descascados onde acha roedores, restos de acampamento e pregos soltos.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-cervo-de-geada-fina — Cervo de Geada Fina
-`original: sim · mar: North Blue · bioma: nevada · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: nevada · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Caçador de trilha gelada escuta vidro batendo no meio da mata vazia e quando olha vê só vapor fugindo entre os troncos.
 **Lore confirmada:** Cervídeo alto de patas esguias cujos galhos acumulam camadas finas de geada seca endurecida ao longo do inverno.
 **Ecologia:** Pasta líquens claros debaixo da neve rasa em platôs abertos, fugindo ao menor ruído de passos humanos.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-lontra-de-ferro-velho — Lontra de Borda Oxidada
-`original: sim · mar: North Blue · bioma: costa · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Em casco encalhado no gelo do norte ninguém desce de bota curta: o bicho puxa corda por baixo e rasga calcanhar sem fazer espuma.
 **Lore confirmada:** Predadora costeira musculosa que aproveita navios naufragados como toca, usando placas de ferro quebrado para partir mariscos.
 **Ecologia:** Caça ouriços, peixes de fundo e caranguejos grandes ao redor de recifes metálicos frios, voltando ao seco no pôr do sol.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-aguia-de-ardosia — Águia de Ardósia
-`original: sim · mar: North Blue · bioma: penhasco · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: penhasco · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Escuna que passa perto demais do paredão ouve telha caindo do céu sem ter casa em cima da pedra.
 **Lore confirmada:** Ave de rapina maciça de penas cinza-chumbo que solta lascas de rocha lá de cima para derrubar cabras e atordoar intrusos.
 **Ecologia:** Nidifica em fendas secas de falésias do norte, caçando na faixa de espuma e vigiando estradas de pedra.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-javali-de-carvao — Javali de Carvão Frio
-`original: sim · mar: North Blue · bioma: floresta · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: floresta · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Lenhador jura que confundiu a besta deitada com monte de cinza velha até o monte fungar e arrancar a roda da carroça.
 **Lore confirmada:** Javali enorme de cerdas escuras e couro endurecido por fuligem que guarda calor dentro da própria gordura no frio extremo.
 **Ecologia:** Revira queimadas antigas e troncos caídos atrás de raízes grossas e tubérculos, sempre sozinho ou com cria pequena.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-cormorao-de-lodo — Cormorão de Lodo Salgado
-`original: sim · mar: North Blue · bioma: recife · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: recife · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Marinheiro recém-chegado tenta espantar a ave do cabeço e sai com a camisa inteira melada de piche podre.
 **Lore confirmada:** Ave mergulhadora desajeitada em terra que armazena restos oleosos de peixe no papo para cuspir em predadores.
 **Ecologia:** Empoleira-se em grupos ruidosos sobre pedras baixas batidas por onda fria e pilares de cais abandonado.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-bicho-de-seiva-clara — Bicho de Seiva Clara
-`original: sim · mar: Grand Line · bioma: floresta · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: floresta · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Botânico teimoso diz que basta seguir um coelho verde-pálido ferido que ele acha o único cipó bom da mata em minutos.
 **Lore confirmada:** Pequeno quadrúpede tímido de pelo grosso esverdeado cujo organismo fecha arranhões leves com seiva clara absorvida nas raízes.
 **Ecologia:** Vive sob samambaias e raízes antigas perto de rios claros, lambendo resina fresca ao nascer do dia.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-esquilo-de-papel-fino — Esquilo de Vellum
-`original: sim · mar: Grand Line · bioma: ilha_alta · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ilha_alta · tier: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Nas Escarpas das Três Bibliotecas, dizem que metade das cartas perdidas vira colchão quentinho no alto das janelas altas.
 **Lore confirmada:** Roedor veloz de cauda achatada que furta fitas de pano, margens de pergaminho e palha seca para isolar ninhos nas vigas.
 **Ecologia:** Pula entre sacadas de pedra, cordames de varal e ramos de figueira em ilhas ventosas e altas.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-pica-pau-de-ferro — Pica-Pau de Trinca
-`original: sim · mar: Grand Line · bioma: ruinas · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ruinas · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Pedreiro antigo não sobe em arco de torre sem esperar o bicho bater: onde o estalo soa fundo, a parede desaba antes da noite.
 **Lore confirmada:** Ave de pescoço curto e bico grosso quadrado que escava frestas em reboco solto procurando larvas de besouro.
 **Ecologia:** Frequenta ruínas de torres, pontes antigas e cascos apodrecidos no seco, voando em pares durante a tarde.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-louva-deus-de-brisa — Louva-a-Deus de Correnteza
-`original: sim · mar: Grand Line · bioma: flutuante · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: flutuante · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Tripulante que sobe no cesto da gávea em ilha alta já sabe que precisa guardar a mão perto do peito para não levar corte de inseto.
 **Lore confirmada:** Louva-a-deus alongado de asas transparentes e patas serrilhadas que plana de corrente em corrente de ar.
 **Ecologia:** Espera imóvel entre cipós suspensos e cabos de ponte alta, saltando sobre mariposas grandes e pássaros pequenos.
@@ -532,10 +532,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-peixe-bussola-de-mana — Peixe-Bússola de Rota Alta
-`original: sim · mar: Grand Line · bioma: mar_aberto · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: mar_aberto · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Quando a agulha gira doida perto de zona carregada, timoneiro velho debruça na proa para ver para onde o cardume vira o focinho.
 **Lore confirmada:** Peixe fino prateado sensível a concentrações fortes de mana dissolvida na água, sempre nadando em linha rumo à maior densidade.
-**Ecologia:** Forma faixas brilhantes na tona de correntes quentes da Grand Line, fugindo de tubarões e aves de mergulho.
+**Ecologia:** Forma faixas brilhantes na tona de correntes quentes da Grande Linha, fugindo de tubarões e aves de mergulho.
 **Sinais de alerta:** Superfície ondulando em riscas prateadas todas alinhadas na mesma direção mesmo com mar cruzado.
 **Fraqueza:** Rede estreita de fio escuro captura fácil porque o cardume quase não muda o rumo quando encurralado.
 **Espólio e risco:** Bom indicador vivo de recife carregado e bom almoço frito na chapa; segui-lo cegamente costuma levar direto a redemoinho de mana.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-ra-de-chama-baixa — Rã de Chama Baixa
-`original: sim · mar: Grand Line · bioma: pantano · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pantano · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Batedor que pisa no tronco musguento errado leva um arroto quente de lodo na canela e sai pulando dentro do brejo.
 **Lore confirmada:** Anfíbio inchado de manchas vermelhas que mistura gás do pântano com fagulhas químicas no papo, soltando baforada curta quando comprimido.
 **Ecologia:** Dorme semienterrado sob tábuas podres e margens quentes de mangue fechado, engolindo baratas d'água e enguias finas.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-cao-de-arquibancada — Cão de Arquibancada
-`original: sim · mar: Grand Line · bioma: urbana · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: urbana · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Nos pátios de treino dos esquadrões, dizem que o cachorro fareja truque mal feito antes mesmo do instrutor levantar o dedo.
 **Lore confirmada:** Raça robusta de cão cinza e orelhas largas, criada por instrutores para recolher apetrechos e alertar vazamentos de mana.
 **Ecologia:** Vive solto entre arquibancadas de pedra, depósitos de capa e portas de quartel, comendo sobras de rancho.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-cabra-de-fresta — Cabra de Cornija
-`original: sim · mar: Grand Line · bioma: penhasco · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: penhasco · tier: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Guarda de torre alta não olha mais para o parapeito sem amarrar o cinto: a cabra aparece sem barulho só para testar o empurrão.
 **Lore confirmada:** Caprino compacto de cascos fendidos e pelagem clara que escala fendas mínimas em fortalezas e paredões calcários.
 **Ecologia:** Rói musgo duro, ervas salgadas e cascalho mineral nas partes mais altas das falésias fora do alcance de lobos.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-polvo-de-caligrafia — Polvo de Tinta Fina
-`original: sim · mar: Grand Line · bioma: recife · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: recife · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Escriba que lavou pena no arrecife perdeu a bolsa inteira quando o bicho soltou nuvem azul e saiu levando o lenço.
 **Lore confirmada:** Molusco esperto de maré baixa que produz tinta escura espessa, resistente à água salgada e de secagem rápida.
 **Ecologia:** Esconde-se sob pedras chatas e caixas afundadas perto dos trapiches da escarpa, comendo caranguejos pequenos.
@@ -587,7 +587,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-garca-de-poca-muda — Garça de Poça Muda
-`original: sim · mar: Grand Line · bioma: mangue · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: mangue · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Pescador que joga isca brilhante no mangue vê a ave encostar o bico uma vez e apagar a luz igual vela soprada.
 **Lore confirmada:** Ave pernalta esguia de penas cinza-chumbo cuja pele seca do bico absorve pequenos resíduos de mana na água parada.
 **Ecologia:** Caminha devagar em manguezais calmos do Átrio das Águas, bicando peixes lentos, sapos e larvas de margem.
@@ -598,10 +598,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-lagarto-de-pedra-risca — Lagarto de Risco Quente
-`original: sim · mar: Grand Line · bioma: ruinas · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ruinas · tier: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Explorador de ruína velha acha que o risco branco no piso é trabalho antigo até a pedra abrir olho e estalar a cauda.
 **Lore confirmada:** Réptil de dorso chato que esfrega garras duras em lajes carregadas para provocar repiques curtos que afastam rivais.
-**Ecologia:** Toma sol em pátios tombados e escadarias quebradas da Grand Line, comendo insetos grandes e aves feridas.
+**Ecologia:** Toma sol em pátios tombados e escadarias quebradas da Grande Linha, comendo insetos grandes e aves feridas.
 **Sinais de alerta:** Risquinho quente fumegante no granito acompanhado por estalo seco parecido com chicote curto.
 **Fraqueza:** Água fria sobre a nuca desacelera o corpo e tira a força do estalo de cauda na hora.
 **Espólio e risco:** As unhas raspadas entram bem em ferramentas de gravação; a rabadada quebra canela e atordoa quem chega perto descalço.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-caranguejo-de-caldeira — Caranguejo de Caldeira Rasa
-`original: sim · mar: Grand Line · bioma: vulcanica · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: vulcanica · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Na costa fumegante ninguém encosta o bote sem jogar pedra antes: a pedra voa longe num espirro de água fervendo.
 **Lore confirmada:** Crustáceo enorme de carapaça porosa que guarda água aquecida sob o ventre em câmaras grossas e esguicha jato sob pressão.
 **Ecologia:** Ocupa fendas rasas perto de fontes termais marinhas, caçando moluscos grandes e restos jogados pela rebentação.
@@ -620,10 +620,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-manta-de-corrente-viva — Arraia de Vela Rasgada
-`original: sim · mar: Grand Line · bioma: oceano · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: oceano · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Quando a embarcação começa a andar de lado sem vento virar, o velho de convés espia a espuma atrás do leme procurando sombra chata.
 **Lore confirmada:** Arraia marinha larga de pele azul-acinzentada que acompanha navios nas zonas de mana para aproveitar redemoinhos criados pela quilha.
-**Ecologia:** Nada em pares logo abaixo da superfície em mares abertos da Grand Line, filtrando peixes miúdos e pequenos crustáceos.
+**Ecologia:** Nada em pares logo abaixo da superfície em mares abertos da Grande Linha, filtrando peixes miúdos e pequenos crustáceos.
 **Sinais de alerta:** Espuma escura lisinha sob a popa e leme ficando pesado de um lado só sem banco de areia.
 **Fraqueza:** Pancadas repetidas com remo no costado ou linha de água doce despejada pela borda fazem a fera descer fundo.
 **Espólio e risco:** O couro áspero do dorso vira ótimo cabo de espada e lixa grossa; a cauda em chicote rasga pano de vela e desloca o leme numa pancada.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-bicho-preguica-de-corda — Preguiça de Cordame
-`original: sim · mar: Grand Line · bioma: floresta · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: floresta · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Em porto de mata fechada, dizem que metade dos nós do mastro se mexe quando o sol esquenta demais.
 **Lore confirmada:** Mamífero lento e peludo que vive agarrado em cipós espessos e cabos suspensos, coberto de líquens esverdeados que o escondem da vista.
 **Ecologia:** Alimenta-se de folhas tenras e frutos fibrosos na copa alta, descendo ao chão quase nunca e sempre com chuva leve.
@@ -642,7 +642,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-condor-de-torre-alta — Condor de Bandeira Velha
-`original: sim · mar: Grand Line · bioma: montanha · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: montanha · tier: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Comandante de forte alto perde capa seca no varal todo inverno porque a ave acha que pano solto é ninho pronto.
 **Lore confirmada:** Ave carniceira enorme de envergadura pesada que aproveita rajadas da Zona de Mana para planar o dia inteiro quase sem bater asa.
 **Ecologia:** Faz ninho com restos de madeira e pano nos picos mais altos, descendo sobre carcaças e cargas abertas em estradas de serra.
@@ -653,7 +653,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## GRI-BST-enguia-de-ferro-mudo — Enguia de Ferro Mudo
-`original: sim · mar: Grand Line · bioma: subterraneo · tier: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: subterraneo · tier: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Nas galerias inundadas do templo submerso, o lampião de mana apaga seco antes do bicho mostrar o focinho cinzento.
 **Lore confirmada:** Peixe predador comprido de escamas opacas cor de chumbo cujo corpo absorve e cala qualquer fluxo de mana próximo na água.
 **Ecologia:** Percorre túneis alagados e poços de corrente subterrânea, caçando peixes cegos e grandes lagostas no escuro absoluto.

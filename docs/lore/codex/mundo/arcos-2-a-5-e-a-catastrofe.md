@@ -44,7 +44,7 @@ que já está em andamento no código central.
 |---|---|---|---|---|
 | 1 | Mar inicial (um dos Blues) | E a C (East) / até B (outros Blues) | **Fixo** (Pacote A1) | Garante os marcos do A1. |
 | 2 | Blues, até a Montanha Reversa | D a B | Livre | Sugere ganchos, planta sementes. |
-| 3 | Entrada da Grand Line (Paraíso) | B a A | Livre | Sugere ganchos, planta sementes. |
+| 3 | Entrada da Grande Linha (Paraíso) | B a A | Livre | Sugere ganchos, planta sementes. |
 | 4 | Meio do Paraíso, rumo à passagem para a Ilha dos Homens-Peixe | B a S | Livre | Converge rivais e conspirador para o lugar do arco 5. |
 | 5 | Arquipélago de passagem antes da Ilha dos Homens-Peixe | B a S (resposta do Governo até SS) | **Fixo** | Dispara a catástrofe e garante os marcos do arco 5. |
 
@@ -75,7 +75,7 @@ que já está em andamento no código central.
 
 **Objetivos que o mundo empurra** (sugestões, não marcos):
 
-- conseguir um navio que aguente a Grand Line (o do arco 1 costuma ser pequeno);
+- conseguir um navio que aguente a Grande Linha (o do arco 1 costuma ser pequeno);
 - crescer a tripulação para 4 a 6, respeitando a regra de classes (no máximo 2
   da mesma classe, Classe/Subclasse sem repetir);
 - receber o **primeiro cartaz** de procurado, com valor baixo (faixa "Novato do
@@ -93,7 +93,7 @@ que já está em andamento no código central.
   com a Marinha (fugir de inspeção, soltar alguém preso) é marcado no grafo de
   causalidade como `evidenceCandidate`. É verdade, só que pequena.
 
-**Fim do arco:** quando o bando cruza a Montanha Reversa ou entra na Grand Line
+**Fim do arco:** quando o bando cruza a Montanha Reversa ou entra na Grande Linha
 por outro caminho. Se o jogador ficar nos Blues, o arco 2 continua aberto sem
 pressa.
 
@@ -101,12 +101,12 @@ pressa.
 
 ## 3. Arco 3: "O mar que mata"
 
-**Região:** entrada da Grand Line (Paraíso), ranks B a A.
+**Região:** entrada da Grande Linha (Paraíso), ranks B a A.
 **Pergunta do arco:** o bando sobrevive onde o mar e o clima matam?
 
 **Objetivos que o mundo empurra:**
 
-- aprender a navegar com Log Pose; clima e correntes viram perigo real (Pacote
+- aprender a navegar com Ponteiro de Rota; clima e correntes viram perigo real (Pacote
   V, clima e mar; classes Navegador e Vigia pesam);
 - encarar o salto de dificuldade: inimigos B e A são comuns, e um erro custa o
   navio;
@@ -129,7 +129,7 @@ pressa.
   arco 5, pode provar a verdade.
 
 **Fim do arco:** quando o bando passa da primeira metade do Paraíso (a seção de
-ilhas mais fracas da Grand Line, pelo código da ilha no mapa) ou depois de um
+ilhas mais fracas da Grande Linha, pelo código da ilha no mapa) ou depois de um
 número de dias de mundo no Paraíso (botão de ajuste, seção 8.3).
 
 ---
@@ -429,12 +429,12 @@ ordem:
 ARC_DEFS = [
   { id: 'arc2', fixed: false, region: ['Blues'], opensWhen: 'arc1.done',
     closesWhen: 'crossedReverseMountain', seeds: ['S2-a', 'S2-b'] },
-  { id: 'arc3', fixed: false, region: ['Grand Line'], opensWhen: 'arc2.done',
+  { id: 'arc3', fixed: false, region: ['Grande Linha'], opensWhen: 'arc2.done',
     closesWhen: 'paradiseFirstHalfDone | daysInParadise >= ARC3_MAX_DAYS',
     seeds: ['S3-a', 'S3-b'] },
-  { id: 'arc4', fixed: false, region: ['Grand Line'], opensWhen: 'arc3.done',
+  { id: 'arc4', fixed: false, region: ['Grande Linha'], opensWhen: 'arc3.done',
     closesWhen: 'arrivedPassageArchipelago', seeds: ['S4-a', 'S4-b'] },
-  { id: 'arc5', fixed: true, region: ['Grand Line'], opensWhen: 'arc4.done | late',
+  { id: 'arc5', fixed: true, region: ['Grande Linha'], opensWhen: 'arc4.done | late',
     requires: 'crewAlive >= 3', milestones: ['C1'...'C8'] }
 ]
 ```

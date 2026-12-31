@@ -35,7 +35,7 @@
 
 ## REGRA-ECON-2 — Regra de economia 2
 `coleção: DB.economyRules`
-**Texto:** Impostos e seguros: ORG-001 cobra 2% a 6% de seguro marítimo em rotas do West Blue; cargas sem manifesto pagam multa ou são confiscadas.
+**Texto:** Impostos e seguros: ORG-001 cobra 2% a 6% de seguro marítimo em rotas do Mar do Oeste; cargas sem manifesto pagam multa ou são confiscadas.
 <!-- dados: {"_col":"DB.economyRules","_ord":1,"_v":"§Texto"} -->
 
 ## REGRA-ECON-3 — Regra de economia 3

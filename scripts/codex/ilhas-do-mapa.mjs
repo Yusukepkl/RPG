@@ -12,11 +12,11 @@ const RANKS = ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
 const PERIGO = { E: 1, D: 3, C: 5, B: 6, A: 7, S: 8, SS: 9, SSS: 10 };
 /** Faixa de rank de cada região: a mesma de REGION_DIFFICULTY (01); test-map-regions.mjs confere as duas. */
 export const FAIXAS = {
-  'East Blue': ['E', 'C'], 'West Blue': ['E', 'B'], 'North Blue': ['D', 'B'], 'South Blue': ['D', 'B'],
-  'Grand Line': ['B', 'S'], 'Ilha dos Homens-Peixe': ['B', 'A'], 'Ilhas do Céu': ['B', 'SS'], 'Novo Mundo': ['A', 'SSS'],
+  'Mar do Leste': ['E', 'C'], 'Mar do Oeste': ['E', 'B'], 'Mar do Norte': ['D', 'B'], 'Mar do Sul': ['D', 'B'],
+  'Grande Linha': ['B', 'S'], 'Ilha dos Homens-Peixe': ['B', 'A'], 'Ilhas do Céu': ['B', 'SS'], 'Novo Mundo': ['A', 'SSS'],
   'Portal do Inferno': ['S', 'SS'], Inferno: ['SS', 'SSS']
 };
-const PREFIXO = { 'East Blue': 'EB', 'West Blue': 'WB', 'North Blue': 'NB', 'South Blue': 'SB', 'Grand Line': 'GL', 'Novo Mundo': 'NM', 'Ilha dos Homens-Peixe': 'HP', Inferno: 'IF' };
+const PREFIXO = { 'Mar do Leste': 'EB', 'Mar do Oeste': 'WB', 'Mar do Norte': 'NB', 'Mar do Sul': 'SB', 'Grande Linha': 'GL', 'Novo Mundo': 'NM', 'Ilha dos Homens-Peixe': 'HP', Inferno: 'IF' };
 const ZONA = { 'Ilhas do Céu': 'Ilha do Céu', 'Ilha dos Homens-Peixe': 'Submarina', 'Portal do Inferno': 'Portal do Inferno', Inferno: 'Inferno' };
 const RUNETERRA = 'Runeterra (League of Legends)';
 /** Runeterra não é uma das 12 culturas do motor: cada região dela usa as regras da cultura mais parecida. */
@@ -85,8 +85,8 @@ function lerIlha(t, tradicoes) {
   const culture = nomeDaCultura(cult);
   const tier = rankDe(faixa, regiao, t.id);
   let sea = regiao;
-  if (regiao === 'Ilhas do Céu') sea = RANKS.indexOf(tier) >= RANKS.indexOf('S') ? 'Novo Mundo' : 'Grand Line';
-  if (regiao === 'Portal do Inferno') sea = 'Grand Line';
+  if (regiao === 'Ilhas do Céu') sea = RANKS.indexOf(tier) >= RANKS.indexOf('S') ? 'Novo Mundo' : 'Grande Linha';
+  if (regiao === 'Portal do Inferno') sea = 'Grande Linha';
   const conflito = linha(t.texto, 'Conflito atual') || frases(linha(t.texto, 'Conflito'))[0] || '';
   const autoridade = linha(t.texto, 'Autoridade') || frases(linha(t.texto, 'Quem manda'))[0] || '';
   const historia = frases(linha(t.texto, 'História'));

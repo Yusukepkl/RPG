@@ -25,7 +25,7 @@ Em quem nunca treinou, Haki aparece num susto seco: o marujo desvia o ombro uma 
 
 ## Veterano
 **Em cena:** Flechas, cordas e sabres ganham revestimento escuro firme; num aperto sério, quem nasceu com Conquistador solta uma onda seca que faz canecas tremerem na mesa e derruba marujos fracos de olhos virados. A fruta já dobra em truques próprios.
-**Treino no dia a dia:** Não existe atalho em terra segura; o treino vira choque real contra tripulações mais duras na Grand Line, remendando o casco à noite e testando o corpo machucado de manhã.
+**Treino no dia a dia:** Não existe atalho em terra segura; o treino vira choque real contra tripulações mais duras na Grande Linha, remendando o casco à noite e testando o corpo machucado de manhã.
 
 ## Mestre
 **Em cena:** O soco acerta um palmo antes de encostar e a tábua do cais estala por dentro; o olhar lê o passo seguinte do rival como quem já viu o lance. A fruta mistura-se ao Haki sem costura visível.

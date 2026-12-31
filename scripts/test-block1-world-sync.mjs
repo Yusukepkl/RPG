@@ -308,12 +308,12 @@ test('8. Viagem V6 chega pelo local único (state.islandCode) e bloqueia ilhas d
   const dest = sb.window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: 'LOC-012', causeText: 'Colapso sísmico', worldDay: 5 });
   assert.equal(dest.ok, true);
   assert.notEqual(s.enginesV6.voyage.currentLocId, 'LOC-012');
-  assert.equal(s.currentIsland.sea, 'East Blue');
+  assert.equal(s.currentIsland.sea, 'Mar do Leste');
   assert.equal(s.islandCode, s.currentIsland.code, 'Ilha atual e dono do local são o mesmo fato');
   assert.equal(sb.window.UVP_WORLD_SYNC.isLocationDestroyed(s.currentIsland), false);
 
   // setCurrentIsland legado também deve bloquear ilha destruída
-  const legacyBlock = sb.setCurrentIsland({ code: 'LOC-012', name: 'LOC-012', sea: 'East Blue', culture: 'Portuária', danger: 5, stance: 'neutra' });
+  const legacyBlock = sb.setCurrentIsland({ code: 'LOC-012', name: 'LOC-012', sea: 'Mar do Leste', culture: 'Portuária', danger: 5, stance: 'neutra' });
   assert.equal(legacyBlock.ok, false);
   assert.equal(legacyBlock.blockedByCausality, true);
 });
@@ -337,7 +337,7 @@ test('9. Casco do navio sincroniza nas 4 representações + prontidão naval', (
 
 test('10. Reputação social propaga pelo Event Bus para regionReputations e diplomacy', () => {
   const s = vm.runInContext('state', sb);
-  s.meta.startingSea = 'East Blue';
+  s.meta.startingSea = 'Mar do Leste';
   const soc = sb.window.UVP_SOCIAL_MEMORY.logSocialEvent({
     kind: 'resgate',
     actorId: 'NPC-002',
@@ -347,8 +347,8 @@ test('10. Reputação social propaga pelo Event Bus para regionReputations e dip
     note: 'Resgate público nas docas'
   });
   assert.equal(soc.ok, true);
-  const ebRep = s.regionReputations.find(r => r.region === 'East Blue');
-  assert.equal(ebRep.score, s.enginesV6.social.globalReputation['East Blue']);
+  const ebRep = s.regionReputations.find(r => r.region === 'Mar do Leste');
+  assert.equal(ebRep.score, s.enginesV6.social.globalReputation['Mar do Leste']);
   assert.equal(s.sys5Engines.diplomacy.regionalInfluence, ebRep.score);
 });
 

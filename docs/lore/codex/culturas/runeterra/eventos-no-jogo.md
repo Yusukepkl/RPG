@@ -3,7 +3,7 @@
 Encontros entre personagens, festas regionais e invasões do Cratera da Areia Roxa usando `{ilha}`, `{1}` e `{2}` (sem termos de ficha nem comentário de dados do jogo).
 
 ## RUN-EV-01 — Duelista sem bainha no trapiche
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: encontro · figuras: RUN-CAM-yasuo, RUN-CAM-yone · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: encontro · figuras: RUN-CAM-yasuo, RUN-CAM-yone · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** A brisa para entre os galpões de {ilha}, e uma nota seca de flauta de bambu corta o ranger das cordas. {1} apoia a mão na bainha enquanto {2}, de máscara vermelha rachada, fecha a ponta do trapiche com duas espadas soltas no cinto.
 [mestre] **Escolha A 1:** Ficar entre as pranchas para impedir que o aço atinja os barcos de pesca
 [mestre] **Escolha A 4:** O primeiro choque de vento levanta lascas do convés, mas os dois irmãos desviam o passo e deixam o trapiche inteiro antes da noite.
@@ -13,7 +13,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** As moedas tinem no bolso depressa, mas o silêncio pesado dura dias entre os barqueiros que ouviram o fio das lâminas.
 
 ## RUN-EV-02 — Lista de nomes molhada no cais
-`cultura: Runeterra (League of Legends) · região: East Blue · tipo: encontro · figuras: RUN-CAM-pyke · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Leste · tipo: encontro · figuras: RUN-CAM-pyke · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** A água sob as tábuas de {ilha} fica parada e cheira a lodo de fundo. {1} sobe a escada pingando salmoura, olhos verdes acesos sobre a bandana, desenrolando um rolo de papel encharcado cheio de nomes riscados.
 [mestre] **Escolha A 1:** Afastar os capitães bêbados do trapiche antes que o arpão ache um alvo
 [mestre] **Escolha A 4:** A fila de barcos solta amarras às pressas e o molhe amanhece vazio, com um único risco verde cravado numa estaca.
@@ -23,7 +23,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** A carga muda de convés sem barulho, mas nenhum imediato dorme tranquilo quando a maré bate nos pilões.
 
 ## RUN-EV-03 — Pó azul na ponte de aço
-`cultura: Runeterra (League of Legends) · região: West Blue · tipo: encontro · figuras: RUN-CAM-jinx, RUN-CAM-vi · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · tipo: encontro · figuras: RUN-CAM-jinx, RUN-CAM-vi · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Rabiscos de tinta rosa e fuligem azul sujam o corrimão de ferro de {ilha}. {1} gargalha equilibrada no arco com um cano pintado em cara de tubarão, enquanto {2} bate as manoplas de aço no chão rachando o piso da ponte.
 [mestre] **Escolha A 1:** Proteger as cabines do pedágio para as manoplas e os foguetes não derrubarem a ponte
 [mestre] **Escolha A 4:** A fumaça rosa colore as velas do porto por uma tarde inteira, mas os cabos mestres aguentam o tranco graças ao reforço na viga.
@@ -33,7 +33,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** A sucata cheia de tinta rende bom cobre nos becos de oficina, embora a vigília anote cada casco que atravessa.
 
 ## RUN-EV-04 — Dívida no jogo de dados
-`cultura: Runeterra (League of Legends) · região: East Blue · tipo: encontro · figuras: RUN-CAM-twisted-fate, RUN-CAM-graves · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Leste · tipo: encontro · figuras: RUN-CAM-twisted-fate, RUN-CAM-graves · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Uma mesa no fundo da taverna de {ilha} vira de lado e espalha moedas furadas pelo assoalho. {1} segura um leque de cartas brilhantes perto do chapéu enquanto {2} apoia a espingarda de cano largo no balcão, cobrando dívida velha.
 [mestre] **Escolha A 1:** Segurar os clientes perto da porta para ninguém levar chumbo de graça
 [mestre] **Escolha A 4:** O balcão vira lenha e uma carta dourada gruda na parede, mas os frequentadores saem inteiros para a rua de pedra.
@@ -43,7 +43,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** As fichas dobram de repente no pano rasgado, porém o dono da casa cobra pedágio em dobro na próxima visita.
 
 ## RUN-EV-05 — Reunião fechada no Bastião
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: encontro · figuras: RUN-CAM-swain, RUN-CAM-leblanc · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: encontro · figuras: RUN-CAM-swain, RUN-CAM-leblanc · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Um bando de corvos pousa calado no telhado do armazém mais alto de {ilha}. No pátio fechado, {1} observa a rua com a mão rubra erguida enquanto {2}, ou uma cópia idêntica dela, gira um cajado de pedra clara diante da porta.
 [mestre] **Escolha A 1:** Montar guarda na escada de pedra para manter estivadores longe dos corvos
 [mestre] **Escolha A 4:** Nenhum carregador cruza o portão naquela hora, e um selo de cera escura surge na prancheta do porto sem explicação.
@@ -53,7 +53,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** Prata boa entra num saquinho sem brasão, mas cada conversa no convés passa a ter sombra de corvo por perto.
 
 ## RUN-EV-06 — Gelo que não derrete ao meio-dia
-`cultura: Runeterra (League of Legends) · região: North Blue · tipo: encontro · figuras: RUN-CAM-lissandra, RUN-CAM-ashe · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Norte · tipo: encontro · figuras: RUN-CAM-lissandra, RUN-CAM-ashe · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Mesmo com o sol no alto de {ilha}, a amarra dos botes endurece em crosta azulada que não pinga. {1} desliza sobre cristais negros cobrindo os olhos sob o elmo, enquanto {2} retesa o arco de gelo claro no topo do cais.
 [mestre] **Escolha A 1:** Quebrar o gelo em volta das âncoras para liberar as barcas de pesca da aldeia
 [mestre] **Escolha A 4:** Os cascos escapam da crosta fria a marteladas, deixando o ancoradouro aberto apesar das mãos dormentes da marujada.
@@ -63,7 +63,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** As lascas nunca suam dentro do barril de cobre, mas o frio atravessa a madeira do porão e estraga os temperos.
 
 ## RUN-EV-07 — Sombra que anda fora do passo
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: encontro · figuras: RUN-CAM-zed, RUN-CAM-shen · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: encontro · figuras: RUN-CAM-zed, RUN-CAM-shen · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** A lanterna do píer de {ilha} balança sem vento e desenha uma silhueta que anda sozinha pela parede. {1} firma as lâminas nos punhos dentro do beco enquanto {2} ergue a espada azulada entre o cais e os telhados.
 [mestre] **Escolha A 1:** Apagar os lampiões da rua para os moradores se recolherem sem virar alvo
 [mestre] **Escolha A 4:** As portas trancam num estalo e o aço ecoa apenas nas telhas vazias, poupando o mercado de qualquer golpe torto.
@@ -73,7 +73,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** Os remos faturam alto sob a chuva fina, mas uma marca escura no casco lembra que dois mestres viram quem saiu.
 
 ## RUN-EV-08 — Lanterna no meio da neblina
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: encontro · figuras: RUN-CAM-lucian, RUN-CAM-thresh · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: encontro · figuras: RUN-CAM-lucian, RUN-CAM-thresh · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Uma neblina fria com cheiro de cinza doce sobe pelas escadas de {ilha}. {1} levanta duas pistolas de pedra clara na entrada do trapiche, enquanto {2} balança uma lanterna verde que murmura nomes sob correntes enferrujadas.
 [mestre] **Escolha A 1:** Acender fachos de óleo em círculo para manter os estivadores na luz do cais
 [mestre] **Escolha A 4:** O clarão quente corta a bruma tempo suficiente para fechar as portas, e o cheiro de ferrugem recua até a água funda.
@@ -83,7 +83,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** O metal frio vende bem a colecionadores de porto, mas quem dorme perto da caixa acorda com tosse seca e suor gelado.
 
 ## RUN-EV-09 — A prova do sol no porto de areia
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: encontro · figuras: RUN-CAM-azir, RUN-CAM-sivir · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: encontro · figuras: RUN-CAM-azir, RUN-CAM-sivir · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Um redemoinho fino de poeira dourada sobe sem vento diante do poço de {ilha}. {1} bate o cajado no lajedo cobrando lealdade às antigas coroas, e {2} gira a lâmina em cruz exigindo prata adiantada antes de qualquer reverência.
 [mestre] **Escolha A 1:** Ajudar os aguadeiros a proteger a cisterna enquanto o pó sobe até o telhado
 [mestre] **Escolha A 4:** As tampas de pedra aguentam o redemoinho intactas, e os vendedores enchem os barris do navio sem cobrar.
@@ -103,7 +103,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** O cobre sobe rápido no ar rarefeito, mas os guias da montanha negam aviso de tempestade na saída.
 
 ## RUN-EV-11 — Criança escondendo faíscas
-`cultura: Runeterra (League of Legends) · região: West Blue · tipo: encontro · figuras: RUN-CAM-lux, RUN-CAM-sylas · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · tipo: encontro · figuras: RUN-CAM-lux, RUN-CAM-sylas · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Um garoto encolhido atrás dos tonéis de {ilha} tenta apagar luzinhas amarelas nas próprias mãos. {1} esconde o cajado sob o manto branco para não alarmar a patrulha, enquanto {2} arrasta correntes de pedra branca pelas lajes chamando o menino.
 [mestre] **Escolha A 1:** Cobrir o garoto com lona de carga até a ronda de pedra branca passar direto
 [mestre] **Escolha A 4:** Os guardas marcham sem olhar dentro do carrinho de peixe, e a mãe leva o filho chorando de alívio para um bote seguro.
@@ -113,7 +113,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** Moedas caem na sacola antes da poeira assentar, mas o nome do bando vira cochicho de aviso atrás das portas.
 
 ## RUN-EV-12 — Fugitiva da selva de jade
-`cultura: Runeterra (League of Legends) · região: South Blue · tipo: encontro · figuras: RUN-CAM-qiyana, RUN-CAM-neeko · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Sul · tipo: encontro · figuras: RUN-CAM-qiyana, RUN-CAM-neeko · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Os pássaros da mata de {ilha} calam de repente e uma barraca de frutas surge duplicada com dois vendedores idênticos. {1} gira o aro laminado exigindo respeito pela estrada, enquanto {2} troca de rosto entre os cestos fugindo da escolta.
 [mestre] **Escolha A 1:** Misturar a carga de bananas para desviar o olhar dos guardas da mata
 [mestre] **Escolha A 4:** As patrulhas chutam cestos vazios e desistem da busca, e uma flor brilhante aparece no leme antes da partida.
@@ -173,7 +173,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** As moedas pesam rápido numa só hora, mas a prancheta da sargento ganha linha nova com o nome do navio.
 
 ## RUN-EV-18 — Festa da Colheita Branca em Demacia
-`cultura: Runeterra (League of Legends) · região: West Blue · tipo: festa · figuras: RUN-CAM-garen · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · tipo: festa · figuras: RUN-CAM-garen · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Bandeiras brancas enfeitam os postes de {ilha} e o cheiro de pão de centeio recém-assado toma conta da praça. {1} percorre a feira com o montante embainhado e o cachecol azul limpo, conferindo o alinhamento dos barris de sidra.
 [mestre] **Escolha A 1:** Erguer as mesas compridas junto aos moradores e ajudar a cortar os pães quentes
 [mestre] **Escolha A 4:** A banda começa cedo, e os padeiros entregam cestos de broa fresca para o próximo trecho de mar.
@@ -183,7 +183,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** A roda vibra a cada batida na madeira, rendendo pratas limpas e braço dolorido até o almoço seguinte.
 
 ## RUN-EV-19 — Feira da Faca e do Sal em Sentina
-`cultura: Runeterra (League of Legends) · região: East Blue · tipo: festa · figuras: RUN-CAM-miss-fortune · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Leste · tipo: festa · figuras: RUN-CAM-miss-fortune · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Varais de carne salgada pingam nas tábuas de {ilha} enquanto acordeões abrem a primeira lua nova depois da pesca grande. {1} encosta no barril central ajustando o tricórnio e girando a moeda furada do dízimo entre os dedos.
 [mestre] **Escolha A 1:** Pagar a moeda furada na entrada e ajudar os pescadores a virar os espetos
 [mestre] **Escolha A 4:** O cais aprova o respeito ao costume, e o navio recebe escolta leve até a boca da baía na manhã seguinte.
@@ -193,7 +193,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** A gritaria acorda as gaivotas no mastro, deixando o caixa mais gordo ou um corte raso na manga.
 
 ## RUN-EV-20 — Vigília das Flores Flutuantes em Ionia
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: festa · figuras: RUN-CAM-karma · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: festa · figuras: RUN-CAM-karma · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Cheiro doce de incenso e chá de raiz desce pelos canais de {ilha} enquanto tigelas de papel com pétalas rosadas flutuam sem pressa. {1} acende a primeira vela curta na margem, mantendo as mãos juntas sob o arco dourado imóvel.
 [mestre] **Escolha A 1:** Dobrar tigelas de papel com as crianças e empurrar as velas na correnteza mansa
 [mestre] **Escolha A 4:** A fila de luzes desliza intacta até o mar aberto, e as famílias guardam o bando em boa lembrança.
@@ -203,7 +203,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** Os copos somem depressa no frio da noite, embora os mais velhos cobrem silêncio total ao fechar o caixa.
 
 ## RUN-EV-21 — Corrida das Correntes em Piltover
-`cultura: Runeterra (League of Legends) · região: West Blue · tipo: festa · figuras: RUN-CAM-jayce · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · tipo: festa · figuras: RUN-CAM-jayce · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Relógios de cobre reluzem nas barracas da ponte de {ilha} e fogos azuis estalam antes da largada das barcaças. {1} apoia o martelo metálico junto ao palanque de madeira, ajustando o apito que libera a faixa de água.
 [mestre] **Escolha A 1:** Emprestar cordas e boias extras para reforçar as curvas da corrida
 [mestre] **Escolha A 4:** Nenhum casco raspa na pilastra na bateria final, e os artesãos oferecem revisão barata nos guinchos.
@@ -213,7 +213,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** O palpite ferve a torcida na amurada, trazendo cobre brilhante ou uma aposta paga em roda de cerveja.
 
 ## RUN-EV-22 — Mercado de Lanternas de Zaun
-`cultura: Runeterra (League of Legends) · região: West Blue · tipo: festa · figuras: RUN-CAM-ekko · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · tipo: festa · figuras: RUN-CAM-ekko · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Garrafas verdes recicladas viram lanternas balançando sobre as passarelas de {ilha}, iluminando oficinas abertas tarde da noite. {1} dá corda no relógio preso ao cinto enquanto testa uma prancha nova pronta para escapar da ronda.
 [mestre] **Escolha A 1:** Ajudar a erguer lanternas mais altas para a fumaça do rio não apagar o beco
 [mestre] **Escolha A 4:** A rua acende de ponta a ponta, e os mecânicos separam peças limpas para quando o navio regressar.
@@ -223,7 +223,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** O bairro vibra contando voltas até o apito final, pagando o desafio com parafuso bom e chá gelado.
 
 ## RUN-EV-23 — Noite da Fogueira de Ornn
-`cultura: Runeterra (League of Legends) · região: North Blue · tipo: festa · figuras: RUN-CAM-ornn · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Norte · tipo: festa · figuras: RUN-CAM-ornn · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Cheiro grosso de peixe seco, brasa de carvalho e ferro quente escapa do galpão de {ilha} mesmo sob neve fina. {1} resmunga no canto da bigorna, mexendo uma panela enorme de caldo enquanto bate a colher com cara de poucos amigos.
 [mestre] **Escolha A 1:** Tocar a borda da primeira caneca oferecida e carregar lenha seca até a lareira
 [mestre] **Escolha A 4:** O resmungo baixa um palmo, e o martelo entrega um par de dobradiças retas como régua para o leme.
@@ -233,7 +233,7 @@ Encontros entre personagens, festas regionais e invasões do Cratera da Areia Ro
 [mestre] **Escolha C 4:** As trocas fecham justas no estalo da bigorna, embora ninguém ouse tocar no martelo em brasa sobre a mesa.
 
 ## RUN-EV-24 — Portal fora de hora no mercado de Bandópolis
-`cultura: Runeterra (League of Legends) · região: Grand Line · tipo: local · figuras: RUN-CAM-norra · coleção: RUNETERRA_EVENTOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · tipo: local · figuras: RUN-CAM-norra · coleção: RUNETERRA_EVENTOS`
 [mestre] **Sinal:** Uma fresta dourada estala sobre a barraca de botões de {ilha}, cuspindo sapatos sem par e uma chaleira ainda apitando. {1} ajeita os óculos redondos, revira o avental cheio de chaves e murmura que essa não era a porta da cozinha.
 [mestre] **Escolha A 1:** Juntar as xícaras roladas e fechar a barraca até a fresta encolher
 [mestre] **Escolha A 4:** Nenhum feirante perde mercadoria para o vento dourado, e uma caneca de chá quente espanta o cansaço da equipe.

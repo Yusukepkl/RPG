@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne oito objetos originais das fortalezas de ferro: duas armas, duas ferramentas, dois consumíveis, uma peça de navio e uma relíquia.
-- Cobre ilhas do North Blue e do Portal do Inferno registradas em `atlas-100-ilhas.md`.
+- Cobre ilhas do Mar do Norte e do Portal do Inferno registradas em `atlas-100-ilhas.md`.
 - Mantém cada item dentro da faixa de rank da ilha de origem, com apenas um objeto de rank S no Portal do Inferno.
 - Todos os objetos são originais de selarias, minas, enfermarias e muralhas — sem armas famosas das obras.
 - Traz artesão, caminho percorrido, efeito prático, custo de uso, limite e contramedida.
@@ -13,7 +13,7 @@
 - Blocos de até 150 palavras livres de números de dano, preço ou bônus, reservados ao código.
 
 ## Machado Curto de Ferro Salgado
-**Ficha:** Arma · Rank C · Baía das Espadas Enterradas (North Blue)
+**Ficha:** Arma · Rank C · Baía das Espadas Enterradas (Mar do Norte)
 **Histórico:** Batido por um ferreiro de guarnição com aço temperado em salmoura grossa e usado em patrulhas de inverno.
 **Uso/Custo/Limite/Contra:** Corta couro grosso, correntes enferrujadas e fere criaturas da névoa com mais firmeza que ferro comum; pesa na cabeça e atrasa o retorno do golpe; enferruja rápido se ficar sem sebo; contramedida é esquivar e atacar pelas costas.
 **Falsificação:** Cópias salpicam sal grosso em aço comum pintado, que solta crosta na primeira chuva.
@@ -21,7 +21,7 @@
 **Descrição:** "Um machado curto de ferro cinza-escuro com cabo de freixo marcado por anos de luva molhada. A lâmina tem manchas esbranquiçadas de sal antigo no dorso."
 
 ## Escudo de Placa Fria de Muralha
-**Ficha:** Arma · Rank B · Fortaleza do Falcão de Gelo (North Blue)
+**Ficha:** Arma · Rank B · Fortaleza do Falcão de Gelo (Mar do Norte)
 **Histórico:** Rebitado na selaria de Geraldo Siqueira para guardas de portão que seguravam investidas de inverno sem recuar.
 **Uso/Custo/Limite/Contra:** Aguenta pancadas pesadas e bloqueia estilhaços em corredores estreitos; exige braço forte e tira velocidade de corrida; trinca sob golpe concentrado de Armamento forte; contramedida é flanquear ou derrubar o portador pelas pernas.
 **Falsificação:** Imitações usam chapa fina que afunda no primeiro golpe de martelo e rasga a alça de couro.
@@ -29,7 +29,7 @@
 **Descrição:** "Um escudo retangular de ferro fosco cheio de amassados antigos e correias de couro grosso tratadas a sebo. Pesa firme no braço como tampa de cofre."
 
 ## Furador de Couro de Geraldo
-**Ficha:** Ferramenta de ofício · Rank D · Fortaleza do Falcão de Gelo (North Blue)
+**Ficha:** Ferramenta de ofício · Rank D · Fortaleza do Falcão de Gelo (Mar do Norte)
 **Histórico:** Feito à mão por Geraldo Siqueira para ajustar correias de peitoral congeladas no inverno do norte.
 **Uso/Custo/Limite/Contra:** Perfura couro grosso, lona dupla e velas rasgadas sem rasgar as bordas; exige força constante da palma; quebra a ponta se usado em ferro; contramedida é ferrugem na ponta fina se guardado molhado.
 **Falsificação:** Cópias usam prego lixado num cabo solto, que gira na mão e entorta no primeiro furo.
@@ -37,7 +37,7 @@
 **Descrição:** "Uma sovela curta de ponta quadrada encaixada num cabo liso de chifre escuro. A ponta brilha limpa de tanto atravessar correia dura."
 
 ## Lampião de Prova de Ar
-**Ficha:** Ferramenta de ofício · Rank D · Rocha da Mina do Velho Ferro (North Blue)
+**Ficha:** Ferramenta de ofício · Rank D · Rocha da Mina do Velho Ferro (Mar do Norte)
 **Histórico:** Montado por mineiros veteranos como Gervásio Caldas para testar gases tóxicos antes de abrir galerias fundas.
 **Uso/Custo/Limite/Contra:** A chama muda para azul-pálido assim que sente gás ruim em porões, cavernas ou túneis fechados; exige óleo limpo para não enganar a cor; apaga com vento forte aberto; contramedida é quebrar a grade protetora ou molhar o pavio.
 **Falsificação:** Imitações usam vidro comum pintado de azul, sem grade de cobre para conter faísca.
@@ -45,7 +45,7 @@
 **Descrição:** "Um lampião baixo de cobre e ferro cercado por tela fina cheia de fuligem limpa. Quando o ar pesa num porão, a chama encolhe e muda de cor."
 
 ## Kit de Sutura de Vanda
-**Ficha:** Remédio ou consumível · Rank C · Fortaleza do Falcão de Gelo (North Blue)
+**Ficha:** Remédio ou consumível · Rank C · Fortaleza do Falcão de Gelo (Mar do Norte)
 **Histórico:** Enrolado em pano fervido por Vanda Correia para patrulhas que passam dias longe de qualquer enfermaria.
 **Uso/Custo/Limite/Contra:** Limpa e costura cortes fundos no frio sem deixar a ferida apodrecer; dói forte e exige fogo rápido para aquecer a agulha; rende poucos curativos; contramedida é água suja que contamina o linho.
 **Falsificação:** Cópias colocam álcool aguado e pano mal lavado que cheira a mofo assim que desenrola.
@@ -53,15 +53,15 @@
 **Descrição:** "Um rolo apertado de linho branco amarrado com tira de couro, contendo agulhas limpas, fio forte e um frasco curto de álcool. Cheira a erva fervida e ferro aquecido."
 
 ## Ração Defumada de Inverno
-**Ficha:** Remédio ou consumível · Rank D · Baía das Espadas Enterradas (North Blue)
+**Ficha:** Remédio ou consumível · Rank D · Baía das Espadas Enterradas (Mar do Norte)
 **Histórico:** Salgada e defumada na chaminé de Neide Farias para navios que cruzam tempestades sem poder acender fogão.
 **Uso/Custo/Limite/Contra:** Sustenta o corpo em viagens longas e segura o tremor de frio extremo; exige muita água doce para mastigar; não fecha feridas nem corta veneno; contramedida é calor úmido prolongado com embalagem aberta.
 **Falsificação:** Imitações usam carne mal salgada que azeda por dentro em dois dias de porão.
-**Quem procura:** Mercadores de comboio do North Blue que perderam duas caixas numa ressaca.
+**Quem procura:** Mercadores de comboio do Mar do Norte que perderam duas caixas numa ressaca.
 **Descrição:** "Tiras escuras e duras de carne salgada embrulhadas em papel encerado espesso. Cheiram a fumaça de lenha e aguentam meses de chuva no fundo do saco."
 
 ## Corrente de Lastro de Carvalho e Ferro
-**Ficha:** Peça de navio · Rank B · Baía das Espadas Enterradas (North Blue)
+**Ficha:** Peça de navio · Rank B · Baía das Espadas Enterradas (Mar do Norte)
 **Histórico:** Projetada por barqueiras de minério como Marlene Nunes para travar barras de ferro no porão durante ondas duras.
 **Uso/Custo/Limite/Contra:** Impede a carga pesada de escorregar em tempestades e protege o casco contra rombo interno; pesada demais para trocar com pressa; enferruja se ficar sem graxa; contramedida é soltar os pinos de trava por dentro do porão.
 **Falsificação:** Cópias têm elos soldados tortos que abrem na primeira guinada brusca.

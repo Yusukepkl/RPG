@@ -1,7 +1,7 @@
 # Marcos no jogo: Atóis dos Despertos (X-Men / Marvel)
 
 ## MARCO-10-1 — A lista no muro
-`cultura: Atóis dos Despertos (X-Men / Marvel) · região: East Blue · coleção: CULTURE_MILESTONES`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Mar do Leste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Pregaram em {ilha} uma lista de sinais para reconhecer desperto. Tem gente apontando até quem espirra colorido.
 [mestre] **Sinal:** O cartaz pede que se aponte vizinho diferente. Alguém rabiscou embaixo: o padeiro ronca, prendam o padeiro. {1} vende óculos coloridos na esquina, e três famílias esperam atrás da banca com mala pequena.
 [mestre] **Fim padrão 1:** {1} solta fogos na ponta errada do cais de {ilha}, e três famílias embarcam na ponta certa. A lista continua no muro, com mais rabisco que lista.
@@ -13,10 +13,10 @@
 [mestre] **Atrapalhar 4:** Pagam por cabeça e pedem para o bando contar. {1} para de vender e olha.
 [mestre] **Lucrar 3:** No fim da tarde, a ilha toda enxerga cor-de-rosa. Não dá para apontar ninguém.
 [mestre] **Assistir 2:** O contramestre tem quatro dos sinais. Ri, e depois para de rir.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":54,"key":"10-1","culture":10,"n":1,"title":"A lista no muro","region":"East Blue","figures":["CAN-JUBILEU"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["people:fac-x:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:2"]],"pior":["§Fim pior 1",["shock:ataque:3","heat:fac-gov:1"]],"ajudar":["§Ajudar 1","A patrulha bate no casco para ouvir","nome","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","São três famílias, com criança","nome","§Atrapalhar 4","paga"],"lucrar":["Vender óculos coloridos a todo mundo","O preço sobe quando a patrulha passa","§Lucrar 3"],"assistir":["Ler a lista inteira","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":54,"key":"10-1","culture":10,"n":1,"title":"A lista no muro","region":"Mar do Leste","figures":["CAN-JUBILEU"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["people:fac-x:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:2"]],"pior":["§Fim pior 1",["shock:ataque:3","heat:fac-gov:1"]],"ajudar":["§Ajudar 1","A patrulha bate no casco para ouvir","nome","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","São três famílias, com criança","nome","§Atrapalhar 4","paga"],"lucrar":["Vender óculos coloridos a todo mundo","O preço sobe quando a patrulha passa","§Lucrar 3"],"assistir":["Ler a lista inteira","§Assistir 2"]}} -->
 
 ## MARCO-10-2 — Redes de ferro
-`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Três navios altos sem bandeira pescam perto de {ilha}. Não devolvem barco pequeno.
 [mestre] **Sinal:** Os três navios arrastam uma rede de corrente, e dentro dela tem barcos. {3} fecha o tempo em volta. {1} respira fundo e entra pelo casco, sem usar porta. {4} conta quantos cobertores tem.
 [mestre] **Se o anterior mudou 1:** A vila que assinou a lista mandou barco para ajudar.
@@ -29,10 +29,10 @@
 [mestre] **Atrapalhar 4:** O piloto do navio alto agradece. {2} está longe demais para falar e perto o bastante para lembrar.
 [mestre] **Lucrar 3:** Bom ferro, frio. Em cada chapa, um número e a palavra devolver.
 [mestre] **Assistir 2:** O temporal cabe num círculo perfeito. Fora dele, faz sol.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":55,"key":"10-2","culture":10,"n":2,"title":"Redes de ferro","region":"Grand Line","figures":["CAN-KITTY-PRYDE","CAN-CICLOPE-SCOTT-SUMMERS","CAN-TEMPESTADE-ORORO","NPC-013"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-x:1","heat:fac-gov-cp:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:3"]],"pior":["§Fim pior 1",["shock:guerra:6","people:fac-x:-2"]],"ajudar":["Encostar o navio e puxar gente da rede","Corrente solta corta mastro","casco","§Ajudar 4"],"atrapalhar":["Guiar um dos navios altos pelo recife","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Recolher ferro dos cascos abertos","O ferro tem número gravado","§Lucrar 3"],"assistir":["Sair do canal e esperar o tempo abrir","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":55,"key":"10-2","culture":10,"n":2,"title":"Redes de ferro","region":"Grande Linha","figures":["CAN-KITTY-PRYDE","CAN-CICLOPE-SCOTT-SUMMERS","CAN-TEMPESTADE-ORORO","NPC-013"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-x:1","heat:fac-gov-cp:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:3"]],"pior":["§Fim pior 1",["shock:guerra:6","people:fac-x:-2"]],"ajudar":["Encostar o navio e puxar gente da rede","Corrente solta corta mastro","casco","§Ajudar 4"],"atrapalhar":["Guiar um dos navios altos pelo recife","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Recolher ferro dos cascos abertos","O ferro tem número gravado","§Lucrar 3"],"assistir":["Sair do canal e esperar o tempo abrir","§Assistir 2"]}} -->
 
 ## MARCO-10-3 — Dois rostos no refeitório
-`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** No refúgio de {ilha}, a cozinheira foi vista na praia e na cozinha à mesma hora. As duas reclamaram do sal.
 [mestre] **Sinal:** No refeitório, os alunos discutem se devem parar de se esconder. A cozinheira concorda alto demais. {1} fareja a sopa, depois a cozinheira, e puxa uma cadeira para a porta. {3} tira a luva, por precaução.
 [mestre] **Se o anterior mudou 1:** Os que saíram da rede de ferro contam a história nas mesas.
@@ -46,7 +46,7 @@
 [mestre] **Lucrar 2:** O refúgio paga com o dinheiro do remédio
 [mestre] **Lucrar 3:** Vende tudo. Uma menina de luva pede desconto em nome do dormitório três.
 [mestre] **Assistir 2:** Os dois lados têm razão em pedaços diferentes. A sopa está sem sal.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":56,"key":"10-3","culture":10,"n":3,"title":"Dois rostos no refeitório","region":"Grand Line","figures":["CAN-LOGAN-WOLVERINE","CAN-MISTICA","CAN-VAMPIRA-ROGUE","CAN-DENTES-DE-SABRE"],"t":{"at":"GL-403","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-x:-1"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:2"]],"pior":["§Fim pior 1",["shock:ataque:6","people:fac-x:-3","ferido:CAN-LOGAN-WOLVERINE"]],"ajudar":["§Ajudar 1","Tem um caçador grande na praia","ferida","§Ajudar 4"],"atrapalhar":["Abrir o portão da praia por moedas","Quem entra não fecha","nome","§Atrapalhar 4","paga"],"lucrar":["Vender lona e tábua no dia seguinte","§Lucrar 2","§Lucrar 3"],"assistir":["Aceitar um prato de sopa e ouvir","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":56,"key":"10-3","culture":10,"n":3,"title":"Dois rostos no refeitório","region":"Grande Linha","figures":["CAN-LOGAN-WOLVERINE","CAN-MISTICA","CAN-VAMPIRA-ROGUE","CAN-DENTES-DE-SABRE"],"t":{"at":"GL-403","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-x:-1"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:2"]],"pior":["§Fim pior 1",["shock:ataque:6","people:fac-x:-3","ferido:CAN-LOGAN-WOLVERINE"]],"ajudar":["§Ajudar 1","Tem um caçador grande na praia","ferida","§Ajudar 4"],"atrapalhar":["Abrir o portão da praia por moedas","Quem entra não fecha","nome","§Atrapalhar 4","paga"],"lucrar":["Vender lona e tábua no dia seguinte","§Lucrar 2","§Lucrar 3"],"assistir":["Aceitar um prato de sopa e ouvir","§Assistir 2"]}} -->
 
 ## MARCO-10-4 — A muralha de naufrágios
 `cultura: Atóis dos Despertos (X-Men / Marvel) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -95,7 +95,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":59,"key":"10-6","culture":10,"n":6,"title":"Duas bandeiras num mastro","region":"Novo Mundo","figures":["CAN-CHARLES-XAVIER","CAN-MAGNETO","CAN-TEMPESTADE-ORORO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz","people:fac-x:3"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:5","pact:fac-x|fac-mar"]],"pior":["§Fim pior 1",["shock:guerra:8","heat:fac-x:2","ferido:CAN-CHARLES-XAVIER"]],"ajudar":["Revistar o cais enquanto conversam","Alguém trouxe uma caixa que faz tique","ferida","§Ajudar 4"],"atrapalhar":["Mostrar a um as cartas do outro","Um deles lê pensamento","nome","§Atrapalhar 4","paga"],"lucrar":["Fechar o frete entre os dois atóis","O contrato proíbe prego","§Lucrar 3"],"assistir":["Olhar o tabuleiro","§Assistir 2"]}} -->
 
 ## ATO-MAR-01 — A Noite das Lanternas na Mansão
-`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · figuras: ATO-CAN-fera-hank-mccoy, ATO-ORG-02 · coleção: DESPERTOS_MARCOS`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grande Linha · figuras: ATO-CAN-fera-hank-mccoy, ATO-ORG-02 · coleção: DESPERTOS_MARCOS`
 [mestre] **Boato:** Corre conversa discreta de que estudantes novos chegaram assustados em {ilha} precisando de recepção calma.
 [mestre] **Sinal:** Lanternas amarelas balançam nas árvores de {ilha}; {1} arruma livros sob a varanda enquanto {2} acende a mesa de chá.
 [mestre] **Fim padrão 1:** Os jovens dormem em paz em {ilha} depois de ouvir histórias tranquilas sobre controle.
@@ -127,7 +127,7 @@
 [mestre] **Assistir 2:** Mostra claramente que reconstrução também se faz de pequenos gestos.
 
 ## ATO-MAR-03 — O Farol da Ilha Muir
-`cultura: Atóis dos Despertos (X-Men / Marvel) · região: North Blue · figuras: ATO-CAN-moira-mactaggert, ATO-ORG-20 · coleção: DESPERTOS_MARCOS`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Mar do Norte · figuras: ATO-CAN-moira-mactaggert, ATO-ORG-20 · coleção: DESPERTOS_MARCOS`
 [mestre] **Boato:** Pescadores avisam que a luz alta do farol de {ilha} piscou estranho sob neblina fechada.
 [mestre] **Sinal:** Ondas cinzentas batem fortes em {ilha}; {1} revisa tubos de vidro enquanto {2} segura cordas na porta.
 [mestre] **Fim padrão 1:** A chama volta regular em {ilha} guiando dois botes cansados para casa.
@@ -143,7 +143,7 @@
 [mestre] **Assistir 2:** Fica evidente quanto trabalho silencioso mantém a rota segura.
 
 ## ATO-MAR-04 — A Passagem de Madripoor
-`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · figuras: ATO-CAN-emma-frost, ATO-ORG-25 · coleção: DESPERTOS_MARCOS`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grande Linha · figuras: ATO-CAN-emma-frost, ATO-ORG-25 · coleção: DESPERTOS_MARCOS`
 [mestre] **Boato:** Mercadores sussurram sobre um leilão reservado de mapas limpos marcado no salão alto de {ilha}.
 [mestre] **Sinal:** Lanternas vermelhas refletem na água calma de {ilha}; {1} analisa convidados da escada enquanto {2} vigia o portão.
 [mestre] **Fim padrão 1:** Os lances seguem calmos em {ilha} sem briga nem confusão no cais baixo.

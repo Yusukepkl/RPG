@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne duas festas, um rito de luto, um costume de comida e uma superstição de mar dos portos de barreiras.
-- Passa por ilhas do West Blue, Grand Line e Novo Mundo presentes em `atlas-100-ilhas.md`.
+- Passa por ilhas do Mar do Oeste, Grande Linha e Novo Mundo presentes em `atlas-100-ilhas.md`.
 - Envolve moradores de `pessoas-culturas/conventos-de-barreiras.md` na organização e no ritmo do cais.
 - Mostra como a população comum convive com tiras de papel, sinos de bronze, velas de sal e votos curtos.
 - Segue apenas estações, neblinas e viradas de maré, sem datas de calendário nem anos numéricos.
@@ -13,7 +13,7 @@
 - Blocos compactos de até 180 palavras feitos para a IA narradora dar atmosfera concreta aos portos.
 
 ## Festa 1: Troca das Tiras de Outono
-**Onde/Quando/Organização:** Porto das Tiras de Papel (West Blue), na primeira maré alta do outono; organizada pelos sineiros e artesãos do cais, com Otoniel Prado afinando sinos e Lila Camargo colando tiras novas.
+**Onde/Quando/Organização:** Porto das Tiras de Papel (Mar do Oeste), na primeira maré alta do outono; organizada pelos sineiros e artesãos do cais, com Otoniel Prado afinando sinos e Lila Camargo colando tiras novas.
 **Cena:** Faixas brancas e vermelhas renovadas cobrem todos os beirais; ouve-se bronze afinado ecoando na neblina; come-se pão quente com mel escuro e chá de gengibre forte.
 **Origem:** Veio do hábito prático de trocar papéis apodrecidos pela chuva de inverno antes que a estação fria apertasse as barreiras do porto.
 **Erro de forasteiro:** Arrancar uma tira velha como lembrança antes de ela ser queimada no braseiro comum; custa multa pesada da junta portuária e revista completa no porão do navio.
@@ -21,7 +21,7 @@
 **Gancho opcional:** Um vento forte espalhou tiras limpas antes da bênção; ajudar Lila a recolher rende um amuleto simples de viagem, ou o capitão segue direto.
 
 ## Festa 2: Vigília das Cem Velas de Sal
-**Onde/Quando/Organização:** Cais do Boneco de Pedra (West Blue), na noite mais longa do inverno; conduzida pelas famílias de marinheiros e por Odete Vasconcelos, com o neto Enzo Teles acendendo pavios baixos.
+**Onde/Quando/Organização:** Cais do Boneco de Pedra (Mar do Oeste), na noite mais longa do inverno; conduzida pelas famílias de marinheiros e por Odete Vasconcelos, com o neto Enzo Teles acendendo pavios baixos.
 **Cena:** Cem velas gordas de sal iluminam o quebra-mar sem fazer fumaça; ouve-se coral calmo em voz baixa; come-se bolo de farinha de arroz e caldo de feijão preto bem quente.
 **Origem:** Surgiu após um inverno sem sol em que o cais manteve chamas salgadas acesas para afastar pragas de maré e guiar barcos perdidos.
 **Erro de forasteiro:** Soprar uma vela para acender cachimbo ou pular por cima da fileira de cera; fecha todas as portas do cais para o visitante e dobra o preço da atracação.
@@ -29,7 +29,7 @@
 **Gancho opcional:** Faltou pavio trançado para as últimas vinte velas; entregar um rolo garante hospedagem barata na noite fria, sem obrigação alguma.
 
 ## Luto: O Sino Sem Badalo
-**Onde/Quando/Organização:** Atol de Cinza-Branca (Grand Line), na primeira vazante após a morte de alguém da comunidade; conduzido por barqueiros silenciosos como Cibele Amaral e anciãos do convento.
+**Onde/Quando/Organização:** Atol de Cinza-Branca (Grande Linha), na primeira vazante após a morte de alguém da comunidade; conduzido por barqueiros silenciosos como Cibele Amaral e anciãos do convento.
 **Cena:** O sino do trapiche é envolto em pano branco e só se ouve o bater lento dos remos na água parada; serve-se arroz frio sem tempero e água limpa em copo de barro.
 **Origem:** Nasceu da crença de que barulho alto perto da água chama ressentimento solto enquanto a família ainda se despede.
 **Erro de forasteiro:** Bater o sino do próprio navio ao atracar ou discutir preço aos gritos no píer; rende ordem imediata para ancorar fora do atol até o fim do rito.
@@ -45,7 +45,7 @@
 **Gancho opcional:** Um saco de alho seco ficou preso num cais secundário; buscar para Nilza rende refeições quentes de graça enquanto o navio estiver ancorado.
 
 ## Superstição: Nunca Falar Promessa no Convés
-**Onde/Quando/Organização:** Porto do Infinito Calado (Novo Mundo) e travessias do West Blue, em qualquer saída sob céu nublado; mantida por pilotos de rebocador como Laércio Pimenta e carpinteiros de cais.
+**Onde/Quando/Organização:** Porto do Infinito Calado (Novo Mundo) e travessias do Mar do Oeste, em qualquer saída sob céu nublado; mantida por pilotos de rebocador como Laércio Pimenta e carpinteiros de cais.
 **Cena:** Antes de soltar o cabo, ninguém faz juramento nem diz "eu prometo voltar"; ouve-se só um toque leve no cedro da amurada e come-se uma pitada de sal grosso com pão seco.
 **Origem:** Veio da convivência com votos vinculativos: marinheiros comuns acreditam que palavra jurada sobre a água cobra preço mesmo sem quem tenha poder.
 **Erro de forasteiro:** Dizer "juro que pago na volta" ao negociar frete ou conserto; o comerciante recusa fiado na hora e exige pagamento adiantado em moeda viva.

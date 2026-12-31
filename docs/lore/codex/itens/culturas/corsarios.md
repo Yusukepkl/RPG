@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne oito objetos originais dos portos corsários: duas armas, duas ferramentas de ofício, dois consumíveis, uma peça de navio e uma relíquia.
-- Cobre ilhas do East Blue, West Blue, Grand Line, Ilha dos Homens-Peixe e Ilhas do Céu registradas no atlas.
+- Cobre ilhas do Mar do Leste, Mar do Oeste, Grande Linha, Ilha dos Homens-Peixe e Ilhas do Céu registradas no atlas.
 - Todo objeto respeita a faixa de rank da ilha de origem, com apenas um item de rank S no arquivo.
 - Nenhuma arma ou relíquia famosa das obras entra aqui; todas as peças nasceram nos estaleiros e docas comuns.
 - Explica origem, mãos por onde passou, efeito prático, custo de uso, limite e contramedida clara.
@@ -13,7 +13,7 @@
 - Blocos de até 150 palavras sem números de jogo, dano ou preço, deixando os valores para o código.
 
 ## Arpão de Ponta Salgada
-**Ficha:** Arma · Rank C · Ilha de Sal-Frio (East Blue)
+**Ficha:** Arma · Rank C · Ilha de Sal-Frio (Mar do Leste)
 **Histórico:** Forjado por um ferreiro de baleeiro aposentado, passou por dois contrabandistas antes de parar num galpão de Sal-Frio.
 **Uso/Custo/Limite/Contra:** Perfura cascos finos e segura o alvo com farpa; exige braço firme e cansa rápido; a corda rasga se torcida; contramedida é cortar o cabo rente ao ferro.
 **Falsificação:** Cópias usam ferro mole que entorta ao bater em madeira dura e não têm três riscos junto à argola.
@@ -21,15 +21,15 @@
 **Descrição:** "Um arpão pesado de cabo encerado, com a ponta escurecida de tanto sal e graxa. Ainda cheira a mar aberto e tem a argola gasta por cordas grossas."
 
 ## Sabre de Três Ranhuras
-**Ficha:** Arma · Rank B · Cidade das Águas e dos Estaleiros (Grand Line)
+**Ficha:** Arma · Rank B · Cidade das Águas e dos Estaleiros (Grande Linha)
 **Histórico:** Feito por um aprendiz expulso dos estaleiros principais, serviu a um imediato de escuna mercante até ser penhorado.
 **Uso/Custo/Limite/Contra:** Lâmina leve feita para aparar e quebrar ganchos de abordagem; vibra forte no pulso em golpes pesados; lasca contra aço grosso ou Armamento duro; contramedida é manter distância com haste longa.
 **Falsificação:** Imitações têm ranhuras fundas demais que fazem a lâmina chiar torto no ar e quebrar na guarda.
-**Quem procura:** O imediato penhorado, que agora navega em rota fixa pela Grand Line.
+**Quem procura:** O imediato penhorado, que agora navega em rota fixa pela Grande Linha.
 **Descrição:** "Um sabre curto de aço fosco com três sulcos finos correndo perto do dorso. O cabo de corda alcatroada encaixa firme mesmo com a mão molhada."
 
 ## Martelo de Calafete de Cedro
-**Ficha:** Ferramenta de ofício · Rank E · Enseada da Bruma Serena (East Blue)
+**Ficha:** Ferramenta de ofício · Rank E · Enseada da Bruma Serena (Mar do Leste)
 **Histórico:** Entalhado por Ademar Pacheco na juventude e emprestado a três gerações de carpinteiros de praia.
 **Uso/Custo/Limite/Contra:** Empurra estopa e piche nas frestas do casco sem lascar tábuas finas; cansa o punho em reparos longos; inútil em casco de ferro; contramedida não se aplica fora de sabotagem por umidade.
 **Falsificação:** Cópias usam madeira verde que racha após uma tarde de piche quente.
@@ -45,7 +45,7 @@
 **Descrição:** "Uma agulha grossa de osso claro com três canais minúsculos para guiar resina fresca. Na luz fraca do fundo, a ponta brilha com resto seco de mangue."
 
 ## Tintura de Helena Padilha de Laranja Amarga
-**Ficha:** Remédio ou consumível · Rank E · Vila do Laranjal (East Blue)
+**Ficha:** Remédio ou consumível · Rank E · Vila do Laranjal (Mar do Leste)
 **Histórico:** Receita antiga das famílias dos pomares, engarrafada por curandeiras e vendida em caixas de madeira a cargueiros civis.
 **Uso/Custo/Limite/Contra:** Espanta tontura de mar, febre leve e fraqueza de viagem longa; gosto ardido que dá ânsia em estômago vazio; não cura corte fundo nem veneno forte; contramedida é calor excessivo que azeda o frasco.
 **Falsificação:** Frascos falsos levam vinagre tingido e deixam anel turvo no fundo do vidro.
@@ -62,18 +62,18 @@
 
 ## Leme de Casco-Duplo com Dial de Sopro
 **Ficha:** Peça de navio · Rank A · Ilha-Cais do Balão de Seda (Ilhas do Céu)
-**Histórico:** Combinado por um carpinteiro da Grand Line com um artesão celeste amigo de Plínio Peixoto, retirado de um brigue desmontado.
+**Histórico:** Combinado por um carpinteiro da Grande Linha com um artesão celeste amigo de Plínio Peixoto, retirado de um brigue desmontado.
 **Uso/Custo/Limite/Contra:** Dá arrancada lateral seca em manobras apertadas de porto; descarrega rápido e exige recarga em vento forte; não sustenta velocidade constante; contramedida é entupir a saída do Dial com rede ou piche.
 **Falsificação:** Cópias escondem fole comum dentro da madeira, que range alto e perde força após dois sopros.
 **Quem procura:** Um estaleiro da Cidade das Águas que pagou adiantado pelo projeto original.
 **Descrição:** "Um leme reforçado com duas conchas brancas embutidas na borda traseira. Quando a alavanca vira, um jato seco de vento empurra a popa de lado."
 
 ## Corrente de Âncora com Eixo de Kairouseki
-**Ficha:** Relíquia · Rank S · Cidade das Águas e dos Estaleiros (Grand Line)
+**Ficha:** Relíquia · Rank S · Cidade das Águas e dos Estaleiros (Grande Linha)
 **Histórico:** Fundida por antigos armeiros da Marinha para segurar prisioneiros em navios-prisão, perdida numa tempestade e pescada por sucateiros.
 **Uso/Custo/Limite/Contra:** Desliga o poder de usuários de Fruta do Diabo enquanto há contato direto com o pino central; peso extremo que exige duas pessoas para manejar; não afeta Haki, chakra, mana nem outras afinidades; contramedida é quebrar os elos comuns de ferro longe do núcleo.
 **Falsificação:** Cópias pintam ferro comum de cinza fosco, mas ficam quentes no sol e não pesam como pedra do mar.
-**Quem procura:** A Marinha da Grand Line e dois traficantes de armas do Novo Mundo.
+**Quem procura:** A Marinha da Grande Linha e dois traficantes de armas do Novo Mundo.
 **Descrição:** "Uma corrente grossa de ferro escurecido ligada a um pino cinza-azulado frio ao toque. Mesmo sob sol forte, o metal central nunca esquenta."
 
 ## COR-ITM-01 — Espada Graduada de Bainha Lacada
@@ -146,7 +146,7 @@
 **Tipo:** ferramenta
 **Sistema:** haki
 **Origem:** Porto da Fumaça Branca
-**Quem usa:** Navegadores que cruzam a Grand Line.
+**Quem usa:** Navegadores que cruzam a Grande Linha.
 **Feito por:** Relojoeiros do Paraíso
 **Efeito:** Decora o campo magnético do porto atual e vira a agulha para a próxima ilha sem olhar estrela.
 **Custo e limite:** Fica louca no Novo Mundo, onde as ilhas trocam de sinal, e exige espera parada em cada ancoragem.
@@ -314,7 +314,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Enseada da Bruma Serena (East Blue)
+**Origem:** Enseada da Bruma Serena (Mar do Leste)
 **Quem usa:** Estivadores de madrugada e brigões de doca.
 **Feito por:** Tenda de ferreiro de Quirino Bastos
 **Efeito:** Puxa fardos de sal sobre prancha molhada e engancha o colarinho ou o tornozelo de quem tenta correr pelo trapiche.
@@ -327,7 +327,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Cabo da Baleia Velho (East Blue)
+**Origem:** Cabo da Baleia Velho (Mar do Leste)
 **Quem usa:** Tanoeiros e aprendizes de carpintaria de praia.
 **Feito por:** Banca de Vicente Leme
 **Efeito:** Abre encaixes limpos em tábuas envergadas e raspa piche velho sem mastigar a borda da madeira seca.
@@ -340,7 +340,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Pontal dos Pescadores Selvagem (East Blue)
+**Origem:** Pontal dos Pescadores Selvagem (Mar do Leste)
 **Quem usa:** Pescadores de arrasto e vigias de trapiche.
 **Feito por:** Costureiras da barraca de Dalva Pinto
 **Efeito:** Corta o vento salgado da madrugada e segura respingo de água, faísca de cachimbo e raspão de corda áspera.
@@ -353,7 +353,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Baía dos Corvos Perdida (East Blue)
+**Origem:** Baía dos Corvos Perdida (Mar do Leste)
 **Quem usa:** Marujos de viagem curta e barqueiros noturnos.
 **Feito por:** Forno de areia de Nair Azevedo
 **Efeito:** Aquece o peito em turno frio e acalma estômago virado quando o barco balança perto do banco de areia.
@@ -366,7 +366,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Fondeadouro do Coral Distante (East Blue)
+**Origem:** Fondeadouro do Coral Distante (Mar do Leste)
 **Quem usa:** Marinheiros de jangada grande e veleiros costeiros.
 **Feito por:** Oficina de torno de Hélio Braga
 **Efeito:** Guia cabos de vela pequena sem chiar alto e reduz o esforço ao içar o cesto de mantimentos na popa.
@@ -379,7 +379,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Canal da Bruma Pacífico (East Blue)
+**Origem:** Canal da Bruma Pacífico (Mar do Leste)
 **Quem usa:** Timoneiros aposentados e carregadores de barris.
 **Feito por:** Serralheria de Anselmo Queiroz
 **Efeito:** Prende cinto grosso sob chuva pesada sem escorregar e ainda serve de apoio firme para destravar nó molhado.
@@ -392,7 +392,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Canal do Dragão Esmeraldo (West Blue)
+**Origem:** Canal do Dragão Esmeraldo (Mar do Oeste)
 **Quem usa:** Cozinheiros de banca e pescadores de lagoa.
 **Feito por:** Cutelaria de Rufino Calixto
 **Efeito:** Corta barbatana rija e escama grossa em um único passe e ajuda a afastar rato de porão ou ladrão de cesta.
@@ -405,7 +405,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Planalto das Conchas Luminoso (West Blue)
+**Origem:** Planalto das Conchas Luminoso (Mar do Oeste)
 **Quem usa:** Sondadores de canal e canoeiros de foz turva.
 **Feito por:** Fundição pequena de Alceu Mourão
 **Efeito:** Desce reto mesmo com corrente leve para acusar o fundo raso e trazer grão de lama ou cascalho preso no sebo da base.
@@ -418,7 +418,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Praia do Tubarão Dourada (West Blue)
+**Origem:** Praia do Tubarão Dourada (Mar do Oeste)
 **Quem usa:** Cordoeiros e remeiros de barcaça pesada.
 **Feito por:** Curtume de Estela Guedes
 **Efeito:** Poupa o antebraço de queimadura de cabo correndo na mão e absorve arranhão raso de anzol ou caco de garrafa.
@@ -431,7 +431,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Garganta do Fogo Morto Perdida (West Blue)
+**Origem:** Garganta do Fogo Morto Perdida (Mar do Oeste)
 **Quem usa:** Trabalhadores de salina e pescadores de banco baixo.
 **Feito por:** Cozinha costeira de Otávio Prates
 **Efeito:** Mata a sede de quem suou no remo e devolve vigor rápido ao estômago depois de manhã inteira na maré vazia.
@@ -444,7 +444,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Recife do Coral Oculto (West Blue)
+**Origem:** Recife do Coral Oculto (Mar do Oeste)
 **Quem usa:** Mestres de lancha pequena e remendadores de canoa.
 **Feito por:** Entalhadores de cais de Simão Rocha
 **Efeito:** Trava a emenda do banco ao costado sem enferrujar e aceita pancada repetida de marreta de madeira.
@@ -457,7 +457,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Ilha do Luar Silenciosa (West Blue)
+**Origem:** Ilha do Luar Silenciosa (Mar do Oeste)
 **Quem usa:** Garotos de vigia e costureiros de rede.
 **Feito por:** Bancada de praia de Zilda Ramos
 **Efeito:** Serve de dedal leve ou marcador de laçada em cordas de pesca, fácil de achar até no escuro pelo tato liso.
@@ -470,7 +470,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Forte do Falcão Antigo (East Blue)
+**Origem:** Forte do Falcão Antigo (Mar do Leste)
 **Quem usa:** Sentinelas de guarita e tripulantes em turno da alvorada.
 **Feito por:** Barraca de esquina de Leonor Dias
 **Efeito:** Espanta sono pesado numa vigília úmida e corta o cheiro rançoso de peixe salgado guardado no fundo da panela.
@@ -483,7 +483,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Santuário do Vagalume Oculto (East Blue)
+**Origem:** Santuário do Vagalume Oculto (Mar do Leste)
 **Quem usa:** Olheiros de morro e barqueiros de mangue.
 **Feito por:** Oficina caseira de Geraldo Feitosa
 **Efeito:** Emite silvo agudo que atravessa neblina fina e reúne a turma sem gritar até ficar rouco.
@@ -496,7 +496,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Recife de Prata Alto (East Blue)
+**Origem:** Recife de Prata Alto (Mar do Leste)
 **Quem usa:** Carpinteiros de dique seco e remendadores de píer.
 **Feito por:** Forja de costa de Mário Coelho
 **Efeito:** Afunda cravo comprido de ferro em prancha grossa sem amassar a cabeça e derruba estaca podre na hora da troca.
@@ -509,7 +509,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Ilha do Crepúsculo Branca (East Blue)
+**Origem:** Ilha do Crepúsculo Branca (Mar do Leste)
 **Quem usa:** Pescadores de enseada e vigias de trapiche noturno.
 **Feito por:** Casa de redes de Sueli Moraes
 **Efeito:** Fecha rápido sobre cardume de sardinha ou atrapalha pernas de quem invade uma passarela estreita de madeira.
@@ -522,7 +522,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Farol do Temporal Bravo (East Blue)
+**Origem:** Farol do Temporal Bravo (Mar do Leste)
 **Quem usa:** Porteiros de taverna e patrulheiros civis.
 **Feito por:** Tornearia de Joel Nóbrega
 **Efeito:** Entrega pancada seca capaz de quebrar fôlego ou derrubar garrafa da mão de baderneiro sem abrir ferida mortal.
@@ -535,7 +535,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Rocha do Vulcão Esquecida (East Blue)
+**Origem:** Rocha do Vulcão Esquecida (Mar do Leste)
 **Quem usa:** Marinheiros novatos e guardas de armazém.
 **Feito por:** Estaleiro de fundo de Juvenal Cruz
 **Efeito:** Rebate garrafa, pedra de estilingue e golpe de faca curta enquanto segura a linha de porta em confusão de cais.
@@ -548,7 +548,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Ilhote do Faroleiro Vibrante (East Blue)
+**Origem:** Ilhote do Faroleiro Vibrante (Mar do Leste)
 **Quem usa:** Remeiros, lenhadores e donas de pensão.
 **Feito por:** Boticário de morro de Célio Brandão
 **Efeito:** Amacia rachadura de sal nas mãos e acalma ardência de queimadura de corda em fim de jornada.
@@ -561,7 +561,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Península do Ouro Velho Fértil (East Blue)
+**Origem:** Península do Ouro Velho Fértil (Mar do Leste)
 **Quem usa:** Carpinteiros de baldeação e contramestres de escuna.
 **Feito por:** Fundição ribeirinha de Renato Alves
 **Efeito:** Firma voltas grossas de corda de manobra sem deixar o cabo escapar quando a rajada vira de repente.
@@ -574,7 +574,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Monte do Horizonte Sereno (West Blue)
+**Origem:** Monte do Horizonte Sereno (Mar do Oeste)
 **Quem usa:** Contrabandistas de trapiche e mensageiros noturnos.
 **Feito por:** Forja discreta de Lauro Mendes
 **Efeito:** Sai rápido do cano da bota para cortar corda grossa, soltar nó travado ou afastar mão boba em beco estreito.
@@ -587,7 +587,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Pico da Calmaria Alto (West Blue)
+**Origem:** Pico da Calmaria Alto (Mar do Oeste)
 **Quem usa:** Vigias de cesto e timoneiros de costa fria.
 **Feito por:** Velaria da família Teixeira
 **Efeito:** Desvia aguaceiro fechado e spray gelado da proa, deixando o peito seco durante vigília de vento forte.
@@ -600,7 +600,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Cais das Estrelas Bravo (West Blue)
+**Origem:** Cais das Estrelas Bravo (Mar do Oeste)
 **Quem usa:** Aprendizes de farol e guardas de arrecadação.
 **Feito por:** Ourivesaria pobre de Beatriz Caldas
 **Efeito:** Fecha casaco pesado na altura do queixo sem rasgar o pano e identifica quem cuida das lamparinas do cais.
@@ -613,7 +613,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Forte das Sombras Pacífico (North Blue)
+**Origem:** Forte das Sombras Pacífico (Mar do Norte)
 **Quem usa:** Pescadores do norte e carpinteiros expostos ao vento úmido.
 **Feito por:** Ervanaria de Olavo Meireles
 **Efeito:** Abre o peito carregado de tosse fria e tira o arrepio nos ossos depois de horas com a roupa molhada.
@@ -626,7 +626,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Santuário do Vento Esmeraldo (North Blue)
+**Origem:** Santuário do Vento Esmeraldo (Mar do Norte)
 **Quem usa:** Marinheiros de fiorde e remadores de neve costeira.
 **Feito por:** Ferreiro de porto frio Tobias Rangel
 **Efeito:** Quebra crosta de gelo presa na amurada e ajuda a puxar bote encalhado sobre pedra escorregadia.
@@ -639,7 +639,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Angra das Almas Velha (North Blue)
+**Origem:** Angra das Almas Velha (Mar do Norte)
 **Quem usa:** Estivadores de gelo e guardiões de armazém seco.
 **Feito por:** Oficina de arreios de Helena Moraes
 **Efeito:** Firma calça grossa e bolsinha de ferramentas na cintura sem congelar o fecho no frio do inverno.
@@ -652,7 +652,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Enseada das Almas Soberana (South Blue)
+**Origem:** Enseada das Almas Soberana (Mar do Sul)
 **Quem usa:** Botânicos de bordo, médicos práticos e mateiros de ilha.
 **Feito por:** Cuteleiro Raimundo Peixoto
 **Efeito:** Fende película fina de tronco, apara cordel de sutura e descasca fruta amarga com precisão limpa.
@@ -665,7 +665,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Cabo das Estrelas Sagrado (South Blue)
+**Origem:** Cabo das Estrelas Sagrado (Mar do Sul)
 **Quem usa:** Marinheiros de convés e bombeiros de bordo.
 **Feito por:** Curtume naval de Augusto Farias
 **Efeito:** Recolhe água do mar para apagar faísca na vela ou esvaziar fundo de bote sem amassar nem afundar como balde comum.
@@ -678,7 +678,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Rocha dos Naufragados Branca (South Blue)
+**Origem:** Rocha dos Naufragados Branca (Mar do Sul)
 **Quem usa:** Cozinheiros de bote pequeno e pescadores de costa longa.
 **Feito por:** Despensa salgada de Clarice Dias
 **Efeito:** Vira prato quente de panela quando fervido em pouca água doce e enche o estômago antes de ronda comprida.
@@ -691,7 +691,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Vila dos Golfinhos Dourada (South Blue)
+**Origem:** Vila dos Golfinhos Dourada (Mar do Sul)
 **Quem usa:** Vigias de cais e barqueiros de maré aberta.
 **Feito por:** Chapelaria de Antônia Lopes
 **Efeito:** Protege os olhos do sol forte da tarde e amortece pancada leve de cabo solto ou bloco de madeira caindo de pouca altura.
@@ -704,7 +704,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Atol do Marinheiro Negro (East Blue)
+**Origem:** Atol do Marinheiro Negro (Mar do Leste)
 **Quem usa:** Caçadores de recompensa e imediatos de escuna.
 **Feito por:** Tenda de forja de Celso Guerra
 **Efeito:** Corta cabo grosso de abordagem de um só golpe e responde rápido em duelo apertado entre barris.
@@ -717,7 +717,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Vila da Névoa Mística (East Blue)
+**Origem:** Vila da Névoa Mística (Mar do Leste)
 **Quem usa:** Oficiais de vigília e pilotos de travessia noturna.
 **Feito por:** Oficina de vidro de Bráulio Sales
 **Efeito:** Marca os turnos de leme sob chuva fechada sem depender do sol e sem parar com o balanço suave da cabine.
@@ -730,7 +730,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Angra do Trovão Ardente (East Blue)
+**Origem:** Angra do Trovão Ardente (Mar do Leste)
 **Quem usa:** Escoltas mercantes e capitães de barco pequeno.
 **Feito por:** Oficina militar de Fausto Amaral
 **Efeito:** Detém corte raso de faca, arranhão de anzol e chumbo gasto sem estorvar o fôlego de quem corre na prancha.
@@ -743,7 +743,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Estreito do Abismo Soberano (East Blue)
+**Origem:** Estreito do Abismo Soberano (Mar do Leste)
 **Quem usa:** Vigias de farol e médicos de cais.
 **Feito por:** Estufa baixa de Iara Pacheco
 **Efeito:** Aguça a vista cansada da madrugada e limpa a cabeça pesada após noite sem dormir em mar agitado.
@@ -756,7 +756,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Porto do Marinheiro Sereno (East Blue)
+**Origem:** Porto do Marinheiro Sereno (Mar do Leste)
 **Quem usa:** Contramestres de brigue e guindastes de carga.
 **Feito por:** Estaleiro da família Campos
 **Efeito:** Dobra a firmeza ao levantar fardo pesado e segura a retranca sob rajada lateral sem mastigar o cabo principal.
@@ -769,7 +769,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Cais da Névoa Selvagem (East Blue)
+**Origem:** Cais da Névoa Selvagem (Mar do Leste)
 **Quem usa:** Fiscais de carga, escrivães e negociantes de estaleiro.
 **Feito por:** Gravador de selo Bento Ferreira
 **Efeito:** Carimba lacre de cera quente em faturas e cartas fechadas para provar quem despachou o caixote sem abrir o envelope.
@@ -782,7 +782,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Enseada do Trovão Solitária (West Blue)
+**Origem:** Enseada do Trovão Solitária (Mar do Oeste)
 **Quem usa:** Quebra-costas de doca e escoltas dos Corsários Licenciados do Governo.
 **Feito por:** Ferreiros da rua do porto
 **Efeito:** Esmaga escudo fino de madeira e arrebenta trava enferrujada de alçapão sem precisar de cunha.
@@ -795,7 +795,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Pontal da Bruma Escarpado (West Blue)
+**Origem:** Pontal da Bruma Escarpado (Mar do Oeste)
 **Quem usa:** Cartógrafos navais e imediatos cuidadosos.
 **Feito por:** Oficina de precisão de Sílvio Nogueira
 **Efeito:** Transfere distância de canal e banco de pedra direto sobre a carta náutica sem borrar a tinta fresca.
@@ -808,7 +808,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Ilhote dos Pescadores Pacífico (West Blue)
+**Origem:** Ilhote dos Pescadores Pacífico (Mar do Oeste)
 **Quem usa:** Cabrestantes, ferreiros de convés e puxadores de âncora.
 **Feito por:** Selaria de Dalila Matos
 **Efeito:** Aguenta cabo correndo quente, brasa de cachimbo e aresta áspera de corrente sem rasgar a palma.
@@ -821,7 +821,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Costa do Faroleiro Branca (West Blue)
+**Origem:** Costa do Faroleiro Branca (Mar do Oeste)
 **Quem usa:** Tripulações em travessia comprida e guardas de comboio.
 **Feito por:** Cozinha seca de Norberto Sá
 **Efeito:** Sustenta energia firme em jornada sem fogo no convés e resiste semanas dentro de lata bem vedada.
@@ -834,7 +834,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Ilhote do Tubarão Cinzento (North Blue)
+**Origem:** Ilhote do Tubarão Cinzento (Mar do Norte)
 **Quem usa:** Mergulhadores de casco e patrulheiros da Sociedade da Quilha Firme.
 **Feito por:** Cutelaria de gelo de Álvaro Fonseca
 **Efeito:** Atravessa alga enrolada em hélice e corta cabo tenso sob água turva sem perder aderência na mão dormente de frio.
@@ -847,7 +847,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Fondeadouro da Maré Branco (North Blue)
+**Origem:** Fondeadouro da Maré Branco (Mar do Norte)
 **Quem usa:** Estivadores de porão e fiscais do Quartel-General da Marinha.
 **Feito por:** Serralheria de Valdir Souza
 **Efeito:** Abre tampa pregada de engradado pesado sem partir a madeira reaproveitável e ainda aperta porca larga de barraca de ferro.
@@ -860,7 +860,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Canal das Gaivotas Bravo (North Blue)
+**Origem:** Canal das Gaivotas Bravo (Mar do Norte)
 **Quem usa:** Pilotos de brigue e vigias de nevasca costeira.
 **Feito por:** Oficina naval de Gustavo Pinto
 **Efeito:** Gira leve no topo do mastro e avisa mudança brusca de rajada antes mesmo da vela bater ou do barômetro descer.
@@ -873,7 +873,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Recife da Maré Feroz (South Blue)
+**Origem:** Recife da Maré Feroz (Mar do Sul)
 **Quem usa:** Boxeadores de cais e alunos de Pugilato de Maré Funda.
 **Feito por:** Ferreiros da praia baixa
 **Efeito:** Dá peso firme ao pulso no treino e protege o osso quando alguém apara golpe seco de vara curta com o braço.
@@ -886,7 +886,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Pontal das Gaivotas Alto (South Blue)
+**Origem:** Pontal das Gaivotas Alto (Mar do Sul)
 **Quem usa:** Remeiros de longo curso e ferreiros de mão seca.
 **Feito por:** Caldeirão de praia de Nazaré Brito
 **Efeito:** Alivia junta dura depois de semana no frio e ainda conserva correia de couro contra o ressecamento da maresia.
@@ -899,7 +899,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Forte de Ferro Perdido (South Blue)
+**Origem:** Forte de Ferro Perdido (Mar do Sul)
 **Quem usa:** Atiradores de cordame e afiadores itinerantes.
 **Feito por:** Oficina de campo de Sérgio Lins
 **Efeito:** Tira rebarba rápida de anzol, ponta de prego ou faca pequena em meio à viagem sem carregar bancada.
@@ -912,7 +912,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Canal do Temporal Eterno (Grand Line)
+**Origem:** Canal do Temporal Eterno (Grande Linha)
 **Quem usa:** Sargentos de abordagem e guarda de convés do Levante da Corda Solta.
 **Feito por:** Armeiros do canal bravo
 **Efeito:** Une gancho para arrancar escudo, ponta de estocada e lâmina larga para varrer prancha estreita contra vários invasores.
@@ -938,7 +938,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Pico do Falcão Pacífico (Grand Line)
+**Origem:** Pico do Falcão Pacífico (Grande Linha)
 **Quem usa:** Batedores costeiros e caçadores que evitam metal pesado.
 **Feito por:** Curtidores e armeiros das falésias
 **Efeito:** Reparte pancada de porrete e desvia flecha oblíqua sem pesar tanto quanto chapa de ferro nem apitar contra pedra magnética.
@@ -964,7 +964,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Praia do Ouro Velho Luminosa (Grand Line)
+**Origem:** Praia do Ouro Velho Luminosa (Grande Linha)
 **Quem usa:** Caravelas mercantes e escunas do Pacto dos Quatro Imperadores.
 **Feito por:** Estaleiros do arrecife claro
 **Efeito:** Segura o casco firme contra craca, gusano e raspão de banco de areia, ganhando arranco limpo no través.
@@ -977,7 +977,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Cais do Coral Branco (Grand Line)
+**Origem:** Cais do Coral Branco (Grande Linha)
 **Quem usa:** Praticantes de Leitura de Barômetro e Alísio e vigias de neblina.
 **Feito por:** Oficina de instrumentos de Lauro Vidal
 **Efeito:** Amplifica o som distante de sino de boia e estalo de onda quebrando quando colocado junto ao ouvido sob cerração densa.
@@ -990,7 +990,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Passagem do Vento Negra (West Blue)
+**Origem:** Passagem do Vento Negra (Mar do Oeste)
 **Quem usa:** Corsários veteranos e contrabandistas de estuário.
 **Feito por:** Forja costeira de Bento Alcântara
 **Efeito:** Serrilha corda de vela, trava lâmina fina inimiga na guarda e abre rasgo feio em lona ou couro grosso na hora do salto.
@@ -1003,7 +1003,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Cabo da Serpente Místico (West Blue)
+**Origem:** Cabo da Serpente Místico (Mar do Oeste)
 **Quem usa:** Navegadores experientes e batedores de estreito perigoso.
 **Feito por:** Oficina de precisão do cabo
 **Efeito:** Mede o puxão das águas abaixo da superfície pelo ângulo da paleta pesada, denunciando remoinho antes da quilha entrar nele.
@@ -1016,7 +1016,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Península do Fogo Morto Luminosa (North Blue)
+**Origem:** Península do Fogo Morto Luminosa (Mar do Norte)
 **Quem usa:** Duelistas do frio e abordadores de convés gelado.
 **Feito por:** Guilda de pele e ferro do norte
 **Efeito:** Aguenta choque lateral de machadinha e ainda serve para empurrar o ombro do oponente em briga curta sem perder o equilíbrio.
@@ -1029,7 +1029,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Abrigo do Segredo Negro (North Blue)
+**Origem:** Abrigo do Segredo Negro (Mar do Norte)
 **Quem usa:** Médicos navais e exploradores de arquipélago frio.
 **Feito por:** Ervanaria alta de Ruth Moreira
 **Efeito:** Fecha rachadura de frio nos dedos e acalma inchaço de pancada dura antes que o membro endureça de vez.
@@ -1042,7 +1042,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Planalto do Penedo Esquecido (North Blue)
+**Origem:** Planalto do Penedo Esquecido (Mar do Norte)
 **Quem usa:** Quebra-gelos pequenos e brigues escoltadores.
 **Feito por:** Forja naval do planalto frio
 **Efeito:** Afasta lasca de gelo à deriva e parte prancha de bote hostil que encoste por trás durante perseguição.
@@ -1055,7 +1055,7 @@
 `original: sim · tipo: acessorio · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** acessorio
 **Sistema:** haki
-**Origem:** Ilha do Segredo Esmeralda (South Blue)
+**Origem:** Ilha do Segredo Esmeralda (Mar do Sul)
 **Quem usa:** Praticantes de Doutrina do Fôlego Naval e pilotos de travessia.
 **Feito por:** Entalhadores de recife do sul
 **Efeito:** Oferece apoio tátil ao polegar durante exercícios de respiração calma, ajudando o dono a segurar a presença diante de pressão no ar.
@@ -1068,7 +1068,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Santuário da Alvorada Profundo (South Blue)
+**Origem:** Santuário da Alvorada Profundo (Mar do Sul)
 **Quem usa:** Caçadores de fera costeira e guardas de arrecife.
 **Feito por:** Oficina de pesca funda de Mário Tavares
 **Efeito:** Abre duas pontas farpadas para prender bicho escorregadio ou segurar mastro fino durante abordagem lateral.
@@ -1081,7 +1081,7 @@
 `original: sim · tipo: defesa · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** defesa
 **Sistema:** haki
-**Origem:** Baía do Fogo Morto Solitária (Grand Line)
+**Origem:** Baía do Fogo Morto Solitária (Grande Linha)
 **Quem usa:** Espadachins de convés aberto e abordadores de tempestade.
 **Feito por:** Artesãos da enseada vulcânica
 **Efeito:** Escorre água quente, faísca de pólvora e lasca de madeira voando no combate sem atrapalhar a escuta lateral.
@@ -1094,7 +1094,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Porto do Vagalume Feroz (Grand Line)
+**Origem:** Porto do Vagalume Feroz (Grande Linha)
 **Quem usa:** Mestres de Trama de Aços Cruzados e oficiais de abordagem.
 **Feito por:** Forja fechada de Mauro Siqueira
 **Efeito:** Segura revestimento denso de Armamento ao longo do fio inteiro, rachando amurada de madeira nobre e espadim comum numa só descida.
@@ -1107,7 +1107,7 @@
 `original: sim · tipo: ferramenta · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Ilha do Vento Brava (Grand Line)
+**Origem:** Ilha do Vento Brava (Grande Linha)
 **Quem usa:** Navegadores experientes e pilotos de travessia em mar aberto.
 **Feito por:** Oficina de precisão do porto alto
 **Efeito:** Acusa queda brusca de pressão antes da nuvem aparecer no horizonte, dando tempo para recolher pano e fechar escotilha.
@@ -1133,7 +1133,7 @@
 `original: sim · tipo: consumivel · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** consumivel
 **Sistema:** haki
-**Origem:** Garganta do Trovão Velha (Grand Line)
+**Origem:** Garganta do Trovão Velha (Grande Linha)
 **Quem usa:** Batedores de ilha quente e veteranos em combate prolongado.
 **Feito por:** Boticários da fenda vulcânica
 **Efeito:** Segura o corpo desperto e firme durante fuga ou tempestade severa, afastando cãibra pesada nas pernas depois de muito esforço.
@@ -1146,7 +1146,7 @@
 `original: sim · tipo: peca_navio · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** peca_navio
 **Sistema:** haki
-**Origem:** Enseada do Horizonte Negra (Grand Line)
+**Origem:** Enseada do Horizonte Negra (Grande Linha)
 **Quem usa:** Navios de carga pesada e galeões dos Corsários Licenciados do Governo.
 **Feito por:** Estaleiro fundo da enseada
 **Efeito:** Equilibra a inclinação do casco em manobra seca durante onda cruzada, segurando a boca do canhão nivelada com a água.
@@ -1159,7 +1159,7 @@
 `original: sim · tipo: artefato · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
-**Origem:** Pontal das Almas Antigo (Grand Line)
+**Origem:** Pontal das Almas Antigo (Grande Linha)
 **Quem usa:** Escreventes reservados e vigias da Polícia Secreta, Ramo das Sombras.
 **Feito por:** Oficina de gravação de Vítor Rezende
 **Efeito:** Vibra fino quando apoiado sobre prancha ou casco vazio, denunciando espaço oco, cofre falso ou alguém escondido atrás do forro.
@@ -1224,7 +1224,7 @@
 `original: sim · tipo: arma · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** arma
 **Sistema:** haki
-**Origem:** Cidadela da Fenda Rubra (Grand Line)
+**Origem:** Cidadela da Fenda Rubra (Grande Linha)
 **Quem usa:** Duelistas veteranos e capitães de alto-mar respeitados entre duas frotas.
 **Feito por:** Antiga forja de Elias Drumond
 **Efeito:** Mantém equilíbrio impecável ao alternar corte leve e impacto cheio de Armamento, atravessando couraça espessa sem tremer na mão.
@@ -1237,7 +1237,7 @@
 `original: sim · tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
-**Origem:** Forte do Salitre Ardente (Grand Line)
+**Origem:** Forte do Salitre Ardente (Grande Linha)
 **Quem usa:** Carcereiros de confiança da alta administração naval e espiões muito bem pagos.
 **Feito por:** Serralheria blindada do forte
 **Efeito:** Destrava fechos pesados de grades de pedra e ferro salgado em qualquer andar de fortaleza costeira sem forçar o ferrolho.
@@ -1250,7 +1250,7 @@
 `original: sim · tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** haki
-**Origem:** Passagem do Faroleiro Cinzenta (Grand Line)
+**Origem:** Passagem do Faroleiro Cinzenta (Grande Linha)
 **Quem usa:** Pilotos noturnos de canal estreito e batedores de recife profundo.
 **Feito por:** Oficina de vidro da passagem
 **Efeito:** Mantém chama verde-azulada constante mesmo debaixo de aguaceiro forte ou vento de proa, atravessando neblina espessa sem cegar quem carrega.
@@ -1263,7 +1263,7 @@
 `original: sim · tipo: reliquia · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** reliquia
 **Sistema:** haki
-**Origem:** Monte da Névoa Sagrado (Grand Line)
+**Origem:** Monte da Névoa Sagrado (Grande Linha)
 **Quem usa:** Guardiões de mosteiro costeiro e comandantes antigos de escolta.
 **Feito por:** Fundidores esquecidos do monte alto
 **Efeito:** Uma única batida limpa ecoa longe sobre água parada, alinhando o ouvido de quem pratica Observação e cortando ruído de temporal por instantes.

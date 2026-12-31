@@ -27,7 +27,7 @@ await t('LMM-01 todos os 195 mistérios (12 culturas + Runeterra) carregam e se 
     const st = UVP_LORE_MOTOR.stats();
     const runMys = UVP_MYSTERY_ENGINE.getPublicMysteryView('RUN-MYS-01');
     const corMys = UVP_MYSTERY_ENGINE.getPublicMysteryView('COR-MYS-01');
-    const eb = UVP_MYSTERY_ENGINE.islandMysteries('EB-001', 'East Blue');
+    const eb = UVP_MYSTERY_ENGINE.islandMysteries('EB-001', 'Mar do Leste');
     return { total: st.mysteries, runMys, corMys, ebCount: eb.length, ebFirst: eb[0] || null };
   `);
   assert.equal(res.total, 195);
@@ -61,8 +61,8 @@ await t('LMM-02 segredo do mestre (authorTruth) NUNCA vaza na visão pública, n
 
 await t('LMM-03 jogador coleta pistas públicas da ilha e cruza sem revelar a verdade do autor', () => {
   const res = run(`
-    const c1 = UVP_MYSTERY_ENGINE.drawIslandClue('EB-001', 'East Blue', 'Porto');
-    const c2 = UVP_MYSTERY_ENGINE.drawIslandClue('EB-001', 'East Blue', 'Taverna');
+    const c1 = UVP_MYSTERY_ENGINE.drawIslandClue('EB-001', 'Mar do Leste', 'Porto');
+    const c2 = UVP_MYSTERY_ENGINE.drawIslandClue('EB-001', 'Mar do Leste', 'Taverna');
     const cross = UVP_MYSTERY_ENGINE.crossReference(c1.mysId);
     const pub = UVP_MYSTERY_ENGINE.getPublicMysteryView(c1.mysId);
     const raw = UVP_LORE_MOTOR.mysteryById(c1.mysId);

@@ -196,7 +196,7 @@ try {
       input.value = 'Kuro';
       document.getElementById('btn-start-campaign').click();
       const seaStart = document.getElementById('jogar-current-sea-label')?.textContent;
-      const gl = ALL_ISLANDS.find(i => i.sea === 'Grand Line');
+      const gl = ALL_ISLANDS.find(i => i.sea === 'Grande Linha');
       setCurrentIsland(gl);
       renderJogar();
       const seaGL = document.getElementById('jogar-current-sea-label')?.textContent;
@@ -208,8 +208,8 @@ try {
       const rateAria = document.getElementById('voice-rate')?.getAttribute('aria-label');
       return { seaStart, seaGL, seaNW, legacyDisplay, rateAria };
     })()`);
-    assert.equal(res.seaStart, 'East Blue');
-    assert.equal(res.seaGL, 'Grand Line');
+    assert.equal(res.seaStart, 'Mar do Leste');
+    assert.equal(res.seaGL, 'Grande Linha');
     assert.equal(res.seaNW, 'Novo Mundo');
     assert.equal(res.legacyDisplay, 'none');
     assert.equal(res.rateAria, 'Velocidade da narração');

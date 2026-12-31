@@ -5,7 +5,7 @@ const CREW_ACTIVITIES = [
   { id: 'treinar_tecnica', where: 'Navio', label: 'Treinar combate / técnica no convés', cost: 24, gain: '+domínio / progresso de combate' },
   { id: 'pescar_conves', order: true, where: 'Navio', label: 'Pescar no convés', cost: 12, gain: '+rações (+4% comida)' },
   { id: 'manutencao_casco', order: true, where: 'Navio', label: 'Manutenção de casco e velas', cost: 20, gain: '+3% casco / prevenção de avaria' },
-  { id: 'mapear_rotas', where: 'Navio', label: 'Mapear correntes e Log Pose', cost: 14, gain: '+precisão de navegação' },
+  { id: 'mapear_rotas', where: 'Navio', label: 'Mapear correntes e Ponteiro de Rota', cost: 14, gain: '+precisão de navegação' },
   { id: 'cozinhar_banquete', order: true, where: 'Navio', label: 'Preparar refeição reforçada', cost: 15, gain: '+moral da tripulação' },
   { id: 'vigiar_horizonte', where: 'Navio', label: 'Vigiar o horizonte no cesto da gávea', cost: 14, gain: '+alerta contra emboscada' },
   { id: 'explorar_porto', where: 'Ilha', label: 'Explorar porto e becos locais', cost: 18, gain: '+pista / encontro aleatório' },
@@ -134,7 +134,7 @@ const CREW_ACT_TUNING = Object.freeze({
     Object.freeze({ at: 4, label: 'Firme', mult: 1.1 }),
     Object.freeze({ at: 10, label: 'Afiado', mult: 1.2 })
   ]),
-  /** Gorjeta e aposta na East Blue; os outros mares seguem a escala de preços. */
+  /** Gorjeta e aposta no Mar do Leste; os outros mares seguem a escala de preços. */
   tipBerries: 60,
   betBerries: 200,
   betWinPct: 45,
@@ -836,8 +836,8 @@ function pickDeterministic(seedStr, arr) {
 
 function buildLivingProfileDefaults(name, role, sea) {
   const origins = [
-    `Nascido em um porto periférico de ${sea || 'East Blue'}, cresceu entre disputas comerciais e barcos clandestinos.`,
-    `Sobrevivente de um naufrágio perto de uma ilha neutra de ${sea || 'East Blue'}, moldado pela necessidade de autonomia.`,
+    `Nascido em um porto periférico de ${sea || 'Mar do Leste'}, cresceu entre disputas comerciais e barcos clandestinos.`,
+    `Sobrevivente de um naufrágio perto de uma ilha neutra de ${sea || 'Mar do Leste'}, moldado pela necessidade de autonomia.`,
     `Ex-aprendiz de oficina costeira que deixou a terra firme após conflito com cobradores locais.`,
     `Oriundo de uma linhagem pouco conhecida de viajantes do mar, acostumado a lidar com facções rivais.`
   ];
@@ -953,7 +953,7 @@ function buildSupernovaCrewsBase() {
 /**
  * Ficha de lore dos 10 bandos jovens (faccoes-e-bandos.md, 11.1 e 15.2): eles começam pequenos,
  * na mesma época do jogador, com recompensa de 0 a 10 milhões e capitão rank C (B nas Sereias,
- * que já estão na entrada da Grand Line). Ninguém é da Pior Geração no arco 1.
+ * que já estão na entrada da Grande Linha). Ninguém é da Pior Geração no arco 1.
  * startBounty: recompensa inicial por tripulante; legacyStart: o valor antigo, para migrar saves.
  */
 const SUPERNOVA_CREW_LORE = Object.freeze(Object.fromEntries(codexColecao('SUPERNOVA_CREW_LORE').map(a => [a._k, a._v])));
@@ -1101,11 +1101,11 @@ function applySupernovaLoreClasses(crews) {
 // =========================================================
 const MASSIVE_WORLD_LORE = {
   era: 'Era Única do Oceano — tempo contínuo, sem datas',
-  overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grand Line e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
+  overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grande Linha e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
   pillars: [
     { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos de Corsário do Governo (exige convite oficial por feitos, fama e poder) e 4 Imperadores Imperador (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
     { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Frutas do Diabo são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
-    { title: 'Equilíbrio de Poderes', text: 'Nenhum sistema anula completamente outro. Haki só é aprendido bem pra frente em arcos avançados (mas pode afetar maldições nas ilhas Jujutsu). No East Blue, o mar mais calmo possível, todos esses poderes são extremamente raros.' },
+    { title: 'Equilíbrio de Poderes', text: 'Nenhum sistema anula completamente outro. Haki só é aprendido bem pra frente em arcos avançados (mas pode afetar maldições nas ilhas Jujutsu). No Mar do Leste, o mar mais calmo possível, todos esses poderes são extremamente raros.' },
     { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos Shinobi (chakra, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
   ]
 };
@@ -1116,7 +1116,7 @@ const ADVENTURE_RULES_33 = [
   { id: 3, title: 'Pirata comum, sem profecia', tag: 'brief/validação', where: 'Brief da narradora · arcos', desc: 'O capitão não é escolhido nem profetizado; o nome sobe pelo que a tripulação faz e pelo preço que paga.' },
   { id: 4, title: 'Capitão só joga; sem dados', tag: 'trava no código', where: 'Jogar · interface', desc: 'O capitão só envia a jogada em Jogar. Não edita/apaga história, missão, status ou ilha; não há rolagem de dados, a narração resolve.' },
   { id: 5, title: 'Outros animes são ilhas do mesmo mundo', tag: 'brief/validação', where: 'Códex de ilhas · brief', desc: 'Naruto, Jujutsu, Marvel e outras inspirações são ilhas/culturas deste mesmo mar, nunca universo separado ou multiverso.' },
-  { id: 6, title: 'Grand Line só pelo caminho', tag: 'brief/validação', where: 'Missões em camadas · dificuldade extrema', desc: 'A Grand Line não é travada artificialmente, mas ir cedo demais significa dificuldade extrema (e ainda maior no Novo Mundo). O rumo natural segue os arcos.' },
+  { id: 6, title: 'Grande Linha só pelo caminho', tag: 'brief/validação', where: 'Missões em camadas · dificuldade extrema', desc: 'A Grande Linha não é travada artificialmente, mas ir cedo demais significa dificuldade extrema (e ainda maior no Novo Mundo). O rumo natural segue os arcos.' },
   { id: 7, title: 'Arco com pontos fechados', tag: 'trava no código', where: 'saveArc · publishScene · Missões', desc: 'Arco nasce com pontos fechados e contagem travada, um ponto atual só, ponto concluído não desmarca e fechar exige todos os pontos com consequência.' },
   { id: 8, title: 'Risco explícito antes de escolher', tag: 'trava no código', where: 'decisão da cena · publishScene', desc: 'Se uma opção pode ferir tripulante ou NPC, o risco/preço aparece no texto da opção antes da escolha.' },
   { id: 9, title: 'Tripulação age antes da decisão', tag: 'trava no código', where: 'publishScene · painel do capitão', desc: 'Antes de o capitão decidir, a tripulação já escolheu/agiu por conta própria, com método, risco, custo e discordância quando cabe.' },
@@ -1124,7 +1124,7 @@ const ADVENTURE_RULES_33 = [
   { id: 11, title: 'Vida entre eles em toda cena', tag: 'trava no código', where: 'publishScene · Vida entre eles', desc: 'Conversa sem o capitão, amizade, romance por etapas, rivalidade, segredo, cuidado, medo/luto e vontade própria entram quando a história vive — sem inventar retroativo.' },
   { id: 12, title: 'Convivência entre arcos', tag: 'brief/validação', where: 'storyboard · Convivência', desc: 'Entre arcos há tempo de tripulação a bordo em mar aberto: refeição, treino, conversa, rotina e relação evoluindo em cena.' },
   { id: 13, title: 'Ordem dos arcos travada', tag: 'brief/validação', where: 'storyboard da narradora · missões', desc: 'Arco atual fecha antes do próximo; a ordem combinada não muda por desvio, sem spoiler de ilha antes da história chegar nela.' },
-  { id: 14, title: 'Haki sem pressa; teto de tripulação', tag: 'brief/validação', where: 'brief · ficha · recrutamento', desc: 'Haki é raro no East Blue e sem pressa (apenas despertares críticos de Haki do Rei fraco se afinidade for Haki). Teto de 12 incluindo o capitão.' },
+  { id: 14, title: 'Haki sem pressa; teto de tripulação', tag: 'brief/validação', where: 'brief · ficha · recrutamento', desc: 'Haki é raro no Mar do Leste e sem pressa (apenas despertares críticos de Haki do Rei fraco se afinidade for Haki). Teto de 12 incluindo o capitão.' },
   { id: 15, title: 'Jornal do Morgans acumula e chega em cena', tag: 'trava no código', where: 'Notícias · deliverNewspaper · cena', desc: 'Notícia do mundo acumula fora de cena e chega pelo Jornal do Morgans em cena, em bloco; notícia não é só sobre o capitão e não se mistura com o diário.' },
   { id: 16, title: 'Rumor organizado e avançando', tag: 'trava no código', where: 'Rumores · brief · cena', desc: 'Ilha de rumor, evento e figura importante têm fonte, estado, risco e próximo passo; pelo menos um fio avança em cena, sem confirmar poder por boato.' },
   { id: 17, title: 'Cartaz vivo', tag: 'trava no código', where: 'saveBounty · jornal · caçadores', desc: 'Recompensa, apelido, erro da Marinha, região, caçador e tendência mudam com feito e jornal; cartaz novo/atualizado aparece quando o preço muda.' },
@@ -1271,10 +1271,10 @@ function enrichIslandMetadata(isl) {
   const h = stableHashNum(isl.code + '|' + isl.name);
   const visited = isIslandVisited(isl.code) || (state.currentIsland && state.currentIsland.code === isl.code);
   const revealed = (typeof isIslandRevealed === 'function') ? isIslandRevealed(isl.code) : visited;
-  const sea = isl.sea || 'East Blue';
-  const baseDanger = sea === 'Novo Mundo' ? 4 : sea === 'Grand Line' ? 3 : 1;
-  // O perigo da ilha vai de 1 a 10 no catálogo; o atlas mostra em 5 estrelas (East Blue fica em 1–3, Novo Mundo em 4–5).
-  const danger = isl.danger ? Math.min(5, Math.max(1, Math.ceil(Number(isl.danger) / 2))) : Math.min(5, baseDanger + (h % (sea === 'East Blue' ? 2 : 3)));
+  const sea = isl.sea || 'Mar do Leste';
+  const baseDanger = sea === 'Novo Mundo' ? 4 : sea === 'Grande Linha' ? 3 : 1;
+  // O perigo da ilha vai de 1 a 10 no catálogo; o atlas mostra em 5 estrelas (Mar do Leste fica em 1–3, Novo Mundo em 4–5).
+  const danger = isl.danger ? Math.min(5, Math.max(1, Math.ceil(Number(isl.danger) / 2))) : Math.min(5, baseDanger + (h % (sea === 'Mar do Leste' ? 2 : 3)));
   const corruption = 15 + (h % 75);
   const prosperity = 20 + ((h >>> 3) % 70);
   const gov = isl.government || ATLAS_GOVERNMENTS[(h >>> 5) % ATLAS_GOVERNMENTS.length];
@@ -1757,9 +1757,9 @@ function capturePrisonerFromStory(info) {
 
 // 16-20: Economia & Comércio
 function pro50SeaInflationIndex(sea) {
-  const s = String(sea || state.meta.sea || 'East Blue').toLowerCase();
+  const s = String(sea || state.meta.sea || 'Mar do Leste').toLowerCase();
   if (s.includes('novo mundo')) return 2.8;
-  if (s.includes('grand line')) return 1.8;
+  if (s.includes('Grande Linha')) return 1.8;
   if (s.includes('north') || s.includes('south') || s.includes('west')) return 1.15;
   return 1.0;
 }
@@ -1822,7 +1822,7 @@ const JUJUTSU_CATALOG = codexColecao('JUJUTSU_CATALOG');
 
 // ============================================================================
 // SISTEMAS UNIVERSAIS DE PODER: HAKI (ESTÁGIOS), RESPIRAÇÃO, NEN & KI
-// Somente leitura — progressão exclusiva em arcos da história (trava East Blue).
+// Somente leitura — progressão exclusiva em arcos da história (trava Mar do Leste).
 // ============================================================================
 const UNIVERSAL_POWERS_4 = codexColecao('UNIVERSAL_POWERS_4');
 
@@ -2089,7 +2089,7 @@ function checkSevenDayRunway(dailyCost) {
 }
 
 function getSeaEconomySummary() {
-  const sea = (state.meta && state.meta.sea) || 'East Blue';
+  const sea = (state.meta && state.meta.sea) || 'Mar do Leste';
   const inf = typeof pro50SeaInflationIndex === 'function' ? pro50SeaInflationIndex(sea) : 1.0;
   const runway = checkSevenDayRunway(250);
   return { sea, inflation: inf, runway, wishlistCount: (state.wishlist || []).length };
@@ -2171,7 +2171,7 @@ function splitTtsChunks(text, maxLen) {
 
 function getIslandDeepLore3Layers(m) {
   const name = m.name || 'Ilha Sem Nome';
-  const sea = m.sea || 'East Blue';
+  const sea = m.sea || 'Mar do Leste';
   const cult = m.culture || 'Portuária';
   const econ = m.economy || 'Comércio local';
   const auth = m.authority || 'Conselho local';
@@ -2230,7 +2230,7 @@ function getItemOrPowerLore(name, kind) {
   const nm = String(name || 'Relíquia');
   const k = String(kind || 'Item');
   const s = _hashPlaceSeed(nm + '|' + k);
-  const origins = ['forja antiga do East Blue', 'oficina clandestina de porto', 'naufrágio não mapeado', 'tradição oral passada entre mestres'];
+  const origins = ['forja antiga do Mar do Leste', 'oficina clandestina de porto', 'naufrágio não mapeado', 'tradição oral passada entre mestres'];
   const marks = ['entalhes quase apagados na empunhadura', 'cheiro leve de sal e óleo protetor', 'reparo improvisado com fio de cobre', 'selo discreto de antigo proprietário'];
   return {
     name: nm,
@@ -3953,7 +3953,7 @@ function npcCivilChanceForAdults() {
 function rollProceduralNpc(rnd, ctx) {
   const c = ctx || {};
   const T = NPC_TUNING;
-  const range = regionRankRange(c.place || 'East Blue');
+  const range = regionRankRange(c.place || 'Mar do Leste');
   const forcedProf = c.profession ? NPC_PROFESSIONS.find(p => p.id === c.profession) : null;
   let group = c.ageGroup ? T.ageGroups.find(g => g.id === c.ageGroup) : null;
   if (!group && forcedProf) {
@@ -4064,18 +4064,18 @@ const RARE_APPEARANCE_SCENES = codexCongelar(Object.fromEntries(codexColecao('RA
 
 /** Eventos prontos. figures = ids do banco (ou objeto, quando é uma relíquia). */
 const RARE_APPEARANCE_EVENTS = Object.freeze([
-  ['RARE-01', 'A névoa que fala', ['CAN-ITACHI-UCHIHA'], 'East Blue', 'Um pergaminho de selo vendido por engano num mercado de vila.'],
-  ['RARE-02', 'O espadachim entediado', ['CAN-DRACULE-MIHAWK'], 'East Blue', 'Um boato de espadachim forte; desiste se ninguém for.'],
-  ['RARE-03', 'Visita ao neto', ['CAN-MONKEY-D-GARP'], 'East Blue', 'Ir para a vila natal; parte de uma base da Marinha no caminho.'],
-  ['RARE-04', 'A loja que não existia', ['CAN-KISUKE-URAHARA'], 'East Blue', 'Esconder um objeto perigoso longe dos poderosos.'],
-  ['RARE-05', 'A família pede um alvo', ['CAN-KILLUA-ZOLDYCK', 'CAN-SILVA-ZOLDYCK'], 'West Blue', 'Um contrato de assassinato num nobre local.'],
-  ['RARE-06', 'Relíquia do rei', ['CAN-RYOMEN-SUKUNA'], 'South Blue', 'Um dedo do rei das maldições; um feiticeiro da Grand Line vem atrás dele e as maldições crescem no porto.', { relic: 'Dedo de Sukuna' }],
-  ['RARE-07', 'O torneio da ilhota', ['CAN-GOKU'], 'East Blue', 'Um torneio pequeno onde ouviu falar de alguém forte.'],
-  ['RARE-08', 'O apóstolo à deriva', ['CAN-NOSFERATU-ZODD'], 'North Blue', 'Um guerreiro de nome; deixa um rastro de navios afundados.'],
-  ['RARE-09', 'Pedra vermelha', ['CAN-VAN-HOHENHEIM'], 'South Blue', 'Restos de alquimia proibida numa mina.'],
-  ['RARE-10', 'A ave que cura', ['CAN-MARCO'], 'Grand Line', 'Remédio raro para a sua ilha.'],
-  ['RARE-11', 'Caça ao desperto', ['CAN-DENTES-DE-SABRE'], 'East Blue', 'Uma criança cujo gene acabou de despertar.'],
-  ['RARE-12', 'O homem do sobretudo', ['CAN-JOHN-CONSTANTINE'], 'East Blue', 'Desfazer um pacto que um pescador fez com o mar.']
+  ['RARE-01', 'A névoa que fala', ['CAN-ITACHI-UCHIHA'], 'Mar do Leste', 'Um pergaminho de selo vendido por engano num mercado de vila.'],
+  ['RARE-02', 'O espadachim entediado', ['CAN-DRACULE-MIHAWK'], 'Mar do Leste', 'Um boato de espadachim forte; desiste se ninguém for.'],
+  ['RARE-03', 'Visita ao neto', ['CAN-MONKEY-D-GARP'], 'Mar do Leste', 'Ir para a vila natal; parte de uma base da Marinha no caminho.'],
+  ['RARE-04', 'A loja que não existia', ['CAN-KISUKE-URAHARA'], 'Mar do Leste', 'Esconder um objeto perigoso longe dos poderosos.'],
+  ['RARE-05', 'A família pede um alvo', ['CAN-KILLUA-ZOLDYCK', 'CAN-SILVA-ZOLDYCK'], 'Mar do Oeste', 'Um contrato de assassinato num nobre local.'],
+  ['RARE-06', 'Relíquia do rei', ['CAN-RYOMEN-SUKUNA'], 'Mar do Sul', 'Um dedo do rei das maldições; um feiticeiro da Grande Linha vem atrás dele e as maldições crescem no porto.', { relic: 'Dedo de Sukuna' }],
+  ['RARE-07', 'O torneio da ilhota', ['CAN-GOKU'], 'Mar do Leste', 'Um torneio pequeno onde ouviu falar de alguém forte.'],
+  ['RARE-08', 'O apóstolo à deriva', ['CAN-NOSFERATU-ZODD'], 'Mar do Norte', 'Um guerreiro de nome; deixa um rastro de navios afundados.'],
+  ['RARE-09', 'Pedra vermelha', ['CAN-VAN-HOHENHEIM'], 'Mar do Sul', 'Restos de alquimia proibida numa mina.'],
+  ['RARE-10', 'A ave que cura', ['CAN-MARCO'], 'Grande Linha', 'Remédio raro para a sua ilha.'],
+  ['RARE-11', 'Caça ao desperto', ['CAN-DENTES-DE-SABRE'], 'Mar do Leste', 'Uma criança cujo gene acabou de despertar.'],
+  ['RARE-12', 'O homem do sobretudo', ['CAN-JOHN-CONSTANTINE'], 'Mar do Leste', 'Desfazer um pacto que um pescador fez com o mar.']
 ].map(([id, title, figures, region, goal, extra]) => Object.freeze(Object.assign({ id, title, figures: Object.freeze(figures), region, goal }, extra || {}))));
 
 /**
@@ -4210,7 +4210,7 @@ function debtAfterDay(debt) {
  */
 const RAID_RULES = freezeDeep({
   sightPct: 35,
-  guard: { calmo: ['D', 'C'], 'Grand Line': ['C', 'B'], 'Novo Mundo': ['B', 'A'] },
+  guard: { calmo: ['D', 'C'], 'Grande Linha': ['C', 'B'], 'Novo Mundo': ['B', 'A'] },
   berries: { E: 3000, D: 5000, C: 8000, B: 14000, A: 24000, S: 40000 }, supplies: 12,
   homeLoss: 18, marineHeat: 2, alarmDays: 5, alarmPct: 40,
   names: ['Boa Colheita', 'Santa Paciência', 'Três Irmãs', 'Dona Farinha', 'Sol de Segunda', 'Promessa Paga', 'Galinha Gorda', 'Moeda Limpa']
@@ -4565,7 +4565,7 @@ function migrateNpcsToBank(st) {
   kept.forEach(n => {
     // Saves antigos tinham contatos chamados "Aliado #n": ganham nome de gente (fixo pelo id).
     if (/^Aliado #\d+$/.test(String(n.name || ''))) {
-      const p = rollProceduralNpc(npcRng('renomear|' + (n.id || n.name)), { place: n.sea || 'East Blue', forceKind: 'civil', ageGroup: 'adulto' });
+      const p = rollProceduralNpc(npcRng('renomear|' + (n.id || n.name)), { place: n.sea || 'Mar do Leste', forceKind: 'civil', ageGroup: 'adulto' });
       n.memoryNote = String(n.memoryNote || '').split(n.name).join(p.name);
       n.name = p.name;
       if (!n.profession) n.profession = p.professionLabel;
@@ -4639,7 +4639,7 @@ const ARC1_RULES = Object.freeze({
     ignoreDays: 10              // ninguém mexeu com ele: a rival resolve e fica com o cofre
   }),
   antagonist: Object.freeze({
-    // Abaixo dos capitães de bando jovem (rank C): o East Blue é calmo e o primeiro chefe
+    // Abaixo dos capitães de bando jovem (rank C): o Mar do Leste é calmo e o primeiro chefe
     // cai em poucas cenas de briga, com respiro entre elas (COMBAT_RECOVERY_TUNING).
     rankMin: 'D',
     rankMax: 'D',
@@ -4667,10 +4667,10 @@ const ARC1_RULES = Object.freeze({
   }),
   /** Bandos jovens que começam em cada Blue (faccoes-e-bandos.md, 11.2). */
   rivalByBlue: Object.freeze({
-    'East Blue': Object.freeze(['sn-01', 'sn-05', 'sn-10']),
-    'West Blue': Object.freeze(['sn-02', 'sn-06']),
-    'North Blue': Object.freeze(['sn-03', 'sn-08']),
-    'South Blue': Object.freeze(['sn-04', 'sn-07'])
+    'Mar do Leste': Object.freeze(['sn-01', 'sn-05', 'sn-10']),
+    'Mar do Oeste': Object.freeze(['sn-02', 'sn-06']),
+    'Mar do Norte': Object.freeze(['sn-03', 'sn-08']),
+    'Mar do Sul': Object.freeze(['sn-04', 'sn-07'])
   }),
   /** Trilha de relação com a rival (11.3): nota -5..+5; o estado só muda com um ato. */
   rivalRelation: Object.freeze({ min: -5, max: 5, allyAt: 3, enemyAt: -3 }),
@@ -4704,8 +4704,8 @@ const ARC1_RULES = Object.freeze({
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
   hook: Object.freeze({
     destination: 'Montanha Reversa',
-    objective: 'Levar o bando até a Montanha Reversa, a porta da Grand Line.',
-    rumor: 'Dizem que quem chega à Montanha Reversa com o mar a favor sobe a corrente até a Grand Line.'
+    objective: 'Levar o bando até a Montanha Reversa, a porta da Grande Linha.',
+    rumor: 'Dizem que quem chega à Montanha Reversa com o mar a favor sobe a corrente até a Grande Linha.'
   })
 });
 
@@ -4768,7 +4768,7 @@ function rivalRelationStep(cur, actId) {
  */
 function pickArc1Rival(crews, startingSea, player, rnd) {
   const list = Array.isArray(crews) ? crews : [];
-  const ids = ARC1_RULES.rivalByBlue[startingSea] || ARC1_RULES.rivalByBlue['East Blue'];
+  const ids = ARC1_RULES.rivalByBlue[startingSea] || ARC1_RULES.rivalByBlue['Mar do Leste'];
   const pool = ids.map(id => list.find(c => c && c.id === id)).filter(Boolean);
   if (!pool.length) return null;
   const p = player || {};
@@ -4795,7 +4795,7 @@ function pickArc1Rival(crews, startingSea, player, rnd) {
 // O tempo de cada região é uma sequência de frentes (céu aberto, nevoeiro, tempestade...) que
 // duram de 1 a 3 dias. A sequência é função pura da semente da campanha, da região e do dia:
 // nada é guardado e a mesma semente dá o mesmo tempo. A chance de cada frente segue a região
-// (REGION_DIFFICULTY): o East Blue é calmo, a Grand Line instável e o Novo Mundo extremo. A parte
+// (REGION_DIFFICULTY): o Mar do Leste é calmo, a Grande Linha instável e o Novo Mundo extremo. A parte
 // de frentes ruins de cada região bate com o risco de clima da viagem (VOYAGE_TUNING).
 
 /**
@@ -4843,11 +4843,11 @@ const WEATHER_KINDS = Object.freeze({
  */
 const WEATHER_TUNING = Object.freeze({
   regions: Object.freeze({
-    'East Blue': Object.freeze({ days: Object.freeze([2, 3]), weights: Object.freeze({ ceu_aberto: 30, brisa: 26, calmaria: 14, chuva: 18, nevoeiro: 6, vento_proa: 4, tempestade: 2 }) }),
-    'West Blue': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 26, brisa: 20, calmaria: 18, chuva: 18, nevoeiro: 10, vento_proa: 4, tempestade: 4 }) }),
-    'North Blue': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 18, brisa: 18, calmaria: 8, chuva: 30, nevoeiro: 10, vento_proa: 4, nevasca: 8, tempestade: 4 }) }),
-    'South Blue': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 22, brisa: 18, calmaria: 12, chuva: 28, nevoeiro: 6, vento_proa: 6, tempestade: 8 }) }),
-    'Grand Line': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 18, brisa: 14, calmaria: 10, chuva: 23, nevoeiro: 6, vento_proa: 5, anomalia: 12, nevasca: 3, tempestade: 7, ciclone: 2 }) }),
+    'Mar do Leste': Object.freeze({ days: Object.freeze([2, 3]), weights: Object.freeze({ ceu_aberto: 30, brisa: 26, calmaria: 14, chuva: 18, nevoeiro: 6, vento_proa: 4, tempestade: 2 }) }),
+    'Mar do Oeste': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 26, brisa: 20, calmaria: 18, chuva: 18, nevoeiro: 10, vento_proa: 4, tempestade: 4 }) }),
+    'Mar do Norte': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 18, brisa: 18, calmaria: 8, chuva: 30, nevoeiro: 10, vento_proa: 4, nevasca: 8, tempestade: 4 }) }),
+    'Mar do Sul': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 22, brisa: 18, calmaria: 12, chuva: 28, nevoeiro: 6, vento_proa: 6, tempestade: 8 }) }),
+    'Grande Linha': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 18, brisa: 14, calmaria: 10, chuva: 23, nevoeiro: 6, vento_proa: 5, anomalia: 12, nevasca: 3, tempestade: 7, ciclone: 2 }) }),
     'Ilha dos Homens-Peixe': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 60, correnteza: 40 }) }),
     'Ilhas do Céu': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 30, brisa: 15, nevoeiro: 25, vento_proa: 10, tempestade: 20 }) }),
     'Novo Mundo': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 12, brisa: 10, calmaria: 8, chuva: 15, nevoeiro: 8, vento_proa: 8, anomalia: 16, nevasca: 5, tempestade: 12, ciclone: 6 }) }),
@@ -4906,7 +4906,7 @@ function dayPartOf(minute) {
  * @returns {{kind: string, sinceDay: number, untilDay: number}}
  */
 function rollWeatherFront(region, startDay, seedKey, prevKind) {
-  const reg = WEATHER_TUNING.regions[region] || WEATHER_TUNING.regions['East Blue'];
+  const reg = WEATHER_TUNING.regions[region] || WEATHER_TUNING.regions['Mar do Leste'];
   const weights = Object.assign({}, reg.weights);
   if (prevKind && WEATHER_TUNING.noRepeat.includes(prevKind)) weights[prevKind] = 0;
   const rnd = npcRng('clima|' + String(seedKey || 'uvp') + '|' + region + '|' + startDay);
@@ -5007,7 +5007,7 @@ function weatherViewFor(st) {
   const minute = (v6.worldSim && Number.isFinite(Number(v6.worldSim.minute))) ? Number(v6.worldSim.minute) : 360;
   const seedKey = String((s.meta && s.meta.campaignSeed) || 'uvp');
   const vg = v6.voyage && v6.voyage.active;
-  let region = 'East Blue';
+  let region = 'Mar do Leste';
   if (vg && Array.isArray(vg.path) && vg.path.length) region = voyageRegionNow(vg);
   else if (typeof UVP_SLICES !== 'undefined' && s.islandCode) region = regionOfPlace(UVP_SLICES.findIsland(s.islandCode));
   const f = weatherFrontAt(region, day, seedKey);
@@ -5027,7 +5027,7 @@ function weatherViewFor(st) {
 
 /** Região do trecho em que o navio está numa viagem (pela parte da rota já feita). */
 function voyageRegionNow(vg) {
-  const path = Array.isArray(vg && vg.path) && vg.path.length ? vg.path : ['East Blue'];
+  const path = Array.isArray(vg && vg.path) && vg.path.length ? vg.path : ['Mar do Leste'];
   const total = Math.max(0.01, Number(vg.totalDays) || 1);
   const done = Math.max(0, Math.min(1, 1 - (Number(vg.daysRemaining) || 0) / total));
   return path[Math.min(path.length - 1, Math.floor(done * path.length))];
@@ -5050,7 +5050,7 @@ function weatherEffectText(kind) {
 }
 
 /** Mares mostrados no painel de rotas (antigo state.routeWeather). */
-const ROUTE_WEATHER_SEAS = Object.freeze(['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo']);
+const ROUTE_WEATHER_SEAS = Object.freeze(['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Novo Mundo']);
 
 /** Tempo de hoje em cada mar (leitura; antigo state.routeWeather). */
 function routeWeatherViewFor(st) {
@@ -5124,7 +5124,7 @@ const FACTION_TUNING = Object.freeze({
   crewProgressPerStep: 4,
   crewProgressStages: Object.freeze([
     Object.freeze({ min: 75, region: 'Novo Mundo', label: 'Veterano do Novo Mundo' }),
-    Object.freeze({ min: 45, region: 'Grand Line', label: 'Em Ascensão na Grand Line' }),
+    Object.freeze({ min: 45, region: 'Grande Linha', label: 'Em Ascensão na Grande Linha' }),
     Object.freeze({ min: 0, region: null, label: 'Estreante (Mesmo Patamar)' })
   ])
 });
@@ -5170,11 +5170,11 @@ const CREW_AGENDA = Object.freeze([
 /** Assentos dos Corsários do Governo (seção 3.4). */
 const SHICHIBUKAI_SEATS = Object.freeze([
   [1, 'Dante Vasconcelos', 'SSS', 'Novo Mundo', 'Maior espadachim conhecido.', null],
-  [2, 'Severino Maltez', 'S', 'Grand Line', 'Rede de influência clandestina no reino do deserto.', 10],
+  [2, 'Severino Maltez', 'S', 'Grande Linha', 'Rede de influência clandestina no reino do deserto.', 10],
   [3, 'Maurício Leal', 'SS', 'Novo Mundo', 'Submundo, armas e o corretor do Novo Mundo.', 22],
-  [4, 'Isadora Macedo', 'S', 'Calm Belt (ilha das guerreiras)', 'Protetora de ilha fechada.', null],
-  [5, 'Hermínio Galvão', 'S', 'Grand Line', 'Silencioso e obediente ao Governo.', null],
-  [6, 'Gecko Moria', 'S', 'Grand Line (névoa)', 'Senhor do navio fantasma que rouba sombras.', 14],
+  [4, 'Isadora Macedo', 'S', 'Cinturão da Calmaria (ilha das guerreiras)', 'Protetora de ilha fechada.', null],
+  [5, 'Hermínio Galvão', 'S', 'Grande Linha', 'Silencioso e obediente ao Governo.', null],
+  [6, 'Gecko Moria', 'S', 'Grande Linha (névoa)', 'Senhor do navio fantasma que rouba sombras.', 14],
   [7, null, '—', '—', 'O Governo oferece a quem servir aos interesses dele.', null]
 ].map(([seat, name, tier, base, note, leavesAt]) => Object.freeze({ seat, name, tier, base, note, leavesAt })));
 
@@ -5193,16 +5193,16 @@ const YONKOU_SEATS = Object.freeze([
  */
 const STRAW_HAT_TUNING = Object.freeze({
   firstDay: 4,
-  daysByRegion: Object.freeze({ 'East Blue': Object.freeze([5, 8]), 'Grand Line': Object.freeze([9, 14]), 'Ilhas do Céu': Object.freeze([10, 14]), 'Ilha dos Homens-Peixe': Object.freeze([8, 12]), 'Novo Mundo': Object.freeze([14, 20]) }),
+  daysByRegion: Object.freeze({ 'Mar do Leste': Object.freeze([5, 8]), 'Grande Linha': Object.freeze([9, 14]), 'Ilhas do Céu': Object.freeze([10, 14]), 'Ilha dos Homens-Peixe': Object.freeze([8, 12]), 'Novo Mundo': Object.freeze([14, 20]) }),
   trainingDays: 45,
   effects: Object.freeze({
-    1: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Base podre do East Blue cai; o capitão da base vai preso.' }]),
-    5: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Ramiro Salema cai; a ilha sai do controle dele; primeira recompensa do garoto de borracha.' }]),
-    6: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 1, text: 'Álvaro Trindade passa a caçar o bando do Chapéu de Palha.' }]),
+    1: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Mar do Leste', delta: 1, text: 'Base podre do Mar do Leste cai; o capitão da base vai preso.' }]),
+    5: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Mar do Leste', delta: 1, text: 'Ramiro Salema cai; a ilha sai do controle dele; primeira recompensa do garoto de borracha.' }]),
+    6: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grande Linha', delta: 1, text: 'Álvaro Trindade passa a caçar o bando do Chapéu de Palha.' }]),
     10: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 2, text: 'Severino Maltez preso; a Baroque Works acaba; o assento 2 dos Corsários fica vago.' }]),
-    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grand Line', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade da Polícia Secreta do Governo é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
+    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grande Linha', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade da Polícia Secreta do Governo é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
     14: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 6, text: 'O senhor do navio fantasma cai; o assento 6 dos Corsários fica vago.' }]),
-    17: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 2, text: 'Presos perigosos soltos: o mercado negro e os piratas ganham força; a Marinha fica em alerta.' }, { op: 'people', fac: 'fac-mn', delta: 4 }]),
+    17: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grande Linha', delta: 2, text: 'Presos perigosos soltos: o mercado negro e os piratas ganham força; a Marinha fica em alerta.' }, { op: 'people', fac: 'fac-mn', delta: 4 }]),
     18: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 2, status: 'em disputa', text: 'Barba Branca morre; o território dele entra em disputa; a Marinha leva o QG para o Novo Mundo e recruta em massa.' }, { op: 'hq', fac: 'fac-mar', region: 'Novo Mundo' }, { op: 'people', fac: 'fac-mar', delta: 10 }]),
     20: Object.freeze([{ op: 'pact', a: 'fac-peixe', b: 'fac-gov', text: 'Os radicais homens-peixe caem; o reino se aproxima da superfície.' }]),
     22: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 3, text: 'Doflamingo cai; o assento 3 fica vago; o corretor do Novo Mundo some e o mercado negro se reorganiza.' }, { op: 'setback', fac: 'fac-mn', steps: 2 }]),
@@ -5221,7 +5221,7 @@ function factionLocalForce(rank, people) {
 
 /** Rank do mais forte que a facção põe em cena numa região (nunca acima da faixa da região). */
 function factionRankIn(sheet, region) {
-  const r = (REGION_DIFFICULTY.regions[region]) || REGION_DIFFICULTY.regions['East Blue'];
+  const r = (REGION_DIFFICULTY.regions[region]) || REGION_DIFFICULTY.regions['Mar do Leste'];
   if (!sheet || sheet.faixaLocal === 'regiao' || !sheet.faixaLocal) return r.max;
   return RANK_TIERS[Math.max(0, Math.min(RANK_TIERS.indexOf(sheet.faixaLocal.max), RANK_TIERS.indexOf(r.max)))];
 }
@@ -5330,10 +5330,10 @@ function newsDelayBetweenRegions(from, to) {
   if (from === to) return 1;
   const blue = (r) => /Blue$/.test(String(r || ''));
   if (blue(from) && blue(to)) return 3;
-  const seaOf = (r) => blue(r) ? 'East Blue' : (['Novo Mundo', 'Portal do Inferno', 'Inferno'].includes(r) ? 'Novo Mundo' : 'Grand Line');
+  const seaOf = (r) => blue(r) ? 'Mar do Leste' : (['Novo Mundo', 'Portal do Inferno', 'Inferno'].includes(r) ? 'Novo Mundo' : 'Grande Linha');
   const w = (typeof window !== 'undefined' && window.UVP_WORLD) ? window.UVP_WORLD : null;
   if (w && typeof w.estimateNewsDelayDays === 'function') return w.estimateNewsDelayDays(seaOf(from), seaOf(to));
-  const order = { 'East Blue': 0, 'Grand Line': 1, 'Novo Mundo': 2 };
+  const order = { 'Mar do Leste': 0, 'Grande Linha': 1, 'Novo Mundo': 2 };
   const d = Math.abs(order[seaOf(from)] - order[seaOf(to)]);
   return d === 0 ? 1 : d === 1 ? 4 : 9;
 }
@@ -5369,7 +5369,7 @@ function buildStrawHatSchedule(seedKey) {
   return STRAW_HAT_MILESTONES.map((m, i) => {
     if (i > 0) {
       const prev = STRAW_HAT_MILESTONES[i - 1];
-      const span = T.daysByRegion[m.region] || T.daysByRegion['Grand Line'];
+      const span = T.daysByRegion[m.region] || T.daysByRegion['Grande Linha'];
       const rnd = npcRng('chapeu|' + String(seedKey || 'uvp') + '|' + m.n);
       day += span[0] + Math.floor(rnd() * (span[1] - span[0] + 1));
       if (prev.n === 18) day += T.trainingDays;
@@ -5380,33 +5380,33 @@ function buildStrawHatSchedule(seedKey) {
   });
 }
 
-/** "no East Blue", "na Grand Line", "nas Ilhas do Céu": a região com a preposição certa. */
+/** "no Mar do Leste", "na Grande Linha", "nas Ilhas do Céu": a região com a preposição certa. */
 /**
- * Regiões válidas de uma rota de bando ("East Blue → Grand Line", "Grand Line (Entrada)"):
- * tira o detalhe entre parênteses e fica só com o que é região do mapa. Sem nenhuma, East Blue.
+ * Regiões válidas de uma rota de bando ("Mar do Leste → Grande Linha", "Grande Linha (Entrada)"):
+ * tira o detalhe entre parênteses e fica só com o que é região do mapa. Sem nenhuma, Mar do Leste.
  */
 function seaRouteRegions(sea) {
   const out = String(sea || '').split('→').map(s => s.replace(/\([^)]*\)/g, '').trim()).filter(s => REGION_DIFFICULTY.regions[s]);
-  return out.length ? out : ['East Blue'];
+  return out.length ? out : ['Mar do Leste'];
 }
 
 function emRegiao(region) {
   const r = String(region || '');
-  const prep = { 'Grand Line': 'na', 'Ilha dos Homens-Peixe': 'na', 'Ilhas do Céu': 'nas' }[r] || 'no';
+  const prep = { 'Grande Linha': 'na', 'Ilha dos Homens-Peixe': 'na', 'Ilhas do Céu': 'nas' }[r] || 'no';
   return prep + ' ' + r;
 }
 
-/** "do East Blue", "da Grand Line", "das Ilhas do Céu". */
+/** "do Mar do Leste", "da Grande Linha", "das Ilhas do Céu". */
 function deRegiao(region) {
   const r = String(region || '');
-  const prep = { 'Grand Line': 'da', 'Ilha dos Homens-Peixe': 'da', 'Ilhas do Céu': 'das' }[r] || 'do';
+  const prep = { 'Grande Linha': 'da', 'Ilha dos Homens-Peixe': 'da', 'Ilhas do Céu': 'das' }[r] || 'do';
   return prep + ' ' + r;
 }
 
-/** "ao East Blue", "à Grand Line", "às Ilhas do Céu". */
+/** "ao Mar do Leste", "à Grande Linha", "às Ilhas do Céu". */
 function aRegiao(region) {
   const r = String(region || '');
-  const prep = { 'Grand Line': 'à', 'Ilha dos Homens-Peixe': 'à', 'Ilhas do Céu': 'às' }[r] || 'ao';
+  const prep = { 'Grande Linha': 'à', 'Ilha dos Homens-Peixe': 'à', 'Ilhas do Céu': 'às' }[r] || 'ao';
   return prep + ' ' + r;
 }
 
@@ -5417,7 +5417,7 @@ function aRegiao(region) {
 // O dono do estoque e dos choques é UVP_ECON_ENGINE (state.enginesV6.econ, módulo 11).
 // ============================================================================
 
-/** Mercadorias do porto: chave do estoque, nome no mercado e preço-base por unidade no East Blue. */
+/** Mercadorias do porto: chave do estoque, nome no mercado e preço-base por unidade no Mar do Leste. */
 const ECONOMY_GOODS = Object.freeze([
   Object.freeze({ key: 'water', item: 'Água doce', base: 100 }),
   Object.freeze({ key: 'rations', item: 'Sal e conserva', base: 120 }),
@@ -5458,7 +5458,7 @@ const ECONOMY_TUNING = Object.freeze({
  * O estoque de partida é também o equilíbrio para onde o porto volta.
  */
 function econDefaultsFor(atlasIsl) {
-  const sea = atlasIsl.sea || 'East Blue';
+  const sea = atlasIsl.sea || 'Mar do Leste';
   const n = Number(atlasIsl.id) || 1;
   const naval = atlasIsl.islandType === 'marinha' || atlasIsl.islandType === 'qg_marinha';
   const stocks = {
@@ -5476,7 +5476,7 @@ function econDefaultsFor(atlasIsl) {
     code: atlasIsl.code,
     name: atlasIsl.name,
     sea,
-    tariffPct: sea === 'West Blue' ? 6 : sea === 'East Blue' ? 5 : sea === 'Novo Mundo' ? 14 : sea === 'Inferno' ? 0 : 9,
+    tariffPct: sea === 'Mar do Oeste' ? 6 : sea === 'Mar do Leste' ? 5 : sea === 'Novo Mundo' ? 14 : sea === 'Inferno' ? 0 : 9,
     inspectionRiskPct: naval ? 45 + (n % 20) : atlasIsl.islandType === 'sem_lei' ? 5 : 15 + ((n * 7) % 30),
     org003Presence: atlasIsl.islandType === 'sem_lei' ? 40 : 10 + ((n * 11) % 20),
     stocks,
@@ -5531,7 +5531,7 @@ function islandMarketView(target, ref, dayOpt, yesterdayStocks) {
   const stored = isl ? econRecordIn(s, isl) : ((v6.econ && v6.econ.islands && ref) ? v6.econ.islands[String(ref).toUpperCase()] : null);
   if (!isl && !stored) return null;
   const rec = stored || econDefaultsFor(isl);
-  const sea = rec.sea || (isl && isl.sea) || 'East Blue';
+  const sea = rec.sea || (isl && isl.sea) || 'Mar do Leste';
   const region = isl && typeof regionOfPlace === 'function' ? regionOfPlace(isl) : sea;
   const code = isl ? isl.code : (rec.code || rec.locId);
   const seedKey = String((s.meta && s.meta.campaignSeed) || 'uvp');
@@ -6154,13 +6154,13 @@ const AGENT_AGENDAS = freezeDeep({
 /** Dias de viagem de um agente entre regiões: mesma região 1, de um Blue a outro 4, resto 3. */
 function agentTravelDays(fromRegion, toRegion) {
   if (fromRegion && fromRegion === toRegion) return 1;
-  const blues = ['East Blue', 'West Blue', 'North Blue', 'South Blue'];
+  const blues = ['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul'];
   return blues.includes(fromRegion) && blues.includes(toRegion) ? 4 : 3;
 }
 
 /** Faixa de poder dos 600 bandos por mar (a mesma do catálogo de 01). */
 function crewPowerBand(sea) {
-  return sea === 'Novo Mundo' ? [68, 95] : sea === 'Grand Line' ? [48, 81] : [18, 59];
+  return sea === 'Novo Mundo' ? [68, 95] : sea === 'Grande Linha' ? [48, 81] : [18, 59];
 }
 
 /** Rank do bando pelo poder, preso à faixa do mar (mesma escala de generateOtherCrewsCatalog). */
@@ -6271,7 +6271,7 @@ const FACTION_STEP_SCENE_TEXT = freezeDeep({
 
 /** Ganho de lucrar com o passo, pela faixa do mar. */
 function interventionProfit(region) {
-  const max = (REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['East Blue']).max;
+  const max = (REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['Mar do Leste']).max;
   return FACTION_INTERVENTION.lucrar.profitByMaxRank[max] || FACTION_INTERVENTION.lucrar.profitByMaxRank.C;
 }
 
@@ -6412,7 +6412,7 @@ function prisonerReward(p) {
  * @returns {{title: string, role: string, threat: string, kind: string, facId: string, pressure: string}}
  */
 function pressureEncounterTemplate(pick, facName, region, atSea) {
-  const max = (REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['East Blue']).max;
+  const max = (REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['Mar do Leste']).max;
   const tier = rankIndex(max) >= rankIndex('A') ? 2 : rankIndex(max) >= rankIndex('C') ? 1 : 0;
   const hunt = pick.kind === 'cacada';
   const threat = ['Médio', 'Médio-Alto', 'Alto', 'Alto'][tier + (hunt ? 1 : 0)];
@@ -6444,7 +6444,7 @@ const ARC_TUNING = freezeDeep({
   belowThreshold: 99000000,
   /** Menos gente viva que isto (capitão incluído) segura a catástrofe: os Supernovas do bando são sempre três. */
   minCrewAlive: 3,
-  /** Primeira metade do Paraíso e arquipélago de passagem, pelo número da ilha na Grand Line. */
+  /** Primeira metade do Paraíso e arquipélago de passagem, pelo número da ilha na Grande Linha. */
   paradiseHalfPos: 200,
   passagePos: [380, 400],
   /** O marco 15 do Chapéu de Palha e a catástrofe nunca caem na mesma ilha nesta janela de dias. */
@@ -6537,13 +6537,13 @@ function arcPathOf(tally) {
 
 /** Os arcos do diretor (seção 8.2). `fixed` só no arco 5: os outros nunca travam nem forçam. */
 const ARC_DEFS = freezeDeep([
-  { id: 'arc2', codexId: 'ARC-002', name: 'Bandeira própria', fixed: false, regions: ['East Blue', 'West Blue', 'North Blue', 'South Blue'], seeds: ['S2-a', 'S2-b'],
-    question: 'Este grupo é um bando de verdade?', objective: 'Levar o bando até a Grand Line com a própria bandeira.',
+  { id: 'arc2', codexId: 'ARC-002', name: 'Bandeira própria', fixed: false, regions: ['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul'], seeds: ['S2-a', 'S2-b'],
+    question: 'Este grupo é um bando de verdade?', objective: 'Levar o bando até a Grande Linha com a própria bandeira.',
     summary: 'O bando navega pelos Blues com bandeira própria e gente nova a bordo.' },
-  { id: 'arc3', codexId: 'ARC-003', name: 'O mar que mata', fixed: false, regions: ['Grand Line', 'Ilhas do Céu'], seeds: ['S3-a', 'S3-b'],
-    question: 'O bando sobrevive onde o mar e o clima matam?', objective: 'Atravessar a primeira metade da Grand Line com o navio inteiro.',
-    summary: 'Na entrada da Grand Line, cada erro custa o navio.' },
-  { id: 'arc4', codexId: 'ARC-004', name: 'A geração que assusta o mundo', fixed: false, regions: ['Grand Line', 'Ilhas do Céu'], seeds: ['S4-a', 'S4-b'],
+  { id: 'arc3', codexId: 'ARC-003', name: 'O mar que mata', fixed: false, regions: ['Grande Linha', 'Ilhas do Céu'], seeds: ['S3-a', 'S3-b'],
+    question: 'O bando sobrevive onde o mar e o clima matam?', objective: 'Atravessar a primeira metade da Grande Linha com o navio inteiro.',
+    summary: 'Na entrada da Grande Linha, cada erro custa o navio.' },
+  { id: 'arc4', codexId: 'ARC-004', name: 'A geração que assusta o mundo', fixed: false, regions: ['Grande Linha', 'Ilhas do Céu'], seeds: ['S4-a', 'S4-b'],
     question: 'Quem é o bando entre os jovens que estão chegando?', objective: 'Chegar ao arquipélago de passagem, antes da Ilha dos Homens-Peixe.',
     summary: 'Os bandos jovens navegam para o mesmo arquipélago, e o jornal começa a contar cartazes.' },
   { id: 'arc5', codexId: 'ARC-005', name: 'A culpa', fixed: true, regions: [], seeds: [],
@@ -6736,7 +6736,7 @@ function islandPosition(code) {
 
 /** A ilha é do arquipélago de passagem? (não conta ilha que ainda é só boato) */
 function isPassageIsland(isl) {
-  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly || regionOfPlace(isl) !== 'Grand Line') return false;
+  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly || regionOfPlace(isl) !== 'Grande Linha') return false;
   const p = islandPosition(isl.code);
   return p >= ARC_TUNING.passagePos[0] && p <= ARC_TUNING.passagePos[1];
 }
@@ -6749,7 +6749,7 @@ function clashesWithStrawHat(code, day, seed) {
 /** Palco da catástrofe (S4-b): uma ilha da passagem pela semente, nunca a do marco 15. */
 function pickPassageStage(seed) {
   const avoid = strawHatSchedule(seed).filter(m => m.n === ARC_TUNING.strawHatMilestone).map(m => m.code);
-  const pool = baseIslandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
+  const pool = baseIslandsOfRegion('Grande Linha').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
   return pool.length ? pool[npcHash32('arco5-palco|' + seed) % pool.length] : null;
 }
 

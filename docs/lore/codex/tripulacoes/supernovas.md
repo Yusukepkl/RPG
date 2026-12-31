@@ -1,71 +1,71 @@
 # Supernovas: os 10 bandos jovens do início
 
 ## sn-01 — Corsários da Lâmina Cinza
-`mar: East Blue → Grand Line · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Leste → Grande Linha · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Formada por ex-duelistas de um arquipélago fronteiriço, evitam chamar atenção da Marinha enquanto acumulam contratos de escolta e batalhas rápidas.
 **historyLog 1 › text:** Estabelecida no banco separado de Supernovas (sem Fruta do Diabo confirmada).
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":0,"id":"sn-01","name":"Corsários da Lâmina Cinza","sea":"East Blue → Grand Line","ship":"Corte de Prata","motto":"Quem hesita afunda antes do vento.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Rota de Log Pose Inicial","background":"§História","supernovas":[{"name":"Riven Kael","age":21,"role":"Capitão / Duelista","bounty":115000000,"style":"Esgrima dupla de contra-ataque","hasFruit":false},{"name":"Dante Vesper","age":20,"role":"Imediato / Estrategista","bounty":98000000,"style":"Armas de fio e leitura tática","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":0,"id":"sn-01","name":"Corsários da Lâmina Cinza","sea":"Mar do Leste → Grande Linha","ship":"Corte de Prata","motto":"Quem hesita afunda antes do vento.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Rota de Ponteiro de Rota Inicial","background":"§História","supernovas":[{"name":"Riven Kael","age":21,"role":"Capitão / Duelista","bounty":115000000,"style":"Esgrima dupla de contra-ataque","hasFruit":false},{"name":"Dante Vesper","age":20,"role":"Imediato / Estrategista","bounty":98000000,"style":"Armas de fio e leitura tática","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-02 — Bando do Selo Carmesim
-`mar: West Blue · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Oeste · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Oriundos de uma ilha com forte cultura shinobi do mesmo mundo, operam como navegadores discretos e mercenários de elite.
-**historyLog 1 › text:** Registrada como rival em expansão no West Blue.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":1,"id":"sn-02","name":"Bando do Selo Carmesim","sea":"West Blue","ship":"Santuário Flutuante","motto":"Nenhum muro resiste a um bom pacto.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Disputa por Pergaminho Costeiro","background":"§História","supernovas":[{"name":"Renzo Kuro","age":22,"role":"Capitão / Shinobi Naval","bounty":132000000,"style":"Selos rápidos e lâmina curta","hasFruit":false},{"name":"Aya Shinkai","age":19,"role":"Apoio / Especialista","bounty":104000000,"style":"Paramecia menor de impacto cinético","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+**historyLog 1 › text:** Registrada como rival em expansão no Mar do Oeste.
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":1,"id":"sn-02","name":"Bando do Selo Carmesim","sea":"Mar do Oeste","ship":"Santuário Flutuante","motto":"Nenhum muro resiste a um bom pacto.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Disputa por Pergaminho Costeiro","background":"§História","supernovas":[{"name":"Renzo Kuro","age":22,"role":"Capitão / Shinobi Naval","bounty":132000000,"style":"Selos rápidos e lâmina curta","hasFruit":false},{"name":"Aya Shinkai","age":19,"role":"Apoio / Especialista","bounty":104000000,"style":"Paramecia menor de impacto cinético","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-03 — Matilha de Bronze
-`mar: North Blue · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Norte · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Tripulação de ex-operários de estaleiros militares que roubaram uma fragata de testes e juraram nunca mais servir a nobres.
 **historyLog 1 › text:** Apenas 1 Supernova no bando; foco em engenharia pesada.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":2,"id":"sn-03","name":"Matilha de Bronze","sea":"North Blue","ship":"Garra do Norte","motto":"Ferro frio vence discurso quente.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Caçada a Comboio Mercante","background":"§História","supernovas":[{"name":"Bram Orlov","age":24,"role":"Capitão / Lutador Corpo a Corpo","bounty":128000000,"style":"Boxe de ferro e manobras de convés","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":2,"id":"sn-03","name":"Matilha de Bronze","sea":"Mar do Norte","ship":"Garra do Norte","motto":"Ferro frio vence discurso quente.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Caçada a Comboio Mercante","background":"§História","supernovas":[{"name":"Bram Orlov","age":24,"role":"Capitão / Lutador Corpo a Corpo","bounty":128000000,"style":"Boxe de ferro e manobras de convés","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-04 — Filhos do Eclipse
-`mar: South Blue · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Sul · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Mística e reservada, esta tripulação navega à noite entre recifes perigosos buscando artefatos ligados ao século esquecido.
-**historyLog 1 › text:** Avistados duas vezes ao sul da Calm Belt.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":3,"id":"sn-04","name":"Filhos do Eclipse","sea":"South Blue","ship":"Velas Negras","motto":"A maré muda para quem lê a sombra.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Rumor de Relíquia Submersa","background":"§História","supernovas":[{"name":"Nyxia Sol","age":20,"role":"Capitã / Ocultista do Mar","bounty":145000000,"style":"Paramecia de eco e distorção leve","hasFruit":true},{"name":"Corvo Bell","age":21,"role":"Atirador de Longo Alcance","bounty":102000000,"style":"Rifle longo de mira noturna","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+**historyLog 1 › text:** Avistados duas vezes ao sul do Cinturão da Calmaria.
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":3,"id":"sn-04","name":"Filhos do Eclipse","sea":"Mar do Sul","ship":"Velas Negras","motto":"A maré muda para quem lê a sombra.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Rumor de Relíquia Submersa","background":"§História","supernovas":[{"name":"Nyxia Sol","age":20,"role":"Capitã / Ocultista do Mar","bounty":145000000,"style":"Paramecia de eco e distorção leve","hasFruit":true},{"name":"Corvo Bell","age":21,"role":"Atirador de Longo Alcance","bounty":102000000,"style":"Rifle longo de mira noturna","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-05 — Galeão dos Sete Nós
-`mar: East Blue → Grand Line · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Leste → Grande Linha · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Conhecidos pela disciplina incomum para piratas jovens, preferem abordagens organizadas e resgate de prisioneiros por dinheiro.
 **historyLog 1 › text:** Sem usuários de Fruta do Diabo; destaque em tática.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":4,"id":"sn-05","name":"Galeão dos Sete Nós","sea":"East Blue → Grand Line","ship":"Nó de Aço","motto":"Amarre o caos antes que ele escape.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Recrutamento de Carpinteiro","background":"§História","supernovas":[{"name":"Ciro Valen","age":23,"role":"Capitão / Oficial Desertor","bounty":118000000,"style":"Lança naval e comando tático","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":4,"id":"sn-05","name":"Galeão dos Sete Nós","sea":"Mar do Leste → Grande Linha","ship":"Nó de Aço","motto":"Amarre o caos antes que ele escape.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Recrutamento de Carpinteiro","background":"§História","supernovas":[{"name":"Ciro Valen","age":23,"role":"Capitão / Oficial Desertor","bounty":118000000,"style":"Lança naval e comando tático","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-06 — Bruma de Esmeralda
-`mar: West Blue · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Oeste · coleção: SUPERNOVA_CREWS_BASE`
 **motto:** Quem não vê o golpe não sobrevive ao eco.
 **História:** Tripulação veloz especializada em infiltrações costeiras, espionagem e fuga em neblina densa.
-**historyLog 1 › text:** Circulação de boatos sobre aliança temporária no West Blue.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":5,"id":"sn-06","name":"Bruma de Esmeralda","sea":"West Blue","ship":"Espelho D’Água","motto":"§motto","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Acordo Quebrado em Porto Neutro","background":"§História","supernovas":[{"name":"Lira Maren","age":19,"role":"Capitã / Espadachim Ágil","bounty":124000000,"style":"Florete de corte silencioso","hasFruit":false},{"name":"Vex Hallow","age":22,"role":"Alquimista / Combatente","bounty":109000000,"style":"Zoan menor de camuflagem","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+**historyLog 1 › text:** Circulação de boatos sobre aliança temporária no Mar do Oeste.
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":5,"id":"sn-06","name":"Bruma de Esmeralda","sea":"Mar do Oeste","ship":"Espelho D’Água","motto":"§motto","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Acordo Quebrado em Porto Neutro","background":"§História","supernovas":[{"name":"Lira Maren","age":19,"role":"Capitã / Espadachim Ágil","bounty":124000000,"style":"Florete de corte silencioso","hasFruit":false},{"name":"Vex Hallow","age":22,"role":"Alquimista / Combatente","bounty":109000000,"style":"Zoan menor de camuflagem","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-07 — Fornalha do Sul
-`mar: South Blue · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Sul · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Nascida entre ilhas industriais, valoriza armas artesanais e combate físico direto acima de poderes de fruta.
 **historyLog 1 › text:** Reconhecidos pelo armamento de convés superior.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":6,"id":"sn-07","name":"Fornalha do Sul","sea":"South Blue","ship":"Bigorna Ardente","motto":"Se quebrar, forjamos mais duro.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Roubo de Minério Raro","background":"§História","supernovas":[{"name":"Krag Ferreiro","age":25,"role":"Capitão / Mestre de Martelo","bounty":138000000,"style":"Combate pesado de impacto","hasFruit":false},{"name":"Tessa Brasa","age":20,"role":"Artilheira / Engenheira","bounty":96000000,"style":"Canhões portáteis e munição incendiária","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":6,"id":"sn-07","name":"Fornalha do Sul","sea":"Mar do Sul","ship":"Bigorna Ardente","motto":"Se quebrar, forjamos mais duro.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Roubo de Minério Raro","background":"§História","supernovas":[{"name":"Krag Ferreiro","age":25,"role":"Capitão / Mestre de Martelo","bounty":138000000,"style":"Combate pesado de impacto","hasFruit":false},{"name":"Tessa Brasa","age":20,"role":"Artilheira / Engenheira","bounty":96000000,"style":"Canhões portáteis e munição incendiária","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-08 — Coroa Quebrada
-`mar: North Blue · coleção: SUPERNOVA_CREWS_BASE`
-**História:** Reúne jovens rebeldes que romperam com famílias nobres decadentes do North Blue e buscam derrubar oligarquias portuárias.
+`mar: Mar do Norte · coleção: SUPERNOVA_CREWS_BASE`
+**História:** Reúne jovens rebeldes que romperam com famílias nobres decadentes do Mar do Norte e buscam derrubar oligarquias portuárias.
 **historyLog 1 › text:** Marcados pela Marinha como agitadores regionais.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":7,"id":"sn-08","name":"Coroa Quebrada","sea":"North Blue","ship":"Último Trono","motto":"Ninguém herda o mar; toma-se na força.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Queda de Governador Local","background":"§História","supernovas":[{"name":"Alec Draven","age":21,"role":"Capitão / Guerreiro","bounty":151000000,"style":"Sabre pesado e investida","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":7,"id":"sn-08","name":"Coroa Quebrada","sea":"Mar do Norte","ship":"Último Trono","motto":"Ninguém herda o mar; toma-se na força.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Queda de Governador Local","background":"§História","supernovas":[{"name":"Alec Draven","age":21,"role":"Capitão / Guerreiro","bounty":151000000,"style":"Sabre pesado e investida","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-09 — Sereias da Fenda
-`mar: Grand Line (Entrada) · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Grande Linha (Entrada) · coleção: SUPERNOVA_CREWS_BASE`
 **motto:** O fundo guarda mais segredos que o mapa.
 **História:** Especialistas em mergulho profundo, resgate de naufrágios e travessia por correntes que destroem barcos comuns.
-**historyLog 1 › text:** Mantêm mapa próprio de recifes na entrada da Grand Line.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":8,"id":"sn-09","name":"Sereias da Fenda","sea":"Grand Line (Entrada)","ship":"Canto Partido","motto":"§motto","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Mapeamento de Correntes Ocultas","background":"§História","supernovas":[{"name":"Naiara Costa","age":22,"role":"Capitã / Navegadora-Combatente","bounty":121000000,"style":"Arpão duplo e agilidade aquática","hasFruit":false},{"name":"Orin Sal","age":19,"role":"Vigia / Atirador","bounty":94000000,"style":"Besta de pressão silenciosa","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+**historyLog 1 › text:** Mantêm mapa próprio de recifes na entrada da Grande Linha.
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":8,"id":"sn-09","name":"Sereias da Fenda","sea":"Grande Linha (Entrada)","ship":"Canto Partido","motto":"§motto","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Mapeamento de Correntes Ocultas","background":"§História","supernovas":[{"name":"Naiara Costa","age":22,"role":"Capitã / Navegadora-Combatente","bounty":121000000,"style":"Arpão duplo e agilidade aquática","hasFruit":false},{"name":"Orin Sal","age":19,"role":"Vigia / Atirador","bounty":94000000,"style":"Besta de pressão silenciosa","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-10 — Rouxinóis de Pólvora
-`mar: East Blue · coleção: SUPERNOVA_CREWS_BASE`
+`mar: Mar do Leste · coleção: SUPERNOVA_CREWS_BASE`
 **História:** Bando barulhento e audacioso que conquistou reputação enfrentando tripulações maiores sem recuar nem usar Fruta do Diabo.
 **historyLog 1 › text:** Crescem no mesmo ritmo dos demais Supernovas da Pior Geração.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":9,"id":"sn-10","name":"Rouxinóis de Pólvora","sea":"East Blue","ship":"Faisca Livre","motto":"Rir alto enquanto a tempestade fecha.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Desafio Contra Pirata Veterano","background":"§História","supernovas":[{"name":"Juno Faísca","age":18,"role":"Capitã / Lutadora Acrobática","bounty":112000000,"style":"Chutes acrobáticos e pólvora tática","hasFruit":false},{"name":"Bento Mirante","age":20,"role":"Atirador / Sabotador","bounty":99000000,"style":"Tiros de ricochete e granadas de fumaça","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":9,"id":"sn-10","name":"Rouxinóis de Pólvora","sea":"Mar do Leste","ship":"Faisca Livre","motto":"Rir alto enquanto a tempestade fecha.","hasFruit":false,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Desafio Contra Pirata Veterano","background":"§História","supernovas":[{"name":"Juno Faísca","age":18,"role":"Capitã / Lutadora Acrobática","bounty":112000000,"style":"Chutes acrobáticos e pólvora tática","hasFruit":false},{"name":"Bento Mirante","age":20,"role":"Atirador / Sabotador","bounty":99000000,"style":"Tiros de ricochete e granadas de fumaça","hasFruit":false}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-01-ficha — Ficha de lore de sn-01
 `coleção: SUPERNOVA_CREW_LORE`
 **temperamento:** Duelistas de honra. Não atacam quem não sacou a arma.
-**agenda:** Juntar contratos de escolta para pagar a travessia da Grand Line.
+**agenda:** Juntar contratos de escolta para pagar a travessia da Grande Linha.
 **pontoFraco:** Aceita qualquer desafio de duelo, mesmo em desvantagem.
 **viraAliado:** O capitão honra um duelo ou um contrato junto com eles.
 **viraInimigo:** O capitão ataca pelas costas ou quebra um duelo.
@@ -123,7 +123,7 @@
 ## sn-08-ficha — Ficha de lore de sn-08
 `coleção: SUPERNOVA_CREW_LORE`
 **temperamento:** Nobres rebeldes. Discurso alto, coragem de verdade.
-**agenda:** Derrubar oligarquias portuárias do North Blue.
+**agenda:** Derrubar oligarquias portuárias do Mar do Norte.
 **pontoFraco:** A família de Alec quer ele de volta e paga caçador para isso.
 **viraAliado:** O capitão derruba um governador corrupto junto.
 <!-- dados: {"_col":"SUPERNOVA_CREW_LORE","_ord":7,"_k":"sn-08","_v":{"captainRank":"C","temperamento":"§temperamento","agenda":"§agenda","pontoFraco":"§pontoFraco","viraAliado":"§viraAliado","viraInimigo":"O capitão protege um nobre contra eles.","bounties":{"Alec Draven":[10000000,151000000]}}} -->

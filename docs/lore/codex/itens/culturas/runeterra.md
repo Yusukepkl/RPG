@@ -26,7 +26,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-calice-da-eternidade-helia — Taça da Cinza Molhada
-`original: sim · mar: Grand Line · sistema: energia_amaldicoada · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Grande Linha · sistema: energia_amaldicoada · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Cidade do Mármore Frio
 **Quem usa ou procura:** Viego / Yorick
 **Efeito:** Taça gasta que já fechou talho mortal antes de virar isca de cinza e neblina.
@@ -36,7 +36,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-armadura-de-petricita-real — Couraça de Cal Polida
-`original: sim · mar: West Blue · sistema: ferro_negro · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Mar do Oeste · sistema: ferro_negro · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Muralha do Trigo Branco
 **Quem usa ou procura:** Garen / Domício Barreto
 **Efeito:** Peitoral de placas brancas lustradas que engole encanto jogado direto na frente.
@@ -46,7 +46,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-coracao-de-gelo-verdadeiro — Miolo de Geada Dura
-`original: sim · mar: North Blue · sistema: mana · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Mar do Norte · sistema: mana · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Forte do Paredão Serrado
 **Quem usa ou procura:** Lissandra / Ashe
 **Efeito:** Pedra congelada que atravessa brasa de forno sem pingar uma gota sequer.
@@ -56,7 +56,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-disco-solar-de-shurima — Roda do Sol Seco
-`original: sim · mar: Grand Line · sistema: mana · rank: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Grande Linha · sistema: mana · rank: SSS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Capital do Canal Dourado
 **Quem usa ou procura:** Azir / Nasus / Renekton
 **Efeito:** Prato pesado de ouro que junta luz do sol para levantar ou rachar muro inteiro.
@@ -66,7 +66,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-cristal-brackern-hextec-bruto — Quartzo que Zune
-`original: sim · mar: West Blue · sistema: alquimia · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Mar do Oeste · sistema: alquimia · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Terraços de Latão e Vidro
 **Quem usa ou procura:** Jayce / Viktor / Camille
 **Efeito:** Quartzo cantador que toca caldeira, motor e canhão sem uma pá de carvão.
@@ -86,7 +86,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-lanterna-das-almas-de-thresh — Gaiola de Ferro Verde
-`original: sim · mar: Grand Line · sistema: energia_amaldicoada · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Grande Linha · sistema: energia_amaldicoada · rank: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Galerias dos Elos Parados
 **Quem usa ou procura:** Thresh
 **Efeito:** Gaiolinha de ferro verde cheia de suspiro preso batendo contra o vidro grosso.
@@ -106,7 +106,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-sino-de-nagakabouros — Badalo do Mar Aberto
-`original: sim · mar: East Blue · sistema: haki · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Mar do Leste · sistema: haki · rank: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Ilha do Braseiro de Sal
 **Quem usa ou procura:** Illaoi
 **Efeito:** Sino grosso de bronze usado para chamar gente à prova de pulmão e coragem.
@@ -116,7 +116,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-yuntal-de-ixaocan — Broche de Jade das Calhas
-`original: sim · mar: South Blue · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Mar do Sul · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Cidadela das Calhas Verdes
 **Quem usa ou procura:** Qiyana e os mestres antigos da mata verde
 **Efeito:** Broche de jade liso que junta força de folha, vento e água na mão de quem acerta a pose.
@@ -126,7 +126,7 @@ Relíquias icônicas, chaves de poder e peças marcantes das regiões de Runeter
 **Fonte:** criação do jogo
 
 ## RUN-REL-chave-dos-portais-de-bandopolis — Gazua do Galho Torto
-`original: sim · mar: Grand Line · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
+`original: sim · mar: Grande Linha · sistema: mana · rank: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_RELIQUIAS`
 **Origem:** Bosque das Placas Tortas
 **Quem usa ou procura:** Norra / Yuumi
 **Efeito:** Chave torta que destranca fresta calada entre tronco velho e estaca de trapiche.

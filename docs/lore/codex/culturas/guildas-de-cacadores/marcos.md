@@ -3,7 +3,7 @@
 ## Resumo
 - Seis grandes marcos em ordem que movem as guildas de caçadores, a Roda dos Doze Pés Sujos e os Zoldyck pelo mar.
 - Inspiram-se nos exames de licença, nos grandes leilões portuários, nas ilhas-jogo e na sucessão da presidência das guildas.
-- Evoluem do exame anual no West Blue até o cerco da Trupe na Grand Line e a eleição aberta no Novo Mundo.
+- Evoluem do exame anual no Mar do Oeste até o cerco da Trupe na Grande Linha e a eleição aberta no Novo Mundo.
 - Cruzam diretamente com a **Marinha**, o **Conselho da Balança de Prata** (`ORG-001`), a **Companhia do Albatroz Negro** (`ORG-008`) e os **Portos de Detetives**.
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para a tripulação decidir se entra ou segue viagem.
 - Sem trilho: se o capitão ignorar, o mundo resolve o marco pelo desfecho padrão e altera licenças, preços e facções.
@@ -13,31 +13,31 @@
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — O exame da licença no cais fechado
-**Região:** West Blue (Ilha da Arena Branca e Porto da Cruz de Sal) · **Faixa de rank:** E–B · **Envolvidos:** **Kazuo Yamada** (B), **Fábio Correia** (C), examinadores da guilda e fiscais da **Marinha** tentando impor registro obrigatório aos aprovados.
-**Antes no mundo:** Início da campanha; a guilda abre a chamada anual de novos caçadores num porto neutro do West Blue.
-**Sinais antes:** *Boato:* dezenas de forasteiros chegam sem bagagem perguntando por uma porta sem placa. *Manchete:* "GUILDAS ABREM EXAME DE LICENÇA NO WEST BLUE". *No porto:* guardas checam moedas de lata com número raspado nos becos.
+**Região:** Mar do Oeste (Ilha da Arena Branca e Porto da Cruz de Sal) · **Faixa de rank:** E–B · **Envolvidos:** **Kazuo Yamada** (B), **Fábio Correia** (C), examinadores da guilda e fiscais da **Marinha** tentando impor registro obrigatório aos aprovados.
+**Antes no mundo:** Início da campanha; a guilda abre a chamada anual de novos caçadores num porto neutro do Mar do Oeste.
+**Sinais antes:** *Boato:* dezenas de forasteiros chegam sem bagagem perguntando por uma porta sem placa. *Manchete:* "GUILDAS ABREM EXAME DE LICENÇA NO MAR DO OESTE". *No porto:* guardas checam moedas de lata com número raspado nos becos.
 **Sem o capitão:** A prova termina com poucos aprovados sob olhar duro de Kazuo Yamada; a Marinha tenta barrar a emissão livre de licenças, mas os portos neutros bancam a autonomia da guilda.
 **Outros 2 desfechos:** (1) A Marinha impõe cadastro de nomes e caçadores passam a operar sem licença aberta; (2) sabotadores de cartel invadem a prova final, fechando o porto por uma semana.
 **Entradas e preços:** *Ajudar:* escoltar candidatos feridos fora do perímetro, pagando tempo de porto. *Atrapalhar:* vender mapas falsos da prova, comprando briga com a guilda. *Lucrar:* cobrar caro por suprimentos e cura na saída, ganhando fama fria. *Assistir:* observar os aprovados saindo da arena.
-**O que muda depois:** Novas licenças entram em circulação no West Blue; a tensão entre guildas e Marinha fica registrada.
+**O que muda depois:** Novas licenças entram em circulação no Mar do Oeste; a tensão entre guildas e Marinha fica registrada.
 
 ## Marco 2 — A noite do Grande Leilão do Cais
-**Região:** Grand Line — Paraíso (Torre do Truque e portos neutros vizinhos) · **Faixa de rank:** B–S · **Envolvidos:** **Estêvão Matos** (A), **Igor Savela** (A), **César Palhares** (S), agentes do **Conselho da Balança de Prata** (`ORG-001`) e cartéis dos **Portos de Detetives**.
+**Região:** Grande Linha — Paraíso (Torre do Truque e portos neutros vizinhos) · **Faixa de rank:** B–S · **Envolvidos:** **Estêvão Matos** (A), **Igor Savela** (A), **César Palhares** (S), agentes do **Conselho da Balança de Prata** (`ORG-001`) e cartéis dos **Portos de Detetives**.
 **Antes no mundo:** Marco 1 resolvido; o leilão anual de relíquias reúne cofres de bancos e chefes do crime na mesma ilha.
-**Sinais antes:** *Boato:* todos os cofres do cais foram reforçados com aço duplo esta semana. *Manchete:* "LEILÃO DE RELÍQUIAS PARALISA BANCOS DA GRAND LINE". *No porto:* cartões de convite pretos circulam de mão em mão em silêncio.
+**Sinais antes:** *Boato:* todos os cofres do cais foram reforçados com aço duplo esta semana. *Manchete:* "LEILÃO DE RELÍQUIAS PARALISA BANCOS DA GRANDE LINHA". *No porto:* cartões de convite pretos circulam de mão em mão em silêncio.
 **Sem o capitão:** A Roda dos Doze Pés Sujos limpa o cofre principal na véspera; Estêvão Matos intercepta parte da fuga e trava um acordo tenso que salva reféns, deixando os cartéis em pânico.
-**Outros 2 desfechos:** (1) A Trupe leva o cofre inteiro sem baixas e o seguro marítimo dobra na Grand Line; (2) o Conselho da Balança de Prata retém a carga com apoio externo e ganha controle do porto.
+**Outros 2 desfechos:** (1) A Trupe leva o cofre inteiro sem baixas e o seguro marítimo dobra na Grande Linha; (2) o Conselho da Balança de Prata retém a carga com apoio externo e ganha controle do porto.
 **Entradas e preços:** *Ajudar:* proteger civis e cofres bancários, arriscando choque letal com Igor Savela. *Atrapalhar:* cortar os cabos dos guinchos no escuro, atraindo caçada de ambos os lados. *Lucrar:* comprar lotes menores em liquidação de pânico, pagando moedas altas. *Assistir:* acompanhar o cerco do telhado.
 **O que muda depois:** A Roda dos Doze Pés Sujos vira manchete temida no Paraíso; Estêvão Matos consolida sua caça; seguros da Balança de Prata sobem.
 
 ## Marco 3 — O porto fechado da ilha-jogo
-**Região:** Grand Line — Paraíso (ilha isolada de contratos e selos de aura) · **Faixa de rank:** B–S · **Envolvidos:** **Téo Amaral** (B), **Caio Vasques** (A), **Beatriz Nóbrega** (S), **César Palhares** (S) e caçadores mercenários (rank B–A).
+**Região:** Grande Linha — Paraíso (ilha isolada de contratos e selos de aura) · **Faixa de rank:** B–S · **Envolvidos:** **Téo Amaral** (B), **Caio Vasques** (A), **Beatriz Nóbrega** (S), **César Palhares** (S) e caçadores mercenários (rank B–A).
 **Antes no mundo:** Marco 2 concluído; uma ilha-teste criada por veteranos da guilda oferece prêmios raros a quem completar um circuito de contratos sem trapaça.
 **Sinais antes:** *Boato:* navios que tentam aportar na ilha sem convite são jogados de volta por correntes estranhas. *Manchete:* "CAÇADORES DISPUTAM PRÊMIO ANTIGO EM ILHA FECHADA". *No porto:* corretores vendem cartas numeradas de metal a preço de ouro.
 **Sem o capitão:** Gon e Caio Vasques, treinados por Beatriz Nóbrega, derrotam uma quadrilha que matava concorrentes para roubar cartas; o circuito fecha após entregar o prêmio e o porto volta a abrir.
 **Outros 2 desfechos:** (1) A quadrilha vence o circuito e espalha armas de contrato no mercado negro; (2) César Palhares vira a mesa no meio da final, destruindo a metade norte do cais.
 **Entradas e preços:** *Ajudar:* barrar a quadrilha no porto de entrada, pagando feridas sérias. *Atrapalhar:* roubar cartas de concorrentes cansados, virando alvo de Beatriz Nóbrega. *Lucrar:* negociar passagem segura para eliminados, pagando taxa da guilda. *Assistir:* trocar notícias no porto vizinho.
-**O que muda depois:** Gon e Caio Vasques ganham fama real na Grand Line; os contratos de ilha fechada passam a ser vigiados.
+**O que muda depois:** Gon e Caio Vasques ganham fama real na Grande Linha; os contratos de ilha fechada passam a ser vigiados.
 
 ## Marco 4 — O portão aberto da Montanha Murada
 **Região:** Novo Mundo (Montanha Murada dos Cinco Portões) · **Faixa de rank:** A–SSS · **Envolvidos:** **Heitor Vasques** (SS), **Caio Vasques** (A, em visita tensa), **Tomás Alvim** (SS) e uma frota da **Marinha** tentando cobrar antigos contratos de assassinato.

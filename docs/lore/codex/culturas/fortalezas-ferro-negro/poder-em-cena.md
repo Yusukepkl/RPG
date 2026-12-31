@@ -21,11 +21,11 @@ Em quem nunca treinou, o sinal não brilha nem faz barulho mágico: é o carrega
 
 ## Treinado
 **Em cena:** A luta vira conjunto de truques sujos e práticos: disparo rápido de besta, bomba curta de pólvora, braço mecânico travando lâmina adversária e cobertura fechada de ombro a ombro no bando.
-**Treino no dia a dia:** Campanhas reais de escolta no North Blue, ajustar fivelas e molas com armeiros no intervalo da chuva e aprender a recarregar sob fogo sem olhar para baixo.
+**Treino no dia a dia:** Campanhas reais de escolta no Mar do Norte, ajustar fivelas e molas com armeiros no intervalo da chuva e aprender a recarregar sob fogo sem olhar para baixo.
 
 ## Veterano
 **Em cena:** Uma marca antiga na pele sangra quente segundos antes de uma emboscada na névoa; a lâmina consagrada em sal e batalhas corta carne de monstro deixando cheiro de ferrugem e salmoura no ar.
-**Treino no dia a dia:** Sobreviver noite após noite na Grand Line e perto da Fenda Rubra, cuidando do fio do aço antes de cuidar das próprias costelas.
+**Treino no dia a dia:** Sobreviver noite após noite na Grande Linha e perto da Fenda Rubra, cuidando do fio do aço antes de cuidar das próprias costelas.
 
 ## Mestre
 **Em cena:** Quando a armadura da fúria fecha sobre o rosto, o metal estala prendendo ossos quebrados no lugar à força; a dor some sob um rugido abafado de ferro e cada golpe rasga pedra e couraça sem hesitar.

@@ -113,8 +113,8 @@ Momentos que não são `directorBeat`, mas aparecem:
 
 O perigo do mar muda a voz ([`mapa-e-ilhas.md`](/docs/lore/codex/ilhas/mapa-e-ilhas.md)):
 
-- **East Blue:** cotidiano, cheiro de casa, humor fácil. O perigo é gente, não o mar.
-- **Grand Line:** o estranho é normal. Bússola que mente, clima que muda na mesma
+- **Mar do Leste:** cotidiano, cheiro de casa, humor fácil. O perigo é gente, não o mar.
+- **Grande Linha:** o estranho é normal. Bússola que mente, clima que muda na mesma
   frase. Ninguém se espanta duas vezes com a mesma coisa.
 - **Novo Mundo:** pesado e calado. Frases mais curtas. Gente forte fala pouco.
 - **Ilhas do Céu, Ilha dos Homens-Peixe, inferno:** a regra física muda, e a prosa
@@ -263,7 +263,7 @@ Reescrita completa de um trecho, no tom deste guia:
 
 **Cabem sempre:** proa, popa, convés, amurada, cordame, cabo, vante, través, leme,
 maré, ressaca, calmaria, enseada, cais, taverna, cartaz de procurado, recompensa,
-berries, Log Pose, gazeta.
+berries, Ponteiro de Rota, gazeta.
 
 **Nunca na prosa:** multiverso, dimensão, outro universo, ano numérico, CM,
 timeskip, HP, XP, nível, rank, estágio, buff, cooldown, porcentagem, "arco", "cena",

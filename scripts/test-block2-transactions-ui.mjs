@@ -358,7 +358,7 @@ await test('A4. setCurrentIsland executa transacionalmente, grava causa e rejeit
 
   const dest = sb.window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: 'LOC-012', causeText: 'Fenda abissal', worldDay: 2 });
   assert.equal(dest.ok, true);
-  const rBlocked = sb.setCurrentIsland({ code: 'LOC-012', name: 'LOC-012', sea: 'East Blue', culture: 'Portuária', danger: 5, stance: 'neutra' });
+  const rBlocked = sb.setCurrentIsland({ code: 'LOC-012', name: 'LOC-012', sea: 'Mar do Leste', culture: 'Portuária', danger: 5, stance: 'neutra' });
   assert.equal(rBlocked.ok, false);
   assert.equal(rBlocked.blockedByCausality, true);
 });

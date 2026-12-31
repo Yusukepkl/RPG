@@ -1,7 +1,7 @@
 # Marcos no jogo: Clãs de Selos (Naruto)
 
 ## MARCO-1-1 — A ponte que ninguém inaugura
-`cultura: Clãs de Selos (Naruto) · região: North Blue · coleção: CULTURE_MILESTONES`
+`cultura: Clãs de Selos (Naruto) · região: Mar do Norte · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Barqueiros contam que a ponte de pedágio em {ilha} range de noite, e que o gelo debaixo dela já não é o mesmo.
 [mestre] **Sinal:** A ponte nova corta a baía inteira, e a neblina senta em cima dela. {2} varre a neve da cabine do pedágio, e {1} vigia a fila com a espada no ombro. Debaixo das tábuas, o gelo estala.
 [mestre] **Fim padrão 1:** O gelo cede em {ilha} e a ponte de pedágio se parte com a fila em cima. {1} corta as correntes da cancela, a gente atravessa a nado e a Ordem dos Selos fica com o que sobrou.
@@ -13,10 +13,10 @@
 [mestre] **Lucrar 1:** Atravessar lenha e sal de barco e cobrar pela pressa
 [mestre] **Lucrar 3:** O barco do bando cruza a baía seis vezes. Na sexta, ninguém mais dá bom-dia.
 [mestre] **Assistir 2:** De longe, a neblina abre um instante. A ponte balança como rede, e a fila continua andando.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":0,"key":"1-1","culture":1,"n":1,"title":"A ponte que ninguém inaugura","region":"North Blue","figures":["CAN-ZABUZA-MOMOCHI","CAN-HAKU","NPC-003"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["people:fac-shino:2","heat:fac-mn:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-shino:3"]],"pior":["§Fim pior 1",["shock:guerra:5","people:fac-mn:3","fora:CAN-ZABUZA-MOMOCHI"]],"ajudar":["§Ajudar 1","Água que mata em poucos minutos","ferida","§Ajudar 4"],"atrapalhar":["Serrar os esteios da ponte de madrugada","Tem gente dormindo na fila","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","A fila da ponte guarda rosto","§Lucrar 3"],"assistir":["Ficar no convés e ver a ponte trabalhar","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":0,"key":"1-1","culture":1,"n":1,"title":"A ponte que ninguém inaugura","region":"Mar do Norte","figures":["CAN-ZABUZA-MOMOCHI","CAN-HAKU","NPC-003"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["people:fac-shino:2","heat:fac-mn:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-shino:3"]],"pior":["§Fim pior 1",["shock:guerra:5","people:fac-mn:3","fora:CAN-ZABUZA-MOMOCHI"]],"ajudar":["§Ajudar 1","Água que mata em poucos minutos","ferida","§Ajudar 4"],"atrapalhar":["Serrar os esteios da ponte de madrugada","Tem gente dormindo na fila","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","A fila da ponte guarda rosto","§Lucrar 3"],"assistir":["Ficar no convés e ver a ponte trabalhar","§Assistir 2"]}} -->
 
 ## MARCO-1-2 — As provas do barril fechado
-`cultura: Clãs de Selos (Naruto) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Clãs de Selos (Naruto) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Navios cheios de aprendizes estão chegando em {ilha}. Dizem que a prova é atravessar a baía com um barril e não perguntar o que tem dentro.
 [mestre] **Sinal:** Dezenas de barris com fita de papel esperam no cais, um para cada trio de aprendizes. {1} boceja e conta as marcas de água no casco dos barcos. Uma marca está funda demais.
 [mestre] **Se o anterior mudou 1:** Quem se salvou da ponte do norte veio torcer pelos novatos.
@@ -32,10 +32,10 @@
 [mestre] **Lucrar 3:** A pomada acaba antes do almoço. As apostas, depois do primeiro choro.
 [mestre] **Assistir 1:** Subir na muralha e torcer pelo trio mais atrapalhado
 [mestre] **Assistir 2:** O trio pior rema em círculo por meia hora. Quando acerta o rumo, a muralha toda grita.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":1,"key":"1-2","culture":1,"n":2,"title":"As provas do barril fechado","region":"Grand Line","figures":["CAN-SHIKAMARU-NARA","CAN-GAARA","CAN-KAKASHI-HATAKE","CAN-HINATA-HYUGA"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-shino:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-shino:3"]],"pior":["§Fim pior 1",["shock:ataque:4","heat:fac-gov-cp:1","ferido:CAN-GAARA"]],"ajudar":["§Ajudar 1","Um deles não gosta de ser aberto","dia","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Educado demais","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Pai de aprendiz tem mão pesada","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":1,"key":"1-2","culture":1,"n":2,"title":"As provas do barril fechado","region":"Grande Linha","figures":["CAN-SHIKAMARU-NARA","CAN-GAARA","CAN-KAKASHI-HATAKE","CAN-HINATA-HYUGA"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-shino:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-shino:3"]],"pior":["§Fim pior 1",["shock:ataque:4","heat:fac-gov-cp:1","ferido:CAN-GAARA"]],"ajudar":["§Ajudar 1","Um deles não gosta de ser aberto","dia","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Educado demais","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Pai de aprendiz tem mão pesada","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-1-3 — A chuva salgada
-`cultura: Clãs de Selos (Naruto) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Clãs de Selos (Naruto) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Em {ilha}, onde não chove nunca, uns magos sem brasão estão vendendo chuva por encomenda. A primeira gota é de graça.
 [mestre] **Sinal:** Três nuvens pequenas giram em cima dos barris vazios, amarradas por fio de luz. A gente do cais dança embaixo delas. {1} deixa um pingo cair na mão, prova e fecha a cara: tem sal.
 [mestre] **Se o anterior mudou 1:** Os clãs mandaram os melhores das provas para guardar os poços.
@@ -51,7 +51,7 @@
 [mestre] **Lucrar 3:** Vende tudo. Uma menina paga com um dente de leite, e o bando não sabe o que fazer com ele.
 [mestre] **Assistir 1:** Esperar o tempo virar, com a lona esticada
 [mestre] **Assistir 2:** O sal seca branco na lona. Ninguém dança mais.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":2,"key":"1-3","culture":1,"n":3,"title":"A chuva salgada","region":"Grand Line","figures":["CAN-GAARA","CAN-MIGHT-GUY","CAN-KAKASHI-HATAKE"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["pact:fac-shino|fac-bc"]],"melhor":["§Fim melhor 1",["paz","pact:fac-shino|fac-bc","people:fac-shino:2"]],"pior":["§Fim pior 1",["shock:ataque:7","heat:fac-bc:1"]],"ajudar":["§Ajudar 1","O porão do bando esvazia rápido","comida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Sede não esquece","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","A primeira pedra vem do fundo da fila","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":2,"key":"1-3","culture":1,"n":3,"title":"A chuva salgada","region":"Grande Linha","figures":["CAN-GAARA","CAN-MIGHT-GUY","CAN-KAKASHI-HATAKE"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["pact:fac-shino|fac-bc"]],"melhor":["§Fim melhor 1",["paz","pact:fac-shino|fac-bc","people:fac-shino:2"]],"pior":["§Fim pior 1",["shock:ataque:7","heat:fac-bc:1"]],"ajudar":["§Ajudar 1","O porão do bando esvazia rápido","comida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Sede não esquece","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","A primeira pedra vem do fundo da fila","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-1-4 — O folhetim do sábio
 `cultura: Clãs de Selos (Naruto) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -110,7 +110,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":5,"key":"1-6","culture":1,"n":6,"title":"Cinco tintas numa mesa","region":"Novo Mundo","figures":["CAN-NARUTO-UZUMAKI","CAN-GAARA","CAN-KAKASHI-HATAKE"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz","pact:fac-shino|fac-mar"]],"melhor":["§Fim melhor 1",["paz","pact:fac-shino|fac-mar","pact:fac-shino|fac-gov","people:fac-shino:4"]],"pior":["§Fim pior 1",["shock:levante:5","heat:fac-shino:2"]],"ajudar":["§Ajudar 1","Vigília sem nome e sem prêmio","dia","§Ajudar 4"],"atrapalhar":["Contar a cada velho o que o outro disse","Todos eles têm netos com faca","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","Se der errado, são cinco cobradores","§Lucrar 3"],"assistir":["Sentar no fundo e contar as canetas","§Assistir 2"]}} -->
 
 ## SEL-MAR-01 — O Selo Partido da Biblioteca Submersa
-`cultura: Clãs de Selos (Naruto) · região: North Blue · figuras: SEL-CAN-sakura-haruno, SEL-ORG-04 · coleção: SELOS_MARCOS`
+`cultura: Clãs de Selos (Naruto) · região: Mar do Norte · figuras: SEL-CAN-sakura-haruno, SEL-ORG-04 · coleção: SELOS_MARCOS`
 [mestre] **Boato:** Barqueiros contam que folhas secas boiaram intactas fora da enseada de {ilha}, trazendo tinta fresca sem dono.
 [mestre] **Sinal:** Um cofre antigo aparece na maré baixa de {ilha}; {1} confere os lacres enquanto {2} segura a lanterna contra o vento.
 [mestre] **Fim padrão 1:** Os escribas de {ilha} resgatam metade dos pergaminhos e fecham o canal até reforçar a guarda.
@@ -126,7 +126,7 @@
 [mestre] **Assistir 2:** Dá para aprender rápido como um selo limpo aguenta água salgada sem borrar.
 
 ## SEL-MAR-02 — A Trégua Seca do Canal das Dunas
-`cultura: Clãs de Selos (Naruto) · região: Grand Line · figuras: SEL-CAN-temari, SEL-ORG-09 · coleção: SELOS_MARCOS`
+`cultura: Clãs de Selos (Naruto) · região: Grande Linha · figuras: SEL-CAN-temari, SEL-ORG-09 · coleção: SELOS_MARCOS`
 [mestre] **Boato:** Dizem que a caravana da Areia em {ilha} vai suspender a troca de tecidos se a madeira de reparo continuar cara.
 [mestre] **Sinal:** Mercadores discutem de voz alta junto aos poços de {ilha}; {1} abre o leque para calar a poeira enquanto {2} confere o peso das vigas.
 [mestre] **Fim padrão 1:** As duas casas de {ilha} acertam entrega quinzenal de tábuas e sal, mantendo paz curta.
@@ -142,7 +142,7 @@
 [mestre] **Assistir 2:** Fica claro que ali quem manda mesmo é quem controla a chave do poço.
 
 ## SEL-MAR-03 — A Travessia da Chuva Sem Luz
-`cultura: Clãs de Selos (Naruto) · região: Grand Line · figuras: SEL-CAN-konan, SEL-ORG-15 · coleção: SELOS_MARCOS`
+`cultura: Clãs de Selos (Naruto) · região: Grande Linha · figuras: SEL-CAN-konan, SEL-ORG-15 · coleção: SELOS_MARCOS`
 [mestre] **Boato:** Pescadores juram que as pontes de ferro em {ilha} só abrem quando alguém entrega um bilhete dobrado em papel seco.
 [mestre] **Sinal:** A chuva pesa sobre os canos escuros de {ilha}; {1} observa as torres de cima enquanto {2} distribui capas secas aos órfãos do cais.
 [mestre] **Fim padrão 1:** Os moradores de {ilha} recebem suprimento suficiente para atravessar a cheia, mas as torres voltam a fechar.

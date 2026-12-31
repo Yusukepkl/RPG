@@ -25,7 +25,7 @@ const DRIVER = `const E = UVP_CREW_ENGINE; const ID = 'CREW-T0-combatente'; cons
   const old = () => T.tx(() => { state.crew.forEach(m => { m.joinedDay = -200; }); });
   const act = (o) => { rest(); return E.act(o); }; const offers = (key) => { rest(); return E.sceneOffers().filter(o => o.key === key); };
   const night = () => T.hour(21);
-  const sail = (days) => T.tx(() => { state.enginesV6.voyage.active = { fromLocId: 'a', toLocId: 'b', fromCode: state.islandCode, toCode: state.islandCode, fromName: 'A', toName: 'B', path: ['East Blue'], totalDays: days, daysRemaining: days, waterPerDay: 0, foodPerDay: 0, passage: null, weatherRiskPct: 0, ambushRiskPct: 0, route: 'direta', driftDays: 0, incidents: [], startedDay: 1 }; });
+  const sail = (days) => T.tx(() => { state.enginesV6.voyage.active = { fromLocId: 'a', toLocId: 'b', fromCode: state.islandCode, toCode: state.islandCode, fromName: 'A', toName: 'B', path: ['Mar do Leste'], totalDays: days, daysRemaining: days, waterPerDay: 0, foodPerDay: 0, passage: null, weatherRiskPct: 0, ambushRiskPct: 0, route: 'direta', driftDays: 0, incidents: [], startedDay: 1 }; });
   day(1);`;
 
 function boot(o = {}) {
@@ -76,7 +76,7 @@ await t('VB-03 ajudar o sonho custa de verdade, sobe a confiança, espera semana
 await t('VB-04 cada sonho pede o que lhe cabe: outra ilha, outro mar, mesa cheia, crescer ou vencer', () => {
   const r = run(boot({ crew: "['combatente']" }), `
     const miss = (dream, o) => { T.tx(() => { Object.assign(st(), { dream, open: 2, helped: 0, helpedDay: null, places: [], mark: null, wins: 0, winsUsed: 0 }, o); state.meta.berries = 9e6; state.meta.supplies = 80; }); return E.storyOf(ID).dream.missing; };
-    const out = { mapa: miss('mapa'), mapa2: miss('mapa', { places: [state.islandCode] }), mares2: miss('mares', { places: ['East Blue'] }), oficio: miss('oficio'), acerto: miss('acerto'), acerto2: miss('acerto', { wins: 1 }), terra: miss('terra') };
+    const out = { mapa: miss('mapa'), mapa2: miss('mapa', { places: [state.islandCode] }), mares2: miss('mares', { places: ['Mar do Leste'] }), oficio: miss('oficio'), acerto: miss('acerto'), acerto2: miss('acerto', { wins: 1 }), terra: miss('terra') };
     T.tx(() => { state.meta.supplies = 80; }); miss('mesa'); const s = state.meta.supplies; act({ act: 'sonho', memberId: ID }); out.food = s - state.meta.supplies; return out;`);
   assert.deepEqual(r, { mapa: null, mapa2: 'chegar a outra ilha', mares2: 'chegar a outro mar', oficio: 'subir de rank ou de estágio', acerto: 'vencer alguém à altura', acerto2: null, terra: 'uma ilha que goste do bando', food: 20 });
 });

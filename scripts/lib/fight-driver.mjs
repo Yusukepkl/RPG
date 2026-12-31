@@ -38,7 +38,7 @@ export const FIGHT_SETUP = (crew = "['combatente', 'navegador', 'medico']", star
     civil: () => tx(() => { if (!state.npcs.some(n => n.id === 'NPC-CIV-T')) state.npcs.push({ id: 'NPC-CIV-T', name: 'Dona Benta', role: 'Padeira', kind: 'civil', origin: 'Original', rank: 'E', alive: true, islandCode: state.islandCode, relationScore: 0 }); }),
     hunted: () => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.pursuit = { npcId: T.foe.id }; }),
     breath: (n) => tx(() => { state.enginesV6.combat.playerStamina = n; }),
-    poster: (valor) => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; })
+    poster: (valor) => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'Mar do Leste', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; })
   };
   tx(() => {
     state.meta.berries = 10000;

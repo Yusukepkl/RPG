@@ -3,7 +3,7 @@
 ## Resumo
 - Seis grandes marcos em ordem que conduzem torneios marciais, invasões às Ilhas do Céu e duelos no Novo Mundo.
 - Inspiram-se nas grandes viradas de Dragon Ball adaptadas a um mundo único de mar, nuvens e templos — sem espaço sideral.
-- Evoluem do Torneio do Sino Dourado no East Blue até a ameaça à Torre do Vazio e a esfera coletiva no Novo Mundo.
+- Evoluem do Torneio do Sino Dourado no Mar do Leste até a ameaça à Torre do Vazio e a esfera coletiva no Novo Mundo.
 - Cruzam diretamente com os **Povos do Céu** (`fac-ceu`), a **Marinha**, as **Oficinas da Troca** e as **Guildas de Caçadores**.
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para o capitão escolher se participa ou segue viagem.
 - Sem trilho: sem a tripulação, o desfecho padrão roda e altera fama de torneios, rotas celestes e equilíbrio marcial.
@@ -13,22 +13,22 @@
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — O Grande Torneio do Sino Dourado
-**Região:** East Blue (Porto do Sino Dourado e Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C · **Envolvidos:** **Gervásio Balbino** (civil), **Lídia Mesquita** (civil), **Ramiro Freitas** (C), **Débora Balbino** (C), **Sabino Calixto** (S, aposentado na plateia) e apostadores ligados às **Guildas de Caçadores**.
+**Região:** Mar do Leste (Porto do Sino Dourado e Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C · **Envolvidos:** **Gervásio Balbino** (civil), **Lídia Mesquita** (civil), **Ramiro Freitas** (C), **Débora Balbino** (C), **Sabino Calixto** (S, aposentado na plateia) e apostadores ligados às **Guildas de Caçadores**.
 **Antes no mundo:** Início da campanha; a Liga dos Templos abre a edição mais rica do torneio costeiro com cápsulas de Lídia Mesquita como prêmio extra.
-**Sinais antes:** *Boato:* o campeão de palco prometeu quebrar vinte telhas sem suar no domingo. *Manchete:* "TORNEIO DO SINO DOURADO LOTA DOCAS DO EAST BLUE". *No porto:* faixas amarelas e bancas de apostas ocupam cada esquina do cais.
+**Sinais antes:** *Boato:* o campeão de palco prometeu quebrar vinte telhas sem suar no domingo. *Manchete:* "TORNEIO DO SINO DOURADO LOTA DOCAS DO MAR DO LESTE". *No porto:* faixas amarelas e bancas de apostas ocupam cada esquina do cais.
 **Sem o capitão:** Um bando armado tenta roubar o cofre e as cápsulas na final; Débora Balbino e Ramiro Freitas contêm os ladrões fora das câmeras enquanto Gervásio Balbino leva os aplausos e o torneio encerra limpo.
-**Outros 2 desfechos:** (1) A fraude de Gervásio Balbino vaza no jornal e o torneio perde patrocinadores no East Blue; (2) os ladrões levam as cápsulas de Lídia Mesquita, encarecendo engenhocas no mar azul.
+**Outros 2 desfechos:** (1) A fraude de Gervásio Balbino vaza no jornal e o torneio perde patrocinadores no Mar do Leste; (2) os ladrões levam as cápsulas de Lídia Mesquita, encarecendo engenhocas no mar azul.
 **Entradas e preços:** *Ajudar:* proteger o cofre dos fundos com Débora Balbino, pagando pancadas e tempo. *Atrapalhar:* sabotar a chave de lutas para lucrar nas apostas, comprando briga com a Liga. *Lucrar:* vender comida e ingressos extras na fila, pagando multa se pego. *Assistir:* curtir a final da arquibancada.
-**O que muda depois:** A Liga dos Templos cresce em fama; Lídia Mesquita amplia oficinas de cápsulas no East Blue.
+**O que muda depois:** A Liga dos Templos cresce em fama; Lídia Mesquita amplia oficinas de cápsulas no Mar do Leste.
 
 ## Marco 2 — O exército das fitas vermelhas no cais
-**Região:** Grand Line — Paraíso (portos comerciais e rotas de oficinas) · **Faixa de rank:** B–S · **Envolvidos:** **Tito Gandra** (A), **Aldo Seixas** (A), engenheiros das **Oficinas da Troca** e uma milícia mercenária de máquinas armadas (rank B–A) financiada por cartéis.
-**Antes no mundo:** Marco 1 concluído; a milícia começa a confiscar invenções, cápsulas e mapas de ilhas-templo pela Grand Line.
-**Sinais antes:** *Boato:* navios pintados de vermelho com torres de ferro andam cobrando "pedágio técnico" no Paraíso. *Manchete:* "MILÍCIA MECÂNICA CERCA OFICINAS NA GRAND LINE". *No porto:* cápsulas vazias e engrenagens derretidas boiam junto ao trapiche.
+**Região:** Grande Linha — Paraíso (portos comerciais e rotas de oficinas) · **Faixa de rank:** B–S · **Envolvidos:** **Tito Gandra** (A), **Aldo Seixas** (A), engenheiros das **Oficinas da Troca** e uma milícia mercenária de máquinas armadas (rank B–A) financiada por cartéis.
+**Antes no mundo:** Marco 1 concluído; a milícia começa a confiscar invenções, cápsulas e mapas de ilhas-templo pela Grande Linha.
+**Sinais antes:** *Boato:* navios pintados de vermelho com torres de ferro andam cobrando "pedágio técnico" no Paraíso. *Manchete:* "MILÍCIA MECÂNICA CERCA OFICINAS NA GRANDE LINHA". *No porto:* cápsulas vazias e engrenagens derretidas boiam junto ao trapiche.
 **Sem o capitão:** Tito Gandra e Aldo Seixas desmontam a fortaleza flutuante da milícia com ajuda de alquimistas civis; o líder some nos destroços, mas o comércio de peças volta a respirar.
 **Outros 2 desfechos:** (1) A milícia toma um porto industrial e passa a cobrar imposto dobrado sobre reparos; (2) os planos das armas caem na mão da Marinha, reforçando suas fragatas.
 **Entradas e preços:** *Ajudar:* cortar os cabos da fortaleza flutuante, pagando casco chamuscado. *Atrapalhar:* vender peças à milícia por ouro alto, virando inimigo de Tito Gandra. *Lucrar:* resgatar sucata avançada dos destroços, atraindo fiscais. *Assistir:* desviar a rota para fora do canal bloqueado.
-**O que muda depois:** Tito Gandra e Aldo Seixas consolidam respeito na Grand Line; a milícia se fragmenta em pequenos grupos vingativos.
+**O que muda depois:** Tito Gandra e Aldo Seixas consolidam respeito na Grande Linha; a milícia se fragmenta em pequenos grupos vingativos.
 
 ## Marco 3 — O cerco à Torre do Vazio
 **Região:** Ilhas do Céu (Torre do Vazio, Nuvem-de-Âmbar `LOC-009` e Mirante das Pedras Flutuantes) · **Faixa de rank:** B–SS · **Envolvidos:** **Zaren** (SS), guerreiros dos **Povos do Céu** (`fac-ceu`) e uma frota rebelde de corsários celestes (rank A–S).

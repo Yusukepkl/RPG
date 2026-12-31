@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## SEL-TRP-esquadrao-kage-norte — Escolta do Cedro Frio
-`capitão: Haruo Nishimura / Capitães da Folha · navio: Vento de Cedro · mar: North Blue · tier: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
+`capitão: Haruo Nishimura / Capitães da Folha · navio: Vento de Cedro · mar: Mar do Norte · tier: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
 **Navio:** Vento de Cedro
 **Bandeira:** Bandeira verde escura com folha simples branca contornada em azul
 **Tripulação:** Batedores ágeis, médicos de campo e um escriba de selos.
@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** naruto.fandom.com/wiki/Konohagakure
 
 ## SEL-TRP-corsarios-da-nevoa-rubra — Bando da Espada Submersa
-`capitão: Genji Sakuma / Mestres da Névoa · navio: Bruma Cortante · mar: North Blue · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
+`capitão: Genji Sakuma / Mestres da Névoa · navio: Bruma Cortante · mar: Mar do Norte · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
 **Navio:** Bruma Cortante
 **Bandeira:** Pano cinza-chumbo atravessado por uma espada fina vermelha
 **Tripulação:** Espadachins renegados e barqueiros que sabem navegar sem vela aberta.
@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** naruto.fandom.com/wiki/Kirigakure
 
 ## SEL-TRP-patrulha-da-areia-dourada — Caravana Naval das Dunas
-`capitão: Layla Darwish / Batedores da Areia · navio: Grão Seco · mar: Grand Line · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
+`capitão: Layla Darwish / Batedores da Areia · navio: Grão Seco · mar: Grande Linha · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
 **Navio:** Grão Seco
 **Bandeira:** Bandeira cor de areia com três traços curvados representando o vento
 **Tripulação:** Marionetistas, vigias de leque e engenheiros de água doce.
@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** naruto.fandom.com/wiki/Uzushiogakure
 
 ## SEL-TRP-mercenarios-da-chuva — Vigias de Ferro da Chuva
-`capitão: Noriko Araki / Sentinelas da Chuva · navio: Gota Escura · mar: Grand Line · tier: SS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
+`capitão: Noriko Araki / Sentinelas da Chuva · navio: Gota Escura · mar: Grande Linha · tier: SS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_TRIPULACOES`
 **Navio:** Gota Escura
 **Bandeira:** Pano negro com nuvem pequena em vermelho apagado
 **Tripulação:** Espiões silenciosos e mensageiros de papel impermeável.

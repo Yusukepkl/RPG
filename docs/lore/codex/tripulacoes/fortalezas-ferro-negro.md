@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## FER-TRP-galera-do-falcao — Galera do Falcão
-`capitão: Hermann Voigt e Oficiais · navio: Asa Branca de Ferro · mar: North Blue · tier: SS · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
+`capitão: Hermann Voigt e Oficiais · navio: Asa Branca de Ferro · mar: Mar do Norte · tier: SS · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
 **Navio:** Asa Branca de Ferro
 **Bandeira:** Bandeira clara com silhueta simples de falcão cinzento
 **Tripulação:** Cavaleiros disciplinados, batedores e arqueiros de precisão.
@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** berserk.fandom.com/wiki/Neo_Band_of_the_Hawk
 
 ## FER-TRP-nau-de-vritannis — Nau de Vritannis
-`capitão: Capitães da Santa Sé · navio: Cruz de Ferro · mar: Grand Line · tier: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
+`capitão: Capitães da Santa Sé · navio: Cruz de Ferro · mar: Grande Linha · tier: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
 **Navio:** Cruz de Ferro
 **Bandeira:** Pano azul-escuro com cruz simples prateada
 **Tripulação:** Guardas armados, mercadores ricos e monges escrivães.
@@ -28,7 +28,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** berserk.fandom.com/wiki/Gente do Leme Dobrado
 
 ## FER-TRP-barca-da-inquisicao — Barca do Tribunal
-`capitão: Domingos Ferreira (antigo) · navio: Vela Baixa · mar: Grand Line · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
+`capitão: Domingos Ferreira (antigo) · navio: Vela Baixa · mar: Grande Linha · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
 **Navio:** Vela Baixa
 **Bandeira:** Bandeira cinzenta com chama pequena simples bordada
 **Tripulação:** Oficiais severos, guardiões de chave e escrivães.
@@ -36,7 +36,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** berserk.fandom.com/wiki/Tower_of_Conviction
 
 ## FER-TRP-escuna-de-skellig — Escuna de Skellig
-`capitão: Roderick e Aliados · navio: Folha Clara · mar: Grand Line · tier: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
+`capitão: Roderick e Aliados · navio: Folha Clara · mar: Grande Linha · tier: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
 **Navio:** Folha Clara
 **Bandeira:** Pano verde suave com pequeno ramo branco simples
 **Tripulação:** Bruxas jovens, marinheiros corteses e sobreviventes viajantes.
@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** berserk.fandom.com/wiki/Skellig
 
 ## FER-TRP-companhia-negra-mar — Companhia Negra do Mar
-`capitão: Veteranos Livres · navio: Bigorna Negra · mar: North Blue · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
+`capitão: Veteranos Livres · navio: Bigorna Negra · mar: Mar do Norte · tier: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_TRIPULACOES`
 **Navio:** Bigorna Negra
 **Bandeira:** Pano preto gasto com círculo cinza simples
 **Tripulação:** Ex-soldados, ferreiros de bordo e remadores durões.

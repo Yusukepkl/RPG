@@ -1,10 +1,10 @@
 # Personagens: Clãs de Selos (Naruto)
 
 ### Resumo das vozes
-- Guia de voz para todos os 16 personagens da seção 2.2 de `personagens-das-obras.md`, do North Blue ao Novo Mundo.
+- Guia de voz para todos os 16 personagens da seção 2.2 de `personagens-das-obras.md`, do Mar do Norte ao Novo Mundo.
 - Cada ficha preserva exatamente rank, região-base e papel do catálogo, sem criar personagens extras.
 - Nenhuma fala usa bordões conhecidos da obra; cada voz se distingue por cadência, silêncio, postura e obsessão.
-- Ninjas do North Blue falam baixo, econômicos e atentos à névoa; estrategistas e mestres da Grand Line medem palavras e tempo.
+- Ninjas do Mar do Norte falam baixo, econômicos e atentos à névoa; estrategistas e mestres da Grande Linha medem palavras e tempo.
 - Figuras do Novo Mundo carregam peso de guerra, pesquisa proibida, espionagem ou redenção sem perder naturalidade.
 - Cada bloco traz gesto característico antes da fala, o que o personagem busca agora e o assunto que evita.
 - O trato varia entre desconhecido, aliado e inimigo para dar resposta imediata ao narrador em qualquer encontro.
@@ -12,7 +12,7 @@
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem força decisão do capitão.
 - Blocos limitados a 120 palavras para consulta rápida da IA durante cenas de diálogo.
 ### Resumo das pessoas comuns
-- Oito moradores dos arquipélagos de névoa, pontes frias e dunas entre North Blue, Grand Line e Novo Mundo.
+- Oito moradores dos arquipélagos de névoa, pontes frias e dunas entre Mar do Norte, Grande Linha e Novo Mundo.
 - Mostra quem ferve fibra para papel de selo, conduz balsa na geada, ferve caldo no cais e registra manifestos em cedro.
 - Inclui duas crianças/adolescentes (11 e 16 anos), um idoso (71 anos) e dois trabalhadores de embarcações civis.
 - Seis não têm poder nem rank; dois jovens têm controle leve de chakra voltado a vigia e compressa quente.
@@ -24,154 +24,154 @@
 - Blocos de até 150 palavras feitos para a IA narradora dar rosto vivo às ilhas de selos.
 
 ## CAN-KONOHAMARU-SARUTOBI — Taro Kinoshita
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: E · região: North Blue · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: E · região: Mar do Norte · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Aprendiz barulhento de uma enseada de selos.
 **Aparência:** Humano mirrado e agitado, de pele morena clara queimada de sol, cabelo castanho espetado para trás e olhos pretos atentos. Veste camisa grossa de algodão azul-claro fechada até o colarinho, calça marrom de brim remendada nos joelhos e lenço curto de lã cinza no antebraço direito, apoiando o pé num barril vazio do trapiche.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma enseada de selos.
+Rank: E · Região: Mar do Norte · Papel: Aprendiz barulhento de uma enseada de selos.
 **Jeito:** Fala atropelada e cheia de gana; pula de assunto puxando treino, aposta de corrida e atenção dos mais velhos.
 **Gesto:** Reaperta o lenço curto no antebraço direito e apoia o pé em cima do barril vazio.
 **Quer / Evita:** Provar que já aguenta serviço pesado no trapiche / carregar embrulho fácil feito garoto de recado.
 **Trato:** Desconhecido: desafia logo pra ver se bate forte. Aliado: corre na frente sem pensar. Inimigo: encara mesmo perdendo no tamanho.
 - "Encostou hoje na barra? Me mostra um passo decente aí que eu já erro metade menos que ontem."
 - "Me chama de garoto só porque ainda tropeço em dois selos. Mês que vem eu passo os veteranos do píer."
-<!-- dados: {"_col":"NPC_BANK","_ord":25,"id":"CAN-KONOHAMARU-SARUTOBI","name":"Taro Kinoshita","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"E","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":25,"id":"CAN-KONOHAMARU-SARUTOBI","name":"Taro Kinoshita","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"E","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte"]} -->
 
 ## CAN-HAKU — Hanae Tanabe
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK · raça: SEL-RAC-02`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 2 · rank: C · região: Mar do Norte · coleção: NPC_BANK · raça: SEL-RAC-02`
 **Papel:** Fiel a um único patrão; lascas de geada e laço de nevoeiro.
 **Aparência:** Brumano jovem e esguio de pele cinza-pérola fria, escamas miúdas cintilando nos pulsos, cabelo azul-noite comprido amarrado baixo e olhos castanhos protegidos por fina membrana clara. Usa casaco longo de linho cinzento fechado por botões de osso com mangas compridas, onde cruza os dedos ao ouvir o vento da doca gelada.
 **Raça:** Brumano
 **Voz (lore nova):**
-Rank: C · Região: North Blue · Papel: Fiel a um único patrão; lascas de geada e laço de nevoeiro.
+Rank: C · Região: Mar do Norte · Papel: Fiel a um único patrão; lascas de geada e laço de nevoeiro.
 **Jeito:** Fala macia, pausada e bem-educada como neblina fina; puxa dever, raiz medicinal e calma antes do corte.
 **Gesto:** Cruza os dedos dentro das mangas compridas e inclina o rosto um pouco pro lado ao ouvir.
 **Quer / Evita:** Cobrir as costas de Genji Sakuma custe o que custar / admitir o que quer fora dessa dívida.
 **Trato:** Desconhecido: cordial e prestativo. Aliado: traz remédio sem dizer nada. Inimigo: pede licença antes de fechar o cerco.
 - "Separei raiz contra febre perto do dique. Esse vento do norte derruba quem desce do barco sem agasalho."
 - "Não guardo raiva de você, capitão. Só não posso abrir passagem enquanto meu patrão precisar de mim inteiro."
-<!-- dados: {"_col":"NPC_BANK","_ord":26,"id":"CAN-HAKU","name":"Hanae Tanabe","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":26,"id":"CAN-HAKU","name":"Hanae Tanabe","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","vigia"]} -->
 
 ## CAN-ZABUZA-MOMOCHI — Genji Sakuma
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Mar do Norte · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Espadachim desertor da névoa; mercenário de tabela cara.
 **Aparência:** Humano alto e seco de ombros caídos, pele castigada pelo sal, cabelo preto cortado rente nas laterais, olhos miúdos e cicatriz grossa cortando o lado do queixo descoberto. Veste capa encerada cor de chumbo sobre colete de couro rachado e botas pesadas de pesca, carregando nas costas um cutelo largo de abordagem preso por correia de lona.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa; mercenário de tabela cara.
+Rank: B · Região: Mar do Norte · Papel: Espadachim desertor da névoa; mercenário de tabela cara.
 **Jeito:** Fala seca, rouca e sem enfeite; mede gente em moeda, neblina e chance de sair inteiro da emboscada.
 **Gesto:** Passa o polegar pela cicatriz no queixo e ajeita o cutelo pesado de abordagem nas costas.
 **Quer / Evita:** Juntar prata bastante pra bancar a própria gente / deixar escapar qualquer afeto em voz alta.
 **Trato:** Desconhecido: quer saber quanto tem na bolsa. Aliado: cobra silêncio e serviço direito. Inimigo: ataca sem aviso longo.
 - "Diz o valor na mesa e quem tem que ir ao chão. Discurso bonito é coisa de quem nunca dormiu no gelo."
 - "Na neblina fechada você só ouve o próprio fôlego. Se a mão tremer agora, nem puxa o ferro."
-<!-- dados: {"_col":"NPC_BANK","_ord":27,"id":"CAN-ZABUZA-MOMOCHI","name":"Genji Sakuma","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":27,"id":"CAN-ZABUZA-MOMOCHI","name":"Genji Sakuma","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte"]} -->
 
 ## CAN-IRUKA-UMINO — Fumio Nakano
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 2 · rank: D · região: North Blue · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 2 · rank: D · região: Mar do Norte · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Mestre de escola costeira que segura os órfãos longe de mau negócio.
 **Aparência:** Humano de meia-idade com barriga discreta e sorriso cansado, pele morena avermelhada, cabelo castanho preso num rabo baixo meio solto e rugas fundas em volta dos olhos. Traja camisa branca manchada de giz nos punhos, avental de pano azul-ferro com bolsos de lápis e sandálias gastas, segurando um livro de chamada atado com barbante de sisal.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: D · Região: North Blue · Papel: Mestre de escola costeira que segura os órfãos longe de mau negócio.
+Rank: D · Região: Mar do Norte · Papel: Mestre de escola costeira que segura os órfãos longe de mau negócio.
 **Jeito:** Voz quente, firme e paciente; fala de rotina, erro consertado e cuidado com quem ainda tá crescendo.
 **Gesto:** Limpa o pó de giz na barra da camisa e amarra o livro de chamada com barbante de sisal.
 **Quer / Evita:** Ver os alunos vivos e fora de contrato podre / remexer no dia em que perdeu a própria família.
 **Trato:** Desconhecido: fecha a porta pros espertos. Aliado: divide sopa quente. Inimigo: planta o pé na frente dos aprendizes.
 - "Quer falar com os garotos? Passa antes na minha mesa. Ninguém recruta aluno meu com promessa de moeda fácil."
 - "Selo bom sai na calma, não no berro. Senta ali que sobrou caldo de peixe na panela da escola."
-<!-- dados: {"_col":"NPC_BANK","_ord":28,"id":"CAN-IRUKA-UMINO","name":"Fumio Nakano","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":28,"id":"CAN-IRUKA-UMINO","name":"Fumio Nakano","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"D","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","especialista"]} -->
 
 ## CAN-HINATA-HYUGA — Yumi Morita
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: SEL-RAC-05`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-05`
 **Papel:** Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
 **Aparência:** Anilada esguia de postura ereta, pele oliva clara com finos riscos naturais cor de anil descendo dos pulsos até a clavícula, cabelo castanho-escuro liso na altura das costas e olhos escuros com aro azulado discreto. Veste quimono curto de linho cor de aveia, faixa larga verde-musgo na cintura e mangas dobradas com cuidado sobre uma calça escura de viagem.
 **Raça:** Anilado
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
+Rank: B · Região: Grande Linha · Papel: Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
 **Jeito:** Fala baixa e cuidadosa que vira pedra na hora ruim; puxa atenção ao detalhe, respeito e fôlego firme.
 **Gesto:** Alisa a dobra da manga de linho e firma os pés sem tirar o olho do ponto onde o ar ondula.
 **Quer / Evita:** Seguir o próprio passo sem perder a calma / ouvir as cobranças antigas da casa onde nasceu.
 **Trato:** Desconhecido: educada e observadora. Aliado: nota ferida escondida. Inimigo: fecha a guarda sem piscar.
 - "Com licença, o fluxo perto da doca norte tá torcido. Vale olhar antes de soltar a âncora."
 - "Não procuro briga no porto. Ainda assim, não saio daqui se mexerem com quem tá atrás de mim."
-<!-- dados: {"_col":"NPC_BANK","_ord":29,"id":"CAN-HINATA-HYUGA","name":"Yumi Morita","aliases":[],"gender":"f","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":29,"id":"CAN-HINATA-HYUGA","name":"Yumi Morita","aliases":[],"gender":"f","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-ROCK-LEE — Koji Hayakawa
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Não molda chakra; vence no calo, na corrida e na força do corpo.
 **Aparência:** Humano compacto e musculoso de pele dourada de praia, cabelo preto bem curto repartido de lado, sobrancelhas retas e antebraços marcados de calo e arranhão de corda. Veste regata cinza de malha grossa, calça de algodão bege ajustada nos tornozelos e longas tiras de pano cru enroladas firme nas canelas sujas de areia molhada.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Não molda chakra; vence no calo, na corrida e na força do corpo.
+Rank: B · Região: Grande Linha · Papel: Não molda chakra; vence no calo, na corrida e na força do corpo.
 **Jeito:** Frases limpas, formais e empolgadas; conta repetição em voz alta e fala de suor, disciplina e pé no chão.
 **Gesto:** Dá um tapa seco nas tiras de pano das canelas e bate o calcanhar duas vezes nas tábuas.
 **Quer / Evita:** Alcançar quem nasceu com dom na base da rotina diária / inventar desculpa quando erra um passo.
 **Trato:** Desconhecido: saúda com respeito reto. Aliado: chama pra correr na praia. Inimigo: cai dentro sem jogo sujo.
 - "Se o tronco não racha hoje, racha amanhã depois da corrida da maré baixa. Topa aquecer no trapiche?"
 - "Não preciso de truque de selo pra ficar em pé. Segura firme e vê se sua guarda acompanha."
-<!-- dados: {"_col":"NPC_BANK","_ord":30,"id":"CAN-ROCK-LEE","name":"Koji Hayakawa","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":30,"id":"CAN-ROCK-LEE","name":"Koji Hayakawa","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-SHIKAMARU-NARA — Renzo Shimada
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Estrategista sossegado que laça o alvo pela sombra no chão.
 **Aparência:** Humano magro e meio curvado de pele parda clara, cabelo castanho-escuro puxado num coque baixo desalinhado, barba rala por fazer e olhos sonolentos que varrem o chão o tempo todo. Anda com camisa bege larga desabotoada no colarinho, colete de lona verde-seca cheio de bolsos planos e botas surradas de couro claro que empurram pedrinhas no cais.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Estrategista sossegado que laça o alvo pela sombra no chão.
+Rank: B · Região: Grande Linha · Papel: Estrategista sossegado que laça o alvo pela sombra no chão.
 **Jeito:** Fala curta, arrastada e cheia de suspiro; calcula atalho, problema que dá pra evitar e erro antes da hora.
 **Gesto:** Empurra uma pedrinha com a ponta da bota até a linha de giz e olha a sombra dos postes no cais.
 **Quer / Evita:** Encerrar a encrenca com metade do trabalho / herdar chefia numa doca onde todo mundo grita.
 **Trato:** Desconhecido: lê as saídas e a luz. Aliado: arma o plano em três linhas. Inimigo: prende antes de explicar.
 - "Que preguiça... Mais dois passos pro lado e seu pé entra na sombra do guindaste. Daí acaba a conversa."
 - "Não adianta correr pro trapiche leste. Já fechei as três saídas enquanto você escolhia a ameaça."
-<!-- dados: {"_col":"NPC_BANK","_ord":31,"id":"CAN-SHIKAMARU-NARA","name":"Renzo Shimada","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":31,"id":"CAN-SHIKAMARU-NARA","name":"Renzo Shimada","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","especialista"]} -->
 
 ## CAN-KAKASHI-HATAKE — Seiji Okada
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
 **Aparência:** Humano enxuto e relaxado de pele clara bronzeada, cabelo grisalho curto e arrepiado pelo vento, rosto inteiro à mostra com marca fina acima da sobrancelha direita e expressão meio entediada. Usa jaqueta marinho surrada com fivelas de latão, calça cinza de lã fina e mochila leve de correia larga enquanto mastiga um talo de canela no trapiche.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
+Rank: S · Região: Grande Linha · Papel: Mestre de grupo veterano que copia truques e selos alheios de olho vivo.
 **Jeito:** Fala mole e cheia de desculpa boba até o caldo entornar; vira frio e preciso quando o bando corre risco.
 **Gesto:** Mastiga um talo de canela, passa a mão no cabelo grisalho curto e aperta a fivela da mochila.
 **Quer / Evita:** Voltar pro porto com toda a equipe inteira / passar perto do paredão onde deixou nomes gravados.
 **Trato:** Desconhecido: sorri torto e observa. Aliado: cobre a falha sem dar lição comprida. Inimigo: corta o ritmo no primeiro golpe.
 - "Cheguei atrasado porque uma carroça de peixe tombou na rampa. Agora conta curto: quem trancou a saída?"
 - "Quem vende o próprio bando por bolsa de prata não fecha duas travessias. Pensa antes de sacar."
-<!-- dados: {"_col":"NPC_BANK","_ord":32,"id":"CAN-KAKASHI-HATAKE","name":"Seiji Okada","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":32,"id":"CAN-KAKASHI-HATAKE","name":"Seiji Okada","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-MIGHT-GUY — Takeshi Oshiro
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-01`
 **Papel:** Lutador de corpo puro, rival de aposta antiga de Seiji Okada.
 **Aparência:** Humano largo de peito e costas, pele morena forte, barba curta cerrada, cabelo preto ondulado com fios brancos nas têmporas e dentes largos expostos num riso aberto. Traja camisa de pescador com mangas arregaçadas acima do bíceps, cinto grosso de couro marrom, calça resistente de brim preto e ataduras firmes enroladas nos pulsos.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival de aposta antiga de Seiji Okada.
+Rank: S · Região: Grande Linha · Papel: Lutador de corpo puro, rival de aposta antiga de Seiji Okada.
 **Jeito:** Voz alta, orgulhosa e franca de estivador feliz; puxa vigor, disputa justa e orgulho de aguentar mais uma.
 **Gesto:** Estala as ataduras dos pulsos uma contra a outra e solta um riso grave que balança a lanterna.
 **Quer / Evita:** Empurrar novato pra cima e ganhar a revanche contra Seiji Okada / carregar birra depois de luta limpa.
 **Trato:** Desconhecido: aperta o ombro e anima. Aliado: segura a viga se precisar. Inimigo: solta o punho reto sem freio.
 - "Aí sim, postura de quem aguenta mar grosso! Com esse fôlego não tem embarcadouro que te derrube."
 - "Se o acordo morreu e tem gente comum no meio do fogo, só o punho limpo resolve. Fica firme."
-<!-- dados: {"_col":"NPC_BANK","_ord":33,"id":"CAN-MIGHT-GUY","name":"Takeshi Oshiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":33,"id":"CAN-MIGHT-GUY","name":"Takeshi Oshiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-GAARA — Nabil Darwish
-`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SEL-RAC-04`
+`original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-04`
 **Papel:** Chefe de porto árido que move areia e cascalho fino com a mão.
 **Aparência:** Argilense enxuto e firme de pele cor de tijolo seco, placas ásperas discretas nos cotovelos e costas das mãos, cabelo castanho grosso bem curto sem grão de poeira e olhos cor de âmbar parado. Veste túnica cor de areia limpa sob manto fino bordô sem mangas, turbante solto no pescoço e um alforje redondo de couro escuro preso na cintura.
 **Raça:** Argilense
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Chefe de porto árido que move areia e cascalho fino com a mão.
+Rank: S · Região: Grande Linha · Papel: Chefe de porto árido que move areia e cascalho fino com a mão.
 **Jeito:** Frases curtíssimas, baixas e paradas; fala de água racionada, abrigo de pé e o custo de cada erro.
 **Gesto:** Mantém a mão parada sobre o alforje de couro na cintura enquanto um fio de areia seca gira no tornozelo.
 **Quer / Evita:** Garantir água e paz justa pra cidadela / voltar ao tempo em que queria queimar o porto inteiro.
 **Trato:** Desconhecido: calado até ver o que faz. Aliado: palavra reta sem rodeio. Inimigo: fecha um muro de areia em volta.
 - "Aqui cada balde de água vale prata. Respeita as comportas e o povo que seu casco sai inteiro."
 - "A areia já sobe antes de eu mandar. Melhor não medir quanta paciência ainda sobrou no cais."
-<!-- dados: {"_col":"NPC_BANK","_ord":34,"id":"CAN-GAARA","name":"Nabil Darwish","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":34,"id":"CAN-GAARA","name":"Nabil Darwish","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-KISAME-HOSHIGAKI — Daigo Mizuno
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Novo Mundo · coleção: NPC_BANK · raça: SEL-RAC-02`
@@ -262,15 +262,15 @@ Rank: SSS · Região: Novo Mundo · Papel: Jovem líder de porto que carrega um 
 <!-- dados: {"_col":"NPC_BANK","_ord":40,"id":"CAN-NARUTO-UZUMAKI","name":"Yuto Akiyama","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-003 — Kaori Takeda
-`cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Selador · estágio: 4 · rank: A · região: North Blue · local: LOC-003 · coleção: NPC_BANK · raça: SEL-RAC-05`
+`cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Selador · estágio: 4 · rank: A · região: Mar do Norte · local: LOC-003 · coleção: NPC_BANK · raça: SEL-RAC-05`
 **Papel:** Anciã shinobi de Névoa-Tinta, guardiã de pergaminhos selados.
 **Aparência:** Anilada idosa de estatura baixa e coluna reta, pele macia com rugas finas e sulcos cor de musgo antigo marcando têmporas e antebraços, cabelo branco enrolado com grampo de cedro. Veste capa acolchoada cor de chumbo sobre quimono escuro de mangas ajustadas e carrega no peito um estojo cilíndrico de madeira escura amarrado com cordão encerado.
 **Raça:** Anilado
-<!-- dados: {"_col":"NPC_BANK","_ord":164,"id":"NPC-003","name":"Kaori Takeda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"A","regionBase":"North Blue","locId":"LOC-003","place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":164,"id":"NPC-003","name":"Kaori Takeda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"A","regionBase":"Mar do Norte","locId":"LOC-003","place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","especialista"]} -->
 
 ## pessoa-hideo-tanaka — Hideo Tanaka
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 71 anos; Fabricante de papel de selo; Arquipélago de Névoa-Tinta (North Blue); Sem poder (—)
+ID: a definir; 71 anos; Fabricante de papel de selo; Arquipélago de Névoa-Tinta (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã ferve fibras; tarde seca folhas no telheiro; noite confere pedidos; madrugada dorme junto ao braseiro.
 **Quer/Teme:** Manter o papel puro da família; tinta falsa manchar o nome da oficina.
 **Segredo/Laço:** Grava marca d'água de gaivota em folha boa; avô de Satsuki Ono.
@@ -282,11 +282,11 @@ ID: a definir; 71 anos; Fabricante de papel de selo; Arquipélago de Névoa-Tint
 **Papel:** Fabricante de papel de selo; quer manter o papel puro da família.
 **Aparência:** Humano idoso e curvado pelo ofício, pele enrugada de quem vive perto de tacho quente, cabelo ralo branco, barba curta parada e dedos manchados de fibra fervida e anil velho. Veste camisa grossa de cânhamo marrom com mangas presas por barbante, avental comprido de lona úmida e tamancos secos junto ao braseiro do telheiro.
 **Raça:** Humano das Pontes
-<!-- dados: {"_col":"WORLD_FOLK","_ord":8,"id":"PESSOA-HIDEO-TANAKA","name":"Hideo Tanaka","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de papel de selo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":8,"id":"PESSOA-HIDEO-TANAKA","name":"Hideo Tanaka","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de papel de selo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-mikael-fujimoto — Badalada de Cais Limpo Fujimoto
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (North Blue); Sem poder (—)
+ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã raspa gelo da proa; tarde cruza o canal; noite aquece os pés na taverna; madrugada vigia amarras.
 **Quer/Teme:** Quitar a última parcela da balsa; perder o rumo na névoa grossa.
 **Segredo/Laço:** Reconhece cada pedra do canal pelo eco do remo; compadre de Yoko Hayashi.
@@ -298,11 +298,11 @@ ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (North
 **Papel:** Barqueiro de balsa civil; quer quitar a última parcela da balsa.
 **Aparência:** Humano troncudo e calmo de pele rosada pelo vento frio, cabelo castanho crespo salpicado de fios brancos sob gorro de lã escura, ombros largos e mãos grossas calejadas pelo remo. Usa casaco pesado de feltro verde-garrafa com remendos nos cotovelos, calça grossa dobrada acima da bota de borracha e cachecol gasto de algodão cinza.
 **Raça:** Humano das Pontes
-<!-- dados: {"_col":"WORLD_FOLK","_ord":9,"id":"PESSOA-MIKAEL-FUJIMOTO","name":"Badalada de Cais Limpo Fujimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":9,"id":"PESSOA-MIKAEL-FUJIMOTO","name":"Badalada de Cais Limpo Fujimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-satsuki-ono — Satsuki Ono
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 11 anos; Entregadora de recados; Arquipélago de Névoa-Tinta (North Blue); Sem poder (—)
+ID: a definir; 11 anos; Entregadora de recados; Arquipélago de Névoa-Tinta (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã empilha folhas com o avô; tarde leva bilhetes nos telhados baixos; noite treina pincel; madrugada dorme cedo.
 **Quer/Teme:** Dobrar pássaros de papel que voem longe; derrubar pacote na poça.
 **Segredo/Laço:** Pinta barquinhos vermelhos em muros escondidos; neta de Hideo Tanaka.
@@ -314,27 +314,27 @@ ID: a definir; 11 anos; Entregadora de recados; Arquipélago de Névoa-Tinta (No
 **Papel:** Entregadora de recados; quer dobrar pássaros de papel que voem longe.
 **Aparência:** Humana pequena de bochechas rosadas pelo frio do cais, cabelo preto curto preso por um cordão sujo de tinta e olhos curiosos. Usa túnica fechada de algodão cinza sob colete acolchoado amarelo-mostarda, calça comprida escura, botas de lona e embrulho pequeno de pano oleado segurado firme nos braços enquanto para no degrau baixo da oficina.
 **Raça:** Humano das Pontes
-<!-- dados: {"_col":"WORLD_FOLK","_ord":10,"id":"PESSOA-SATSUKI-ONO","name":"Satsuki Ono","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"entregadora de recados","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":10,"id":"PESSOA-SATSUKI-ONO","name":"Satsuki Ono","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"entregadora de recados","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-tomoaki-abe — Tomoaki Abe
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-06`
-ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (North Blue); Chakra (est. 1, passos leves); Rank: D
+ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (Mar do Norte); Chakra (est. 1, passos leves); Rank: D
 **Rotina:** Manhã corre na escadaria; tarde vigia barcos no cais; noite come arroz com peixe; madrugada treina equilíbrio.
 **Quer/Teme:** Passar na prova de escolta da Ordem; falhar na primeira ronda real.
 **Segredo/Laço:** Esconde caderno de poemas bobos sob o colchão; primo de Eiji Morimoto.
 **Costume:** Faz três sinais rápidos de mão para aquecer os dedos no gelo.
 **Pedido/Sem ajuda:** Botas de sola seca; escorrega na prova e precisa esperar meses pela próxima.
-**Após Marco 2 (Exames do cais fechado):** É chamado para escoltar suprimentos rumo à Grand Line.
+**Após Marco 2 (Exames do cais fechado):** É chamado para escoltar suprimentos rumo à Grande Linha.
 - "Mantém a prancha firme que preciso anotar o barco antes do sino."
 - "Não parece muito ainda, mas já subo aquele mastro sem fazer barulho."
 **Papel:** Aprendiz de vigia; quer passar na prova de escolta da Ordem.
 **Aparência:** Garapeno esguio de tronco curto, pele lisa cor de oliva acinzentado, braços compridos com almofadas ásperas nos dedos e cabelo castanho liso cortado baixo. Usa jaqueta simples fechada de lã azul-ardósia sobre camisa de gola alta, calça de brim escuro sem rasgo e botas velhas de sola gasta, parado junto ao corrimão da escadaria com o caderno no bolso.
 **Raça:** Garapeno
-<!-- dados: {"_col":"WORLD_FOLK","_ord":11,"id":"PESSOA-TOMOAKI-ABE","name":"Tomoaki Abe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de vigia","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"anda sem fazer barulho, mesmo em telha solta","regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":11,"id":"PESSOA-TOMOAKI-ABE","name":"Tomoaki Abe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de vigia","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"anda sem fazer barulho, mesmo em telha solta","regionBase":"Mar do Norte","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-yoko-hayashi — Yoko Hayashi
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 49 anos; Dona de barraca de caldo; Ponte da Geada Cinzenta (North Blue); Sem poder (—)
+ID: a definir; 49 anos; Dona de barraca de caldo; Ponte da Geada Cinzenta (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã ferve ossos de peixe; tarde serve tigelas no cais; noite limpa panelas; madrugada descansa atrás do balcão.
 **Quer/Teme:** Manter o caldo barato para barqueiros; lenha dobrar de preço no inverno.
 **Segredo/Laço:** Deixa tigela quente atrás da porta para um desertor jovem; comadre de Badalada de Cais Limpo Fujimoto.
@@ -346,11 +346,11 @@ ID: a definir; 49 anos; Dona de barraca de caldo; Ponte da Geada Cinzenta (North
 **Papel:** Dona de barraca de caldo; quer manter o caldo barato para barqueiros.
 **Aparência:** Humana madura e firme de rosto redondo, pele clara sempre vermelha do vapor da panela, cabelo preto com mechas grisalhas preso em rede de pano e braços fortes. Veste blusa escura de mangas dobradas, avental listrado de brim cru salpicado de gengibre e sandálias de corda enquanto limpa o balcão com pano limpo.
 **Raça:** Humano das Pontes
-<!-- dados: {"_col":"WORLD_FOLK","_ord":12,"id":"PESSOA-YOKO-HAYASHI","name":"Yoko Hayashi","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de barraca de caldo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":49,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":12,"id":"PESSOA-YOKO-HAYASHI","name":"Yoko Hayashi","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de barraca de caldo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":49,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-eiji-morimoto — Eiji Morimoto
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 33 anos; Piloto de barcaça fluvial; Reino das Dunas de Areia Viva (Grand Line); Sem poder (—)
+ID: a definir; 33 anos; Piloto de barcaça fluvial; Reino das Dunas de Areia Viva (Grande Linha); Sem poder (—)
 **Rotina:** Manhã checa comporta; tarde leva tâmaras pelas eclusas; noite cobre o casco; madrugada dorme sob lona.
 **Quer/Teme:** Comprar moinho pequeno; o rio baixar e encalhar a safra.
 **Segredo/Laço:** Sabe de nascente rasa fora do mapa; primo de Tomoaki Abe.
@@ -362,11 +362,11 @@ ID: a definir; 33 anos; Piloto de barcaça fluvial; Reino das Dunas de Areia Viv
 **Papel:** Piloto de barcaça fluvial; quer comprar moinho pequeno.
 **Aparência:** Humano magro e seco de pele muito tostada pelo sol do rio, sobrancelhas espessas cheias de poeira clara, cabelo preto aparado sob pano claro dobrado na cabeça e antebraços riscados de corda seca. Traja túnica leve de algodão cru, pano de linho solto sobre o queixo e boca, calça larga cinza e sandálias baixas de couro duro junto ao guincho da comporta.
 **Raça:** Humano das Pontes
-<!-- dados: {"_col":"WORLD_FOLK","_ord":13,"id":"PESSOA-EIJI-MORIMOTO","name":"Eiji Morimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça fluvial","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Reino das Dunas de Areia Viva","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":13,"id":"PESSOA-EIJI-MORIMOTO","name":"Eiji Morimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça fluvial","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grande Linha","locId":null,"place":"Reino das Dunas de Areia Viva","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Grande Linha"]} -->
 
 ## pessoa-noemi-shimizu — Noemi Shimizu
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (North Blue); Chakra (est. 1, compressa quente); Rank: D
+ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (Mar do Norte); Chakra (est. 1, compressa quente); Rank: D
 **Rotina:** Manhã colhe ervas; tarde troca curativos; noite tritura raízes; madrugada atende emergências do cais.
 **Quer/Teme:** Montar enfermaria com telhado seco; faltar remédio em febre de inverno.
 **Segredo/Laço:** Trata feridos de qualquer bandeira sem anotar nome; irmã de Kojiro Saito.
@@ -378,7 +378,7 @@ ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (North Blue); Ch
 **Papel:** Curandeira de ervas; quer montar enfermaria com telhado seco.
 **Aparência:** Humana de porte leve e olhar desperto, pele morena com olheiras suaves de plantão noturno, cabelo castanho ondulado preso atrás com fita de algodão verde e pulsos protegidos por panos mornos. Usa vestido prático de linho claro sobre calça de tecido macio, bolsa larga de couro com vidros vazios a tiracolo e avental escuro manchado de raiz moída.
 **Raça:** Humano das Pontes
-<!-- dados: {"_col":"WORLD_FOLK","_ord":14,"id":"PESSOA-NOEMI-SHIMIZU","name":"Noemi Shimizu","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"curandeira de ervas","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"aquece uma compressa só com as palmas","regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":26,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":14,"id":"PESSOA-NOEMI-SHIMIZU","name":"Noemi Shimizu","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"curandeira de ervas","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"aquece uma compressa só com as palmas","regionBase":"Mar do Norte","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":26,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-kojiro-saito — Kojiro Saito
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
@@ -387,7 +387,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Quer/Teme:** Salvar arquivos civis longe de guerra; incêndio apagar décadas de registros.
 **Segredo/Laço:** Copia nomes de navios sumidos para avisar famílias; irmão de Noemi Shimizu.
 **Costume:** Usa tinta vulcânica resistente ao sal e carimbo de cera verde.
-**Pedido/Sem ajuda:** Levar carta lacrada à irmã no North Blue; fica meses sem notícias dela.
+**Pedido/Sem ajuda:** Levar carta lacrada à irmã no Mar do Norte; fica meses sem notícias dela.
 **Após Marco 5 (Cerco da Vila do Sol Selado):** Passa semanas secando prateleiras sob as pontes partidas.
 - "Sem carimbo de entrada você não cruza a ponte, capitão."
 - "O Novo Mundo engole gente todo dia; pelo menos os nomes eu guardo direito."
@@ -397,7 +397,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 <!-- dados: {"_col":"WORLD_FOLK","_ord":15,"id":"PESSOA-KOJIRO-SAITO","name":"Kojiro Saito","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"escriba portuário","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Arquipélago da Vila do Sol Selado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## SEL-CAN-sakura-haruno — Kana Watanabe
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: A · região: Mar do Norte · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros))
 **Ilha:** Vila da Folha Oculta (Enseada dos Cedros)
 **Facção:** Vilas da Folha Costeira
@@ -414,9 +414,9 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-tsunade — Mieko Sakamoto
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON · raça: SEL-RAC-01`
-**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grand Line)
-**Ilha:** Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grand Line
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grande Linha · coleção: SELOS_CANON · raça: SEL-RAC-01`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grande Linha)
+**Ilha:** Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grande Linha
 **Facção:** Mesa dos Cinco Cais
 **Classe e poder:** Líder/Médico · Chakra médico e força de quebra-mar
 **Aparência:** Mulher madura e forte de pele clara com sardas nos antebraços, cabelo castanho-grisalho cortado na altura dos ombros e preso com grampo de osso. Veste blusa branca de mangas dobradas sob colete azul-marinho e apoia o cotovelo num balcão de cedro ao lado de uma garrafa de barro.
@@ -431,7 +431,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-minato-namikaze — Haruo Nishimura
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Mar do Norte · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros))
 **Ilha:** Vila da Folha Oculta (Enseada dos Cedros)
 **Facção:** Mesa dos Cinco Cais
@@ -465,7 +465,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-tobirama-senju — Satoshi Morikawa
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Mar do Norte · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
 **Ilha:** Vila da Folha Oculta
 **Facção:** Memória da Folha Antiga
@@ -516,7 +516,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-pain-nagato — Eizo Tsuchiya
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Grand Line · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Grande Linha · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
 **Ilha:** Costa da Chuva Eterna
 **Facção:** Irmandade do Saco de Cinzas
@@ -533,7 +533,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-konan — Noriko Araki
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grande Linha · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
 **Ilha:** Costa da Chuva Eterna
 **Facção:** Irmandade do Saco de Cinzas
@@ -567,7 +567,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-sasori — Shunpei Fujimoto
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: S · região: Grand Line · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: S · região: Grande Linha · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Porto da Areia Seca (desertor))
 **Ilha:** Porto da Areia Seca (desertor)
 **Facção:** Irmandade do Saco de Cinzas
@@ -618,7 +618,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-mei-terumi — Fumika Shimizu
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: SS · região: Mar do Norte · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Ilhas da Névoa Fria)
 **Ilha:** Ilhas da Névoa Fria
 **Facção:** Ilhas da Névoa Fria
@@ -652,7 +652,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-neji-hyuga — Ryohei Morita
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: A · região: Mar do Norte · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
 **Ilha:** Vila da Folha Oculta
 **Facção:** Linhagens dos Olhos Antigos
@@ -669,7 +669,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-CAN-temari — Layla Darwish
-`original: sim · cultura: Clãs de Selos (Naruto) · rank: A · região: Grand Line · coleção: SELOS_CANON · raça: SEL-RAC-01`
+`original: sim · cultura: Clãs de Selos (Naruto) · rank: A · região: Grande Linha · coleção: SELOS_CANON · raça: SEL-RAC-01`
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Porto da Areia Seca)
 **Ilha:** Porto da Areia Seca
 **Facção:** Portos da Areia Seca
@@ -703,8 +703,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** criação do jogo
 
 ## SEL-ORG-01 — Hideo Tinta-Verde
-`idade: 32 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Escriba de selos portuários · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Escriba de selos portuários · Vila da Folha Oculta (North Blue)
+`idade: 32 · cultura: Clãs de Selos (Naruto) · rank: C · região: Mar do Norte · profissão: Escriba de selos portuários · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Escriba de selos portuários · Vila da Folha Oculta (Mar do Norte)
 **Aparência:** Homem magro de pele clara, cabelo preto curto liso e óculos finos pendurados num cordão de pano. Veste colete verde gasto sobre camisa clara manchada de tinta azul nos pulsos, carregando pincéis secos no bolso lateral em frente a estantes cheias de pergaminhos enrolados.
 **Raça:** Humano das Pontes
 **Voz:** Calmo e detalhista; confere se o lacre secou antes de entregar.
@@ -716,8 +716,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Esconde uma cópia antiga de um mapa do Redemoinho sob a bancada.
 
 ## SEL-ORG-02 — Kana Folha-Baixa
-`idade: 15 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Aprendiz de papelaria impermeável · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Aprendiz de papelaria impermeável · Ilha da Folha Fria (North Blue)
+`idade: 15 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Mar do Norte · profissão: Aprendiz de papelaria impermeável · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Aprendiz de papelaria impermeável · Ilha da Folha Fria (Mar do Norte)
 **Aparência:** Adolescente esguia de pele clara, cabelo castanho preso em rabo curto com fita verde e dedos manchados de resina clara. Veste blusa simples clara, avental longo cinzento e sandálias de corda, segurando pilhas de folhas secas num pátio de bambu arejado sob sol ameno.
 **Raça:** Humano das Pontes
 **Voz:** Esforçada e tímida com estranhos; ganha voz quando fala de papel.
@@ -729,8 +729,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Recolhe aparas boas para ensinar crianças menores a escrever.
 
 ## SEL-ORG-03 — Taro Remo-Curto
-`idade: 44 · cultura: Clãs de Selos (Naruto) · rank: D · região: North Blue · profissão: Barqueiro de neblina · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Barqueiro de neblina · Ponte da Geada Cinzenta (North Blue)
+`idade: 44 · cultura: Clãs de Selos (Naruto) · rank: D · região: Mar do Norte · profissão: Barqueiro de neblina · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Barqueiro de neblina · Ponte da Geada Cinzenta (Mar do Norte)
 **Aparência:** Homem largo de pele parda pelo frio, barba rala grisalha e touca de lã escura cobrindo as orelhas. Veste capa grossa cinza impermeável e luvas de couro velhas, segurando um remo longo apoiado num bote simples de madeira escura cercado por bruma baixa.
 **Raça:** Humano das Pontes
 **Voz:** Ranzinza mas prestativo; nunca rema fora do ritmo da maré.
@@ -742,8 +742,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Conduziu fugitivos sem cobrar nas noites mais geladas.
 
 ## SEL-ORG-04 — Yumi Semente
-`idade: 29 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Arquivista de registros antigos · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Arquivista de registros antigos · Vila da Folha Oculta (North Blue)
+`idade: 29 · cultura: Clãs de Selos (Naruto) · rank: C · região: Mar do Norte · profissão: Arquivista de registros antigos · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Arquivista de registros antigos · Vila da Folha Oculta (Mar do Norte)
 **Aparência:** Mulher de estatura média e pele clara, cabelo preto liso preso por grampo de osso simples e olhar muito atento. Veste quimono discreto azul-escuro com mangas presas por cordão branco, carregando um pequeno baú selado diante de escadas de pedra úmidas ao entardecer.
 **Raça:** Humano das Pontes
 **Voz:** Polida e rigorosa; não aceita mão suja perto de livro antigo.
@@ -755,8 +755,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Anotou os nomes verdadeiros de antigos exilados do Redemoinho.
 
 ## SEL-ORG-05 — Shinji Pedra-Alta
-`idade: 51 · cultura: Clãs de Selos (Naruto) · rank: D · região: North Blue · profissão: Carpinteiro de pontes de cedro · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Carpinteiro de pontes de cedro · Arquipélago de Névoa-Tinta (North Blue)
+`idade: 51 · cultura: Clãs de Selos (Naruto) · rank: D · região: Mar do Norte · profissão: Carpinteiro de pontes de cedro · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Carpinteiro de pontes de cedro · Arquipélago de Névoa-Tinta (Mar do Norte)
 **Aparência:** Homem sólido de pele clara queimada de vento, cabelo cinzento curto e mãos grandes calejadas. Veste camisa marrom reforçada, colete simples de lona e cinto com martelo e esquadro, inspecionando uma viga de cedro clara ao lado de cordas grossas sobre o canal.
 **Raça:** Humano das Pontes
 **Voz:** Franco e pausado; elogia trabalho firme e detesta gambiarra.
@@ -768,8 +768,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Manteve de pé uma passarela velha usando madeira própria.
 
 ## SEL-ORG-06 — Rina Bruma-Alta
-`idade: 38 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Guia de navegação cega · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Guia de navegação cega · Ilhas da Névoa Fria (North Blue)
+`idade: 38 · cultura: Clãs de Selos (Naruto) · rank: B · região: Mar do Norte · profissão: Guia de navegação cega · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Guia de navegação cega · Ilhas da Névoa Fria (Mar do Norte)
 **Aparência:** Mulher alta de pele clara, cabelo azulado muito escuro preso curto e lenço cinza amarrado no pescoço. Veste capa pesada impermeável sobre roupa de lã e botas altas escuras, segurando uma pequena campainha de bronze na proa diante de paredões cinzas sumindo no nevoeiro.
 **Raça:** Humano das Pontes
 **Voz:** Seca e precisa; conta distância em segundos de silêncio.
@@ -781,8 +781,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Guia botes de famílias perseguidas longe dos olhos da patrulha.
 
 ## SEL-ORG-07 — Juzo Dente-de-Sal
-`idade: 46 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Ferreiro de lâminas frias · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Ferreiro de lâminas frias · Ilhas da Névoa Fria (North Blue)
+`idade: 46 · cultura: Clãs de Selos (Naruto) · rank: B · região: Mar do Norte · profissão: Ferreiro de lâminas frias · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Ferreiro de lâminas frias · Ilhas da Névoa Fria (Mar do Norte)
 **Aparência:** Homem robusto de pele pálida, cicatriz fina no queixo e cabelo preto raspado curto. Veste avental grosso de couro escuro sobre camisa de pano cru e faixas nos braços, segurando um martelo simples junto a uma tina de água gelada e aço cinzento.
 **Raça:** Humano das Pontes
 **Voz:** Grosso e econômico; detesta conversa comprida sem encomenda.
@@ -794,8 +794,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Aprendeu a têmpera fria com um antigo sobrevivente dos sete espadachins.
 
 ## SEL-ORG-08 — Harumi Chá-de-Sal
-`idade: 66 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Anciã ervanária da vila · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Anciã ervanária da vila · Bosque do Sapo Antigo (North Blue)
+`idade: 66 · cultura: Clãs de Selos (Naruto) · rank: C · região: Mar do Norte · profissão: Anciã ervanária da vila · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Anciã ervanária da vila · Bosque do Sapo Antigo (Mar do Norte)
 **Aparência:** Senhora baixa de pele clara enrugada, cabelo branco em coque baixo com pente de madeira e sorriso gentil calmo. Veste quimono verde-musgo forrado e avental bege com bolsos de ervas secas, mexendo uma tigela de barro quente em varanda cercada por musgo verde.
 **Raça:** Humano das Pontes
 **Voz:** Doce e firme; dá sermão como quem oferece sopa quente.
@@ -807,8 +807,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Conhece receitas antigas contra veneno de cobra da Floresta.
 
 ## SEL-ORG-09 — Samir Areia-Limpa
-`idade: 42 · cultura: Clãs de Selos (Naruto) · rank: C · região: Grand Line · profissão: Engenheiro de poços e comportas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Engenheiro de poços e comportas · Porto da Areia Seca (Grand Line)
+`idade: 42 · cultura: Clãs de Selos (Naruto) · rank: C · região: Grande Linha · profissão: Engenheiro de poços e comportas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Engenheiro de poços e comportas · Porto da Areia Seca (Grande Linha)
 **Aparência:** Homem alto e magro de pele morena clara, barba curta escura e turbante bege enrolado com cuidado. Veste túnica clara de algodão grosso, cinto cheio de pequenas chaves de bronze e botas baixas, inspecionando um bico de metal sobre canal de barro seco sob sol limpo.
 **Raça:** Humano das Pontes
 **Voz:** Prático e cansado; defende a água acima de qualquer lucro.
@@ -820,8 +820,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Desvia água limpa de madrugada para hortas de famílias pobres.
 
 ## SEL-ORG-10 — Naila Fio-de-Ouro
-`idade: 30 · cultura: Clãs de Selos (Naruto) · rank: B · região: Grand Line · profissão: Construtora de marionetes civis · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Construtora de marionetes civis · Porto da Areia Seca (Grand Line)
+`idade: 30 · cultura: Clãs de Selos (Naruto) · rank: B · região: Grande Linha · profissão: Construtora de marionetes civis · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Construtora de marionetes civis · Porto da Areia Seca (Grande Linha)
 **Aparência:** Mulher esguia de pele bronzeada, cabelo preto comprido em trança grossa e olhos castanhos vivos. Veste blusa escura ajustada, calça clara com joelheiras de couro e luvas sem dedos, ajustando um pequeno dedo articulado de madeira sobre mesa cheia de ferramentas finas.
 **Raça:** Humano das Pontes
 **Voz:** Rápida e orgulhosa; explica tudo usando movimento de mãos.
@@ -833,8 +833,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Conserta brinquedos quebrados das crianças do bairro de graça.
 
 ## SEL-ORG-11 — Fares Vento-Curto
-`idade: 11 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Grand Line · profissão: Corredor de pipas e sinais · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Corredor de pipas e sinais · Reino das Dunas de Areia Viva (Grand Line)
+`idade: 11 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Grande Linha · profissão: Corredor de pipas e sinais · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Corredor de pipas e sinais · Reino das Dunas de Areia Viva (Grande Linha)
 **Aparência:** Menino ágil de pele morena, cabelo preto curto e sorriso aberto com olhos atentos. Veste túnica bege larga comum, calção simples e sandálias de corda gasta, segurando um carretel grande de madeira diante de muralhas claras de barro sob céu azul seco.
 **Raça:** Humano das Pontes
 **Voz:** Curioso e energético; manda recados usando cor de pipa.
@@ -846,8 +846,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Descobriu uma fresta onde o vento sopra frio mesmo ao meio-dia.
 
 ## SEL-ORG-12 — Kenji Cerca-Fechada
-`idade: 37 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Vigia dos portões da Floresta · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Vigia dos portões da Floresta · Floresta da Morte (North Blue)
+`idade: 37 · cultura: Clãs de Selos (Naruto) · rank: B · região: Mar do Norte · profissão: Vigia dos portões da Floresta · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Vigia dos portões da Floresta · Floresta da Morte (Mar do Norte)
 **Aparência:** Homem forte de pele clara, cabelo preto curto com pequena cicatriz na sobrancelha e expressão séria. Veste colete escuro reforçado com braçadeiras de pano grosso e botas altas de lama seca, apoiando a mão numa corrente pesada junto ao portão de ferro cercado por árvores imensas.
 **Raça:** Humano das Pontes
 **Voz:** Seco e atento; nunca deixa novato passar sem conferir bolsa.
@@ -859,8 +859,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Salvou dois meninos perdidos sem anotar punição no livro.
 
 ## SEL-ORG-13 — Sora Tinteiro
-`idade: 23 · cultura: Clãs de Selos (Naruto) · rank: D · região: North Blue · profissão: Ilustradora e batedora de tinta · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Ilustradora e batedora de tinta · Vila da Folha Oculta (North Blue)
+`idade: 23 · cultura: Clãs de Selos (Naruto) · rank: D · região: Mar do Norte · profissão: Ilustradora e batedora de tinta · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Ilustradora e batedora de tinta · Vila da Folha Oculta (Mar do Norte)
 **Aparência:** Jovem adulta de pele clara, cabelo preto curto desfiado e sorriso discreto com mancha cinza no punho. Veste jaqueta clara simples com bolsos largos de papel e calça escura leve, segurando um pequeno caderno aberto em rua calma com árvores ao fundo.
 **Raça:** Humano das Pontes
 **Voz:** Observadora e irônica; desenha enquanto conversa.
@@ -872,8 +872,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Desenhou rostos de espiões e ajudou a guarda sem assinar o nome.
 
 ## SEL-ORG-14 — Daiki Cão-Velho
-`idade: 56 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Criador de cães de pista · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Criador de cães de pista · Ilha da Folha Fria (North Blue)
+`idade: 56 · cultura: Clãs de Selos (Naruto) · rank: C · região: Mar do Norte · profissão: Criador de cães de pista · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Criador de cães de pista · Ilha da Folha Fria (Mar do Norte)
 **Aparência:** Homem robusto de pele parda, barba grisalha aparada e olhar sereno com rugas de sol. Veste casaco marrom forrado, calça resistente e botas de cano médio, segurando uma coleira de couro gasto em pátio simples de madeira ao lado de tigelas de água.
 **Raça:** Humano das Pontes
 **Voz:** Manso e direto; julga o caráter pela forma como tratam bicho.
@@ -885,8 +885,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Adotou cães velhos descartados por companhias mercenárias.
 
 ## SEL-ORG-15 — Mei-Ling Capa-Cinza
-`idade: 35 · cultura: Clãs de Selos (Naruto) · rank: C · região: Grand Line · profissão: Distribuidora de capas e remédios · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Distribuidora de capas e remédios · Costa da Chuva Eterna (Grand Line)
+`idade: 35 · cultura: Clãs de Selos (Naruto) · rank: C · região: Grande Linha · profissão: Distribuidora de capas e remédios · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Distribuidora de capas e remédios · Costa da Chuva Eterna (Grande Linha)
 **Aparência:** Mulher magra de pele clara, cabelo preto preso curto com grampo de ferro e olhar determinado cansado. Veste capa encerada escura com capuz baixo e botas impermeáveis, carregando um cesto coberto por lona sob chuva fina e torres de chumbo distantes.
 **Raça:** Humano das Pontes
 **Voz:** Firme e rápida; nunca perde tempo lamentando a tempestade.
@@ -898,8 +898,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Mantém uma passagem coberta entre três prédios velhos para fugas rápidas.
 
 ## SEL-ORG-16 — Kuroba Cano-Alto
-`idade: 48 · cultura: Clãs de Selos (Naruto) · rank: D · região: Grand Line · profissão: Soldador de tubulações · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Soldador de tubulações · Costa da Chuva Eterna (Grand Line)
+`idade: 48 · cultura: Clãs de Selos (Naruto) · rank: D · região: Grande Linha · profissão: Soldador de tubulações · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Soldador de tubulações · Costa da Chuva Eterna (Grande Linha)
 **Aparência:** Homem largo de pele pálida, bigode grosso cinza e braços marcados por fuligem leve. Veste macacão escuro manchado de graxa, luvas pesadas e óculos de solda na testa, segurando uma chave grande junto a dutos de cobre úmidos sob céu chuvoso.
 **Raça:** Humano das Pontes
 **Voz:** Rouco e brincalhão apesar do cansaço; odeia serviço apressado.
@@ -1002,8 +1002,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Resgata caixas velhas de papel secas dentro das fendas da pedra.
 
 ## SEL-ORG-24 — Eiji Olho-Claro
-`idade: 34 · cultura: Clãs de Selos (Naruto) · rank: A · região: Grand Line · profissão: Instrutor rigoroso de postura · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Instrutor rigoroso de postura · Vale das Duas Estátuas (Grand Line)
+`idade: 34 · cultura: Clãs de Selos (Naruto) · rank: A · região: Grande Linha · profissão: Instrutor rigoroso de postura · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Instrutor rigoroso de postura · Vale das Duas Estátuas (Grande Linha)
 **Aparência:** Homem alto e magro de pele clara, olhos muito claros e cabelo escuro preso em faixa branca atrás. Veste quimono claro de mangas presas e faixa cinza na cintura, mantendo as mãos abertas em posição imóvel junto a pedras molhadas pela névoa da cachoeira.
 **Raça:** Humano das Pontes
 **Voz:** Exigente e contido; corrige o pé antes de olhar a mão.
@@ -1028,8 +1028,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Atendeu marinheiros de duas bandeiras rivais sob o mesmo toldo.
 
 ## SEL-ORG-26 — Tetsuo Fio-Morto
-`idade: 41 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Desarmador de armadilhas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Desarmador de armadilhas · Floresta da Morte (North Blue)
+`idade: 41 · cultura: Clãs de Selos (Naruto) · rank: B · região: Mar do Norte · profissão: Desarmador de armadilhas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Desarmador de armadilhas · Floresta da Morte (Mar do Norte)
 **Aparência:** Homem esguio de pele clara, barba curta desalinhada e luvas de couro cheias de furos remendados. Veste jaqueta verde-oliva com muitos bolsos e lenço cinza no pescoço, agachado junto a estacas de madeira e fios quase invisíveis sob sombra de árvores grandes.
 **Raça:** Humano das Pontes
 **Voz:** Cauteloso e seco; fala sempre devagar para ninguém assustar.
@@ -1041,8 +1041,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Retira papéis velhos para evitar que crianças esbarrem neles.
 
 ## SEL-ORG-27 — Riku Papel-Torto
-`idade: 13 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Aprendiz de mensagens rápidas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Aprendiz de mensagens rápidas · Vila da Folha Oculta (North Blue)
+`idade: 13 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Mar do Norte · profissão: Aprendiz de mensagens rápidas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Aprendiz de mensagens rápidas · Vila da Folha Oculta (Mar do Norte)
 **Aparência:** Menino baixo de pele clara, cabelo castanho espetado e curativo pequeno no queixo de uma queda boba. Veste camiseta clara comum, colete curto azul e sandálias gastas, segurando um pequeno pacote embrulhado em barbante diante de pontes de madeira tranquilas.
 **Raça:** Humano das Pontes
 **Voz:** Ansioso e engraçado; sempre tropeça nas palavras quando corre.
@@ -1054,8 +1054,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Sabe o atalho por cima dos telhados baixos para fugir do cachorro bravo.
 
 ## SEL-ORG-28 — Maki Brisa-Fria
-`idade: 28 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Pescadora e guia costeira · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Pescadora e guia costeira · Ilha da Folha Fria (North Blue)
+`idade: 28 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Mar do Norte · profissão: Pescadora e guia costeira · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Pescadora e guia costeira · Ilha da Folha Fria (Mar do Norte)
 **Aparência:** Mulher atlética de pele clara, cabelo preto curto sob lenço vermelho e olhar atento franco. Veste suéter grosso cinza, calça de trabalho e botas altas de borracha escura, apoiando um cesto de peixes limpos em trapiche molhado pela manhã sob neblina fria.
 **Raça:** Humano das Pontes
 **Voz:** Direta e risonha; conhece cada barco que entra no canal.
@@ -1067,8 +1067,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Deixa metade dos peixes pequenos para as aves do molhe.
 
 ## SEL-ORG-29 — Kaito Sombra-Curta
-`idade: 33 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Contrabandista arrependido · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Contrabandista arrependido · Ilhas da Névoa Fria (North Blue)
+`idade: 33 · cultura: Clãs de Selos (Naruto) · rank: C · região: Mar do Norte · profissão: Contrabandista arrependido · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Contrabandista arrependido · Ilhas da Névoa Fria (Mar do Norte)
 **Aparência:** Homem magro de pele pálida, cabelo escuro cobrindo parte dos olhos e expressão cansada sincera. Veste casaco cinza longo surrado com bolsos fundos e cachecol escuro gasto, encostado numa parede úmida de tijolos perto de um beco com lanternas fracas.
 **Raça:** Humano das Pontes
 **Voz:** Fala baixo e rápido; olha a saída antes de sentar.
@@ -1080,8 +1080,8 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 [mestre] **Segredo:** Entregou mapas de emboscada para salvar um barco civil de amigos.
 
 ## SEL-ORG-30 — Osamu Cinza-Mansa
-`idade: 71 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Guardião de túmulos e lanternas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
-**Profissão e ilha:** Guardião de túmulos e lanternas · Ilha da Folha Fria (North Blue)
+`idade: 71 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Mar do Norte · profissão: Guardião de túmulos e lanternas · coleção: SELOS_ORIGINAIS · raça: SEL-RAC-01`
+**Profissão e ilha:** Guardião de túmulos e lanternas · Ilha da Folha Fria (Mar do Norte)
 **Aparência:** Idoso sereno de pele clara muito enrugada, cabelo branco ralo e postura levemente curvada. Veste quimono marrom escuro simples com faixa de pano claro, segurando um pequeno acendedor de bambu diante de fileiras silenciosas de lanternas de pedra ao pôr do sol.
 **Raça:** Humano das Pontes
 **Voz:** Pausado e poético sem exagero; lembra nomes que todos esqueceram.
@@ -1092,7 +1092,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Fonte:** adaptacao/clas-de-selos
 [mestre] **Segredo:** Guarda a história verdadeira sobre o incêndio antigo da costa.
 ## SEL-ORG-31 — Masako Igarashi
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Seladora de baús fiscais que despacha carga fria no trapiche de madeira.
 **Aparência:** Humana de quarenta e dois anos, estatura média, cabelos grisalhos presos por dois grampos de osso e dedos manchados de tinta verde escura até a segunda dobra. Veste casaco curto de lã cinza, avental encerado cheio de tiras dobradas e botas altas respingadas de salmoura, conferindo um baú úmido no convés do Forte das Sombras Pacífico.
 **Raça:** Humano das Pontes
@@ -1106,7 +1106,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Paga em moeda de prata ou traz rolo de cânhamo limpo. Fiado aqui vira papel molhado."
 
 ## SEL-ORG-32 — Hinori Matsuoka
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Olheira de nevoeiro que vigia a entrada dos barcos de correio na boca do canal.
 **Aparência:** Brumana esguia de pele cinza-pérola, finas escamas nos antebraços e fendas branquiais discretas sob a gola de lã úmida. A membrana clara pisca nos olhos verde-água enquanto ela apoia uma lanterna de vidro opaco num poste de amarração diante das ondas paradas do Canal das Gaivotas Bravo.
 **Raça:** Brumano
@@ -1120,7 +1120,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Encosta esse bote perto do pilar cinza. Se der mais uma remada, minha névoa engole seu casco inteiro."
 
 ## SEL-ORG-33 — Kenro Hatanaka
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Menino aprendiz de amarrador que limpa botes e repõe giz no quadro da escola costeira.
 **Aparência:** Humano de doze anos, baixo e magro, pele clara queimada de vento frio e cabelo castanho espetado sobre as orelhas vermelhas. Usa camiseta de manga comprida marrom, colete grosso de sarja azul bem fechado, calça remendada nos joelhos e sandálias de palha, segurando um balde de giz úmido na escada do Porto de Ferro Oculto.
 **Raça:** Humano das Pontes
@@ -1134,7 +1134,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Nem tenta me passar embrulho pesado antes do almoço! Primeiro eu termino de limpar a tábua da chamada."
 
 ## SEL-ORG-34 — Kureha Nishiwaki
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guardiã de colmeias e insetos de vigia que protege os depósitos de fibra do norte.
 **Aparência:** Casulina magra e alta, pele cor de casca de amora com marcas claras de favo nas clavículas e anéis rígidos nos ombros descobertos da manga dobrada. Tem unhas grossas manchadas de resina, jaqueta de pano verde-musgo e um cesto de vime lacrado no flanco sobre as tábuas úmidas do Estreito da Cascata Selvagem.
 **Raça:** Casulino
@@ -1148,7 +1148,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não abana a mão pra espantar zumbido que só piora o seu dia. Deixa elas farejarem o sal da sua bota."
 
 ## SEL-ORG-35 — Yukihira Tsuji
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Copista veterano que audita selos antigos e impede falsificação de cartas oficiais.
 **Aparência:** Anilado de postura ereta e ossatura fina, com linhas cor de anil muito nítidas subindo dos pulsos até o pescoço acima da gola do quimono escuro. Carrega dois pincéis de ponta fina no cinto de pano branco e óculos de aro redondo diante de estantes secas em pedra talhada no Santuário do Abismo Dourado.
 **Raça:** Anilado
@@ -1162,7 +1162,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Quando a maré vira forte, os traços no meu pulso ardem. Hoje o papel vai rasgar fácil se você forçar o selo."
 
 ## SEL-ORG-36 — Ritsuko Morisawa
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Barqueira de escolta que conduz carregamentos de remédios por bancos de rocha rasa.
 **Aparência:** Humana robusta de trinta e cinco anos, cabelo preto cortado na altura do maxilar e rosto salpicado de sardas sob capuz de lona encerada. Veste capa curta cinza, blusa de tricô grosso e calça metida em botas de sola grossa, segurando um remo com fita de papel em branco na Baía do Ouro Velho Esmeralda.
 **Raça:** Humano das Pontes
@@ -1176,7 +1176,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Já conheço cada pedra escura desse canal pelo tom da espuma. Quem grita durante a travessia fica na praia seguinte."
 
 ## SEL-ORG-37 — Ishaq Barakat
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Mestre de drenagem e contrapeso que reforça paredões de sal e pedra contra ressaca.
 **Aparência:** Argilense de tronco largo, pele cor de tijolo seco, placas ásperas nos joelhos e nos cotovelos e cabelo preto grosso cortado rente. Veste túnica sem mangas azul-petróleo sobre camisa cinza de tecido grosso e cinto com martelo de cunha, escorando uma comporta molhada na Garganta das Conchas Ardente.
 **Raça:** Argilense
@@ -1190,7 +1190,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Vim das dunas pra cá por causa do pagamento bom e fiquei pelo cheiro de peixe assado. Só não me manda pisar em gelo fino."
 
 ## SEL-ORG-38 — Suika Hamada
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Cordoeiro e mergulhador raso que resgata caixas enroscadas em palafitas submersas.
 **Aparência:** Garapena baixa e esguia, pele oliva acinzentada, braços compridos e dedos longos com almofadas grossas que seguram fácil a madeira molhada. Amarra o cabelo liso atrás com tira de cânhamo, veste blusa leve ocre e bermuda de trabalho até os joelhos, agachada numa estaca salgada da Ilhote da Bruma Selvagem.
 **Raça:** Garapeno
@@ -1204,7 +1204,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Meu apito chama peixe pequeno que empurra o fio por baixo do cais. Só não funciona se alguém bater panela na água."
 
 ## SEL-ORG-39 — Tatsumi Furusawa
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Cobrador de passagem e instrutor de abordagem que ronda o estreito durante o inverno.
 **Aparência:** Humano alto de quarenta e oito anos, barba rala cortada reta, nariz torto de briga antiga e pele vermelha de vento frio. Veste jaqueta grossa preta com ombreira de couro e cachecol cinza puxado até o queixo, segurando uma vara curta de ferro enrolada em tiras no quebra-mar de Rocha do Coral Alta.
 **Raça:** Humano das Pontes
@@ -1218,7 +1218,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não tô procurando herói pra livro de escola. Quero saber quem aguenta dois toques no ombro sem perder o fôlego."
 
 ## SEL-ORG-40 — Omiya Kurose
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Engenheira de sinais que instala bóias sonoras e apitos de concha nas enseadas de gelo.
 **Aparência:** Brumana de ombros estreitos, pele verde-água desbotada, escamas miúdas cintilando no dorso da mão e cabelos pretos úmidos presos em coque baixo. Usa capa impermeável de oleado amarelo-sujo sobre túnica cinza e carrega um feixe de apitos de osso no peito junto ao trapiche de Farol da Serpente Sereno.
 **Raça:** Brumano
@@ -1232,7 +1232,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "A água gelada afina o som demais hoje. Se quiser testar o apito, desce pra prancha de baixo longe do sino."
 
 ## SEL-ORG-41 — Keisuke Iwamura
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Carregador de fardos de papel bruto que anota pesos e avisa atrasos da balsa noturna.
 **Aparência:** Humano jovem de vinte anos, magro e comprido, olhos castanhos sempre meio semicerrados contra a neblina e manchas de goma nas mangas da camisa bege. Veste colete cinza desbotado, calça de algodão forte e gorro de tricô verde escuro, empurrando um carrinho de madeira na rampa de Costa do Salitre Perdida.
 **Raça:** Humano das Pontes
@@ -1246,7 +1246,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Assina ali embaixo sem rasgar o canto. A dona do armazém confere até a dobrinha do papel antes de soltar moeda."
 
 ## SEL-ORG-42 — Tomoe Kashiwagi
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Arquivista de selos de contenção que vigia cartas lacradas e relatórios de mar aberto.
 **Aparência:** Anilada de meia-idade, cabelos brancos presos num arco de cobre e traços cor de fuligem verde subindo discretos até atrás das orelhas. Veste túnica cinza de linho pesado, faixa azul na cintura e carrega estojo de couro com rolos de pergaminho junto à escadaria úmida de Recife do Falcão Soberano.
 **Raça:** Anilado
@@ -1260,7 +1260,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Meu pai dizia que tinta ruim mente em dois verões. Papel bom segura verdade até a madeira do prédio apodrecer."
 
 ## SEL-ORG-43 — Natsuki Okamoto
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Rastreador de mata úmida que confere cercas e vende seiva repelente pra vigias.
 **Aparência:** Casulino seco e ligeiro, pele cor de palha queimada com anéis rígidos pálidos nos punhos e marcas de favo no alto da testa. Veste capa curta marrom de pano rústico, calça de brim presa nos tornozelos e cinto com garrafinhas de resina sob o telheiro coberto de musgo de Angra das Almas Velha.
 **Raça:** Casulino
@@ -1274,7 +1274,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Passa essa resina na barra da calça antes de entrar no mato. Carrapato e besouro não te seguem até o barco."
 
 ## SEL-ORG-44 — Shoji Yamauchi
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guarda-farol que mantém o espelho girando e testa sinais de neblina para a frota do norte.
 **Aparência:** Humano de cinquenta e quatro anos, ombros largos curvados de subir escada, bigode grisalho curto e cicatriz fina na sobrancelha esquerda. Usa suéter cinza grosso, suspensórios de couro gasto e pano seco enrolado no pescoço, encostado no parapeito salgado de Ilha do Vagalume Sagrada.
 **Raça:** Humano das Pontes
@@ -1288,7 +1288,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Trouxe óleo de baleia limpo ou veio só pedir história de barco fantasma? Sobe que a chaleira ainda tá quente."
 
 ## SEL-ORG-45 — Halina Darzi
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Construtora de estufas e fornalhas secas que assam selos de argila resistente ao sal.
 **Aparência:** Argilense de quarenta anos, pele ocre com placas ásperas nas costas das mãos, cabelo negro trançado rente à nuca e olhos cor de âmbar atento. Veste bata crua de algodão grosso, avental de couro queimado e botas pesadas cheias de pó claro ao lado do forno aceso em Refúgio das Estrelas Alto.
 **Raça:** Argilense
@@ -1302,7 +1302,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não encosta a manga nessa porta de forno. Deixei secando quarenta lacres e um empurrão põe a manhã inteira abaixo."
 
 ## SEL-ORG-46 — Mirei Sazanami
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Mensageira silenciosa que leva recados entre barcos parados no meio do canal nevoento.
 **Aparência:** Brumana alta e magra, pele cinza clara quase azulada, finas fendas branquiais escondidas sob lenço cinza de seda fria e escamas suaves nos tornozelos. Veste capa curta de lã escura sem fivelas barulhentas e sandálias de corda fina sobre a prancha molhada de Península do Fogo Morto Luminosa.
 **Raça:** Brumano
@@ -1316,7 +1316,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Três minutos nessa névoa enganam qualquer bússola velha. Segue meu ombro direito e não fala o nome do barco."
 
 ## SEL-ORG-47 — Hayato Kuwabara
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Treinador de cães farejadores e patrulheiro de cais que acha carga roubada nos porões.
 **Aparência:** Humano atarracado de trinta anos, cabelo castanho crespo raspado dos lados, mãos calejadas de puxar guia de couro e sorriso enviesado. Veste colete acolchoado verde-pálido, calça escura reforçada nos joelhos e botas de fivela grossa junto a dois cães cinzas deitados na madeira de Fondeadouro da Maré Branco.
 **Raça:** Humano das Pontes
@@ -1330,7 +1330,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não joga osso pra eles que perde o foco da ronda. Me dá a jaqueta suspeita que eu digo em três segundos onde ela dormiu."
 
 ## SEL-ORG-48 — Chiyoko Inomata
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Bordadeira de tiras de proteção que costura selos de aquecimento dentro de casacos de viagem.
 **Aparência:** Anilada de vinte e sete anos, cabelos lisos cor de ameixa presos com fita de papel grosso e linhas azul-escuras visíveis nos pulsos ao puxar a agulha. Usa vestido comprido de sarja cinza com mangas arregaçadas, avental de pano cheio de linhas enroladas e dedal de cobre numa oficina simples de Abrigo do Segredo Negro.
 **Raça:** Anilado
@@ -1344,7 +1344,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Deixa esse casaco aí até o fim da maré baixa. Rasgo de gancho eu conserto fácil, mas sangue velho mancha o tecido."
 
 ## SEL-ORG-49 — Ichiro Tamura
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Ferreiro naval que tempera arpões curtos e argolas de aço para a patrulha dos canais.
 **Aparência:** Humano de trinta e nove anos, braços fortes cobertos de cinza de carvão, cabeça raspada e expressão firme de quem dorme pouco. Usa camisa preta sem gola sob avental grosso de couro cru, calça cinza pesada e luvas velhas no ombro em frente à bigorna fria de Cais da Calmaria Distante.
 **Raça:** Humano das Pontes
@@ -1358,7 +1358,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Traz o arpão torto sem passar graxa antes. Quero ver onde a pancada pegou pra corrigir o equilíbrio."
 
 ## SEL-ORG-50 — Kiko Nagasawa
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Vendedora de barbante, cera e cadernos escolares para viajantes que param na enseada calma.
 **Aparência:** Humana de sessenta e dois anos, baixa e risonha, cabelos brancos presos num lenço azul claro e mãos manchadas de resina amarela. Veste blusa estampada discreta, saia longa escura de algodão e avental de pano listrado, arrumando pilhas de folhas secas no balcão de Enseada da Bruma Serena.
 **Raça:** Humano das Pontes
@@ -1372,7 +1372,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Escrevo o nome do barco no recibo desde moça. Quem perde carta no porto volta sempre pra me perguntar."
 
 ## SEL-ORG-51 — Naoji Kitamura
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: D · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guia de pesca costeira que lê correntes frias e avisa sobre bancos de areia movediça.
 **Aparência:** Brumano magro de meia-idade, pele cinza-esverdeada manchada de sol fraco, fileiras de escamas miúdas nos antebraços e olhos claros que fecham sob a membrana quando o vento sobe. Veste camisa de linho branco aberta no colarinho, calça dobrada no tornozelo e chapéu de palha sobre a prancha de Cabo da Baleia Velho.
 **Raça:** Brumano
@@ -1386,7 +1386,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Vim do norte atrás de inverno mais brando. Ainda estranho sol forte batendo na escama depois do almoço."
 
 ## SEL-ORG-52 — Sawa Tachibana
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: E · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Catadora de moluscos e mensageira de trapiche que salta entre pilastras escorregadias.
 **Aparência:** Garapena miúda e ágil de vinte e um anos, pele cor de barro molhado, braços compridos de cotovelo flexível e dedos longos agarrados à corda da cesta de vime. Usa blusa sem mangas de algodão cinza, calça curta azul escura e lenço de pano na cabeça sobre os pilares limosos de Recife de Prata Alto.
 **Raça:** Garapeno
@@ -1400,7 +1400,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Tenho corda boa e ouvido limpo. Quer achar quem largou o bote vazio ali? Paga duas moedas que eu sigo o rastro."
 
 ## SEL-ORG-53 — Haruki Moriyama
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Oficial da guarita que revê salvo-condutos e ensina golpes de mão aberta a guardas novatos.
 **Aparência:** Humano de trinta e um anos, ombros alinhados, rosto limpo com uma linha fina de tinta na manga indicando posto de instrutor e cabelo castanho penteado pra trás. Usa túnica azul marinho bem passada, cinto largo de lona cinza e botas engraxadas junto à mesa de madeira clara de Ilha do Crepúsculo Branca.
 **Raça:** Humano das Pontes
@@ -1414,7 +1414,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Mostra a licença de atracar e a lista de tripulantes. Aqui no leste ninguém precisa de pressa pra fazer serviço bem feito."
 
 ## SEL-ORG-54 — Kinuha Ozaki
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Cultiva cascas fibrosas e cria pequenas mariposas de aviso para pomares costeiros.
 **Aparência:** Casulina de cinquenta anos, pele cor de palha queimada com anéis rígidos escuros nos ombros, cabelo cinza amarrado num coque apertado e dedos compridos de unhas grossas. Veste avental de algodão bege sobre camisa marrom de manga dobrada e chapéu largo junto a varais de secagem em Baía dos Corvos Perdida.
 **Raça:** Casulino
@@ -1428,7 +1428,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Trouxe água limpa do poço? Minha voz seca feito folha velha depois de quatro horas batendo fibra nesse vento."
 
 ## SEL-ORG-55 — Renjiro Amano
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: C · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Pintor de sinais e cartógrafo raso que esconde rotas seguras sob verniz de tinta fina.
 **Aparência:** Anilado de vinte e nove anos, magro e de postura reta, linhas azul-escuras marcando discretamente as clavículas sobre a gola aberta da camisa branca. Carrega pasta chata de cedro sob o braço, pincel fino preso atrás da orelha e botas de couro claro diante do cais ensolarado de Atol do Marinheiro Negro.
 **Raça:** Anilado
@@ -1442,7 +1442,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "As linhas no meu pulso escurecem toda vez que a maré muda antes da hora. Hoje a corrente leste vai puxar forte pro lado errado."
 
 ## SEL-ORG-56 — Takeo Furukawa
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Armador de laços e vigia de trilhas que remenda cabos rompidos após tempestade de granizo.
 **Aparência:** Humano de vinte e quatro anos, rosto magro salpicado de cicatrizes finas de arbusto, cabelo escuro preso baixo e luvas sem dedos gastas na palma. Veste parka curta verde-ferrugem, calça pesada presa em polainas de couro e aljava rasa cheia de estacas de bambu junto à trilha úmida do Monte dos Naufragados Solitário.
 **Raça:** Humano das Pontes
@@ -1456,7 +1456,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "O velho lá do portão pediu pra recolher estaca velha antes que algum cachorro ou menino caia na vala."
 
 ## SEL-ORG-57 — Nagisa Ueda
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Mergulhadora de vidro que fabrica lentes côncavas para sinalização em águas turvas.
 **Aparência:** Brumana de porte firme e pele cinza-pérola, finas fileiras de escamas acima dos cotovelos e membranas translúcidas protegendo os olhos castanhos claros do sal grosso. Usa túnica azul-ardósia com gola alta cobrindo as fendas branquiais, avental de feltro seco e óculos de aro grosso na bancada do Ilhote do Tubarão Cinzento.
 **Raça:** Brumano
@@ -1470,7 +1470,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Quem navega sem lente calibrada confunde nuvem baixa com vela inimiga e volta pro porto de graça."
 
 ## SEL-ORG-58 — Tico Varzea
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Reparador de estacas de pontes e trapiches que aperta juntas submersas na maré seca.
 **Aparência:** Garapeno baixo de tronco curto, pele oliva acinzentada, braços longos cheios de músculos finos e palmas ásperas cor de casca de raiz apoiadas na madeira molhada. Veste colete curto de lona marrom, calção grosso de pesca e faixa de pano no punho esquerdo sob os pilares salgados do Pico dos Golfinhos Antigo.
 **Raça:** Garapeno
@@ -1484,7 +1484,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Segura meu martelo enquanto eu encaixo a cunha seca lá embaixo. Se soltar antes da onda recuar, perco o dedo."
 
 ## SEL-ORG-59 — Geraldo Têmpera Minami
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Aprendiz de secagem de papel que estende folhas em varais de bambu e vigia goteiras no galpão.
 **Aparência:** Humana de quatorze anos, cabelo preto cortado na altura do ombro preso com tira de algodão branco e bochechas avermelhadas do frio úmido. Usa suéter cinza grosso bem fechado, calça de trabalho com barra dobrada, meias de lã e avental de pano bege enquanto pendura folhas úmidas num telheiro coberto da Passagem da Alvorada Vibrante.
 **Raça:** Humano das Pontes
@@ -1498,7 +1498,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Quando a chuva vira pro sul, dá dez minutos certinho pra recolher os varais antes da goteira pingar."
 
 ## SEL-ORG-60 — Ine Kusunoki
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Instrutora de equilíbrio e queda leve que prepara novatos dos armazéns para carregar fardos no gelo.
 **Aparência:** Casulina enxuta e rija de trinta e sete anos, pele cor de palha queimada com anéis rígidos escuros nos antebraços e marcas de favo suaves junto às orelhas. Traja blusa marrom de gola fechada, calça de sarja escura presa por faixa laranja apagada e sapatilhas de sola lisa no pátio da Praia do Dragão Fértil.
 **Raça:** Casulino
@@ -1512,7 +1512,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Braço duro cansa em meia hora e entrega o rumo da pancada. Solta o ombro e deixa o peso do outro fazer metade do serviço."
 
 ## SEL-ORG-61 — Marwan Khouri
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Alquimista de cal e cimento hidráulico que fecha vazamentos nos molhes de pedra velha.
 **Aparência:** Argilense de ombros pesados e estatura mediana, pele em tom de areia cinza com placas ásperas largas nas mãos e joelhos, barba cinzenta aparada curta e olhos atentos. Veste capa curta de feltro pardo sobre camisa cinza grossa e cinto de ferramentas com colher de pedreiro sobre as rochas da Escarpada do Horizonte Escarpada.
 **Raça:** Argilense
@@ -1526,7 +1526,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "No deserto eu brigava com poeira seca; aqui brigo com limo escorrendo pela pedra. O trabalho muda, mas o joelho dói igual."
 
 ## SEL-ORG-62 — Ayumi Sakurai
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Inspetora de fronteira marítima que detecta barcos escondidos sob ilusões de neblina fraca.
 **Aparência:** Anilada de trinta e quatro anos, ossatura esguia e porte ereto, linhas naturais cor de anil descendo vivas do lóbulo das orelhas até a nuca descoberta. Usa sobretudo cinza escuro com fechos de osso, luvas de linho fino sem ponta nos dedos e faixa amarrada no pulso direito sobre o píer da Enseada do Vulcão Nebulosa.
 **Raça:** Anilado
@@ -1540,7 +1540,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Quando a maré sobe quente demais no inverno, minhas marcas ardem sem eu pedir. Já manda acender a lanterna da guarita."
 
 ## SEL-ORG-63 — Daigo Nishina
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Corneteiro e vigia de barco-correio que repete avisos de aproximação com concha furada.
 **Aparência:** Humano de vinte e oito anos, atarracado e corado de frio, cabelos loiros sujos de sal e cicatriz curta no lábio inferior. Veste japona azul marinho surrada, calça de lã grossa e gorro preto torto, segurando uma concha grande polida pendurada por cordão de couro no Atol do Faroleiro Feroz.
 **Raça:** Humano das Pontes
@@ -1554,7 +1554,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Minha garganta tá arranhada feito corda seca hoje. Só não me manda gritar recado com essa neblina entrando pela janela."
 
 ## SEL-ORG-64 — Ryota Hayase
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guarda de escolta portuária que afasta batedores de carteira e desarma briga de taverna sem sangue.
 **Aparência:** Humano de quarenta e três anos, ombros largos, rosto calmo com bigode preto aparado rente e nós dos dedos grossos e brancos de calo. Usa jaqueta cinza de sarja fechada até o pescoço, cinto largo sem espada e botas de couro grosso na rampa de pedra do Pontal do Trovão Luminoso.
 **Raça:** Humano das Pontes
@@ -1568,7 +1568,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Briga de porto começa no grito e termina no ombro cansado. Fecha a boca e bebe tua água antes de empurrar o vizinho."
 
 ## SEL-ORG-65 — Hakim Nassar
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Encadernador de mapas náuticos que aplica lacres secos de argila sobre tubos de correio.
 **Aparência:** Argilense de cinquenta e dois anos, pele cor de ocre tostado, placas ásperas discretas nos cotovelos e sobrancelhas grossas sobre olhos castanhos serenos. Veste camisa clara de linho arregaçada, colete marrom de bolsos estreitos e sandálias de tira grossa num quiosque aberto do Pontal dos Pescadores Selvagem.
 **Raça:** Argilense
@@ -1582,7 +1582,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Deixa a carta longe da beirada da mesa. Gosto de trabalho limpo, não de mapa com cheiro de sardinha."
 
 ## SEL-ORG-66 — Fumino Onda
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Escavadora de cisternas e mestre de drenos que assegura água limpa em vilarejos de encosta.
 **Aparência:** Humana de quarenta e cinco anos, cabelo castanho claro preso num lenço amarelo, ombros rijos de picareta e pele dourada de sol constante. Veste regata cinza de algodão grosso, jardineira de brim manchada de barro vermelho e botas gastas ao lado do muro de pedra do Farol do Temporal Bravo.
 **Raça:** Humano das Pontes
@@ -1596,7 +1596,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Se a cisterna rachar antes da estação seca, esse bairro inteiro paga prata por um balde de lama."
 
 ## SEL-ORG-67 — Shizuru Mizuho
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: E · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Pintora de faróis pequenos e ajudante de sinalização ótica nas tardes de neblina leve.
 **Aparência:** Brumana jovem de dezenove anos, pele verde-água muito clara com escamas finas visíveis perto dos pulsos, cabelo azulado curto e olhos brilhantes atentos à luz do mar. Veste macacão de trabalho bege, camisa branca de mangas compridas e chapéu mole de lona diante do paredão salgado da Rocha do Vulcão Esquecida.
 **Raça:** Brumano
@@ -1610,7 +1610,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não encosta no balde de tinta branca ainda. Demora duas horas pra secar quando essa brisa traz umidade demais."
 
 ## SEL-ORG-68 — Bena Lino
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Pescador aprendiz que recolhe redes leves e assovia para atrair pequenos peixes na maré alta.
 **Aparência:** Garapeno de dezesseis anos, baixo e ágil, pele oliva clara e dedos compridos com almofadas firmes que não escorregam no bambu molhado. Veste camisa cinza comum de manga longa bem fechada, calça enrolada acima da canela e cinto simples de corda enquanto enrola uma tarrafa na mureta da Vila da Névoa Mística.
 **Raça:** Garapeno
@@ -1624,7 +1624,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Hoje o mar tá manso demais pra quem quer aventura. Bom mesmo pra remendar o buraco que o siri abriu ontem."
 
 ## SEL-ORG-69 — Yasuhiko Sato
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Investigador de carga extraviada que rastreia contrabando de tinta falsa pelos trapiches do oeste.
 **Aparência:** Humano magro de quarenta anos, cabelo preto raspado atrás e comprido nos olhos, olheiras fundas e cicatriz no dorso da mão esquerda. Usa capa curta cinza-chumbo cheia de bolsos fechados com botão de osso, camisa escura e botas gastas encostado num poste de amarração do Canal do Dragão Esmeraldo.
 **Raça:** Humano das Pontes
@@ -1638,7 +1638,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Rastro de bota seca em trapiche molhado dura cinco minutos. Se você viu quem passou correndo, fala agora."
 
 ## SEL-ORG-70 — Wakako Hoshi
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: D · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Conservadora de cartas náuticas que aplica lacres de aviso em cargas frágeis de vidro e sal.
 **Aparência:** Anilada de vinte e seis anos, postura aprumada, cabelos castanhos escuros cortados retos e linhas cor de musgo escuro bem visíveis ao redor das clavículas. Traja blusa creme de colarinho alto aberto na garganta, saia-calça azul escura e bolsa de couro cheia de carimbos no Planalto das Conchas Luminoso.
 **Raça:** Anilado
@@ -1652,7 +1652,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Essa tinta de musgo não desbota nem com sol de rachar pedra. Só sai se alguém lavar com vinagre quente."
 
 ## SEL-ORG-71 — Jinta Fujisaki
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Estivador novato que treina golpes rápidos de mão aberta nas horas vagas para segurar emprego de escolta.
 **Aparência:** Humano robusto de vinte e três anos, ombros largos, rosto aberto com sorriso fácil e tiras de algodão cru enroladas até os pulsos. Usa camisa cinza sem mangas, calça larga amarrada com cordão branco e tamancos gastos sobre a calçada ensolarada do Monte do Horizonte Sereno.
 **Raça:** Humano das Pontes
@@ -1666,7 +1666,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Se um dia eu cruzar com aquele pessoal da rota central, quero aguentar ao menos cinco minutos de sparring sem sentar."
 
 ## SEL-ORG-72 — Amane Hosokawa
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Vendedora de pós secos e resina de espelho que cria cortinas de fumaça fina para ensaios de teatro e fuga costeira.
 **Aparência:** Casulina magra e elegante de quarenta e um anos, pele cor de casca de amora com favos claros nos ombros e anéis rígidos nos punhos que batem suave quando ela move o braço. Veste túnica vinho desbotada, lenço cinza comprido no pescoço e bolsa lateral de lata cheia de saquinhos no Pico da Calmaria Alto.
 **Raça:** Casulino
@@ -1680,7 +1680,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Vendo pra artista, pra pescador e pra gente apressada. Quem paga bem não ganha pergunta sobre o motivo."
 
 ## SEL-ORG-73 — Koma Aogawa
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Capitão de escuna pequena especializado em despachar recados urgentes com ajuda de tartarugas marinhas e bóias guiadas.
 **Aparência:** Brumano alto e largo de costas, pele cinza-esverdeada marcada de sal, fileiras discretas de escamas no antebraço e fendas branquiais visíveis atrás do maxilar quadrado. Traja casaco azul de botões de madeira, cinto grosso com bússola de latão e botas curtas no trapiche batido de vento da Passagem do Vento Negra.
 **Raça:** Brumano
@@ -1694,7 +1694,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "O bicho que eu chamo não gosta de barulho de corrente. Manda o pessoal do convés pisar leve enquanto eu assobio."
 
 ## SEL-ORG-74 — Tadao Murase
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Oleiro de telhas e consertador de fornos comunitários que mantém os abrigos da praia secos na época de vento sul.
 **Aparência:** Humano de cinquenta e nove anos, braços vermelhos de barro, cabelo branco bagunçado e avental largo de lona endurecida por lama seca. Veste camisa cinza curta, calça enrolada até os joelhos e chinelos de palha enquanto empilha telhas curvas junto à parede branca da Praia do Tubarão Dourada.
 **Raça:** Humano das Pontes
@@ -1708,7 +1708,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não faço mágica com barro, só respeito o tempo que ele pede pra secar sem rachar."
 
 ## SEL-ORG-75 — Ramiro Haddad
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Engenheiro de quebra-mar que levanta blocos de cascalho compacto para proteger salinas rasas no sul.
 **Aparência:** Argilense de quarenta e sete anos, pele ocre escura, placas ásperas salientes nas mãos e joelhos, rosto angular com barba rala salpicada de branco. Usa camisa crua sem gola, calça reforçada marrom e cinto com prumo de chumbo no espigão arenoso do Recife da Maré Feroz.
 **Raça:** Argilense
@@ -1722,7 +1722,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Trouxe pedra leve demais na carroça? Pode voltar. Aqui só entra bloco que não racha no primeiro golpe de onda."
 
 ## SEL-ORG-76 — Pita Mangabeira
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Vigia de mangues e salinas que encontra rastros de barcos pequenos escondidos entre raízes grossas.
 **Aparência:** Garapena de trinta anos, baixa e ágil, pele lisa cor de barro molhado, braços longos flexíveis e dedos apoiados firmes na borda escorregadia de um barco raso. Veste camisa leve cinza-verde, calça curta de algodão azul e chapéu largo de junco entre as estacas do Atol do Salitre Luminoso.
 **Raça:** Garapeno
@@ -1736,7 +1736,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Fica longe da borda onde o caranguejo sumiu. Quando eles entram fundo no furo, água grande tá pra chegar."
 
 ## SEL-ORG-77 — Shion Hasebe
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Ajudante de lanterna que mistura resinas claras e projeta sinais curtos para barcas que descem a cachoeira.
 **Aparência:** Humana jovem de vinte e dois anos, cabelo castanho claro preso num coque alto com alfinete de madeira, olhos vivos e manchas de óleo nas mangas arregaçadas. Veste avental marrom curto sobre blusa branca e calça azul escura, segurando dois espelhos de latão na passarela úmida da Baía da Cascata Serena.
 **Raça:** Humano das Pontes
@@ -1750,7 +1750,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Tô juntando moeda pra trocar esse vidro trincado no canto. Enquanto não dá, aprendo a dobrar a luz pelo lado são."
 
 ## SEL-ORG-78 — Waka Morioka
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Coletora de cera silvestre e guardiã de besouros batedores que alertam sobre fumaça nos telhados de palha.
 **Aparência:** Casulina magra de vinte e cinco anos, pele cor de palha queimada com favos claros nos antebraços e anéis rígidos pálidos nos punhos, cabelo curto castanho e olhar esperto. Veste camisa marrom aberta sobre regata cinza, cinto com frascos fechados e botas de cano baixo junto aos varais de secagem do Pontal das Gaivotas Alto.
 **Raça:** Casulino
@@ -1764,7 +1764,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Fecha esse cesto sem apertar a tampa demais. Eles trabalham bem se tiverem ar e açúcar mascavo de vez em quando."
 
 ## SEL-ORG-79 — Katsuro Fujino
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guardião de passagens marítimas que sela pactos rápidos com garças e peixes-guia nas rotas do sul.
 **Aparência:** Anilado alto e ereto de quarenta e quatro anos, cabelos cinzentos amarrados baixo e linhas azul-profundo bem marcadas nos pulsos e atrás das orelhas. Traja quimono curto azul escuro sob capa impermeável bege, carregando um rolo de contratos curtos preso ao ombro sobre o trapiche claro da Ilha do Segredo Esmeralda.
 **Raça:** Anilado
@@ -1778,7 +1778,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Meus traços ficam mais escuros antes de temporal virar. Se eu mandar amarrar a vela hoje, não discute."
 
 ## SEL-ORG-80 — Kengo Shimomura
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Oficial da ronda do forte que testa guardas de comboio em combate desarmado e controle de respiração.
 **Aparência:** Humano de trinta e seis anos, corpo firme e baixo, cabelo castanho raspado nas têmporas e calos grossos na lateral das palmas abertas. Veste jaqueta azul marinho de gola curta, faixa cinza na cintura e calça reforçada com tiras nas canelas no pátio arenoso do Forte de Ferro Perdido.
 **Raça:** Humano das Pontes
@@ -1792,7 +1792,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não gosto de guarda frouxa nem de conversa mole depois do apito. Repete a sequência até a mão parar de tremer."
 
 ## SEL-ORG-81 — Mansour Qattan
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: D · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Selador de barricas de pólvora e querosene que impede faíscas nos depósitos de pedra quente.
 **Aparência:** Argilense baixo e maciço, pele cor de areia cinza com placas ásperas espessas nos joelhos e costas das mãos, bigode curto e olhar atento. Usa avental grosso de couro preto sobre túnica cinza, cinto de tiras de pano seco e luvas de feltro junto às barricas empilhadas na Garganta do Fogo Morto Perdida.
 **Raça:** Argilense
@@ -1806,7 +1806,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "O barro cinza esfria a tampa por dentro e não deixa vapor pegar fogo. Trabalho chato, mas evita funeral caro."
 
 ## SEL-ORG-82 — Tomomi Shirai
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Piloto de aviso rápido que guia baleeiros e carregueiros fora de bancos rasos usando sinos e aves marinhas treinadas.
 **Aparência:** Humana de trinta e dois anos, cabelo ruivo queimado de sol preso num lenço azul, nariz sardento e antebraços curtos cheios de marcas de corda. Veste casaco impermeável marrom, calça de trabalho e botas dobradas na panturrilha, soltando uma gaivota cinza do ombro no Cais das Estrelas Bravo.
 **Raça:** Humano das Pontes
@@ -1820,7 +1820,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não joga miolo de pão no convés que atrapalha o sinal. A gente trabalha por ouvido e por barriga cheia na hora certa."
 
 ## SEL-ORG-83 — Uzume Taniguchi
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: D · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Rastreadora de cascos sumidos que lê riscos de âncora em rocha submersa e marca pontos de risco com boias de cortiça.
 **Aparência:** Brumana esbelta de pele cinza-pérola, finas escamas subindo pelo dorso das mãos e fendas branquiais discretas escondidas sob gola alta de algodão úmido. A membrana fina cobre os olhos claros enquanto ela desenrola uma linha de chumbo sobre a amurada salgada do Pontal da Bruma Escarpado.
 **Raça:** Brumano
@@ -1834,7 +1834,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Me dá duas braças de cabo seco e eu marco a fenda antes do cargueiro bater de frente."
 
 ## SEL-ORG-84 — Dito Pindoba
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · rank: E · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Vigia de trapiche e carregador de cesta que resolve confusão de bêbado agarrando o punho com firmeza.
 **Aparência:** Garapeno compacto de vinte anos, pele oliva acinzentada, braços compridos de cotovelo bem móvel e almofadas grossas nas palmas que prendem madeira molhada sem escorregar. Veste camisa bege aberta até o peito, bermuda azul de serviço e faixa curta vermelha amarrada no antebraço no Ilhote dos Pescadores Pacífico.
 **Raça:** Garapeno
@@ -1848,7 +1848,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "O cais aqui paga pouco, mas pelo menos nunca falta peixe assado nem assunto de bote tombado."
 
 ## SEL-ORG-85 — Michiko Endo
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: E · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Encadernadora de cadernos de pesca que aplica banho de cera fina para impedir mofo no calor úmido.
 **Aparência:** Humana de trinta e cinco anos, cabelo preto cortado curto sobre a nuca, mãos rápidas manchadas de tinta castanha e expressão concentrada. Veste camisa clara sem estampa, avental de pano azul cheio de tiras cortadas e tamancos de madeira diante da bancada ventilada da Vila dos Golfinhos Dourada.
 **Raça:** Humano das Pontes
@@ -1862,7 +1862,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Trouxe barbante de linho do sul? Troco duas dúzias de folha seca por um rolo inteiro."
 
 ## SEL-ORG-86 — Minori Awasaki
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Contramestre de vela que ergue paredes finas de bruma salgada para proteger botes pequenos de assalto em mar aberto.
 **Aparência:** Brumana esguia de pele verde-água desbotada, fileiras de escamas miúdas cintilando nos tornozelos descobertos e olhos cor de prata cobertos por membrana clara no sol forte. Usa colete azul sobre blusa branca leve, calça de trabalho e corda fina enrolada no pulso na Península das Conchas Solitária.
 **Raça:** Brumano
@@ -1876,7 +1876,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Se quiser passar sem dar notícia pro forte, fecha o fogo da cozinha e acompanha o corte da minha vela."
 
 ## SEL-ORG-87 — Tsukasa Kido
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: D · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: D · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Zelador de nascentes e cisternas rasas que sente rachadura nas pedras pelo calor das marcas naturais nos pulsos.
 **Aparência:** Anilado de cinquenta e cinco anos, postura ereta mesmo com os ombros estreitos, cabelos brancos presos num coque baixo e linhas cor de fuligem verde muito visíveis nas clavículas. Veste túnica cinza clara de manga curta, calça folgada escura e sandálias de corda no terreiro de pedra do Refúgio da Calmaria Oculto.
 **Raça:** Anilado
@@ -1890,7 +1890,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Bebe devagar que a tarde tá quente. Água boa se respeita mesmo onde sobra rio."
 
 ## SEL-ORG-88 — Yosuke Kanzaki
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Domador de gaivotas e besouros mensageiros que mantém correio regular entre colônias afastadas do sul.
 **Aparência:** Casulino alto e seco, pele cor de palha queimada marcada de favos claros ao redor do pescoço e anéis rígidos pálidos nos antebraços. Traja blusa ocre cheia de bolsos pequenos, calça escura presa em tiras de pano e chapéu de palha torto sobre a areia branca da Praia das Gaivotas Esmeralda.
 **Raça:** Casulino
@@ -1904,7 +1904,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Carta de duas gramas vai e volta antes da maré virar. Embrulho pesado procura barco de verdade."
 
 ## SEL-ORG-89 — Muneo Iwashita Eguchi
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guarda de travessia que fecha brigas de taverna e escolta comboios de remédio por ilhas de clima doido.
 **Aparência:** Humano de trinta e oito anos, porte forte e mãos marcadas de ataduras velhas, cabelo preto curto molhado de chuva fina e sorriso torto sob capa verde-cinza. Veste túnica azul reforçada nos ombros, calça de sarja grossa e botas ferradas na ponta diante do canal revolto do Canal do Temporal Eterno.
 **Raça:** Humano das Pontes
@@ -1918,7 +1918,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Se puxar lâmina pra empurrar carregador, vai acordar no chão com o braço dormente até o pôr do sol."
 
 ## SEL-ORG-90 — Farah Darab
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: A · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: A · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Arquiteta de eclusas e paredões móveis que impede avalanches de pedra e areia nas enseadas de trânsito pesado.
 **Aparência:** Argilense de quarenta e cinco anos, alta e firme, pele em tom de tijolo seco com placas ásperas espessas nos cotovelos e joelhos e cabelo grosso preto amarrado alto com corda cinza. Veste casaco sem mangas azul-petróleo sobre camisa crua, faixa larga cheia de cunhas de metal e botas grossas no Monte da Névoa Sagrado.
 **Raça:** Argilense
@@ -1932,7 +1932,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Quem tenta derrubar meu paredão com pressa acaba soterrado no próprio barro. Recua dois passos e deixa a comporta abrir."
 
 ## SEL-ORG-91 — Izumi Tanabe
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Sentinela de espelhos e neblina artificial que confunde caçadores de carga em desfiladeiros de pedra úmida.
 **Aparência:** Anilada esguia de trinta e um anos, porte aprumado, cabelos negros curtos presos de lado e traços cor de anil brilhando mais vivos no pescoço e nos pulsos quando a maré vira. Usa jaqueta cinza sem botão, calça escura de movimento fácil e prisma pequeno de vidro pendurado no cinto no Pico do Falcão Pacífico.
 **Raça:** Anilado
@@ -1946,7 +1946,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não olha fixo pro meu ombro direito que a vista cansa em dez segundos. Foca no chão seco e segue meu passo."
 
 ## SEL-ORG-92 — Hosaku Eda
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: C · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Desarmador de armadilhas e criador de besouros luminosos usados para mapear túneis de contrabando no cais.
 **Aparência:** Casulino magro de cinquenta anos, pele cor de palha queimada salpicada de favos claros nos antebraços e anéis rígidos escuros nos ombros, barba curta rala e unhas grossas manchadas de fuligem. Veste casaco marrom remendado, calça pesada presa nas botas e lanterna de lata perfurada no Porto do Vagalume Feroz.
 **Raça:** Casulino
@@ -1960,7 +1960,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Meus bichos não mordem quem respeita o cheiro de madeira velha. Só não abre a tampinha perto da sua lamparina."
 
 ## SEL-ORG-93 — Narumi Horiuchi
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Piloto de canal tempestuoso que chama arraias e peixes-guia para puxar balsas quando a bússola enlouquece.
 **Aparência:** Brumana alta de pele cinza-pérola, finas escamas nos antebraços e fendas branquiais discretas visíveis acima da gola aberta da blusa de lona cinza. Uma membrana transparente desce sobre os olhos azuis quando rajadas de sal varrem o trapiche da Passagem do Faroleiro Cinzenta.
 **Raça:** Brumano
@@ -1974,7 +1974,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Cobra mais caro quem promete atalho. Eu cobro justo e entrego seu navio com todas as tábuas no lugar."
 
 ## SEL-ORG-94 — Junko Takeda
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: C · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Escriba de salvo-condutos e selos de carga que evita que papelada oficial se desfaça sob chuva ácida.
 **Aparência:** Humana de quarenta e um anos, cabelo castanho escuro preso em nó firme com dois espetos de bambu, óculos baixos no nariz e mangas presas por elásticos. Veste avental creme de bolso fundo sobre blusa azul marinho e saia escura na bancada seca sob toldo grosso da Praia do Ouro Velho Luminosa.
 **Raça:** Humano das Pontes
@@ -1988,7 +1988,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não dobra essa folha antes da cola esfriar. Se rachar no meio, você refaz a fila inteira depois do sino."
 
 ## SEL-ORG-95 — Lito Tucum
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: D · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Escalador de penhascos e recolhedor de cabos rompidos que amarra guias entre postes soltos pela tempestade elétrica.
 **Aparência:** Garapeno esguio de tronco curto, pele lisa cor de barro molhado, braços compridos agarrados com calma a uma corda seca de cânhamo e pés de almofadas grossas firmes na pedra molhada. Usa colete marrom curto, calça de brim presa no joelho e saco de lona nas costas na Garganta do Trovão Velha.
 **Raça:** Garapeno
@@ -2002,7 +2002,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Se você deixar fio de metal solto nesse paredão, perde o braço antes de ouvir o estalo."
 
 ## SEL-ORG-96 — Nobuko Araya
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: A · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: A · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Mestra de guarda e defensora de hospital portuário que contém briga de tripulações inteiras sem sacar arma.
 **Aparência:** Humana de quarenta e sete anos, músculos firmes de braços descobertos, cabelo grisalho cortado curto e cicatriz antiga no maxilar esquerdo. Veste quimono de treino branco com faixa preta gasta e botas baixas de lona reforçada em frente à porta dupla da Escarpada da Serpente Alta.
 **Raça:** Humano das Pontes
@@ -2016,7 +2016,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Dois toques limpos na junta tiram a vontade de brigar de qualquer capitão teimoso. Quer conferir se eu ainda acerto?"
 
 ## SEL-ORG-97 — Yasmin Haddid
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Construtora de lanternas de sal e poeira fina que criam espelhos de calor para enganar barcos piratas ao longe.
 **Aparência:** Argilense magra de vinte e oito anos, pele cor de ocre claro com placas ásperas suaves nos joelhos e costas das mãos, olhos escuros vivos e cabelo preso em lenço azul grosso. Usa camisa branca larga, avental bege cheio de saquinhos de vidro e sandálias de tira firme no Cais do Coral Branco.
 **Raça:** Argilense
@@ -2030,7 +2030,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Cuidado com essa poeira na boca da lamparina. Se cair água salgada quente em cima, estala igual vidro ruim."
 
 ## SEL-ORG-98 — Kinjiro Haba
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Pedreiro de cais que refaz rampa de descarga sempre que uma onda anômala quebra a pedra da ponta.
 **Aparência:** Humano de cinquenta e oito anos, atarracado, mãos grossas rachadas de cal e sorriso fatigado sob chapéu velho de couro. Veste regata cinza manchada, macacão azul de trabalho enrolado até a canela e cinto pesado de martelo junto aos blocos cinzentos da Enseada do Horizonte Negra.
 **Raça:** Humano das Pontes
@@ -2044,7 +2044,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Pedra boa não corre pra lugar nenhum, só espera quem sabe colocar cunha direita no vão."
 
 ## SEL-ORG-99 — Shizue Arisawa
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: A · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: A · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guardiã dos lacres de prisão e arquivo que contém relíquias de chakra e cartas confiscadas na rota central.
 **Aparência:** Anilada madura de cinquenta e dois anos, cabelos pretos mesclados de prata presos com travessa de ferro, postura reta e linhas azul-escuras bem vivas nas clavículas e atrás das orelhas. Traja túnica escura de pano grosso, faixa vermelha queimada e carrega molho de chaves seladas na Cidadela da Fenda Rubra.
 **Raça:** Anilado
@@ -2058,7 +2058,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não encosta a mão na grade. Mesmo sem brilho nenhum, o lacre sente quem carrega chakra agitado."
 
 ## SEL-ORG-100 — Hayami Oshiro
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Mensageiro naval que usa grandes garças e arraias costeiras para alertar ilhas vizinhas antes de tempestades secas.
 **Aparência:** Brumano alto e magro, pele cinza-esverdeada clara, escamas miúdas marcando os tornozelos e fendas branquiais discretas que abrem devagar quando fala. Usa capa leve azul-escura aberta no peito, calça de pano forte presa acima do joelho e cinto com dois apitos de chifre na Ilha do Vento Brava.
 **Raça:** Brumano
@@ -2072,7 +2072,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Meu bicho já levou três cartas pro norte essa semana. Se for recado de fofoca, deixa pro correio comum."
 
 ## SEL-ORG-101 — Kazuo Harada
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Caçador de cabos ocultos que vigia atóis de passagem contra emboscadas de marionete e bombas de salmoura.
 **Aparência:** Humano de trinta e nove anos, rosto seco e barbado, cabelo escuro bagunçado pelo vento e luvas de couro com reforço de ferro nos nós dos dedos. Veste casaco verde escuro de muitos bolsos, calça reforçada e cinto com bobinas finas de arame no cais pedregoso do Atol do Tubarão Esquecido.
 **Raça:** Humano das Pontes
@@ -2086,7 +2086,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Aqui ninguém deixa baú bonito sem dono na areia. Se tiver brilho fácil, tem armadilha embaixo."
 
 ## SEL-ORG-102 — Kio Muramatsu
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: D · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Artesão de tijolo refratário que forra chaminés de farol e caldeiras de barco contra o vento quente da ilha.
 **Aparência:** Casulino compacto e seco de quarenta e três anos, pele cor de casca de amora com anéis rígidos pálidos nos punhos e ombros, olhos atentos sob sobrancelhas ralas e pó escuro nas mangas. Usa camisa cinza fechada, avental de pano cru e luvas de barro endurecido na Baía do Fogo Morto Solitária.
 **Raça:** Casulino
@@ -2100,7 +2100,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Tem água fresca ali no canto da sombra. Esse vapor seco torra a garganta antes do meio-dia."
 
 ## SEL-ORG-103 — Nadim Barhoum
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: C · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guarda de doca que aparta brigas de caravana e mantém ordem na fila dos poços de água doce.
 **Aparência:** Argilense de ombros largos e trinta e dois anos, pele cor de ocre queimado, placas ásperas salientes nas mãos e joelhos, cabelo preto grosso cortado curto e cicatriz fina na testa. Usa túnica azul clara sem mangas, cinto largo de pano marrom e botas gastas ao lado do poço coberto do Pontal das Almas Antigo.
 **Raça:** Argilense
@@ -2114,7 +2114,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não precisa puxar espada por causa de meio galão. Dois empurrões no ombro já lembram como se espera."
 
 ## SEL-ORG-104 — Yuka Nishimura
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Cantora de cais e vigia de gaivotas que anuncia a entrada dos barcos de correio usando apito de bambu afinado.
 **Aparência:** Humana de vinte e nove anos, sorriso amplo e cabelo castanho ondulado preso em fita verde clara, pele queimada de sol e cordão com apitos pequenos no pescoço. Veste blusa creme de algodão, saia azul de pregas e sandálias de couro gasto sentada no murinho da Rocha da Maré Vibrante.
 **Raça:** Humano das Pontes
@@ -2128,7 +2128,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Tem gente demais querendo mandar recado de graça hoje. Paga ao menos um copo de chá que eu solto o sinal pro barco."
 
 ## SEL-ORG-105 — Teruichi Kato
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Cartógrafo de neblina que testa espelhos e lentes para guiar navios em enseadas onde o horizonte some no vapor.
 **Aparência:** Humano magro de cinquenta anos, cabelo branco desalinhado, óculos com duas lentes trocáveis presos em cordão e mãos sujas de limalha de latão. Veste colete cinza cheio de fivelas sobre camisa branca aberta, calça escura e sapatos gastos diante de um tripé de madeira na Vila do Segredo Fértil.
 **Raça:** Humano das Pontes
@@ -2142,7 +2142,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Meu espelho não cria mentira nova, só dobra a luz que já tá aí e esconde quem pagou pelo silêncio."
 
 ## SEL-ORG-106 — Fusako Yamada
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Costureira de envelopes de lona que prepara sacolas impermeáveis para mercadores cruzarem tempestades súbitas.
 **Aparência:** Humana de sessenta e cinco anos, mãos miúdas de dedal de latão, cabelo grisalho curto e sorriso tranquilo. Veste avental marrom sobre blusa de algodão cru, saia cinza comprida e chinelos fechados atrás de uma mesa de costura cheia de retalhos no Fondeadouro de Ferro Sagrado.
 **Raça:** Humano das Pontes
@@ -2156,7 +2156,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não precisa ficar com pressa. Enquanto o vento sopra de travessia, ninguém tira barco desse trapiche."
 
 ## SEL-ORG-107 — Hisako Wakabayashi
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: A · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: A · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Instrutora silenciosa de controle respiratório e golpe de palma que protege oficinas de tinta contra cobradores violentos.
 **Aparência:** Anilada de quarenta e três anos, porte firme e esguio, cabelo preto liso preso em faixa cinza e linhas azul-escuras muito definidas nos pulsos e clavículas. Veste quimono sem mangas de algodão chumbo, calça folgada amarrada nos tornozelos e ataduras secas nos pés sobre o tablado claro da Costa do Dragão Esmeralda.
 **Raça:** Anilado
@@ -2170,7 +2170,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Quando a maré vira forte e meus traços brilham no pulso, a sala fica mais leve. Bom dia pra treinar precisão."
 
 ## SEL-ORG-108 — Juca Imbaúba
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: C · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: C · raça: Garapenos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Prático de recifes que conduz barcas leves entre bancos móveis chamando pequenos peixes de leme e gaivotas rasas.
 **Aparência:** Garapeno baixo de tronco curto, pele oliva acinzentada, braços longos cheios de marcas de sal e almofadas grossas nas palmas segurando um bastão de sondagem. Veste colete cinza desbotado, calça enrolada nos joelhos e tira de couro amarrada com apitos de madeira no Estreito das Conchas Luminoso.
 **Raça:** Garapeno
@@ -2184,7 +2184,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Confia no movimento da espuma perto do meu remo. O peixe já avisou onde o fundo caiu."
 
 ## SEL-ORG-109 — Teruko Sakaki
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Casulinos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Especialista em sinais de neblina que ergue telas finas de pó reflexivo pra proteger comboios civis em canais fechados.
 **Aparência:** Casulina magra de trinta e oito anos, pele cor de palha queimada com favos claros nas têmporas e anéis rígidos nos ombros descobertos, cabelo castanho claro preso num nó seco. Veste camisa azul escura de bolsos largos, calça de brim e cinto com ampolas de pó de concha no Canal do Horizonte Sereno.
 **Raça:** Casulino
@@ -2198,7 +2198,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Não abana esse pano perto do meu cesto. Se a mistura umedecer antes da hora, vira só poeira cara."
 
 ## SEL-ORG-110 — Mazen Al-Sabbagh
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Argilenses · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Mestre de contrafortes que estabiliza barrancos úmidos acima dos molhes com placas de barro prensado e estacas de ferro.
 **Aparência:** Argilense maduro de sessenta anos, tronco largo, pele cor de areia cinza com placas ásperas espessas nos joelhos e dorso das mãos, barba branca aparada curta e olhos firmes. Traja bata crua de tecido grosso, suspensórios largos e botas de bico chato no chão inclinado do Planalto da Calmaria Alto.
 **Raça:** Argilense
@@ -2212,7 +2212,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Já vi capitão forte chorar porque a carga desabou numa encosta sem escora. Respeita o peso do chão."
 
 ## SEL-ORG-111 — Suyuki Nagano
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: C · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Farejadora de vazamentos e sabotagens que checa cabos e cascos abaixo da linha d'água antes de navios pesados zarparem.
 **Aparência:** Brumana esguia de vinte e nove anos, pele verde-água desbotada, escamas discretas nos antebraços e membrana clara cobrindo os olhos escuros enquanto examina uma corda encharcada. Usa macacão de lona cinza fechado até o pescoço sobre fendas branquiais úmidas e faca cega de corte de alga no Porto do Tubarão Dourado.
 **Raça:** Brumano
@@ -2226,7 +2226,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Antes de mandar sua tripulação dormir, me paga pra checar as amarras. Serviço rápido sai bem mais barato que casco novo."
 
 ## SEL-ORG-112 — Ryusuke Honda
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: D · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Carregador veterano que treina jovens da doca a amortecer quedas e travar braço de ladrão no trapiche lotado.
 **Aparência:** Humano de trinta e cinco anos, corpo largo e baixo, cabelo castanho espetado, bandanas cinzas nos pulsos e calos redondos nas laterais das mãos. Usa camisa de algodão sem mangas azul, calça cinza pesada e botas de trabalho gastas diante de fardos empilhados no Abrigo da Alvorada Feroz.
 **Raça:** Humano das Pontes

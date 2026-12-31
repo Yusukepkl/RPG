@@ -12,15 +12,15 @@
 
   const RANKS = ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
   const SEA_NEIGHBORS = Object.freeze({
-    'East Blue': ['East Blue', 'West Blue', 'South Blue', 'Grand Line'],
-    'West Blue': ['West Blue', 'East Blue', 'North Blue', 'Grand Line'],
-    'North Blue': ['North Blue', 'West Blue', 'Grand Line'],
-    'South Blue': ['South Blue', 'East Blue', 'Grand Line'],
-    'Grand Line': ['Grand Line', 'Ilha dos Homens-Peixe', 'Ilhas do Céu', 'Novo Mundo'],
-    'Ilha dos Homens-Peixe': ['Ilha dos Homens-Peixe', 'Grand Line', 'Novo Mundo'],
-    'Ilhas do Céu': ['Ilhas do Céu', 'Grand Line', 'Novo Mundo'],
-    'Novo Mundo': ['Novo Mundo', 'Grand Line', 'Ilhas do Céu'],
-    'Portal do Inferno': ['Portal do Inferno', 'Grand Line', 'Inferno'],
+    'Mar do Leste': ['Mar do Leste', 'Mar do Oeste', 'Mar do Sul', 'Grande Linha'],
+    'Mar do Oeste': ['Mar do Oeste', 'Mar do Leste', 'Mar do Norte', 'Grande Linha'],
+    'Mar do Norte': ['Mar do Norte', 'Mar do Oeste', 'Grande Linha'],
+    'Mar do Sul': ['Mar do Sul', 'Mar do Leste', 'Grande Linha'],
+    'Grande Linha': ['Grande Linha', 'Ilha dos Homens-Peixe', 'Ilhas do Céu', 'Novo Mundo'],
+    'Ilha dos Homens-Peixe': ['Ilha dos Homens-Peixe', 'Grande Linha', 'Novo Mundo'],
+    'Ilhas do Céu': ['Ilhas do Céu', 'Grande Linha', 'Novo Mundo'],
+    'Novo Mundo': ['Novo Mundo', 'Grande Linha', 'Ilhas do Céu'],
+    'Portal do Inferno': ['Portal do Inferno', 'Grande Linha', 'Inferno'],
     Inferno: ['Inferno', 'Portal do Inferno']
   });
   const STAGE_BY_RANK = Object.freeze({ E: 1, D: 1, C: 2, B: 3, A: 3, S: 4, SS: 5, SSS: 6 });
@@ -130,14 +130,14 @@
       rank: combatant ? raw.rank : null,
       race: raw.race || 'COR-RAC-01',
       faction: raw.faction || 'Independente',
-      regionBase: raw.sea || 'East Blue',
+      regionBase: raw.sea || 'Mar do Leste',
       place: raw.island || '',
       role: raw.role || (combatant ? 'Combatente' : 'Morador'),
       voice: raw.voice || '',
       common: !combatant,
       sealed: false,
       strawHat: null,
-      tags: [combatant ? 'combatente' : 'civil', raw.sea || 'East Blue', raw.culture || '']
+      tags: [combatant ? 'combatente' : 'civil', raw.sea || 'Mar do Leste', raw.culture || '']
     };
   }
 

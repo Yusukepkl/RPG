@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** onepiece.fandom.com/wiki/Red_Hair_Pirates
 
 ## COR-TRP-piratas-coracao — Piratas do Coração
-`capitão: Lúcio Alencar · navio: Polar Tang · mar: Grand Line · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
+`capitão: Lúcio Alencar · navio: Polar Tang · mar: Grande Linha · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Polar Tang
 **Bandeira:** Bandeira amarela e preta com círculo sorridente cercado por raios
 **Tripulação:** Médicos, mergulhadores e navegadores disciplinados vestidos em macacão claro.
@@ -36,7 +36,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** onepiece.fandom.com/wiki/Blackbeard_Pirates
 
 ## COR-TRP-frota-grande-cabo — Esquadra dos Cabos e Velas
-`capitão: Vice-Almirantes da Costa · navio: Fragata da Gaivota · mar: Grand Line · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
+`capitão: Vice-Almirantes da Costa · navio: Fragata da Gaivota · mar: Grande Linha · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_TRIPULACOES`
 **Navio:** Fragata da Gaivota
 **Bandeira:** Pano branco limpo com gaivota azulada sobre linha dupla horizontal
 **Tripulação:** Marinheiros disciplinados, atiradores de proa e inspetores de carga.

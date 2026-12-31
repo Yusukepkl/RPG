@@ -656,7 +656,7 @@ function renderJogar() {
   const currentSeaLabel = (curIslandForSea && curIslandForSea.sea)
     || (state.currentIsland && state.currentIsland.sea)
     || (state.meta && (state.meta.sea || state.meta.startingSea))
-    || 'East Blue';
+    || 'Mar do Leste';
   // O que cada um do bando fez por último. Sem bando, o cartão não aparece.
   const crewNow = (state.crew || []).filter(m => m.alive !== false && m.lastActivity).slice(0, 3);
   const crewCard = crewNow.length ? `
@@ -2553,7 +2553,7 @@ function renderDossie() {
       <div class="pt-2 border-t border-slate-800/80 space-y-2">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-[11px] font-semibold text-violet-300">Procurar no que o bando já viveu:</span>
-          <input id="dossie-vec-q" type="text" aria-label="Buscar na memória da campanha" placeholder="Ex.: espadachim, manopla arcana, East Blue, facção..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded-lg bg-slate-950 border border-violet-500/40 text-xs text-slate-100">
+          <input id="dossie-vec-q" type="text" aria-label="Buscar na memória da campanha" placeholder="Ex.: espadachim, manopla arcana, Mar do Leste, facção..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded-lg bg-slate-950 border border-violet-500/40 text-xs text-slate-100">
           <button type="button" id="dossie-vec-go" class="px-2.5 py-1 rounded-lg bg-violet-500/25 border border-violet-400/50 text-violet-100 text-xs font-semibold">Procurar</button>
         </div>
         <div id="dossie-vec-results" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
@@ -2837,7 +2837,7 @@ function renderLessonsHtml(lessons) {
 }
 
 function renderLongCampaignSystemsCard() {
-  const curSea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
+  const curSea = (state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
   const mult = getSeaEconomyMultiplier(curSea);
   const diff = computeSessionDiff();
   const relEntries = Object.entries(state.crewRelations || {});
@@ -3086,7 +3086,7 @@ function wireMundoAtlasEvents(el) {
 function renderLocalV2() {
   const el = document.getElementById('tab-local');
   if (!el) return;
-  const rawIsl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', culture: 'East Blue' };
+  const rawIsl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Ilha Inicial', sea: 'Mar do Leste', culture: 'Mar do Leste' };
   const m = enrichIslandMetadata(rawIsl);
   const sc = state.currentScene;
   const discInfo = islandPlacesView(m);
@@ -4198,13 +4198,13 @@ function updateCinematicProgressBar() {
   return pct;
 }
 function getReadinessQuickSummary() {
-  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'East Blue' });
+  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'Mar do Leste' });
   const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
   const pend = typeof getPendingLivingWorldSummary === 'function' ? getPendingLivingWorldSummary() : { promisesOpen: 0, prisoners: 0, delayed: 0 };
   return {
     day: state.worldDay || 1,
     scene: state.meta.sceneNumber || 0,
-    location: m.name || state.meta.location || 'East Blue',
+    location: m.name || state.meta.location || 'Mar do Leste',
     weather: state.weather || 'Céu aberto',
     hull: state.meta.hull || 100,
     supplies: state.meta.supplies || 100,
@@ -4222,19 +4222,19 @@ let atlasSvgState = { region: null, selectedCode: null, route: 'direta' };
 
 /**
  * Onde cada região fica no desenho (viewBox 340 × 452, em pé, para caber no celular). `pins` é a área das ilhas;
- * `x`/`y` do rótulo ficam no alto da região. A Grand Line e o Novo Mundo correm da esquerda para a direita, pela
+ * `x`/`y` do rótulo ficam no alto da região. A Grande Linha e o Novo Mundo correm da esquerda para a direita, pela
  * posição da ilha no mar.
  */
 const ATLAS_MAP_ZONES = Object.freeze({
   'Ilhas do Céu': Object.freeze({ x: 6, y: 6, w: 328, h: 48, pins: Object.freeze([120, 18, 322, 44]), fill: '#7dd3fc', ink: '#bae6fd', label: 'Ilhas do Céu' }),
-  'North Blue': Object.freeze({ x: 6, y: 62, w: 154, h: 104, pins: Object.freeze([20, 102, 146, 154]), fill: '#38bdf8', ink: '#bae6fd', label: 'North Blue' }),
-  'East Blue': Object.freeze({ x: 180, y: 62, w: 154, h: 104, pins: Object.freeze([194, 102, 320, 154]), fill: '#38bdf8', ink: '#bae6fd', label: 'East Blue' }),
-  'Grand Line': Object.freeze({ x: 6, y: 174, w: 154, h: 124, pins: Object.freeze([20, 226, 148, 250]), fill: '#d4a64a', ink: '#fde68a', label: 'Grand Line' }),
+  'Mar do Norte': Object.freeze({ x: 6, y: 62, w: 154, h: 104, pins: Object.freeze([20, 102, 146, 154]), fill: '#38bdf8', ink: '#bae6fd', label: 'Mar do Norte' }),
+  'Mar do Leste': Object.freeze({ x: 180, y: 62, w: 154, h: 104, pins: Object.freeze([194, 102, 320, 154]), fill: '#38bdf8', ink: '#bae6fd', label: 'Mar do Leste' }),
+  'Grande Linha': Object.freeze({ x: 6, y: 174, w: 154, h: 124, pins: Object.freeze([20, 226, 148, 250]), fill: '#d4a64a', ink: '#fde68a', label: 'Grande Linha' }),
   'Novo Mundo': Object.freeze({ x: 180, y: 174, w: 154, h: 124, pins: Object.freeze([192, 226, 320, 250]), fill: '#f87171', ink: '#fecaca', label: 'Novo Mundo' }),
   'Portal do Inferno': Object.freeze({ x: 10, y: 260, w: 74, h: 34, pins: Object.freeze([22, 277, 23, 278]), fill: '#c084fc', ink: '#e9d5ff', label: 'Portal' }),
   'Ilha dos Homens-Peixe': Object.freeze({ x: 100, y: 254, w: 140, h: 42, pins: Object.freeze([122, 282, 218, 288]), fill: '#2dd4bf', ink: '#99f6e4', label: 'Homens-Peixe' }),
-  'West Blue': Object.freeze({ x: 6, y: 306, w: 154, h: 94, pins: Object.freeze([20, 346, 146, 390]), fill: '#38bdf8', ink: '#bae6fd', label: 'West Blue' }),
-  'South Blue': Object.freeze({ x: 180, y: 306, w: 154, h: 94, pins: Object.freeze([194, 346, 320, 390]), fill: '#38bdf8', ink: '#bae6fd', label: 'South Blue' }),
+  'Mar do Oeste': Object.freeze({ x: 6, y: 306, w: 154, h: 94, pins: Object.freeze([20, 346, 146, 390]), fill: '#38bdf8', ink: '#bae6fd', label: 'Mar do Oeste' }),
+  'Mar do Sul': Object.freeze({ x: 180, y: 306, w: 154, h: 94, pins: Object.freeze([194, 346, 320, 390]), fill: '#38bdf8', ink: '#bae6fd', label: 'Mar do Sul' }),
   'Inferno': Object.freeze({ x: 6, y: 408, w: 328, h: 40, pins: Object.freeze([120, 418, 322, 438]), fill: '#f43f5e', ink: '#fecdd3', label: 'Inferno' })
 });
 
@@ -4340,7 +4340,7 @@ function renderAtlasInteractiveSvgMap(container) {
   const selected = pins.find(i => i.code === atlasSvgState.selectedCode) || here;
   const selMeta = selected ? enrichIslandMetadata(selected) : null;
   const discInfo = selMeta ? islandPlacesView(selMeta) : null;
-  const region = atlasSvgState.region || (selected ? regionOfPlace(selected) : 'East Blue');
+  const region = atlasSvgState.region || (selected ? regionOfPlace(selected) : 'Mar do Leste');
   const voyage = E.getState();
   const active = voyage && voyage.active;
   const target = active ? pins.find(i => i.code === active.toCode) || null : selected;
@@ -4394,10 +4394,10 @@ function renderAtlasInteractiveSvgMap(container) {
     </div>
     <div class="rounded-xl overflow-hidden border border-amber-500/30 bg-[#070b12]">
       <svg viewBox="0 0 340 452" class="w-full h-auto block" role="group" aria-label="Mapa do mundo com as dez regiões">
-        ${['Ilhas do Céu', 'North Blue', 'East Blue', 'West Blue', 'South Blue', 'Grand Line', 'Novo Mundo', 'Inferno'].map(zoneSvg).join('')}
+        ${['Ilhas do Céu', 'Mar do Norte', 'Mar do Leste', 'Mar do Oeste', 'Mar do Sul', 'Grande Linha', 'Novo Mundo', 'Inferno'].map(zoneSvg).join('')}
         <g aria-hidden="true">
           <rect x="163" y="62" width="14" height="338" rx="3" fill="#7f1d1d"/>
-          <text x="174" y="142" fill="#fecaca" font-size="12" font-weight="bold" transform="rotate(-90 174 142)">Red Line</text>
+          <text x="174" y="142" fill="#fecaca" font-size="12" font-weight="bold" transform="rotate(-90 174 142)">Linha Vermelha</text>
           <path d="M 6 170 H 160 M 180 170 H 334 M 6 302 H 160 M 180 302 H 334" stroke="#94a3b8" stroke-opacity="0.5" stroke-dasharray="2 5"/>
           <rect x="100" y="254" width="140" height="42" rx="21" fill="#070b12"/>
         </g>
@@ -4664,7 +4664,7 @@ function textForPlayer(text, near = '') {
     return culture ? before + culture.replace(WORK_TAG_RX, '') : all;
   });
   if (CODE_RX.test(out)) {
-    // Etiqueta de ficha ("LOC-002 · West Blue"): some se o nome já está à vista, vira o nome se não está.
+    // Etiqueta de ficha ("LOC-002 · Mar do Oeste"): some se o nome já está à vista, vira o nome se não está.
     out = out.replace(CODE_LABEL_RX, (all, before, code, after) => {
       const n = nameOfCode(code);
       if (n && !near.includes(n) && !out.includes(n)) return before + n + after;

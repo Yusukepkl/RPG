@@ -1,7 +1,7 @@
 # Códex de Poder: Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro)
 
 ## Resumo
-- Cultura de ilhas de guerra eterna, minas e fortalezas mercenárias no **North Blue** e na **Grand Line**.
+- Cultura de ilhas de guerra eterna, minas e fortalezas mercenárias no **Mar do Norte** e na **Grande Linha**.
 - **Vontade de Ferro** não usa energia mística: é aço pesado, resistência brutal à dor, engenhos de guerra e a recusa obstinada de cair.
 - Armas maciças (como espadas enormes de ferro negro), próteses com canhão, bestas de repetição e bombas pequenas sustentam o sobrevivente.
 - A **Marca do Sacrifício** grava quem escapou de uma cerimônia de pacto; sangra perto do sobrenatural e atrai espíritos e **apóstolos** toda noite.
@@ -53,9 +53,9 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 
 | Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
 |---|---|---|---|
-| **1** | Desperto | Lâmina massiva, marcha longa e suportar dor sem largar o aço. | Meses de batalha, mina ou serviço mercenário no North Blue. |
+| **1** | Desperto | Lâmina massiva, marcha longa e suportar dor sem largar o aço. | Meses de batalha, mina ou serviço mercenário no Mar do Norte. |
 | **2** | Treinado | Braço mecânico, besta de repetição, bombas e combate em bando. | Anos de campanhas reais e prática com armeiros de fortaleza. |
-| **3** | Veterano | Instinto da Marca (ou leitura de emboscada) e manejo de arma consagrada. | Anos sobrevivendo a guerras e encontros noturnos na Grand Line. |
+| **3** | Veterano | Instinto da Marca (ou leitura de emboscada) e manejo de arma consagrada. | Anos sobrevivendo a guerras e encontros noturnos na Grande Linha. |
 | **4** | Mestre | **Armadura da fúria** controlada por instantes (ou duelo de topo sem perder o aço). | Longos anos de cicatrizes, perdas severas e apoio mental para não enlouquecer. |
 | **5** | Lendário *(topo)* | **Último de pé**: encara apóstolos e monstros de frente só com ferro e teimosia. | Vida inteira de guerra sem pausa; raríssimo chegar vivo. |
 
@@ -77,19 +77,19 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Apóstolos (`Maldição` `[adaptação]`):** imunes a aço comum mal manejado; sofrem forte vantagem diante de **Espírito (Haki/Reiatsu)** e cedem a armas consagradas e ataques concentrados.
 - **Anulações nomeadas `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo Shinobi** não desligam força física, pólvora nem aço.
 
-## Personagens — North Blue e Grand Line
+## Personagens — Mar do Norte e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#29-berserk-fortalezas-do-ferro-negro--sobrevivência) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Américo Bragança | Civil (ferreiro) | — | — | North Blue | Ferreiro velho numa mina abandonada; forja aço que ninguém levanta. |
-| Simão Gouveia | Inventor/Armeiro | — | D | North Blue | Aprendiz de ferreiro, engenhoso com mecanismos. |
-| Bóris Caldeira | Combatente/Brutamontes | Vontade de Ferro (est. 2) | C | North Blue | Gigante calado, mineiro antes de mercenário. |
-| Nuno Mendanha | Vigia/Atirador | Vontade de Ferro (est. 2, facas) | C | North Blue | Mercenário esperto de facas de arremesso. |
-| Helena Padilha | Combatente/Espadachim | Vontade de Ferro (est. 3) | B | North Blue | Comandante de tropa mercenária; firme e leal. |
-| Vasco Miranda | Combatente/Espadachim | Vontade de Ferro (est. 3) | A | Grand Line | Esgrimista irônico com espada e capa de vento. |
-| Vítor Alcântara | Capitão/Estrategista | Vontade de Ferro (est. 4) | S | Grand Line | Líder carismático de mercenários, com sonho de reino. |
-| Roque Valente | Combatente/Brutamontes | Vontade de Ferro (est. 4) | S | Grand Line | Espadachim de espada enorme e braço de ferro; não cede. |
+| Américo Bragança | Civil (ferreiro) | — | — | Mar do Norte | Ferreiro velho numa mina abandonada; forja aço que ninguém levanta. |
+| Simão Gouveia | Inventor/Armeiro | — | D | Mar do Norte | Aprendiz de ferreiro, engenhoso com mecanismos. |
+| Bóris Caldeira | Combatente/Brutamontes | Vontade de Ferro (est. 2) | C | Mar do Norte | Gigante calado, mineiro antes de mercenário. |
+| Nuno Mendanha | Vigia/Atirador | Vontade de Ferro (est. 2, facas) | C | Mar do Norte | Mercenário esperto de facas de arremesso. |
+| Helena Padilha | Combatente/Espadachim | Vontade de Ferro (est. 3) | B | Mar do Norte | Comandante de tropa mercenária; firme e leal. |
+| Vasco Miranda | Combatente/Espadachim | Vontade de Ferro (est. 3) | A | Grande Linha | Esgrimista irônico com espada e capa de vento. |
+| Vítor Alcântara | Capitão/Estrategista | Vontade de Ferro (est. 4) | S | Grande Linha | Líder carismático de mercenários, com sonho de reino. |
+| Roque Valente | Combatente/Brutamontes | Vontade de Ferro (est. 4) | S | Grande Linha | Espadachim de espada enorme e braço de ferro; não cede. |
 
 ## Personagens — Inferno e Novo Mundo
 Entidades e figuras ligadas aos apóstolos e ao Portal do Inferno:
@@ -100,7 +100,7 @@ Entidades e figuras ligadas aos apóstolos e ao Portal do Inferno:
 | Cristóvão da Cinza | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
 
 ## Síntese cultural, costumes e zonas — Fortalezas do Ferro Negro
-Nas costas pedregosas do North Blue e nas bordas duras próximas ao Portal, a vida nas Fortalezas do Ferro Negro cheira a carvão molhado, óleo de armadura e sopa grossa de pão preto. Quem vive sob muralhas frias mede respeito pela palavra cumprida na chuva, pela espessura do aço batido e pela disposição de vigiar a fogueira até o último clarão cinza da madrugada.
+Nas costas pedregosas do Mar do Norte e nas bordas duras próximas ao Portal, a vida nas Fortalezas do Ferro Negro cheira a carvão molhado, óleo de armadura e sopa grossa de pão preto. Quem vive sob muralhas frias mede respeito pela palavra cumprida na chuva, pela espessura do aço batido e pela disposição de vigiar a fogueira até o último clarão cinza da madrugada.
 
 No cotidiano predominam mantos pesados de lã cinzenta, gibões de couro remendado, chapas foscas de ferro nas patrulhas de cerco, botas altas de marcha e amuletos simples de sal grosso contra ventos ruins perto do cais. À mesa chegam caldo denso de nabo com carne seca, pão escuro assado em pedra quente, queijo curado firme, cerveja leve de cevada e chá amargo de casca de pinho.
 

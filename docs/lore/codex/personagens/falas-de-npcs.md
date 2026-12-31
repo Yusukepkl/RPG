@@ -16,7 +16,7 @@ Este documento é **lore**. Ele não muda código.
   depois de um gesto do personagem.
 - **Sempre entrega algo:** informação, preço, aviso, atrito ou gancho. Se a fala
   só concorda com o capitão, corte.
-- **Tom do lugar:** no East Blue a conversa é solta; na Grand Line o estranho não
+- **Tom do lugar:** no Mar do Leste a conversa é solta; na Grande Linha o estranho não
   espanta ninguém; no Novo Mundo quase ninguém explica duas vezes.
 - **Números redondos:** só quem lida com dinheiro, carga, maré ou prazo fala número.
 - **Um mundo só:** as 12 culturas são tradições deste oceano. Ninguém trata outra
@@ -70,7 +70,7 @@ racha interno aparece, sai curto e quase sempre baixo.
 | Sargento de patrulha | D–C | Compara o rosto do capitão com um cartaz amassado. | "Ou vocês deixam a taxa do cais agora, ou dormem no porão da base até o vento virar." |
 | Cabo cansado (racha interno) | D–C | Olha pros dois lados da rua antes de baixar o tom. | "A patrulha troca no toque do sino. Eu não vi nada e não quero saber o nome desse barco." |
 | Capitão de base | C–B | Bate o carimbo na prancheta sem erguer a vista. | "Pirata sem bandeira conhecida só dá trabalho de papelada. Some deste porto antes da maré alta." |
-| Oficial da Grand Line | B–A | Para a três passos, com a mão solta perto do punho da espada. | "O relatório de vocês chegou antes do navio. Escolham se descem andando ou carregados." |
+| Oficial da Grande Linha | B–A | Para a três passos, com a mão solta perto do punho da espada. | "O relatório de vocês chegou antes do navio. Escolham se descem andando ou carregados." |
 | Alquimista do Estado | C–A | Ajeita a luva marcada e checa um caderno fino. | "Todo praticante da troca assina o registro do quartel. Recusa não é crime — é motivo pra escolta." |
 | Agente discreto (sem dizer Polícia Secreta do Governo) | B–S | Não usa farda; fecha o paletó como quem sente frio. | "Essa folha que vocês tiraram do arquivo não pertence a pirata. Devolvam agora e o porto esquece o nome de vocês." |
 
@@ -102,75 +102,75 @@ obra original.
 
 ### 5.1 Corsários dos Mares Indomáveis
 
-- **Marinheiro de taverna (aviso):** "Quem zomba de Log Pose velho aprende a nadar no meio do nada. Confia na agulha, não no orgulho."
+- **Marinheiro de taverna (aviso):** "Quem zomba de Ponteiro de Rota velho aprende a nadar no meio do nada. Confia na agulha, não no orgulho."
 - **Contramestre de cais (atrito):** "Bandeira nova todo mês aparece uma. Quero ver é qual chega inteira depois da primeira calmaria."
-- **Figura conhecida — Álvaro Trindade (Grand Line, rank A):** *Solta fumaça densa pelo canto da boca e bloqueia a saída do beco.* "Vocês fizeram barulho demais pra quem diz que tá só de passagem. Deixem as armas no chão."
+- **Figura conhecida — Álvaro Trindade (Grande Linha, rank A):** *Solta fumaça densa pelo canto da boca e bloqueia a saída do beco.* "Vocês fizeram barulho demais pra quem diz que tá só de passagem. Deixem as armas no chão."
 
 ### 5.2 Clãs de Selos & Névoa Costeira
 
 - **Vigia de arquipélago (aviso):** "Na névoa daqui, quem pisa sem guia acorda sem bolsa — ou não acorda. Fiquem na linha das lanternas."
 - **Escrevente de pergaminhos (atrito):** "Tinta de selo não se vende a forasteiro sem aval dos anciões. Pra comprar, traga um nome que a vila respeite."
-- **Figura conhecida — Seiji Okada (Grand Line, rank S):** *Fecha o livrinho devagar, sem tirar o olho descoberto do cais.* "Se vocês só vieram comprar mantimento, ótimo. Se vieram atrás do pergaminho, chegaram atrasados."
+- **Figura conhecida — Seiji Okada (Grande Linha, rank S):** *Fecha o livrinho devagar, sem tirar o olho descoberto do cais.* "Se vocês só vieram comprar mantimento, ótimo. Se vieram atrás do pergaminho, chegaram atrasados."
 
 ### 5.3 Conventos de Barreiras & Votos
 
 - **Zelador de santuário (aviso):** "Depois que o sino bate, ninguém grita na rua. Barulho de medo engorda o que ronda os becos."
 - **Feiticeira de contrato (atrito):** "A Marinha paga pra gente limpar o cais e finge que não viu nada. Quem quer proteção de graça escolheu a ilha errada."
-- **Figura conhecida — Saburo Arai (Grand Line, rank A):** *Confere o relógio de pulso e afrouxa a gravata.* "Faltam vinte minutos pro fim do meu expediente. Resolvam isso depressa ou eu passo a cobrar hora extra."
+- **Figura conhecida — Saburo Arai (Grande Linha, rank A):** *Confere o relógio de pulso e afrouxa a gravata.* "Faltam vinte minutos pro fim do meu expediente. Resolvam isso depressa ou eu passo a cobrar hora extra."
 
 ### 5.4 Reinos de Grimórios & Torres
 
 - **Plebeu de porto (aviso):** "Esconde qualquer livro estranho antes da muralha. Cavaleiro de torre vê capa velha e já pergunta quem te deu licença."
 - **Escrevente da nobreza (atrito):** "Sem selo de esquadrão vocês atracam no píer de carga, lá atrás. O cais de pedra é pra quem tem sangue e página."
-- **Figura conhecida — Gerson Betume (Grand Line, rank SS):** *Bate a cinza do cigarro na amurada e mede o navio do bando.* "Casco remendado, cara de problema e zero juízo. Até que vocês lembram o meu pessoal."
+- **Figura conhecida — Gerson Betume (Grande Linha, rank SS):** *Bate a cinza do cigarro na amurada e mede o navio do bando.* "Casco remendado, cara de problema e zero juízo. Até que vocês lembram o meu pessoal."
 
 ### 5.5 Dojôs da Lâmina Espiritual
 
 - **Coveiro de afogados (aviso):** "Não pise nas pedras molhadas do cais velho. Os mortos da tempestade ainda cobram passagem de quem passa correndo."
 - **Discípulo de dojô (atrito):** "Aço comprado em feira serve pra cortar corda. Se não sabe o peso do que carrega, não desembainha na frente do mosteiro."
-- **Figura conhecida — Yoichi Kanno (East Blue, escondido, rank SS):** *Ajeita o chapéu listrado atrás do balcão cheio de tralha.* "Ah, isso aí é só um amuleto velho pra espantar ferrugem. Não recomendo abrir antes de sair da ilha."
+- **Figura conhecida — Yoichi Kanno (Mar do Leste, escondido, rank SS):** *Ajeita o chapéu listrado atrás do balcão cheio de tralha.* "Ah, isso aí é só um amuleto velho pra espantar ferrugem. Não recomendo abrir antes de sair da ilha."
 
 ### 5.6 Guildas de Caçadores & Contratos
 
 - **Porteiro de arena (aviso):** "Aqui dentro o nome do capitão não vale um berrie. Subiu no chão de pedra, vale o que aguenta em pé."
 - **Avaliador de leilão (atrito):** "Lote falso me custa a mão e a você a viagem. Mostra a peça na luz ou libera a fila."
-- **Figura conhecida — Estêvão Matos (Grand Line, rank A):** *Ajeita o punho do casaco; um elo frio encosta na madeira da mesa.* "Eu não caço pirata por esporte. Só quero um nome da lista de embarque de ontem."
+- **Figura conhecida — Estêvão Matos (Grande Linha, rank A):** *Ajeita o punho do casaco; um elo frio encosta na madeira da mesa.* "Eu não caço pirata por esporte. Só quero um nome da lista de embarque de ontem."
 
 ### 5.7 Serras da Respiração & Forja Solar
 
 - **Ferreiro de vila alta (aviso):** "Sobe antes do sol cair e fica perto da glicínia. De noite a serra tem dente."
 - **Carvoeiro (atrito):** "Carvão bom vai primeiro pra forja do topo. Navio de fora leva a sobra, e só se pagar sem chorar."
-- **Figura conhecida — Geraldo Têmpera (South Blue, civil):** *Segura a lâmina lascada contra a luz com as veias do pescoço saltando.* "Você usou aço de forja solar pra abrir cadeado? Sai correndo enquanto eu ainda tô pegando o martelo."
+- **Figura conhecida — Geraldo Têmpera (Mar do Sul, civil):** *Segura a lâmina lascada contra a luz com as veias do pescoço saltando.* "Você usou aço de forja solar pra abrir cadeado? Sai correndo enquanto eu ainda tô pegando o martelo."
 
 ### 5.8 Ilhas-Templo de Disciplina & Ki
 
 - **Juiz de torneio (aviso):** "Inscrição fecha ao meio-dia e não devolvo dinheiro de quem desistir no primeiro golpe. Chão quebrado sai da bolsa do perdedor."
 - **Vendedor de água na arquibancada (atrito):** "Um nobre já comprou três lutas de hoje. Se vocês quiserem aposta limpa, apostem em quem chegou de barco sem padrinho."
-- **Figura conhecida — Sabino Calixto (East Blue, aposentado, rank S):** *Bate o cajado na areia sem largar o jornal.* "Quer aprender a bater forte? Começa carregando esses cinco baldes morro acima e para de fazer cara feia."
+- **Figura conhecida — Sabino Calixto (Mar do Leste, aposentado, rank S):** *Bate o cajado na areia sem largar o jornal.* "Quer aprender a bater forte? Começa carregando esses cinco baldes morro acima e para de fazer cara feia."
 
 ### 5.9 Fortalezas do Ferro Negro & Sobrevivência
 
 - **Sentinela de muralha (aviso):** "O cerco parou faz uma semana porque acabou flecha dos dois lados. Não confunda silêncio com paz."
 - **Mercenário ferido (atrito):** "Ninguém aqui luta por bandeira bonita. Mostra a prata, mostra a saída e diz quem cobre as costas."
-- **Figura conhecida — Américo Bragança (North Blue, civil):** *Bate o martelo na bigorna e nem olha pra quem entrou na mina.* "Espada de enfeite quebra no primeiro osso. Se quiser ferro que aguente o que vem do mar, espera até esfriar."
+- **Figura conhecida — Américo Bragança (Mar do Norte, civil):** *Bate o martelo na bigorna e nem olha pra quem entrou na mina.* "Espada de enfeite quebra no primeiro osso. Se quiser ferro que aguente o que vem do mar, espera até esfriar."
 
 ### 5.10 Oficinas da Troca Equivalente
 
 - **Operária de mina (aviso):** "Não encosta nos riscos de giz no chão da oficina. Uma linha borrada ontem arrancou metade do telhado."
 - **Mecânico de porto (atrito):** "Tudo cobra troca, amigo. Guindaste pronto hoje custa cobre limpo e o fiscal longe do meu pé."
-- **Figura conhecida — Elaine Ferraz (South Blue, civil):** *Já tá com a chave inglesa apoiada no ombro.* "Se você mergulhou essa junta na água salgada sem passar óleo, nem senta na cadeira antes de pedir desculpa."
+- **Figura conhecida — Elaine Ferraz (Mar do Sul, civil):** *Já tá com a chave inglesa apoiada no ombro.* "Se você mergulhou essa junta na água salgada sem passar óleo, nem senta na cadeira antes de pedir desculpa."
 
 ### 5.11 Atóis dos Despertos & Linhagem Rara
 
 - **Vigia de atol (aviso):** "Farda da Marinha e barco sem bandeira recebem o mesmo olhar por aqui. Fiquem no cais até alguém responder por vocês."
 - **Pescadora do refúgio (atrito):** "A gente escondeu gente demais pra confiar em sorriso fácil. Compra o peixe, paga certo e não pergunta quem mora atrás do mangue."
-- **Figura conhecida — Bento Arruda (Grand Line, rank S):** *Solta o copo vazio no balcão e cheira o ar perto da porta.* "Tem cheiro de caçador na doca sul faz dez minutos. Vocês escolhem se a briga é deles ou nossa."
+- **Figura conhecida — Bento Arruda (Grande Linha, rank S):** *Solta o copo vazio no balcão e cheira o ar perto da porta.* "Tem cheiro de caçador na doca sul faz dez minutos. Vocês escolhem se a briga é deles ou nossa."
 
 ### 5.12 Portos de Detetives & Cartéis Sombrios
 
 - **Engraxate de beco (aviso):** "Na neblina do cais três, quem anda olhando pro chão perde a carteira. Quem olha pros telhados às vezes escapa."
 - **Guarda de porto comprado (atrito):** "O cartel paga o aluguel do meu posto e o prefeito finge que não vê. Vai me dizer que vocês pagam melhor?"
-- **Figura conhecida — Mílton Saraiva (West Blue, rank A):** *Acende o isqueiro duas vezes contra o vento úmido.* "Eu posso tirar essa marca do casco de vocês hoje à noite. Só não me pergunta quem vai pagar a conta depois."
+- **Figura conhecida — Mílton Saraiva (Mar do Oeste, rank A):** *Acende o isqueiro duas vezes contra o vento úmido.* "Eu posso tirar essa marca do casco de vocês hoje à noite. Só não me pergunta quem vai pagar a conta depois."
 
 ---
 
@@ -179,34 +179,34 @@ obra original.
 Cada região traz **dois boatos ditos em voz alta** (no balcão, no cais ou na fila)
 e **dois ganchos curtos de mundo** (`worldHook`, 1 frase concreta, sem spoiler).
 
-### East Blue *(cotidiano, humor fácil; o perigo é gente)*
+### Mar do Leste *(cotidiano, humor fácil; o perigo é gente)*
 - **Boato 1:** "Um garoto de chapéu de palha limpou uma base da Marinha sozinho e ainda saiu comendo de graça."
 - **Boato 2:** "O imposto do sal subiu de novo em Sal-Frio. Metade dos barcos tá descarregando na enseada de noite."
 - **Gancho 1:** Um pescador tenta vender um mapa manchado de óleo que marca um recife onde dois navios sumiram neste mês.
 - **Gancho 2:** Na parede da taverna, alguém colou um aviso a mão oferecendo dez mil por notícias de um bote sem luz.
 
-### West Blue *(contratos, neblina, máfias e feitiçaria)*
+### Mar do Oeste *(contratos, neblina, máfias e feitiçaria)*
 - **Boato 1:** "Dois cartéis de Porto de Cobre dividiram o cais ontem à noite. Hoje de manhã só um deles acordou com armazém."
 - **Boato 2:** "Fecharam três ruas perto do convento depois que um estivador entrou no beco e saiu falando sozinho."
 - **Gancho 1:** Um mensageiro sem brasão oferece passagem livre no cais pra quem entregar um envelope lacrado antes da meia-noite.
 - **Gancho 2:** O sino do porto bate duas vezes fora de hora, sinal de que um leilão fechado mudou de endereço.
 
-### North Blue *(frio, névoa, clãs de selos e fortalezas)*
+### Mar do Norte *(frio, névoa, clãs de selos e fortalezas)*
 - **Boato 1:** "Um desertor de Névoa-Tinta passou vendendo pergaminho barato. Dois dias depois, o comprador sumiu e a casa ficou gelada."
 - **Boato 2:** "Os mercenários da muralha dobraram o preço do ferro. Dizem que um bando grande tá subindo pelo gelo."
 - **Gancho 1:** Pegadas secas em cima da água parada do canal somem exatamente diante do armazém de pólvora.
 - **Gancho 2:** Uma companhia mercenária recruta remadores pagando adiantado, mas ninguém volta pra dizer qual é a ilha.
 
-### South Blue *(calor, forjas, minas e alquimia)*
+### Mar do Sul *(calor, forjas, minas e alquimia)*
 - **Boato 1:** "O quartel levou mais dois alquimistas da mina ontem. Quem riscou círculo em casa já tá lavando o chão com água e sal."
 - **Boato 2:** "Na serra da Forja Salgada ninguém abre janela depois do pôr do sol. Teve carroça virada sem ninguém levar a carga."
 - **Gancho 1:** Um vagão de minério chega ao cais coberto de lona molhada, e o cheiro de ozônio atravessa a rua inteira.
 - **Gancho 2:** Uma ferreira procura escolta armada pra levar três caixas compridas até a serra antes da lua nova.
 
-### Grand Line — Paraíso *(o estranho é normal; clima e bússola mandam)*
+### Grande Linha — Paraíso *(o estranho é normal; clima e bússola mandam)*
 - **Boato 1:** "Choveu granizo por cinco minutos e abriu sol de rachar logo depois. Só quem era novato deixou vela aberta."
 - **Boato 2:** "A Marinha fechou a barra por duas horas ontem. Dizem que um bando novo derrubou um oficial perto da entrada."
-- **Gancho 1:** Três navios atracados no mesmo píer têm o Log Pose apontando pra direções diferentes na mesma tarde.
+- **Gancho 1:** Três navios atracados no mesmo píer têm o Ponteiro de Rota apontando pra direções diferentes na mesma tarde.
 - **Gancho 2:** Um caçador de recompensa deixa escapar no balcão que o jornal desta semana veio com metade da primeira página rasgada.
 
 ### Ilha dos Homens-Peixe *(pressão da água, bolha de ar, preconceito antigo)*

@@ -6,7 +6,7 @@
 
 ## fruta-ryu-ryu-no-mi-modelo-alossauro — Fruta do Dragão, Modelo Alossauro
 `original: sim · tipo: Zoan Ancestral · tier: S · preço: 1200000000 · coleção: FRUITS_CATALOG`
-**Descrição:** Dá ao usuário a carcaça de um réptil caçador das eras antigas, com mandíbula de fechar portão e pele dura para aguentar sabre e tiro raso. O tamanho pesado cobra fome forte, complica manobra em convés estreito e afunda no mar; no East Blue só cruza o balcão do Mercado Negro em boato caro.
+**Descrição:** Dá ao usuário a carcaça de um réptil caçador das eras antigas, com mandíbula de fechar portão e pele dura para aguentar sabre e tiro raso. O tamanho pesado cobra fome forte, complica manobra em convés estreito e afunda no mar; no Mar do Leste só cruza o balcão do Mercado Negro em boato caro.
 **História:** Surgiu presa num bloco de âmbar cinzento achado perto de uma falésia erodida. Dois mercadores brigaram pela peça até o convés da barca rachar com o peso da caixa.
 **Descrição (2):** Fruta comprida e curva feito garra, verde-musgo com cristas marrons em espiral ao longo do dorso. Tem casca seca igual couro de jacaré e cheira a terra antiga.
 **traits:** Suporta bem sal e chuva sem apodrecer; qualquer marinheiro experiente reconhece o formato de bicho grande no primeiro olhar.

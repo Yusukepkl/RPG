@@ -8,7 +8,7 @@ function getCurrentIslandInfo() {
   return {
     code: 'LOCAL',
     name: loc,
-    sea: (fromVisited && fromVisited.sea) || state.meta.startingSea || 'East Blue',
+    sea: (fromVisited && fromVisited.sea) || state.meta.startingSea || 'Mar do Leste',
     culture: (fromVisited && fromVisited.culture) || 'Corsários (One Piece)',
     danger: (fromVisited && fromVisited.danger) || 1,
     stance: (fromVisited && fromVisited.stance) || 'neutra'
@@ -129,9 +129,9 @@ function crewActionLine(sceneNumber) {
  * @param {{age?: number, description?: string}} [profile] idade e descrição da criação
  */
 function buildOpeningScene1(cap, chosenFruit, chosenAffinity, profile) {
-  const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'Portuária', danger: 2, stance: 'Neutra' };
+  const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Enseada da Bruma Serena', sea: 'Mar do Leste', culture: 'Portuária', danger: 2, stance: 'Neutra' };
   const islName = startIsl.name || 'Enseada da Bruma Serena';
-  const sea = startIsl.sea || 'East Blue';
+  const sea = startIsl.sea || 'Mar do Leste';
   const snap = (typeof collectFullContextSnapshot === 'function') ? collectFullContextSnapshot() : null;
   const pr = profile || {};
   const ageText = Number(pr.age) > 0 ? `${Number(pr.age)} anos` : '';
@@ -657,11 +657,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   /** Frases de lugar por região (guia, "Tom por região"). */
   const HELL_LINES = ['O calor não seca nada. Só pesa.', 'A sombra aqui é mais quente que o sol lá de cima.', 'Ninguém pergunta há quanto tempo o outro chegou.', 'O chão estala, e quem mora aqui pisa sem olhar.'];
   const REGION_LINES = {
-    'East Blue': ['Cheiro de pão e peixe frito desce da rua de cima.', 'Uma avó discute o preço da sardinha como quem negocia tratado.', 'Moleque vende limonada morna e jura que é gelada.', 'Do outro lado da rua, alguém lava a calçada e molha quem passa.', 'O ferreiro para o martelo para cumprimentar todo mundo pelo nome.', 'Tem casamento na capela do morro, e o vento traz metade da música.'],
-    'West Blue': ['Mercador grita preço em três sotaques no mesmo quarteirão.', 'Um terno caro atravessa a rua, e a rua se afasta sem ele pedir.', 'O jornal de ontem embrulha o peixe de hoje, com a notícia virada para dentro.', 'Atrás do armazém, duas caixas trocam de dono sem ninguém contar as moedas.', 'A florista sabe quem morreu antes do padre.'],
-    'North Blue': ['O frio entra pela gola e ninguém tira o casaco nem dentro da taverna.', 'A neve cobre a rua, e as pegadas contam quem saiu cedo.', 'Quebram o gelo dos baldes com o cabo do machado.', 'A fumaça das chaminés sobe reta e some no cinza.', 'Quem conversa na rua conversa andando, para o pé não gelar.'],
-    'South Blue': ['Martelo de forja ecoa do outro lado da baía o dia inteiro.', 'O calor junta gente debaixo do mesmo toldo, e ali se sabe de tudo.', 'Fruta madura demais escorre das caixas, e as abelhas já acharam.', 'Um galo canta na hora errada e leva uma chinelada.', 'As redes ficam na sombra, e os donos delas também.'],
-    'Grand Line': ['A agulha da bússola gira duas vezes e para, como se nada fosse.', 'Chove de um lado da rua. Só de um lado.', 'O peixe na banca pisca, e o vendedor cobra mais caro por isso.', 'A maré subiu duas vezes desde o almoço, e ninguém comenta.', 'Uma placa avisa do que não fazer, e metade dela foi comida.', 'O vento muda de cheiro no meio da frase.'],
+    'Mar do Leste': ['Cheiro de pão e peixe frito desce da rua de cima.', 'Uma avó discute o preço da sardinha como quem negocia tratado.', 'Moleque vende limonada morna e jura que é gelada.', 'Do outro lado da rua, alguém lava a calçada e molha quem passa.', 'O ferreiro para o martelo para cumprimentar todo mundo pelo nome.', 'Tem casamento na capela do morro, e o vento traz metade da música.'],
+    'Mar do Oeste': ['Mercador grita preço em três sotaques no mesmo quarteirão.', 'Um terno caro atravessa a rua, e a rua se afasta sem ele pedir.', 'O jornal de ontem embrulha o peixe de hoje, com a notícia virada para dentro.', 'Atrás do armazém, duas caixas trocam de dono sem ninguém contar as moedas.', 'A florista sabe quem morreu antes do padre.'],
+    'Mar do Norte': ['O frio entra pela gola e ninguém tira o casaco nem dentro da taverna.', 'A neve cobre a rua, e as pegadas contam quem saiu cedo.', 'Quebram o gelo dos baldes com o cabo do machado.', 'A fumaça das chaminés sobe reta e some no cinza.', 'Quem conversa na rua conversa andando, para o pé não gelar.'],
+    'Mar do Sul': ['Martelo de forja ecoa do outro lado da baía o dia inteiro.', 'O calor junta gente debaixo do mesmo toldo, e ali se sabe de tudo.', 'Fruta madura demais escorre das caixas, e as abelhas já acharam.', 'Um galo canta na hora errada e leva uma chinelada.', 'As redes ficam na sombra, e os donos delas também.'],
+    'Grande Linha': ['A agulha da bússola gira duas vezes e para, como se nada fosse.', 'Chove de um lado da rua. Só de um lado.', 'O peixe na banca pisca, e o vendedor cobra mais caro por isso.', 'A maré subiu duas vezes desde o almoço, e ninguém comenta.', 'Uma placa avisa do que não fazer, e metade dela foi comida.', 'O vento muda de cheiro no meio da frase.'],
     'Ilha dos Homens-Peixe': ['A luz chega verde, filtrada pela água lá em cima.', 'Um cardume passa pela janela do segundo andar.', 'A voz das pessoas chega um pouco depois da boca.', 'Bolha grande sobe devagar, e as crianças apostam qual estoura primeiro.', 'A pressão lembra o ouvido, toda hora, de onde a gente está.'],
     'Ilhas do Céu': ['O ar é fino, e cada respiro custa um pouco mais.', 'O chão cede como colchão, e a xícara fica de pé assim mesmo.', 'Lá embaixo troveja, e aqui em cima faz sol.', 'Uma concha na mesa repete a conversa de ontem.', 'Quem deixa cair alguma coisa pela beirada não procura.'],
     'Novo Mundo': ['Ninguém fala alto aqui.', 'O dono do bar olha as mãos antes do rosto.', 'Tem uma bandeira em cada porta, e todas são a mesma.', 'As ruínas do bairro velho ainda soltam calor.', 'Os barcos dormem com a proa virada para a saída.'],
@@ -776,11 +776,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return loc && loc.name ? sanitizeNarrativeOutput(loc.name) : 'outro porto';
   }
 
-  /** Região de dificuldade do lugar atual, para o tom (East Blue se não houver dado). */
+  /** Região de dificuldade do lugar atual, para o tom (Mar do Leste se não houver dado). */
   function regionForProse(st) {
-    if (typeof regionOfPlace !== 'function') return 'East Blue';
+    if (typeof regionOfPlace !== 'function') return 'Mar do Leste';
     const isl = st && st.currentIsland;
-    return regionOfPlace(isl && (isl.sea || isl.code) ? isl : ((st && st.meta && st.meta.sea) || 'East Blue'));
+    return regionOfPlace(isl && (isl.sea || isl.code) ? isl : ((st && st.meta && st.meta.sea) || 'Mar do Leste'));
   }
 
   function sanitizeNarrativeOutput(t) {
@@ -883,7 +883,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           .filter(Boolean)
       : [];
 
-    const startingSea = (s.meta && s.meta.startingSea) || (s.currentIsland && s.currentIsland.sea) || 'East Blue';
+    const startingSea = (s.meta && s.meta.startingSea) || (s.currentIsland && s.currentIsland.sea) || 'Mar do Leste';
     const reputation = (w.UVP_SOCIAL_MEMORY && typeof w.UVP_SOCIAL_MEMORY.getReputationView === 'function')
       ? w.UVP_SOCIAL_MEMORY.getReputationView(currentLocId, startingSea)
       : { locationId: currentLocId, sea: startingSea, local: 0, global: 0, worldAwarenessPct: 0 };
@@ -1239,7 +1239,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   }
 
   /**
-   * Navegação e partes da ilha: a agulha, o revestimento ou a Pose Eterna que o porto vende e o bando pode
+   * Navegação e partes da ilha: a agulha, o revestimento ou a Agulha Eterna que o porto vende e o bando pode
    * pagar, e uma ruína, gruta ou vila escondida que ninguém do bando viu ainda.
    */
   function buildNavOptions(ctx) {
@@ -2298,7 +2298,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   const FREE_INTENTS = [
     ['saquear', /\b(saque|pilh|abord)\w*|\b(atac|roub|tom|assalt)\w*\b.*\b(mercante|cargueiro)\b/],
     ['barco', /\b(compr|arranj|arrum|consegu|adquir)\w*\b.*\b(barco|navio|bote|veleiro|embarcacao)\b/],
-    ['navegacao', /\b(log pose|pose eterna|eternal pose|revest\w*|agulha)\b/],
+    ['navegacao', /\b(Ponteiro de Rota|Agulha Eterna|Agulha Eterna|revest\w*|agulha)\b/],
     ['parte', /\b(ruinas?|gruta|caverna|vila escondida|aldeia escondida)\b/],
     ['mantimentos', /\babastec\w*|\b(compr|encher|encho|repor)\w*\b.*\b(comida|agua|mantimento|viveres|provis|racao|racoes|despensa)/],
     ['mare', /\besper\w*\b.*\bmare\b/],
@@ -2530,7 +2530,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         const shop = window.UVP_VOYAGE_ENGINE.navShop();
         const kind = /revest/.test(said) ? ['revestimento'] : /etern/.test(said) ? ['poseEterna', 'gravarPose'] : ['logPoseNovoMundo', 'logPose'];
         const stock = shop.filter(g => kind.includes(g.kind));
-        const g = stock.find(x => optionHits({ label: x.name.replace(/^Pose Eterna de /, '') }, words) > 0) || stock[0];
+        const g = stock.find(x => optionHits({ label: x.name.replace(/^Agulha Eterna de /, '') }, words) > 0) || stock[0];
         if (!g) return { ok: false, ask: hasOwnShip() ? 'Este porto não tem isso para vender ao bando.' : 'Sem navio próprio, não há onde usar isso. Primeiro o barco.' };
         if (Number(state.meta.berries) < g.price) return { ok: false, ask: `${g.name} custa ${formatBerries(g.price)}, e a bolsa tem ${formatBerries(state.meta.berries)}.` };
         return viaOption(navGearOption(g, cap, next));
@@ -3571,7 +3571,7 @@ function advanceScene(label, outcome, meta = {}) {
       id: `CENA-${String(nextScene).padStart(3, '0')}`,
       sceneNumber: nextScene,
       day: state.worldDay || 1,
-      location: state.meta.location || 'East Blue',
+      location: state.meta.location || 'Mar do Leste',
       weather: state.meta.weather || 'Céu aberto',
       title: prevSceneObj.title || `Cena ${nextScene}`,
       premise: prevSceneObj.premise || 'Continuação orgânica da narrativa.',
@@ -3628,7 +3628,7 @@ function advanceScene(label, outcome, meta = {}) {
         }
       }
       if (window.UVP_EXPANSAO_COLOSSAL) {
-        const sea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
+        const sea = (state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
         window.UVP_EXPANSAO_COLOSSAL.revealByWorldContext('Cena ' + nextScene, sea);
         // A nota de contexto da Expansão é para o narrador (com códigos LOC/EVT); não vira prosa.
         if (state.currentScene) state.currentScene._expansaoEcoAdded = true;
@@ -3638,7 +3638,7 @@ function advanceScene(label, outcome, meta = {}) {
           type: 'SCENE_ADVANCED',
           label: `Cena ${nextScene}: ${String(label || '').slice(0, 64)}`,
           worldDay: state.worldDay || 1,
-          entities: [state.meta.location || 'East Blue'],
+          entities: [state.meta.location || 'Mar do Leste'],
           engines: ['UVP_NARRATOR', 'UVP_SYSTEMIC_ENGINES', 'UVP_ENGINES_V6', 'UVP_WORLD_SYNC']
         });
       }

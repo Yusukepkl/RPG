@@ -22,7 +22,7 @@ export function slug(txt) {
   return String(txt || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'sem-nome';
 }
-export const MARES = ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'];
+export const MARES = ['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Novo Mundo'];
 export function marSlug(mar) {
   const m = MARES.find(x => String(mar || '').toLowerCase().startsWith(x.toLowerCase()));
   return m ? slug(m) : 'outros-mares';

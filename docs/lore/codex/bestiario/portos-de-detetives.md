@@ -4,49 +4,49 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## DET-BST-morcego-gigante-caverna — Asa-de-Couro das Grutas
-`original: sim · mar: West Blue · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Bicho de envergadura larga que faz ninho nas fendas úmidas sob falésia e foge de sol aberto.
 **Aparência:** Asas grossas cor de couro molhado, orelha curta e pelo pardo riscado de cal.
-**Fraqueza e habitat:** Vive em gruta fria do West Blue e recua na hora quando leva clarão súbito ou tocha acesa na cara.
+**Fraqueza e habitat:** Vive em gruta fria do Mar do Oeste e recua na hora quando leva clarão súbito ou tocha acesa na cara.
 **Fonte:** criação do jogo
 
 ## DET-BST-coruja-de-mascara — Coruja de Máscara
-`mar: West Blue · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Ave silenciosa criada por círculos antigos para vigiar telhados chuvosos.
 **Aparência:** Plumagem cinza-marrom com rosto claro em arco redondo.
 **Fraqueza e habitat:** Perde foco com barulho metálico muito agudo.
 **Fonte:** dc.fandom.com/wiki/Court_of_Owls
 
 ## DET-BST-cao-policial-neblina — Cão de Ronda da Neblina
-`mar: West Blue · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Cão forte adestrado pelos inspetores para patrulhar trapiches sem visibilidade.
 **Aparência:** Pelo escuro espesso e postura atenta junto à guia.
 **Fraqueza e habitat:** Confunde trilha diante de vinagre ou fumaça de carvão.
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-BST-crocodilo-do-esgoto — Crocodilo do Esgoto
-`mar: West Blue · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Réptil robusto adaptado aos canais frios embaixo dos armazéns velhos.
 **Aparência:** Escamas escuras pesadas com focinho largo curto.
 **Fraqueza e habitat:** Foge de água quente ou som alto em metal.
 **Fonte:** dc.fandom.com/wiki/Killer_Croc
 
 ## DET-BST-planta-carnivora-hera — Trepadeira Mordedora
-`mar: West Blue · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Planta grande cultivada em estufas fechadas capaz de agarrar tornozelos descuidados.
 **Aparência:** Folhas grossas verde-escuras com gavinhas largas.
 **Fraqueza e habitat:** Murcha depressa sob calor seco intenso ou sal grosso.
 **Fonte:** dc.fandom.com/wiki/Poison_Ivy
 
 ## DET-BST-corvo-da-taverna-constantine — Corvo dos Becos de Soho
-`mar: West Blue · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Ave atrevida acostumada a pousar sobre letreiros chuvosos avisando visitas.
 **Aparência:** Penas pretas lustrosas e olhar esperto lateral.
 **Fraqueza e habitat:** Distrai-se fácil com miolo de pão ou brilho pequeno.
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-BST-rato-da-doca-bludhaven — Rato Grande de Doca
-`mar: Grand Line · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Grande Linha · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Roedor esperto comum em porões de carga úmidos e barris abertos.
 **Aparência:** Pelo cinza áspero e cauda comprida fina.
 **Fraqueza e habitat:** Foge de gatos e armadilhas simples de gaiola.
@@ -67,28 +67,28 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-BST-gargula-de-pedra-viva — Gárgula de Pedra Guardiã
-`mar: West Blue · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Escultura antiga vigiando salões fechados animada apenas por velhos selos de beco.
 **Aparência:** Asas cinzas grossas riscadas de chuva e musgo.
 **Fraqueza e habitat:** Imóvel fora da área marcada por giz ou sal.
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-BST-peixe-cego-canal — Peixe Cego de Canal Fundo
-`mar: West Blue · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Mar do Oeste · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Peixe pálido pequeno que vive sob pontes escuras e serve de isca simples.
 **Aparência:** Corpo claro fino quase translúcido sem brilho.
 **Fraqueza e habitat:** Fácil de pescar em poças quietas de maré baixa.
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-BST-mariposa-da-lanterna — Mariposa de Lampião
-`mar: Grand Line · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`mar: Grande Linha · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Resumo:** Inseto grande dourado que anuncia noites abafadas rondando postes a gás.
 **Aparência:** Asas largas claras com manchas cinzentas suaves.
 **Fraqueza e habitat:** Inofensiva; recua com sopro leve ou fumaça.
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-BST-pulga-de-lampiao — Pulga-de-Lampião
-`original: sim · mar: West Blue · bioma: poste a gás · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: poste a gás · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Acendedor de rua jura que quando o vidro do poste estala sozinho, um bicho quente acabou de pular para a nuca de quem passou abaixo.
 **Lore confirmada:** Inseto saltador do tamanho de uma fava que absorve calor de gás queimado e troca de endereço pulando entre mangas de casaco úmido. Não carrega doença grave, mas a picada arde como ponta de fósforo apagado e faz guarda noturno largar a vara no chão.
 **Ecologia:** Mora dentro de cabeçotes de ferro frouxos e borrachas ressecadas de tubulação na orla enevoada. Migra de avenida para avenida grudada em sacola de pão quente e capa de chuva ainda morna.
@@ -99,7 +99,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-traca-de-cartorio — Traça-de-Cartório
-`original: sim · mar: East Blue · bioma: arquivo úmido · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: arquivo úmido · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Escrivão malandro sempre culpa essa bichinha quando some folha de recibo bem na semana de pagar o imposto do trapiche.
 **Lore confirmada:** Traça comprida de dorso acinzentado que prefere cola de farinha, barbante de amarrar maço e canto de folha oleosa de cartório. Costuma ignorar papel limpo de jornal novo e mirar justamente o processo antigo cheio de mofo doce.
 **Ecologia:** Reúne-se atrás de estantes encostadas em parede salitrada e dentro de baús de lata mal fechados perto do porto. Sai no escuro quando a vela desce e a sala esfria.
@@ -110,7 +110,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-caranguejo-de-bueiro — Caranguejo-de-Bueiro
-`original: sim · mar: West Blue · bioma: sarjeta salgada · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: sarjeta salgada · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Moleque de recado não enfia a mão na grade para pescar moeda caída porque a tampa devolve beliscão com cheiro de peixe velho.
 **Lore confirmada:** Crustáceo pequeno e atarracado de pinça torta adaptado à água salobra que retorna pelos ralos de esquina na maré alta. Alimenta-se de resto de cozinha, casca de camarão e couro encharcado, defendendo o canto da grade com braveza desproporcional.
 **Ecologia:** Ocupa curvas de concreto e tijolo sob travessas de rua perto de peixaria e matadouro. Recolhe-se quando passa carroça pesada vibrando o calçamento.
@@ -121,7 +121,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-lesma-de-calha-azeda — Lesma-de-Calha-Azeda
-`original: sim · mar: North Blue · bioma: telhado de zinco · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: telhado de zinco · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Funileiro velho cobra dobrado em casa perto de chaminé porque a goteira pinga um rastro que come bota de borracha em duas noites.
 **Lore confirmada:** Molusco gorducho sem concha que suga água de chuva misturada com fuligem de carvão e transforma o excesso em muco ácido brando. Deixa trilho fosco no zinco e irrita pele desprotegida quando despenca da calha entupida.
 **Ecologia:** Prolifera em beirais sombreados onde folha seca acumula água de inverno. Dorme enrolada em dobra de metal durante a geada e desperta no primeiro nevoeiro grosso.
@@ -132,7 +132,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-gorgulho-de-lacre — Gorgulho-de-Lacre
-`original: sim · mar: South Blue · bioma: armazém de cera · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: armazém de cera · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Mensageiro jura que envelope importante aberto no meio da rota não teve dedo de espião, mas bicada de bicho amante de cera vermelha.
 **Lore confirmada:** Besourinho de bico comprido que fura lacre de correio, tampão de garrafa e vela de sebo à procura de resina macia e gordura perfumada. Viaja fácil dentro de saco de correspondência molhado de maresia.
 **Ecologia:** Esconde-se entre prateleiras de escritório marítimo, caixotes de aduana e mesas de selo. Prefere ambientes abafados longe de corrente de ar constante.
@@ -143,7 +143,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-piolho-de-nevoeiro — Piolho-de-Nevoeiro
-`original: sim · mar: West Blue · bioma: trapiche podre · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: trapiche podre · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Estivador veterano conhece o cheiro de madeira podre antes de pisar nela porque ouve um tamborzinho de areia sob a sola da bota.
 **Lore confirmada:** Pequeno isópode branco-cinzento que viaja em placas inteiras por fendas de madeira molhada e se alimenta de fungo e lodo salgado. Não morde gente, mas rói a camada mole de estaca velha até a tábua ceder no passo errado.
 **Ecologia:** Ocupa a face escura dos tablados logo acima da linha da maré onde o sol nunca encosta. Fogem juntos em leque quando lanterna bate direto na junta.
@@ -154,7 +154,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-besouro-de-chamine — Besouro-de-Chaminé
-`original: sim · mar: East Blue · bioma: sótão de tijolo · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: sótão de tijolo · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Padeiro reclama que o bicho entra no forno apagado e sai tossindo fumaça preta igual ajudante ruim na primeira semana.
 **Lore confirmada:** Coleóptero redondo de costas duras como carvão liso que digere restos de fuligem gordurosa e crosta de pão queimado nas tubulações. Quando espantado, bate as asas pesadas de forma desastrada e suja tudo o que acerta.
 **Ecologia:** Instala-se nas bordas mornas de chaminés residenciais e dutos de cozinha portuária. Voa baixo somente no fim da tarde quando os fogos abaixam.
@@ -165,7 +165,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-sanguessuga-de-cisterna — Sanguessuga-de-Cisterna
-`original: sim · mar: South Blue · bioma: cisterna velha · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: cisterna velha · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Gente da vila baixa ferve até água de lavar pé quando chove demais, porque já puxou fio preto dançando no fundo do balde.
 **Lore confirmada:** Verme aquático estreito e escuro que entra por trincas em reservatórios sem tampa para beber sangue de ratazana e peixe pequeno. Raramente mata, mas gruda no punho de quem mergulha caneca às cegas.
 **Ecologia:** Vive presa ao lodo frio nos degraus submersos de cisternas comunitárias e caixas d'água de convento antigo. Mexe-se mais depressa na água parada de verão.
@@ -176,7 +176,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-pardal-de-fuligem — Pardal-de-Fuligem
-`original: sim · mar: North Blue · bioma: beiral de mercado · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: beiral de mercado · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Vendedora de castanha diz que os pássaros da praça nem cantam mais — só tossem para avisar que a carruagem do fiscal virou a esquina.
 **Lore confirmada:** Pequena ave marrom-chumbo que trocou árvores por tubos de vapor e toldos encardidos de mercado. Esperto e atrevido, aprende a imitar estalo de moedas e apito curto de guarda para distrair feirante e roubar migalha.
 **Ecologia:** Constrói ninho com fiapo de lã e palito de fósforo embaixo de letreiro de ferro. Voam em bando ralo seguindo fumaça de forno ao amanhecer.
@@ -187,7 +187,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-camarao-de-ralo — Camarão-de-Ralo
-`original: sim · mar: East Blue · bioma: galeria de maré · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: galeria de maré · tier: E · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Cozinheiro avarento que pesca perto da saída do canal jura que o sabor forte é tempero raro, mas ninguém pede segundo prato.
 **Lore confirmada:** Camarão miúdo de casco transparente e antenas compridas que prospera nos degraus onde água doce da rua encontra a maré salgada. Limpa gordura fina acumulada nas pedras e serve de comida para peixe maior.
 **Ecologia:** Fica escondido sob seixos e tijolos caídos dentro de galerias rasas de drenagem. Só avança em direção ao claro depois do aguaceiro forte.
@@ -198,7 +198,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-pombo-de-sineta — Pombo-de-Sineta
-`original: sim · mar: West Blue · bioma: torre de relógio · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: torre de relógio · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Mensageiro clandestino paga café forte por um desses pombos porque o bicho acha a casa do destinatário mesmo dentro de cerração fechada.
 **Lore confirmada:** Ave encorpada de peito cinza-azulado que faz ninho atrás de engrenagens e contrapesos de relógio público. Seu voo curto e reto orienta-se pela vibração grave dos sinos e não pelo sol, o que o torna querido por informantes de porto.
 **Ecologia:** Agrupa-se nas frestas mais altas das torres de pedra onde o vento não alcança. Desce às praças apenas para catar farelo de aveia e casca de ostra triturada.
@@ -209,7 +209,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-ratazana-de-piche — Ratazana-de-Piche
-`original: sim · mar: Grand Line · bioma: doca de calafate · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: doca de calafate · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Calafate sério nunca deixa bota seca de fora à noite porque essas bichas roem couro untado e ainda deixam o assoalho pegando fogo fácil.
 **Lore confirmada:** Roedor comprido de pelo duro empelotado com resina preta de vedar casco. Suporta frio de galpão e cheiro forte de solvente, atacando fardos de estopa e solas gordurosas em pequenos grupos silenciosos.
 **Ecologia:** Abre tocas sob pilhas de madeira alcatroada e lonas velhas de estaleiro. Sai para beber água de chuva acumulada em barril de ferro logo após o anoitecer.
@@ -220,7 +220,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-bagre-de-tinta — Bagre-de-Tinta
-`original: sim · mar: West Blue · bioma: canal de gráfica · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: canal de gráfica · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Tipógrafo garante que o peixe engoliu tanto jornal velho no canal que o lombo dele saiu com manchete de ontem marcada no couro.
 **Lore confirmada:** Peixe de fundo achatado com manchas azul-escuras parecendo borrão de prensa tipográfica. Alimenta-se de lodo, resto de cola de amido e sedimentos escuros jogados pelas oficinas de papel perto da margem.
 **Ecologia:** Mora em trechos lentos do canal onde cano de lavagem desemboca com espuma escura. Tolera água turva e quase sem claridade durante o ano inteiro.
@@ -231,7 +231,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-sapo-de-cano-quente — Sapo-de-Cano-Quente
-`original: sim · mar: South Blue · bioma: caldeira baixa · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: caldeira baixa · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Foguetista dorme de orelha em pé porque quando esse sapo para de coaxar perto da válvula, a tubulação já vai estourar no próximo minuto.
 **Lore confirmada:** Anfíbio inchado de pele cor de ferrugem úmida que gosta do calor constante dos porões de caldeira e lavanderia portuária. Não salta alto, mas solta vapor morno pelo papo quando se assusta e assusta novato com um estalo grave.
 **Ecologia:** Aninha-se em cantos de alvenaria onde vaza gotinha de água morna. Caça baratas, mariposas de fornalha e besouros atraídos pela luz do fogão.
@@ -242,7 +242,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-vespa-de-ferrugem — Vespa-de-Ferrugem
-`original: sim · mar: North Blue · bioma: ponte metálica · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: ponte metálica · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Pintor de estrutura carrega vinagre no bolso porque basta bater com pincel numa viga oca para o céu ficar cor de telha furiosa.
 **Lore confirmada:** Vespa magra de abdômen alaranjado que constrói ninhos de pó de ferro úmido e saliva dura dentro de rebites e cantoneiras de ponte. Ataca em enxame pequeno quando sente vibração metálica de martelo ou trem de carga.
 **Ecologia:** Vive sob arcos de aço expostos à maresia onde a pintura descascou. Bebe néctar de flor de beira de estrada e caça moscas presas em teias úmidas.
@@ -253,7 +253,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-gato-de-cais-cinza — Gato-de-Cais-Cinza
-`original: sim · mar: East Blue · bioma: beco de peixaria · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: beco de peixaria · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Peixeira esperta guarda sempre uma cabeça de sardinha atrás do caixote porque o gato cinza avisa ladrão antes do cachorro acordar.
 **Lore confirmada:** Felino compacto e cascudo de orelha recortada que governa becos, telhados de peixaria e estiva de porto. Desconfiado com estranho de bota limpa, mantém os ratos sob rédea curta e salta corda molhada sem escorregar.
 **Ecologia:** Dorme enrolado em pilha de rede seca sob o toldo da manhã e patrulha os depósitos logo que fecha a banca de pescado.
@@ -264,7 +264,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-tatu-de-vala — Tatu-de-Vala
-`original: sim · mar: South Blue · bioma: aterro de entulho · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: aterro de entulho · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Fiscal de obra culpa o tatu quando meio muro recém-subido afunda na lama depois de uma noite de chuva mansa.
 **Lore confirmada:** Tatu robusto de placas escuras manchadas de cal que cava túneis rasos sob entulho de demolição e aterro portuário. Procura minhocas, besouros e restos de fruta enterrados perto das paredes velhas.
 **Ecologia:** Prefere terrenos baldios secos durante o dia, saindo no crepúsculo em trote curto e cabeça baixa. Fecha a entrada do buraco com pedacinhos de tijolo.
@@ -275,7 +275,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-corruira-de-zinco — Corruíra-de-Zinco
-`original: sim · mar: West Blue · bioma: telhado inclinado · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: telhado inclinado · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Ladrão de telhado odeia essa ave mais que guarda apitando, porque ela dispara um chocalho seco bem no ouvido quando alguém pisa na cumeeira.
 **Lore confirmada:** Avezinha cinza-ferrugem de pernas firmes que usa chapas quentes de zinco como caixa de ressonância para espantar rivais. Reconhece peso diferente no telhado e canta mais alto diante de gente com capa longa ou passo arrastado.
 **Ecologia:** Aninha-se debaixo de cumeeira e chaminé estreita onde gatos gordos não passam. Caça aranhas e moscas de fresta ao longo do dia.
@@ -286,7 +286,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-enguia-de-ralo-fundo — Enguia-de-Ralo-Fundo
-`original: sim · mar: Grand Line · bioma: bueiro de maré · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: bueiro de maré · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Pescador de doca diz que toda corrente que some no bueiro sem chave volta enrolada numa cobra lisa com dente de alfinete.
 **Lore confirmada:** Peixe serpentiforme escorregadio que sobe do porto pelos dutos submersos atrás de sobras de açougue e caranguejos moles. Enrola o corpo em torno de cano ou tornozelo quando alguém pisa no lodo dentro da galeria.
 **Ecologia:** Ocupa sifões escuros onde a maré nunca seca por completo. Move-se de ré para o fundo sempre que sente luz forte diretamente sobre a água.
@@ -297,7 +297,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-escaravelho-de-betume — Escaravelho-de-Betume
-`original: sim · mar: North Blue · bioma: pátio de carvão · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: pátio de carvão · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Carregador de carvão conta que quando a pá acerta um desses besouros, a pedra sai correndo em zigue-zague levando metade da cesta.
 **Lore confirmada:** Inseto pesado e achatado cuja superfície brilhante imita pedaço de hulha polida. Empurra bolinhas de pó de carvão e sebo industrial para cavar abrigo sob dormente de ferrovia portuária.
 **Ecologia:** Comum nos pátios frios de abastecimento de navio e ao redor de depósitos de óleo grosso. Trabalha sobretudo em manhãs nubladas e noites sem lua.
@@ -308,7 +308,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-doninha-de-trapiche — Doninha-de-Trapiche
-`original: sim · mar: East Blue · bioma: trapiche de cordoaria · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: trapiche de cordoaria · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Mestre de cordoaria conta que se um cabo grosso aparece desfiado na ponta certinha sem faca por perto, a doninha já cobrou o pedágio.
 **Lore confirmada:** Mustelídeo magro de pelo pardo manchado que escorre por frestas de duas polegadas atrás de ratos, ovos de gaivota e nós engraxados. Valente quando cercada, defende a toca cuspindo chiado fino e mordendo ponta de bota com agilidade seca.
 **Ecologia:** Mora sob rolos velhos de corda de sisal e dentro de tonéis furados encostados no cais. Caça sozinha ao entardecer quando a poeira dos fardos abaixa.
@@ -319,7 +319,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-cagado-de-calha — Cágado-de-Calha
-`original: sim · mar: Grand Line · bioma: valão de tinturaria · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: valão de tinturaria · tier: D · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Lavadeira do canal azul jura que nunca viu bicho mais teimoso: o casco bate na pedra que nem tijolo e ainda tinge a água por cima.
 **Lore confirmada:** Réptil aquático lento de couraça manchada de anil, ocre e ferrugem acumulada na água de tingimento. Passa horas parado no degrau escorregadio, esperando moluscos moles e peixinhos tontos passarem rente ao focinho.
 **Ecologia:** Ocupa valões largos perto de fábricas de pano onde o fundo mistura lama fina e resíduo colorido. Toma sol em tábuas quebradas somente no início da manhã.
@@ -330,7 +330,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-cao-de-vala — Cão-de-Vala
-`original: sim · mar: West Blue · bioma: doca desativada · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: doca desativada · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Contrabandista não atravessa o cais quebrado sem jogaço de osso defumado, porque os cães soltos conhecem o passo de quem deve ao dono morto.
 **Lore confirmada:** Cachorro sem raça de pernas grossas e pelo áspero cinza que se cria em matilha enxuta nas docas interditadas. Mais cauteloso que feroz, fecha o beco em silêncio e ataca só quando percebe recuo ou cheiro de ferida aberta.
 **Ecologia:** Divide abrigo sob galpões sem telhado e vagões enferrujados perto do quebra-mar. Alimenta-se de carcaça de peixe encalhada e resto deixado por patrulha de turno.
@@ -341,7 +341,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-gaivota-de-carvao — Gaivota-de-Carvão
-`original: sim · mar: North Blue · bioma: pátio de minério · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: pátio de minério · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Vigia de barcaça usa chapéu de aba dura até no frio porque essa ave mira o couro cabeludo com precisão de pedrada.
 **Lore confirmada:** Gaivota encorpada de bico pesado e pontas das asas pretas de fuligem industrial. Mais briguenta que a espécie de praia limpa, rouba lanche direto da mão e mergulha em bando sobre quem carrega peixe fresco ou pacote brilhante.
 **Ecologia:** Aninha-se em guindastes parados e montes de escória perto dos carregadouros de minério. Aproveita rajada fria do norte para planar rente às pilhas de carga.
@@ -352,7 +352,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-lagosta-de-corrente — Lagosta-de-Corrente
-`original: sim · mar: Grand Line · bioma: amarra submersa · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: amarra submersa · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Mergulhador de resgate jura que nunca perde a tesoura no fundo por culpa do mar — o culpado é bicho encouraçado colecionando ferro no escuro.
 **Lore confirmada:** Crustáceo pesado de carapaça escura avermelhada com crostas de ferrugem que usa elos grossos de âncora como ninho. As garras largas partem corda velha e trancam pulso descuidado de quem mexe no cabo sem olhar.
 **Ecologia:** Gruda-se em amarras antigas, cascos afundados e pedras da boca do porto onde a correnteza traz resto orgânico. Sai de lado pela lama sempre que a maré baixa esfria.
@@ -363,7 +363,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-vibora-de-gas — Víbora-de-Gás
-`original: sim · mar: West Blue · bioma: túnel de gasômetro · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: túnel de gasômetro · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Reparo em cano de rua só começa depois que alguém bate a vara de madeira três vezes e espera ver se o vazamento responde chiando.
 **Lore confirmada:** Serpente curta e grossa de escamas cinza-esverdeadas imune ao cheiro enjoativo dos vazamentos leves de gás. Enrola-se perto das juntas mornas e dá o bote seco quando lanterna balança ou bota pisa rente à válvula.
 **Ecologia:** Vive nos dutos secos e valas de alvenaria sob grandes gasômetros e depósitos antigos. Caça ratazanas e sapos que entram atrás do ar morno.
@@ -374,7 +374,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-coruja-de-arquivo — Coruja-de-Arquivo
-`original: sim · mar: South Blue · bioma: biblioteca mofada · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: biblioteca mofada · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Arquivista juramentado diz que essa ave lê melhor que estagiário, porque derruba da prateleira só a pasta que o juiz esqueceu de trancar.
 **Lore confirmada:** Ave noturna de corpo magro e penas cor de pergaminho velho adaptada a galpões de papel e abóbadas de tribunal. Faz silêncio absoluto no voo curto e espanta intruso com mergulho rasante nas orelhas para proteger os filhotes.
 **Ecologia:** Aninha-se atrás de volumes grossos encadernados em couro e sobre caibros sem verniz. Caça ratos de sótão e traças grandes no interior dos salões fechados.
@@ -385,7 +385,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-aranha-de-espia — Aranha-de-Espia
-`original: sim · mar: East Blue · bioma: casco encalhado · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: casco encalhado · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Marujo velho corta primeiro a teia antes de puxar cabo encostado no mangue, porque aquela linha grudenta segura até chave de boca.
 **Lore confirmada:** Aracnídeo de pernas escuras compridas que imita nó de corda alcatroada entre enxárcias e cascos tombados. Tece fios grossos elásticos capazes de travar mão e rosto de quem invade porão abandonado à noite.
 **Ecologia:** Espalha-se por mastros quebrados, barracões de rede e estaleiros parados em enseadas úmidas. Come besouros, vespas e mariposas presas nos fios espessos.
@@ -396,7 +396,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-garca-de-cerracao — Garça-de-Cerração
-`original: sim · mar: North Blue · bioma: charco de porto · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: charco de porto · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Remador perdido na névoa gelada confunde essa ave parada com estaca de amarração até a ponta cinza afundar no joelho.
 **Lore confirmada:** Ave alta e fina de plumagem cor de bruma que se imobiliza entre juncos e tocos podres de brejo salgado. Usa o bico comprido como arpão reto para pescar enguias e defender território de qualquer bote silencioso.
 **Ecologia:** Ronda margens alagadas perto dos canais secundários do norte. Alimenta-se na maré vazante quando peixe pequeno fica preso em poça rasa.
@@ -407,7 +407,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-cormorao-de-piche — Cormorão-de-Piche
-`original: sim · mar: South Blue · bioma: píer de breu · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: píer de breu · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Lojista de porto diz que esse bicho mergulha preto de sujeira, sai mais preto ainda e ainda engole isca com anzol e linha junto.
 **Lore confirmada:** Ave mergulhadora pesada de penas oleosas cor de carvão que patrulha os píeres de carga de alcatrão. Segura a respiração sob a água turva por bastante tempo e avança de baixo para arrancar peixe preso em rede.
 **Ecologia:** Reúne-se em fileira sobre bóias enferrujadas e cabos grossos longe das praias limpas. Seca as asas abertas em balizas altas depois do amanhecer.
@@ -418,7 +418,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-morcego-de-sineira — Morcego-de-Sineira
-`original: sim · mar: West Blue · bioma: campanário úmido · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: campanário úmido · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Sacristão de igreja costeira carrega tapa-ouvido de cera porque o bando responde a cada badalada com um grito fino que treme o vidro.
 **Lore confirmada:** Quiróptero médio de asas cinzentas e orelha arredondada que se junta em pequenos cachos dentro de sineiras de pedra. Acorda furioso com badalo fora de hora e desce em espiral fechada batendo nos lampiões acesos.
 **Ecologia:** Mora sob vigas podres de campanários, faróis desativados e sótãos de tribunal antigo. Sai em silêncio ao cair da tarde atrás de mariposas grandes e besouros.
@@ -429,7 +429,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-lula-de-dique — Lula-de-Dique
-`original: sim · mar: Grand Line · bioma: comporta de pedra · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: comporta de pedra · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Operador de comporta não olha para baixo na cheia porque o bicho esguicha tinta preta direto no rosto de quem gira a manivela.
 **Lore confirmada:** Cefalópode esguio cor de ardósia que entra com a maré pelas fendas das comportas de pedra e não consegue voltar na vazante. Irrita-se com sombra parada na borda e dispara jato grosso de tinta salobra seguido de chicotada de tentáculo.
 **Ecologia:** Fica escondido em quinas alagadas de diques secos e canais de eclusa. Alimenta-se de siris, camarões grandes e peixes que ficam presos no poço da comporta.
@@ -440,7 +440,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-centopeia-de-malote — Centopeia-de-Malote
-`original: sim · mar: West Blue · bioma: porão de processos · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: porão de processos · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Escrivão novo só abre baú velho depois de chutar a tampa com força, porque o bicho sai correndo por dentro da manga da camisa.
 **Lore confirmada:** Miríapode comprido de placas brilhantes cor de mogno que escolhe malotes de couro úmido e caixas de papel selado como toca. Move-se rápido demais no piso de pedra e aplica picada dolorosa quando esmagado sem cuidado.
 **Ecologia:** Habita subsolos úmidos de aduanas, cartórios velhos e porões de navio correio. Preda traças, baratas e aranhas pequenas durante a madrugada.
@@ -451,7 +451,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-marreca-de-salmoura — Marreca-de-Salmoura
-`original: sim · mar: East Blue · bioma: salina abandonada · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: salina abandonada · tier: C · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Contrabandista diz que nenhum alarme de porto bate o escândalo dessa ave quando alguém quebra a crosta do tanque sem avisar.
 **Lore confirmada:** Ave aquática robusta de penas brancas riscadas de cinza que vive sobre tanques rasos de sal abandonados. A crosta fina de sal cristalizado nas pontas das asas corta pele fina quando o bicho bate em desespero contra invasores.
 **Ecologia:** Nada em pequenos casais nos poços salinos afastados da rota de barco. Alimenta-se de larvas e microcrustáceos rosados de água concentrada.
@@ -462,7 +462,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-escorpiao-de-cobre — Escorpião-de-Cobre
-`original: sim · mar: South Blue · bioma: fundição fria · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: fundição fria · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Aprendiz de ferreiro sacode o avental de couro três vezes antes de vestir porque a picada desse bicho deixa o braço duro feito barra quente.
 **Lore confirmada:** Aracnídeo robusto de couraça cor de cobre oxidado que absorve restos minerais das escórias acumuladas no chão de fundição. As pinças grossas abrem tranca frouxa de caixa de madeira e a cauda curva crava fundo mesmo em pano grosso.
 **Ecologia:** Esconde-se debaixo de moldes de areia fria, tubos de fole e fendas de fornalha desligada. Sai apenas no breu absoluto atrás de besouros e ratazanas novas.
@@ -473,7 +473,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-urubu-de-parapeito — Urubu-de-Parapeito
-`original: sim · mar: West Blue · bioma: telhado de igreja · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: telhado de igreja · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Morador velho conta que se essa ave pousa na cruz de ferro e fecha a asa devagar, já tem barco virando no nevoeiro fora da barra.
 **Lore confirmada:** Ave grande de plumagem preto-opaca e pescoço pelado cinza que vigia telhados inclinados de capelas costeiras. Aproveita a corrente quente de chaminés para planar baixo e briga sem recuo por resto de peixe, carniça e sacos abertos no cais.
 **Ecologia:** Divide ninhos largos entre estátuas gastas e gárgulas mortas nas partes mais altas das ilhas urbanas. Tolera chuva gelada e vento cortante sem deixar o posto.
@@ -484,7 +484,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-lontra-de-sucata — Lontra-de-Sucata
-`original: sim · mar: Grand Line · bioma: cemitério de barcaças · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: cemitério de barcaças · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Sucateiro jurou que deixou a corrente presa no guincho e na manhã seguinte achou tudo empilhado no barranco feito cama de bicho maluco.
 **Lore confirmada:** Lontra grande e musculosa de pelagem castanha encharcada de graxa que arrasta latas, rebites soltos e pedaços de ferro para bloquear tocas dentro de cascos podres. Inteligente e territorial, bate pedra em metal para afugentar intrusos.
 **Ecologia:** Vive entre esqueletos de barcaças e estaleiros abandonados em águas salobras. Caça lagostas, peixes grandes e siris de molhe no começo da noite.
@@ -506,7 +506,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-pelicano-de-balsa — Pelicano-de-Balsa
-`original: sim · mar: North Blue · bioma: embarcadouro de inverno · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: embarcadouro de inverno · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Barqueiro novato já viu esse bicho engolir cesto inteiro com corda, peixe e até a bota de reserva do remador.
 **Lore confirmada:** Pelicano encorpado de peito cinza-claro e bolsa elástica grossa que usa balsas lentas como plataforma de caça no inverno. Quando contrariado, fecha a bolsa de chofre e empurra gente para fora da prancha estreita com batida pesada de asa.
 **Ecologia:** Ocupa travessias geladas onde o vapor da barcaça atrai cardume tonto para a tona. Dorme recolhido em caixas de areia ou atrás do leme da última viagem.
@@ -517,7 +517,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-enguia-de-chumbo — Enguia-de-Chumbo
-`original: sim · mar: West Blue · bioma: reserva de esgoto · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: reserva de esgoto · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Operário velho de galeria nunca pisa em água cor de prata parada porque já saiu colega sem lanterna e com a perna travada de cãibra.
 **Lore confirmada:** Enguia grossa e pesada cuja pele cinza-chumbo guarda resíduos metálicos decantados dos canais industriais. Move-se devagar, mas dá um choque muscular seco com golpe de cauda dura que derruba um homem dentro do duto raso.
 **Ecologia:** Mora em tanques fundos de retenção sob bairros antigos de metalurgia e estamparia. Alimenta-se de peixes cegos, rãs grandes e carcaças de rato que descem na enxurrada.
@@ -528,7 +528,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-javali-de-escoria — Javali-de-Escória
-`original: sim · mar: North Blue · bioma: encosta de pedreira · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: encosta de pedreira · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Carroceiro que sobe a ladeira cinza sem sineta de boi corre o risco de ver o eixo partido por uma pedra peluda correndo morro abaixo.
 **Lore confirmada:** Suíno selvagem de lombo baixo e cerdas ásperas duras onde pó de minério gruda formando crosta cinzenta. Defende trilhas de pedreira com investida reta e presas curtas capazes de rasgar couro grosso e madeira de carroça.
 **Ecologia:** Ocupa encostas secas atrás das docas de carga mineral, fuçando raízes duras e restos de cozinha descartados perto dos barracões de obra. Sai sobretudo durante neblina fria do fim da tarde.
@@ -539,7 +539,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-corvo-de-tribunal — Corvo-de-Tribunal
-`original: sim · mar: West Blue · bioma: telhado de fórum · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: telhado de fórum · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Testemunha arrependida diz que se o bando preto pousa nos três degraus da escadaria antes da audiência, o júri já entra sabendo que vai chover mentira.
 **Lore confirmada:** Corvo encorpado de peito largo e penas com brilho azulado que costuma seguir pessoas de casaco comprido carregando pasta de couro. Aprendeu a soltar estalos que imitam martelo de juiz e ataca em dupla quem mexe em papel deixado no parapeito.
 **Ecologia:** Faz ninho entre molduras de pedra de fóruns antigos e prédios de aduana onde o movimento de rua alimenta o bando o ano inteiro.
@@ -550,7 +550,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-serpente-de-caldeira — Serpente-de-Caldeira
-`original: sim · mar: Grand Line · bioma: galeria de vapor · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: galeria de vapor · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Maquinista só gira a válvula de descarga olhando pro teto primeiro, porque o bicho gosta de cair direto no colarinho de quem esqueceu a luva.
 **Lore confirmada:** Cobra comprida e musculosa de escamas acinzentadas com anéis avermelhados que vive enrolada em canos quentes. Usa o calor do metal para manter reflexos rápidos mesmo no inverno mais duro e dá bote fulminante em roedores e intrusos.
 **Ecologia:** Habita galerias estreitas de vapor sob fábricas portuárias, lavanderias e estufas fechadas. Raramente sai à luz do dia, preferindo frestas de tijolo úmido acima dos fornos.
@@ -561,7 +561,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-sabujo-de-salitre — Sabujo-de-Salitre
-`original: sim · mar: South Blue · bioma: pântano salgado · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: pântano salgado · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Fugitivo de cadeia costeira teme esse bicho mais que barco de guarda, porque nem água parada nem lama grossa apagam o rastro que ele fareja.
 **Lore confirmada:** Cão de caça alto e seco de pelagem branca encardida e patas largas próprias para piso mole de mangue salino. Selecionado por velhos fiscais de contrabando, perdeu o hábito da guia e hoje ronda por conta própria atrás de presas feridas.
 **Ecologia:** Percorre trilhas alagadas entre salinas abandonadas e estuários rasos no entardecer. Caça sozinho ou em dupla silenciosa, evitando estradas de carroça movimentadas.
@@ -572,7 +572,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-siri-martelo-de-molhe — Siri-Martelo-de-Molhe
-`original: sim · mar: Grand Line · bioma: quebra-mar de ferro · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: quebra-mar de ferro · tier: B · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Construtor de molhe não apoia a perna na chapa baixa durante a ressaca porque o bicho racha tábua de carvalho que nem biscoito seco.
 **Lore confirmada:** Crustáceo largo de couraça azul-ferro e uma garra maciça em forma de marreta chata. Em vez de cortar, golpeia com impacto curto capaz de quebrar conchas grossas, soltar rebites frouxos e afundar madeira velha de bote encostado.
 **Ecologia:** Fixa-se em fendas profundas de quebra-mares reforçados com chapas metálicas e blocos de granito. Sobe na maré cheia atrás de mariscos grandes e carcaças de peixe.
@@ -583,7 +583,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-jacare-de-comporta — Jacaré-de-Comporta
-`original: sim · mar: West Blue · bioma: comporta antiga · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: comporta antiga · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Marinheiro bêbado que resolve atravessar a eclusa nadando para cortar caminho nunca sai reclamando da água fria.
 **Lore confirmada:** Réptil de dorso achatado e placas grossas escuras adaptado às bacias profundas onde os canais se encontram sob portos velhos. Paciente e silencioso, espera bote pequeno encostar na parede de pedra para dar o bote lateral com força suficiente para quebrar remo e amurada.
 **Ecologia:** Governa poços fundos atrás de grades enferrujadas de eclusa e galerias largas onde a maré segura peixe gordo e ratazanas. Tolera meses com pouco sol e invernos úmidos inteiros.
@@ -594,7 +594,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-sombra-de-fichario — Sombra-de-Fichário
-`original: sim · mar: West Blue · bioma: subsolo de arquivo · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: subsolo de arquivo · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Arquivista juramentado que tranca o corredor no fim do expediente nunca volta para buscar chapéu esquecido porque a própria sombra da prateleira começa a andar atrás.
 **Lore confirmada:** Entidade fina e chata formada de papel mofado, tinta escorrida e restos de juramento quebrado em tribunais e delegacias velhas. Desliza pelos rodapés sem fazer ruído e enrola quem mexe nas gavetas seladas para sufocar voz e movimento até soltar o registro.
 **Ecologia:** Nasce em subsolos úmidos cheios de processos antigos onde nenhuma vela queima direita. Nunca atravessa chão seco ao ar livre e definha longe de corredores fechados.
@@ -605,7 +605,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-raia-de-piche-frio — Raia-de-Piche-Frio
-`original: sim · mar: Grand Line · bioma: canal de refino · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: canal de refino · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Estivador de barcaça só desce âncora depois de ver se o óleo negro do fundo não se mexe para morder a corrente.
 **Lore confirmada:** Peixe largo e achatado de dorso preto fosco que camufla o corpo inteiro na lama oleosa próxima às docas de refino. O ferrão longo na base da cauda carrega substância viscosa que trava os nervos da perna e deixa o mergulhador sem ar no fundo escuro.
 **Ecologia:** Descansa enterrada em sedimentos gordurosos onde o tráfico pesado espanta predadores de mar aberto. Come peixes grandes lentos e crustáceos pesados da borda do canal.
@@ -616,7 +616,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-mastim-de-cais-cego — Mastim-de-Cais-Cego
-`original: sim · mar: North Blue · bioma: doca interditada · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: doca interditada · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Nenhum ladrão velho aposta corrida contra esse cão dentro do nevoeiro porque ele não corre para alcançar — corre para cortar a única ponte seca.
 **Lore confirmada:** Cão maciço de peito largo e olhos turvos quase cegos que compensa a falta de vista com audição absurda e mordida capaz de quebrar fêmur. Criado originalmente para rondar pátios de prisão naval, ficou solto nas docas fechadas ao norte.
 **Ecologia:** Marca território entre pontes baixas e galpões sem luz elétrica usando ossos velhos e tábuas raspadas. Evita aglomeração ruidosa e caça de madrugada no vento calado.
@@ -627,7 +627,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-falcao-de-guindaste — Falcão-de-Guindaste
-`original: sim · mar: Grand Line · bioma: torre de carga · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: torre de carga · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Operador de talha nunca esquece o boné duro porque a ave desce da roldana como bola de chumbo com quatro facas abertas na ponta.
 **Lore confirmada:** Ave de rapina enorme de penas cinza-aço e garras grossas que faz dos guindastes mais altos sua montanha particular. Vigia plataformas estreitas, derruba gente desatenta pelo simples choque do mergulho e arranca sacos inteiros de comida ou munição.
 **Ecologia:** Constrói plataformas largas de arame e graveto no braço mais elevado das torres de carga. Aproveita ventos cruzados do canal para descer em linha quase vertical sem bater asa.
@@ -638,7 +638,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-polvo-de-amarracao — Polvo-de-Amarração
-`original: sim · mar: South Blue · bioma: fundo de baía · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: fundo de baía · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Bote ancorado sozinho que amanhece mais baixo na água não está fazendo água — já ganhou abraço de bicho que quer dormir em cima do leme.
 **Lore confirmada:** Cefalópode robusto de pele mosqueada cor de concreto molhado que imita nós de cabo e crostas de craca junto aos pilares fundos. Usa os braços fortes para travar hélices pequenas, derrubar remador descuidado e puxar caixas inteiras para a fenda submersa.
 **Ecologia:** Vive sob pontes velhas e entre restos de navio de madeira na boca das baías mornas. Muda de textura em segundos para confundir mergulhador e cardume.
@@ -682,7 +682,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-vulto-do-badalo — Vulto-do-Badalo
-`original: sim · mar: West Blue · bioma: torre de relógio afundada · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: torre de relógio afundada · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Pescador que ancora perto da meia-noite na ponta do recife jura que o relógio debaixo da água ainda bate a hora errada para chamar quem não devolveu promessa.
 **Lore confirmada:** Criatura alta e estreita feita de bronze oxidado, corda velha e silêncio pesado que guarda ruínas de torre de relógio engolida pela baía. Emite um único eco grave que desequilibra o ouvido humano e faz marinheiro andar sozinho rumo à borda molhada do bote.
 **Ecologia:** Permanece presa ao eixo quebrado do sino submerso durante o dia claro e sobe até o cume de pedra em noites de neblina grossa e lua apagada.
@@ -704,10 +704,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## DET-BST-garca-de-cera-preta — Garça-de-Cera-Preta
-`original: sim · mar: Grand Line · bioma: farol de sal · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: farol de sal · tier: S · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_BESTIARIO`
 **Rumor:** Faroleiro antigo apaga o espelho de cima sempre que vê essa ave pousar na grade, porque se o raio bater nas asas pretas a luz volta torta e engana o canal.
 **Lore confirmada:** Ave colossal de pernas finas como barras de ferro e penas pingando resíduo escuro de cera queimada. Atrai-se por fogueiras de aviso e pactos de navegação, usando o bico comprido e o vento das asas para derrubar homens da torre e confundir o rumo dos navios na névoa.
-**Ecologia:** Ronda faróis isolados em marés instáveis da Grand Line e pousa apenas sobre plataformas de pedra expostas a vento constante e cheiro de salitre queimado.
+**Ecologia:** Ronda faróis isolados em marés instáveis da Grande Linha e pousa apenas sobre plataformas de pedra expostas a vento constante e cheiro de salitre queimado.
 **Sinais de alerta:** Chama do farol piscando em tom amarelado seco sem falta de querosene e cheiro espesso de pavio morto cobrindo o terraço inteiro.
 **Fraqueza:** Cobrir a lente antes da aproximação quebra o encanto da luz; flechas com ponta de ferro salgado e fumaça clara de pinho espantam a ave para o largo.
 **Espólio e risco:** Plumas enegrecidas são disputadas por ocultistas de cais para pena de contrato; enfrentar a criatura no topo do farol rende queda mortal e navio encalhado.

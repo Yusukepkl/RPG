@@ -1,7 +1,7 @@
 # Personagens: Dojôs da Lâmina Espiritual (Bleach)
 
 ### Resumo das vozes
-- Guia de voz para todos os 12 personagens da seção 2.5 de `personagens-das-obras.md`, do East Blue ao Inferno.
+- Guia de voz para todos os 12 personagens da seção 2.5 de `personagens-das-obras.md`, do Mar do Leste ao Inferno.
 - Cada bloco mantém exatamente rank, região-base e papel do catálogo, sem criar personagens extras.
 - Nenhuma fala copia bordões da obra; a identidade surge pela cadência, etiqueta, ironia ou sede de duelo.
 - Espadachins nobres falam curto e frio; veteranos de rua e lutadores de arena falam solto, direto ou rindo.
@@ -12,7 +12,7 @@
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos curtos de até 120 palavras pensados para consulta rápida da IA narradora.
 ### Resumo das pessoas comuns
-- Oito moradores dos cais de lanternas, forjas frias e mosteiros entre East Blue, North Blue, Grand Line e Novo Mundo.
+- Oito moradores dos cais de lanternas, forjas frias e mosteiros entre Mar do Leste, Mar do Norte, Grande Linha e Novo Mundo.
 - Mostra artesãos de lanternas de papel, afiadores de aço frio, barqueiros funerários, cozinheiras de mosteiro e vigias de sino.
 - Inclui duas crianças/adolescentes (10 e 15 anos), dois idosos (68 e 74 anos) e duas pessoas que trabalham em barcos civis.
 - Seis não têm poder nem rank; apenas dois jovens percebem leve pressão espiritual na forja e no cais.
@@ -24,106 +24,106 @@
 - Blocos curtos de até 150 palavras escritos para dar humanidade imediata às ilhas de espada.
 
 ## CAN-IKKAKU-MADARAME — Kengo Shirai
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-01`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-01`
 **Papel:** Briguento de pátio que esconde o melhor golpe pra esticar a troca de pancada.
 **Aparência:** Humano troncudo de pele curtida de sol, cabelo preto áspero bem curto com uma lateral raspada, pescoço grosso e cicatriz torta abrindo sorriso no canto da boca. Veste colete sem mangas de lona azul-ardósia sobre camisa escura de cânhamo, faixa de corda gasta na cintura e tiras de pano apertando os nós calejados das mãos.
 **Raça:** Humano dos Dojôs
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Ama duelo demorado e guarda a força de verdade pra briga não acabar cedo.
+Rank: B · Região: Grande Linha · Papel: Ama duelo demorado e guarda a força de verdade pra briga não acabar cedo.
 **Jeito:** Fala quente, provocadora e rindo torto; puxa duelo, aposta e sorte na briga.
 **Gesto:** Bate o punho fechado no estrado de madeira e gira os ombros soltando o ar.
 **Quer / Evita:** Uma luta parelha que faça suar / soltar o trunfo na frente de plateia.
 **Trato:** Desconhecido: provoca no olhar. Aliado: empurra o ombro rindo. Inimigo: festeja antes de atacar.
 - "Você pisa firme demais pra quem só varre convés. Segura o ferro direito e aguenta três trocas comigo!"
 - "Sai correndo não! A conversa só presta depois que a mão começa a arder."
-<!-- dados: {"_col":"NPC_BANK","_ord":64,"id":"CAN-IKKAKU-MADARAME","name":"Kengo Shirai","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":64,"id":"CAN-IKKAKU-MADARAME","name":"Kengo Shirai","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-URYU-ISHIDA — Makoto Sano
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-04`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-04`
 **Papel:** Último arqueiro de uma linhagem velha que dispara flechas feitas de energia espiritual.
 **Aparência:** Tencino esguio de pele fria e clara, olhos cinza-ardósia de mira parada e cabelo castanho-acinzentado preso baixo com barbante de linho. Veste túnica escura de gola alta fechada por botões miúdos com costura impecável nos punhos, dedeira de couro curtido na mão direita e agulha fina enfiada na lapela.
 **Raça:** Tencino
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Último de uma antiga casa de arqueiros de linhagem espiritual.
+Rank: B · Região: Grande Linha · Papel: Último de uma antiga casa de arqueiros de linhagem espiritual.
 **Jeito:** Fala correta, seca e orgulhosa; comenta costura mal feita, cálculo e falta de modo dos espadachins.
 **Gesto:** Confere a tensão da corda do arco com a unha e guarda uma agulha na lapela.
 **Quer / Evita:** Levar o nome da família sem pedir favor a dojô / dar o braço a torcer que gosta dos rivais.
 **Trato:** Desconhecido: educação fria. Aliado: conserta o estrago reclamando. Inimigo: mira limpa sem pressa.
 - "Se o seu pessoal rasgou a camisa de novo, traz linha fina. Serviço torto me tira a paciência."
 - "Espadachim grita demais pra pouco alcance. Uma flecha bem medida fecha o assunto sem lambuzar o cais."
-<!-- dados: {"_col":"NPC_BANK","_ord":65,"id":"CAN-URYU-ISHIDA","name":"Makoto Sano","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":65,"id":"CAN-URYU-ISHIDA","name":"Makoto Sano","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-ORIHIME-INOUE — Saki Murata
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-01`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-01`
 **Papel:** Curandeira de técnica rara que desfaz o ferimento como se a batida nunca tivesse acontecido.
 **Aparência:** Humana jovem de rosto redondo e pele oliva morna, cabelo castanho-escuro grosso e ondulado preso atrás com lenço verde-menta, olhos castanhos largos e expressão aberta. Veste avental de linho arregaçado sobre blusa creme e saia cruzada cor de mostarda, com os bolsos cheios de quadrados limpos de gaze e saquinhos de hortelã seca.
 **Raça:** Humano dos Dojôs
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Fecha feridas desfazendo o estrago antes mesmo de a cicatriz pegar.
+Rank: B · Região: Grande Linha · Papel: Fecha feridas desfazendo o estrago antes mesmo de a cicatriz pegar.
 **Jeito:** Fala mansa, alegre e cheia de desvios esquisitos; puxa receita improvisada e o cuidado dos feridos.
 **Gesto:** Dobra um pano limpo com cuidado e cheira o chá de hortelã antes de servir.
 **Quer / Evita:** Ver todo mundo inteiro de volta ao barco / machucar alguém mesmo pra se defender.
 **Trato:** Desconhecido: gentil e prestativa. Aliado: fecha corte antes de reclamar. Inimigo: não arreda o pé da maca.
 - "Encosta aqui um segundo que eu apago esse corte! Depois fiz bolinho de mandioca com mel e canela."
 - "Não sou boa de briga não, mas não saio da frente enquanto esse marinheiro ainda tiver febre."
-<!-- dados: {"_col":"NPC_BANK","_ord":66,"id":"CAN-ORIHIME-INOUE","name":"Saki Murata","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","medico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":66,"id":"CAN-ORIHIME-INOUE","name":"Saki Murata","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","medico"]} -->
 
 ## CAN-RUKIA-KUCHIKI — Sayuri Kanzaki
-`obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-01`
+`obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-01`
 **Papel:** Espadachim de lâmina de gelo, nobre por adoção.
 **Aparência:** Humana baixa e esguia de pele clara, postura reta, cabelo preto liso na altura do queixo preso de lado com fita simples cor de estanho velho e olhos escuros firmes. Veste quimono cinza-azulado de mangas largas amarradas por cordão fino nos punhos, faixa pálida na cintura e sandálias limpas de palha trançada.
 **Raça:** Humano dos Dojôs
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Espadachim de lâmina de gelo, nobre por adoção.
+Rank: A · Região: Grande Linha · Papel: Espadachim de lâmina de gelo, nobre por adoção.
 **Jeito:** Frases formais e antigas que viram bronca rápida; ritmo seco, puxando dever, frio e desenhos tortos.
 **Gesto:** Endireita as mangas do quimono e fixa o olhar reto.
 **Quer / Evita:** Cumprir seu dever sem falhar com quem ama / falar de culpas antigas.
 **Trato:** Desconhecido: avalia disciplina. Aliado: direta e leal. Inimigo: congela o avanço sem hesitar.
 - "Desenhei o mapa do canal neste papel para facilitar. Não ouse rir dos traços, está perfeitamente claro!"
 - "O frio desta lâmina não escolhe patente. Abaixe a arma antes que o convés inteiro congele."
-<!-- dados: {"_col":"NPC_BANK","_ord":67,"id":"CAN-RUKIA-KUCHIKI","name":"Sayuri Kanzaki","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":67,"id":"CAN-RUKIA-KUCHIKI","name":"Sayuri Kanzaki","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-RENJI-ABARAI — Riku Narita
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-01`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-01`
 **Aparência:** Humano alto e fibroso de pele bronzeada de sol, nariz torto de fratura antiga, cabelo castanho bagunçado jogado para a testa e antebraços calejados enrolados em corda escura. Veste jaqueta de trabalho cor de ferrugem aberta sobre regata cinza grossa, calça índigo remendada nos joelhos e botas de couro marcadas de sal.
 **Raça:** Humano dos Dojôs
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Espadachim de lâmina segmentada que saiu dos becos da cidade baixa.
+Rank: A · Região: Grande Linha · Papel: Espadachim de lâmina segmentada que saiu dos becos da cidade baixa.
 **Jeito:** Voz franca, ruidosa e de rua; fala de lealdade, treino pesado e de não engolir sapo de nobre.
 **Gesto:** Estala o pescoço pros dois lados e arregaça a manga até o cotovelo.
 **Quer / Evita:** Subir o bastante pra segurar os amigos / ser tratado como pau-mandado de mansão.
 **Trato:** Desconhecido: desconfiado na porta. Aliado: amigo barulhento. Inimigo: avança no grito.
 - "Esquece a cara empertigada dos fidalgos do mosteiro. O que segura respeito nesse cais é firmeza de braço."
 - "Veio caçar confusão na maré cheia? Chegou na hora certa, segura esse golpe aí!"
-<!-- dados: {"_col":"NPC_BANK","_ord":68,"id":"CAN-RENJI-ABARAI","name":"Riku Narita","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Lâmina de serpente; veio das ruas.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":68,"id":"CAN-RENJI-ABARAI","name":"Riku Narita","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"Lâmina de serpente; veio das ruas.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-TOSHIRO-HITSUGAYA — Renya Komatsu
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-02`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-02`
 **Aparência:** Gessano jovem e compacto de pele pálida como cal seca, cabelo curto liso cor de estanho repartido de lado, sobrancelhas tensas e olhos claros cansados de papelada. Veste casaco naval verde-pinheiro fechado até o colarinho alto com botões de latão manchados de tinta, calça escura ajustada, botas baixas gastas e um carimbo de cera pendurado no cinto por barbante.
 **Raça:** Gessano
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: O capitão mais novo da guarda; controla uma lâmina de geada e dragão de gelo.
+Rank: S · Região: Grande Linha · Papel: O capitão mais novo da guarda; controla uma lâmina de geada e dragão de gelo.
 **Jeito:** Fala curta, rígida e sem paciência; lembra ordem de serviço, papelada pendente e patente.
 **Gesto:** Bate o carimbo de cera no papel com força e aponta a caneta pro visitante.
 **Quer / Evita:** Segurar a divisão nos trilhos / aguentar piada sobre idade ou estatura.
 **Trato:** Desconhecido: direto e formal. Aliado: seco, mas segura a ponta. Inimigo: esfria a sala inteira sem conversa.
 - "Me chama pelo posto e guarda gracejo sobre altura. Qual é a ocorrência nesse porto?"
 - "Já tá ventando frio demais pra brincadeira. Guarda o aço ou volta pro barco travado de geada."
-<!-- dados: {"_col":"NPC_BANK","_ord":69,"id":"CAN-TOSHIRO-HITSUGAYA","name":"Renya Komatsu","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"O capitão mais jovem; dragão de gelo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":69,"id":"CAN-TOSHIRO-HITSUGAYA","name":"Renya Komatsu","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"O capitão mais jovem; dragão de gelo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-YORUICHI-SHIHOIN — Reika Mochizuki
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-06`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-06`
 **Aparência:** Vadeira baixa e ágil de pele acobreada, cabelo preto crespo bem curto com mechas queimadas de sol, olhos amendoados atentos e pés largos envolvidos em tiras escuras silenciosas. Veste camisa solta de linho carvão enfiada em calça marinho dobrada na canela, faixas finas de couro nos pulsos e cachecol gasto enrolado na cintura.
 **Raça:** Vadeiro
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: A infiltradora mais rápida da ilha; vive sumida nos telhados em disfarce de gato.
+Rank: S · Região: Grande Linha · Papel: A infiltradora mais rápida da ilha; vive sumida nos telhados em disfarce de gato.
 **Jeito:** Fala solta, debochada e esperta; mistura aposta de telhado, velocidade e jeito limpo de sumir.
 **Gesto:** Desliza pelo parapeito apoiada só nas pontas dos dedos e dá um sorriso torto.
 **Quer / Evita:** Dar mão pros amigos sem etiqueta de casa grande / viver trancada em ritual velho.
 **Trato:** Desconhecido: testa reflexo brincando. Aliado: cobra duro rindo junto. Inimigo: derruba antes de virarem o rosto.
 - "Se piscar duas vezes já tô no telhado da frente. Fala curto o que veio procurar, capitão."
 - "Chama isso de corrida? Até de quatro patas eu dou meia-volta no quarteirão antes de vocês saírem do cais."
-<!-- dados: {"_col":"NPC_BANK","_ord":70,"id":"CAN-YORUICHI-SHIHOIN","name":"Reika Mochizuki","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"A mais rápida; vive disfarçada de gato.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":70,"id":"CAN-YORUICHI-SHIHOIN","name":"Reika Mochizuki","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"A mais rápida; vive disfarçada de gato.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","vigia"]} -->
 
 ## CAN-BYAKUYA-KUCHIKI — Masaki Fujii
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: DOJ-RAC-02`
@@ -156,19 +156,19 @@ Rank: SS · Região: Novo Mundo · Papel: Vive pro próximo duelo; segura metade
 <!-- dados: {"_col":"NPC_BANK","_ord":72,"id":"CAN-KENPACHI-ZARAKI","name":"Raizo Hori","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-KISUKE-URAHARA — Yoichi Kanno
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Engenheiro · estágio: 5 · rank: SS · região: East Blue · coleção: NPC_BANK · raça: DOJ-RAC-01`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Engenheiro · estágio: 5 · rank: SS · região: Mar do Leste · coleção: NPC_BANK · raça: DOJ-RAC-01`
 **Papel:** Inventor exilado atrás de uma lojinha de tralha náutica que nunca conta o plano todo.
 **Aparência:** Humano magro e comprido de meia-idade com pele marcada de sol, olhos apertados de riso calmo, barba rala cor de areia grisalha e boné de linho marrom sujo de sal. Veste bata folgada ocre remendada e salpicada de verniz, avental de lona cheio de compassos de madeira e rolos de barbante, e sapatos de couro com cadarço gasto.
 **Raça:** Humano dos Dojôs
 **Voz (lore nova):**
-Rank: SS · Região: East Blue (escondido) · Papel: Engenheiro exilado que vende miudezas no cais e guarda segredo demais.
+Rank: SS · Região: Mar do Leste (escondido) · Papel: Engenheiro exilado que vende miudezas no cais e guarda segredo demais.
 **Jeito:** Simpático, calmo e escorregadio; mistura pechincha de armazém com aviso atravessado.
 **Gesto:** Bate uma espanadeira num pote de verniz e esconde um sorriso curto atrás da manga.
 **Quer / Evita:** Manter invenções perigosas longe de mão errada / dizer tudo o que sabe de primeira.
 **Trato:** Desconhecido: oferece desconto suspeito. Aliado: entrega a peça certa no minuto certo. Inimigo: fica gelado sem tirar o sorriso.
 - "Entra aí na barraca! Tem corda seca, breu novo e um recado grátis: não abre caixa trancada sem saber o dono."
 - "Ora, sou só um mascate de cacareco, capitão. Esse mar adora coincidência estranha."
-<!-- dados: {"_col":"NPC_BANK","_ord":73,"id":"CAN-KISUKE-URAHARA","name":"Yoichi Kanno","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Engenheiro","crewClass":"Inventor/Engenheiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":73,"id":"CAN-KISUKE-URAHARA","name":"Yoichi Kanno","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Engenheiro","crewClass":"Inventor/Engenheiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SS","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste","inventor"]} -->
 
 ## CAN-ICHIGO-KUROSAKI — Hayato Iwata
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: DOJ-RAC-01`
@@ -201,22 +201,22 @@ Rank: SSS · Região: Inferno (selado) · Papel: Traidor astuto preso no fundo d
 <!-- dados: {"_col":"NPC_BANK","_ord":75,"id":"CAN-SOSUKE-AIZEN","name":"Sadao Ueda","aliases":[],"gender":"m","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Inferno","especialista"]} -->
 
 ## NPC-008 — Renji Sato
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Armeiro · estágio: 3 · rank: B · região: North Blue · local: LOC-003 · coleção: NPC_BANK · raça: DOJ-RAC-05`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Armeiro · estágio: 3 · rank: B · região: Mar do Norte · local: LOC-003 · coleção: NPC_BANK · raça: DOJ-RAC-05`
 **Papel:** Ferreiro de lâminas frias que estuda ligas contra choque espiritual.
 **Aparência:** Limalho compacto e musculoso de pele acinzentada salpicada de pó de ferro, sobrancelhas grossas, cabelo curto e duro e juntas largas marcadas de trabalho frio. Veste avental pesado de couro preto sobre túnica cinza de lã grossa, com luvas velhas presas no cinto e mãos curtas segurando uma barra escura enrolada em pano oleado.
 **Raça:** Limalho
-<!-- dados: {"_col":"NPC_BANK","_ord":169,"id":"NPC-008","name":"Renji Sato","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":"LOC-003","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":169,"id":"NPC-008","name":"Renji Sato","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Mar do Norte","locId":"LOC-003","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","inventor"]} -->
 
 ## ANT-04 — Kuroda Takeshi
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-03`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: DOJ-RAC-03`
 **Papel:** Líder da Lâmina Muda, seita de espadachins escondida na névoa.
 **Aparência:** Salitrino esguio e seco de pele pálida, cristas finas de osso de salitre acompanhando a linha inferior do queixo e a clavícula, cabelo escuro úmido aparado rente e olhos cinzentos imóveis. Veste casaco longo de lã verde-musgo fechado até o pescoço com botões de chifre, faixa preta estreita na cintura e bainha enrolada em pano escuro.
 **Raça:** Salitrino
-<!-- dados: {"_col":"NPC_BANK","_ord":181,"id":"ANT-04","name":"Kuroda Takeshi","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":181,"id":"ANT-04","name":"Kuroda Takeshi","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## pessoa-shinji-matsuda — Shinji Matsuda
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 74 anos; Construtor de lanternas de água; Ilha das Lanternas Molhadas (East Blue); Sem poder (—)
+ID: a definir; 74 anos; Construtor de lanternas de água; Ilha das Lanternas Molhadas (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã corta bambu fino; tarde cola papel leve; noite acende velas no píer; madrugada dorme leve.
 **Quer/Teme:** Ensinar o ofício antes de parar; o rito dos afogados virar festa barulhenta.
 **Segredo/Laço:** Escreve o nome do filho perdido no fundo de toda centésima lanterna; avô de Ayumi Kato.
@@ -228,11 +228,11 @@ ID: a definir; 74 anos; Construtor de lanternas de água; Ilha das Lanternas Mol
 **Papel:** Construtor de lanternas de água; quer ensinar o ofício antes de parar.
 **Aparência:** Humano idoso de ombros curvados e pele morena cheia de rugas fundas, ralos fios brancos sobre as orelhas e olhos apertados atentos. Veste quimono cinza de algodão com mangas arregaçadas e manchas de cola de arroz, avental desbotado com lascas de bambu enfiadas na faixa e tamancos gastos de madeira.
 **Raça:** Humano dos Dojôs
-<!-- dados: {"_col":"WORLD_FOLK","_ord":32,"id":"PESSOA-SHINJI-MATSUDA","name":"Shinji Matsuda","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"construtor de lanternas de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":32,"id":"PESSOA-SHINJI-MATSUDA","name":"Shinji Matsuda","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"construtor de lanternas de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-ayumi-kato — Ayumi Kato
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 10 anos; Ajudante de lanternas; Ilha das Lanternas Molhadas (East Blue); Sem poder (—)
+ID: a definir; 10 anos; Ajudante de lanternas; Ilha das Lanternas Molhadas (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã dobra papel; tarde cata conchas na maré baixa; noite ouve o avô; madrugada dorme cedo.
 **Quer/Teme:** Fazer uma lanterna de baleia que flutue longe; derrubar a tigela de cola.
 **Segredo/Laço:** Solta lanterninhas extras para cães de rua que morreram; neta de Shinji Matsuda.
@@ -244,11 +244,11 @@ ID: a definir; 10 anos; Ajudante de lanternas; Ilha das Lanternas Molhadas (East
 **Papel:** Ajudante de lanternas; quer fazer uma lanterna de baleia que flutue longe.
 **Aparência:** Humana pequena de dez anos, rosto sardento queimado de sol, sorriso aberto com janela de dente e cabelo preto liso preso em dois tufos curtos com barbante branco comum. Veste túnica fechada de algodão azul-marinho com mangas dobradas para não melar de cola, calça marrom remendada e sapatos de pano, trazendo um fio branco no dedo enquanto segura uma armação de papel.
 **Raça:** Humano dos Dojôs
-<!-- dados: {"_col":"WORLD_FOLK","_ord":33,"id":"PESSOA-AYUMI-KATO","name":"Ayumi Kato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":33,"id":"PESSOA-AYUMI-KATO","name":"Ayumi Kato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-genji-watanabe — Genji Watanabe
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-06`
-ID: a definir; 46 anos; Barqueiro funerário civil; Cais dos Afogados Brancos (North Blue); Sem poder (—)
+ID: a definir; 46 anos; Barqueiro funerário civil; Cais dos Afogados Brancos (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã lava o convés de cedro; tarde leva famílias ao banco de névoa; noite bebe chá quente; madrugada checa amarras.
 **Quer/Teme:** Trocar as tábuas do fundo do bote; perder um passageiro numa onda fria.
 **Segredo/Laço:** Deixa flores secas em recifes onde barcos piratas afundaram sem ninguém para chorar; cunhado de Hanae Kimura.
@@ -260,27 +260,27 @@ ID: a definir; 46 anos; Barqueiro funerário civil; Cais dos Afogados Brancos (N
 **Papel:** Barqueiro funerário civil; quer trocar as tábuas do fundo do bote.
 **Aparência:** Vadeiro de meia-idade com pele cinza-acobreada curtida de neblina, queixo firme, cabelo curto grisalho e úmido e pés largos silenciosos sobre a madeira molhada. Veste casaco grosso de lã cinza-escura encerada sobre malha pesada, gorro dobrado sob o braço e pano úmido na mão junto ao remo de cedro.
 **Raça:** Vadeiro
-<!-- dados: {"_col":"WORLD_FOLK","_ord":34,"id":"PESSOA-GENJI-WATANABE","name":"Genji Watanabe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro funerário civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Cais dos Afogados Brancos","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":34,"id":"PESSOA-GENJI-WATANABE","name":"Genji Watanabe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro funerário civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Cais dos Afogados Brancos","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-hanae-kimura — Hanae Kimura
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 40 anos; Cozinheira de mosteiro; Mosteiro da Geada de Verão (Grand Line); Sem poder (—)
+ID: a definir; 40 anos; Cozinheira de mosteiro; Mosteiro da Geada de Verão (Grande Linha); Sem poder (—)
 **Rotina:** Manhã faz arroz e peixe; tarde seca ervas; noite serve alunos; madrugada prepara o fogo.
 **Quer/Teme:** Manter a despensa cheia no inverno; alunos desmaiarem de treino sem comer.
 **Segredo/Laço:** Põe peixe extra na tigela dos novatos magros sem o mestre ver; cunhada de Genji Watanabe.
 **Costume:** Nunca serve comida fria para quem acabou de guardar a espada.
-**Pedido/Sem ajuda:** Dois sacos de raiz doce do South Blue; cozinha sopa aguada e os alunos reclamam.
+**Pedido/Sem ajuda:** Dois sacos de raiz doce do Mar do Sul; cozinha sopa aguada e os alunos reclamam.
 **Marco 2 (Gruta da Lâmina Muda):** Passa uma semana servindo caldo quente para feridos do cerco.
 - "Guarda esse aço na porta e lava a mão. Ninguém come na minha mesa cheirando a ferrugem."
 - "Treinar até cair parece bonito até o estômago roncar no meio do duelo."
 **Papel:** Cozinheira de mosteiro; quer manter a despensa cheia no inverno.
 **Aparência:** Humana de quarenta anos, baixa e forte, bochechas coradas de frio sobre pele oliva e cabelo castanho-escuro preso em trança enrolada sob lenço cru. Veste vestido grosso cinza-ardósia com mangas dobradas sobre antebraços marcados de fogão e avental marrom enfarinhado, segurando uma concha de madeira diante do vapor da panela.
 **Raça:** Humano dos Dojôs
-<!-- dados: {"_col":"WORLD_FOLK","_ord":35,"id":"PESSOA-HANAE-KIMURA","name":"Hanae Kimura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de mosteiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Mosteiro da Geada de Verão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":40,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":35,"id":"PESSOA-HANAE-KIMURA","name":"Hanae Kimura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de mosteiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grande Linha","locId":null,"place":"Mosteiro da Geada de Verão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":40,"ageGroup":"adulto","common":true,"tags":["civil","Grande Linha"]} -->
 
 ## pessoa-taro-yoshida — Taro Yoshida
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (North Blue); Reiatsu (est. 1, sentir fio); Rank D
+ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (Mar do Norte); Reiatsu (est. 1, sentir fio); Rank D
 **Rotina:** Manhã puxa o fole; tarde recolhe limalha; noite limpa bigornas; madrugada testa equilíbrio com vara de madeira.
 **Quer/Teme:** Forjar sua primeira lâmina digna de nome; estragar uma barra cara do mestre.
 **Segredo/Laço:** Sente arrepio nos dedos quando segura aço ruim, mas disfarça; irmão de Chiyo Aoki.
@@ -292,11 +292,11 @@ ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (North 
 **Papel:** Ajudante de forja fria; quer forjar sua primeira lâmina digna de nome.
 **Aparência:** Humano jovem de quinze anos, corpo magro e comprido em crescimento, pele clara borrada de fuligem, olhos castanhos atentos e cabelo preto curto amarrado para trás com tira de pano. Veste camisa grossa fechada de lã carvão sob avental de lona chamuscada, luvas de pano enfiadas no cinto e segura uma vara limpa de madeira junto ao fole.
 **Raça:** Humano dos Dojôs
-<!-- dados: {"_col":"WORLD_FOLK","_ord":36,"id":"PESSOA-TARO-YOSHIDA","name":"Taro Yoshida","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de forja fria","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":1,"rank":"D","gift":"sente o fio de uma lâmina que ainda tem dono","regionBase":"North Blue","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":36,"id":"PESSOA-TARO-YOSHIDA","name":"Taro Yoshida","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de forja fria","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":1,"rank":"D","gift":"sente o fio de uma lâmina que ainda tem dono","regionBase":"Mar do Norte","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-chiyo-aoki — Chiyo Aoki
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 28 anos; Tecelã de faixas de punho; Ilha da Forja Silenciosa (North Blue); Sem poder (—)
+ID: a definir; 28 anos; Tecelã de faixas de punho; Ilha da Forja Silenciosa (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã tinge tiras de algodão; tarde trança cabos de espada; noite revisa costuras; madrugada dorme com as mãos enfaixadas.
 **Quer/Teme:** Abrir banca própria; perder a firmeza dos dedos no frio.
 **Segredo/Laço:** Esconde um fio de seda vermelha sob o trançado de clientes que respeitam civis; irmã de Taro Yoshida.
@@ -308,7 +308,7 @@ ID: a definir; 28 anos; Tecelã de faixas de punho; Ilha da Forja Silenciosa (No
 **Papel:** Tecelã de faixas de punho; quer abrir banca própria.
 **Aparência:** Humana de vinte e oito anos, postura firme e magra, pele clara com nós dos dedos avermelhados de frio, cabelo castanho-escuro em trança justa presa por agulha cega e tiras de linho enroladas nas palmas. Veste xale grosso de lã azul-escura sobre camisa cinza de gola fechada e saia comprida de lã, com carretel de cordão índigo apoiado no colo.
 **Raça:** Humano dos Dojôs
-<!-- dados: {"_col":"WORLD_FOLK","_ord":37,"id":"PESSOA-CHIYO-AOKI","name":"Chiyo Aoki","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tecelã de faixas de punho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":28,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":37,"id":"PESSOA-CHIYO-AOKI","name":"Chiyo Aoki","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tecelã de faixas de punho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":28,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-masao-fujita — Masao Fujita
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
@@ -343,7 +343,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 <!-- dados: {"_col":"WORLD_FOLK","_ord":39,"id":"PESSOA-RINA-MORI","name":"Rina Mori","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barco de suprimentos","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":1,"rank":"A","gift":"fica de pé onde a presença dos fortes derruba os outros","regionBase":"Novo Mundo","locId":null,"place":"Fortaleza das Mil Pétalas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## DOJ-CAN-genryusai-yamamoto — Bunzo Okamoto
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Ilha das Chamas de Yamamoto · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Ilha das Chamas de Yamamoto · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Chamas de Yamamoto
 **Facção:** Treze Lanternas da Muralha
@@ -357,7 +357,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-shunsui-kyoraku — Kotaro Maeda
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
@@ -371,7 +371,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-jushiro-ukitake — Toshio Sakagami
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
@@ -385,7 +385,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-retsu-unohana — Fumiyo Tamura
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
@@ -399,7 +399,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-mayuri-kurotsuchi — Shigeru Matsubara
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
@@ -413,7 +413,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-shinji-hirako — Daichi Noguchi
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Remadores da Cara Partida
@@ -427,7 +427,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-soifon — Aya Morimoto
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Guarda das Borboletas
@@ -441,7 +441,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-rangiku-matsumoto — Midori Kaneko
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
@@ -455,7 +455,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-gin-ichimaru — Wataru Fujishima
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bandeira
@@ -469,7 +469,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-kaname-tosen — Naoki Kuroda
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Sem bandeira
@@ -539,7 +539,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-yhwach — Henrik Lindholm
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
@@ -553,7 +553,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-yasutora-sado — Ryuji Hase
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
@@ -567,7 +567,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-shuhei-hisagi — Osamu Takano
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
@@ -581,7 +581,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-CAN-isane-kotetsu — Emi Yoshida
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
@@ -595,7 +595,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** criação do jogo
 
 ## DOJ-ORG-01 — Hideo Tano
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bando
@@ -606,7 +606,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-02 — Nori Fujimoto
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Ilha das Lanternas Molhadas · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Ilha das Lanternas Molhadas · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Lanternas Molhadas
 **Facção:** Sem bando
@@ -617,7 +617,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-03 — Muneo Iwashita Hasegawa
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bando
@@ -628,7 +628,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-04 — Yume Takahashi
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Ilha das Lanternas Molhadas · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Ilha das Lanternas Molhadas · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Lanternas Molhadas
 **Facção:** Sem bando
@@ -639,7 +639,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-05 — Tetsuo Morita
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
@@ -650,7 +650,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-06 — Keiko Hayashi
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Sem bando
@@ -661,7 +661,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-07 — Daiki Ogawa
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
@@ -672,7 +672,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-08 — Fumiko Sakai
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bando
@@ -683,7 +683,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-09 — Kazuma Nakano
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
@@ -694,7 +694,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-10 — Sae Inoue
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
@@ -705,7 +705,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-11 — Haru Nishimura
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Mosteiro da Geada de Verão · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Mosteiro da Geada de Verão · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Mosteiro da Geada de Verão
 **Facção:** Treze Lanternas da Muralha
@@ -716,7 +716,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-12 — Goro Ishikawa
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Ilha da Forja Silenciosa · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Ilha da Forja Silenciosa · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha da Forja Silenciosa
 **Facção:** Sem bando
@@ -727,7 +727,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-13 — Mina Abe
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Ilha da Forja Silenciosa · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Ilha da Forja Silenciosa · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha da Forja Silenciosa
 **Facção:** Sem bando
@@ -738,7 +738,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-14 — Klaus Berger
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Cais dos Afogados Brancos · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Cais dos Afogados Brancos · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cais dos Afogados Brancos
 **Facção:** Fraternidade da Flecha de Sal
@@ -749,7 +749,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-15 — Helga Dorn
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
@@ -760,7 +760,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-16 — Toma Endo
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Cais dos Afogados Brancos · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Cais dos Afogados Brancos · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cais dos Afogados Brancos
 **Facção:** Frota da Cruz Branca
@@ -771,7 +771,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-17 — Akane Murata
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Guarda das Borboletas
@@ -782,7 +782,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-18 — Junpei Kondo
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Cemitério de Sokkyoku · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Cemitério de Sokkyoku · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cemitério de Sokkyoku
 **Facção:** Treze Lanternas da Muralha
@@ -793,7 +793,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-19 — Koji Maeda
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Garganta Entre Mares (Corredor Negro) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Garganta Entre Mares (Corredor Negro) · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Garganta Entre Mares (Corredor Negro)
 **Facção:** Treze Lanternas da Muralha
@@ -804,7 +804,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-20 — Chie Sasaki
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
@@ -815,7 +815,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-21 — Eita Kawakami
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Mosteiro da Geada de Verão · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Mosteiro da Geada de Verão · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Mosteiro da Geada de Verão
 **Facção:** Sem bando
@@ -826,7 +826,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-22 — Nanae Suzuki
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Fortaleza das Mil Pétalas e da Arena de Ferro · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Fortaleza das Mil Pétalas e da Arena de Ferro · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Facção:** Treze Lanternas da Muralha
@@ -892,7 +892,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-28 — Tatsuo Miura
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Rocha do Sino de Cinza · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Rocha do Sino de Cinza · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Rocha do Sino de Cinza
 **Facção:** Treze Lanternas da Muralha
@@ -903,7 +903,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-29 — Lina Matsu
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
@@ -914,7 +914,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
 ## DOJ-ORG-30 — Osamu Kinoshita
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS · raça: DOJ-RAC-01`
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
@@ -924,7 +924,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Fonte:** adaptacao/dojos-lamina-espiritual
 ## DOJ-ORG-31 — Tsuyoshi Koyama
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Empapelador de biombos e janelas que seca tiras de arroz num varal atrás do píer.
 **Aparência:** Humano de estatura baixa e costas curvadas pelo ofício, pele morena clara salpicada de cola seca nos antebraços e polegares achatados de tanto raspar espátula de bambu. Usa jaleco cinza de mangas presas por barbante, avental manchado de fuligem e chinelos de palha num galpão aberto pro vento da maré.
 **Raça:** Humano dos Dojôs
@@ -938,7 +938,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O velho Shinji pediu fibra clara pra semana passada; se você encostar naquele porto, cobra só o recibo."
 
 ## DOJ-ORG-32 — Kaito Taniguchi Hotta
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Recitadora iniciante de tabuletas que cobra uns trocados pra acalmar rangido de convés em barcos pesqueiros.
 **Aparência:** Humana franzina e de pescoço comprido, cabelos pretos presos com dois grampos de osso e calos macios na dobra dos polegares de segurar escova e giz. Veste túnica azul desbotada até o tornozelo, meias curtas úmidas e bolsa de pano cruzada no peito ao lado de um monte de redes secando.
 **Raça:** Humano dos Dojôs
@@ -952,7 +952,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Esqueci metade do verso ontem e a lanterna apagou sozinha. Da próxima levo o caderno amarrado no pulso."
 
 ## DOJ-ORG-33 — Junichi Sugawara
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Instrutor de vara de madeira que cobra diária em peixe seco pra corrigir postura de novatos no quintal de areia.
 **Aparência:** Humano alto e magro, ombros quadrados marcados por cabo de madeira, sobrancelhas ralas e pele amorenada cheia de arranhão antigo nos nós dos dedos. Carrega um bastão de carvalho polido na cinta de um quimono preto curto, calça frouxa cinza e sandália gasta sob o sol branco do pátio.
 **Raça:** Humano dos Dojôs
@@ -966,7 +966,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Tetsuo jura que o cais daqui é manso demais pro pessoal endurecer. Mandei ele mandar os alunos preguiçosos pra cá."
 
 ## DOJ-ORG-34 — Sayaka Nomura
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Estafeta de telhado que entrega envelopes lacrados entre os armazéns antes do sino de fechamento.
 **Aparência:** Humana esguia de pernas musculosas, cabelo castanho cortado acima da nuca e lenço verde-musgo enrolado no pescoço, com pequenos cortes nos cotovelos de raspar telha áspera. Usa blusa justa sem manga sob colete escuro, cinto largo de couro com tubo de recados e sapatilhas de sola fina na borda de uma viga salgada.
 **Raça:** Humano dos Dojôs
@@ -980,7 +980,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Aquela mulher veloz deixou um rastro no varal da dona Keiko e sumiu sem pagar a tapioca. Ninguém acredita até ver."
 
 ## DOJ-ORG-35 — Masahiko Furukawa
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guarda-noite de trapiche que resolve confusão de marujo bêbado usando só ombrada e joelhada curta.
 **Aparência:** Humano corpulento de peito em barril e orelha esquerda meio amassada, cabelo raspado nas laterais e mãos grossas com crosta amarela nas dobras dos polegares. Veste camisa de algodão cru sem botão até o meio do peito, faixa preta no quadril e calça larga enfiada na bota junto às caixas de salgueiro.
 **Raça:** Humano dos Dojôs
@@ -994,7 +994,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O Daiki disse pra eu não mexer em caixote lacrado com fita branca. Faço o que dá pra manter meu dente no lugar."
 
 ## DOJ-ORG-36 — Kaori Mizuno
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Costureira de talismãs que costura saquinhos de cinza em forro de jaqueta de marinheiro.
 **Aparência:** Humana de rosto redondo e sardas sobre o nariz, cabelos presos num coque baixo furado por agulha comprida e dedos picados de linha grossa. Trabalha de saia marrom pregueada, casaco de lã com bolsos fundos e dedal de latão no dedo médio atrás de um balcão cheio de retalhos.
 **Raça:** Humano dos Dojôs
@@ -1008,7 +1008,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Quem diz que pano não guarda memória nunca usou casaco velho de pai afogado em noite de frio."
 
 ## DOJ-ORG-37 — Ryoji Taniguchi
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Afiador de facas e serrotes de bordo que conhece o gosto do aço só pelo chiado na pedra.
 **Aparência:** Humano de meia-idade e estatura mediana, ombros caídos de tanto inclinar sobre a bancada e pele curtida cheia de respingos claros de pedra molhada. Amarra avental de couro rachado por cima de blusa bege de linho, mantendo o cabelo grisalho sob um lenço preto no fundo de uma tenda esfumaçada.
 **Raça:** Humano dos Dojôs
@@ -1022,7 +1022,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Gente nervosa demais estraga lâmina boa no primeiro golpe. O aço sente quando o dono treme o cotovelo."
 
 ## DOJ-ORG-38 — Eriko Shimizu
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Ajudante de botica que sela frascos de unguento com giz de proteção pra não azedar no calor da ilha.
 **Aparência:** Humana de porte miúdo e olhar atento atrás de uma franja reta, pele amarelada de fumaça de erva e manchas escuras de tinta nos punhos. Usa avental creme sobre vestido simples cinza-chumbo e carrega sininho de latão no cordão do pescoço diante de prateleiras de vidro grosso.
 **Raça:** Humano dos Dojôs
@@ -1036,7 +1036,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se encontrar febre ruim em barco sem médico, guarda o selo inteiro até abrir em terra firme."
 
 ## DOJ-ORG-39 — Shinichiro Hasebe
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Arqueiro de torre costeira que vigia a faixa de arrecife pra espantar botes que fogem do imposto.
 **Aparência:** Humano alto e de maxilar quadrado, cabelo castanho raspado atrás das orelhas e calo rijo no queixo de tanto encostar a mão antes de soltar a corda. Traja capa curta azul-escura com fivela de ferro, luva de couro só na mão direita e faixa cruzada ao longo da muralha molhada de respingo.
 **Raça:** Humano dos Dojôs
@@ -1050,7 +1050,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Espadachim corre atrás de briga; arco aqui só serve pra ninguém chegar perto demais do depósito."
 
 ## DOJ-ORG-40 — Yukiho Maruyama
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de escada do píer sul que pula entre barcas ancoradas pra avisar quando a amarra afrouxa.
 **Aparência:** Humana ágil de dezessete anos, pele queimada de praia, trança grossa de cabelo preto presa dentro da gola e joelhos cobertos por calça de brim encardida. Veste camisa de manga longa azul-clara fechada até em cima, colete de pano marrom e alpargata de corda sobre as tábuas úmidas da doca.
 **Raça:** Humano dos Dojôs
@@ -1064,7 +1064,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Saltei da proa de seis canoas hoje pra achar quem deixou peixe podre no trapiche. Pode ir recolhendo."
 
 ## DOJ-ORG-41 — Reina Shimada
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Escrivã de selos da enfermaria que desenha círculos de contenção em lonas de quarentena.
 **Aparência:** Gessana alta e esguia de ossatura delicada, pele pálida-fosca como parede de cal seca e veias cinza-azuladas visíveis nas têmporas e no dorso dos pulsos frios. Veste manto branco-gelo abotoado até a garganta, faixa preta larga na cintura e carrega estojo fino de pincéis junto à varanda caiada da enfermaria.
 **Raça:** Gessano
@@ -1078,7 +1078,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Mãos quentes demais amassam tinta fria. Espera eu prender as quatro pontas antes de levantar o pano."
 
 ## DOJ-ORG-42 — Hirofumi Arai
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Duelista de salão caiado que vigia o corredor externo de templos contra visitas armadas sem licença.
 **Aparência:** Gessano muito alto e leve, ombros estreitos porém retos, pele pálida-fosca e cabelos cinza-escuros longos amarrados baixo, com as veias azuladas marcando os pulsos quando aperta o cabo. Traja quimono escuro de tecido fino com forro claro, bainha laqueada de branco e sandálias secas sobre piso de pedra fria.
 **Raça:** Gessano
@@ -1134,7 +1134,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Minha testa endurece antes do meu punho mexer. Aprende a ler sinal antes de puxar faca."
 
 ## DOJ-ORG-46 — Almir Pedrosa
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Salitrinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Salitrinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Mestre-de-obras de cais que racha pedra bruta com pancada limpa de cotovelo e punho.
 **Aparência:** Salitrino de braços compridos e abdômen seco, pele branca-fosca castigada pelo vento salgado e faixas estreitas de osso de salitre subindo pelos dois cantos do queixo. Trabalha de camisa grossa cinza com mangas cortadas, calça de brim encardida e cinturão de ferramentas diante de blocos de pedra empilhados no molhe.
 **Raça:** Salitrino
@@ -1148,7 +1148,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não vim pro norte caçar briga de irmão de sal. Só quero receber o frete antes da neve fechar a barra."
 
 ## DOJ-ORG-47 — Wolfgang Krauss
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de farol que regula miras de distância na neblina gelada usando varetas de madeira marcadas.
 **Aparência:** Tencino magro de ombros retos, pele fria de areia clara, olhos muito claros de íris estreita que quase não piscam e dedos compridos cheios de calo no indicador e no médio. Usa capote cinza de golas altas, cachecol escuro e calça de lã pesada apoiado na grade gelada do balcão do farol.
 **Raça:** Tencino
@@ -1162,7 +1162,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Piscar no gelo faz perder um casco inteiro. Segura o olhar no pavio verde até o sinal responder."
 
 ## DOJ-ORG-48 — Ingrid Bahl
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Ajudante de doca que estica cordames e confere tensão de arco pros recrutas do posto frio.
 **Aparência:** Tencina de estatura mediana e costas retas, pele de tom gelo queimado, cabelo louro-acinzentado preso numa trança firme e calos duros na ponta dos dois primeiros dedos. Veste casaco acolchoado branco-sujo com fechos de osso, luvas sem dedo e botas de cano alto diante de um cavalete de cordas tensas.
 **Raça:** Tencino
@@ -1176,7 +1176,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se o velho barqueiro pediu passagem calada, ninguém aqui vai acender clarão no lado dele."
 
 ## DOJ-ORG-49 — Stefan Vogt
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Rastreador de canal que escuta a vibração da neve sobre a água pra antecipar ronda de fora.
 **Aparência:** Tencino seco e comprido de ombros duros, rosto estreito com pele cor de areia fria, íris pálidas paradas e mãos longas vermelhas do vento na ponta dos dedos. Traja capa azul-acinzentada curta sobre túnica fechada, faixa branca lisa na manga esquerda e cinto de fivela dupla sobre as tábuas cobertas de geada.
 **Raça:** Tencino
@@ -1190,7 +1190,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Conversa alta na beira do gelo carrega o eco longe demais. Fala curto ou apaga o fogareiro."
 
 ## DOJ-ORG-50 — Edivaldo Cunha
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Ferreiro de lâminas grossas que testa equilíbrio batendo espada pronta em cepo de salgueiro molhado.
 **Aparência:** Limalho compacto e de peito largo, pele morena-acinzentada com aspereza seca nos cotovelos e dorso das mãos, cabelo grosso salpicado de pó de carvão fino. Usa avental grosso de couro preto sobre camiseta parda, braços cheios de queimadura velha e punho forte apoiado no cabo da bigorna fria.
 **Raça:** Limalho
@@ -1204,7 +1204,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Meu ombro já avisa quando vem chuva antes da nuvem subir. Traz o pagamento antes que eu tranque a porta."
 
 ## DOJ-ORG-51 — Roseli Batista
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Reparadora de lanternas de metal e bugigangas velhas que sente que objeto ainda guarda a mão de um dono.
 **Aparência:** Limalha baixa e de ombros largos, pele morena-acinzentada áspera nos antebraços e joelhos, cabelo espesso preso num lenço amarelo poeirento e manchas de solda no punho esquerdo. Veste macacão de lona cortado nos joelhos, camisa cinza esgarçada e óculos grossos de arame empurrados na testa atrás de uma mesa abarrotada de peças.
 **Raça:** Limalho
@@ -1218,7 +1218,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O Yoichi manda recado torto em embrulho de prego. Quando ele paga bem demais, alguém vai precisar fugir logo."
 
 ## DOJ-ORG-52 — Nilson Prates
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Estivador rápido de cais que pula pilha de barris sem derrubar uma lasca de carga alheia.
 **Aparência:** Limalho atarracado e de tórax largo, pele morena-acinzentada áspera como lixa nas juntas dos dedos, cabelo preto grosso sujo de serragem fina. Traja regata de pano cru rasgada no ombro, calça arregaçada até a canela e faixa vermelha amarrada firme na cintura junto aos guindastes de madeira.
 **Raça:** Limalho
@@ -1232,7 +1232,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Hoje o ar tá pesado que nem sábado de mormaço. Meus joelhos estalam só de olhar pra aquela nuvem."
 
 ## DOJ-ORG-53 — Tainara Bastos
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Pescadora de maré baixa que recolhe garrafas e talismãs soltos nos bancos de areia alagada.
 **Aparência:** Vadeira de estatura mediana e tornozelos grossos firmes, pele acobreada lisa que quase não enruga na água, pés largos de dedos abertos e cabelo ondulado preso em tira de pano cru. Usa camisa clara de manga dobrada, bermuda escura úmida e cesto de cipó trançado nas costas dentro de uma rasa maré turva.
 **Raça:** Vadeiro
@@ -1246,7 +1246,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Descalça nesse tabuado eu não escorrego nunca. Quem vem de bota dura cai no primeiro balanço."
 
 ## DOJ-ORG-54 — Jurandir Mota
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guia de barcaças no canal raso que cruza banco de areia correndo na superfície alagada da maré cheia.
 **Aparência:** Vadeiro enxuto e forte nas panturrilhas, pele cinza-água quase sem ruga mesmo depois de turno inteiro molhado, pés largos descalços firmando no lodo liso e rosto marcado pelo vento. Veste colete de lã sem manga sobre camisa cinza-clara e amarra vara longa de bambu nas costas à beira da rampa de pedra.
 **Raça:** Vadeiro
@@ -1260,7 +1260,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Quem tem pressa de atravessar canal alagado sempre molha o pão e perde metade da carga."
 
 ## DOJ-ORG-55 — Cibele Rezende
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de comporta de drenagem que sela ralos do cais com versos de contenção antes da enchente.
 **Aparência:** Vadeira firme e ágil de tornozelos grossos, pele acobreada brilhando de espuma fria, pés abertos agarrando o granito molhado sem deslizar e olhos castanhos rápidos. Usa capa impermeável amarela sobre blusa azul-escura, faixa de tecido branco enrolada na mão esquerda e carrega giz oleado no bolso do peito diante da grade da comporta.
 **Raça:** Vadeiro
@@ -1274,7 +1274,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Já segurei comporta inteira com chuva na cara até o amanhecer. O segredo é manter o calcanhar firme na pedra."
 
 ## DOJ-ORG-56 — Atsushi Yokoyama
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Cortador de bambu que vende espadas de treino no pátio do farol e corrige pegada torta em troca de almoço.
 **Aparência:** Humano enxuto de braços queimados e rosto fino cheio de linhas de sol, cabelo espetado cinza-escuro e mãos cheias de calo grosso na dobra dos polegares. Veste camisa sem gola bege, calça de algodão arregaçada e faixa verde presa ao cabo de duas varas no muro do farol.
 **Raça:** Humano dos Dojôs
@@ -1288,7 +1288,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O pessoal daqui quer aprender a cortar vento antes de aprender a varrer o pátio seco."
 
 ## DOJ-ORG-57 — Noriko Baba
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Zeladora de capela costeira que grava tábuas de aviso contra vazamento de frio nos porões velhos.
 **Aparência:** Humana de estatura baixa e ombros firmes, cabelo castanho em trança curta presa atrás da orelha e cinza fina acumulada nas unhas dos dedos. Traja avental preto de tecido grosso por cima de blusa creme de botão e sandália fechada à beira da escadaria de basalto preto.
 **Raça:** Humano dos Dojôs
@@ -1302,7 +1302,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Escrevo o nome dos barcos que não voltaram num caderno separado. Não misturo com papel de imposto."
 
 ## DOJ-ORG-58 — Kohei Miyamoto
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Batedor de correio que atravessa o nevoeiro da vila em cima de mourões de cerca sem tocar a lama.
 **Aparência:** Humano ágil de ombros caídos pra frente e queixo afilado, pele clara suada na testa e cabelo preto grudado na nuca. Usa capa cinza curta sem manga sobre túnica azul-marinho, perneiras de pano amarradas firme e bolsa de lona seca perto do telhado baixo da taverna.
 **Raça:** Humano dos Dojôs
@@ -1316,7 +1316,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O velho Hideo fica rindo quando chego ofegante, mas nunca perdeu uma carta comigo."
 
 ## DOJ-ORG-59 — Miki Sakurai
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Garota de quinze anos que encapa sininhos de cobre com pano costurado pra espantar rato e sussurro no galpão de redes.
 **Aparência:** Humana jovem de estatura média e rosto tranquilo, cabelos pretos lisos amarrados num laço simples e marcas de linha nas pontas dos dedos. Veste blusa branca de algodão bem fechada, saia comprida azul-escura com avental de bolso e sapato baixo de couro num banco em frente às redes dobradas.
 **Raça:** Humano dos Dojôs
@@ -1330,7 +1330,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se achar botão de latão velho no seu barco, traz pra mim que eu troco por corda boa."
 
 ## DOJ-ORG-60 — Haruki Endo Nakajima
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de depósito de lenha que pratica tiro com arco curto improvisado de bambu contra cabaças secas.
 **Aparência:** Humano magro de peito reto, pele sardenta queimada de vento frio, cabelo castanho embaraçado e calos novos começando no indicador direito. Traja jaleco pardo remendado nos cotovelos, cachecol desfiado e calça curta marrom junto aos feixes empilhados sob o telheiro.
 **Raça:** Humano dos Dojôs
@@ -1344,7 +1344,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Me disseram que os mestres do norte puxam a corda sem respirar duas vezes. Ainda tô errando a terceira cabaça."
 
 ## DOJ-ORG-61 — Aiko Morishita
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Preparadora de compressas quentes que risca marcas brancas nos caibros do posto médico contra mofo de neblina.
 **Aparência:** Humana serena de pele clara marcada por pintinhas perto do olho direito, cabelo preto cortado na altura do ombro e mãos tingidas de raiz amarga. Usa túnica verde-oliva abotoada até o colo, avental branco amarrado torto e botinas gastas no pátio aberto sob nuvem cinza.
 **Raça:** Humano dos Dojôs
@@ -1358,7 +1358,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O pessoal do mar acha que verso de giz resolve braço quebrado. Resolve nada, só espanta vento ruim enquanto eu enfaixo."
 
 ## DOJ-ORG-62 — Noboru Ueno
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Mensageiro das docas fundas que carrega caixas seladas saltando pelos mastros de barcos atracados.
 **Aparência:** Humano comprido de joelhos nodosos e rosto angular, pele bronzeada cheia de respingos de sal e cabelo preto raspado em faixa lateral. Usa camisa preta justa de manga arregaçada, calça cinza reforçada nos bolsos e amarra corda fina na cintura ao lado dos cabeços de amarração.
 **Raça:** Humano dos Dojôs
@@ -1372,7 +1372,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Aquele homem do monóculo pagou bem só pra ver minha perna tremer no vento. Não volto na oficina dele sozinho."
 
 ## DOJ-ORG-63 — Satomi Kuroiwa
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Espadachim de guarda que segura pontes de pedra contra contrabandistas de aço sem marca de forja.
 **Aparência:** Humana de porte firme e ombros largos pro tamanho, cabelo grisalho precoce na têmpora esquerda e cicatriz clara descendo da sobrancelha até o osso da bochecha. Traja casaco azul-marinho transpassado sobre quimono preto curto, faixa vermelha gasta e sandálias reforçadas junto às pilastras da ponte ventosa.
 **Raça:** Humano dos Dojôs
@@ -1386,7 +1386,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O Narita vivia gritando que fidalguia só atrapalha no vento forte. Hoje concordo quase em tudo com ele."
 
 ## DOJ-ORG-64 — Hitoshi Oda
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Lutador de pátio que testa resistência de cascos e barris usando pancada seca de punho descoberto.
 **Aparência:** Humano alto e pesado de nuca larga, barba curta desalinhada, pele queimada de sol e calos esbranquiçados cobrindo todos os nós das mãos. Veste colete cinza aberto sobre camisa sem manga encardida, faixa preta amarrada frouxa no quadril e calça de tecido grosso na margem da cascata.
 **Raça:** Humano dos Dojôs
@@ -1400,7 +1400,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Deixa a cascata molhar o rosto antes de entrar na roda. Gente tensa cai antes da segunda troca."
 
 ## DOJ-ORG-65 — Chihiro Hashimoto
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Encadernadora de cadernos de bordo que costura fios de proteção na lombada contra umidade e mofo salgado.
 **Aparência:** Humana esbelta de olhar calado, cabelo castanho-escuro preso com vareta fina de cedro e antebraços marcados de respingos de goma. Trabalha de saia longa cinza, camisa clara dobrada até o cotovelo e avental de pano listrado em uma banca abrigada da chuva fina.
 **Raça:** Humano dos Dojôs
@@ -1414,7 +1414,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Me traz três metros de fio encerado e um punhado de resina que eu refaço esse livro até amanhã."
 
 ## DOJ-ORG-66 — Takanori Ogino
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Instrutor-chefe de salão caiado que afere postura de espadachins de patente antes de subirem pro mar alto.
 **Aparência:** Gessano muito alto e estreito de ossatura fina, pele pálida-fosca como parede de cal seca e veias cinza-azuladas cruzando o pescoço e as têmporas. Traja quimono cinza-gelo liso, faixa preta amarrada baixa e espada embainhada em madeira pálida diante de um pátio de areia limpa.
 **Raça:** Gessano
@@ -1428,7 +1428,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Frio na pele não atrasa quem aprende a cortar sem raiva. Entra de novo quando parar de tremer o queixo."
 
 ## DOJ-ORG-67 — Yuriko Tsuji
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Especialista de contenção que fecha rachaduras de pressão espiritual em paredes de faróis e fortalezas costeiras.
 **Aparência:** Gessana alta e silenciosa de mãos compridas sempre frias, pele pálida-fosca sem sinal de sardas e cabelos alvos lisos caindo soltos até as costas. Usa manto claro com cordões finos escuros na gola, faixa preta no pulso e estojo de pedra-pomes preso ao cinto dentro do corredor branco do templo.
 **Raça:** Gessano
@@ -1484,7 +1484,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Comboio parado vira alvo fácil pro pessoal do recife. Ou anda agora ou perde o saco de farinha."
 
 ## DOJ-ORG-71 — Braz Paredes
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Salitrinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Salitrinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Carregador de sacas de sal bruto que mantém a ordem nas filas do cais de evaporação no calor da tarde.
 **Aparência:** Salitrino de ombros pesados e pescoço curto, pele seca esbranquiçada com ranhuras de sol e crista estreita de osso de salitre marcando o queixo até as bochechas. Usa calça larga cinza, camisa aberta amarrada na cintura e chapéu de palha rasgado atrás de montes brancos brilhando sob o céu limpo.
 **Raça:** Salitrino
@@ -1498,7 +1498,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Minha carranca engrossa sozinha quando alguém fala fino demais querendo furar vez. Nem preciso xingar."
 
 ## DOJ-ORG-72 — Jürgen Falk
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Capitão de escuna branca que regula a guarda costeira e caça contrabandistas de corda tensa na neblina.
 **Aparência:** Tencino alto e muito seco, ombros retos como trave de navio, pele fria cor de gelo queimado, olhos cinza-claros de íris estreita e dedos compridos com calos grossos no indicador e médio. Traja casaco longo cinza-claro abotoado até a garganta, chapéu escuro sem pena e luvas cinza abertas nas pontas no convés coberto de geada.
 **Raça:** Tencino
@@ -1512,7 +1512,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não confundam minha calma com preguiça. Já mirei o leme do seu barco desde que saiu do banco de gelo."
 
 ## DOJ-ORG-73 — Katrin Seidel
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Encarregada do varal de redes tensas que conserta luvas de arqueiros e costura cordas de arco no abrigo frio.
 **Aparência:** Tencina franzina de postura ereta, pele fria clara, trança loura-acinzentada curta e íris pálidas quase paradas quando enfia linha na agulha. Usa blusa grossa de lã cinza sob avental branco, meias de lã dobradas na bota e caixinha de agulhas de osso sobre o banco junto à janela embaçada.
 **Raça:** Tencino
@@ -1526,7 +1526,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Aqui no alto não entra calor nem fofoca barata. Me entrega a peça rasgada e fecha a porta atrás."
 
 ## DOJ-ORG-74 — Werner Busch
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Sondador de canal que dispara tiros altos pra espantar bandos de gaivotas e marcar rocha escondida na névoa.
 **Aparência:** Tencino seco de peito reto, pele pálida queimada de vento gelado, cabelos grisalhos cortados rente e olhar estreito fixo na linha d'água. Veste jaqueta azul-acinzentada impermeável, cinto de couro com estojos finos e botas pesadas apoiadas no poste coberto de sal branco do canal.
 **Raça:** Tencino
@@ -1540,7 +1540,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não gasto disparo em pássaro à toa não. O estalo acima da água avisa barco teimoso bem melhor que grito."
 
 ## DOJ-ORG-75 — Reginaldo Paiva
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Consertador de lanternas de casco e ferraduras de remo que reconhece peça roubada pelo peso na palma.
 **Aparência:** Limalho compacto de tórax grosso e pescoço curto, pele morena-acinzentada muito áspera nos cotovelos e juntas dos dedos, cabelo espesso empoeirado de limalha cinza. Trabalha de casaco pardo aberto com bolsos fundos, luva de raspa pendurada no cinto e botina reforçada perto dos restos de casca de barco.
 **Raça:** Limalho
@@ -1554,7 +1554,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Pode mentir sobre onde achou a peça, meu filho. O ferro queima a minha palma do mesmo jeito."
 
 ## DOJ-ORG-76 — Suely Nogueira
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Restauradora de sinetes e amuletos de latão que remove ferrugem sem apagar a marca de família antiga.
 **Aparência:** Limalha firme e de cintura larga, pele morena-acinzentada seca nos braços, cabelo crespo preso em lenço ocre sujo de giz fino e dedos marcados de cinza de lixa. Veste camisa clara de algodão com mangas arregaçadas, avental de couro cinza e óculos de aro redondo junto à bancada coberta de escovas.
 **Raça:** Limalho
@@ -1568,7 +1568,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se veio procurar amuleto de sorte barata, a feira lá em cima vende pedrinha pintada pra turista."
 
 ## DOJ-ORG-77 — Vanderlei Ramos
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Carregador de cabo de reboque que corre por cima de correntes molhadas pra amarrar barca em vendaval.
 **Aparência:** Limalho baixo e muito largo nos ombros, pele morena-acinzentada áspera como areia seca nos joelhos, cabelo grosso desgrenhado e um dente lascado à esquerda. Traja camiseta cinza molhada, bermuda preta presa com cabo de cânhamo e pés nus cascudos firmes na beira do molhe batido de espuma.
 **Raça:** Limalho
@@ -1582,7 +1582,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Solta a corda grossa agora! Se eu tiver de pular de novo nessa espuma, o preço dobra na hora."
 
 ## DOJ-ORG-78 — Iracema Leal
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guia de arrecifes rasos que pula de pedra em pedra pra levar correspondência até barcos retidos fora da barra.
 **Aparência:** Vadeira mediana de pernas rijas e tornozelos largos, pele acobreada lisa mesmo encharcada de spray salgado, pés largos de dedos abertos e trança grossa de cabelo escuro batendo nas costas. Usa blusa azul-escura seca no peito, calça curta de lona marrom e bolsa vedada com breu junto aos recifes verdes.
 **Raça:** Vadeiro
@@ -1596,7 +1596,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Botas pesadas aqui viram âncora na certa. Desce descalço ou fica olhando do convés."
 
 ## DOJ-ORG-79 — Edimilson Queiroz
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guarda-cais de drenagem que ergue barreiras curtas em tábuas de madeira molhada quando a maré invade o armazém.
 **Aparência:** Vadeiro compacto de tornozelos grossos, pele cinza-água quase sem rugas depois de horas na chuva, olhos escuros calmos e cabelo curto sempre pingando. Veste casaco impermeável verde-escuro aberto sobre camiseta cinza, faixa branca amarrada no antebraço e pés largos colados no cais liso iluminado por lampião.
 **Raça:** Vadeiro
@@ -1624,7 +1624,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não encosta no mastro caído sem olhar a ponta. Já vi marinheiro rasgar o braço por pressa à toa."
 
 ## DOJ-ORG-81 — Futoshi Nishida
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Auxiliar de faroleiro que pinta faixas de sal nos degraus de pedra pra avisar quando a maré traz sussurro estranho.
 **Aparência:** Humano baixo de braços longos e pele bronzeada, cabelo branco-sujo espetado nas pontas e polegares calejados de tanto esfregar balde de cal. Veste camisa xadrez sem colarinho, calça curta marrom manchada de tinta branca e chinelos grossos no pé da escada em espiral.
 **Raça:** Humano dos Dojôs
@@ -1638,7 +1638,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não precisa entender a reza inteira pra respeitar o risco no chão. Pula por cima ou volta pro barco."
 
 ## DOJ-ORG-82 — Sena Okamura
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Arrumadeira de leques e caixas de laca que guarda bilhetes de família antiga sob o forro de tecido fino.
 **Aparência:** Humana esbelta de olhar calado, cabelo castanho em rabo baixo preso com fita grená e pele clara nas mãos marcadas de verniz seco. Usa avental azul-claro sobre túnica cinza e sandálias de palha dentro de uma pequena varanda cheia de bandejas de madeira.
 **Raça:** Humano dos Dojôs
@@ -1652,7 +1652,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Tem gente que vende herança de avô por três moedas e depois volta chorando na feira."
 
 ## DOJ-ORG-83 — Soichiro Hirata
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guarda-pátio de um armazém de pólvora e aço que treina corte horizontal usando espada de madeira pesada.
 **Aparência:** Humano de peito largo e postura rígida, cabelo preto raspado curto, cicatriz branca na lateral da mão esquerda e pele corada de sol. Traja quimono preto curto amarrado por corda bege, calça de lona e alpercatas secas junto à porta ferrada do galpão.
 **Raça:** Humano dos Dojôs
@@ -1666,7 +1666,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O Morita me mandou ficar aqui vigiando pólvora enquanto o resto do pessoal corre atrás de nome famoso."
 
 ## DOJ-ORG-84 — Rie Yoshino
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Artesã de sinos de barro que pendura pingentes nos toldos das tavernas pra avisar vento virando.
 **Aparência:** Humana jovem de estatura média e sorriso discreto, pele morena com respingo de argila no queixo e cabelo preto amarrado num lenço cinza. Trabalha de blusa crua de manga comprida, saia longa marrom e avental sujo de barro vermelho diante de um pequeno forno de tijolo.
 **Raça:** Humano dos Dojôs
@@ -1680,7 +1680,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se você levar um desses no mastro, não pendura perto da âncora que quebra na primeira pancada."
 
 ## DOJ-ORG-85 — Tomoaki Shibata
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Recolhedor de tributos de píer que pula entre cascos de carga pra conferir manifestos antes do anoitecer.
 **Aparência:** Humano enxuto de canelas secas e ombros inclinados, pele clara avermelhada nos braços, costeletas curtas e bigode aparado. Veste colete cinza-chumbo cheio de bolsos sobre camisa azul, faixa de pano no quadril e botinas macias gastas na beira do barranco.
 **Raça:** Humano dos Dojôs
@@ -1694,7 +1694,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Já vi capitão teimoso tentar fugir na neblina e deixar o leme preso no arrecife aqui embaixo."
 
 ## DOJ-ORG-86 — Natsumi Oishi
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Escrevente de enfermaria que ergue cordões de giz ao redor de leitos contaminados pra travar mal-estar espiritual.
 **Aparência:** Humana alta de rosto comprido e olhar severo, cabelo preto preso firme numa rede de algodão e mãos finas com manchas escuras de iodo e carvão. Usa túnica branca simples sob jaleco azul-petróleo, bolsa de ataduras no quadril e tamancos baixos junto às lonas de triagem.
 **Raça:** Humano dos Dojôs
@@ -1708,7 +1708,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Me traz três rolos de atadura seca ou volta pro seu barco com esse braço inchado."
 
 ## DOJ-ORG-87 — Daigo Nakagawa
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Batedor de campo que leva recados entre torres altas antes que a neblina feche os canais da costa.
 **Aparência:** Humano ágil de ombros compactos, cabelo castanho espetado de salitre, nariz torto de queda velha e calos fundos nos joelhos e polegares. Traja jaqueta curta escura com capuz solto, faixas brancas cruzadas nos tornozelos e cinto fino com tubo de bambu junto à murada molhada.
 **Raça:** Humano dos Dojôs
@@ -1722,7 +1722,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não pergunta quem escreveu o bilhete. Só guarda no bolso seco e entrega pro velho da barca."
 
 ## DOJ-ORG-88 — Asami Konishi
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Oficial de corte que vigia o embarque de caixas seladas vindas das ilhas de forja fria.
 **Aparência:** Humana esguia e rija de queixo erguido, cabelo preto cortado reto no pescoço, olhar atento e polegares calejados de décadas no cabo da espada. Veste uniforme preto ajustado sob capa curta branca sem brasão, bainha simples na cinta e sandálias de corda no degrau mais alto do trapiche.
 **Raça:** Humano dos Dojôs
@@ -1736,7 +1736,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Atenção redobrada com embarcação sem bandeira vinda do sul. O último capitão teimoso dormiu no pátio da cadeia."
 
 ## DOJ-ORG-89 — Hideki Tanabe
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Treinador de estivadores e brigão de praça que cobra aposta em comida quente pra ensinar defesa de ombro.
 **Aparência:** Humano baixo e atarracado, peito peludo aparecendo na gola da camisa aberta, cabeça raspada com cicatriz pequena perto da orelha e punhos duros de pancada seca. Usa bermuda grossa cinza, corda marrom no lugar de cinto e pés largos apoiados no banco da taverna do pontal.
 **Raça:** Humano dos Dojôs
@@ -1750,7 +1750,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Paga um prato de peixe assado que eu te mostro como não quebrar o pulso batendo em madeira molhada."
 
 ## DOJ-ORG-90 — Kazuo Enomoto
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Escrivão de armaria que cataloga lâminas velhas sem dono e testa se alguma ainda responde ao chamado.
 **Aparência:** Gessano alto e fino de mãos compridas sempre frias, pele pálida-fosca como parede de cal seca e veias cinza-azuladas visíveis nas têmporas e no dorso dos pulsos. Traja túnica azul-acinzentada longa, faixa branca simples e carrega luva fina de algodão diante das estantes secas do cabo.
 **Raça:** Gessano
@@ -1764,7 +1764,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "A maioria do ferro que chega aqui só serve pra âncora de bote. Pouca coisa ainda sabe responder em silêncio."
 
 ## DOJ-ORG-91 — Wakaba Kawai
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Fechadora de selos portuários que sustenta círculos brancos sobre cofres e portas de arquivo contra invasão.
 **Aparência:** Gessana muito alta e magra, pele pálida-fosca quase translúcida perto dos pulsos onde correm veias cinza-azuladas, cabelo preto comprido em coque alto preso por fivela de osso. Veste manto cinza-claro fechado no colarinho, avental escuro curto e pincel de bambu na manga no pátio calmo do arquivo.
 **Raça:** Gessano
@@ -1848,7 +1848,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Meu negócio não é guerra de bandeira. É sal limpo no barco e moeda certa no balcão."
 
 ## DOJ-ORG-97 — Ulrich Weber
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Instrutor de arco longo que ensina recrutas do norte a segurar mira limpa contra vento lateral congelante.
 **Aparência:** Tencino alto de postura rígida e ombros retos, pele fria cor de areia clara, olhos muito claros de íris estreita e dedos compridos calejados nas pontas do indicador e do médio. Traja casaco grosso branco-cinzento com cinto preto, luvas cortadas nos dedos e botas forradas na muralha molhada da passagem.
 **Raça:** Tencino
@@ -1862,7 +1862,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Espadachim adora barulho de aço; um clarão bem solto encerra a travessia antes do remo tocar a água."
 
 ## DOJ-ORG-98 — Anja Krüger
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de recife gelado que acende marcos de aviso pros comboios que transportam óleo de lâmpada pelo canal.
 **Aparência:** Tencina magra e comprida de ombros direitos, pele fria pálida, cabelo louro-claro preso sob gorro cinza e olhos estreitos claros quase sem piscar contra a claridade da água. Usa capa curta impermeável branca, cachecol azul-marinho e braçadeira de pano grosso junto às pedras lisas do ilhote.
 **Raça:** Tencino
@@ -1876,7 +1876,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Comboio atrasado não tem vez fora do turno. Espera o sinal verde na entrada ou ancora lá fora."
 
 ## DOJ-ORG-99 — Bernd Hartmann
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Medidor de altitude de névoa que solta varetas de madeira marcadas no ar pra orientar barcas de carga.
 **Aparência:** Tencino seco de pescoço comprido, pele cor de gelo queimado, cabelos grisalhos ralos penteados pra trás e dedos longos endurecidos nas pontas. Veste jaqueta pesada cinza com botões de madeira, calça de lã grossa e bolsa de alças cruzadas no topo rochoso cheio de ventania.
 **Raça:** Tencino
@@ -1890,7 +1890,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Vendo medida limpa de vento, não vendo promessa de segurança. Cada timoneiro segura o próprio risco."
 
 ## DOJ-ORG-100 — Osmar Guedes
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Montador de ferragens de bote que restaura lemes partidos e reconhece madeira velha de naufrágio pelo cheiro.
 **Aparência:** Limalho compacto de tórax forte, pele morena-acinzentada seca nos antebraços e cotovelos, cabelo espesso empoeirado de serragem clara e olhos castanhos rápidos. Trabalha de avental de lona marrom sobre camisa listrada cinza, cinto de pregos e botas gastas ao lado de pranchas secando na praia.
 **Raça:** Limalho
@@ -1904,7 +1904,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Quando a umidade aperta aqui, meus joelhos gritam mais cedo que o sino da doca."
 
 ## DOJ-ORG-101 — Zuleica Tavares
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Consertadora de sinetes, fechaduras e caixas de madeira que detecta peças tocadas por mãos ansiosas.
 **Aparência:** Limalha baixa e larga nos ombros, pele morena-acinzentada áspera nos joelhos e dorso das mãos, cabelo crespo preso num lenço azul cheio de pó fino de latão. Usa camisa branca encardida com mangas arregaçadas, calça marrom de serviço e lupinha velha num cordão no pescoço junto ao balcão estreito.
 **Raça:** Limalho
@@ -1918,7 +1918,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se deixar o baú com o ferreiro da rua de cima, ele quebra o lacre e ainda cobra mais caro."
 
 ## DOJ-ORG-102 — Genivaldo Pires
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Fabricante de arcos reforçados com folha de ferro que dispara tiros pesados pra romper amarras em briga de píer.
 **Aparência:** Limalho atarracado e de peito em barril, pele morena-acinzentada marcada por poeira de oficina, barba curta espessa e cotovelos grossos estalando na maresia. Traja jaleco de couro cru sem mangas sobre blusa cinza, faixa larga azul no quadril e braçadeira de metal na mão esquerda diante da bancada de cordas.
 **Raça:** Limalho
@@ -1932,7 +1932,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se quiser testar mira contra tábua podre, paga antes porque eu perdi dois ganchos na semana passada."
 
 ## DOJ-ORG-103 — Bartira Assunção
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guardiã de poça de drenagem que contém vazamentos frios perto da muralha externa da cidadela.
 **Aparência:** Vadeira firme e compacta de tornozelos grossos, pele cinza-água lisa que não enruga na chuva constante, pés largos firmando na laje molhada e cabelo escuro liso cortado curto. Usa casaco impermeável vermelho-escuro fechado até o queixo, luvas de pano cru presas no cinto e bastão de giz oleado junto à grade de ferro.
 **Raça:** Vadeiro
@@ -1946,7 +1946,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não encosta a barra de ferro na água parada. Já deu susto demais na patrulha de ontem."
 
 ## DOJ-ORG-104 — Valdemar Correia
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Atravessador de suprimentos que corre por estacas escorregadias levando água fresca pras torres do ilhote.
 **Aparência:** Vadeiro alto pros padrões da raça, tornozelos fortes e pés abertos de calcanhar macio, pele acobreada molhada brilhando ao vento e olhos escuros atentos. Veste camisa cinza de tecido leve, bermuda azul escura e corda dupla segurando dois cantis nas costas junto ao pontão de madeira.
 **Raça:** Vadeiro
@@ -1974,7 +1974,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Pisar em tronco liso parece truque até você levar o primeiro tombo na água gelada."
 
 ## DOJ-ORG-106 — Shunpei Nishioka
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Marceneiro de caixas mortuárias de barco que lixa cada tampa de cedro sem deixar farpa pro marujo carregar.
 **Aparência:** Humano grisalho e atarracado, pele clara enrugada nos cantos dos olhos, antebraços marcados de serragem e calos fundos na dobra dos polegares. Veste camisa parda de botões de madeira, avental comprido de algodão cru e chinelos de palha num pátio baixo cercado de tábuas encostadas no muro.
 **Raça:** Humano dos Dojôs
@@ -1988,7 +1988,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O velho Shinji manda o papel certo quando a maré deixa. Se vier rasgado, vai ficar só na dobra de dentro."
 
 ## DOJ-ORG-107 — Maho Takagi
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Batedora de incenso que risca a soleira das casas da encosta quando a lua nova traz névoa fria pro porto.
 **Aparência:** Humana esguia e de ombros miúdos, cabelo preto cortado até o queixo e manchas pálidas de cinza de erva no dorso dos dedos. Traja casaco longo cinza sobre saia azul simples, bolsa de giz na cintura e sandálias de corda sob as varandas úmidas do abrigo.
 **Raça:** Humano dos Dojôs
@@ -2002,7 +2002,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Se a fumaça do incenso deitar pro lado do mar, apaga o fogareiro e dorme perto da janela."
 
 ## DOJ-ORG-108 — Kiyoshi Ichikawa
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Chefe de posto do pátio que testa lâminas apreendidas de piratas menores antes de liberar embarque de volta.
 **Aparência:** Humano alto e quadrado de cabelo raspado grisalho, bigode curto aparado reto, mãos calejadas grossas e cicatriz antiga acima da clavícula direita. Veste haori preto gasto sobre túnica branca fechada, faixa marrom firme na cinta e bainha de couro escura encostada na pilastra da entrada.
 **Raça:** Humano dos Dojôs
@@ -2016,7 +2016,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Capitão apressado faz papel ruim na entrada e paga taxa dobrada na saída."
 
 ## DOJ-ORG-109 — Kumiko Seta
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Costureira de bandeirolas e sacos de erva que remenda pano velho de navio sem apagar a sorte tecida na trama.
 **Aparência:** Humana madura de braços secos e rosto redondo corado de vento, cabelo castanho em coque frouxo e agulhas presas na lapela do avental. Usa vestido azul-escuro de mangas dobradas, xale pardo nos ombros e cesta cheia de novelos ao pé de um mastro caído.
 **Raça:** Humano dos Dojôs
@@ -2030,7 +2030,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O Yoichi manda pano fino demais pro tanto de sal que esse mar joga em cima."
 
 ## DOJ-ORG-110 — Ryota Hamada
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Entregador de pão quente e gelo picado que pula de barca em barca no alvoroço da feira matinal.
 **Aparência:** Humano de dezessete anos e pernas compridas, pele dourada de sol, sorriso aberto e cabelo preto despenteado sob uma faixa azul-clara limpa. Veste camisa branca fechada até a gola, calça cinza de tecido simples e alforje de pano grosso cruzado no tronco junto ao píer da vila.
 **Raça:** Humano dos Dojôs
@@ -2044,7 +2044,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Escorreguei duas vezes no tabuado molhado na semana passada; agora só piso onde o sal já secou."
 
 ## DOJ-ORG-111 — Chikako Morozumi
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: civil · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Faxineira de arquivos e lanternas da enfermaria que mistura giz em pó na água de lavar chão.
 **Aparência:** Humana de meia-idade e postura cansada porém firme, cabelo cinza preso em lenço creme, mãos avermelhadas de sabão forte e avental impermeável escuro. Usa blusa simples verde-clara, calça preta dobrada até a canela e balde de cedro firme ao lado da escada enxuta do corredor.
 **Raça:** Humano dos Dojôs
@@ -2058,7 +2058,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não sei ler verso difícil não, mas o giz na água deixa o cheiro de febre sair mais rápido."
 
 ## DOJ-ORG-112 — Isao Kawahara
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Capitão de ronda externa que fiscaliza passagem de aço bruto entre as ilhas de quarentena.
 **Aparência:** Humano alto e largo de barba preta curta, cicatriz comprida atravessando a testa esquerda e mãos duras marcadas de décadas segurando punho trançado. Usa capa escura presa por fivela de latão sobre quimono cinza-chumbo, bainha laqueada simples e botas secas na muralha batida de brisa.
 **Raça:** Humano dos Dojôs
@@ -2072,7 +2072,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "O Narita resolve tudo no berro; eu prefiro contar quantas caixas têm fundo falso primeiro."
 
 ## DOJ-ORG-113 — Yumi Takeuchi
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de telhados e pomares altos que entrega recados sigilosos antes que a patrulha mude o turno.
 **Aparência:** Humana esguia e silenciosa de rosto miúdo, cabelo castanho em trança enrolada no alto da cabeça e tornozelos enfaixados em linho escuro sobre sapatilhas gastas. Traja jaqueta azul-marinho justa, calça larga cinza e cinto de bolso raso apoiada no parapeito de pedra quente.
 **Raça:** Humano dos Dojôs
@@ -2100,7 +2100,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Espadachim magrinho demais voa no primeiro empurrão quando o barco chacoalha."
 
 ## DOJ-ORG-115 — Michiko Onda
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · raça: Gessanos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Escrivã de barreiras do atol que mantém lonas pintadas em volta dos estaleiros pra abafar tremor de forja.
 **Aparência:** Gessana alta e esguia de ossatura fina, pele pálida-fosca como parede de cal seca, veias cinza-azuladas visíveis na dobra do pulso e olhos castanho-claros tranquilos. Veste capa clara sem mangas sobre túnica cinza-escura, carimbo de osso pendurado no cordão do pescoço e mãos frias junto às estacas secas.
 **Raça:** Gessano
@@ -2156,7 +2156,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Meu arco não precisa gritar no céu; um fio claro já basta pra guiar um navio inteiro."
 
 ## DOJ-ORG-119 — Inácio Moura
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Salitrinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Salitrinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Carregador e guarda-muro do forte que impede disputa por água limpa na fila da eclusa seca.
 **Aparência:** Salitrino de ombros largos e troncos duros, pele branca-fosca castigada pelo calor e placas naturais de osso de salitre engrossadas nas maçãs do rosto e na lateral do maxilar. Veste camisa bege aberta de pano rústico, cinto de couro pesado e botas sujas de sal seco apoiado na grade da eclusa.
 **Raça:** Salitrino
@@ -2198,7 +2198,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não ligo pro brasão da sua vela. Quero só saber se paga em água limpa ou moeda inteira."
 
 ## DOJ-ORG-122 — Reiner Scholz
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Patrulheiro de cume que vigia nevoeiro alto e aponta embarcações clandestinas pra guarda costeira do norte.
 **Aparência:** Tencino alto e seco de ombros retos, pele fria de areia clara, olhos muito claros de íris estreita e dedos longos marcados de calo na ponta do indicador e do médio. Veste capa grossa azul-acinzentada, gorro de lã escura e luvas finas furadas nos polegares diante da pedra escarpada.
 **Raça:** Tencino
@@ -2212,7 +2212,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não adianta acelerar agora. O canal lá embaixo fecha antes que o seu leme vire."
 
 ## DOJ-ORG-123 — Bettina Franke
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Ajustadora de tensão que prepara arcos brancos e revisa cordames antes da travessia de inverno.
 **Aparência:** Tencina enxuta e ereta de cabelo louro-acinzentado preso em trança curta, pele pálida fria ao toque, íris claras paradas e calos rijos na ponta dos dois primeiros dedos. Usa casaco branco grosso com botões de chifre, calça escura de lã e caixa estreita de ceras apoiada no banco de cedro do cais.
 **Raça:** Tencino
@@ -2226,7 +2226,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não empresto arco regulado pra visitante. Se quebrar o braço da peça, paga o dobro no meu balcão."
 
 ## DOJ-ORG-124 — Gerd Hoffmann
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Tencinos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de boia alta que regula clarões verdes pra marcar barcos autorizados na barra gelada.
 **Aparência:** Tencino comprido e anguloso de ombros retos, pele cor de gelo queimado, cabelos grisalhos ralos e olhos estreitos claros que encaram o mar sem piscar. Usa jaqueta cinza forrada, cachecol grosso azul-marinho e cinturão largo com tubos de pavio ao lado do poste molhado do farol.
 **Raça:** Tencino
@@ -2240,7 +2240,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Aqui ninguém pergunta seu passado no sul. Só queremos ordem na fila de entrada."
 
 ## DOJ-ORG-125 — Waldir Ferraz
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Ferreiro naval que conserta bainhas reforçadas e ganchos de abordagem usando barras temperadas no vapor.
 **Aparência:** Limalho compacto e largo de peito, pele morena-acinzentada áspera nos cotovelos e dorso das mãos, cabelo grosso sujo de pó fino de carvão e ombros firmes. Veste avental pesado de raspa sobre camiseta parda, braçadeiras de couro queimado e botas curtas diante da bigorna fria do estaleiro.
 **Raça:** Limalho
@@ -2254,7 +2254,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Meu ombro tá cantando desde cedo; vai cair água grossa nesse estaleiro antes da noite."
 
 ## DOJ-ORG-126 — Dinalva Barros
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Sucateira de âncoras e fivelas velhas que identifica metal que já passou por naufrágio pelo frio da superfície.
 **Aparência:** Limalha baixa e forte de costas largas, pele morena-acinzentada ressecada nos joelhos e cotovelos, cabelo preto espesso preso sob lenço azul manchado de óleo. Usa macacão grosso cinza arregaçado nos braços, cinto de chaves tortas e tamancos duros entre pilhas de corrente no pátio do forte.
 **Raça:** Limalho
@@ -2268,7 +2268,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Me traz três dobradiças de latão limpo e eu te dou uma trava que não abre nem na porrada."
 
 ## DOJ-ORG-127 — Jairo Campos
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Limalhos · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Reparador de lunetas e faróis de proa que guarda caixotes de lentes salvas de navios batidos no rochedo.
 **Aparência:** Limalho atarracado de braços musculosos, pele morena-acinzentada com manchas secas de limalha cinza, sobrancelhas grossas e cotovelos rijos estalando na brisa úmida. Trabalha de jaqueta cinza aberta com bolsos fundos, camisa preta e avental de pano cru em cima de uma sala alta junto ao farol.
 **Raça:** Limalho
@@ -2282,7 +2282,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Fiquei duas horas ouvindo marujo jurar que viu fantasma no farol, e era só lente embaçada."
 
 ## DOJ-ORG-128 — Guaraci Lins
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Batedor de bote que cruza bancos rasos no alvorecer pra avisar o santuário sobre barcos desconhecidos.
 **Aparência:** Vadeiro compacto de tornozelos grossos, pele acobreada lisa sem enrugar na água, pés largos de dedos abertos e cabelo escuro cortado baixo molhado de espuma. Veste colete pardo por cima de camisa cinza fina, calça dobrada na panturrilha e vara curta de remo nas costas diante da areia alagada.
 **Raça:** Vadeiro
@@ -2296,7 +2296,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Quem entra de botina pesada nesse banco raso deixa o calcanhar enterrado na lama até o meio-dia."
 
 ## DOJ-ORG-129 — Solange Neves
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · raça: Vadeiros · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Guardiã das tábuas de aviso que fecha passagens rasas com linhas de giz molhado pra conter névoa pesada.
 **Aparência:** Vadeira mediana de ombros firmes e tornozelos largos, pele cinza-água quase sem ruga mesmo sob chuva constante, pés abertos firmes na pedra e olhos castanhos atentos. Traja casaco impermeável azul-escuro sobre túnica cinza, faixa branca enrolada no pulso esquerdo e bastão fino de giz junto às estacas da praia.
 **Raça:** Vadeiro

@@ -4,7 +4,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 
 ## SEL-FAC-conselho-dos-cinco-portos — Mesa dos Cinco Cais
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · poder econômico: SS · poder militar: SS · coleção: SELOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · poder econômico: SS · poder militar: SS · coleção: SELOS_FACCOES`
 **Ideologia:** Segurar a balança do comércio e barrar renegados sem incendiar a rota inteira.
 **Líder:** Cinco chefes de porto eleitos
 **Territórios:** Os cinco grandes ancoradouros da costa de selos
@@ -13,7 +13,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Atrás das cartas cordiais, cada chefe guarda mapa de saída caso o vizinho quebre o trato.
 
 ## SEL-FAC-esquadrao-anbu — Ronda Sem Nome do Conselho
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · poder econômico: A · poder militar: S · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · poder econômico: A · poder militar: S · coleção: SELOS_FACCOES`
 **Ideologia:** Limpar o porto por dentro, caçando desertores e apagando encrenca antes de virar briga de frota.
 **Líder:** Capitães sem rosto escolhidos pela mesa
 **Territórios:** Porões e quartéis mudos nos maiores portos dos cinco selos
@@ -31,7 +31,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Cada integrante puxa para um plano próprio bem longe do discurso que une a bandeira.
 
 ## SEL-FAC-sete-espadachins-nevoa — Bando dos Sete Ferros do Canal
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: SS · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: SS · coleção: SELOS_FACCOES`
 **Ideologia:** Guardar sete ferros famosos de luta curta e cobrar pedágio alto de quem atravessa o canal.
 **Líder:** Capitães independentes que carregam as lâminas
 **Territórios:** Baixios gelados do canal norte e ilhotas de bruma
@@ -49,7 +49,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Escondem cópias de selos antigos em forro de casaco comum de marinheiro.
 
 ## SEL-FAC-oficina-cientifica-ninja — Cooperativa de Papel e Cola do Norte
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · poder econômico: A · poder militar: B · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · poder econômico: A · poder militar: B · coleção: SELOS_FACCOES`
 **Ideologia:** Melhorar papel que não desmancha na onda, prótese leve e apetrecho barato sem precisar de sangue raro.
 **Líder:** Artífices e boticários das docas de selos
 **Territórios:** Docas mercantes e galpões de secagem dos clãs de selos
@@ -58,7 +58,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Misturam uma tinta que muda de cor perto de água salgada para pegar carta falsa no ato.
 
 ## SEL-FAC-guilda-dos-balseiros-de-bruma — Balseiros da Corda Fria
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · poder econômico: C · poder militar: D · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · poder econômico: C · poder militar: D · coleção: SELOS_FACCOES`
 **Ideologia:** Cobrar tarifa fixa e justa para atravessar carga selada na neblina sem depender de escolta cara de conselheiro.
 **Líder:** Taro Remo-Curto e os patrões de balsa da Ponte da Geada Cinzenta
 **Territórios:** Ponte da Geada Cinzenta, Ilha da Folha Fria e Canal das Gaivotas Bravo
@@ -67,7 +67,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Mantêm corda de ferro afundada em cada enseada para puxar botes pequenos por baixo da patrulha em noite fechada.
 
 ## SEL-FAC-sociedade-do-pincel-cego — Sociedade do Pincel Cego
-`original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: B · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: B · coleção: SELOS_FACCOES`
 **Ideologia:** Conferir tinta, fibra e cera de toda carta portuária para impedir que carimbo falso derrube armazém inteiro no inverno.
 **Líder:** Hideo Tinta-Verde e o colegiado de revisores das docas
 **Territórios:** Arquipélago de Névoa-Tinta, Vila da Folha Oculta e Porto de Ferro Oculto
@@ -76,7 +76,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Guardam uma folha com a caligrafia secreta de cada escrivão morto para desmascarar recibos antigos usados em disputas de porto.
 
 ## SEL-FAC-barqueiros-do-lacre-verde — Confraria da Tira Branca
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · poder econômico: D · poder militar: E · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · poder econômico: D · poder militar: E · coleção: SELOS_FACCOES`
 **Ideologia:** Avisar barcos civis com tiras de papel no mastro se a enseada está livre de cobrador, briga de cais ou quarentena de febre.
 **Líder:** Kiko Nagasawa e os mestres de trapiche da costa mansa
 **Territórios:** Enseada da Bruma Serena, Cais da Névoa Selvagem e Vila da Névoa Mística
@@ -85,7 +85,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Quando a tira aparece dobrada em diagonal sem nó, o recado avisa apenas famílias de desertores que um barco fiscal ancora na maré seguinte.
 
 ## SEL-FAC-escolta-da-mata-rasa — Ronda da Mata Rasa
-`original: sim · mar: East Blue · cultura: Clãs de Selos (Naruto) · poder econômico: C · poder militar: C · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Clãs de Selos (Naruto) · poder econômico: C · poder militar: C · coleção: SELOS_FACCOES`
 **Ideologia:** Vigiar cercas de cedro, puxar fio de alerta em trilhas alagadas e buscar pescador perdido antes da maré virar.
 **Líder:** Haruki Moriyama
 **Territórios:** Pontal dos Pescadores Selvagem, Baía dos Corvos Perdida e Angra do Trovão Ardente
@@ -94,7 +94,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Um dos antigos portões vigiados pela companhia esconde poço de água doce que nunca foi declarado nos mapas oficiais da costa leste.
 
 ## SEL-FAC-casa-dos-espelhos-de-sal — Casa dos Espelhos de Sal
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: C · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: C · coleção: SELOS_FACCOES`
 **Ideologia:** Fornecer lentes polidas, faróis de óleo e sinalizadores secos para embarcações que precisam ler a bruma sem depender de sorte.
 **Líder:** Koma Aogawa
 **Territórios:** Pontal da Bruma Escarpado, Passagem do Vento Negra e Costa do Faroleiro Branca
@@ -103,7 +103,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** As peças vendidas aos navios da coroa levam uma marca fina no aro que permite identificar de longe quem espiona com o vidro deles.
 
 ## SEL-FAC-oficio-dos-fiadores-de-junco — Ofício dos Fiadores de Junco
-`original: sim · mar: West Blue · cultura: Clãs de Selos (Naruto) · poder econômico: C · poder militar: D · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · poder econômico: C · poder militar: D · coleção: SELOS_FACCOES`
 **Ideologia:** Trançar cabos de algodão encerado, linhas finas de armadilha e redes de arrasto que não partem com sal grosso.
 **Líder:** Amane Hosokawa
 **Territórios:** Cabo da Serpente Místico, Ilhote dos Pescadores Pacífico e Península do Temporal Esmeralda
@@ -112,7 +112,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Metade da corda fina vendida para pesca costeira sai do galpão já tingida de cinza para servir como linha de marionete em mercado fechado.
 
 ## SEL-FAC-liga-das-eclusas-mornas — Liga das Eclusas Mornas
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: C · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: C · coleção: SELOS_FACCOES`
 **Ideologia:** Manter cisternas limpas, comportas de madeira estanque e secadores de tinta funcionando em portos quentes do sul.
 **Líder:** Ramiro Haddad
 **Territórios:** Recife da Maré Feroz, Forte de Ferro Perdido e Baía do Temporal Brava
@@ -121,7 +121,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** A junta cobra taxa secreta de navios de guerra para garantir fila rápida de água doce mesmo quando o reservatório do povo seca cedo.
 
 ## SEL-FAC-circulo-do-no-de-palha — Círculo do Nó de Palha
-`original: sim · mar: South Blue · cultura: Clãs de Selos (Naruto) · poder econômico: D · poder militar: B · coleção: SELOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Clãs de Selos (Naruto) · poder econômico: D · poder militar: B · coleção: SELOS_FACCOES`
 **Ideologia:** Ensinar defesa de convés, postura firme e toque curto nos pontos de fadiga para quem não tem tinta nem pergaminho caro.
 **Líder:** Katsuro Fujino
 **Territórios:** Ilha do Segredo Esmeralda, Cabo do Crepúsculo Branco e Vila do Vagalume Oculta
@@ -130,7 +130,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Os veteranos recusam qualquer duelo contra casas de sangue raro em praça aberta, mas já treinaram desertores que juraram voltar ao norte.
 
 ## SEL-FAC-junta-das-comportas-secas — Junta das Comportas Secas
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · poder econômico: A · poder militar: S · coleção: SELOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · poder econômico: A · poder militar: S · coleção: SELOS_FACCOES`
 **Ideologia:** Racionar água de poço, sustentar muros de barro compactado e mandar vigias de pipa para evitar motim sob calor bruto.
 **Líder:** Nabil Darwish, apoiado por Samir Areia-Limpa e Layla Darwish
 **Territórios:** Porto da Areia Seca, Reino das Dunas de Areia Viva e Cais do Coral Branco
@@ -139,7 +139,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Existe um túnel de drenagem lacrado atrás da comporta leste que permite evacuar o arquivo de contratos sem passar pela praça central.
 
 ## SEL-FAC-oficina-de-marionetes-civis — Ateliê das Cordas de Cedro
-`original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: A · coleção: SELOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · poder econômico: B · poder militar: A · coleção: SELOS_FACCOES`
 **Ideologia:** Construir guindastes manuais, próteses articuladas e bonecos de sinalização para substituir braço ferido no serviço do cais.
 **Líder:** Naila Fio-de-Ouro
 **Territórios:** Vila do Segredo Fértil, Rocha da Maré Vibrante e Porto do Tubarão Dourado

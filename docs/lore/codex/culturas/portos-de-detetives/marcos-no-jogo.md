@@ -1,7 +1,7 @@
 # Marcos no jogo: Portos de Detetives (DC / Vertigo)
 
 ## MARCO-11-1 — Guaritas vazias
-`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Em {ilha}, cada guarda honesto ganhou uma guarita nova, bem longe do que precisa ser guardado.
 [mestre] **Sinal:** Chove em cima de uma guarita que vigia um muro. Dentro dela, {1} toma café frio e anota o que chega ao porto sem taxa. No telhado do armazém, uma sombra não se mexe com o vento.
 [mestre] **Fim padrão 1:** O livro de propinas de {ilha} aparece aberto no balcão do jornal, molhado de chuva. Três comissários são presos, e {1} volta para o centro com o mesmo café. {3} manda flores aos três.
@@ -13,10 +13,10 @@
 [mestre] **Atrapalhar 4:** Pagam na hora, com o dinheiro da multa de alguém. De noite, falta uma telha em cima da cabine do capitão.
 [mestre] **Lucrar 3:** Doze caixas em dez minutos. A décima terceira encontra {1}, que levanta a sobrancelha e a lanterna.
 [mestre] **Assistir 2:** O café é horrível. O homem é bom, e isso anda raro por aqui.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":60,"key":"11-1","culture":11,"n":1,"title":"Guaritas vazias","region":"West Blue","figures":["CAN-JIM-GORDON","CAN-BRUCE-WAYNE-BATMAN","CAN-OSWALD-COBBLEPOT-PINGUIM","NPC-002"],"t":{"at":"WB-351","boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["heat:fac-mn:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-mn:-3"]],"pior":["§Fim pior 1",["shock:levante:4","people:fac-mn:3"]],"ajudar":["§Ajudar 1","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["Avisar os comissários da batida","A sombra do telhado escuta","nome","§Atrapalhar 4","paga"],"lucrar":["Passar carga enquanto trocam a guarda","O próximo guarda pode ser honesto","§Lucrar 3"],"assistir":["Tomar café na guarita","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":60,"key":"11-1","culture":11,"n":1,"title":"Guaritas vazias","region":"Mar do Oeste","figures":["CAN-JIM-GORDON","CAN-BRUCE-WAYNE-BATMAN","CAN-OSWALD-COBBLEPOT-PINGUIM","NPC-002"],"t":{"at":"WB-351","boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["heat:fac-mn:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-mn:-3"]],"pior":["§Fim pior 1",["shock:levante:4","people:fac-mn:3"]],"ajudar":["§Ajudar 1","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["Avisar os comissários da batida","A sombra do telhado escuta","nome","§Atrapalhar 4","paga"],"lucrar":["Passar carga enquanto trocam a guarda","O próximo guarda pode ser honesto","§Lucrar 3"],"assistir":["Tomar café na guarita","§Assistir 2"]}} -->
 
 ## MARCO-11-2 — Chama verde
-`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Os lampiões de {ilha} estão queimando verde. Quem passa debaixo acha graça de tudo e não consegue parar.
 [mestre] **Sinal:** A rua ri. Um açougueiro ri chorando, abraçado ao poste. No telhado da fábrica de gás, {1} rege a rua com uma colher de pau. {2} segura uma alavanca e já não está rindo tanto.
 [mestre] **Se o anterior mudou 1:** Os guardas que saíram das guaritas fecham rua por rua.
@@ -28,10 +28,10 @@
 [mestre] **Atrapalhar 4:** O saco enche fácil. Uma garra de metal abre um corte limpo no fundo dele, e tudo fica na calçada.
 [mestre] **Lucrar 3:** Em meia hora acaba. Um cliente paga rindo, e o bando não sabe se é efeito do gás.
 [mestre] **Assistir 2:** De longe, parece festa. O bando sabe que não é porque ninguém para.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":61,"key":"11-2","culture":11,"n":2,"title":"Chama verde","region":"West Blue","figures":["CAN-CORINGA","CAN-HARLEY-QUINN","CAN-SELINA-KYLE-MULHER-GATO","CAN-JIM-GORDON"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:2"]],"melhor":["§Fim melhor 1",["paz","fora:CAN-CORINGA"]],"pior":["§Fim pior 1",["shock:ataque:6"]],"ajudar":["Fechar registro com um pano no rosto","O pano não segura tudo","ferida","§Ajudar 4"],"atrapalhar":["Esvaziar vitrine no escuro","{3} considera aquele telhado dela","nome","§Atrapalhar 4"],"lucrar":["Vender lampião de óleo","O preço do óleo não tem graça","§Lucrar 3"],"assistir":["Ficar contra o vento","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":61,"key":"11-2","culture":11,"n":2,"title":"Chama verde","region":"Mar do Oeste","figures":["CAN-CORINGA","CAN-HARLEY-QUINN","CAN-SELINA-KYLE-MULHER-GATO","CAN-JIM-GORDON"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:2"]],"melhor":["§Fim melhor 1",["paz","fora:CAN-CORINGA"]],"pior":["§Fim pior 1",["shock:ataque:6"]],"ajudar":["Fechar registro com um pano no rosto","O pano não segura tudo","ferida","§Ajudar 4"],"atrapalhar":["Esvaziar vitrine no escuro","{3} considera aquele telhado dela","nome","§Atrapalhar 4"],"lucrar":["Vender lampião de óleo","O preço do óleo não tem graça","§Lucrar 3"],"assistir":["Ficar contra o vento","§Assistir 2"]}} -->
 
 ## MARCO-11-3 — Prazo de mercenário
-`cultura: Portos de Detetives (DC / Vertigo) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Um juiz honesto está de passagem em {ilha}, e um homem de um olho só foi pago para isso acabar até domingo.
 [mestre] **Sinal:** O juiz almoça na janela, porque diz que já se escondeu demais. {3} sentou à mesa ao lado com um arco debaixo da toalha. {2} está pendurado no lustre. Do outro lado da rua, um relógio marca a hora, e alguém limpa uma mira.
 [mestre] **Se o anterior mudou 1:** O livro das guaritas está na pasta do juiz.
@@ -44,10 +44,10 @@
 [mestre] **Atrapalhar 4:** Pagam bem por um lugar à mesa. O bando perde a fome.
 [mestre] **Lucrar 1:** Oferecer escolta a comerciante assustado
 [mestre] **Lucrar 3:** Quinze clientes. O bando passeia com todos em volta do quarteirão.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":62,"key":"11-3","culture":11,"n":3,"title":"Prazo de mercenário","region":"Grand Line","figures":["CAN-EXTERMINADOR-SLADE-WILSON","CAN-DICK-GRAYSON","CAN-ARQUEIRO-VERDE-OLIVER-QUEEN"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-mn:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-mn:-2"]],"pior":["§Fim pior 1",["shock:ataque:4","people:fac-mn:3","ferido:CAN-DICK-GRAYSON"]],"ajudar":["Servir de sósia para o juiz","O homem da mira não costuma errar","ferida","§Ajudar 4"],"atrapalhar":["Vender o cardápio do juiz","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Assustado de quê, eles não sabem","§Lucrar 3"],"assistir":["Almoçar no mesmo restaurante","A comida é boa. O lustre range."]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":62,"key":"11-3","culture":11,"n":3,"title":"Prazo de mercenário","region":"Grande Linha","figures":["CAN-EXTERMINADOR-SLADE-WILSON","CAN-DICK-GRAYSON","CAN-ARQUEIRO-VERDE-OLIVER-QUEEN"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-mn:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-mn:-2"]],"pior":["§Fim pior 1",["shock:ataque:4","people:fac-mn:3","ferido:CAN-DICK-GRAYSON"]],"ajudar":["Servir de sósia para o juiz","O homem da mira não costuma errar","ferida","§Ajudar 4"],"atrapalhar":["Vender o cardápio do juiz","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Assustado de quê, eles não sabem","§Lucrar 3"],"assistir":["Almoçar no mesmo restaurante","A comida é boa. O lustre range."]}} -->
 
 ## MARCO-11-4 — Promissórias geladas
-`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Quem assinou fiado na taverna nova de {ilha} acorda com os dedos gelados. O dono não aparece de dia.
 [mestre] **Sinal:** As sombras do beco estão compridas para o lado errado. {1} acende um cigarro no anterior e lê uma promissória com a testa franzida. {2} trouxe sopa, atadura e uma opinião muito educada sobre o que está vendo.
 [mestre] **Se o anterior mudou 1:** O homem do olho só deixou com o juiz o nome do dono da taverna.
@@ -60,10 +60,10 @@
 [mestre] **Atrapalhar 4:** Na última página já tem uma linha nova, com a letra do capitão.
 [mestre] **Lucrar 3:** {1} compra um saco, prova, e recomenda para batata.
 [mestre] **Assistir 2:** {3} está no píer também. Não diz quem é. Também prefere a luz.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":63,"key":"11-4","culture":11,"n":4,"title":"Promissórias geladas","region":"West Blue","figures":["CAN-JOHN-CONSTANTINE","CAN-ALFRED-PENNYWORTH","ANT-06"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:2"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5","fora:ANT-06"]],"ajudar":["Segurar a roda de sal até o fim","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["Pegar o livro de fiado para o bando","O livro anota quem pega","nome","§Atrapalhar 4"],"lucrar":["Vender vela e sal fora do beco","Sal de cozinha não é bento","§Lucrar 3"],"assistir":["Esperar no píer, onde bate luz","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":63,"key":"11-4","culture":11,"n":4,"title":"Promissórias geladas","region":"Mar do Oeste","figures":["CAN-JOHN-CONSTANTINE","CAN-ALFRED-PENNYWORTH","ANT-06"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:2"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5","fora:ANT-06"]],"ajudar":["Segurar a roda de sal até o fim","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["Pegar o livro de fiado para o bando","O livro anota quem pega","nome","§Atrapalhar 4"],"lucrar":["Vender vela e sal fora do beco","Sal de cozinha não é bento","§Lucrar 3"],"assistir":["Esperar no píer, onde bate luz","§Assistir 2"]}} -->
 
 ## MARCO-11-5 — A baía trancada
-`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** O mar tremeu, as pontes de {ilha} caíram, e a Marinha passou uma corrente na entrada da baía. Quem ficou, ficou.
 [mestre] **Sinal:** Do outro lado da corrente, gente acena com lençol. {3} já é dono de toda a água limpa e sorri de guarda-chuva. {1} rouba dele e distribui, sem parecer boazinha. Todo dia, {4} varre a frente da delegacia que não tem mais porta.
 [mestre] **Se o anterior mudou 1:** A rua que não deve mais a ninguém divide o que tem.
@@ -75,7 +75,7 @@
 [mestre] **Atrapalhar 4:** Na semana seguinte, a arma está na esquina da frente. {2} deixa um aviso no mastro: uma lâmina, sem bilhete.
 [mestre] **Lucrar 3:** O saco de cartas é pesado. O capitão lê um endereço e resolve não cobrar daquela.
 [mestre] **Assistir 2:** Um lençol responde. O bando fica até escurecer.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":64,"key":"11-5","culture":11,"n":5,"title":"A baía trancada","region":"West Blue","figures":["CAN-SELINA-KYLE-MULHER-GATO","CAN-BRUCE-WAYNE-BATMAN","CAN-OSWALD-COBBLEPOT-PINGUIM","CAN-JIM-GORDON"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-mar:1"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:conquista:6","people:fac-mn:4"]],"ajudar":["Furar a corrente com pão e remédio","Tiro de aviso também fura","comida","§Ajudar 4"],"atrapalhar":["Vender arma a quem manda numa esquina","Esquina muda de dono","nome","§Atrapalhar 4","paga"],"lucrar":["Cobrar frete para levar carta para fora","Tem carta que é despedida","§Lucrar 3"],"assistir":["Acenar de volta","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":64,"key":"11-5","culture":11,"n":5,"title":"A baía trancada","region":"Mar do Oeste","figures":["CAN-SELINA-KYLE-MULHER-GATO","CAN-BRUCE-WAYNE-BATMAN","CAN-OSWALD-COBBLEPOT-PINGUIM","CAN-JIM-GORDON"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-mar:1"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:conquista:6","people:fac-mn:4"]],"ajudar":["Furar a corrente com pão e remédio","Tiro de aviso também fura","comida","§Ajudar 4"],"atrapalhar":["Vender arma a quem manda numa esquina","Esquina muda de dono","nome","§Atrapalhar 4","paga"],"lucrar":["Cobrar frete para levar carta para fora","Tem carta que é despedida","§Lucrar 3"],"assistir":["Acenar de volta","§Assistir 2"]}} -->
 
 ## MARCO-11-6 — O mesmo contrato três vezes
 `cultura: Portos de Detetives (DC / Vertigo) · região: Portal do Inferno · coleção: CULTURE_MILESTONES`
@@ -94,7 +94,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":65,"key":"11-6","culture":11,"n":6,"title":"O mesmo contrato três vezes","region":"Portal do Inferno","figures":["CAN-JOHN-CONSTANTINE","CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","CAN-EXTERMINADOR-SLADE-WILSON"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:5"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:8","ferido:CAN-JOHN-CONSTANTINE"]],"ajudar":["Segurar a escada enquanto ele fala","{3} cumpre contrato até o fim","ferida","§Ajudar 4"],"atrapalhar":["Contar o truque a um dos barqueiros","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Pegar dívida de rico que caiu na água","O rico não vai querer lembrar","§Lucrar 3"],"assistir":["Ficar longe e não assinar nada","§Assistir 2"]}} -->
 
 ## DET-MAR-01 — A Noite do Arquivo Molhado
-`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · figuras: DET-CAN-barbara-gordon, DET-ORG-02 · coleção: DETETIVES_MARCOS`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Mar do Oeste · figuras: DET-CAN-barbara-gordon, DET-ORG-02 · coleção: DETETIVES_MARCOS`
 [mestre] **Boato:** Corre conversa tensa de que caixas de processo sumiram do sótão úmido de {ilha} antes do amanhecer.
 [mestre] **Sinal:** Chove fino sobre a escada de pedra em {ilha}; {1} confere recibos sob lanterna enquanto {2} escuta o corredor.
 [mestre] **Fim padrão 1:** Os documentos principais são salvos a tempo em {ilha} mesmo com páginas encharcadas.
@@ -110,7 +110,7 @@
 [mestre] **Assistir 2:** Dá para sentir quanto custa manter um papel limpo em cais podre.
 
 ## DET-MAR-02 — A Dívida das Velas em Soho
-`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · figuras: DET-CAN-zatanna-zatara, DET-ORG-14 · coleção: DETETIVES_MARCOS`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Mar do Oeste · figuras: DET-CAN-zatanna-zatara, DET-ORG-14 · coleção: DETETIVES_MARCOS`
 [mestre] **Boato:** Boticários comentam que todas as velas escuras de {ilha} apagaram juntas quando um navio cruzou a névoa.
 [mestre] **Sinal:** Cheiro de cera fria toma a rua estreita de {ilha}; {1} traça giz seco no batente enquanto {2} vigia a porta.
 [mestre] **Fim padrão 1:** O selo segura firme até o amanhecer em {ilha} e a rua volta ao normal.
@@ -126,7 +126,7 @@
 [mestre] **Assistir 2:** Mostra claramente que cada ajuda ocultista pede atenção dobrada.
 
 ## DET-MAR-03 — As Flechas de Outono em Star City
-`cultura: Portos de Detetives (DC / Vertigo) · região: Grand Line · figuras: DET-CAN-canario-negro-dinah, DET-ORG-19 · coleção: DETETIVES_MARCOS`
+`cultura: Portos de Detetives (DC / Vertigo) · região: Grande Linha · figuras: DET-CAN-canario-negro-dinah, DET-ORG-19 · coleção: DETETIVES_MARCOS`
 [mestre] **Boato:** Arqueiros contam que alguém cortou cordas de barcos pobres em {ilha} às vésperas da feira.
 [mestre] **Sinal:** Lanternas balançam entre pinheiros em {ilha}; {1} observa os telhados atentos enquanto {2} confere nós novos.
 [mestre] **Fim padrão 1:** Os pescadores amarram seus botes a tempo em {ilha} salvando o sustento da semana.

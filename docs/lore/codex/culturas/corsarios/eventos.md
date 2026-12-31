@@ -2,18 +2,18 @@
 
 ## Resumo
 - Seis ganchos de cena ligados à vida marítima, ilhas submersas, Haki, frutas raras e disputas de porto.
-- Três eventos locais espalhados pelo **East Blue**, **Ilha dos Homens-Peixe** e **Grand Line**, com foco em festa, família e honra.
+- Três eventos locais espalhados pelo **Mar do Leste**, **Ilha dos Homens-Peixe** e **Grande Linha**, com foco em festa, família e honra.
 - Dois eventos regionais que mexem com revestimento de navios na **Ilha dos Homens-Peixe** e hospitais no **Novo Mundo**.
-- Um evento raro no **East Blue** movido por dívida antiga e festa na praia, sem busca por objeto nem resgate grátis.
+- Um evento raro no **Mar do Leste** movido por dívida antiga e festa na praia, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona apenas com moradores e tripulações originais; os demais usam figuras da cultura na região-base.
 - Nenhum evento usa o bando do Chapéu de Palha, os marcos da obra ou segredos dos arcos 2 a 5.
 - O capitão descobre cada situação por encontro no cais, boato de taverna ou nota curta no jornal.
 - Todo evento traz três caminhos com risco e preço concretos, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda preços de mantimentos, acesso ao revestimento de bolha, patrulhas e manchetes.
-- Ranks seguem o teto de cada mar: **E–C** no East Blue, **B–A** na Ilha dos Homens-Peixe, **B–S** na Grand Line e **A–SSS** no Novo Mundo.
+- Ranks seguem o teto de cada mar: **E–C** no Mar do Leste, **B–A** na Ilha dos Homens-Peixe, **B–S** na Grande Linha e **A–SSS** no Novo Mundo.
 
 ## Local 1 — O sino da Festa da Tainha
-**Escopo:** Local · **Região:** East Blue (Enseada da Bruma Serena) · **Faixa de rank:** E–C.
+**Escopo:** Local · **Região:** Mar do Leste (Enseada da Bruma Serena) · **Faixa de rank:** E–C.
 
 **Envolvidos:** **Dona Marilda** (`ID: a definir`, cozinheira da praça, civil) quer abrir a Festa da Tainha Assada com o sino de bronze que seu avô doou ao cais. **Seu Oswaldo** (`ID: a definir`, dono de dois barcos de pesca, rank E) escondeu o sino num banco de areia alegando que o metal lhe pertence por dívida velha.
 
@@ -35,13 +35,13 @@
 
 **Três caminhos:**
 - **Entrar no túnel de coral com lanterna de óleo para achar a criança:** risco de corrente forte e predador de recife; preço em desgaste físico e bolha pessoal rasgada se errar o passo.
-- **Pressionar o mercador a mover o casco na hora:** risco de confronto direto com a escolta armada no cais; preço em queixa mercantil nas rotas da Grand Line.
+- **Pressionar o mercador a mover o casco na hora:** risco de confronto direto com a escolta armada no cais; preço em queixa mercantil nas rotas da Grande Linha.
 - **Oferecer reboque pago ao cargueiro para abrir o canal sem briga:** risco de raspar o próprio casco na manobra apertada; preço em reparo leve e atraso na subida.
 
 **Consequências:** Ajudar devolve a criança à família e garante desconto no revestimento de bolha. Atrapalhar azeda a relação entre humanos e moradores do recife, encarecendo taxas de passagem. Ignorar atrasa o resgate em horas; o menino volta ferido e o mercado fecha mais cedo.
 
 ## Local 3 — A espada do avô no inventário
-**Escopo:** Local · **Região:** Grand Line — Paraíso (Porto da Fumaça Branca) · **Faixa de rank:** B–S.
+**Escopo:** Local · **Região:** Grande Linha — Paraíso (Porto da Fumaça Branca) · **Faixa de rank:** B–S.
 
 **Envolvidos:** **Álvaro Trindade** (rank A) confiscou uma lâmina antiga de um armeiro suspeito de abastecer piratas. A neta do antigo dono (civil, apoiada por um espadachim contratado rank B) jura que a espada é relíquia de família roubada há anos e planeja invadir o depósito da Marinha à noite.
 
@@ -83,7 +83,7 @@
 **Consequências:** Ajudar mantém o hospital de pé e abre cura confiável na ilha para o bando. Atrapalhar derruba parte do barranco, gerando manchete pesada e caçada a aliados de Kid. Ignorar resulta em duelo curto e caro entre os dois, deixando o cais interditado por dias.
 
 ## Raro 1 — A dívida do barril de rum
-**Escopo:** Raro · **Região:** East Blue (vila costeira de pesca) · **Faixa de rank:** E–C na vila (visitante **SSS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
+**Escopo:** Raro · **Região:** Mar do Leste (vila costeira de pesca) · **Faixa de rank:** E–C na vila (visitante **SSS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
 **Envolvidos:** **Rafael Monteiro** (Novo Mundo, rank SSS) desceu numa praia calma apenas para quitar uma promessa de vinte anos — entregar um barril raro ao dono de uma taberna e beber até o sol nascer. Um tenente nervoso da Marinha (rank C) viu a bandeira vermelha de longe e prepara um cerco com canhões achando que a vila está sob saque.
 
@@ -94,4 +94,4 @@
 - **Entrar na festa e avisar a taberna sobre os botes no morro:** risco de estragar o brinde ou levar olhar sério dos veteranos; preço em sair de ressaca e virar assunto do jornal local.
 - **Vender peixe fresco e gelo para a festa antes de levantar âncora:** risco de a patrulha anotar a bandeira do navio na saída; preço em zero favor de nenhum lado, mas caixa reforçado.
 
-**Consequências:** Ajudar a evitar o tiro poupa a vila de um desastre e vira boato alegre em todo o East Blue. Atrapalhar provoca um disparo de aviso que faz a pressão de Rafael Monteiro derrubar metade da patrulha sem matar ninguém, gerando manchete enorme. Ignorar encerra a noite em paz: ao amanhecer só restam barris vazios e moedas de ouro sobre o balcão.
+**Consequências:** Ajudar a evitar o tiro poupa a vila de um desastre e vira boato alegre em todo o Mar do Leste. Atrapalhar provoca um disparo de aviso que faz a pressão de Rafael Monteiro derrubar metade da patrulha sem matar ninguém, gerando manchete enorme. Ignorar encerra a noite em paz: ao amanhecer só restam barris vazios e moedas de ouro sobre o balcão.

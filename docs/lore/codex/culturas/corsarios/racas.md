@@ -6,7 +6,7 @@ Povos marítimos, costeiros, abissais e das nuvens que compõem a tradição dos
 `original: sim · cultura: Corsários (One Piece) · coleção: CORSARIOS_RACAS`
 **Corpo:** Porte médio e muito variado, pele que vai do claro queimado ao retinto curtido de sal, mãos calejadas de cabo e costas tortas de tanto puxar âncora. Não têm guelras, asas, garras nem pelo grosso; sobrevivem pela teimosia e pelo casaco certo pra cada latitude.
 **Traços:** Fazem festa de qualquer volta inteira do cais, pregam amuleto de ferro doce na proa e evitam assobiar em convés quieto de madrugada. Guardam dívida de copo na memória mais tempo que dívida de cartório.
-**Onde vive:** Em quase toda enseada dos quatro Blues, nos portos de bússola da Grand Line, em postos frios de fiorde e em pequenas colônias secas no Novo Mundo.
+**Onde vive:** Em quase toda enseada dos quatro Blues, nos portos de bússola da Grande Linha, em postos frios de fiorde e em pequenas colônias secas no Novo Mundo.
 **Como o mundo trata:** São a maioria nos mercados e na Marinha, o que os deixa confortáveis demais para mandar nos preços e ruins demais para reparar quando o resto do cais paga o pato. Nos recifes fundos ou nas nuvens altas, chegam sempre com cara de visitante barulhento.
 **Forças:** Adaptam ferramenta, vela e comida a qualquer clima sem depender de biologia própria; aprendem rápido com outros povos quando o calo aperta e criam alianças improváveis por interesse puro.
 **Fraquezas:** Afundam feito pedra em mar grosso sem bote, ressecam depressa nas nuvens rarefeitas e tremem fácil diante de pressão de água, frio agudo ou diferença bruta de braço.
@@ -78,7 +78,7 @@ Povos marítimos, costeiros, abissais e das nuvens que compõem a tradição dos
 `original: sim · cultura: Corsários (One Piece) · coleção: CORSARIOS_RACAS`
 **Corpo:** Estatura esguia e braços bem mais longos que o tronco, dotados de uma dobra dupla no antebraço que deixa a pessoa encurvar o membro em ângulos estranhos na hora de agarrar uma verga ou desferir um gancho. Costumam ter ombros estreitos, clavícula marcada e dedos compridos cheios de calo de lona.
 **Traços:** Arregaçam sempre as mangas até o cotovelo extra, jogam corda em laço com um único giro de pulso e zombam de quem precisa de escada pra subir na gávea. Em terra firme, gesticulam tanto que derrubam copo da mesa vizinha sem querer.
-**Onde vive:** Em barcos de mastro alto que cruzam a Grand Line, arquipélagos cheios de pontes de corda e comunidades suspensas construídas sob guindastes de porto.
+**Onde vive:** Em barcos de mastro alto que cruzam a Grande Linha, arquipélagos cheios de pontes de corda e comunidades suspensas construídas sob guindastes de porto.
 **Como o mundo trata:** Donos de estaleiro disputam cada Vergueiro como mestre de enxárcia e vigia de cesta, mas costumam resmungar da camisa sob medida que nunca fecha no balcão. Duelistas desprevenidos subestimam a distância do soco até levar o primeiro estalo na orelha.
 **Forças:** Cobrem distância maior com soco, facão ou chave de ferro, prendem-se em duas vergas ao mesmo tempo em tempestade e reequilibram o corpo no ar girando os braços como vara de acrobata.
 **Fraquezas:** A dobra extra no antebraço sofre com torção direta em agarre de perto, portas baixas de cabine atrapalham o balanço do golpe e luvas ou armaduras prontas quase nunca servem sem ajuste caro.

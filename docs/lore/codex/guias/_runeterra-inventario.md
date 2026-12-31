@@ -36,83 +36,83 @@ Lista de conferência gerada a partir das fontes oficiais em português (`pt_BR`
 Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de quadrinhos `Harmonias` (K/DA, 5 edições) e `Guardiãs Estelares` (5 edições), além de 1 contos marcados como universos paralelos (Entrevista: Por Dentro da K/DA).
 
 ## Subculturas (14)
-- `RUN-SUB-demacia` — **Demacia** (West Blue) · fonte: `universe/pt_BR/region/demacia`
-- `RUN-SUB-noxus` — **Noxus** (Grand Line) · fonte: `universe/pt_BR/region/noxus`
-- `RUN-SUB-ionia` — **Ionia** (Grand Line) · fonte: `universe/pt_BR/region/ionia`
-- `RUN-SUB-freljord` — **Freljord** (North Blue) · fonte: `universe/pt_BR/region/freljord`
-- `RUN-SUB-piltover` — **Piltover** (West Blue) · fonte: `universe/pt_BR/region/piltover`
-- `RUN-SUB-zaun` — **Zaun** (West Blue) · fonte: `universe/pt_BR/region/zaun`
-- `RUN-SUB-shurima` — **Shurima** (Grand Line) · fonte: `universe/pt_BR/region/shurima`
+- `RUN-SUB-demacia` — **Demacia** (Mar do Oeste) · fonte: `universe/pt_BR/region/demacia`
+- `RUN-SUB-noxus` — **Noxus** (Grande Linha) · fonte: `universe/pt_BR/region/noxus`
+- `RUN-SUB-ionia` — **Ionia** (Grande Linha) · fonte: `universe/pt_BR/region/ionia`
+- `RUN-SUB-freljord` — **Freljord** (Mar do Norte) · fonte: `universe/pt_BR/region/freljord`
+- `RUN-SUB-piltover` — **Piltover** (Mar do Oeste) · fonte: `universe/pt_BR/region/piltover`
+- `RUN-SUB-zaun` — **Zaun** (Mar do Oeste) · fonte: `universe/pt_BR/region/zaun`
+- `RUN-SUB-shurima` — **Shurima** (Grande Linha) · fonte: `universe/pt_BR/region/shurima`
 - `RUN-SUB-monte-targon` — **Monte Targon** (Ilhas do Céu) · fonte: `universe/pt_BR/region/mount-targon`
-- `RUN-SUB-ilhas-das-sombras` — **Ilhas das Sombras** (Grand Line) · fonte: `universe/pt_BR/region/shadow-isles`
-- `RUN-SUB-aguas-de-sentina` — **Águas de Sentina** (East Blue) · fonte: `universe/pt_BR/region/bilgewater`
-- `RUN-SUB-ixtal` — **Ixtal** (South Blue) · fonte: `universe/pt_BR/region/ixtal`
-- `RUN-SUB-bandopolis` — **Bandópolis** (Grand Line) · fonte: `universe/pt_BR/region/bandle-city`
+- `RUN-SUB-ilhas-das-sombras` — **Ilhas das Sombras** (Grande Linha) · fonte: `universe/pt_BR/region/shadow-isles`
+- `RUN-SUB-aguas-de-sentina` — **Águas de Sentina** (Mar do Leste) · fonte: `universe/pt_BR/region/bilgewater`
+- `RUN-SUB-ixtal` — **Ixtal** (Mar do Sul) · fonte: `universe/pt_BR/region/ixtal`
+- `RUN-SUB-bandopolis` — **Bandópolis** (Grande Linha) · fonte: `universe/pt_BR/region/bandle-city`
 - `RUN-SUB-o-vazio` — **O Vazio** (Cratera da Areia Roxa) · fonte: `universe/pt_BR/region/void`
 - `RUN-SUB-errantes-e-reinos-antigos` — **Errantes e Reinos Antigos** (Novo Mundo) · fonte: `universe/pt_BR/champions (unaffiliated)`
 
 ## Ilhas e locais principais (74)
-- `RUN-ILH-arquipelago-das-ilhas-da-serpente` — **Arquipélago dos Cascos Virados** (East Blue · C-B) · fonte: `universe/bilgewater`
-- `RUN-ILH-porto-de-aguas-de-sentina` — **Porto do Lastro Velho** (East Blue · D-B) · fonte: `universe/bilgewater`
-- `RUN-ILH-baia-da-matanca` — **Baía do Gancho Curvo** (East Blue · C) · fonte: `universe/bilgewater`
-- `RUN-ILH-docas-do-matadouro` — **Docas da Graxa Negra** (East Blue · D-C) · fonte: `universe/bilgewater`
-- `RUN-ILH-ilha-da-chama-azul-buhru` — **Ilha do Braseiro de Sal** (East Blue · C-B) · fonte: `universe/bilgewater`
-- `RUN-ILH-baia-do-sussurro` — **Baía da Areia Oca** (East Blue · E-D) · fonte: `lor/bilgewater`
-- `RUN-ILH-taverna-do-peixe-podre` — **Taverna do Bote Furado** (East Blue · D) · fonte: `universe/bilgewater`
-- `RUN-ILH-cais-de-bandopolis-portal-oriental` — **Cais das Estacas Azuis** (East Blue · D) · fonte: `adaptação marítima`
-- `RUN-ILH-plato-do-progresso-piltover` — **Terraços de Latão e Vidro** (West Blue · C-B) · fonte: `universe/piltover`
-- `RUN-ILH-ponte-do-sol` — **Ponte dos Arcos Rebitados** (West Blue · C) · fonte: `universe/piltover`
-- `RUN-ILH-academia-e-bairros-altos-de-piltover` — **Colégio das Cúpulas Claras** (West Blue · D-C) · fonte: `universe/piltover`
-- `RUN-ILH-fendas-baixas-de-zaun` — **Becos do Vapor Verde** (West Blue · D-B) · fonte: `universe/zaun`
-- `RUN-ILH-calcadao-do-sumidouro` — **Feira das Lonas Molhadas** (West Blue · C) · fonte: `universe/zaun`
-- `RUN-ILH-galerias-quimtec` — **Porões das Bombonas** (West Blue · B) · fonte: `universe/zaun`
-- `RUN-ILH-grande-cidade-de-demacia` — **Muralha do Trigo Branco** (West Blue · C-B) · fonte: `universe/demacia`
-- `RUN-ILH-porto-de-prata` — **Bacia da Vela Alva** (West Blue · D-C) · fonte: `universe/demacia`
-- `RUN-ILH-alta-prata` — **Vila dos Moinhos Azuis** (West Blue · C) · fonte: `universe/demacia`
-- `RUN-ILH-fossbarrow` — **Cerca dos Sinos de Beiral** (West Blue · C) · fonte: `universe/demacia`
-- `RUN-ILH-bosques-de-petricita` — **Mata das Árvores de Cal** (West Blue · C-B) · fonte: `universe/demacia`
-- `RUN-ILH-jardim-da-lembranca-santuario-da-luz` — **Pátio das Flores Brancas** (West Blue · B) · fonte: `universe/demacia`
-- `RUN-ILH-rakelstake` — **Rakelstake** (North Blue · C-B) · fonte: `universe/freljord`
-- `RUN-ILH-terras-avarosanas` — **Campos das Tendas Azuis** (North Blue · C-B) · fonte: `universe/freljord`
-- `RUN-ILH-territorio-da-garra-do-inverno` — **Encostas do Machado Seco** (North Blue · B) · fonte: `universe/freljord`
-- `RUN-ILH-cidadela-da-guarda-gelida` — **Forte do Paredão Serrado** (North Blue · B-A) · fonte: `universe/freljord`
-- `RUN-ILH-abismo-dos-lamentos` — **Ponte do Vento Agudo** (North Blue · B-A) · fonte: `universe/freljord`
-- `RUN-ILH-lareira-lar-de-ornn` — **Gruta do Basalto Quente** (North Blue · B) · fonte: `universe/freljord`
-- `RUN-ILH-posto-naval-noxiano-de-freljord` — **Molhe da Chaminé Preta** (North Blue · C) · fonte: `universe/noxus`
-- `RUN-ILH-arquipelago-dos-yetis` — **Ilhotas da Neve Redonda** (North Blue · B) · fonte: `lor/freljord`
-- `RUN-ILH-ixaocan-cidadela-de-ixtal` — **Cidadela das Calhas Verdes** (South Blue · C-B) · fonte: `universe/ixtal`
-- `RUN-ILH-selvas-elementais-de-ixtal` — **Matas do Chão Vivo** (South Blue · C-B) · fonte: `universe/ixtal`
-- `RUN-ILH-muralha-de-jade` — **Comporta de Cipó e Pedra** (South Blue · B) · fonte: `universe/ixtal`
-- `RUN-ILH-aldeia-de-kumungu` — **Palafitas do Bambu Rouco** (South Blue · D-C) · fonte: `universe/ixtal`
-- `RUN-ILH-belzhun` — **Docas de Âmbar e Areia** (South Blue · C-B) · fonte: `universe/shurima`
-- `RUN-ILH-nashramae` — **Porto das Ânforas** (South Blue · C) · fonte: `universe/shurima`
-- `RUN-ILH-portos-do-deserto-exterior` — **Ancoradouros da Areia Seca** (South Blue · D-C) · fonte: `universe/shurima`
-- `RUN-ILH-oasis-de-kalduga` — **Poços do Barro Frio** (South Blue · D) · fonte: `universe/shurima`
-- `RUN-ILH-placidium-de-navori` — **Pátio das Pontes Rubras** (Grand Line · B-A) · fonte: `universe/ionia`
-- `RUN-ILH-mosteiro-de-hirana` — **Mosteiro dos Sinos de Barro** (Grand Line · A) · fonte: `universe/ionia`
-- `RUN-ILH-templo-kinkou` — **Templo do Lago Cinza** (Grand Line · A) · fonte: `universe/ionia`
-- `RUN-ILH-fortaleza-da-ordem-das-sombras` — **Cidadela da Bruma Baixa** (Grand Line · A-S) · fonte: `universe/ionia`
-- `RUN-ILH-porto-de-wehle` — **Porto das Barcas Pintadas** (Grand Line · B) · fonte: `universe/ionia`
-- `RUN-ILH-vila-de-wuju` — **Vila do Cabo Limpo** (Grand Line · B) · fonte: `universe/ionia`
-- `RUN-ILH-santuario-de-shojin` — **Santuário do Tambor Largo** (Grand Line · A) · fonte: `universe/ionia`
-- `RUN-ILH-florestas-vastaya-de-ionia` — **Matas do Musgo Azul** (Grand Line · B-A) · fonte: `universe/ionia`
-- `RUN-ILH-ilha-de-qaelin` — **Ilha da Angra Fina** (Grand Line · B) · fonte: `universe/ionia`
-- `RUN-ILH-bastiao-imortal-noxus` — **Bastião do Aço Grosso** (Grand Line · A-S) · fonte: `universe/noxus`
-- `RUN-ILH-rokrund` — **Rokrund** (Grand Line · B) · fonte: `universe/noxus`
-- `RUN-ILH-basilich` — **Basilich** (Grand Line · B-A) · fonte: `universe/noxus`
-- `RUN-ILH-arena-dos-desafiantes-noxus` — **Roda de Laje Rubra** (Grand Line · A) · fonte: `universe/noxus`
-- `RUN-ILH-dregbourne` — **Dregbourne** (Grand Line · B) · fonte: `universe/noxus`
-- `RUN-ILH-capital-do-disco-solar-shurima` — **Capital do Canal Dourado** (Grand Line · A-S) · fonte: `universe/shurima`
-- `RUN-ILH-nazumah` — **Nazumah** (Grand Line · A) · fonte: `universe/shurima`
-- `RUN-ILH-vekaura` — **Vekaura** (Grand Line · B) · fonte: `universe/shurima`
-- `RUN-ILH-tumulo-dos-imperadores` — **Sepulcro da Areia Vermelha** (Grand Line · S) · fonte: `universe/shurima`
-- `RUN-ILH-rammus-vazio-dunas-espinhosas` — **Planalto do Cascalho Vivo** (Grand Line · B) · fonte: `universe/shurima`
-- `RUN-ILH-clareira-dos-portais-de-bandopolis` — **Bosque das Placas Tortas** (Grand Line · B-A) · fonte: `universe/bandle-city`
-- `RUN-ILH-arvore-mae-de-bandopolis` — **Figueira das Oficinas** (Grand Line · A) · fonte: `universe/bandle-city`
-- `RUN-ILH-helia-arruinada-ilhas-das-sombras` — **Cidade do Mármore Frio** (Grand Line · A-S) · fonte: `universe/shadow-isles`
-- `RUN-ILH-floresta-retorcida-de-maokai` — **Mata do Broto Verde** (Grand Line · A) · fonte: `universe/shadow-isles`
-- `RUN-ILH-criptas-do-guardiao-das-correntes` — **Galerias dos Elos Parados** (Grand Line · A-S) · fonte: `universe/shadow-isles`
-- `RUN-ILH-costa-da-nevoa-negra` — **Costa do Cascalho Mudo** (Grand Line · B-A) · fonte: `universe/shadow-isles`
+- `RUN-ILH-arquipelago-das-ilhas-da-serpente` — **Arquipélago dos Cascos Virados** (Mar do Leste · C-B) · fonte: `universe/bilgewater`
+- `RUN-ILH-porto-de-aguas-de-sentina` — **Porto do Lastro Velho** (Mar do Leste · D-B) · fonte: `universe/bilgewater`
+- `RUN-ILH-baia-da-matanca` — **Baía do Gancho Curvo** (Mar do Leste · C) · fonte: `universe/bilgewater`
+- `RUN-ILH-docas-do-matadouro` — **Docas da Graxa Negra** (Mar do Leste · D-C) · fonte: `universe/bilgewater`
+- `RUN-ILH-ilha-da-chama-azul-buhru` — **Ilha do Braseiro de Sal** (Mar do Leste · C-B) · fonte: `universe/bilgewater`
+- `RUN-ILH-baia-do-sussurro` — **Baía da Areia Oca** (Mar do Leste · E-D) · fonte: `lor/bilgewater`
+- `RUN-ILH-taverna-do-peixe-podre` — **Taverna do Bote Furado** (Mar do Leste · D) · fonte: `universe/bilgewater`
+- `RUN-ILH-cais-de-bandopolis-portal-oriental` — **Cais das Estacas Azuis** (Mar do Leste · D) · fonte: `adaptação marítima`
+- `RUN-ILH-plato-do-progresso-piltover` — **Terraços de Latão e Vidro** (Mar do Oeste · C-B) · fonte: `universe/piltover`
+- `RUN-ILH-ponte-do-sol` — **Ponte dos Arcos Rebitados** (Mar do Oeste · C) · fonte: `universe/piltover`
+- `RUN-ILH-academia-e-bairros-altos-de-piltover` — **Colégio das Cúpulas Claras** (Mar do Oeste · D-C) · fonte: `universe/piltover`
+- `RUN-ILH-fendas-baixas-de-zaun` — **Becos do Vapor Verde** (Mar do Oeste · D-B) · fonte: `universe/zaun`
+- `RUN-ILH-calcadao-do-sumidouro` — **Feira das Lonas Molhadas** (Mar do Oeste · C) · fonte: `universe/zaun`
+- `RUN-ILH-galerias-quimtec` — **Porões das Bombonas** (Mar do Oeste · B) · fonte: `universe/zaun`
+- `RUN-ILH-grande-cidade-de-demacia` — **Muralha do Trigo Branco** (Mar do Oeste · C-B) · fonte: `universe/demacia`
+- `RUN-ILH-porto-de-prata` — **Bacia da Vela Alva** (Mar do Oeste · D-C) · fonte: `universe/demacia`
+- `RUN-ILH-alta-prata` — **Vila dos Moinhos Azuis** (Mar do Oeste · C) · fonte: `universe/demacia`
+- `RUN-ILH-fossbarrow` — **Cerca dos Sinos de Beiral** (Mar do Oeste · C) · fonte: `universe/demacia`
+- `RUN-ILH-bosques-de-petricita` — **Mata das Árvores de Cal** (Mar do Oeste · C-B) · fonte: `universe/demacia`
+- `RUN-ILH-jardim-da-lembranca-santuario-da-luz` — **Pátio das Flores Brancas** (Mar do Oeste · B) · fonte: `universe/demacia`
+- `RUN-ILH-rakelstake` — **Rakelstake** (Mar do Norte · C-B) · fonte: `universe/freljord`
+- `RUN-ILH-terras-avarosanas` — **Campos das Tendas Azuis** (Mar do Norte · C-B) · fonte: `universe/freljord`
+- `RUN-ILH-territorio-da-garra-do-inverno` — **Encostas do Machado Seco** (Mar do Norte · B) · fonte: `universe/freljord`
+- `RUN-ILH-cidadela-da-guarda-gelida` — **Forte do Paredão Serrado** (Mar do Norte · B-A) · fonte: `universe/freljord`
+- `RUN-ILH-abismo-dos-lamentos` — **Ponte do Vento Agudo** (Mar do Norte · B-A) · fonte: `universe/freljord`
+- `RUN-ILH-lareira-lar-de-ornn` — **Gruta do Basalto Quente** (Mar do Norte · B) · fonte: `universe/freljord`
+- `RUN-ILH-posto-naval-noxiano-de-freljord` — **Molhe da Chaminé Preta** (Mar do Norte · C) · fonte: `universe/noxus`
+- `RUN-ILH-arquipelago-dos-yetis` — **Ilhotas da Neve Redonda** (Mar do Norte · B) · fonte: `lor/freljord`
+- `RUN-ILH-ixaocan-cidadela-de-ixtal` — **Cidadela das Calhas Verdes** (Mar do Sul · C-B) · fonte: `universe/ixtal`
+- `RUN-ILH-selvas-elementais-de-ixtal` — **Matas do Chão Vivo** (Mar do Sul · C-B) · fonte: `universe/ixtal`
+- `RUN-ILH-muralha-de-jade` — **Comporta de Cipó e Pedra** (Mar do Sul · B) · fonte: `universe/ixtal`
+- `RUN-ILH-aldeia-de-kumungu` — **Palafitas do Bambu Rouco** (Mar do Sul · D-C) · fonte: `universe/ixtal`
+- `RUN-ILH-belzhun` — **Docas de Âmbar e Areia** (Mar do Sul · C-B) · fonte: `universe/shurima`
+- `RUN-ILH-nashramae` — **Porto das Ânforas** (Mar do Sul · C) · fonte: `universe/shurima`
+- `RUN-ILH-portos-do-deserto-exterior` — **Ancoradouros da Areia Seca** (Mar do Sul · D-C) · fonte: `universe/shurima`
+- `RUN-ILH-oasis-de-kalduga` — **Poços do Barro Frio** (Mar do Sul · D) · fonte: `universe/shurima`
+- `RUN-ILH-placidium-de-navori` — **Pátio das Pontes Rubras** (Grande Linha · B-A) · fonte: `universe/ionia`
+- `RUN-ILH-mosteiro-de-hirana` — **Mosteiro dos Sinos de Barro** (Grande Linha · A) · fonte: `universe/ionia`
+- `RUN-ILH-templo-kinkou` — **Templo do Lago Cinza** (Grande Linha · A) · fonte: `universe/ionia`
+- `RUN-ILH-fortaleza-da-ordem-das-sombras` — **Cidadela da Bruma Baixa** (Grande Linha · A-S) · fonte: `universe/ionia`
+- `RUN-ILH-porto-de-wehle` — **Porto das Barcas Pintadas** (Grande Linha · B) · fonte: `universe/ionia`
+- `RUN-ILH-vila-de-wuju` — **Vila do Cabo Limpo** (Grande Linha · B) · fonte: `universe/ionia`
+- `RUN-ILH-santuario-de-shojin` — **Santuário do Tambor Largo** (Grande Linha · A) · fonte: `universe/ionia`
+- `RUN-ILH-florestas-vastaya-de-ionia` — **Matas do Musgo Azul** (Grande Linha · B-A) · fonte: `universe/ionia`
+- `RUN-ILH-ilha-de-qaelin` — **Ilha da Angra Fina** (Grande Linha · B) · fonte: `universe/ionia`
+- `RUN-ILH-bastiao-imortal-noxus` — **Bastião do Aço Grosso** (Grande Linha · A-S) · fonte: `universe/noxus`
+- `RUN-ILH-rokrund` — **Rokrund** (Grande Linha · B) · fonte: `universe/noxus`
+- `RUN-ILH-basilich` — **Basilich** (Grande Linha · B-A) · fonte: `universe/noxus`
+- `RUN-ILH-arena-dos-desafiantes-noxus` — **Roda de Laje Rubra** (Grande Linha · A) · fonte: `universe/noxus`
+- `RUN-ILH-dregbourne` — **Dregbourne** (Grande Linha · B) · fonte: `universe/noxus`
+- `RUN-ILH-capital-do-disco-solar-shurima` — **Capital do Canal Dourado** (Grande Linha · A-S) · fonte: `universe/shurima`
+- `RUN-ILH-nazumah` — **Nazumah** (Grande Linha · A) · fonte: `universe/shurima`
+- `RUN-ILH-vekaura` — **Vekaura** (Grande Linha · B) · fonte: `universe/shurima`
+- `RUN-ILH-tumulo-dos-imperadores` — **Sepulcro da Areia Vermelha** (Grande Linha · S) · fonte: `universe/shurima`
+- `RUN-ILH-rammus-vazio-dunas-espinhosas` — **Planalto do Cascalho Vivo** (Grande Linha · B) · fonte: `universe/shurima`
+- `RUN-ILH-clareira-dos-portais-de-bandopolis` — **Bosque das Placas Tortas** (Grande Linha · B-A) · fonte: `universe/bandle-city`
+- `RUN-ILH-arvore-mae-de-bandopolis` — **Figueira das Oficinas** (Grande Linha · A) · fonte: `universe/bandle-city`
+- `RUN-ILH-helia-arruinada-ilhas-das-sombras` — **Cidade do Mármore Frio** (Grande Linha · A-S) · fonte: `universe/shadow-isles`
+- `RUN-ILH-floresta-retorcida-de-maokai` — **Mata do Broto Verde** (Grande Linha · A) · fonte: `universe/shadow-isles`
+- `RUN-ILH-criptas-do-guardiao-das-correntes` — **Galerias dos Elos Parados** (Grande Linha · A-S) · fonte: `universe/shadow-isles`
+- `RUN-ILH-costa-da-nevoa-negra` — **Costa do Cascalho Mudo** (Grande Linha · B-A) · fonte: `universe/shadow-isles`
 - `RUN-ILH-ruinas-de-camavor` — **Porto da Coroa Rachada** (Novo Mundo · S-SS) · fonte: `universe/shadow-isles`
 - `RUN-ILH-ilhas-de-kathkan` — **Ilhas de Cravo e Tambor** (Novo Mundo · A-S) · fonte: `universe/nilah`
 - `RUN-ILH-santuarios-das-runas-globais` — **Anel dos Pinos Selados** (Novo Mundo · SS) · fonte: `universe/ryze`
@@ -3093,131 +3093,131 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 ## Relíquias icônicas (14)
 - `RUN-REL-runas-globais` — **Lascas de Chumbo Vivo** (Novo Mundo) · fonte: `universe/ryze`
 - `RUN-REL-pedra-da-lua-dos-marai` — **Seixo da Maré Clara** (Ilha dos Homens-Peixe) · fonte: `universe/nami`
-- `RUN-REL-calice-da-eternidade-helia` — **Taça da Cinza Molhada** (Grand Line) · fonte: `universe/shadow-isles`
-- `RUN-REL-armadura-de-petricita-real` — **Couraça de Cal Polida** (West Blue) · fonte: `universe/demacia`
-- `RUN-REL-coracao-de-gelo-verdadeiro` — **Miolo de Geada Dura** (North Blue) · fonte: `universe/freljord`
-- `RUN-REL-disco-solar-de-shurima` — **Roda do Sol Seco** (Grand Line) · fonte: `universe/shurima`
-- `RUN-REL-cristal-brackern-hextec-bruto` — **Quartzo que Zune** (West Blue) · fonte: `universe/piltover`
+- `RUN-REL-calice-da-eternidade-helia` — **Taça da Cinza Molhada** (Grande Linha) · fonte: `universe/shadow-isles`
+- `RUN-REL-armadura-de-petricita-real` — **Couraça de Cal Polida** (Mar do Oeste) · fonte: `universe/demacia`
+- `RUN-REL-coracao-de-gelo-verdadeiro` — **Miolo de Geada Dura** (Mar do Norte) · fonte: `universe/freljord`
+- `RUN-REL-disco-solar-de-shurima` — **Roda do Sol Seco** (Grande Linha) · fonte: `universe/shurima`
+- `RUN-REL-cristal-brackern-hextec-bruto` — **Quartzo que Zune** (Mar do Oeste) · fonte: `universe/piltover`
 - `RUN-REL-lampada-de-icathia-fogo-eterno` — **Lanterna do Fogo Teimoso** (Cratera da Areia Roxa) · fonte: `universe/jax`
-- `RUN-REL-lanterna-das-almas-de-thresh` — **Gaiola de Ferro Verde** (Grand Line) · fonte: `universe/thresh`
+- `RUN-REL-lanterna-das-almas-de-thresh` — **Gaiola de Ferro Verde** (Grande Linha) · fonte: `universe/thresh`
 - `RUN-REL-manto-do-andarilho-bardo` — **Capa da Corrente Muda** (Ilhas do Céu) · fonte: `universe/bard`
-- `RUN-REL-sino-de-nagakabouros` — **Badalo do Mar Aberto** (East Blue) · fonte: `universe/illaoi`
-- `RUN-REL-yuntal-de-ixaocan` — **Broche de Jade das Calhas** (South Blue) · fonte: `universe/ixtal`
-- `RUN-REL-chave-dos-portais-de-bandopolis` — **Gazua do Galho Torto** (Grand Line) · fonte: `universe/bandle-city`
+- `RUN-REL-sino-de-nagakabouros` — **Badalo do Mar Aberto** (Mar do Leste) · fonte: `universe/illaoi`
+- `RUN-REL-yuntal-de-ixaocan` — **Broche de Jade das Calhas** (Mar do Sul) · fonte: `universe/ixtal`
+- `RUN-REL-chave-dos-portais-de-bandopolis` — **Gazua do Galho Torto** (Grande Linha) · fonte: `universe/bandle-city`
 - `RUN-REL-espada-do-rei-destruido-lamina-de-camavor` — **Sabre do Rei Afogado** (Novo Mundo) · fonte: `universe/viego`
 
 ## Facções (24)
-- `RUN-FAC-vanguarda-destemida-de-demacia` — **Escolta-de-Alabarda** (West Blue) · fonte: `universe/demacia`
-- `RUN-FAC-ordem-dos-cacadores-de-magos` — **Ronda-do-Ferrolho** (West Blue) · fonte: `universe/demacia`
-- `RUN-FAC-trifarix-de-noxus` — **Mesa-dos-Três-Ferros** (Grand Line) · fonte: `universe/noxus`
-- `RUN-FAC-rosa-negra` — **Loja-do-Cravo-Seco** (Grand Line) · fonte: `universe/noxus`
-- `RUN-FAC-ordem-kinkou` — **Mosteiro-do-Prumo** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-ordem-das-sombras` — **Pacto-do-Breu** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-irmandade-navori` — **Liga-da-Maré-Livre** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-ordem-wuju` — **Mosteiro-do-Corte-Único** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-tribo-avarosana` — **Clã-da-Lareira-Aberta** (North Blue) · fonte: `universe/freljord`
-- `RUN-FAC-garra-do-inverno` — **Tropa-do-Cutelo-Frio** (North Blue) · fonte: `North Blue`
-- `RUN-FAC-guarda-gelida` — **Guarnição-da-Laje-Cega** (North Blue) · fonte: `universe/freljord`
-- `RUN-FAC-clas-de-piltover-e-guardioes` — **Casas-da-Ponte-Alta** (West Blue) · fonte: `universe/piltover`
-- `RUN-FAC-quimibaroes-de-zaun` — **Cartel-da-Caldeira** (West Blue) · fonte: `universe/zaun`
-- `RUN-FAC-fogolumes-de-zaun` — **Turma-da-Claraboia** (West Blue) · fonte: `universe/zaun`
-- `RUN-FAC-ordem-solar-de-shurima` — **Corte-do-Meio-Dia** (Grand Line) · fonte: `universe/shurima`
-- `RUN-FAC-povo-livre-de-nazumah` — **Liga-da-Cisterna-Livre** (Grand Line) · fonte: `universe/ksante`
+- `RUN-FAC-vanguarda-destemida-de-demacia` — **Escolta-de-Alabarda** (Mar do Oeste) · fonte: `universe/demacia`
+- `RUN-FAC-ordem-dos-cacadores-de-magos` — **Ronda-do-Ferrolho** (Mar do Oeste) · fonte: `universe/demacia`
+- `RUN-FAC-trifarix-de-noxus` — **Mesa-dos-Três-Ferros** (Grande Linha) · fonte: `universe/noxus`
+- `RUN-FAC-rosa-negra` — **Loja-do-Cravo-Seco** (Grande Linha) · fonte: `universe/noxus`
+- `RUN-FAC-ordem-kinkou` — **Mosteiro-do-Prumo** (Grande Linha) · fonte: `universe/ionia`
+- `RUN-FAC-ordem-das-sombras` — **Pacto-do-Breu** (Grande Linha) · fonte: `universe/ionia`
+- `RUN-FAC-irmandade-navori` — **Liga-da-Maré-Livre** (Grande Linha) · fonte: `universe/ionia`
+- `RUN-FAC-ordem-wuju` — **Mosteiro-do-Corte-Único** (Grande Linha) · fonte: `universe/ionia`
+- `RUN-FAC-tribo-avarosana` — **Clã-da-Lareira-Aberta** (Mar do Norte) · fonte: `universe/freljord`
+- `RUN-FAC-garra-do-inverno` — **Tropa-do-Cutelo-Frio** (Mar do Norte) · fonte: `Mar do Norte`
+- `RUN-FAC-guarda-gelida` — **Guarnição-da-Laje-Cega** (Mar do Norte) · fonte: `universe/freljord`
+- `RUN-FAC-clas-de-piltover-e-guardioes` — **Casas-da-Ponte-Alta** (Mar do Oeste) · fonte: `universe/piltover`
+- `RUN-FAC-quimibaroes-de-zaun` — **Cartel-da-Caldeira** (Mar do Oeste) · fonte: `universe/zaun`
+- `RUN-FAC-fogolumes-de-zaun` — **Turma-da-Claraboia** (Mar do Oeste) · fonte: `universe/zaun`
+- `RUN-FAC-ordem-solar-de-shurima` — **Corte-do-Meio-Dia** (Grande Linha) · fonte: `universe/shurima`
+- `RUN-FAC-povo-livre-de-nazumah` — **Liga-da-Cisterna-Livre** (Grande Linha) · fonte: `universe/ksante`
 - `RUN-FAC-sacerdocios-solari` — **Congregação-do-Facho** (Ilhas do Céu) · fonte: `universe/mount-targon`
 - `RUN-FAC-resistencia-lunari` — **Seguidores-da-Lâmpada-Fria** (Ilhas do Céu) · fonte: `universe/mount-targon`
-- `RUN-FAC-sentinelas-da-luz` — **Patrulha-da-Lanterna-Branca** (West Blue) · fonte: `universe/sentinelsoflight`
-- `RUN-FAC-sacerdotes-de-nagakabouros-buhru` — **Culto-da-Corrente-Forte** (East Blue) · fonte: `universe/bilgewater`
-- `RUN-FAC-yun-tal-de-ixtal` — **Junta-do-Muro-Verde** (South Blue) · fonte: `universe/ixtal`
-- `RUN-FAC-conselho-dos-yordles-de-bandopolis` — **Concílio-das-Fechaduras** (Grand Line) · fonte: `universe/bandle-city`
+- `RUN-FAC-sentinelas-da-luz` — **Patrulha-da-Lanterna-Branca** (Mar do Oeste) · fonte: `universe/sentinelsoflight`
+- `RUN-FAC-sacerdotes-de-nagakabouros-buhru` — **Culto-da-Corrente-Forte** (Mar do Leste) · fonte: `universe/bilgewater`
+- `RUN-FAC-yun-tal-de-ixtal` — **Junta-do-Muro-Verde** (Mar do Sul) · fonte: `universe/ixtal`
+- `RUN-FAC-conselho-dos-yordles-de-bandopolis` — **Concílio-das-Fechaduras** (Grande Linha) · fonte: `universe/bandle-city`
 - `RUN-FAC-culto-de-malzahar-e-horda-do-vazio` — **Ordem-da-Goela-Aberta** (Cratera da Areia Roxa) · fonte: `universe/void`
 - `RUN-FAC-vigilia-da-fenda-de-icathia` — **Guarda-do-Quebra-Mar** (Cratera da Areia Roxa) · fonte: `adaptação marítima`
 
 ## Tripulações e frotas (14)
-- `RUN-TRP-bando-de-miss-fortune-o-sereia` — **Bando da Maré-de-Chumbo** (East Blue · Brígida Ferraz) · fonte: `universe/lor`
-- `RUN-TRP-frota-de-gangplank-o-mortifero` — **Armada do Tonel-de-Estopim** (East Blue · Gangplank) · fonte: `universe/lor`
-- `RUN-TRP-tripulacao-de-jack-o-rei-das-aguas` — **Turma do Tablado-Salgado** (East Blue · Jack) · fonte: `universe/lor`
-- `RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate` — **Sócios do Baralho-de-Chumbo** (East Blue · Graves / Silvino Três-de-Paus) · fonte: `universe/lor`
-- `RUN-TRP-armada-do-bastiao-frota-de-noxus` — **Esquadra do Casco-de-Bigorna** (Grand Line · Swain / Ambessa) · fonte: `universe/lor`
-- `RUN-TRP-esquadra-de-prata-armada-de-demacia` — **Flotilha da Lança-de-Cal** (West Blue · Domício Barreto / Garen) · fonte: `universe/lor`
-- `RUN-TRP-corsarios-de-prata-frota-de-ionia` — **Barqueiros da Garça-de-Vela** (Grand Line · Irelia / Karma) · fonte: `universe/lor`
-- `RUN-TRP-guarda-costa-hextec-frota-de-piltover` — **Patrulha do Bico-de-Mercúrio** (West Blue · Caitlyn / Jayce) · fonte: `universe/lor`
-- `RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc` — **Gôndolas da Válvula-Cega** (West Blue · Eulália Prates) · fonte: `universe/lor`
-- `RUN-TRP-dracares-avarosanos-frota-de-freljord` — **Dracares do Remo-de-Freixo** (North Blue · Ashe / Braum) · fonte: `universe/lor`
-- `RUN-TRP-invasores-da-garra-do-inverno` — **Corsários da Proa-de-Cutelo** (North Blue · Sejuani / Olaf) · fonte: `universe/lor`
-- `RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna` — **Tripulação do Lampião-de-Alva** (Grand Line · Lucian / Senna) · fonte: `universe/lor`
-- `RUN-TRP-armada-da-nevoa-negra-frota-de-viego` — **Esquadra da Quilha-de-Salitre** (Grand Line · Viego / Hecarim) · fonte: `universe/lor`
-- `RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke` — **Cobradores do Caderno-de-Arpão** (East Blue · Pyke) · fonte: `universe/lor`
+- `RUN-TRP-bando-de-miss-fortune-o-sereia` — **Bando da Maré-de-Chumbo** (Mar do Leste · Brígida Ferraz) · fonte: `universe/lor`
+- `RUN-TRP-frota-de-gangplank-o-mortifero` — **Armada do Tonel-de-Estopim** (Mar do Leste · Gangplank) · fonte: `universe/lor`
+- `RUN-TRP-tripulacao-de-jack-o-rei-das-aguas` — **Turma do Tablado-Salgado** (Mar do Leste · Jack) · fonte: `universe/lor`
+- `RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate` — **Sócios do Baralho-de-Chumbo** (Mar do Leste · Graves / Silvino Três-de-Paus) · fonte: `universe/lor`
+- `RUN-TRP-armada-do-bastiao-frota-de-noxus` — **Esquadra do Casco-de-Bigorna** (Grande Linha · Swain / Ambessa) · fonte: `universe/lor`
+- `RUN-TRP-esquadra-de-prata-armada-de-demacia` — **Flotilha da Lança-de-Cal** (Mar do Oeste · Domício Barreto / Garen) · fonte: `universe/lor`
+- `RUN-TRP-corsarios-de-prata-frota-de-ionia` — **Barqueiros da Garça-de-Vela** (Grande Linha · Irelia / Karma) · fonte: `universe/lor`
+- `RUN-TRP-guarda-costa-hextec-frota-de-piltover` — **Patrulha do Bico-de-Mercúrio** (Mar do Oeste · Caitlyn / Jayce) · fonte: `universe/lor`
+- `RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc` — **Gôndolas da Válvula-Cega** (Mar do Oeste · Eulália Prates) · fonte: `universe/lor`
+- `RUN-TRP-dracares-avarosanos-frota-de-freljord` — **Dracares do Remo-de-Freixo** (Mar do Norte · Ashe / Braum) · fonte: `universe/lor`
+- `RUN-TRP-invasores-da-garra-do-inverno` — **Corsários da Proa-de-Cutelo** (Mar do Norte · Sejuani / Olaf) · fonte: `universe/lor`
+- `RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna` — **Tripulação do Lampião-de-Alva** (Grande Linha · Lucian / Senna) · fonte: `universe/lor`
+- `RUN-TRP-armada-da-nevoa-negra-frota-de-viego` — **Esquadra da Quilha-de-Salitre** (Grande Linha · Viego / Hecarim) · fonte: `universe/lor`
+- `RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke` — **Cobradores do Caderno-de-Arpão** (Mar do Leste · Pyke) · fonte: `universe/lor`
 
 ## Marcos históricos (15)
 - `RUN-MAR-a-guerra-das-runas-no-mar-aberto` — **A Guerra das Runas no Mar Aberto** (Novo Mundo) · fonte: `universe/cronologia`
-- `RUN-MAR-a-queda-de-helia-e-a-nevoa-negra` — **A Queda de Helia e a Névoa Negra** (Grand Line) · fonte: `universe/cronologia`
+- `RUN-MAR-a-queda-de-helia-e-a-nevoa-negra` — **A Queda de Helia e a Névoa Negra** (Grande Linha) · fonte: `universe/cronologia`
 - `RUN-MAR-a-queda-de-icathia-e-a-abertura-do-vazio` — **A Queda de Urro das Dunas Partidas e a Abertura do Vazio** (Cratera da Areia Roxa) · fonte: `universe/cronologia`
-- `RUN-MAR-o-retorno-do-disco-solar` — **O Retorno do Disco Solar** (Grand Line) · fonte: `universe/cronologia`
+- `RUN-MAR-o-retorno-do-disco-solar` — **O Retorno do Disco Solar** (Grande Linha) · fonte: `universe/cronologia`
 - `RUN-MAR-a-guerra-dos-darkin` — **A Guerra dos Darkin** (Novo Mundo) · fonte: `universe/cronologia`
-- `RUN-MAR-a-revolta-dos-magos-em-demacia` — **A Revolta dos Magos em Demacia** (West Blue) · fonte: `universe/cronologia`
-- `RUN-MAR-o-massacre-e-a-virada-de-ionia` — **O Massacre e a Virada de Ionia** (Grand Line) · fonte: `universe/cronologia`
-- `RUN-MAR-a-quebra-do-cais-de-gangplank` — **A Quebra do Cais de Gangplank** (East Blue) · fonte: `universe/cronologia`
-- `RUN-MAR-o-dia-do-progresso-e-o-rasgo-de-zaun` — **O Dia do Progresso e o Rasgo de Zaun** (West Blue) · fonte: `universe/cronologia`
-- `RUN-MAR-a-alianca-das-tres-irmas-do-gelo` — **A Aliança das Três Marcas da Tundra do Gelo** (North Blue) · fonte: `universe/cronologia`
+- `RUN-MAR-a-revolta-dos-magos-em-demacia` — **A Revolta dos Magos em Demacia** (Mar do Oeste) · fonte: `universe/cronologia`
+- `RUN-MAR-o-massacre-e-a-virada-de-ionia` — **O Massacre e a Virada de Ionia** (Grande Linha) · fonte: `universe/cronologia`
+- `RUN-MAR-a-quebra-do-cais-de-gangplank` — **A Quebra do Cais de Gangplank** (Mar do Leste) · fonte: `universe/cronologia`
+- `RUN-MAR-o-dia-do-progresso-e-o-rasgo-de-zaun` — **O Dia do Progresso e o Rasgo de Zaun** (Mar do Oeste) · fonte: `universe/cronologia`
+- `RUN-MAR-a-alianca-das-tres-irmas-do-gelo` — **A Aliança das Três Marcas da Tundra do Gelo** (Mar do Norte) · fonte: `universe/cronologia`
 - `RUN-MAR-o-eclipse-dividido-de-targon` — **O Eclipse Dividido de Targon** (Ilhas do Céu) · fonte: `universe/cronologia`
-- `RUN-MAR-a-muralha-de-jade-em-alerta` — **A Comporta de Cipó e Pedra em Alerta** (South Blue) · fonte: `universe/cronologia`
-- `RUN-MAR-a-festa-dos-portais-de-bandopolis` — **A Festa dos Portais de Bandópolis** (Grand Line) · fonte: `universe/cronologia`
+- `RUN-MAR-a-muralha-de-jade-em-alerta` — **A Comporta de Cipó e Pedra em Alerta** (Mar do Sul) · fonte: `universe/cronologia`
+- `RUN-MAR-a-festa-dos-portais-de-bandopolis` — **A Festa dos Portais de Bandópolis** (Grande Linha) · fonte: `universe/cronologia`
 - `RUN-MAR-o-avanco-do-mar-de-lavanda` — **O Avanço do Mar de Lavanda** (Cratera da Areia Roxa) · fonte: `universe/cronologia`
 - `RUN-MAR-a-reconquista-de-camavor` — **A Reconquista de Camavor** (Novo Mundo) · fonte: `universe/cronologia`
 
 ## Eventos, encontros, festas e invasões do Vazio (24)
-- `RUN-EV-01` — **Duelista sem bainha no trapiche (Yasuo e Yone)** (Grand Line · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-02` — **Lista de nomes molhada no cais (Pyke)** (East Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-03` — **Pó azul na ponte de aço (Jinx e Vi)** (West Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-04` — **Dívida no jogo de dados (Silvino Três-de-Paus e Graves)** (East Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-05` — **Reunião fechada no Bastião (Swain e LeBlanc)** (Grand Line · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-06` — **Gelo que não derrete ao meio-dia (Lissandra e Ashe)** (North Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-07` — **Sombra que anda fora do passo (Zed e Shen)** (Grand Line · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-08` — **Lanterna no meio da neblina (Lucian e Thresh)** (Grand Line · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-09` — **A prova do sol no porto de areia (Azir e Sivir)** (Grand Line · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-01` — **Duelista sem bainha no trapiche (Yasuo e Yone)** (Grande Linha · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-02` — **Lista de nomes molhada no cais (Pyke)** (Mar do Leste · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-03` — **Pó azul na ponte de aço (Jinx e Vi)** (Mar do Oeste · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-04` — **Dívida no jogo de dados (Silvino Três-de-Paus e Graves)** (Mar do Leste · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-05` — **Reunião fechada no Bastião (Swain e LeBlanc)** (Grande Linha · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-06` — **Gelo que não derrete ao meio-dia (Lissandra e Ashe)** (Mar do Norte · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-07` — **Sombra que anda fora do passo (Zed e Shen)** (Grande Linha · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-08` — **Lanterna no meio da neblina (Lucian e Thresh)** (Grande Linha · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-09` — **A prova do sol no porto de areia (Azir e Sivir)** (Grande Linha · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-10` — **Tocha solar e vela lunar na escada (Leona e Diana)** (Ilhas do Céu · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-11` — **Criança escondendo faíscas (Lux e Sylas)** (West Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-12` — **Fugitiva da selva de jade (Qiyana e Neeko)** (South Blue · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-11` — **Criança escondendo faíscas (Lux e Sylas)** (Mar do Oeste · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-12` — **Fugitiva da selva de jade (Qiyana e Neeko)** (Mar do Sul · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-13` — **Invasão da Fenda: enchente roxa na quarentena** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
 - `RUN-EV-14` — **Invasão da Fenda: cascos que cantam em silêncio** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
 - `RUN-EV-15` — **Invasão da Fenda: cardume de cascas vazias** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
 - `RUN-EV-16` — **Invasão da Fenda: o olho que olha da água** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
 - `RUN-EV-17` — **Invasão da Fenda: o pregador da maré lavanda** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
-- `RUN-EV-18` — **Festa da Colheita Branca em Demacia** (West Blue · festa) · fonte: `universe/adaptação`
-- `RUN-EV-19` — **Feira da Faca e do Sal em Sentina** (East Blue · festa) · fonte: `universe/adaptação`
-- `RUN-EV-20` — **Vigília das Flores Flutuantes em Ionia** (Grand Line · festa) · fonte: `universe/adaptação`
-- `RUN-EV-21` — **Corrida das Correntes em Piltover** (West Blue · festa) · fonte: `universe/adaptação`
-- `RUN-EV-22` — **Mercado de Lanternas de Zaun** (West Blue · festa) · fonte: `universe/adaptação`
-- `RUN-EV-23` — **Noite da Fogueira de Ornn** (North Blue · festa) · fonte: `universe/adaptação`
-- `RUN-EV-24` — **Portal fora de hora no mercado de Bandópolis** (Grand Line · local) · fonte: `universe/adaptação`
+- `RUN-EV-18` — **Festa da Colheita Branca em Demacia** (Mar do Oeste · festa) · fonte: `universe/adaptação`
+- `RUN-EV-19` — **Feira da Faca e do Sal em Sentina** (Mar do Leste · festa) · fonte: `universe/adaptação`
+- `RUN-EV-20` — **Vigília das Flores Flutuantes em Ionia** (Grande Linha · festa) · fonte: `universe/adaptação`
+- `RUN-EV-21` — **Corrida das Correntes em Piltover** (Mar do Oeste · festa) · fonte: `universe/adaptação`
+- `RUN-EV-22` — **Mercado de Lanternas de Zaun** (Mar do Oeste · festa) · fonte: `universe/adaptação`
+- `RUN-EV-23` — **Noite da Fogueira de Ornn** (Mar do Norte · festa) · fonte: `universe/adaptação`
+- `RUN-EV-24` — **Portal fora de hora no mercado de Bandópolis** (Grande Linha · local) · fonte: `universe/adaptação`
 
 ## Quadrinhos e novela oficial (12)
-- `RUN-LND-quad-ashe` — **Ashe: Mãe de Guerra (4 edições)** (North Blue) · fonte: `universe/comic/ashewarmother`
-- `RUN-LND-quad-lux` — **Lux (5 edições)** (West Blue) · fonte: `universe/comic/lux`
-- `RUN-LND-quad-zed` — **Zed (6 edições)** (Grand Line) · fonte: `universe/comic/zed`
-- `RUN-LND-quad-darius` — **Darius: Sangue de Noxus** (Grand Line) · fonte: `universe/comic/darius`
-- `RUN-LND-quad-mf` — **Brígida Ferraz: A Sorte Sorri** (East Blue) · fonte: `universe/comic/missfortune`
+- `RUN-LND-quad-ashe` — **Ashe: Mãe de Guerra (4 edições)** (Mar do Norte) · fonte: `universe/comic/ashewarmother`
+- `RUN-LND-quad-lux` — **Lux (5 edições)** (Mar do Oeste) · fonte: `universe/comic/lux`
+- `RUN-LND-quad-zed` — **Zed (6 edições)** (Grande Linha) · fonte: `universe/comic/zed`
+- `RUN-LND-quad-darius` — **Darius: Sangue de Noxus** (Grande Linha) · fonte: `universe/comic/darius`
+- `RUN-LND-quad-mf` — **Brígida Ferraz: A Sorte Sorri** (Mar do Leste) · fonte: `universe/comic/missfortune`
 - `RUN-LND-quad-nami` — **Nami: No Abismo** (Ilha dos Homens-Peixe) · fonte: `universe/comic/nami`
 - `RUN-LND-quad-ryze` — **Ryze: As Terras em Chamas** (Novo Mundo) · fonte: `universe/comic/ryze`
-- `RUN-LND-quad-varus` — **Varus: Almas Gêmeas e Vingança (2 edições)** (Grand Line) · fonte: `universe/comic/varus`
-- `RUN-LND-quad-jinx-ziggs` — **Ziggs e Jinx: Pintando o Sete** (West Blue) · fonte: `universe/comic/jinx-ziggs`
-- `RUN-LND-quad-sentinelas` — **Patrulha-da-Lanterna-Branca: Coração Inabalável (6 edições)** (Grand Line) · fonte: `universe/comic/sentinelsoflight`
-- `RUN-LND-quad-katarina` — **Katarina (quadrinho oficial)** (Grand Line) · fonte: `hq-oficial/katarina`
-- `RUN-LND-nov-garen` — **Garen: Primeiro Escudo (novela oficial)** (West Blue) · fonte: `novela-oficial/garen`
+- `RUN-LND-quad-varus` — **Varus: Almas Gêmeas e Vingança (2 edições)** (Grande Linha) · fonte: `universe/comic/varus`
+- `RUN-LND-quad-jinx-ziggs` — **Ziggs e Jinx: Pintando o Sete** (Mar do Oeste) · fonte: `universe/comic/jinx-ziggs`
+- `RUN-LND-quad-sentinelas` — **Patrulha-da-Lanterna-Branca: Coração Inabalável (6 edições)** (Grande Linha) · fonte: `universe/comic/sentinelsoflight`
+- `RUN-LND-quad-katarina` — **Katarina (quadrinho oficial)** (Grande Linha) · fonte: `hq-oficial/katarina`
+- `RUN-LND-nov-garen` — **Garen: Primeiro Escudo (novela oficial)** (Mar do Oeste) · fonte: `novela-oficial/garen`
 
 ## Mistérios e arcos dos contos (15)
-- `RUN-MYS-01` — **O preço do silêncio nas masmorras de Demacia** (West Blue) · fonte: `universe/stories/demacia`
-- `RUN-MYS-02` — **Os três rostos da Loja-do-Cravo-Seco em Noxus** (Grand Line) · fonte: `universe/stories/noxus`
-- `RUN-MYS-03` — **A máscara rachada de Soraio Terada** (Grand Line) · fonte: `universe/stories/ionia`
-- `RUN-MYS-04` — **O que dorme sob o Ponte do Vento Agudo** (North Blue) · fonte: `universe/stories/freljord`
-- `RUN-MYS-05` — **A origem dos cristais que alimentam Piltover** (West Blue) · fonte: `universe/stories/piltover`
-- `RUN-MYS-06` — **Os laboratórios escondidos nas galerias de Zaun** (West Blue) · fonte: `universe/stories/zaun`
-- `RUN-MYS-07` — **O sarcófago do usurpador sob o Disco Solar** (Grand Line) · fonte: `universe/stories/shurima`
+- `RUN-MYS-01` — **O preço do silêncio nas masmorras de Demacia** (Mar do Oeste) · fonte: `universe/stories/demacia`
+- `RUN-MYS-02` — **Os três rostos da Loja-do-Cravo-Seco em Noxus** (Grande Linha) · fonte: `universe/stories/noxus`
+- `RUN-MYS-03` — **A máscara rachada de Soraio Terada** (Grande Linha) · fonte: `universe/stories/ionia`
+- `RUN-MYS-04` — **O que dorme sob o Ponte do Vento Agudo** (Mar do Norte) · fonte: `universe/stories/freljord`
+- `RUN-MYS-05` — **A origem dos cristais que alimentam Piltover** (Mar do Oeste) · fonte: `universe/stories/piltover`
+- `RUN-MYS-06` — **Os laboratórios escondidos nas galerias de Zaun** (Mar do Oeste) · fonte: `universe/stories/zaun`
+- `RUN-MYS-07` — **O sarcófago do usurpador sob o Disco Solar** (Grande Linha) · fonte: `universe/stories/shurima`
 - `RUN-MYS-08` — **O segredo da Coroa dos Aspectos no Cume** (Ilhas do Céu) · fonte: `universe/stories/targon`
-- `RUN-MYS-09` — **A verdade sobre a Ruína de Helia** (Grand Line) · fonte: `universe/stories/shadow-isles`
-- `RUN-MYS-10` — **O afogamento e o retorno de Pyke** (East Blue) · fonte: `universe/stories/bilgewater`
-- `RUN-MYS-11` — **A mentira que sustenta a Comporta de Cipó e Pedra** (South Blue) · fonte: `universe/stories/ixtal`
-- `RUN-MYS-12` — **Para onde vão os portais fechados de Bandópolis** (Grand Line) · fonte: `universe/stories/bandle-city`
+- `RUN-MYS-09` — **A verdade sobre a Ruína de Helia** (Grande Linha) · fonte: `universe/stories/shadow-isles`
+- `RUN-MYS-10` — **O afogamento e o retorno de Pyke** (Mar do Leste) · fonte: `universe/stories/bilgewater`
+- `RUN-MYS-11` — **A mentira que sustenta a Comporta de Cipó e Pedra** (Mar do Sul) · fonte: `universe/stories/ixtal`
+- `RUN-MYS-12` — **Para onde vão os portais fechados de Bandópolis** (Grande Linha) · fonte: `universe/stories/bandle-city`
 - `RUN-MYS-13` — **A rainha de lavanda e o que quer devorar o mar** (Cratera da Areia Roxa) · fonte: `universe/stories/void`
 - `RUN-MYS-14` — **As cinco Lascas de Chumbo Vivo escondidas pelos oceanos** (Novo Mundo) · fonte: `universe/stories/ryze`
 - `RUN-MYS-15` — **A teia de sangue dos Darkin aprisionados** (Novo Mundo) · fonte: `universe/stories/darkin`

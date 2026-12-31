@@ -7,11 +7,11 @@
   // 0. UTILIDADES, DETERMINISMO & ACESSO SOMENTE-LEITURA A UVP_EXPANSAO_COLOSSAL
   // ---------------------------------------------------------------------------
   const SEA_MULT = Object.freeze({
-    'East Blue': 1,
-    'West Blue': 1.35,
-    'South Blue': 1.4,
-    'North Blue': 1.5,
-    'Grand Line': 2.8,
+    'Mar do Leste': 1,
+    'Mar do Oeste': 1.35,
+    'Mar do Sul': 1.4,
+    'Mar do Norte': 1.5,
+    'Grande Linha': 2.8,
     'Ilha dos Homens-Peixe': 3.4,
     'Novo Mundo': 6.5,
     'Inferno': 9
@@ -205,12 +205,12 @@
     // Stocks per island LOC-001..012
     const islandStocks = {};
     locations.forEach((loc, idx) => {
-      const sea = loc.sea || 'East Blue';
+      const sea = loc.sea || 'Mar do Leste';
       islandStocks[loc.id] = {
         locId: loc.id,
         name: loc.name,
         sea: sea,
-        tariffPct: loc.sea === 'West Blue' ? 6 : loc.sea === 'East Blue' ? 5 : loc.sea === 'Novo Mundo' ? 14 : loc.sea === 'Inferno' ? 0 : 9,
+        tariffPct: loc.sea === 'Mar do Oeste' ? 6 : loc.sea === 'Mar do Leste' ? 5 : loc.sea === 'Novo Mundo' ? 14 : loc.sea === 'Inferno' ? 0 : 9,
         inspectionRiskPct: loc.id === 'LOC-001' ? 28 : loc.id === 'LOC-007' ? 85 : 20 + ((idx * 7) % 35),
         org003Presence: ['LOC-001', 'LOC-002', 'LOC-004', 'LOC-012'].includes(loc.id) ? 35 + ((idx * 11) % 30) : 10,
         stocks: {
@@ -272,7 +272,7 @@
       eventState[ev.id] = {
         id: ev.id,
         title: ev.title,
-        sea: ev.sea || 'East Blue',
+        sea: ev.sea || 'Mar do Leste',
         locRef: ev.locRef || 'LOC-001',
         status: 'pendente',
         triggerDay: 2 + (idx * 2),
@@ -306,7 +306,7 @@
       social: {
         records: [],
         localReputation: { 'LOC-001': 5 },
-        globalReputation: { 'East Blue': 2, 'West Blue': 0, 'South Blue': 0, 'North Blue': 0, 'Grand Line': 0, 'Novo Mundo': 0 },
+        globalReputation: { 'Mar do Leste': 2, 'Mar do Oeste': 0, 'Mar do Sul': 0, 'Mar do Norte': 0, 'Grande Linha': 0, 'Novo Mundo': 0 },
         worldAwarenessPct: 3
       },
       econ: {
@@ -2254,7 +2254,7 @@
     const kind = validTypes.includes(p.kind) ? p.kind : 'favor';
     const locId = String(p.locationId || v.voyage.currentLocId || 'LOC-001').toUpperCase();
     const locEnt = getEntityReadOnly(locId) || atlasIsland(locId);
-    const sea = String(p.sea || (locEnt && locEnt.sea) || 'East Blue');
+    const sea = String(p.sea || (locEnt && locEnt.sea) || 'Mar do Leste');
     const witnessed = p.witnessed !== false;
     const weight = clamp(p.weight || (kind === 'traicao' ? -18 : kind === 'favor' ? 12 : kind === 'divida' ? -8 : 6), -40, 40);
 
@@ -2319,7 +2319,7 @@
       if (!v) return { local: 0, global: 0, worldAwarenessPct: 0, records: [] };
       const lId = String(locId || v.voyage.currentLocId || 'LOC-001').toUpperCase();
       const ent = getEntityReadOnly(lId) || atlasIsland(lId);
-      const s = sea || (ent && ent.sea) || 'East Blue';
+      const s = sea || (ent && ent.sea) || 'Mar do Leste';
       return {
         locationId: lId,
         sea: s,
@@ -2363,7 +2363,7 @@
       if (Array.isArray(isl.shocks)) isl.shocks = isl.shocks.filter(x => x.untilDay === null || x.untilDay === undefined || x.untilDay >= day);
       if (isl.closed) return;
       const atlasIsl = window.UVP_SLICES ? window.UVP_SLICES.findIsland(isl.code || isl.locId || k) : null;
-      const region = atlasIsl && typeof regionOfPlace === 'function' ? regionOfPlace(atlasIsl) : (isl.sea || 'East Blue');
+      const region = atlasIsl && typeof regionOfPlace === 'function' ? regionOfPlace(atlasIsl) : (isl.sea || 'Mar do Leste');
       const why = importsStoppedIn(region, day);
       const eq = isl.eq || isl.stocks;
       Object.keys(eq).forEach(g => {
@@ -2930,7 +2930,7 @@
     return true;
   }
 
-  // ---- Navegação: agulha, Pose Eterna e revestimento (NAV_RULES) ----
+  // ---- Navegação: agulha, Agulha Eterna e revestimento (NAV_RULES) ----
 
   /** Save de antes desta regra não tem `nav`: grantOldSaveNeedle completa ao carregar. */
   function voyageNav() {
@@ -2946,7 +2946,7 @@
     return { logPose: String(state.logPose || 'Nenhum'), eternal: nav.eternal.slice(), coated: Boolean(nav.coated), hull: Number(v.craft.wear.hull) || 0 };
   }
 
-  /** Save antigo que já estava na Grand Line, no fundo ou no Novo Mundo chegou lá com o equipamento certo. */
+  /** Save antigo que já estava na Grande Linha, no fundo ou no Novo Mundo chegou lá com o equipamento certo. */
   function grantOldSaveNeedle() {
     const v = ensureState();
     if (!v || !state.started || v.voyage.nav) return false;
@@ -2954,7 +2954,7 @@
     const seas = [atlasIsland(state.islandCode), v.voyage.active && atlasIsland(v.voyage.active.toCode)].filter(Boolean).map(i => i.sea);
     const deep = seas.includes('Ilha dos Homens-Peixe');
     if (seas.includes('Novo Mundo')) state.logPose = NAV_RULES.needleBySea['Novo Mundo'];
-    else if (deep || seas.includes('Grand Line')) state.logPose = NAV_RULES.needleBySea['Grand Line'];
+    else if (deep || seas.includes('Grande Linha')) state.logPose = NAV_RULES.needleBySea['Grande Linha'];
     nav.coated = deep;
     return true;
   }
@@ -2979,10 +2979,10 @@
     const add = (id, kind, name, hint, code) => out.push(Object.assign({ id, kind, name, hint, price: navPrice(kind, here.sea) }, code ? { code } : {}));
     const deep = region === 'Ilha dos Homens-Peixe';
     const strange = Boolean(NAV_RULES.needleBySea[here.sea]);
-    if (gear.logPose === 'Nenhum' && here.sea !== 'Novo Mundo') add('log-pose', 'logPose', 'Log Pose', 'Segue a Grand Line de ilha em ilha.');
-    if (gear.logPose !== 'Log Pose do Novo Mundo' && (deep || here.sea === 'Novo Mundo')) add('log-pose-nm', 'logPoseNovoMundo', 'Log Pose do Novo Mundo', 'Três agulhas: a que treme mais é a ilha mais perigosa.');
+    if (gear.logPose === 'Nenhum' && here.sea !== 'Novo Mundo') add('log-pose', 'logPose', 'Ponteiro de Rota', 'Segue a Grande Linha de ilha em ilha.');
+    if (gear.logPose !== 'Ponteiro de Rota do Novo Mundo' && (deep || here.sea === 'Novo Mundo')) add('log-pose-nm', 'logPoseNovoMundo', 'Ponteiro de Rota do Novo Mundo', 'Três agulhas: a que treme mais é a ilha mais perigosa.');
     const pos = atlasPos(here);
-    const diveDoor = deep || (region === 'Grand Line' && pos >= NAV_RULES.diveFromPos) || (region === 'Novo Mundo' && pos <= NAV_RULES.diveToPos);
+    const diveDoor = deep || (region === 'Grande Linha' && pos >= NAV_RULES.diveFromPos) || (region === 'Novo Mundo' && pos <= NAV_RULES.diveToPos);
     if (!gear.coated && diveDoor) add('revestimento', 'revestimento', 'Revestimento do casco', 'Uma descida à Ilha dos Homens-Peixe e a volta à superfície.');
     if (!strange && !deep) return out;
     // Poses prontas: ilhas do mesmo mar sorteadas pelo porto (do fundo, ilhas do Novo Mundo), mais a que a história pede.
@@ -2997,8 +2997,8 @@
       if (block && block.code === 'NEEDLE_FAR') codes.unshift(wanted.code);
     }
     Array.from(new Set(codes)).filter(c => !gear.eternal.includes(c) && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(c)))
-      .forEach(c => add('pose-' + c, 'poseEterna', 'Pose Eterna de ' + atlasIsland(c).name, 'Aponta sempre para lá, de qualquer distância.', c));
-    if (strange && !gear.eternal.includes(here.code)) add('gravar', 'gravarPose', 'Gravar uma Pose Eterna daqui', 'Para poder voltar direto a esta ilha.', here.code);
+      .forEach(c => add('pose-' + c, 'poseEterna', 'Agulha Eterna de ' + atlasIsland(c).name, 'Aponta sempre para lá, de qualquer distância.', c));
+    if (strange && !gear.eternal.includes(here.code)) add('gravar', 'gravarPose', 'Gravar uma Agulha Eterna daqui', 'Para poder voltar direto a esta ilha.', here.code);
     return out;
   }
 
@@ -3130,7 +3130,7 @@
     if (own && (region === 'Ilha dos Homens-Peixe' || region === 'Novo Mundo') && !inside) need('Revestimento do casco', gear.coated || (region === 'Novo Mundo' && from === 'Ilhas do Céu' && here.sea === region));
     if (own && NAV_RULES.needleBySea[region]) need(NAV_RULES.needleBySea[region], needleWorksIn(gear.logPose, region));
     if (own && region === 'Ilhas do Céu' && !inside) need('Casco em ' + NAV_RULES.skyHullMin + '% ou mais', gear.hull >= NAV_RULES.skyHullMin);
-    if (own && region === 'Portal do Inferno' && !inside) need('Log Pose', needleWorksIn(gear.logPose, 'Grand Line'));
+    if (own && region === 'Portal do Inferno' && !inside) need('Ponteiro de Rota', needleWorksIn(gear.logPose, 'Grande Linha'));
     if (region === 'Inferno' && !inside) need('Estar no Portal do Inferno', from === 'Portal do Inferno');
     const w = weatherIn(region);
     const effects = [];
@@ -3170,10 +3170,10 @@
     const deep = (isl) => isl.sea === 'Ilha dos Homens-Peixe';
     let sea = dest.sea;
     let pos = atlasPos(dest);
-    if (here.sea === 'Grand Line' && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grand Line'; pos = 400; }
+    if (here.sea === 'Grande Linha' && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grande Linha'; pos = 400; }
     else if (here.sea === 'Novo Mundo' && dest.sea !== 'Novo Mundo') { sea = 'Novo Mundo'; pos = 1; }
-    else if (!NAV_RULES.needleBySea[here.sea] && !deep(here) && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grand Line'; pos = 400; }
-    else if (dest.sea === 'Inferno') { sea = 'Grand Line'; pos = 13; }
+    else if (!NAV_RULES.needleBySea[here.sea] && !deep(here) && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grande Linha'; pos = 400; }
+    else if (dest.sea === 'Inferno') { sea = 'Grande Linha'; pos = 13; }
     if (!NAV_RULES.needleBySea[sea]) return null;
     // Sem navio, dá para seguir de carona, mas nenhum barco de passagem muda de mar.
     if (!own && here.sea !== sea) return null;
@@ -3192,7 +3192,7 @@
    * @param {string|object} [fromRef] origem (padrão: ilha atual)
    * @param {string|object} toRef destino: código (EB-012), LOC-xxx, nome ou ilha
    * @param {{route?: 'direta'|'contorno', guide?: boolean}} [opts] contorno: mais dias, metade do tempo ruim;
-   *   guide: quem convidou mandou uma Pose Eterna, e a agulha deixa de ser problema
+   *   guide: quem convidou mandou uma Agulha Eterna, e a agulha deixa de ser problema
    */
   function planVoyage(fromRef, toRef, opts) {
     const from = atlasIsland(fromRef || state.islandCode);
@@ -4820,7 +4820,7 @@
       state.journal.unshift({ day: state.worldDay || 1, scene: 1, text: 'Início de ' + d.name + ' (' + d.age + ' anos): ' + powerText + '.' });
       if (typeof addLedger === 'function') addLedger('INÍCIO', d.name + ' iniciou a jornada (' + powerText + ').');
       if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-        window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CAMPAIGN_STARTED', label: 'Início da campanha: ' + d.name, worldDay: state.worldDay || 1, entities: ['PLAYER', state.meta.location || 'East Blue'], engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC'] });
+        window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CAMPAIGN_STARTED', label: 'Início da campanha: ' + d.name, worldDay: state.worldDay || 1, entities: ['PLAYER', state.meta.location || 'Mar do Leste'], engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC'] });
       }
       if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: d.name, age: d.age, race: d.race, affinity: d.affinityId, classId: d.classId, subclass: d.subclass, pendingFruit: d.fruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
       else if (typeof saveState === 'function') saveState();
@@ -7293,8 +7293,8 @@
   /** Faixa de rank de um local (LOC-xxx) pela região dele (REGION_DIFFICULTY, módulo 01). */
   function locationRankRange(locId) {
     const loc = locationEntry(locId);
-    if (typeof REGION_DIFFICULTY === 'undefined') return { region: 'East Blue', min: 'E', max: 'C' };
-    const region = (loc && REGION_DIFFICULTY.regions[loc.region]) ? loc.region : regionOfPlace(loc || 'East Blue');
+    if (typeof REGION_DIFFICULTY === 'undefined') return { region: 'Mar do Leste', min: 'E', max: 'C' };
+    const region = (loc && REGION_DIFFICULTY.regions[loc.region]) ? loc.region : regionOfPlace(loc || 'Mar do Leste');
     const r = REGION_DIFFICULTY.regions[region];
     return { region, min: r.min, max: r.max };
   }
@@ -8718,8 +8718,8 @@
     if (o.affinityId && !(typeof POWER_SYSTEMS_12 !== 'undefined' && POWER_SYSTEMS_12.some(s => s.id === o.affinityId))) {
       return { ok: false, msg: 'Afinidade desconhecida.' };
     }
-    const place = rec.islandCode ? (getDb() && (getDb().locations || []).find(l => l.id === rec.islandCode)) || rec.sea : (rec.sea || 'East Blue');
-    const rank = clampRankToRegion(o.rank || 'E', place || 'East Blue');
+    const place = rec.islandCode ? (getDb() && (getDb().locations || []).find(l => l.id === rec.islandCode)) || rec.sea : (rec.sea || 'Mar do Leste');
+    const rank = clampRankToRegion(o.rank || 'E', place || 'Mar do Leste');
     const gate = rulesGateCheck('Promover NPC a combatente', { npcId: rec.id, classId: cls.id, rank });
     if (gate && gate.ok === false) return gate;
     return runTx('Civil vira combatente', ['UVP_NPC_ENGINE'], (tx) => {
@@ -8889,7 +8889,7 @@
   /** Região onde a pessoa mora agora (ilha do atlas; sem ilha, o mar do registro). */
   function npcRegionOf(rec) {
     const isl = rec && rec.islandCode ? islandByCode(rec.islandCode) : null;
-    const place = isl || (rec && (rec.sea || rec.regionBase)) || 'East Blue';
+    const place = isl || (rec && (rec.sea || rec.regionBase)) || 'Mar do Leste';
     return typeof regionOfPlace === 'function' ? regionOfPlace(place) : String(place);
   }
 
@@ -9308,7 +9308,7 @@
     if (window.UVP_WORLD_SYNC.isLocationDestroyed(m.code)) return null;
     if (!sameRegion && (!ally || !v.arc1 || v.arc1.status !== 'concluido')) return null;
     if (weatherHere().region && portClosedIn(weatherHere().region)) return null;
-    // Aliado manda o convite com uma Pose Eterna dentro.
+    // Aliado manda o convite com uma Agulha Eterna dentro.
     const plan = planVoyage(null, m.code, { guide: ally });
     const untilDay = m.day + STRAW_HAT_SCENE.daysAfter;
     if (!plan.ok || plan.block || livingDay() + plan.days > untilDay) return null;
@@ -9576,7 +9576,7 @@
 
   function arc1Here() {
     const isl = state.currentIsland || {};
-    return { island: isl.name || (state.meta && state.meta.location) || '', islandCode: isl.code || isl.locId || '', sea: isl.sea || (state.meta && state.meta.startingSea) || 'East Blue' };
+    return { island: isl.name || (state.meta && state.meta.location) || '', islandCode: isl.code || isl.locId || '', sea: isl.sea || (state.meta && state.meta.startingSea) || 'Mar do Leste' };
   }
 
   function arc1Journal(text) {
@@ -9585,7 +9585,7 @@
   }
 
   /** Mar onde a história começou (meta.startingSea é o mar atual). Save de antes do campo: está na semente. */
-  function arc1HomeSea(a) { return a.homeSea || String(a.seedKey || '').split('|').slice(-2)[0] || 'East Blue'; }
+  function arc1HomeSea(a) { return a.homeSea || String(a.seedKey || '').split('|').slice(-2)[0] || 'Mar do Leste'; }
 
   /** Marca um marco (uma vez). Só o diretor chama, depois de conferir o fato no estado. */
   function arc1Mark(a, id, data, tx) {
@@ -9616,7 +9616,7 @@
     if (!R || !v) return { ok: false, msg: 'Regras do arco 1 indisponíveis.' };
     if (v.arc1 && typeof v.arc1 === 'object') return { ok: true, arc: v.arc1, existing: true };
     const day = arc1Day();
-    const sea = (state.meta && state.meta.startingSea) || 'East Blue';
+    const sea = (state.meta && state.meta.startingSea) || 'Mar do Leste';
     const cc = state.captainCanon || {};
     const ps = ensurePowerSheet();
     const seedKey = String((state.meta && (state.meta.campaignSeed || state.meta.captainName)) || cc.name || '') + '|' + sea + '|' + String((ps && ps.affinityId) || '');
@@ -10403,7 +10403,7 @@
       state.otherCrews = state.otherCrews.filter(c => c && c.id !== 'oc-1' && c.id !== 'oc-3');
       const fix = {
         'oc-4': { name: 'Lâminas da Maré Verde (original)', captain: 'Tobias Arn (original)', culture: 'Fortalezas do Ferro Negro (Berserk)', origin: 'Original' },
-        'oc-5': { tier: 'C', power: 40, bounty: 32000000, sea: 'East Blue' },
+        'oc-5': { tier: 'C', power: 40, bounty: 32000000, sea: 'Mar do Leste' },
         'oc-6': { name: 'Presas do Atol (original)', captain: 'Brann Holloway (original)', culture: 'Atóis dos Despertos (X-Men / Marvel)', origin: 'Original', tier: 'B', power: 50, bounty: 64000000 }
       };
       state.otherCrews.forEach(c => { if (fix[c.id]) Object.assign(c, fix[c.id]); });
@@ -10430,7 +10430,7 @@
   function isSupernova(c) { return Array.isArray(c.supernovas); }
   function crewRegion(c) {
     if (isSupernova(c)) return c.region && REGION_DIFFICULTY.regions[c.region] ? c.region : seaRouteRegions(c.sea)[0];
-    return REGION_DIFFICULTY.regions[c.sea] ? c.sea : 'East Blue';
+    return REGION_DIFFICULTY.regions[c.sea] ? c.sea : 'Mar do Leste';
   }
   function crewRank(c) {
     const r = isSupernova(c) ? (c.captainRank || 'C') : (c.tier || 'C');
@@ -10500,7 +10500,7 @@
   /** Força local (14.2) de um ator (facção, bando 'crew:<id>' ou dono local) numa região. */
   function forceOf(actorId, region) {
     if (actorId === 'local' || actorId === 'livre') {
-      const r = REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['East Blue'];
+      const r = REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['Mar do Leste'];
       return factionLocalForce(r.min, 20);
     }
     if (String(actorId).startsWith('crew:')) {
@@ -10886,7 +10886,7 @@
     const stage = FACTION_TUNING.crewProgressStages.find(s => c.progressPct >= s.min);
     c.evolutionStage = stage.label;
     const route = seaRouteRegions(c.sea);
-    const target = stage.region && route.includes(stage.region) ? stage.region : (stage.region === 'Novo Mundo' && route.includes('Grand Line') ? 'Novo Mundo' : null);
+    const target = stage.region && route.includes(stage.region) ? stage.region : (stage.region === 'Novo Mundo' && route.includes('Grande Linha') ? 'Novo Mundo' : null);
     if (target && crewRegion(c) !== target && (target !== 'Novo Mundo' || c.progressPct >= 75)) c.region = target;
     else if (!c.region) c.region = route[0];
     if (!Array.isArray(c.historyLog)) c.historyLog = [];
@@ -11207,7 +11207,7 @@
   function captainPoster(L) { return posterList(L).find(p => p.alvo === 'crew:capitao') || null; }
   function playerTotalBounty() { return playerBountyViewFor(state); }
 
-  /** Como o jornal chama o bando: pelo nome, ou "o bando de <capitão>" sem nome e no East Blue (seção 4). */
+  /** Como o jornal chama o bando: pelo nome, ou "o bando de <capitão>" sem nome e no Mar do Leste (seção 4). */
   function playerCrewLabel(region) {
     const named = String((state.meta && state.meta.crewName) || '').trim();
     const reg = JOURNAL_MODELS.regioes[region] || {};
@@ -12427,7 +12427,7 @@
 
   /** Onde vive o dono de um assento: uma ilha do mar dele, pela semente. */
   function seatHome(kind, seat) {
-    const region = kind === 'yonkou' || /^Novo Mundo/.test(String(seat.base)) ? 'Novo Mundo' : 'Grand Line';
+    const region = kind === 'yonkou' || /^Novo Mundo/.test(String(seat.base)) ? 'Novo Mundo' : 'Grande Linha';
     const pool = baseIslandsOfRegion(region).filter(i => !i.rumorOnly && i.code !== 'GL-001');
     return pool[npcHash32('assento|' + livingSeed() + '|' + kind + '|' + seat.seat) % pool.length];
   }
@@ -13025,7 +13025,7 @@
     if (a.current === 'arc2' && isl && !arcDef('arc2').regions.includes(region)) { arcsComplete(a, 'arc2', tx); arcsOpen(a, 'arc3', tx, !arcDef('arc3').regions.includes(region)); }
     if (a.current === 'arc3' && isl && !arcDef('arc2').regions.includes(region)) {
       const beyond = !arcDef('arc3').regions.includes(region);
-      const deep = region === 'Grand Line' && islandPosition(isl.code) > ARC_TUNING.paradiseHalfPos;
+      const deep = region === 'Grande Linha' && islandPosition(isl.code) > ARC_TUNING.paradiseHalfPos;
       if (beyond || deep || day - a.arcs.arc3.startedDay >= ARC_TUNING.ARC3_MAX_DAYS) { arcsComplete(a, 'arc3', tx); arcsOpen(a, 'arc4', tx, beyond); }
     }
     arcsContractLeft(a, isl);
@@ -13082,7 +13082,7 @@
     const gone = (i) => window.UVP_WORLD_SYNC.isLocationDestroyed(i);
     const planned = a.stage ? islandByCode(a.stage.code) : pickPassageStage(a.seedKey);
     if (planned && planned.code !== here.code && !gone(planned)) return planned;
-    const pool = islandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && i.code !== here.code && !gone(i));
+    const pool = islandsOfRegion('Grande Linha').filter(i => isPassageIsland(i) && i.code !== here.code && !gone(i));
     return pool[npcHash32(arcsSeed(a, 'palco-longe')) % pool.length];
   }
 
@@ -13107,10 +13107,10 @@
     a.converged.push(crew.id);
     const lore = SUPERNOVA_CREW_LORE[crew.id];
     (crew.supernovas || []).forEach(s => { const b = lore.bounties[s.name]; if (b) s.bounty = Math.max(Number(s.bounty) || 0, b[1]); });
-    if (arcDef('arc2').regions.includes(crewRegion(crew))) crew.region = 'Grand Line';
+    if (arcDef('arc2').regions.includes(crewRegion(crew))) crew.region = 'Grande Linha';
     const cap0 = (crew.supernovas || [])[0];
     if (cap0 && !quiet) {
-      publishNews({ tipo: 'supernova', region: 'Grand Line', headline: cap0.name + ', do ' + crewRef(crew) + ', navega para o arquipélago de passagem', subtitulo: 'O cartaz já é do tamanho dos grandes, e o capitão ainda é novo.', valor: cap0.bounty, severity: 6, fama: 3, verdade: crewName(crew) + ' chegou ao Paraíso.' });
+      publishNews({ tipo: 'supernova', region: 'Grande Linha', headline: cap0.name + ', do ' + crewRef(crew) + ', navega para o arquipélago de passagem', subtitulo: 'O cartaz já é do tamanho dos grandes, e o capitão ainda é novo.', valor: cap0.bounty, severity: 6, fama: 3, verdade: crewName(crew) + ' chegou ao Paraíso.' });
     }
     return true;
   }
@@ -13128,7 +13128,7 @@
     const rnd = npcRng(arcsSeed(a, 'conspirador|' + n));
     const motive = pickOne(CONSPIRATOR_DATA.motives, rnd);
     const isl = arcsHere() || islandByCode(state.islandCode);
-    const at = { island: isl ? isl.name : '', islandCode: isl ? isl.code : '', sea: isl ? isl.sea : 'Grand Line', subPlaceName: 'Cais Principal' };
+    const at = { island: isl ? isl.name : '', islandCode: isl ? isl.code : '', sea: isl ? isl.sea : 'Grande Linha', subPlaceName: 'Cais Principal' };
     const path = arcsPath(a);
     // Quem manda atrás do bando depende da fama dele: a farda caça quem bate, o Governo conta papel.
     const bank = path.side === 'governo' ? null : CONSPIRATOR_DATA.bank.find(b => b.motives.includes(motive.id) && npcBankById(b.id) && !npcIsDead(b.id) && !(a.usedConspirators || []).includes(b.id));
@@ -13139,7 +13139,7 @@
       met = meetNpc(bank.id, at);
     } else {
       const side = CONSPIRATOR_DATA.sides.find(x => x.id === path.side) || pickOne(CONSPIRATOR_DATA.sides, rnd);
-      const profile = rollProceduralNpc(rnd, { place: 'Grand Line', forceKind: 'combatente', classId: pickOne(side.classes, rnd), rankMin: 'A', rankMax: 'S', avoidName: state.meta.captainName });
+      const profile = rollProceduralNpc(rnd, { place: 'Grande Linha', forceKind: 'combatente', classId: pickOne(side.classes, rnd), rankMin: 'A', rankMax: 'S', avoidName: state.meta.captainName });
       ladder = side.ladder.map(r => arcsFeminine(r, profile.gender));
       met = meetNpc(profile, Object.assign({ id: 'PROC-NPC-ARCO-' + (n + 1) }, at));
     }
@@ -13172,7 +13172,7 @@
   function arcsOfferContract(a, tx) {
     const here = arcsHere();
     const pos = islandPosition(here.code);
-    const pool = islandsOfRegion('Grand Line').filter(i => !i.rumorOnly && i.code !== here.code && Math.abs(islandPosition(i.code) - pos) >= 10 && Math.abs(islandPosition(i.code) - pos) <= 60 && islandPosition(i.code) < ARC_TUNING.passagePos[0]);
+    const pool = islandsOfRegion('Grande Linha').filter(i => !i.rumorOnly && i.code !== here.code && Math.abs(islandPosition(i.code) - pos) >= 10 && Math.abs(islandPosition(i.code) - pos) <= 60 && islandPosition(i.code) < ARC_TUNING.passagePos[0]);
     const rnd = npcRng(arcsSeed(a, 'contrato'));
     const dest = pickOne(pool, rnd);
     const modelId = pickOne(arcsPath(a).contracts, rnd);
@@ -13200,7 +13200,7 @@
     const npc = findKnownNpc(c.npcId);
     if (npc) { npc.role = c.ladder[c.idx]; npcHistory(npc, livingDay(), 'Subiu de posto: ' + npc.role + '.'); }
     arcsCodex({ kind: 'NPC', id: c.entryId, name: c.name, summary: c.ladder[c.idx] + '. Já cruzou o caminho do bando antes.' });
-    publishNews({ tipo: 'marinha-comando', region: 'Grand Line', headline: c.name + ' assume novo posto no Paraíso', subtitulo: c.ladder[c.idx] + '. ' + arcsPath(a).promote, severity: 5, fama: 3, envolvidos: [c.npcId], verdade: c.name + ' foi promovido.' });
+    publishNews({ tipo: 'marinha-comando', region: 'Grande Linha', headline: c.name + ' assume novo posto no Paraíso', subtitulo: c.ladder[c.idx] + '. ' + arcsPath(a).promote, severity: 5, fama: 3, envolvidos: [c.npcId], verdade: c.name + ' foi promovido.' });
   }
 
   /** Fatos da partida que pesam no tipo da catástrofe (chaves de CATASTROPHE_TYPES[].weights). */
@@ -13251,7 +13251,7 @@
       const c = arcsMakeConspirator(a, tx);
       line = c.name + ' desce de um barco oficial no cais. ' + (arcsPath(a).approach || CONSPIRATOR_DATA.first[npcHash32(arcsSeed(a, 'primeira')) % CONSPIRATOR_DATA.first.length]);
     } else if (next === 'S3-a') {
-      if (regionOfPlace(here) !== 'Grand Line') return null;
+      if (regionOfPlace(here) !== 'Grande Linha') return null;
       line = arcsOfferContract(a, tx);
     } else if (next === 'S3-b') {
       const w = arcsMakeWitness(a, tx);
@@ -13620,8 +13620,8 @@
     const isl = islandByCode(state.islandCode);
     const ps = ensurePowerSheet();
     rec.name = posterCrewName();
-    rec.sea = isl ? isl.sea : 'Grand Line';
-    rec.region = isl ? regionOfPlace(isl) : 'Grand Line';
+    rec.sea = isl ? isl.sea : 'Grande Linha';
+    rec.region = isl ? regionOfPlace(isl) : 'Grande Linha';
     rec.hasFruit = Boolean(ps && ps.fruit);
     rec.supernovas = a.supernovas.map(s => ({ name: s.name, age: s.age, role: s.role, bounty: arcsPosterValue(s.alvo), style: s.id === 'PLAYER' ? a.nickname : s.role, hasFruit: s.id === 'PLAYER' && rec.hasFruit, memberId: s.id }));
   }
@@ -13709,7 +13709,7 @@
     const from = islandPosition(at.code);
     const inRegion = (r) => islandsOfRegion(r).filter(i => !i.rumorOnly && (!a.stage || i.code !== a.stage.code) && i.code !== at.code && controllerOf(i.code).fac === 'fac-mar');
     let pool = inRegion(at.region);
-    if (!pool.length) pool = inRegion('Grand Line');
+    if (!pool.length) pool = inRegion('Grande Linha');
     if (!pool.length) return null;
     const near = pool.slice().sort((x, y) => Math.abs(islandPosition(x.code) - from) - Math.abs(islandPosition(y.code) - from)).slice(0, 5);
     const jail = near[npcHash32(seed) % near.length];
@@ -13883,11 +13883,11 @@
     if (!here) return null;
     // Serviço aceito manda na rota: o convite aponta para a entrega.
     if (a.contract && a.contract.status === 'aceito' && a.contract.toCode !== here.code) return islandByCode(a.contract.toCode) || null;
-    const list = islandsOfRegion('Grand Line').filter(i => !i.rumorOnly && i.code !== here.code);
+    const list = islandsOfRegion('Grande Linha').filter(i => !i.rumorOnly && i.code !== here.code);
     if (a.current === 'arc2') return list[0] || null;
     if (a.current === 'arc4' && a.stage) return islandByCode(a.stage.code);
     if (a.current === 'arc3' || a.current === 'arc4') {
-      const from = regionOfPlace(here) === 'Grand Line' ? islandPosition(here.code) : 0;
+      const from = regionOfPlace(here) === 'Grande Linha' ? islandPosition(here.code) : 0;
       return list.find(i => islandPosition(i.code) >= from + 60) || null;
     }
     if (a.current === 'arc5' && a.arcs.arc5.status === 'esperando' && arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive && a.stage) return a.stage.code === here.code ? null : islandByCode(a.stage.code);
@@ -13980,8 +13980,8 @@
       if (choice === 'aceitar') {
         c.status = 'aceito';
         if (!Array.isArray(state.quests)) state.quests = [];
-        state.quests.push({ id: c.id, title: c.title, category: 'Contrato', isMain: false, status: 'ativa', progressPct: 10, islandCode: c.toCode, island: c.toName, sea: 'Grand Line', payoutBerries: c.payout, nextStep: 'Entregar em ' + c.toName + '.', origin: 'Oferta em ' + c.fromName + ' (Dia ' + day + ')', impact: 'Paga na entrega.', generatedDay: day });
-        c.entryId = arcsCodex({ kind: 'EVT', name: c.title, sea: 'Grand Line', summary: 'Serviço aceito em ' + c.fromName + ', com entrega em ' + c.toName + '.', links: [a.conspirator.entryId], authorTruth: 'O pagamento sai do bolso de ' + a.conspirator.name + '.' }, 'confirmed');
+        state.quests.push({ id: c.id, title: c.title, category: 'Contrato', isMain: false, status: 'ativa', progressPct: 10, islandCode: c.toCode, island: c.toName, sea: 'Grande Linha', payoutBerries: c.payout, nextStep: 'Entregar em ' + c.toName + '.', origin: 'Oferta em ' + c.fromName + ' (Dia ' + day + ')', impact: 'Paga na entrega.', generatedDay: day });
+        c.entryId = arcsCodex({ kind: 'EVT', name: c.title, sea: 'Grande Linha', summary: 'Serviço aceito em ' + c.fromName + ', com entrega em ' + c.toName + '.', links: [a.conspirator.entryId], authorTruth: 'O pagamento sai do bolso de ' + a.conspirator.name + '.' }, 'confirmed');
         arcsAddFact(a, 'contrato', 'O bando aceitou um serviço com destino a ' + c.toName + ' (' + model.title.toLowerCase() + ').', c.toName, { id: 'FATO-CONTRATO' });
         return { ok: true, status: c.status, prose: 'O serviço é do bando. A mão que fecha o trato está fria.', note: 'Serviço aceito: ' + c.title + ', entrega em ' + c.toName + '.' };
       }

@@ -79,7 +79,7 @@ export function montarCriaturas(d) {
   const excluidas = [];
   const neutros = { mar: 0, ilha: 0, bioma: 0, familia: 0, fraqueza: 0, espolio: 0 };
   const porMar = {};
-  const fracasPorMarInicial = { 'East Blue': 0, 'West Blue': 0, 'North Blue': 0, 'South Blue': 0 };
+  const fracasPorMarInicial = { 'Mar do Leste': 0, 'Mar do Oeste': 0, 'Mar do Norte': 0, 'Mar do Sul': 0 };
   const vistos = new Set();
 
   for (const t of d.textos) {

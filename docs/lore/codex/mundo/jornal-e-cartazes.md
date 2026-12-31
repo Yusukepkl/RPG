@@ -76,7 +76,7 @@ usa e de 3 a 5 modelos. Os campos entre chaves são trocados pelo motor:
 | `{capitao}` | Nome do capitão como o jornal conhece (pode estar errado, seção 7.4) |
 | `{alcunha}` | Alcunha pública, se tiver |
 | `{membro}` | Outro tripulante citado |
-| `{ilha}`, `{mar}` | Lugar do fato e região (East Blue, Grand Line...) |
+| `{ilha}`, `{mar}` | Lugar do fato e região (Mar do Leste, Grande Linha...) |
 | `{valor}`, `{valor_antigo}` | Recompensa nova e antiga, já formatadas em `B$` |
 | `{oficial}` | Oficial da Marinha ou agente do Governo envolvido |
 | `{faccao}`, `{faccao_b}` | Facções envolvidas |
@@ -149,11 +149,11 @@ região do fato (`{mar}`), não da região do jogador.
 
 | Região | Fonte que mais aparece | Assuntos que mandam | Sotaque do texto | Exemplo |
 |---|---|---|---|---|
-| **East Blue** | Folha do porto | Pesca, festa, briga de taverna, primeiro cartaz | Caseiro, nomes próprios, humor | "Confusão no cais de Pedra Branca: até o peixeiro apanhou" |
-| **West Blue** | Morgans e panfleto | Contrato, leilão, máfia, guilda, escola de feitiçaria | Fofoca de cidade, quem deve a quem | "Leilão termina em sangue; guilda nega participação" |
-| **North Blue** | Boletim do Governo | Clãs, desertor, frio, guerra de fortaleza | Seco, militar | "Desertor de clã visto na névoa; recompensa dobrada" |
-| **South Blue** | Folha do porto | Forja, mina, vulcão, alquimia, caçador de demônio | Trabalhador, calor, ofício | "Mina de Brasa Alta fecha depois de 'acidente de troca'" |
-| **Grand Line (Paraíso)** | Morgans | Bandos novos, clima que mata, reinos | Espanto contido, nada é normal | "Ilha muda de estação em uma noite; dois navios perdidos" |
+| **Mar do Leste** | Folha do porto | Pesca, festa, briga de taverna, primeiro cartaz | Caseiro, nomes próprios, humor | "Confusão no cais de Pedra Branca: até o peixeiro apanhou" |
+| **Mar do Oeste** | Morgans e panfleto | Contrato, leilão, máfia, guilda, escola de feitiçaria | Fofoca de cidade, quem deve a quem | "Leilão termina em sangue; guilda nega participação" |
+| **Mar do Norte** | Boletim do Governo | Clãs, desertor, frio, guerra de fortaleza | Seco, militar | "Desertor de clã visto na névoa; recompensa dobrada" |
+| **Mar do Sul** | Folha do porto | Forja, mina, vulcão, alquimia, caçador de demônio | Trabalhador, calor, ofício | "Mina de Brasa Alta fecha depois de 'acidente de troca'" |
+| **Grande Linha (Paraíso)** | Morgans | Bandos novos, clima que mata, reinos | Espanto contido, nada é normal | "Ilha muda de estação em uma noite; dois navios perdidos" |
 | **Ilha dos Homens-Peixe** | Folha do porto (edição do reino) | Passagem, preconceito, comércio do fundo | Cerimonioso, de reino | "Coroa reabre a passagem; fila de navios dá volta na bolha" |
 | **Ilhas do Céu** | Folha do porto | Templo, torneio de ki, corrente ascendente | Sereno, de outra altura | "Corrente ascendente falha; três barcos voltam ao mar de baixo" |
 | **Novo Mundo** | Morgans, só o grande | Imperadores, almirantes, guerras | Curto, pesado; só manchete grande | "Imperador se move." |
@@ -161,7 +161,7 @@ região do fato (`{mar}`), não da região do jogador.
 
 **Regras de região:**
 
-- No **East Blue** o jornal ainda chama o bando pelo nome do capitão; o nome do
+- No **Mar do Leste** o jornal ainda chama o bando pelo nome do capitão; o nome do
   bando só aparece quando ele tiver cartaz em outro mar.
 - No **Novo Mundo** notícia pequena não sai: uma recompensa abaixo de
   100.000.000 B$ não vira manchete lá, só nota de rodapé.
@@ -219,11 +219,11 @@ servem para o cartaz parecer coerente com o mar.
 
 | Rank do pirata | Faixa típica | Mar onde é comum |
 |---|---|---|
-| E | 100.000 a 1.000.000 B$ | East Blue |
+| E | 100.000 a 1.000.000 B$ | Mar do Leste |
 | D | 1.000.000 a 10.000.000 B$ | Blues |
-| C | 10.000.000 a 50.000.000 B$ | Blues, entrada da Grand Line |
-| B | 50.000.000 a 150.000.000 B$ | Grand Line |
-| A | 150.000.000 a 500.000.000 B$ | Grand Line, Novo Mundo |
+| C | 10.000.000 a 50.000.000 B$ | Blues, entrada da Grande Linha |
+| B | 50.000.000 a 150.000.000 B$ | Grande Linha |
+| A | 150.000.000 a 500.000.000 B$ | Grande Linha, Novo Mundo |
 | S | 500.000.000 a 1.500.000.000 B$ | Novo Mundo |
 | SS | 1.500.000.000 a 3.000.000.000 B$ | Novo Mundo |
 | SSS | acima de 3.000.000.000 B$ | Imperadores e lendas |
@@ -295,7 +295,7 @@ de largura mínima.
 │     "alcunha"                    │  5. Alcunha — Source Serif 4 itálico
 │   30.000.000 B$                  │  6. Valor — Cinzel 800, o maior número
 │   trinta milhões                 │     por extenso pequeno, Inter
-│ [C] East Blue · Bando da Maré  ⚓│  7. Rodapé — selo de rank, mar, bando,
+│ [C] Mar do Leste · Bando da Maré  ⚓│  7. Rodapé — selo de rank, mar, bando,
 │ Nº BNT-001 · Dia 42      (selo) │     número do cartaz, dia, selo do Governo
 └──────────────────────────────────┘
 ```
@@ -344,7 +344,7 @@ A trava 17 do código ("Cartaz vivo") já prevê "erro da Marinha". Tipos:
 ### 7.5 Variação por região e por rank no cartaz
 
 - **Região:** o papel muda só a cor da luz (Art Bible: "o mundo muda a luz, não a
-  marca"). East Blue papel mais claro; Novo Mundo papel mais escuro e gasto; Ilhas
+  marca"). Mar do Leste papel mais claro; Novo Mundo papel mais escuro e gasto; Ilhas
   do Céu papel quase branco. O cartaz do mesmo personagem é o mesmo em todo mar:
   só muda o papel de quem imprimiu.
 - **Rank:** o rank aparece só no selo do rodapé, com a cor e a letra da Art Bible.
@@ -403,7 +403,7 @@ guarda (`day`, `scope`, `source`, `headline`, `deliveryDay`, `originSea`):
   deliveryDay: 45,             // dia em que chega ao jogador
   scope: 'acumulando',         // 'acumulando' | 'entregue'
   source: 'Jornal do Morgans', // seção 2
-  originSea: 'East Blue',
+  originSea: 'Mar do Leste',
   tipo: 'vitoria-marinha',     // id da seção 3
   vies: 'exagera',             // seção 6
   peso: 5,                     // fama + evento (seção 5.1)
@@ -431,7 +431,7 @@ E para cada cartaz (id `BNT-###`, já previsto em 7.2 do documento dos arcos):
   estado: 'ativo',                   // ativo | capturado | suspensa | morto
   erro: null,                        // foto | nome | bando | null
   rank: 'C',
-  mar: 'East Blue',
+  mar: 'Mar do Leste',
   bando: 'Bando da Maré',
   diaEmissao: 42,
   retrato: 'retrato-crew-capitao-042.webp'

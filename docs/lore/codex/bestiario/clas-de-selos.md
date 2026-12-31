@@ -4,7 +4,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## SEL-BST-sapo-mensageiro-gama — Sapo Mensageiro das Encostas
-`mar: North Blue · bioma: floresta · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: floresta · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Dizem que sapos grandes carregam recados no lombo mais depressa que barcos.
 **Lore confirmada:** Anfíbio inteligente ligado a pactos antigos; protege aprendizes respeitosos e aceita comida simples.
 **Ecologia:** Vive nas fontes mornas e pedras úmidas do Bosque do Sapo Antigo.
@@ -15,7 +15,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** naruto.fandom.com/wiki/Toad
 
 ## SEL-BST-cobra-de-escamas-negras — Cobra de Escamas Negras
-`mar: North Blue · bioma: floresta · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: floresta · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Desliza por cima dos galhos da Floresta da Morte sem deixar folha cair.
 **Lore confirmada:** Predadora silenciosa e territorial atraída por calor e cheiro de sangue fresco.
 **Ecologia:** Habita cavernas úmidas e a mata fechada ao norte.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** naruto.fandom.com/wiki/Snake
 
 ## SEL-BST-lesma-da-nevoa — Lesma Translúcida da Névoa
-`mar: North Blue · bioma: floresta · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: floresta · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Sobe nas árvores deixando rastro fresco que fecha cortes leves na pele.
 **Lore confirmada:** Criatura calma e rara usada em pactos de cura pelos médicos antigos.
 **Ecologia:** Vive em regiões muito úmidas e quase intocadas pelos portos.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** naruto.fandom.com/wiki/Chamado da Anêmona-de-Maré
 
 ## SEL-BST-cao-farejador-ninja — Cão Farejador de Costa
-`mar: North Blue · bioma: portuaria · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: portuaria · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Sente o cheiro de tinta ou pólvora molhada duas ruas antes do barco encostar.
 **Lore confirmada:** Cão adestrado e leal, parceiro comum de vigias de fronteira e rastreadores.
 **Ecologia:** Acompanha patrulhas entre a Folha Costeira e os trapiches vizinhos.
@@ -48,10 +48,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** naruto.fandom.com/wiki/Ninken
 
 ## SEL-BST-corvo-da-ilusao — Corvo de Pena Brilhante
-`mar: Grand Line · bioma: floresta · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Grande Linha · bioma: floresta · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quando um bando pousa mudo no mastro, é hora de conferir se o vento não mudou.
 **Lore confirmada:** Ave esperta frequentemente usada em mensagens rápidas e truques de distração.
-**Ecologia:** Sobrevoa florestas úmidas e torres silenciosas da Grand Line.
+**Ecologia:** Sobrevoa florestas úmidas e torres silenciosas da Grande Linha.
 **Sinais de alerta:** Asas batendo em ritmo sincronizado sem grito nenhum.
 **Fraqueza:** Luz forte súbita ou redes largas dispersam o bando.
 **Espólio e risco:** Penas servem para flechas leves e sinais discretos.
@@ -59,7 +59,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** naruto.fandom.com/wiki/Crow
 
 ## SEL-BST-tubarao-de-chakra — Tubarão Caçador da Bruma
-`mar: North Blue · bioma: oceano · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: oceano · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Ronda os canais da Névoa Fria seguindo navios que soltam fumaça escura.
 **Lore confirmada:** Predador robusto atraído por barulho forte na água e vazamento de energia.
 **Ecologia:** Nada em grupos curtos ao redor de pontes velhas e rochedos fundos.
@@ -70,7 +70,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/clas-de-selos
 
 ## SEL-BST-inseto-kikaichu — Enxame de Besouros de Tinta
-`mar: North Blue · bioma: floresta · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: floresta · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Nuvens pequenas que devoram restos de papel velho e farejam rastros escondidos.
 **Lore confirmada:** Insetos miúdos guiados por clãs pacientes; atuam como vigias silenciosos.
 **Ecologia:** Habitam ocos de árvores próximas às estradas de terra.
@@ -103,7 +103,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/clas-de-selos
 
 ## SEL-BST-lobo-da-nevoa-fria — Lobo Cinzento da Bruma
-`mar: North Blue · bioma: nevada · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Mar do Norte · bioma: nevada · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Acompanha as caravanas na ponte gelada esperando alguém ficar para trás.
 **Lore confirmada:** Predador esperto que caça em silêncio dentro do nevoeiro grosso.
 **Ecologia:** Percorre matas geladas perto da Ponte da Geada Cinzenta.
@@ -114,7 +114,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/clas-de-selos
 
 ## SEL-BST-escorpiao-das-dunas — Escorpião Dourado das Dunas
-`mar: Grand Line · bioma: deserto · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`mar: Grande Linha · bioma: deserto · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Dorme enterrado em volta de cisternas velhas esperando a noite esfriar.
 **Lore confirmada:** Predador peçonhento muito veloz em areia solta, temido por caravanas sem bota alta.
 **Ecologia:** Prefere ruínas secas ao redor do Porto da Areia Seca.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** naruto.fandom.com/wiki/Kurama
 
 ## SEL-BST-guaxinim-da-mare-fria — Guaxinim-de-Selo da Maré Fria
-`original: sim · mar: North Blue · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Barqueiro que dorme com a bolsa de tinta fora do caixote acorda com pegada cinzenta até a amurada.
 **Lore confirmada:** Mamífero atarracado e metido que troca o peixe morto por barbante encerado, cola seca e papel impermeável roubado nos trapiches. Não ataca gente adulta, mas morde fundo se ficar encurralado no porão.
 **Ecologia:** Faz toca sob rampas de pedra e fendas das ilhas frias do arquipélago. Sai quando a maré recua, farejando restos de peixe salgado e amarras molhadas.
@@ -147,7 +147,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-caranguejo-de-tinteiro — Caranguejo-de-Tinteiro da Neblina
-`original: sim · mar: North Blue · bioma: névoa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: névoa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quem mete a mão sem luva em poça de água cinzenta sai com os dedos manchados de preto por uma semana inteira.
 **Lore confirmada:** Crustáceo de carapaça fosca que absorve fuligem mineral e gosma de lodo, soltando um jato grosso quando se sente ameaçado. Vive empilhado sob tábuas úmidas e raramente se afasta da linha da neblina.
 **Ecologia:** Ocupa reentrâncias sob trapiches apodrecidos e diques velhos perto de Névoa-Tinta. Alimenta-se de algas secas, restos de papel de arroz e pequenos vermes de cascalho.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-garca-de-lacre-cinza — Garça-de-Lacre da Ponte Velha
-`original: sim · mar: North Blue · bioma: ponte de pedra · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: ponte de pedra · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Se a garça parada no parapeito não voa quando a lanterna passa, ela já escolheu em que pescoço vai bicar primeiro.
 **Lore confirmada:** Ave pernalta de peito cinzento e bico reto como prego de estaleiro, acostumada a vigiar balanças e balsas de passagem. Avança numa só pancada quando confundem sua calma com mansidão.
 **Ecologia:** Monta ninho com juncos e lascas de corda nos arcos baixos de pedra da Ponte da Geada Cinzenta. Pega enguias, filhotes de rato e peixes lentos que encostam no pilar.
@@ -169,7 +169,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-truta-agulha-do-fiorde — Truta-Agulha do Fiorde
-`original: sim · mar: North Blue · bioma: fiorde · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fiorde · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Remo parado em água parada de paredão volta com a pá cheia de risquinhos finos e sem a tira de couro da amarra.
 **Lore confirmada:** Peixe esguio de focinho alongado e ossudo que viaja em cardume curto sob as paredes altas de rocha. Pula baixo rasgando bolsas penduradas na borda dos botes e fugindo antes de o pescador olhar para baixo.
 **Ecologia:** Prefere correntes geladas entre falésias estreitas onde a luz quase não bate. Caça pequenos crustáceos e insetos que despencam do musgo molhado.
@@ -180,7 +180,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-lontra-de-casca-dura — Lontra-de-Casca do Canal
-`original: sim · mar: North Blue · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Bote amarrado em estaca nova some até o amanhecer porque uma lontra teimosa decidiu usar o cabo de travesseiro.
 **Lore confirmada:** Predadora ágil de pelo espesso e peito encouraçado por placas de gordura rija que aguenta pancada de remo. Trabalha em dupla para roer cordame alcatroado e virar jangadas rasas que transportam peixe fresco.
 **Ecologia:** Escava entradas submersas nos barrancos de barro dos canais interiores. Quebra conchas e caranguejos apoiando uma pedra chata sobre a própria barriga.
@@ -191,7 +191,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-mariposa-do-bambu-molhado — Mariposa-de-Cinza do Bambuzal
-`original: sim · mar: North Blue · bioma: bambuzal · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: bambuzal · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Acender lampião em noite chuvosa no meio da mata verde é pedir para ganhar olho ardendo antes de dar o próximo passo.
 **Lore confirmada:** Inseto noturno de asas largas e manchadas de ocre que solta escamas secas quando bate contra calor ou roupa úmida. O pó não mata, mas tira o fôlego e embaça a vista de qualquer batedor apressado.
 **Ecologia:** Repousa colada nos gomos baixos dos bambus mais grossos, confundindo o contorno com nós secos da planta. Alimenta-se de seiva fermentada nas rachaduras do caule.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-salamandra-de-salitre — Salamandra-de-Salitre das Docas
-`original: sim · mar: North Blue · bioma: lago salgado · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: lago salgado · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quando a tranca do depósito cola sem ferrugem, já sabem que uma criatura de barriga pálida passou a noite lambendo o ferro.
 **Lore confirmada:** Anfíbio de pele grossa e esbranquiçada que suporta salmoura grossa e expele um muco espesso que endurece em contato com o ar. Não busca briga, mas prende pés e ferramentas com essa crosta se for pisada.
 **Ecologia:** Esconde-se em tanques de evaporação, porões inundados e lagoas rasas de sal ao norte. Engole besouros d'água e larvas que boiavam nas bordas de pedra.
@@ -213,7 +213,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-doninha-de-calafate — Doninha-de-Estreito do Arquipélago
-`original: sim · mar: North Blue · bioma: fiorde · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fiorde · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Sumiu o lampião de popa e ninguém ouviu mergulho? Olha os rochedos em cima antes que ela acenda a corda alheia.
 **Lore confirmada:** Mustelídeo esguio e malicioso que segue barcos lentos pelos corredores de pedra atrás de brilho, vidro e metal polido. Age depressa demais para a maioria dos vigias e morde tendões se tentam puxar o saque de volta.
 **Ecologia:** Mora em gretas secas acima da linha da ressaca, forrando o buraco com pedaços de pano e folha fina de estanho. Caça aves marinhas jovens e roedores de trapiche.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-enguia-de-cordame — Enguia-de-Cordame da Comporta
-`original: sim · mar: North Blue · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Marinheiro experiente nunca puxa cabo ensopado de dentro da eclusa sem antes dar uma paulada na água com o croque.
 **Lore confirmada:** Peixe cilíndrico de pele escorregadia e listras amareladas que solta descarga curta ao se enrolar em cordas molhadas e argolas de ferro. Muitos barqueiros confundem o dorso dela com amarra solta até sentir o tranco no ombro.
 **Ecologia:** Vive presa aos tijolos submersos de comportas velhas e bueiros costeiros. Embosca peixes lentos e girinos grossos que atravessam a correnteza da manobra.
@@ -235,7 +235,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-coruja-de-papel-seco — Coruja-de-Farinha da Bruma
-`original: sim · mar: North Blue · bioma: névoa · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: névoa · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Se o armazém de grão não tem um único rato e o teto só tem pena clara, deixa a janela encostada que a guarda já tá paga.
 **Lore confirmada:** Ave noturna de plumagem cor de palha e voo silencioso, muito mais ágil no cerrado da neblina do que falcões comuns. Não ataca gente, exceto quando mexem nos ovos escondidos nas vigas altas.
 **Ecologia:** Faz abrigo sob telhados de depósito e em torres de sino desativadas perto do litoral. Consome ratos, baratas e insetos atraídos por farinha e goma de papel.
@@ -246,7 +246,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-saguim-de-arco — Saguim-de-Arco da Ponte Baixa
-`original: sim · mar: East Blue · bioma: ponte de pedra · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: ponte de pedra · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Chapéu seco não atravessa a ponte velha sem pagar pedágio em banana ou em bola de barro nas costas.
 **Lore confirmada:** Pequeno primata barulhento e atrevido que recolhe pedrinhas e barro úmido nas juntas dos pilares para acertar remadores distraídos. Em bando pequeno faz uma algazarra danada, mas foge correndo se alguém mostra rede aberta.
 **Ecologia:** Vive em árvores baixas encostadas nos encontros de ponte e em beirais abandonados. Come frutos ácidos, ovos pequenos e larvas que brotam sob a casca molhada.
@@ -257,7 +257,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-perereca-de-cola — Perereca-de-Cola do Mangue
-`original: sim · mar: East Blue · bioma: mangue · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: mangue · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Pisou em rã amarela no meio da raiz molhada? Pode sentar no barro e puxar devagar, porque a bota agora tem dona.
 **Lore confirmada:** Rã miúda de ventre grudento que excreta goma transparente quando comprimida entre o pé e a madeira. A cola endurece depressa com sal e segura até sola de bota pesada em troncos lisos.
 **Ecologia:** Passa o dia grudada na face sombreada das raízes aéreas nos manguezais quentes. Captura mosquitos e aranhas d'água usando a língua longa e úmida.
@@ -268,7 +268,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-bagre-de-arame — Bagre-de-Arame da Comporta
-`original: sim · mar: East Blue · bioma: canal · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: canal · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quem solta rede de algodão na saída da comporta volta com metade do pano fatiado e nenhum peixe inteiro dentro.
 **Lore confirmada:** Peixe robusto de cabeça chata e nadadeiras peitorais com espinhos serrilhados duros como arame torcido. Abre passagem em redes baratas e afunda direto na lama quando ouve o barco manobrar.
 **Ecologia:** Reúne-se nas valas fundas logo abaixo de portões de água e pontilhões de terra. Devora moluscos, detritos de porto e caranguejos de muda.
@@ -279,7 +279,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-pato-bico-de-pa — Pato-Bico-de-Pá do Lago Salgado
-`original: sim · mar: East Blue · bioma: lago salgado · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: lago salgado · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Esconder barco em lago salgado sem espantar primeiro esse pato é assinar bilhete dizendo onde você tá escondido.
 **Lore confirmada:** Ave aquática de bico largo e chato que engole água salobra e bate as asas em alarme agudo diante de qualquer remo fora do horário. Batedores detestam o bicho, mas guardas de salina adoram ter alguns no pátio.
 **Ecologia:** Faz ninho em ilhotas rasas de capim duro no meio das salinas. Peneira camarõezinhos, algas e brotos salgados o dia inteiro.
@@ -290,7 +290,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-jacare-de-junco-curto — Jacaré-de-Junco do Brejo Salobre
-`original: sim · mar: East Blue · bioma: pântano · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pântano · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** O tronco boiando de lado na curva do brejo não deu broto sozinho; reparou que ele olha pra proa?
 **Lore confirmada:** Réptil de focinho curto e couro quase da cor do lodo queimado que espera presa na água rasa até o meio do peito. Prefere peixes gordos e cachorros soltos, mas fecha a boca em perna de quem salta do bote sem olhar.
 **Ecologia:** Vive nos meandros lentos dos pântanos salobres cobertos por junco alto. Constrói monte de lama e folhagem podre onde choca ovos fora do alcance da enchente.
@@ -301,7 +301,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-vaga-fio-do-bambuzal — Vaga-Fio do Bambuzal
-`original: sim · mar: East Blue · bioma: bambuzal · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: bambuzal · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** A primeira trilha que parece aberta entre os bambus sempre tem um fio fino esperando a altura exata da sua garganta.
 **Lore confirmada:** Inseto comprido que estica filamentos pegajosos e cinzentos entre varas próximas para prender besouros e mariposas em voo. Não derruba gente, mas deixa corte chato e cola irritante quando se corre no escuro.
 **Ecologia:** Habita clareiras úmidas de bambuzais altos onde o vento passa em corredor estreito. Recolhe insetos presos no fim da tarde e enrola o resto da teia sob uma folha dobrada.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-siri-da-espuma-roxa — Siri-de-Lodo da Costa Rasa
-`original: sim · mar: East Blue · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Marinheiro novo que anda descalço onde a espuma fica meio arroxeada volta pulando num pé só pra dentro da chalupa.
 **Lore confirmada:** Pequeno crustáceo de pinça desproporcional que vive enterrado em areia grossa e solta tinta arroxeada quando espremido. O beliscão é ardido e a mancha não sai de pano de linho nem com sabão de cinza.
 **Ecologia:** Forma colônias rasas nas praias de lama batida perto de pequenas vilas pesqueiras. Sai com a vazante para catar algas e restos de sardinha lançados pelas redes.
@@ -323,7 +323,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-pica-corda-da-cachoeira — Pica-Corda da Cachoeira
-`original: sim · mar: East Blue · bioma: cachoeira · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: cachoeira · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Amarrar bote abaixo da queda d'água e ir dormir é pedir pro cabo voltar desfiado igual rabo de cavalo velho.
 **Lore confirmada:** Ave de corpo forte e bico curvo e serrilhado que arranca fibras de bambu e desfaz nós de sisal para forrar o ninho úmido. Ataca em mergulho rápido quem tenta espantá-la perto do paredão molhado.
 **Ecologia:** Escava buracos em fendas de terra firme atrás da cortina das cachoeiras costeiras. Come larvas de cascata, sementes macias e pequenos caranguejos de rocha.
@@ -334,7 +334,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-tatu-de-barro-vermelho — Tatu-de-Lacre da Encosta
-`original: sim · mar: East Blue · bioma: costa · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Se o cais de pedra estala quando passa carrinho leve, o problema não é a argamassa velha — tem couraça furando por baixo.
 **Lore confirmada:** Mamífero encouraçado de garras curvas e grossas que cava túneis compridos sob rampas de ancoragem e diques de barro. Raramente morde gente, mas sua mania de escavar derruba muros inteiros na primeira chuva pesada.
 **Ecologia:** Abre galerias em encostas de terra batida e mistura saliva pegajosa à areia para sustentar o teto dos corredores. Alimenta-se de raízes grossas, cupins e minhocas de maré.
@@ -345,7 +345,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-libelula-de-lente — Libélula-de-Lente do Pântano
-`original: sim · mar: East Blue · bioma: pântano · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: pântano · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Já vi batedor jurar que tinha três lanternas cercando o bote quando era só o brilho das asas desse bicho no meio do junco.
 **Lore confirmada:** Grande inseto de asas largas e transparentes que desviam e multiplicam qualquer ponto de luz na bruma parada. Confunde vigias e remadores sem jamais tentar ferir ninguém diretamente.
 **Ecologia:** Paira sobre lagoas rasas e valas de pântano quente ao anoitecer. Caça mosquitos grandes e pequenas mariposas voando em giros curtos sobre a linha d'água.
@@ -356,7 +356,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-lagarto-de-pedra-morna — Lagarto-de-Telha das Fendas
-`original: sim · mar: West Blue · bioma: vulcão · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: vulcão · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Pisou em laje morna perto da fenda e ela rangeu igual couro seco? Não era a pedra cedendo, era o lombo do bicho inchando.
 **Lore confirmada:** Réptil chato de escamas granuladas e cor de ferrugem que passa horas parado sobre pedras mornas de encosta vulcânica. Quando apertado, estoura uma bolsa lateral de enxofre ralo que arde no nariz e faz o invasor recuar.
 **Ecologia:** Mora em gretas rasas acima da linha da maré nas costas vulcânicas do oeste. Caça moscas de vapor, formigas de cinza e larvas que brotam em poças quentes.
@@ -367,7 +367,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-pombo-do-salitre — Pombo-Correio do Salitre
-`original: sim · mar: West Blue · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Não deixa selo de cera pendurado na mochila quando o bando pousa na verga, porque o bico deles acha que é pão duro.
 **Lore confirmada:** Ave encardida de papo cinzento que tolera água salobra e vive em bandos barulhentos nos beirais de porto. Costuma arrancar botões, laços vermelhos e lacres de cera macia por puro vício de brilho.
 **Ecologia:** Constrói plataformas frouxas de graveto e linha velha atrás de placas de armazém e vigas de doca. Bica grãos derramados, restos de biscoito de mar e migalhas de peixe seco.
@@ -378,7 +378,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-besouro-de-resina-seca — Besouro-de-Bucha das Dunas
-`original: sim · mar: West Blue · bioma: dunas · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: dunas · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Acender fogueira na areia limpa onde rolam bolinhas pretas é convite certo pra brasa andar sozinha até o pé da tenda.
 **Lore confirmada:** Besouro cascudo que amassa resina de arbusto seco, carvão fino e areia em pelotas compactas para alimentar as larvas. As esferas pegam fogo devagar e fumaceiam por horas se rolarem para perto do braseiro.
 **Ecologia:** Escava buracos em sombra de moita seca nas dunas batidas por vento salgado. Anda ao cair da noite recolhendo lascas de madeira queimada e gotas de seiva endurecida.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-moreia-de-fenda-baixa — Moreia-de-Laje do Estreito
-`original: sim · mar: West Blue · bioma: costa · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Mergulhador que põe o braço na fenda pra soltar âncora velha precisa escolher primeiro se gosta mais do ferro ou dos dedos.
 **Lore confirmada:** Peixe serpenteante de couro liso e mandíbula cheia de dentes virados para trás que prende sem soltar quando mordem seu buraco. Não sai em caça aberta durante o dia, mas vira problema sério na limpeza de casco.
 **Ecologia:** Ocupa buracos estreitos entre pedras de molhe quebrado e cascos encalhados. Come polvos pequenos, sarnambis e peixes lentos que entram na sombra da laje.
@@ -400,7 +400,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-gamba-do-barro-cinza — Gambá-de-Fuligem da Ponte
-`original: sim · mar: West Blue · bioma: ponte de pedra · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: ponte de pedra · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quem corre atrás de ladrão de lanterna debaixo dos arcos da ponte sai cheirando a casco queimado por uma viagem inteira.
 **Lore confirmada:** Marsupial de focinho fino e cauda pelada que rouba restos de cozinha e guarda ninhada em ocos de alvenaria. Quando acuado, borrifa óleo amarelado de cheiro insuportável que empesta couro, vela e comida seca.
 **Ecologia:** Vive sob passadiços de madeira, pilares velhos e depósitos úmidos. Alimenta-se de frutas amassadas, insetos, pequenos peixes podres e restos de cola de peixe.
@@ -411,7 +411,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-peixe-arqueiro-de-junco — Peixe-Cuspe do Mangue
-`original: sim · mar: West Blue · bioma: mangue · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: mangue · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Não abaixa o rosto na borda do esquife pra olhar a lama, senão ganha uma cusparada gelada bem no meio da vista.
 **Lore confirmada:** Peixe de dorso raiado que dispara jatos curtos e certeiros de água salobra contra insetos pousados em ramos altos. Também acerta rosto de remador curioso quando se sente cercado em canal raso.
 **Ecologia:** Nada logo abaixo da linha d'água entre troncos de mangue e raízes submersas. Alimenta-se de besouros, formigas, aranhas pequenas e migalhas caídas da margem.
@@ -422,7 +422,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-aranha-de-bainha — Aranha-de-Bainha do Bambuzal
-`original: sim · mar: West Blue · bioma: bambuzal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: bambuzal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Chutar monte de folha seca pra abrir passagem entre os bambus dá perna dormente antes de o sol passar do meio.
 **Lore confirmada:** Aranha corpulenta de patas curtas que costura duas folhas mortas numa bolsa apertada junto ao chão. Não persegue ninguém, mas ferra fundo no tornozelo e solta peçonha fria que trava o músculo por horas.
 **Ecologia:** Prefere corredores abafados onde o vento não mexe a serrapilheira dos bambuzais costeiros. Embosca sapinhos, centopeias e besouros que esbarram na boca da bolsa.
@@ -433,7 +433,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-cisne-de-cais — Cisne-de-Cais da Neblina
-`original: sim · mar: West Blue · bioma: névoa · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: névoa · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Guarda de porto velho não precisa pagar vigia pro píer vazio onde essa ave resolveu chocar o ovo.
 **Lore confirmada:** Ave aquática grande e teimosa, de pescoço curvo e bico negro fosco, que investe com as asas abertas contra qualquer um que chegue perto da ninhada. Aguenta paulada leve sem recuar e faz escândalo que acorda a rua inteira.
 **Ecologia:** Assenta ninho de juncos amarrados em degraus de cais pouco usado e enseadas cinzentas de neblina. Come capim-aquático, raízes macias e restos de peixe limpo.
@@ -444,7 +444,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-texugo-de-tijolo — Texugo-de-Cal do Canal
-`original: sim · mar: West Blue · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Se a água do canal começou a vazar por dentro do muro novo, já pode ir chamando ferreiro de pá porque tem bicho raspando a argamassa.
 **Lore confirmada:** Mamífero baixo e musculoso de unhas chatas que cava muros de tijolo e taipa úmida atrás de conchas incrustadas e larvas de cal. Encara cachorro grande de frente sem pestanejar quando mexem no buraco.
 **Ecologia:** Abre tocas secas acima do nível da cheia ao longo de represas e canais estreitos. Sai à noite com passos pesados, fuçando madeira podre, raízes e caramujos de muro.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-marisco-lamina-da-ressaca — Marisco-Lâmina da Ressaca
-`original: sim · mar: West Blue · bioma: lago salgado · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: lago salgado · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Não passa a mão pelo fundo do tanque de sal pra catar concha bonita; a casca dessa aí corta melhor que faca de cozinheiro.
 **Lore confirmada:** Bivalve de valvas escuras e borda serrilhada tão fina quanto lata nova, que se fecha de golpe quando encostam em sua carne. Não persegue ninguém, mas abre talho limpo e profundo em mão ou corda molhada.
 **Ecologia:** Fixa-se em cachos pequenos na areia dura e nas tábuas submersas de lagunas hipersalinas. Filtra minúsculas algas e resíduos salinos trazidos pela agitação da água.
@@ -466,7 +466,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-gaivota-de-pavio — Gaivota-de-Pavio da Encosta
-`original: sim · mar: South Blue · bioma: vulcão · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: vulcão · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Se vir ave cinzenta voando com graveto soltando fumacinha no bico, já joga balde d'água no convés que ela tá procurando telhado seco.
 **Lore confirmada:** Ave costeira de bico negro e pés resistentes que carrega pauzinhos fumegantes das fendas vulcânicas para espantar parasitas do ninho. Quando erra o vento, derruba brasa quente direto sobre velas e lonas atracadas.
 **Ecologia:** Faz colônias em saliências altas de pedra negra onde o calor subterrâneo aquece os ovos. Come peixes voadores, lulas pequenas e carcaças jogadas pelas correntes quentes.
@@ -477,7 +477,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-ermitao-de-jarro — Ermitão-de-Jarro do Recife
-`original: sim · mar: South Blue · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: costa · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** O caco de pote quebrado que anda sozinho na areia depois da ressaca não tá com pressa, mas já levou o lacre de alguma garrafa.
 **Lore confirmada:** Crustáceo tímido de patas rajadas que troca concha vazia por gargalos de jarra de barro, tampas de tinteiro e cascos de lata. Foge em marcha torta ao menor movimento brusco e só belisca se tentarem tirá-lo do abrigo.
 **Ecologia:** Passeia na faixa molhada das praias quentes do sul perto de oficinas e restos de naufrágio. Limpa areia, pedaços de corda desfiada e algas doces encalhadas.
@@ -488,7 +488,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-ratao-de-junco-do-sul — Ratão-de-Cordame do Pântano
-`original: sim · mar: South Blue · bioma: pântano · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: pântano · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quando a lona amanhece redonda igual renda e não pinga chuva na cabeça do contramestre, o responsável já tá nadando longe.
 **Lore confirmada:** Roedor robusto de rabo achatado e dentes alaranjados que serra cânhamo cru, velas velhas e papel oleado para reforçar o ninho flutuante. Nada quase mudo em água parada e morde fundo se for agarrado pela cauda.
 **Ecologia:** Monta jangadas de talo seco entre moitas de capim-navalha nos banhados quentes. Rói raízes doces, brotos de taboa e caracóis moles de brejo.
@@ -499,7 +499,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-andorinha-de-nevoa — Andorinha-de-Cortina da Cachoeira
-`original: sim · mar: South Blue · bioma: cachoeira · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: cachoeira · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quando essas aves param de cruzar a cortina d'água e sobem tudo pra pedra seca, puxa o bote pro barranco porque a cheia vem aí.
 **Lore confirmada:** Pássaro veloz de asa longa e peito claro que atravessa a espuma das quedas d'água sem molhar a plumagem. Não representa ameaça física, mas conhece mudanças na correnteza muito antes de qualquer barqueiro.
 **Ecologia:** Cola ninhos de barro e musgo duro nas reentrâncias úmidas atrás das cascatas. Pega mosquitos, libélulas novas e borboletas arrastadas pelo vento da queda.
@@ -510,7 +510,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-jerboa-de-cinza — Rato-Salto das Dunas Frias
-`original: sim · mar: South Blue · bioma: dunas · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: dunas · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Deixou chave ou ficha de cobre em cima do lençol na praia? Amanhã procura embaixo de um montinho torto do outro lado da duna.
 **Lore confirmada:** Roedor leve de pernas traseiras compridas que dá saltos compridos sobre areia fofa e carrega tudo que cabe na bochecha para túneis rasos. Vive sozinho e quase nunca morde, preferindo correr aos pulos para longe.
 **Ecologia:** Escava câmaras curtas sob tufos de capim seco nas dunas do sul. Alimenta-se de sementes salgadas, besourinhos noturnos e brotos baixos.
@@ -521,7 +521,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-peixe-espadim-de-mangue — Agulhão-de-Raiz do Mangue
-`original: sim · mar: South Blue · bioma: mangue · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mangue · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Lanterna baixa demais na beira do bote não atrai só mosquito; de vez em quando traz um espeto cinzento pulando no meio do peito.
 **Lore confirmada:** Peixe de corpo comprido e bico duro que salta raso na direção de focos claros quando se assusta no canal estreito. Um salto certeiro perfura vela fina, saco de comida e pele nua.
 **Ecologia:** Desloca-se em grupos pequenos entre os canais sombreados de mangue na maré alta. Caça sardinhas pequenas e camarões claros que brilham perto da superfície.
@@ -532,7 +532,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-barata-de-salmoura — Barata-de-Salmoura da Salina
-`original: sim · mar: South Blue · bioma: lago salgado · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: lago salgado · tier: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Abrir saca de sal no armazém velho e ver a etiqueta roída pela metade já avisa que a ninhada tá morando no canto seco.
 **Lore confirmada:** Inseto cascudo de corpo esbranquiçado que suporta calor de salina e gosta do sabor salgado de cola de amido e papel de registro. Não faz mal a gente, mas arruína manifestos de carga e rótulos inteiros em poucas noites.
 **Ecologia:** Agrupa-se em tábuas úmidas atrás de montes de sal marinho e debaixo de caixas de secagem. Rói fibras secas, algas ressecadas e papéis untados com gordura.
@@ -543,7 +543,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-cormorao-de-lagoa — Biguá-de-Chumbo do Fiorde
-`original: sim · mar: South Blue · bioma: fiorde · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: fiorde · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Aquele mergulhador de asa aberta no rochedo não tá só secando pena; tem chumbada de pescador chacoalhando no papo dele.
 **Lore confirmada:** Ave mergulhadora escura de pescoço sinuoso que engole pequenos pesos de rede e pedrinhas polidas para afundar melhor atrás de peixe. Fica pesada e rabugenta quando acaba de comer, bicando quem tenta espantá-la do cais.
 **Ecologia:** Empoleira-se em pedras altas e mastros velhos dos fiordes meridionais. Mergulha fundo atrás de tainhas, pequenas enguias e lulas rasas.
@@ -554,7 +554,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-marmota-do-paredao — Marmota-de-Seixo da Ponte Alta
-`original: sim · mar: South Blue · bioma: ponte de pedra · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: ponte de pedra · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Não fica embaixo do arco quando ouvir assobio fino no alto — é a marmota limpando a cama de pedra pro sol bater.
 **Lore confirmada:** Roedor rechonchudo de pelo áspero que empurra seixos soltos e cascos de barro para fora da toca nos vãos altos das pontes. Não mira pessoas de propósito, mas um calhau caindo do alto racha crânio e derruba lanterna.
 **Ecologia:** Escava buracos entre pedras soltas e trechos secos das cabeceiras de pedra. Rói capim duro, cascas doces e sementes trazidas pelo vento.
@@ -565,7 +565,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-vespa-de-barro-salgado — Vespa-de-Jarro do Canal
-`original: sim · mar: South Blue · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: canal · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quebrar potinho de lama embaixo da prancha do trapiche é um jeito ótimo de nadar pra fora do porto sem tirar a roupa.
 **Lore confirmada:** Vespa comprida de abdome listado que constrói ninhos em formato de jarro duro com barro amassado e água salobra. Defende a casa em nuvem insistente sempre que sente pancada no tabuado ou cheiro de suor forte.
 **Ecologia:** Instala colônias embaixo de pontões, toldos de lona velha e tetos baixos de barco parado. Caça lagartas, moscas grandes e pequenas aranhas para encher as câmaras das larvas.
@@ -576,7 +576,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-lagarto-fita-das-dunas — Lagarto-Fita das Dunas
-`original: sim · mar: Grand Line · bioma: dunas · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: dunas · tier: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Barqueiro perdido no areal vê rastro comprido igual escrita de tinta e acha que é recado — até o chão morder o calcanhar.
 **Lore confirmada:** Réptil chato e escorregadio de escamas cor de areia que nada de lado por baixo da camada quente e deixa sulcos cheios de curvas. Mordisca tendão quando alguém pisa sem perceber na crista onde dorme.
 **Ecologia:** Esconde-se nas vertentes voltadas para o vento ao redor de Porto da Areia Seca. Come besouros de casca dura, escorpiõezinhos e restos de raízes secas.
@@ -587,7 +587,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-carapaca-de-junco — Besouro-Balsa do Pântano
-`original: sim · mar: Grand Line · bioma: pântano · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: pântano · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Se a moita verde balança sem vento e aguenta peso de garça, não pula em cima achando que é ilhota firme.
 **Lore confirmada:** Besouro aquático largo e achatado que junta o dorso a outros da mesma ninhada para formar jangada falsa coberta de limo. Quando uma presa pisa na casca oleosa, o grupo mergulha junto e puxa pelo tornozelo.
 **Ecologia:** Vive em enseadas de água parada e brejos quentes onde a correnteza quase morre. Alimenta-se de peixes fracos, sapos e carne presa em raízes podres.
@@ -598,7 +598,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-bagre-bomba-de-lago — Bagre-Bomba do Lago Salgado
-`original: sim · mar: Grand Line · bioma: lago salgado · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: lago salgado · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quando a barriga do bote dá um tranco igual tiro de morteiro e não tem fumaça no céu, pode conferir a quilha.
 **Lore confirmada:** Peixe atarracado de couro grosso que engole ar e água salobra até inchar a barriga como odre tenso, soltando o estouro debaixo d'água para atordoar cardumes. O impacto trinca tábua fina de embarcação rasa.
 **Ecologia:** Patrulha o fundo branco de lagoas salgadas profundas e canais que ligam o mar às salinas interiores. Engole caranguejos de sal, moluscos e peixes atordoados pelo próprio estalo.
@@ -609,7 +609,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-centopeia-de-bambu-verde — Centopeia-de-Nó do Bambuzal
-`original: sim · mar: Grand Line · bioma: bambuzal · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: bambuzal · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quem amarra rede de dormir em colmo rachado sem bater o cabo antes ganha um cinturão quente subindo pelo pescoço.
 **Lore confirmada:** Artrópode comprido de patas alaranjadas que se enrola nos anéis dos bambus e desce silencioso pelas cordas ao cair do orvalho. A peçonha que deixa na mordida queima feito ferro morno e incha junta inteira.
 **Ecologia:** Mora dentro de nós rachados e bainhas úmidas em mata alta de bambu. Caça lagartixas, baratas grandes e pássaros pequenos dormindo em galhos baixos.
@@ -620,7 +620,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-camaleao-de-lente — Camaleão-de-Bruma da Queda
-`original: sim · mar: Grand Line · bioma: cachoeira · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: cachoeira · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Todo pescador de cascata jura que perdeu a isca pro vento antes de ver o galho piscar o olho e engolir o anzol inteiro.
 **Lore confirmada:** Lagarto lento de corpo estreito que muda o tom da pele entre cinza de pedra molhada e branco de espuma, confundindo batedores de longe. Estica a língua pegajosa para puxar iscas, botões e tiras de carne salgada.
 **Ecologia:** Vive empoleirado nos galhos baixos que recebem respingo constante perto das grandes quedas d'água. Captura libélulas, mariposas grandes e peixinhos que saltam no remanso.
@@ -631,7 +631,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-arraia-de-poeira-seca — Arraia-de-Poeira do Porto Seco
-`original: sim · mar: Grand Line · bioma: dunas · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: dunas · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Acampou onde o vento deixou a areia lisinha demais? Vai dormir sentado, porque essa coisa plana acha que a barraca é tampa de cama.
 **Lore confirmada:** Criatura larga de corpo achatado e pele seca cor de areia que desliza pelas baixadas arenosas em busca de calor. Enterra o espinho branco da cauda no primeiro pé que comprime seu dorso escondido.
 **Ecologia:** Frequenta depressões fundas de duna afastadas da água alta onde a poeira fina se acumula. Engole roedores pequenos, lagartos de areia e insetos noturnos que caem nos funis.
@@ -642,10 +642,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-cegonha-de-ferro-velho — Cegonha-de-Marreta da Ponte
-`original: sim · mar: Grand Line · bioma: ponte de pedra · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: ponte de pedra · tier: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** O barulho de martelo no alto da ponte à noite não é carpinteiro — é a ave quebrando concha ou cabeça de curioso.
 **Lore confirmada:** Ave pernalta alta de bico espesso e escuro que segura pedras lisas para rachar cascas duras sobre o parapeito. Territorial ao extremo, desce em trote pesado contra qualquer um que entre no alcance do ninho.
-**Ecologia:** Constrói plataformas enormes de graveto e pedaços de ferro velho nos pilares largos de pontes de pedra da Grand Line. Come caranguejos de couraça, tartarugas novas e cobrinhas d'água.
+**Ecologia:** Constrói plataformas enormes de graveto e pedaços de ferro velho nos pilares largos de pontes de pedra da Grande Linha. Come caranguejos de couraça, tartarugas novas e cobrinhas d'água.
 **Sinais de alerta:** Pancadas secas e ritmadas ecoando nos arcos de pedra e lascas de concha espalhadas como aviso na calçada.
 **Fraqueza:** Bastão comprido apoiado na frente segura a investida frontal e um lenço agitado em cima tira a mira da bicada.
 **Espólio e risco:** O bico pesado virado em ferramenta vale bom dinheiro com artesãos, mas subestimar o tamanho da pancada rende costela trincada ou mão quebrada.
@@ -653,10 +653,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-polvo-de-papel — Polvo-Folha do Mangue
-`original: sim · mar: Grand Line · bioma: mangue · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: mangue · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** A prancha seca grudada no costado não balança com a onda; quando você se abaixa pra raspar, ela estica o braço pro pescoço.
 **Lore confirmada:** Cefalópode anfíbio que achata os tentáculos até ficar fino como folha de papel grosso ou tábuas velhas, grudando em cascos parados. Se agarra na cara de vigias distraídos e aperta com força sufocante enquanto desliza de volta à lama.
-**Ecologia:** Vive entre as raízes submersas e cascos apodrecidos dos mangues fechados da Grand Line. Captura caranguejos, pássaros desatentos e peixes de poça durante a baixa-mar.
+**Ecologia:** Vive entre as raízes submersas e cascos apodrecidos dos mangues fechados da Grande Linha. Captura caranguejos, pássaros desatentos e peixes de poça durante a baixa-mar.
 **Sinais de alerta:** Uma folha ou tábua seca que não cede à correnteza, cheiro doce de peixe cru e gotinhas de muco salgado escorrendo na borda.
 **Fraqueza:** Sal seco em abundância, lâmina curta entre os olhos ou fogo próximo forçam o bicho a soltar os tentáculos imediatamente.
 **Espólio e risco:** A carne densa rende conserva cara em portos grandes e a tinta espessa dura anos em vidro, mas um agarre no rosto em água rasa quase sempre termina em afogamento.
@@ -664,7 +664,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-morcego-de-ozonio — Morcego-de-Estalo da Fenda
-`original: sim · mar: Grand Line · bioma: vulcão · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: vulcão · tier: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Quando a noite fica quieta e a ponta do mastro começa a estalar azul, não xinga a tempestade — olha quem tá pendurado no cabo.
 **Lore confirmada:** Morcego pequeno de membrana acinzentada e orelhas largas que se carrega de estática ao voar sobre fendas vulcânicas quentes. Em grupo curto, transforma mastros úmidos e argolas de ferro em ímã para descargas secas.
 **Ecologia:** Dorme em túneis rasos de lava resfriada perto do litoral tempestuoso. Sai à noite caçando besouros de calor e mariposas que sobem nas colunas de fumaça morna.
@@ -675,7 +675,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## SEL-BST-peixe-bueiro-do-canal — Peixe-Bueiro do Canal
-`original: sim · mar: Grand Line · bioma: canal · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: canal · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Comporta nova não trava com tronco comum; quando o nível da água sobe de uma vez, tem boca cinza entupindo a passagem lá no fundo.
 **Lore confirmada:** Peixe enorme e quase cego de cabeça quadrada que engole barro, restos de madeira e caixas perdidas ao abrir a boca como funil. Não ataca por raiva, mas seu corpo maciço fecha eclusas e arrasta remadores para a sucção.
 **Ecologia:** Instala-se nas curvas fundas dos grandes canais de navegação e galerias de desvio. Alimenta-se de peixes de fundo, conchas soltas e qualquer resto orgânico trazido pela enchente.

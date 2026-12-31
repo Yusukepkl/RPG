@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## FER-SUB-bando-falcao-veteranos — Veteranos e Sobreviventes do Falcão
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Veteranos e Sobreviventes do Falcão · tier: B–SS · coleção: FERRO_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Veteranos e Sobreviventes do Falcão · tier: B–SS · coleção: FERRO_SUBCULTURAS`
 **Governo:** Companhias livres formadas por ex-mercenários divididos entre lealdade velha e desconfiança amarga.
 **Costumes:** Conferir fivelas e selas ao amanhecer, dividir ração igual na fogueira e nunca abandonar ferido em estrada aberta.
 **Crenças:** Memória orgulhosa de companheiros caídos acima de títulos nobres ou promessas de corte.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** berserk.fandom.com/wiki/Band_of_the_Hawk
 
 ## FER-SUB-midland-castelos — Castelos e Cidadelas de Midland
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Castelos e Cidadelas de Midland · tier: C–S · coleção: FERRO_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Castelos e Cidadelas de Midland · tier: C–S · coleção: FERRO_SUBCULTURAS`
 **Governo:** Monarquia em reconstrução sustentada por famílias nobres, capitães de ponte e conselhos de cidade.
 **Costumes:** Hastear bandeiras antes do sino da manhã, cobrar pedágio nas pontes e manter celeiros trancados contra saques.
 **Crenças:** Esperança tensa de recuperar paz antiga mesmo sob medo constante de novas invasões.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** berserk.fandom.com/wiki/Midland
 
 ## FER-SUB-santa-se-inquisicao — Santa Sé e Guardas do Tribunal
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Santa Sé e Guardas do Tribunal · tier: B–SS · coleção: FERRO_SUBCULTURAS`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Santa Sé e Guardas do Tribunal · tier: B–SS · coleção: FERRO_SUBCULTURAS`
 **Governo:** Ordem rígida de prelados e tribunais costeiros que vigiam portos em busca de heresias.
 **Costumes:** Sino da praça às seis, procissões silenciosas de lanterna e registros rigorosos de viajantes recém-chegados.
 **Crenças:** Fé austera de que vigiar sinais estranhos no mar mantém as muralhas livres de sombras.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** berserk.fandom.com/wiki/Kushan
 
 ## FER-SUB-ilha-dos-elfos-skellig — Refúgios de Skellig e Florestas Calmas
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Refúgios de Skellig e Florestas Calmas · tier: B–S · coleção: FERRO_SUBCULTURAS`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Refúgios de Skellig e Florestas Calmas · tier: B–S · coleção: FERRO_SUBCULTURAS`
 **Governo:** Conselho sereno de bruxas velhas, sábios e elfos ocultos por neblina doce.
 **Costumes:** Cuidar de círculos de pedra limpa, trocar ervas por silêncio e barrar navios armados na entrada.
 **Crenças:** Veneração do equilíbrio delicado entre corpo cansado, vento limpo e paz de espírito.
@@ -74,7 +74,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** berserk.fandom.com/wiki/Skellig
 
 ## FER-SUB-forjas-da-serra — Forjas Solitárias da Serra Negra
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Forjas Solitárias da Serra Negra · tier: C–A · coleção: FERRO_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Forjas Solitárias da Serra Negra · tier: C–A · coleção: FERRO_SUBCULTURAS`
 **Governo:** Pequenas oficinas familiares erguidas longe de impostos e cobranças de corte.
 **Costumes:** Martelar cedo enquanto o ar está frio, lavar ferrugem com água de poço e testar cada cabo com golpe seco.
 **Crenças:** Certeza prática de que aço bem temperado fala mais alto que discurso de lorde.
@@ -88,7 +88,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** berserk.fandom.com/wiki/Américo Bragança
 
 ## FER-SUB-cavaleiros-corrente-ferro — Escolta da Amarra Nova
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Escolta da Amarra Nova · tier: C–A · coleção: FERRO_SUBCULTURAS`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Escolta da Amarra Nova · tier: C–A · coleção: FERRO_SUBCULTURAS`
 **Governo:** Guarda cerimonial ligada à Santa Sé, dividida entre pompa nobre e desejo de coragem real.
 **Costumes:** Limpar armaduras brilhantes até reluzir, marchar em fila exata e nunca largar a guarda no cais.
 **Crenças:** Idealismo duro tentando equilibrar medo do escuro e honra de cavalaria.

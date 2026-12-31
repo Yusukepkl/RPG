@@ -1,7 +1,7 @@
 # Marcos no jogo: Conventos de Barreiras (Jujutsu)
 
 ## MARCO-2-1 — O peso da peixeira
-`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Conventos de Barreiras (Jujutsu) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** A maré baixou demais em {ilha} e deixou um cofre de cedro no lodo. Os cachorros não chegam perto.
 [mestre] **Sinal:** Uma peixeira usa um embrulho de pano velho como peso de balança. {1} vê, larga a sacola de compras e pede, com muita educação, que ninguém respire. {2} já está tirando as crianças da rua.
 [mestre] **Fim padrão 1:** O embrulho de {ilha} se abre na balança. {1} prega a coisa no balcão com três pregos, e as sombras que saíram somem nos becos antes da reza. O convento leva o resto para longe.
@@ -13,14 +13,14 @@
 [mestre] **Atrapalhar 4:** O barco sai leve e volta a pesar na metade da baía. O homem que segura o embrulho não pisca mais.
 [mestre] **Lucrar 3:** Todo mundo quer uma. {2} compra a última, cheira, olha para o bando e guarda sem dizer nada.
 [mestre] **Assistir 2:** As janelas acendem uma por uma. Uma fica escura.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":6,"key":"2-1","culture":2,"n":1,"title":"O peso da peixeira","region":"West Blue","figures":["CAN-NOBARA-KUGISAKI","CAN-PANDA"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["heat:fac-juju:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:3"]],"pior":["§Fim pior 1",["shock:ataque:4","people:fac-mn:2","heat:fac-juju:2"]],"ajudar":["§Ajudar 1","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["Abrir caminho para o barco sem nome","O convento tem memória comprida","nome","§Atrapalhar 4","paga"],"lucrar":["Vender fita benta e passagem para longe","A fita é papel de embrulho","§Lucrar 3"],"assistir":["Soltar as amarras e olhar da água","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":6,"key":"2-1","culture":2,"n":1,"title":"O peso da peixeira","region":"Mar do Oeste","figures":["CAN-NOBARA-KUGISAKI","CAN-PANDA"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["heat:fac-juju:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:3"]],"pior":["§Fim pior 1",["shock:ataque:4","people:fac-mn:2","heat:fac-juju:2"]],"ajudar":["§Ajudar 1","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["Abrir caminho para o barco sem nome","O convento tem memória comprida","nome","§Atrapalhar 4","paga"],"lucrar":["Vender fita benta e passagem para longe","A fita é papel de embrulho","§Lucrar 3"],"assistir":["Soltar as amarras e olhar da água","§Assistir 2"]}} -->
 
 ## MARCO-2-2 — A regata em silêncio
-`cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Conventos de Barreiras (Jujutsu) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Os monges de {ilha} vão fazer uma regata em que ninguém pode falar. Os remos já foram enrolados em pano.
 [mestre] **Sinal:** Vinte barcos esperam na lagoa branca, e só se ouve a água. {1} chora de emoção sem fazer barulho. Na outra margem, um sino que não devia estar ali balança na mão de alguém.
-[mestre] **Se o anterior mudou 1:** A peixeira do West Blue ganhou lugar na primeira fila.
-[mestre] **Se o anterior mudou 2:** Metade da plateia tem olheira: as noites continuam ruins no West Blue.
+[mestre] **Se o anterior mudou 1:** A peixeira do Mar do Oeste ganhou lugar na primeira fila.
+[mestre] **Se o anterior mudou 2:** Metade da plateia tem olheira: as noites continuam ruins no Mar do Oeste.
 [mestre] **Fim padrão 1:** O sino toca em {ilha} e a lagoa responde. {1} e {2} remam ao contrário para tirar os outros do meio, e {4} foge com duas relíquias. Nenhum aluno falta na contagem.
 [mestre] **Fim melhor 1:** {3} atravessa a lagoa de {ilha} antes do sino tocar. {4} larga as relíquias para salvar a própria mão, e a regata termina com festa muda.
 [mestre] **Fim pior 1:** O véu de {ilha} racha como casca de ovo. Os monges fecham o portão, e forasteiro nenhum entra.
@@ -31,10 +31,10 @@
 [mestre] **Lucrar 3:** Dois amuletos, um remo bom e um anel que ninguém a bordo aceita experimentar.
 [mestre] **Assistir 1:** Ancorar fora da lagoa e respeitar o silêncio
 [mestre] **Assistir 2:** Pela primeira vez em semanas dá para ouvir o próprio navio.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":7,"key":"2-2","culture":2,"n":2,"title":"A regata em silêncio","region":"Grand Line","figures":["CAN-AOI-TODO","CAN-YUJI-ITADORI","CAN-MAKI-ZENIN","ANT-05"],"t":{"at":"GL-402","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-juju:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:3"]],"pior":["§Fim pior 1",["shock:ataque:5","people:fac-juju:-3"]],"ajudar":["§Ajudar 1","A água da lagoa está puxando de volta","casco","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","O estranho leva um sino","nome","§Atrapalhar 4","paga"],"lucrar":["Mergulhar atrás do que caiu dos barcos","Tem coisa que caiu porque quis","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":7,"key":"2-2","culture":2,"n":2,"title":"A regata em silêncio","region":"Grande Linha","figures":["CAN-AOI-TODO","CAN-YUJI-ITADORI","CAN-MAKI-ZENIN","ANT-05"],"t":{"at":"GL-402","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-juju:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:3"]],"pior":["§Fim pior 1",["shock:ataque:5","people:fac-juju:-3"]],"ajudar":["§Ajudar 1","A água da lagoa está puxando de volta","casco","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","O estranho leva um sino","nome","§Atrapalhar 4","paga"],"lucrar":["Mergulhar atrás do que caiu dos barcos","Tem coisa que caiu porque quis","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
-## MARCO-2-3 — O barco mais lento da Grand Line
-`cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · coleção: CULTURE_MILESTONES`
+## MARCO-2-3 — O barco mais lento da Grande Linha
+`cultura: Conventos de Barreiras (Jujutsu) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Uma contadora que sabe demais vai sair de {ilha} no barco mais lento do porto. Ninguém entende por quê.
 [mestre] **Sinal:** Um barco de repolho espera carga há horas. Na proa, {1} confere o relógio e afrouxa a gravata. Encostado num poste, um homem com cicatriz na boca palita os dentes e também confere a hora: {2}.
 [mestre] **Se o anterior mudou 1:** Desde a regata, os monges mandam dois remadores com cada escolta.
@@ -50,7 +50,7 @@
 [mestre] **Lucrar 3:** Seis barcos pagam para navegar atrás do bando. Nenhum corre perigo, e todos agradecem.
 [mestre] **Assistir 1:** Tomar um café e olhar o relógio junto com eles
 [mestre] **Assistir 2:** O ponteiro anda. É só isso que acontece, e dá para suar.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":8,"key":"2-3","culture":2,"n":3,"title":"O barco mais lento da Grand Line","region":"Grand Line","figures":["CAN-KENTO-NANAMI","CAN-TOJI-FUSHIGURO","CAN-MAHITO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["ferido:CAN-KENTO-NANAMI","heat:fac-juju:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:2"]],"pior":["§Fim pior 1",["shock:ataque:4","heat:fac-gov:1","people:fac-juju:-2"]],"ajudar":["§Ajudar 1","O homem da cicatriz não faz barulho","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Quem pergunta não costuma deixar recado","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Cobrar de quem treme não faz amigo","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":8,"key":"2-3","culture":2,"n":3,"title":"O barco mais lento da Grande Linha","region":"Grande Linha","figures":["CAN-KENTO-NANAMI","CAN-TOJI-FUSHIGURO","CAN-MAHITO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["ferido:CAN-KENTO-NANAMI","heat:fac-juju:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:2"]],"pior":["§Fim pior 1",["shock:ataque:4","heat:fac-gov:1","people:fac-juju:-2"]],"ajudar":["§Ajudar 1","O homem da cicatriz não faz barulho","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Quem pergunta não costuma deixar recado","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Cobrar de quem treme não faz amigo","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-2-4 — A festa sem lanternas
 `cultura: Conventos de Barreiras (Jujutsu) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -102,7 +102,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":11,"key":"2-6","culture":2,"n":6,"title":"Os carregadores da escada","region":"Inferno","figures":["CAN-YUJI-ITADORI","CAN-SATORU-GOJO","CAN-RYOMEN-SUKUNA"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-juju:1","shock:ataque:7"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:4"]],"pior":["§Fim pior 1",["shock:ataque:9","heat:fac-juju:3","ferido:CAN-YUJI-ITADORI"]],"ajudar":["§Ajudar 1","Cada degrau pesa mais que o anterior","ferida","§Ajudar 4"],"atrapalhar":["Pegar uma das caixas para si","A caixa também escolhe","nome","§Atrapalhar 4"],"lucrar":["Desenhar a escada para vender o mapa","A escada não gosta de ser desenhada","§Lucrar 3"],"assistir":["Esperar no alto, com água e cobertor","§Assistir 2"]}} -->
 
 ## CON-MAR-01 — O Sino Rachado da Capela
-`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · figuras: CON-CAN-utahime-iori, CON-ORG-03 · coleção: CONVENTOS_MARCOS`
+`cultura: Conventos de Barreiras (Jujutsu) · região: Mar do Oeste · figuras: CON-CAN-utahime-iori, CON-ORG-03 · coleção: CONVENTOS_MARCOS`
 [mestre] **Boato:** Dizem que o sino maior de {ilha} tocou fora de hora e ninguém achou o sacristão na torre.
 [mestre] **Sinal:** O pátio de {ilha} esvazia cedo; {1} segura duas fitas de papel diante da rachadura enquanto {2} prepara o incenso grosso.
 [mestre] **Fim padrão 1:** O convento de {ilha} troca a corda e mantém vigília dupla por semanas até a neblina esfriar.
@@ -118,7 +118,7 @@
 [mestre] **Assistir 2:** Dá para sentir como o silêncio da rua muda quando um sino falha.
 
 ## CON-MAR-02 — A Revista dos Cofres de Shibuya
-`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · figuras: CON-CAN-kusakabe-atsuya, CON-ORG-09 · coleção: CONVENTOS_MARCOS`
+`cultura: Conventos de Barreiras (Jujutsu) · região: Mar do Oeste · figuras: CON-CAN-kusakabe-atsuya, CON-ORG-09 · coleção: CONVENTOS_MARCOS`
 [mestre] **Boato:** Mercadores sussurram que baús velhos saíram de {ilha} sem selo de inspeção.
 [mestre] **Sinal:** Longe da praça de {ilha}, {1} confere uma caixa escura com cara cansada enquanto {2} fecha o portão lateral.
 [mestre] **Fim padrão 1:** Parte dos amuletos volta ao depósito de {ilha}, mantendo o resto sob investigação quieta.
@@ -134,7 +134,7 @@
 [mestre] **Assistir 2:** A tensão nos olhos da guarda diz mais que qualquer jornal do dia.
 
 ## CON-MAR-03 — O Chá Frio nas Tumbas Altas
-`cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · figuras: CON-CAN-tengen, CON-ORG-14 · coleção: CONVENTOS_MARCOS`
+`cultura: Conventos de Barreiras (Jujutsu) · região: Grande Linha · figuras: CON-CAN-tengen, CON-ORG-14 · coleção: CONVENTOS_MARCOS`
 [mestre] **Boato:** Peregrinos contam que a árvore branca em {ilha} perdeu folhas no meio da estação clara.
 [mestre] **Sinal:** Monges caminham em fila muda em {ilha}; {1} responde apenas em eco baixo enquanto {2} acende velas nas lajes.
 [mestre] **Fim padrão 1:** Os selos externos de {ilha} são remendados com calma até o próximo ciclo de luas.

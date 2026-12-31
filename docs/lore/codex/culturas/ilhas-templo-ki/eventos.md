@@ -2,18 +2,18 @@
 
 ## Resumo
 - Seis ganchos de cena ligados a torneios marciais, templos suspensos, disciplina de ki, apostas limpas e escolas rivais.
-- Três eventos locais no **East Blue** e nas **Ilhas do Céu**, focados em festa juvenil, família, fé e exibição beneficente.
+- Três eventos locais no **Mar do Leste** e nas **Ilhas do Céu**, focados em festa juvenil, família, fé e exibição beneficente.
 - Dois eventos regionais nas **Ilhas do Céu** e no **Novo Mundo**, mexendo com tempestades elétricas e torneios comprados.
-- Um evento raro na **Grand Line** movido por erro de rota e orgulho ferido, sem busca por objeto nem resgate grátis.
+- Um evento raro na **Grande Linha** movido por erro de rota e orgulho ferido, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona apenas com gente original; os demais usam figuras da cultura na região-base certa.
-- Nenhum evento repete Léo Castilho no torneio do East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete Léo Castilho no torneio do Mar do Leste, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão descobre cada cena por encontro no cais, boato de taverna ou manchete no jornal do oceano.
 - Todo evento traz três caminhos com risco e preço claros, deixando a decisão inteira para o capitão.
 - Ajudar, atrapalhar ou ignorar muda prestígio nos torneios, acesso a templos do céu, bolsas de prêmio e manchetes.
-- Ranks seguem o limite de cada mar: **E–C** no East Blue, **B–S** na Grand Line, **B–SS** nas Ilhas do Céu e **A–SSS** no Novo Mundo.
+- Ranks seguem o limite de cada mar: **E–C** no Mar do Leste, **B–S** na Grande Linha, **B–SS** nas Ilhas do Céu e **A–SSS** no Novo Mundo.
 
 ## Local 1 — O juiz sumido do festival
-**Escopo:** Local · **Região:** East Blue (Porto do Sino Dourado) · **Faixa de rank:** E–C.
+**Escopo:** Local · **Região:** Mar do Leste (Porto do Sino Dourado) · **Faixa de rank:** E–C.
 
 **Envolvidos:** Dois mestres de escolas rivais do cais — **Mestre Tomé** (`ID: a definir`, rank D) e **Mestra Célia-Luz** (`ID: a definir`, rank D) — ameaçam transformar o festival anual de lutas juvenis em briga de rua porque o juiz oficial sumiu bêbado antes da final. As famílias na plateia querem ver o torneio terminar em paz.
 
@@ -41,7 +41,7 @@
 **Consequências:** Ajudar pela conversa mantém o respeito do templo e salva o laço familiar. Atrapalhar a regra fecha o Mirante para o navio por toda a temporada. Ignorar faz Silas tentar descer sozinho de noite, machucando-se na corrente de vento.
 
 ## Local 3 — Bilheteria na ilha da tartaruga
-**Escopo:** Local · **Região:** East Blue (Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C.
+**Escopo:** Local · **Região:** Mar do Leste (Ilhota do Casco de Tartaruga) · **Faixa de rank:** E–C.
 
 **Envolvidos:** **Ramiro Freitas** (rank C) e **Débora Balbino** (rank C) montaram uma exibição aberta de artes marciais na praia para arrecadar dinheiro e refazer o telhado da escola da vila. Um promotor charlatão (civil, com dois capangas rank D) trocou o cofre de doações por uma caixa cheia de pedras e corre para um bote nos fundos.
 
@@ -50,7 +50,7 @@
 **Três caminhos:**
 - **Cortar o caminho do bote e devolver o cofre antes do fim do show:** risco de luta curta com os dois capangas na rebentação; preço em roupa molhada e risco de corte leve.
 - **Avisar Débora Balbino discretamente no intervalo para que ela mesma resolva:** risco de o promotor ganhar tempo e remar para fora da enseada; preço em perseguição apressada de bote.
-- **Cobrar metade do cofre do charlatão para deixá-lo fugir:** risco de Ramiro Freitas e Débora Balbino descobrirem o rastro no cais vizinho; preço em fama péssima no East Blue, mas dinheiro fácil.
+- **Cobrar metade do cofre do charlatão para deixá-lo fugir:** risco de Ramiro Freitas e Débora Balbino descobrirem o rastro no cais vizinho; preço em fama péssima no Mar do Leste, mas dinheiro fácil.
 
 **Consequências:** Ajudar entrega o telhado novo à escola e garante comida boa e amizade dos lutadores. Atrapalhar deixa a escola alagada na próxima chuva e gera boato feio sobre o navio. Ignorar permite a fuga do golpista, obrigando a vila a fazer outra coleta no mês seguinte.
 
@@ -83,7 +83,7 @@
 **Consequências:** Ajudar limpa o torneio, mantém a bolsa intacta e gera manchete favorável no Novo Mundo. Atrapalhar derruba o prestígio da Liga e transforma a Cratera em antro de apostas sujas. Ignorar fecha o torneio no meio da final por suspeita de fraude.
 
 ## Raro 1 — Mau humor fora de rota
-**Escopo:** Raro · **Região:** Grand Line — Paraíso (porto de escala movimentado) · **Faixa de rank:** B–S no porto (visitante **SSS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
+**Escopo:** Raro · **Região:** Grande Linha — Paraíso (porto de escala movimentado) · **Faixa de rank:** B–S no porto (visitante **SSS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
 **Envolvidos:** **Vasco Caires** (Novo Mundo, rank SSS) acabou jogado fora de rota por uma corrente ascendente e atracou de péssimo humor num porto comum do Paraíso apenas para comer carne assada e esperar o casco secar. Dois capitães piratas barulhentos (rank B) zombam do tamanho dele na taverna e decidem arranjar briga.
 

@@ -2,18 +2,18 @@
 
 ## Resumo
 - Seis ganchos de cena ligados a licenças de caçador, arenas, contratos de captura, leilões e ética das guildas.
-- Três eventos locais no **East Blue** e no **West Blue**, centrados em criança perdida, torneio amador e tenda médica.
-- Dois eventos regionais na **Grand Line** e no **Novo Mundo**, mexendo com contratos trocados e leilões na Bastilha de Escória.
-- Um evento raro no **East Blue** movido por dívida antiga e engano, sem busca por objeto nem resgate grátis.
+- Três eventos locais no **Mar do Leste** e no **Mar do Oeste**, centrados em criança perdida, torneio amador e tenda médica.
+- Dois eventos regionais na **Grande Linha** e no **Novo Mundo**, mexendo com contratos trocados e leilões na Bastilha de Escória.
+- Um evento raro no **Mar do Leste** movido por dívida antiga e engano, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais trazem figuras da cultura dentro da região-base.
-- Nenhum evento repete o contrato dos Zoldyck no West Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete o contrato dos Zoldyck no Mar do Oeste, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão descobre cada gancho por encontro no cais, boato de arena ou nota no jornal do oceano.
 - Todo evento abre três caminhos com risco e preço claros, deixando a decisão inteira na mão do capitão.
 - Ajudar, atrapalhar ou ignorar altera reputação nas guildas, acesso a atendimento médico, segurança de contratos e manchetes.
-- Ranks respeitam a faixa de cada mar: **E–C** no East Blue, **E–B** no West Blue, **B–S** na Grand Line e **A–SSS** no Novo Mundo.
+- Ranks respeitam a faixa de cada mar: **E–C** no Mar do Leste, **E–B** no Mar do Oeste, **B–S** na Grande Linha e **A–SSS** no Novo Mundo.
 
 ## Local 1 — A menina do mapa riscado
-**Escopo:** Local · **Região:** East Blue (Ilha da Balança Torta) · **Faixa de rank:** E–C.
+**Escopo:** Local · **Região:** Mar do Leste (Ilha da Balança Torta) · **Faixa de rank:** E–C.
 
 **Envolvidos:** **Inês** (`ID: a definir`, avaliadora da guilda local, civil) procura a filha de nove anos que sumiu na maré baixa seguindo um mapa de brincadeira desenhado num guardanapo. Dois caçadores novatos (rank D) acharam a trilha primeiro e exigem metade das economias da mãe antes de dizer onde a garota entrou.
 
@@ -27,7 +27,7 @@
 **Consequências:** Ajudar devolve a menina antes da maré cheia e garante avaliação gratuita de tesouros na ilha. Atrapalhar ou atrasar deixa a criança presa até o amanhecer, gerando revolta dos moradores contra a guilda. Ignorar faz a mãe vender a própria casa para pagar os novatos.
 
 ## Local 2 — Luva pesada na Arena Branca
-**Escopo:** Local · **Região:** West Blue (Ilha da Arena Branca) · **Faixa de rank:** E–B.
+**Escopo:** Local · **Região:** Mar do Oeste (Ilha da Arena Branca) · **Faixa de rank:** E–B.
 
 **Envolvidos:** Na noite festiva de lutas amadoras sem aura, um veterano popular de mãos limpas (`ID: a definir`, **Vagner**, rank C) acusa o desafiante jovem (rank C) de esconder um fio de aura nas ataduras. A plateia lotada ameaça invadir o tablado e quebrar o salão inteiro se o juiz não decidir na hora.
 
@@ -41,7 +41,7 @@
 **Consequências:** Ajudar a expor a trapaça mantém a festa limpa e rende convite para lutas bem pagas. Atrapalhar destrói o salão e suspende o calendário da Arena Branca por um mês. Ignorar acaba em pancadaria geral com dezenas de feridos e patrulha dobrada no cais.
 
 ## Local 3 — A tenda do remédio de graça
-**Escopo:** Local · **Região:** West Blue (Porto da Cruz de Sal) · **Faixa de rank:** E–B.
+**Escopo:** Local · **Região:** Mar do Oeste (Porto da Cruz de Sal) · **Faixa de rank:** E–B.
 
 **Envolvidos:** **Fábio Correia** (rank C) montou uma barraca de lona no cais para tratar de graça estivadores intoxicados por peixe mal conservado. O dono da botica principal (civil, apoiado por três capangas rank D) tenta derrubar a tenda alegando concorrência ilegal.
 
@@ -55,7 +55,7 @@
 **Consequências:** Ajudar salva os estivadores e garante desconto na carga e amizade sincera de Fábio Correia. Atrapalhar fecha a tenda e espalha intoxicação pelo porto, parando o comércio por dias. Ignorar faz Fábio Correia segurar a briga no braço, mas metade dos frascos se quebra no chão.
 
 ## Regional 1 — Os envelopes trocados da guilda
-**Escopo:** Regional · **Região:** Grand Line — Paraíso (Torre do Truque e portos neutros vizinhos) · **Faixa de rank:** B–S.
+**Escopo:** Regional · **Região:** Grande Linha — Paraíso (Torre do Truque e portos neutros vizinhos) · **Faixa de rank:** B–S.
 
 **Envolvidos:** Um escrivão exausto da guilda (civil) trocou os lacres de dois contratos de captura: caçadores licenciados (rank B–A) saíram atrás de um capitão mercante inocente, enquanto um assassino procurado (rank A) recebeu aviso de rota livre. A direção da Torre do Truque quer abafar o erro antes que a licença perca valor nos portos.
 
@@ -66,7 +66,7 @@
 - **Seguir o rastro do assassino solto para cobrar o contrato real:** risco alto de emboscada em ilha vizinha contra inimigo experiente; preço em risco sério de ferida, mas pagamento dobrado.
 - **Publicar o erro no jornal do oceano para forçar revisão geral:** risco de ganhar inimizade dura da direção da Torre do Truque; preço em taxas maiores para serviços da guilda.
 
-**Consequências:** Ajudar limpa o nome do mercante e restaura a confiança nos contratos da região. Atrapalhar ou vazar o escândalo faz portos da Grand Line exigirem dupla verificação em toda licença. Ignorar resulta na captura injusta do mercante e em dois ataques do assassino na rota.
+**Consequências:** Ajudar limpa o nome do mercante e restaura a confiança nos contratos da região. Atrapalhar ou vazar o escândalo faz portos da Grande Linha exigirem dupla verificação em toda licença. Ignorar resulta na captura injusta do mercante e em dois ataques do assassino na rota.
 
 ## Regional 2 — A farsa da Bastilha de Escória
 **Escopo:** Regional · **Região:** Novo Mundo (Bastilha de Escória, `LOC-010`) · **Faixa de rank:** A–SSS.
@@ -83,9 +83,9 @@
 **Consequências:** Ajudar acalma a Bastilha e rende passe limpo nos leilões do Novo Mundo. Atrapalhar derruba o prestígio da Companhia do Albatroz Negro e encarece seguros de carga na região. Ignorar termina em tiroteio que fecha o porto neutro por uma semana inteira.
 
 ## Raro 1 — A dívida da joalheria
-**Escopo:** Raro · **Região:** East Blue (porto comercial pequeno) · **Faixa de rank:** E–C no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
+**Escopo:** Raro · **Região:** Mar do Leste (porto comercial pequeno) · **Faixa de rank:** E–C no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Beatriz Nóbrega** (Grand Line, rank S), mantendo aparência de menina mimada, entrou numa joalheria antiga para cobrar uma dívida de vinte anos de um ourives aposentado que forjou a própria morte para sumir com uma safira. Três ladrões de porto (rank C) viram a garota sozinha com bolsa cheia e decidiram cercar a porta.
+**Envolvidos:** **Beatriz Nóbrega** (Grande Linha, rank S), mantendo aparência de menina mimada, entrou numa joalheria antiga para cobrar uma dívida de vinte anos de um ourives aposentado que forjou a própria morte para sumir com uma safira. Três ladrões de porto (rank C) viram a garota sozinha com bolsa cheia e decidiram cercar a porta.
 
 **Como chega ao capitão:** Encontro na rua do mercado: um velhinho pálido implora atrás do balcão enquanto uma menina de laço no cabelo dá risada seca e três sujeitos de faca fecham a saída.
 
@@ -94,4 +94,4 @@
 - **Ajudar o ourives a negociar pagamento parcelado em trabalho:** risco de Beatriz Nóbrega testar a paciência do mediador com um empurrão nada leve; preço em assumir fiança moral pela dívida.
 - **Ficar fora da loja e comprar ferramentas boas do estoque que sobrou:** risco de a confusão derrubar a vitrine na calçada; preço em nenhum ganho de fama, mas sem ferimento.
 
-**Consequências:** Ajudar o acordo salva o ourives e deixa no porto o boato bizarro de uma "criança que rachou o balcão de mármore com um dedo". Atrapalhar termina com os três ladrões jogados no telhado vizinho e manchete assustada no East Blue. Ignorar encerra o caso em minutos: a joalheria fecha as portas e a menina embarca no primeiro pacote rumo à Grand Line.
+**Consequências:** Ajudar o acordo salva o ourives e deixa no porto o boato bizarro de uma "criança que rachou o balcão de mármore com um dedo". Atrapalhar termina com os três ladrões jogados no telhado vizinho e manchete assustada no Mar do Leste. Ignorar encerra o caso em minutos: a joalheria fecha as portas e a menina embarca no primeiro pacote rumo à Grande Linha.

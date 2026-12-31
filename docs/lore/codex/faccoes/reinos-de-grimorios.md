@@ -4,7 +4,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 
 ## GRI-FAC-esquadrao-touros-negros — Esquadra do Casco Torto
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: SS · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: SS · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Abrigar quem levou porta na cara e defender vila pobre na teimosia e no ombro.
 **Líder:** Gerson Betume e Augusto Porão
 **Territórios:** Rochedo da Esquadra do Casco Torto
@@ -13,7 +13,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Atrás da mesa virada e da bagunça diária, guardam livros velhos sobre pacto proibido e anulação de magia.
 
 ## GRI-FAC-esquadrao-alvorecer-dourado — Companhia da Maré Clara
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: S · poder militar: SS · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: S · poder militar: SS · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Guardar o reino com bota engraxada, plano em dia e nota cheia em cada travessia.
 **Líder:** Heitor Jacarandá e Murilo Alísio
 **Territórios:** Capital do Trevo Dourado
@@ -22,7 +22,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Ninguém fala no pátio, mas a rachadura da traição antiga ainda pesa em cada chamada.
 
 ## GRI-FAC-leoes-carmesins — Lanças da Brasa Curta
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: S · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: S · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Entrar primeiro na fumaça e medir gente pelo braço calejado, nunca pelo brasão do pai.
 **Líder:** Dora Basalto e a chefia veterana da casa
 **Territórios:** Capital do Trevo Dourado
@@ -31,7 +31,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Dora Basalto arrasta novato para o mato seco só para deixá-lo longe do cochicho da corte.
 
 ## GRI-FAC-aguias-de-prata — Casa do Espigão Fino
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: S · poder militar: S · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: S · poder militar: S · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Postura limpa, defesa firme do trono e nome da casa guardado a sete chaves.
 **Líder:** Álvaro Enseada
 **Territórios:** Capital do Trevo Dourado
@@ -58,7 +58,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Metade da turma já largou a ideia de acerto de contas e só quer plantar em sossego longe das torres.
 
 ## GRI-FAC-guarda-das-comportas — Guarda das Comportas Baixas
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: S · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: S · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Regular eclusas, diques e canais com runa gravada no lodo e prancha curta, trabalhando ao lado da Patrulha das Águas Limpas sem deixar esquadrão de fora ditar o preço da água.
 **Líder:** Bento Roda-d'Água e a mestra de eclusa Alzira Breu
 **Territórios:** Diques baixos do Átrio das Águas de Copas e comportas do Templo Submerso da Corrente
@@ -67,16 +67,16 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** As comportas de pedra do templo não desviam só correnteza; elas seguram uma fenda antiga de água fervente que cozinha casco em minutos se alguém mexer nas travas.
 
 ## GRI-FAC-mesa-dos-faroleiros — Mesa dos Faroleiros de Mana
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: B · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: B · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Limpar lentes, trocar pedras rachadas e manter cada farol aceso na costa, cobrando taxa justa para qualquer barco cruzar a neblina inteiro.
 **Líder:** Engenheira Cíntia Maré e o velho faroleiro Geraldo Vidro
 **Territórios:** Faróis costeiros da Capital do Trevo Dourado, Ilha das Duas Torres e postos da Zona de Mana Grande
 **Inimigos:** Piratas de sinal falso, cobradores que desviam pedra boa e barcos da Três Cadeados de Gelo.
 **Fonte:** criação do jogo
-[mestre] **Segredos:** Metade das torres altas depende de recibos assinados para banqueiros da corte, e a mesa só mantém os lampiões acesos porque compra pedra reaproveitada de vendedores do West Blue.
+[mestre] **Segredos:** Metade das torres altas depende de recibos assinados para banqueiros da corte, e a mesa só mantém os lampiões acesos porque compra pedra reaproveitada de vendedores do Mar do Oeste.
 
 ## GRI-FAC-sindicato-da-poeira-clara — Sindicato da Poeira Clara
-`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: B · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: B · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Tirar cristal da rocha viva com ventilação limpa e parada de turno sempre que o teto estala, recusando a bota curta dos generais da mina.
 **Líder:** Capataz Ramiro Picareta e a operária Lúcia Estopa
 **Territórios:** Galerias baixas das Minas de Cristal e alojamentos de encosta perto da Torre do Trevo Rachado
@@ -94,16 +94,16 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** As boticárias deixam vasos de erva falsa nas bordas do bosque para distrair saqueador enquanto as cartas de navegação verdadeiras descem em boias ocas pelo rio.
 
 ## GRI-FAC-liga-da-cola-fria — Liga da Cola Fria
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: C · poder militar: D · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: C · poder militar: D · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Salvar carta náutica, livro de feira e diário de bordo do mofo e da tesoura de censor usando agulha firme, cera de vela e prensa seca.
 **Líder:** Odair Mesquita e os mestres de prensa
 **Territórios:** Trapiches e sótãos da Escarpa das Três Bibliotecas
 **Inimigos:** Censores de brasão limpo, traça de porão e umidade de temporal.
 **Fonte:** criação do jogo
-[mestre] **Segredos:** Debaixo das capas grossas de almanaques de pesca, a liga costura mapas de enseada secreta usados por desertores sem mana que atravessam para o West Blue.
+[mestre] **Segredos:** Debaixo das capas grossas de almanaques de pesca, a liga costura mapas de enseada secreta usados por desertores sem mana que atravessam para o Mar do Oeste.
 
 ## GRI-FAC-forja-do-ferro-mudo — Forja do Ferro Mudo
-`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · poder econômico: C · poder militar: B · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Reinos de Grimórios (Black Clover) · poder econômico: C · poder militar: B · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Bater cunha, corrente e chapão opaco de ferro grosso para marinheiro que não nasceu com brilho na mão ter chance em briga de cais.
 **Líder:** Mestre Gilberto Bigorna
 **Territórios:** Galpões de carvão nos fundos da Torre do Trevo Rachado e oficinas móveis no Porto das Flores de Mana
@@ -112,7 +112,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** O ferro opaco vendido aos estaleiros não anula feitiço sozinho, mas recebe têmpera em pó de escória fria recolhida por barqueiros pagos a peso de sal perto da Fenda Profunda.
 
 ## GRI-FAC-armada-do-folha-seca — Armada do Folha Seca
-`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: C · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: C · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Garantir que saca de farinha chegue seca e com peso justo ao comprador, nem que precise empurrar a barcaça com brisa curta de grimório surrado.
 **Líder:** Iolanda Bastos e a mesa de moleiros da bacia
 **Territórios:** Baía do Forno Doce, canais de trigo e trapiches de ensacamento
@@ -121,7 +121,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Os barqueiros mantêm um paiol sem registro no meio do mangue onde escondem sementes de centeio forte e deixam pão quente para famílias barradas na capital.
 
 ## GRI-FAC-irmandade-do-giz-branco — Irmandade do Giz Branco
-`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · poder econômico: D · poder militar: B · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Reinos de Grimórios (Black Clover) · poder econômico: D · poder militar: B · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Riscar o chão antes de pisar nele, testar cada viga com bastão e cobrar barato só de quem respeita a marca no corredor.
 **Líder:** Breno Escriba e a decana Vanda Compasso
 **Territórios:** Postos avançados nas galerias altas das Minas de Cristal e pontes da Ilha das Duas Torres
@@ -130,13 +130,13 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Os riscos de giz em forma de anzol quebrado não indicam pedra solta, e sim pontos onde a mana vaza do subsolo e derruba tocha sem avisar.
 
 ## GRI-FAC-conselho-da-capa-virada — Conselho da Capa Virada
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: C · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: A · poder militar: C · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Emprestar moeda seca para esquadrão endividado, leilão de relíquia e carga de trigo, cobrando o retorno em voto e rota livre.
 **Líder:** Aurino Sinete, Berenice Cofre e Lázaro Pauta
 **Territórios:** Casas de escrita no cais alto da Capital do Trevo Dourado
 **Inimigos:** Lanças da Brasa Curta, reformadores das bibliotecas e capitães teimosos que queimam nota de cobrança.
 **Fonte:** criação do jogo
-[mestre] **Segredos:** Os três sócios compram em silêncio cargas de ferro grosso e piche do West Blue para revender aos dois lados sempre que a briga entre torres fecha uma passagem.
+[mestre] **Segredos:** Os três sócios compram em silêncio cargas de ferro grosso e piche do Mar do Oeste para revender aos dois lados sempre que a briga entre torres fecha uma passagem.
 
 ## GRI-FAC-remo-de-neve-e-pinho — Remo de Neve e Pinho
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · poder econômico: D · poder militar: B · coleção: GRIMORIOS_FACCOES`
@@ -157,7 +157,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Os devotos de Osvaldo já não acreditam nas promessas de vida longa do líder; quase metade só quer manter o negócio das pedras vivas para pagar o resgate de parentes presos em terra seca.
 
 ## GRI-FAC-guilda-do-prumo-torto — Guilda do Prumo Torto
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: C · coleção: GRIMORIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · poder econômico: B · poder militar: C · coleção: GRIMORIOS_FACCOES`
 **Ideologia:** Erguer doca que balança sem partir, porque mar em ebulição não respeita esquadro de palácio nem parede de pedra chata.
 **Líder:** Mestra de obra Nair Sarrafo
 **Territórios:** Plataformas flutuantes na beira da Zona de Mana Grande e oficinas de calafeto na Vila de Hage

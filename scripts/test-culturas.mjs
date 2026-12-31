@@ -255,8 +255,8 @@ t('CU-18: todo evento abre, mostra sinal limpo e responde a cada escolha', () =>
 
 t('CU-19: no passo de cena os eventos aparecem com folga, na ilha certa, e nenhum se repete', () => {
   const r = run(boot(), `
-    H.start('CU-19', { crew: [] }); H.quiet(); const own = islandsOfRegion('West Blue').find(i => cultureIndexOf(i) === 11 && !H.CE.schedule().some(m => m.code === i.code)); H.go(own.code); const seen = [];
-    for (let n = 10; n < 150; n++) { state.meta.sceneNumber = n; const id = H.CE.sceneTick(n); if (id) { const e = CULTURE_EVENTS.find(x => x.id === id); seen.push([n, id, e.scope, e.culture, e.regions.includes('West Blue')]); } }
+    H.start('CU-19', { crew: [] }); H.quiet(); const own = islandsOfRegion('Mar do Oeste').find(i => cultureIndexOf(i) === 11 && !H.CE.schedule().some(m => m.code === i.code)); H.go(own.code); const seen = [];
+    for (let n = 10; n < 150; n++) { state.meta.sceneNumber = n; const id = H.CE.sceneTick(n); if (id) { const e = CULTURE_EVENTS.find(x => x.id === id); seen.push([n, id, e.scope, e.culture, e.regions.includes('Mar do Oeste')]); } }
     return seen;`);
   assert.ok(r.length >= 5, 'poucos eventos: ' + r.length);
   r.forEach(([, id, scope, c, region]) => { assert.equal(region, true, id); if (scope === 'local' || scope === 'festa') assert.equal(c, 11); });
@@ -267,7 +267,7 @@ t('CU-19: no passo de cena os eventos aparecem com folga, na ilha certa, e nenhu
 
 t('CU-20: festa tem calendário: abre alguns dias, volta no ciclo seguinte e anima o bando', () => {
   const r = run(boot(), `
-    H.start('CU-20', { crew: [] }); H.quiet(); const e = CULTURE_EVENTS.find(x => x.scope === 'festa' && x.regions[0] === 'West Blue'); const seed = state.meta.campaignSeed; const open = []; for (let d = 1; d <= 120; d++) if (cultureFestaOpen(seed, e.id, d)) open.push(d);
+    H.start('CU-20', { crew: [] }); H.quiet(); const e = CULTURE_EVENTS.find(x => x.scope === 'festa' && x.regions[0] === 'Mar do Oeste'); const seed = state.meta.campaignSeed; const open = []; for (let d = 1; d <= 120; d++) if (cultureFestaOpen(seed, e.id, d)) open.push(d);
     H.event(e.id); state.crewMorale.morale = 50; const x = H.CE.actOnEvent('b'); return { open, x: x.ok, morale: state.crewMorale.morale, host: UVP_NPC_ENGINE.findKnown(e.figures[0]) !== null };`);
   assert.equal(r.open.length, 10); assert.ok(r.open.includes(r.open[0] + 60)); assert.equal(r.x, true); assert.equal(r.morale, 56); assert.equal(r.host, true);
 });
@@ -292,7 +292,7 @@ t('CU-22: o fim do marco é contado na cena de quem estava lá, uma vez só', ()
 
 t('CU-23: na crise do arco 5 a ilha só tem um assunto', () => {
   const r = run(boot(), `
-    H.start('CU-23', { crew: [] }); H.quiet(); const k = H.first(); H.eve(k); const before = Boolean(H.CE.milestoneHere()); H.scene(); const A = H.A(); const keep = [A.phase, A.stage]; A.stage = { code: state.islandCode, name: 'X', region: 'Grand Line' }; A.phase = 'crise'; const during = H.CE.milestoneHere(); const ev = H.CE.sceneTick(state.meta.sceneNumber + 50); A.phase = keep[0]; A.stage = keep[1]; return { before, during, ev };`);
+    H.start('CU-23', { crew: [] }); H.quiet(); const k = H.first(); H.eve(k); const before = Boolean(H.CE.milestoneHere()); H.scene(); const A = H.A(); const keep = [A.phase, A.stage]; A.stage = { code: state.islandCode, name: 'X', region: 'Grande Linha' }; A.phase = 'crise'; const during = H.CE.milestoneHere(); const ev = H.CE.sceneTick(state.meta.sceneNumber + 50); A.phase = keep[0]; A.stage = keep[1]; return { before, during, ev };`);
   assert.deepEqual(r, { before: true, during: null, ev: null });
 });
 
@@ -300,7 +300,7 @@ t('CU-24: cultura amiga ajuda no arco 5: o casco sofre menos na fuga e ela dá u
   const go = (bond) => run(boot(), `
     H.start('CU-24', {}); H.quiet(); H.toCrisis(); const c = cultureIndexOf(ALL_ISLANDS.find(i => i.code === state.islandCode)); H.C().bonds[c] = ${bond};
     const act = H.beats().climax ? (H.beats().climax[0].id || H.beats().climax[0]) : climaxActsFor(H.A().typeId)[0].id; const x = UVP_ARCS.climax(act); let th = H.beats(); if (H.A().pendingThird) UVP_ARCS.chooseThird(H.A().pendingThird[0]); const e = UVP_ARCS.escape(H.beats().escape[0].code);
-    const wear = H.A().escape && H.A().escape.wear; state.enginesV6.voyage.active = null; const isl = islandsOfRegion('Grand Line').find(i => cultureIndexOf(i) === c && i.code !== H.A().stage.code); H.go(isl.code); const b = H.beats(); const seek = b.truth && b.truth.source === 'cultura' ? UVP_ARCS.seekTruth() : null;
+    const wear = H.A().escape && H.A().escape.wear; state.enginesV6.voyage.active = null; const isl = islandsOfRegion('Grande Linha').find(i => cultureIndexOf(i) === c && i.code !== H.A().stage.code); H.go(isl.code); const b = H.beats(); const seek = b.truth && b.truth.source === 'cultura' ? UVP_ARCS.seekTruth() : null;
     return { x: x.ok, e: e.ok, wear, storm: H.A().escape && H.A().escape.storm, truth: b.truth && b.truth.source, seek: seek && [seek.ok, seek.prose], score: H.A().truth.score };`);
   const cold = go(0); const warm = go(4);
   assert.equal(cold.x && cold.e && warm.x && warm.e, true, JSON.stringify([cold, warm]));

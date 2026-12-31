@@ -6,7 +6,7 @@
 [mestre] **Escolha A 4:** A menina está numa pedra alta, guardando um tesouro de conchas. Aceita dividir, se carregarem no colo.
 [mestre] **Escolha B 4:** Eles sabem mesmo o caminho. Na volta, um deles devolve a parte dele à mãe, sem jeito.
 [mestre] **Escolha C 4:** Trinta tochas, trinta moedas. Uma delas acha a menina.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":30,"id":"EVC-031","culture":5,"scope":"local","title":"A menina do mapa","regions":["East Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Entrar nas grutas antes da maré","A água sobe depressa ali","ferida","§Escolha A 4",2,["paz"]],"b":["Pagar os dois para irem junto","Podem sumir na primeira curva","moedas","§Escolha B 4",1],"c":["Vender tochas a quem está procurando","A mãe está sem nada nas mãos","","§Escolha C 4",-1,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":30,"id":"EVC-031","culture":5,"scope":"local","title":"A menina do mapa","regions":["Mar do Leste"],"figures":[],"t":{"sinal":"§Sinal","a":["Entrar nas grutas antes da maré","A água sobe depressa ali","ferida","§Escolha A 4",2,["paz"]],"b":["Pagar os dois para irem junto","Podem sumir na primeira curva","moedas","§Escolha B 4",1],"c":["Vender tochas a quem está procurando","A mãe está sem nada nas mãos","","§Escolha C 4",-1,["paga"]]}} -->
 
 ## EVC-032 — Atadura pesada
 `cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
@@ -14,7 +14,7 @@
 [mestre] **Escolha A 4:** A atadura brilha no escuro. O rapaz, vermelho, diz que só queria que o pai visse. O velho o chama para treinar.
 [mestre] **Escolha B 4:** A banca enche, e o tablado cai. O bando sai com o dinheiro e uma cadeira presa no pescoço de alguém.
 [mestre] **Escolha C 4:** Passam pelo convés do bando, que perde a pintura da amurada para um desenho de luvas.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":31,"id":"EVC-032","culture":5,"scope":"local","title":"Atadura pesada","regions":["West Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Subir e desenrolar a atadura","O rapaz tem outra mão","ferida","§Escolha A 4",2,["paz"]],"b":["Aceitar aposta enquanto ninguém decide","Perdedor também sabe subir no tablado","","§Escolha B 4",-2,["paga"]],"c":["Tirar as crianças da primeira fila","Copo não tem mira","casco","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":31,"id":"EVC-032","culture":5,"scope":"local","title":"Atadura pesada","regions":["Mar do Oeste"],"figures":[],"t":{"sinal":"§Sinal","a":["Subir e desenrolar a atadura","O rapaz tem outra mão","ferida","§Escolha A 4",2,["paz"]],"b":["Aceitar aposta enquanto ninguém decide","Perdedor também sabe subir no tablado","","§Escolha B 4",-2,["paga"]],"c":["Tirar as crianças da primeira fila","Copo não tem mira","casco","§Escolha C 4",1]}} -->
 
 ## EVC-033 — A tenda de graça
 `cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
@@ -22,7 +22,7 @@
 [mestre] **Escolha A 4:** A tenda fica em pé, o capitão mais ou menos. {1} costura o corte reclamando que assim não ganha dinheiro nunca.
 [mestre] **Escolha B 4:** Esfregam o convés duas vezes. {1} deixa um vidro de remédio e uma conta de zero moedas, assinada.
 [mestre] **Escolha C 4:** A lona cai. Um estivador verde anota o nome do navio com a mão tremendo.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":32,"id":"EVC-033","culture":5,"scope":"local","title":"A tenda de graça","regions":["West Blue"],"figures":["CAN-LEORIO-PARADINIGHT"],"t":{"sinal":"§Sinal","a":["Ficar entre os três e a tenda","Eles ocupam a rua toda","ferida","§Escolha A 4",2,["paz"]],"b":["Emprestar o convés como enfermaria","Peixe estragado é o que é","dia","§Escolha B 4",1],"c":["Derrubar a lona para o boticário","A fila está fraca, não cega","nome","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":32,"id":"EVC-033","culture":5,"scope":"local","title":"A tenda de graça","regions":["Mar do Oeste"],"figures":["CAN-LEORIO-PARADINIGHT"],"t":{"sinal":"§Sinal","a":["Ficar entre os três e a tenda","Eles ocupam a rua toda","ferida","§Escolha A 4",2,["paz"]],"b":["Emprestar o convés como enfermaria","Peixe estragado é o que é","dia","§Escolha B 4",1],"c":["Derrubar a lona para o boticário","A fila está fraca, não cega","nome","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-034 — Envelopes trocados
 `cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
@@ -30,7 +30,7 @@
 [mestre] **Escolha A 4:** O primeiro tiro é na vela. O segundo não vem, porque alguém enfim abriu o envelope. O mercador abraça até o mastro.
 [mestre] **Escolha B 4:** Sai na capa. O escrivão perde o emprego e o mercador perde mais um dia.
 [mestre] **Escolha C 4:** Ele passa a noite vestido de peixeira. Passa bem, dizem.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":33,"id":"EVC-034","culture":5,"scope":"regional","title":"Envelopes trocados","regions":["Grand Line"],"figures":[],"t":{"sinal":"§Sinal","a":["Alcançar os caçadores e mostrar o erro","Eles atiram antes de ler","casco","§Escolha A 4",2,["paz"]],"b":["Vender a história ao jornal","A guilda lê jornal","nome","§Escolha B 4",-1,["paga"]],"c":["Pedir ao porto que esconda o mercador","O porto quer saber por quê","dia","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":33,"id":"EVC-034","culture":5,"scope":"regional","title":"Envelopes trocados","regions":["Grande Linha"],"figures":[],"t":{"sinal":"§Sinal","a":["Alcançar os caçadores e mostrar o erro","Eles atiram antes de ler","casco","§Escolha A 4",2,["paz"]],"b":["Vender a história ao jornal","A guilda lê jornal","nome","§Escolha B 4",-1,["paga"]],"c":["Pedir ao porto que esconda o mercador","O porto quer saber por quê","dia","§Escolha C 4",1]}} -->
 
 ## EVC-035 — A joia que era vidro
 `cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
@@ -46,24 +46,24 @@
 [mestre] **Sinal:** {1}, de laço e vestido, cobra uma dívida antiga de um joalheiro que se dizia morto. Ele está branco. Na porta, três ladrões veem uma menina sozinha e se acham com sorte.
 [mestre] **Escolha A 4:** Riem, e acertam o capitão. {1} suspira. O telhado do vizinho ganha três ladrões.
 [mestre] **Escolha B 4:** {1} dá um empurrãozinho no mediador, que descobre onde fica a parede. Aceita o acordo.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":35,"id":"EVC-036","culture":5,"scope":"raro","title":"A dívida da menina de laço","regions":["East Blue"],"figures":["CAN-BISCUIT-KRUEGER"],"t":{"sinal":"§Sinal","a":["Avisar os ladrões para irem embora","Eles vão rir do aviso","ferida","§Escolha A 4",2],"b":["Propor que ele pague trabalhando","Ela testa quem fala em nome dos outros","dia","§Escolha B 4",1],"c":["Ajudar os ladrões","É só uma menina","ferida","Não é só uma menina.",-2]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":35,"id":"EVC-036","culture":5,"scope":"raro","title":"A dívida da menina de laço","regions":["Mar do Leste"],"figures":["CAN-BISCUIT-KRUEGER"],"t":{"sinal":"§Sinal","a":["Avisar os ladrões para irem embora","Eles vão rir do aviso","ferida","§Escolha A 4",2],"b":["Propor que ele pague trabalhando","Ela testa quem fala em nome dos outros","dia","§Escolha B 4",1],"c":["Ajudar os ladrões","É só uma menina","ferida","Não é só uma menina.",-2]}} -->
 
 ## EVC-083 — Feira do Peso Limpo
 `cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** Balanças polidas e fitas azuis. Hoje ninguém rouba no peso, ou pelo menos ninguém confessa. {1} apalpa os bolsos pela quarta vez: sumiu o peso menor da balança mestra.
 [mestre] **Escolha A 4:** Está no bolso de um menino, que queria saber quanto pesa um segredo. {1} deixa ele pesar.
 [mestre] **Escolha B 4:** O bando descobre que o chapéu do capitão pesa mais que o gato do navio vizinho.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":82,"id":"EVC-083","culture":5,"scope":"festa","title":"Feira do Peso Limpo","regions":["East Blue"],"figures":["PESSOA-CELIO-FURTADO"],"t":{"sinal":"§Sinal","a":["Procurar o peso pela feira","Todo mundo tem um palpite","dia","§Escolha A 4",1],"b":["Pesar alguma coisa inútil","Moeda raspada aqui sai caro","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":82,"id":"EVC-083","culture":5,"scope":"festa","title":"Feira do Peso Limpo","regions":["Mar do Leste"],"figures":["PESSOA-CELIO-FURTADO"],"t":{"sinal":"§Sinal","a":["Procurar o peso pela feira","Todo mundo tem um palpite","dia","§Escolha A 4",1],"b":["Pesar alguma coisa inútil","Moeda raspada aqui sai caro","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## EVC-084 — Noite das Fichas de Lata
 `cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** Hoje o prêmio é ficha de lata e milho com manteiga. Tem braço de ferro e corrida de saco. {1} põe pano molhado na testa de um campeão de saco e pergunta se alguém tem gelo.
 [mestre] **Escolha A 4:** O gelo resolve três galos e uma briga de casal.
 [mestre] **Escolha B 4:** O capitão cai na segunda passada. A criança que ganha oferece uma revanche.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":83,"id":"EVC-084","culture":5,"scope":"festa","title":"Noite das Fichas de Lata","regions":["West Blue"],"figures":["PESSOA-MONICA-BRAGA"],"t":{"sinal":"§Sinal","a":["Trazer o gelo da despensa","O peixe do bando vai reclamar","comida","§Escolha A 4",1],"b":["Entrar na corrida de saco","Sem arma e sem poder no pátio","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":83,"id":"EVC-084","culture":5,"scope":"festa","title":"Noite das Fichas de Lata","regions":["Mar do Oeste"],"figures":["PESSOA-MONICA-BRAGA"],"t":{"sinal":"§Sinal","a":["Trazer o gelo da despensa","O peixe do bando vai reclamar","comida","§Escolha A 4",1],"b":["Entrar na corrida de saco","Sem arma e sem poder no pátio","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## CAC-EV-01 — Peixe na Folha no Trapiche
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: East Blue · tipo: encontro · figuras: CAC-ORG-01 · coleção: CACADORES_EVENTOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Leste · tipo: encontro · figuras: CAC-ORG-01 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Fumaça cheirosa sobe da brasa simples em {ilha} enquanto {1} convida viajantes a dividir peixe fresco.
 [mestre] **Escolha A 1:** Aceitar um prato e contar uma história curta do mar
 [mestre] **Escolha A 4:** O almoço animado anima o cais e rende dicas sobre ventos.
@@ -73,7 +73,7 @@
 [mestre] **Escolha C 4:** A mesa ri sem raiva mas o prato acaba indo para outro.
 
 ## CAC-EV-02 — Cachimbo e Vento na Torre
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: encontro · figuras: CAC-CAN-morel-mackernasey · coleção: CACADORES_EVENTOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · tipo: encontro · figuras: CAC-CAN-morel-mackernasey · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Encostado na grade alta de {ilha}, {1} observa as velas lá embaixo soprando anéis leves de fumaça.
 [mestre] **Escolha A 1:** Perguntar sobre correntes seguras antes de abrir mapa
 [mestre] **Escolha A 4:** A conversa calma entrega um atalho útil de verdade.
@@ -83,7 +83,7 @@
 [mestre] **Escolha C 4:** A risada grossa devolve o desafio em voz calma.
 
 ## CAC-EV-03 — Corda de Costura no Beco
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: encontro · figuras: CAC-CAN-machi-komacine · coleção: CACADORES_EVENTOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Oeste · tipo: encontro · figuras: CAC-CAN-machi-komacine · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Sob o toldo cinzento de {ilha}, {1} costura rapidamente uma mochila rasgada sem olhar para os lados.
 [mestre] **Escolha A 1:** Esperar em silêncio até o último ponto fechar
 [mestre] **Escolha A 4:** A postura quieta evita atrito e rende resposta franca.
@@ -113,7 +113,7 @@
 [mestre] **Escolha C 4:** A cabeça pesa em tontura longa atrasando a fuga.
 
 ## CAC-EV-06 — Túnel Frágil no Palácio
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: zona_perigosa · figuras: CAC-ORG-19 · coleção: CACADORES_EVENTOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · tipo: zona_perigosa · figuras: CAC-ORG-19 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Poeira fina desce do teto rachado em {ilha}; {1} avisa que qualquer grito pode soltar pedras.
 [mestre] **Escolha A 1:** Avançar em silêncio marcando o chão com giz
 [mestre] **Escolha A 4:** A retirada sai limpa sem acordar nada no escuro.
@@ -133,7 +133,7 @@
 [mestre] **Escolha C 4:** O estrondo atrai sombra rápida forçando fuga dura.
 
 ## CAC-EV-08 — Terno Limpo na Chuva
-`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: encontro · figuras: CAC-CAN-knuckle-bine · coleção: CACADORES_EVENTOS`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Oeste · tipo: encontro · figuras: CAC-CAN-knuckle-bine · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Debaixo da marquise molhada em {ilha}, {1} seca um filhote de cão dentro do casaco resmungando carinho.
 [mestre] **Escolha A 1:** Oferecer pano seco e espaço sob o toldo
 [mestre] **Escolha A 4:** A generosidade arranca um sorriso sincero e amizade fácil.
@@ -143,7 +143,7 @@
 [mestre] **Escolha C 4:** A resposta dura lembra que coragem e coração andam juntos.
 
 ## CAC-EV-09 — O selo que não seca
-`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: East Blue · tipo: encontro · figuras: CAC-ORG-05 · coleção: CACADORES_EVENTOS`
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Leste · tipo: encontro · figuras: CAC-ORG-05 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** A fila de carga em {ilha} trava porque a tinta do carimbo borra na prancheta de {1} toda vez que a brisa traz salmoura. Um mercador impaciente empurra o balcão exigindo despacho sem conferência.
 [mestre] **Escolha A 1:** Segurar o toldo contra o vento e secar as folhas com brasa baixa
 [mestre] **Escolha A 4:** O carimbo firma no papel seco e o mercador perde a desculpa; {1} agradece apontando quais caixas guardam fundo falso.
@@ -153,7 +153,7 @@
 [mestre] **Escolha C 4:** A água mata a sede do convés, porém o erro vira conversa de trapiche e encarece o próximo frete de madeira.
 
 ## CAC-EV-10 — O gongo sem juiz
-`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: festa · figuras: CAC-ORG-09 · coleção: CACADORES_EVENTOS`
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Oeste · tipo: festa · figuras: CAC-ORG-09 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Estalos de festa enchem o pátio de {ilha}, mas o torneio do bairro para porque {1} perdeu o apito de latão entre os bancos cheios. Os lutadores já trocam empurrões na borda do tablado.
 [mestre] **Escolha A 1:** Pedir silêncio no tablado e usar uma panela de cobre como gongo
 [mestre] **Escolha A 4:** A plateia cai na risada com o som rouco, a disputa abre limpa e a noite rende ceia farta para o bando.
@@ -163,7 +163,7 @@
 [mestre] **Escolha C 4:** Um esbarrão vira queda feia na tábua solta; a algazarra morre cedo, mas o braço sai dolorido pela noite toda.
 
 ## CAC-EV-11 — As caixas da sucata molhada
-`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: crise · figuras: CAC-ORG-14 · coleção: CACADORES_EVENTOS`
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Mar do Oeste · tipo: crise · figuras: CAC-ORG-14 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Água salgada invade o porão da oficina em {ilha} enquanto {1} tenta erguer fardos de aço temperado e cabos de gancho. A maré já lambe o batente do galpão vizinho.
 [mestre] **Escolha A 1:** Montar corrente de mãos para levar os fardos até o jirau seco
 [mestre] **Escolha A 4:** As costas reclamam e a roupa ensopa, mas a forja se salva inteira e {1} tempera uma ferramenta gasta de graça.
@@ -173,7 +173,7 @@
 [mestre] **Escolha C 4:** O metal limpo entra na bolsa, porém os vizinhos batem a porta quando o bando cruza o trapiche no dia seguinte.
 
 ## CAC-EV-12 — Copo de folha no balcão
-`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: encontro · figuras: CAC-ORG-21 · coleção: CACADORES_EVENTOS`
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · tipo: encontro · figuras: CAC-ORG-21 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** Num canto quieto de {ilha}, {1} põe um copo com folha seca diante de um rapaz tenso que não para de esfregar os dedos. Curiosos param o trago para bisbilhotar.
 [mestre] **Escolha A 1:** Pedir um copo igual para desviar os olhares da taverna
 [mestre] **Escolha A 4:** A conversa quebra o suor frio do novato; {1} solta em voz baixa um conselho seco sobre fôlego e paciência.
@@ -183,7 +183,7 @@
 [mestre] **Escolha C 4:** A água molha a tábua e a risada seca na boca; o olhar frio de {1} fecha o papo antes do próximo gole.
 
 ## CAC-EV-13 — Silêncio seco na clareira
-`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: zona_perigosa · figuras: CAC-ORG-25 · coleção: CACADORES_EVENTOS`
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grande Linha · tipo: zona_perigosa · figuras: CAC-ORG-25 · coleção: CACADORES_EVENTOS`
 [mestre] **Sinal:** O zumbido dos insetos morre de golpe na trilha de {ilha}; {1} trava com o vidro de amostra no alto e aponta o capim dobrado contra a direção do vento.
 [mestre] **Escolha A 1:** Recuar devagar pelo barro firme cobrindo o cheiro com folha amassada
 [mestre] **Escolha A 4:** O bando alcança o bote sem erguer poeira nem despertar a fera, trazendo uma muda intacta e fôlego sobrando.

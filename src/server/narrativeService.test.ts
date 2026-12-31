@@ -140,7 +140,7 @@ test('generateAiNarration calls Interactions API contract with gemini-helium + s
     {
       captainName: 'Kairo',
       location: 'Enseada da Bruma Serena',
-      sea: 'East Blue',
+      sea: 'Mar do Leste',
       worldDay: 3,
       sceneNumber: 2,
       liveNpcNames: ['Mestre Daro'],

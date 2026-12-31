@@ -1319,7 +1319,7 @@ function speakActiveSceneOrOpening() {
     const count = playSceneAudioQueue();
     return count > 0;
   }
-  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'East Blue', sea: 'East Blue' });
+  const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'Mar do Leste', sea: 'Mar do Leste' });
   const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
   const raw = sc
     ? `${sc.title || 'Cena atual'}. ${sc.premise || ''}`

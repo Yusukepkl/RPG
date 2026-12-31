@@ -1,7 +1,7 @@
 # Códex de Poder: Reinos de Grimórios & Torres (Mana, Grimório e Anti-Magia)
 
 ## Resumo
-- Cultura de reinos continentais, castelos e esquadrões na **Grand Line**, com presença no **West Blue** e no **Novo Mundo**.
+- Cultura de reinos continentais, castelos e esquadrões na **Grande Linha**, com presença no **Mar do Oeste** e no **Novo Mundo**.
 - **Mana** flui na natureza e dentro das pessoas como poder mágico (`maryoku`), canalizado por um **Grimório** ligado à alma.
 - Quase todo mago nasce com **um único atributo** (Fogo, Água, Vento, Terra, derivados ou raros como Espaço, Tempo e Trevas) e molda formas variadas.
 - Aos quinze anos o mago recebe o grimório numa Torre; páginas novas surgem com treino, amadurecimento e crises de vida ou morte.
@@ -24,7 +24,7 @@ A **Anti-Magia (`Anchi Mahō`)** é uma energia oposta à mana, nascida do ódio
 
 A **Mana Negativa** origina a **Magia Proibida**: puxa energia do submundo (`[adaptação]` neste oceano, das profundezas sob o Portal do Inferno) para quebrar limites normais da magia, como regeneração extrema e maldições quase inquebráveis. O preço é permanente: mancha corpo, alma e magia, fazendo brotar chifres negros (**Weg**) em humanos que abusam dela.
 
-`[adaptação]` **Neste oceano:** os reinos de grimórios prosperam em ilhas continentais da Grand Line e do West Blue, onde o livro define status social e empurra plebeus e renegados para o mar.
+`[adaptação]` **Neste oceano:** os reinos de grimórios prosperam em ilhas continentais da Grande Linha e do Mar do Oeste, onde o livro define status social e empurra plebeus e renegados para o mar.
 
 ## Técnicas — Fundamentos, Runas e Magia de Campo
 `[adaptação]` Ranks de **E a SSS** traduzidos dos Estágios Mágicos (9 ao 0, Arcano e Santo) para `mapa-e-ilhas.md`.
@@ -56,9 +56,9 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 |---|---|---|---|
 | **1** | Desperto | Pele de Mana instável, projétil simples e primeiras páginas do grimório (ou uso bruto de lâmina de Anti-Magia). | Meses após receber o grimório; muita mana sem controle dificulta a mira. |
 | **2** | Treinado | Armas encantadas, cúpulas, voo em vassoura e controle estável em uma ou duas formas mágicas. | Anos em esquadrões ou treino disciplinado; novas páginas surgem ao superar limites pessoais. |
-| **3** | Veterano | Múltiplas formas (cura, armadilha), primeiros arranjos de **Método de Mana** em combate e Magia Composta. | Anos de campanhas reais em zonas de mana densa da Grand Line. |
+| **3** | Veterano | Múltiplas formas (cura, armadilha), primeiros arranjos de **Método de Mana** em combate e Magia Composta. | Anos de campanhas reais em zonas de mana densa da Grande Linha. |
 | **4** | Mestre | **Magia Verdadeira**, **Zona de Mana**, Estágio Arcano/Santo ou revestimento firme de Anti-Magia. | Longos anos sob mestres de runas/espíritos e batalhas de vida ou morte. |
-| **5** | Lendário *(topo)* | **Zona de Mana** plena, magia suprema em runas, atributos raros no limite, União completa de Anti-Magia ou página proibida. | Reservado a capitães, reis-magos e anomalias forjadas na Grand Line e no Novo Mundo. |
+| **5** | Lendário *(topo)* | **Zona de Mana** plena, magia suprema em runas, atributos raros no limite, União completa de Anti-Magia ou página proibida. | Reservado a capitães, reis-magos e anomalias forjadas na Grande Linha e no Novo Mundo. |
 
 `[adaptação]` **Ritmo na narração:** sem salto de anos; novas páginas só nascem após treino ou virada em cena; perder o grimório corta feitiços complexos; secar mana derruba sem forças e forçar Anti-Magia deixa dores de vários dias.
 
@@ -78,31 +78,31 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Magia Proibida (`Arcano corrompido` `[adaptação]`):** quebra limites da cura e de barreiras comuns, mas carrega a mesma vulnerabilidade de entidades amaldiçoadas diante de **Espírito (Haki/Reiatsu)**, **Estágio Santo** e **Anti-Magia**.
 - **Outras anulações `[adaptação]`:** **Kairouseki e água do mar** não desligam Mana nem Anti-Magia; **Selo Shinobi** não corta feitiços de Mana em voo; **Anti-Magia** não desliga o **Fator Mutante** (biológico).
 
-## Personagens — South Blue e West Blue
+## Personagens — Mar do Sul e Mar do Oeste
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#24-black-clover-reinos-de-grimórios--torres) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Lela Torresmo | Cozinheiro/Combatente | Mana (est. 2, algodão) | C | South Blue | Cozinheira faminta que cria comida com magia. |
-| Otávio Fresta | Timoneiro/Abordador | Mana (est. 2, espaço) | C | West Blue | Abre portais curtos; foge de briga e corre atrás de romance. |
-| Zeca Tição | Combatente/Brutamontes | Mana (est. 2, fogo) | C | West Blue | Plebeu esquentado de bastão de fogo. |
+| Lela Torresmo | Cozinheiro/Combatente | Mana (est. 2, algodão) | C | Mar do Sul | Cozinheira faminta que cria comida com magia. |
+| Otávio Fresta | Timoneiro/Abordador | Mana (est. 2, espaço) | C | Mar do Oeste | Abre portais curtos; foge de briga e corre atrás de romance. |
+| Zeca Tição | Combatente/Brutamontes | Mana (est. 2, fogo) | C | Mar do Oeste | Plebeu esquentado de bastão de fogo. |
 
-## Personagens — Grand Line
-Figuras dos esquadrões e reinos de grimórios na Grand Line:
+## Personagens — Grande Linha
+Figuras dos esquadrões e reinos de grimórios na Grande Linha:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Nino Estalo | Combatente/Lutador | Mana (est. 3, raio) | B | Grand Line | Ri enquanto luta; quer sempre o rival mais forte. |
-| Clarice Enseada | Combatente/Arcano | Mana (est. 3, água) | B | Grand Line | Nobre desprezada pela família que aprende a controlar o poder. |
-| Sônia Carretel | Especialista/Tecelã | Mana (est. 3, fios) | B | Grand Line | Bruxa de fios que mexe no destino de perto. |
-| Murilo Alísio | Combatente/Espadachim | Mana (est. 4, vento) | S | Grand Line | Órfão prodígio do vento; rival do Cadu Rebite. |
-| Cadu Rebite | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S | Grand Line | Sem mana nenhuma; corta feitiços com espadas negras. |
-| Dora Basalto | Combatente/Lutador | Mana (est. 4, fogo) | S | Grand Line | Nobre selvagem que treina na selva vulcânica. |
-| Gerson Betume | Capitão/Espadachim | Mana (est. 5, trevas) | SS | Grand Line | Capitão do esquadrão mais bagunçado e mais leal. |
-| Ernesto Ponteiro | Capitão/Diplomata | Mana (est. 5, tempo) | SS | Grand Line | Rei-mago curioso por toda magia nova. |
+| Nino Estalo | Combatente/Lutador | Mana (est. 3, raio) | B | Grande Linha | Ri enquanto luta; quer sempre o rival mais forte. |
+| Clarice Enseada | Combatente/Arcano | Mana (est. 3, água) | B | Grande Linha | Nobre desprezada pela família que aprende a controlar o poder. |
+| Sônia Carretel | Especialista/Tecelã | Mana (est. 3, fios) | B | Grande Linha | Bruxa de fios que mexe no destino de perto. |
+| Murilo Alísio | Combatente/Espadachim | Mana (est. 4, vento) | S | Grande Linha | Órfão prodígio do vento; rival do Cadu Rebite. |
+| Cadu Rebite | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S | Grande Linha | Sem mana nenhuma; corta feitiços com espadas negras. |
+| Dora Basalto | Combatente/Lutador | Mana (est. 4, fogo) | S | Grande Linha | Nobre selvagem que treina na selva vulcânica. |
+| Gerson Betume | Capitão/Espadachim | Mana (est. 5, trevas) | SS | Grande Linha | Capitão do esquadrão mais bagunçado e mais leal. |
+| Ernesto Ponteiro | Capitão/Diplomata | Mana (est. 5, tempo) | SS | Grande Linha | Rei-mago curioso por toda magia nova. |
 
 ## Síntese cultural, costumes e zonas — Reinos de Grimórios
-Nos arquipélagos de torres da Grand Line e do West Blue, o livro que cada jovem recebe na torre define desde o tamanho da mesa até a vaga no barco. Nas capitais muradas, a fala é cerimoniosa e cheia de títulos de esquadrão; nas vilas camponesas, o sotaque é aberto e desconfiado, trocando zombaria sobre nobres de capa limpa que nunca sujaram as botas de barro.
+Nos arquipélagos de torres da Grande Linha e do Mar do Oeste, o livro que cada jovem recebe na torre define desde o tamanho da mesa até a vaga no barco. Nas capitais muradas, a fala é cerimoniosa e cheia de títulos de esquadrão; nas vilas camponesas, o sotaque é aberto e desconfiado, trocando zombaria sobre nobres de capa limpa que nunca sujaram as botas de barro.
 
 As roupas distinguem berço e posto logo de longe: mantos curtos com o brasão do esquadrão presos por broche metálico, botas altas de couro engraxado e bolsas laterais grossas onde o grimório viaja seco dentro de tecido impermeável. Nas tavernas e cozinhas dos quatro reinos, comem-se batatas assadas com sal grosso, sopas cremosas de abóbora, pães redondos de centeio quente e tortas de frutas secas servidas com chá de ervas ou sidra doce.
 

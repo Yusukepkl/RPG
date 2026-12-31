@@ -192,7 +192,7 @@ export function validateNarrateRequest(
       crew: sanitizeStringList(obj.crew, 11, 80),
       gear: sanitizeStringList(obj.gear, 3, 80),
       location,
-      sea: sanitizeNarrativeText(obj.sea || 'East Blue', 40) || 'East Blue',
+      sea: sanitizeNarrativeText(obj.sea || 'Mar do Leste', 40) || 'Mar do Leste',
       worldDay: clampInt(obj.worldDay, 1, 1, 99999),
       sceneNumber: clampInt(obj.sceneNumber, 1, 0, 99999),
       weather: sanitizeNarrativeText(obj.weather || 'Brisa salgada', 80) || 'Brisa salgada',

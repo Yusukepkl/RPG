@@ -21,9 +21,9 @@
 **O que o público sabe:** Lendas falam em "maldição solar". Restos estão sob LOC-011.
 <!-- dados: {"_col":"DB.mysteries","_ord":2,"id":"MYS-003","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"ITEM-005, LOC-011.","initialStatus":"Oculto","linkedLoreId":""} -->
 
-## MYS-004 — Quem mandou incendiar a Biblioteca do North Blue em outrora?
+## MYS-004 — Quem mandou incendiar a Biblioteca do Mar do Norte em outrora?
 `coleção: DB.mysteries`
-**Pergunta:** Quem mandou incendiar a Biblioteca do North Blue em outrora?
+**Pergunta:** Quem mandou incendiar a Biblioteca do Mar do Norte em outrora?
 [mestre] **Verdade do autor:** Um conselho secreto ligado ao Governo Mundial para apagar registros de Ilhas Secretas e fatores mutantes.
 **O que o público sabe:** Versão oficial culpa "piratas desconhecidos". Só o caderno-chave prova o oposto.
 <!-- dados: {"_col":"DB.mysteries","_ord":3,"id":"MYS-004","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"ITEM-018, NPC-003, NPC-013.","initialStatus":"Oculto","linkedLoreId":"mys-08"} -->
@@ -71,65 +71,65 @@
 <!-- dados: {"_col":"DB.mysteries","_ord":9,"id":"MYS-010","question":"§Pergunta","authorTruth":"§Verdade do autor","publicKnowledge":"§O que o público sabe","links":"CHAR-001, LOC-010.","initialStatus":"Em andamento","linkedLoreId":""} -->
 
 ## mys-01 — O Navio Amaldiçoado do Leste
-`mar: East Blue · era: era-07 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Leste · era: era-07 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Um casco vazio balança na enseada sem jamais afundar.
 [mestre] **Lore confirmada:** Casco que resiste ao mar sem tripulação; quem o investigar encontra pistas de quem o abandonou.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":0,"id":"mys-01","title":"O Navio Amaldiçoado do Leste","sea":"East Blue","eraRef":"era-07","progress":15,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":0,"id":"mys-01","title":"O Navio Amaldiçoado do Leste","sea":"Mar do Leste","eraRef":"era-07","progress":15,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-02 — O Eco do Farol Zero
-`mar: Grand Line · era: era-02 · coleção: MYSTERIES_SEED_18`
+`mar: Grande Linha · era: era-02 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Um sinal de bronze pulsa uma vez por ano em lugar nenhum.
 [mestre] **Lore confirmada:** Relacionado ao desligamento deliberado da rede solar da Memória Antiga.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":1,"id":"mys-02","title":"O Eco do Farol Zero","sea":"Grand Line","eraRef":"era-02","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":1,"id":"mys-02","title":"O Eco do Farol Zero","sea":"Grande Linha","eraRef":"era-02","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-03 — As Nove Páginas Arrancadas
-`mar: North Blue · era: era-05 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Norte · era: era-05 · coleção: MYSTERIES_SEED_18`
 **Rumor:** O Almanaque do Norte pula nove ilhas sem explicar por quê.
 [mestre] **Lore confirmada:** Arquivos confidenciais sobre despertares biológicos dos tempos das vigílias.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":2,"id":"mys-03","title":"As Nove Páginas Arrancadas","sea":"North Blue","eraRef":"era-05","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":2,"id":"mys-03","title":"As Nove Páginas Arrancadas","sea":"Mar do Norte","eraRef":"era-05","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-04 — O Preço do Sino de GL-013
-`mar: Grand Line · era: era-03 · coleção: MYSTERIES_SEED_18`
+`mar: Grande Linha · era: era-03 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Por que o portal da Fenda Rubra só abre em certas marés?
 [mestre] **Lore confirmada:** Ligado diretamente ao único acesso ao Inferno existente neste oceano.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":3,"id":"mys-04","title":"O Preço do Sino de GL-013","sea":"Grand Line","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":3,"id":"mys-04","title":"O Preço do Sino de GL-013","sea":"Grande Linha","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-05 — A Semana Esquecida do Porto
-`mar: East Blue · era: era-07 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Leste · era: era-07 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Uma semana inteira some dos registros do porto do leste, e ninguém lembra o que fez nela.
 [mestre] **Lore confirmada:** Ligada a uma névoa que apaga lembranças recentes de quem dorme no cais.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":4,"id":"mys-05","title":"A Semana Esquecida do Porto","sea":"East Blue","eraRef":"era-07","progress":10,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":4,"id":"mys-05","title":"A Semana Esquecida do Porto","sea":"Mar do Leste","eraRef":"era-07","progress":10,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-06 — A Oficina da Manopla
-`mar: Grand Line · era: era-02 · coleção: MYSTERIES_SEED_18`
+`mar: Grande Linha · era: era-02 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Quem forjou uma arma que nenhuma outra forja consegue copiar?
 [mestre] **Lore confirmada:** Conectada ao legado dos Arquitetos de Bronze.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":5,"id":"mys-06","title":"A Oficina da Manopla","sea":"Grand Line","eraRef":"era-02","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":5,"id":"mys-06","title":"A Oficina da Manopla","sea":"Grande Linha","eraRef":"era-02","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-07 — O Grimório Sem Dono
-`mar: West Blue · era: era-04 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Oeste · era: era-04 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Um livro desapareceu de um cofre trancado sem sinal de arrombamento.
 [mestre] **Lore confirmada:** Provoca desconfiança aberta entre as Ordens do Grimório e portos vizinhos.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":6,"id":"mys-07","title":"O Grimório Sem Dono","sea":"West Blue","eraRef":"era-04","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":6,"id":"mys-07","title":"O Grimório Sem Dono","sea":"Mar do Oeste","eraRef":"era-04","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-08 — A Edição em Branco do Morgans
-`mar: Grand Line · era: era-06 · coleção: MYSTERIES_SEED_18`
+`mar: Grande Linha · era: era-06 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Cem anos atrás uma edição saiu sem uma única linha.
 [mestre] **Lore confirmada:** Encobrimento político de confronto envolvendo altas patentes.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":7,"id":"mys-08","title":"A Edição em Branco do Morgans","sea":"Grand Line","eraRef":"era-06","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":7,"id":"mys-08","title":"A Edição em Branco do Morgans","sea":"Grande Linha","eraRef":"era-06","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-09 — O Guardião de Pedra que Rejeita Mentiras
-`mar: South Blue · era: era-04 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Sul · era: era-04 · coleção: MYSTERIES_SEED_18`
 **Título:** O Guardião de Pedra que Rejeita Mentiras
 **Rumor:** Uma ruína sela suas portas sempre que um nobre entra.
 [mestre] **Lore confirmada:** Mecanismo antigo da Serpente-Runa de Pedra.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":8,"id":"mys-09","title":"§Título","sea":"South Blue","eraRef":"era-04","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":8,"id":"mys-09","title":"§Título","sea":"Mar do Sul","eraRef":"era-04","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-10 — O Rastro das Sete Lanternas
-`mar: West Blue · era: era-05 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Oeste · era: era-05 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Sinais discretos aparecem em docas antes de operações do submundo.
 [mestre] **Lore confirmada:** Herança viva do Pacto das Sete Lanternas.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":9,"id":"mys-10","title":"O Rastro das Sete Lanternas","sea":"West Blue","eraRef":"era-05","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":9,"id":"mys-10","title":"O Rastro das Sete Lanternas","sea":"Mar do Oeste","eraRef":"era-05","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-11 — O Casco Acima das Nuvens
 `mar: Novo Mundo · era: era-02 · coleção: MYSTERIES_SEED_18`
@@ -138,16 +138,16 @@
 <!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":10,"id":"mys-11","title":"O Casco Acima das Nuvens","sea":"Novo Mundo","eraRef":"era-02","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-12 — O Último Mestre da Tinta Cinza
-`mar: East Blue · era: era-04 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Leste · era: era-04 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Um velho escriba sumiu deixando mapas que mudam com a chuva.
-[mestre] **Lore confirmada:** Conexão entre o East Blue e antigos ramos da Ordem dos Selos Ocultos.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":11,"id":"mys-12","title":"O Último Mestre da Tinta Cinza","sea":"East Blue","eraRef":"era-04","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+[mestre] **Lore confirmada:** Conexão entre o Mar do Leste e antigos ramos da Ordem dos Selos Ocultos.
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":11,"id":"mys-12","title":"O Último Mestre da Tinta Cinza","sea":"Mar do Leste","eraRef":"era-04","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-13 — As Maldições Fabricadas
-`mar: South Blue · era: era-03 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Sul · era: era-03 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Três portos seguros ficaram assombrados na mesma semana.
 [mestre] **Lore confirmada:** Suspeita interna do Convento das Maldições sobre sabotagem deliberada.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":12,"id":"mys-13","title":"As Maldições Fabricadas","sea":"South Blue","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":12,"id":"mys-13","title":"As Maldições Fabricadas","sea":"Mar do Sul","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-14 — O Minério que Vibra Perto de Frutas
 `mar: Novo Mundo · era: era-05 · coleção: MYSTERIES_SEED_18`
@@ -156,22 +156,22 @@
 <!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":13,"id":"mys-14","title":"O Minério que Vibra Perto de Frutas","sea":"Novo Mundo","eraRef":"era-05","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-15 — A Rota de Inverno dos Clãs
-`mar: North Blue · era: era-01 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Norte · era: era-01 · coleção: MYSTERIES_SEED_18`
 **Rumor:** A Ponte de Sal revela um altar antes de derreter.
 [mestre] **Lore confirmada:** Ponto sagrado anterior às guerras da Era 4.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":14,"id":"mys-15","title":"A Rota de Inverno dos Clãs","sea":"North Blue","eraRef":"era-01","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":14,"id":"mys-15","title":"A Rota de Inverno dos Clãs","sea":"Mar do Norte","eraRef":"era-01","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-16 — O Contrato Sem Assinatura
-`mar: West Blue · era: era-06 · coleção: MYSTERIES_SEED_18`
+`mar: Mar do Oeste · era: era-06 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Caçadores recebem envelopes exatos sem remetente.
 [mestre] **Lore confirmada:** Indício de disputa interna dentro da Guilda dos Caçadores.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":15,"id":"mys-16","title":"O Contrato Sem Assinatura","sea":"West Blue","eraRef":"era-06","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":15,"id":"mys-16","title":"O Contrato Sem Assinatura","sea":"Mar do Oeste","eraRef":"era-06","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-17 — O Barco que Volta da Névoa
-`mar: Grand Line · era: era-03 · coleção: MYSTERIES_SEED_18`
+`mar: Grande Linha · era: era-03 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Um bote sem remos traz mensagens de cinco anos atrás.
 [mestre] **Lore confirmada:** Anomalia magnética perto de recifes com restos de maldição.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":16,"id":"mys-17","title":"O Barco que Volta da Névoa","sea":"Grand Line","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":16,"id":"mys-17","title":"O Barco que Volta da Névoa","sea":"Grande Linha","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## mys-18 — Caderno do Nome Riscado Omissa de Fruta do Diabo
 `mar: Novo Mundo · era: era-06 · coleção: MYSTERIES_SEED_18`
@@ -193,9 +193,9 @@
 **Pista pública:** Há divergências entre registros portuários independentes e a versão oficial.
 <!-- dados: {"_col":"DB.propaganda","_ord":1,"id":"PROP-02","officialMyth":"§Mito oficial","authorTruth":"§Verdade do autor","publicHint":"§Pista pública"} -->
 
-## PROP-03 — A Biblioteca do North Blue queimou em um saque pirata comum em outrora
+## PROP-03 — A Biblioteca do Mar do Norte queimou em um saque pirata comum em outrora
 `coleção: DB.propaganda`
-**Mito oficial:** A Biblioteca do North Blue queimou em um saque pirata comum em outrora.
+**Mito oficial:** A Biblioteca do Mar do Norte queimou em um saque pirata comum em outrora.
 [mestre] **Verdade do autor:** A ordem de incineração partiu de um conselho secreto para ocultar rotas de três Ilhas Secretas e documentos da Guerra dos Cem Selos.
 **Pista pública:** Há divergências entre registros portuários independentes e a versão oficial.
 <!-- dados: {"_col":"DB.propaganda","_ord":2,"id":"PROP-03","officialMyth":"§Mito oficial","authorTruth":"§Verdade do autor","publicHint":"§Pista pública"} -->

@@ -1,7 +1,7 @@
 # Personagens: Atóis dos Despertos (X-Men / Marvel)
 
 ### Resumo das vozes
-- Guia de voz para todos os 15 personagens da seção 2.11 de `personagens-das-obras.md`, do East Blue ao Novo Mundo.
+- Guia de voz para todos os 15 personagens da seção 2.11 de `personagens-das-obras.md`, do Mar do Leste ao Novo Mundo.
 - Cada bloco preserva exatamente rank, região-base e papel do catálogo, sem criar personagens novos.
 - Nenhuma fala copia bordões famosos da obra; cada desperto se distingue por ritmo, postura, fé, ironia ou dor.
 - Jovens de rua, líderes de campo, espiões, sobreviventes solitários e mentores de topo soam bem diferentes entre si.
@@ -12,7 +12,7 @@
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
-- Oito moradores dos atóis costeiros, recifes abissais e refúgios entre East Blue, Grand Line, Ilha dos Homens-Peixe e Novo Mundo.
+- Oito moradores dos atóis costeiros, recifes abissais e refúgios entre Mar do Leste, Grande Linha, Ilha dos Homens-Peixe e Novo Mundo.
 - Mostra carpinteiros de barco de madeira pura, pescadores de rede, bibliotecárias de refúgio, barqueiros de abrigo e jovens despertos.
 - Inclui duas crianças/adolescentes (11 e 15 anos), dois idosos (68 e 71 anos) e duas pessoas que trabalham em barcos civis.
 - Seis não têm poder nem rank; apenas dois têm dons mutantes miúdos e cotidianos, sem exagero de combate.
@@ -24,179 +24,179 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar atóis e refúgios com rostos humanos.
 
 ## CAN-JUBILEU — Jussara Lima
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK · raça: ATO-RAC-01`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: D · região: Mar do Leste · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Papel:** Garota de rua que solta faíscas coloridas.
 **Aparência:** Humana jovem e miúda de pele clara bronzeada de rua, cabelo preto curto e desarrumado atrás das orelhas, jaqueta leve de algodão azul-claro sobre camiseta cinza fechada, calção escuro de brim até o joelho, sandália de tira gasta e bolsa de pano cruzada no peito cheia de miudezas do cais.
 **Raça:** Humano dos Atóis
 **Voz (lore nova):**
-Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas coloridas.
+Rank: D · Região: Mar do Leste · Papel: Garota de rua que solta faíscas coloridas.
 **Jeito:** Frases rápidas, soltas e cheias de gíria de rua; ritmo agitado, puxando novidades, comida e liberdade.
 **Gesto:** Masca chiclete e estala faíscas coloridas entre os dedos.
 **Quer / Evita:** Viver sem correr de caçador / ficar presa em lugar cheio de regra chata.
 **Trato:** Desconhecido: desconfiada e falante. Aliado: anima o grupo. Inimigo: cega com clarão e corre.
 - "Ei, relaxa, é só faísca de mão e não vai botar fogo no seu barquinho. Tem fruta fresca aí?"
 - "Se vier com papo de captura, vai sair daqui enxergando estrelinha até amanhã!"
-<!-- dados: {"_col":"NPC_BANK","_ord":136,"id":"CAN-JUBILEU","name":"Jussara Lima","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":136,"id":"CAN-JUBILEU","name":"Jussara Lima","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-KITTY-PRYDE — Catarina Prado
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Aparência:** Humana esguia e leve de pele clara com sardas no nariz, cabelo castanho ondulado preso em rabo baixo apertado, camisa de algodão cru arregaçada no cotovelo sob colete fino azul-petróleo cheio de bolsos planos, calça de sarja escura presa com cinto de pano e botas macias sem cravo de metal.
 **Raça:** Humano dos Atóis
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, travas e cascos de navio.
+Rank: B · Região: Grande Linha · Papel: Batedora ágil; atravessa tábuas, travas e cascos de navio.
 **Jeito:** Fala rápido e direto, com humor de quem já abriu porão trancado no braço; puxa rotas escondidas, alçapões e bom senso.
 **Gesto:** Encosta as pontas dos dedos no barril de salmoura ao lado e afunda a mão até o pulso sem deixar marca.
 **Quer / Evita:** Tirar jovens despertos de porto enrascado / ficar trancada em porão sem janela nem saída.
 **Trato:** Desconhecido: cordial e de olho no bolso. Aliado: busca papelada e passa por baixo da grade. Inimigo: atravessa a guarda e desmonta a arma.
 - "Cadeado de bronze só atrasa quem gira chave. Me aponta onde guardaram os manifestos que eu volto antes do apito."
 - "Nem tenta segurar meu punho. Você fecha os dedos no ar e beija as tábuas do convés."
-<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Catarina Prado","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Catarina Prado","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","vigia"]} -->
 
 ## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Bruno Geada
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-02`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-02`
 **Papel:** Brincalhão que congela pontes sobre o mar.
 **Aparência:** Nacarado de estatura média e sorriso largo, pele clara azulada com escamas finas de nácar brilhando nos antebraços e nas têmporas, cabelo castanho-claro bagunçado de vento, camisa de linho branco aberta no colarinho sob jaqueta cinza sem forro, calça de lona dobrada na canela e sapatos de sola de corda gastos.
 **Raça:** Nacarado
 **Voz (lore nova):**
-Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o mar.
+Rank: B · Região: Grande Linha · Papel: Brincalhão que congela pontes sobre o mar.
 **Jeito:** Frases soltas, bem-humoradas e provocadoras; ritmo leve, puxando piadas de frio e alívio de tensão.
 **Gesto:** Gira uma bola de neve na palma mesmo sob sol quente.
 **Quer / Evita:** Levar a vida leve e ajudar amigos / deixar o medo dos outros congelar seu humor.
 **Trato:** Desconhecido: quebra o gelo rindo. Aliado: cobre a fuga com pontes. Inimigo: esfria o convés inteiro.
 - "Esquenta a cabeça não, capitão! Se o cais quebrou, eu faço uma ponte nova em cinco segundos."
 - "Calma aí, amigo, você está nervoso demais. Um banho gelado resolve essa pressa rapidinho."
-<!-- dados: {"_col":"NPC_BANK","_ord":138,"id":"CAN-HOMEM-DE-GELO-BOBBY-DRAKE","name":"Bruno Geada","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":138,"id":"CAN-HOMEM-DE-GELO-BOBBY-DRAKE","name":"Bruno Geada","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-CICLOPE-SCOTT-SUMMERS — Arnaldo Bastos
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Aparência:** Humano alto e reto de pele parda curtida de sol aberto, cabelo castanho bem aparado nas laterais e maxilar firme sem barba, olhos atentos e sobrancelha marcada, casaco naval azul-escuro abotoado até o peito, luvas grossas de couro preto com fivelas pesadas de latão nos punhos e botas altas engraxadas.
 **Raça:** Humano dos Atóis
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos claros pelas luvas travadas.
+Rank: A · Região: Grande Linha · Papel: Comandante de campo; dispara pulsos claros pelas luvas travadas.
 **Jeito:** Frases curtas, secas e de mando; ritmo de oficial de quarto, puxando cobertura, linha de tiro e conta do estrago.
 **Gesto:** Toca a fivela de latão da luva esquerda, conferindo o fecho antes de dar a próxima ordem.
 **Quer / Evita:** Levar todo mundo de volta inteiro pro atol / perder a calma e torrar o cais por descuido.
 **Trato:** Desconhecido: pesa postura e silêncio. Aliado: divide o risco sem rodeio. Inimigo: dá um aviso curto antes do disparo.
 - "Fecha o flanco perto dos guindastes e mantém distância da água. Improviso bonito só enche a enfermaria de trabalho."
 - "Não me faz destravar a luva dentro deste trapiche, chefe. Recolhe sua gente pro bote e ninguém sai chamuscado."
-<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Arnaldo Bastos","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Arnaldo Bastos","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-VAMPIRA-ROGUE — Rosana Vidal
-`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Papel:** Absorve poder e memória pelo toque; vive de luvas.
 **Aparência:** Humana alta de ombros fortes e pele morena clara, cabelo castanho crespo amarrado com lenço de algodão mostarda para não cair no rosto, camisa de manga comprida cinza-escura de punho fechado, luvas grossas de couro marrom que sobem até o antebraço, jaqueta curta de lona crua e botas gastas de couro oleado.
 **Raça:** Humano dos Atóis
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vive de luvas.
+Rank: A · Região: Grande Linha · Papel: Absorve poder e memória pelo toque; vive de luvas.
 **Jeito:** Frases francas, calorosas e um pouco ásperas; ritmo arrastado de porto, puxando espaço pessoal e coragem.
 **Gesto:** Ajusta o punho da luva de couro mantendo as mãos longe de todos.
 **Quer / Evita:** Viver perto das pessoas sem machucar ninguém / tocar pele alheia por acidente.
 **Trato:** Desconhecido: simpática mas mantém distância. Aliado: segura a linha de frente. Inimigo: aviso direto antes do soco.
 - "Fica a um passo de distância, querido, que eu não quero carregar suas lembranças de graça."
 - "Você bate forte, mas eu aguento bem mais. Quer testar ou prefere deixar a rua livre?"
-<!-- dados: {"_col":"NPC_BANK","_ord":140,"id":"CAN-VAMPIRA-ROGUE","name":"Rosana Vidal","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":140,"id":"CAN-VAMPIRA-ROGUE","name":"Rosana Vidal","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-NOTURNO-KURT-WAGNER — Benito Salgado
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-06`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-06`
 **Papel:** Saltador de convés de pele oliva manchada; some num estouro de sal.
 **Aparência:** Mudante enxuto e ágil de pele oliva salpicada por manchas claras irregulares nos braços e no rosto, cabelo preto cacheado escapando sob chapéu de palha queimada amarrado por cordão fino, camisa branca folgada de gola aberta, faixa vermelha gasta na cintura, calça larga de algodão escuro e botinas de sola fina.
 **Raça:** Mudante
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Saltador de convés de pele oliva manchada; some num estouro de sal.
+Rank: A · Região: Grande Linha · Papel: Saltador de convés de pele oliva manchada; some num estouro de sal.
 **Jeito:** Fala mansa, viva e meio brincalhona; solta ditado de igreja velha e piada seca até no meio da emboscada.
 **Gesto:** Joga o chapéu de palha queimada pra cima, dá um salto curto no cabo da âncora e apara de volta sem olhar.
 **Quer / Evita:** Provar que quem nasceu diferente também presta no cais / responder porrada de porto com covardia.
 **Trato:** Desconhecido: estende a mão sem frescura. Aliado: arranca amigo do aperto num piscar. Inimigo: vira o rumo da briga sem matar.
 - "Estranha não o estouro de sal grosso no ar, parceiro. É só o jeito mais barato de evitar escada podre."
 - "Eu topo dividir uma tigela de caldeirada na boa. Agora, se puxar faca, vai cortar só o lugar onde eu tava."
-<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Benito Salgado","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Benito Salgado","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","vigia"]} -->
 
 ## CAN-COLOSSUS — Olegário Bicalho
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-05`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-05`
 **Aparência:** Ferrino muito alto e largo de costas, pele morena escura riscada por veios metálicos cinzentos nos antebraços e nas mãos manchadas de limalha e carvão de desenho, cabelo preto curto e barba rala bem limpa, avental grosso de carpinteiro sobre camisa xadrez desbotada e calça resistente cheia de bolsos com lápis gastos.
 **Raça:** Ferrino
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Gigante paciente que endurece o corpo como ferro forjado.
+Rank: A · Região: Grande Linha · Papel: Gigante paciente que endurece o corpo como ferro forjado.
 **Jeito:** Voz grave, calma e educada de marceneiro de cais; fala sem pressa sobre desenho a carvão, família e o peso da própria mão.
 **Gesto:** Passa o polegar no caderno de croquis gasto e fecha o punho devagar pra não rachar a mesa.
 **Quer / Evita:** Terminar os retratos do porto e cuidar da irmã mais nova / machucar quem não aguenta meia batida sua.
 **Trato:** Desconhecido: trata com respeito tranquilo. Aliado: escora o mastro se ele rachar. Inimigo: endurece a pele feito casco de ferro.
 - "Deixa os carregadores passarem pela prancha primeiro. A gente acerta essa dívida sem deixar dente na areia."
 - "Não vim atrás de briga neste estaleiro. Mesmo assim, ninguém pisa naquela escotilha enquanto eu segurar a borda."
-<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Olegário Bicalho","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Olegário Bicalho","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-GAMBIT — Caetano Duarte
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Aparência:** Humano magro e descontraído de pele bronzeada de mesa de varanda, cabelo castanho-escuro despenteado caindo sobre a testa e barba curta por fazer, sorriso enviesado no canto da boca, camisa de algodão escuro de manga dobrada sob casaco comprido cor de areia gasto nos bolsos e botas curtas de salto baixo.
 **Raça:** Humano dos Atóis
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Apostador malandro; carrega moedas e fichas de latão até estourar.
+Rank: A · Região: Grande Linha · Papel: Apostador malandro; carrega moedas e fichas de latão até estourar.
 **Jeito:** Lábia solta de apostador de mesa de porto; ritmo preguiçoso, cheio de aposta, blefe e riso curto no canto da boca.
 **Gesto:** Rola uma ficha de latão entre os nós dos dedos até ela chiar quente como brasa.
 **Quer / Evita:** Limpar mesa viciada e pagar os seus / assinar compromisso com patrão que manda em silêncio.
 **Trato:** Desconhecido: conversa fiada enquanto calcula o ganho. Aliado: destrava portão de serviço. Inimigo: arremessa ficha acesa sorrindo.
 - "Dobra a aposta com cuidado, capitão. Esse cais já vicia os dados antes de você pagar a cerveja."
 - "Baixa o cutelo que essa moeda no meu polegar já tá cantando calor. Não cabe no seu bolso inteiro."
-<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Caetano Duarte","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Caetano Duarte","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-MISTICA — Celeste Queiroz
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-06`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-06`
 **Papel:** Espiã de vários rostos; trabalha só pra causa que escolhe.
 **Aparência:** Mudante de porte médio e postura ereta, pele lisa cor de marfim acinzentado sem uma única cicatriz fixa, que muda suavemente de matiz junto à sombra da parede, cabelo escuro curto repartido com rigor, casaco de linho cinza-chumbo de colarinho alto, camisa preta simples e luvas de pano fino dobradas no cinto.
 **Raça:** Mudante
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Espiã de vários rostos; trabalha só pra causa que escolhe.
+Rank: A · Região: Grande Linha · Papel: Espiã de vários rostos; trabalha só pra causa que escolhe.
 **Jeito:** Voz fria, lisa e sem pressa; fala como quem lê contrato ruim, puxando disfarce, interesse e preço de silêncio.
 **Gesto:** Ajusta o colarinho do casaco de linho e troca o sorriso educado por um olhar seco em um segundo.
 **Quer / Evita:** Garantir espaço seguro pros despertos no braço / apostar o pescoço em promessa de governador.
 **Trato:** Desconhecido: aparece com o rosto que abre a porta. Aliado: dura enquanto o negócio rende. Inimigo: engoda e corta pelo flanco.
 - "Tem certeza de que foi com o contramestre que você bebeu hoje cedo? Repara melhor no jeito que eu seguro a taça."
 - "Não me vende papo de lealdade eterna. No porto, cada um anda com a cara que o bolso consegue pagar."
-<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Celeste Queiroz","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Celeste Queiroz","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","vigia"]} -->
 
 ## CAN-DENTES-DE-SABRE — Gerson Valadares
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-04`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-04`
 **Aparência:** Courino corpulento de ombros curvos e peito largo, pele grossa curtida de salitre com pelo áspero ralo nos antebraços e placas opacas nos nós dos dedos, unhas escuras e curvadas, cabelo castanho-sujo comprido e barba emaranhada, casaco velho de lona encerada aberta no pescoço e botas pesadas manchadas de piche.
 **Raça:** Courino
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no sapato de Bento Arruda.
+Rank: A · Região: Grande Linha · Papel: Caçador bruto de docas, velha pedra no sapato de Bento Arruda.
 **Jeito:** Rosnado áspero e deboche curto; fala em pedaços de frase, farejando briga, dívida e medo fresco.
 **Gesto:** Bate as botas sujas de piche no soalho e rasga com a unha uma lasca do corrimão.
 **Quer / Evita:** Caçada boa no breu e tirar o rival do sério / receber ordem de chefe medroso ou mofar em espera.
 **Trato:** Desconhecido: mede se foge ou encara. Aliado: morde até a mão que paga o frete. Inimigo: avança pra partir o casco.
 - "Sua gente cheira a sabão barato e pouca porrada. Vai escolher quem abre o baile ou decido eu?"
 - "Corre logo pro bote, capitão. Perseguir quem cai no primeiro soco estraga a graça da noite."
-<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Gerson Valadares","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Bento Arruda.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Gerson Valadares","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"Caçador selvagem, rival de Bento Arruda.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-TEMPESTADE-ORORO — Iara Fontes
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-02`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-02`
 **Papel:** Dona de ventos e trovões; respeitada até por capitão velho.
 **Aparência:** Nacarada alta de porte sereno e ombros erguidos, pele morena clara com placas miúdas de nácar prateado ao longo das têmporas e dos pulsos que cintilam no ar úmido, cabelo grisalho luminoso preso em trança grossa sobre as costas, blusa de tecido leve azul-ardósia sob capa curta de vela branca, lenço cinza amarrado firme no pulso e botas de convés secas.
 **Raça:** Nacarado
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Dona de ventos e trovões; respeitada até por capitão velho.
+Rank: S · Região: Grande Linha · Papel: Dona de ventos e trovões; respeitada até por capitão velho.
 **Jeito:** Voz calma, firme e larga como horizonte sem neblina; puxa barômetro, corrente, equilíbrio e respeito de convés.
 **Gesto:** Ergue o queixo pro lado do vento e amarra o lenço cinza mais apertado no pulso.
 **Quer / Evita:** Manter as rotas abertas e o abrigo de pé / ficar presa em porão abafado sem ver o céu.
 **Trato:** Desconhecido: ouve antes de pesar. Aliado: solta brisa de popa na saída. Inimigo: junta nuvem de raio sem aviso comprido.
 - "O céu avisa quem presta atenção nas velas. Escuta essa rajada antes de empurrar o barco pra fora da barra."
 - "Tira esses canhões da linha dos botes de refúgio agora. Se disparar um tiro, o temporal cai inteiro na sua gávea."
-<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Iara Fontes","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","navegador"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Iara Fontes","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","navegador"]} -->
 
 ## CAN-LOGAN-WOLVERINE — Bento Arruda
-`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-04`
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: ATO-RAC-04`
 **Papel:** Veterano calejado que fecha ferida depressa e briga curto.
 **Aparência:** Courino baixo e muito atarracado de pescoço grosso, pele curtida cheia de marcas rasas que fecham depressa, pelo escuro ralo cobrindo as costas das mãos calejadas de unhas grossas, cabelo preto espetado com fios brancos nas têmporas e costeletas ásperas, jaqueta surrada de couro marrom sobre camisa de flanela xadrez e calça grossa de brim.
 **Raça:** Courino
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Veterano calejado que fecha ferida depressa e briga curto.
+Rank: S · Região: Grande Linha · Papel: Veterano calejado que fecha ferida depressa e briga curto.
 **Jeito:** Fala grossa, curta e cansada; corta conversa mole e puxa bebida forte, silêncio e conta de quem deve.
 **Gesto:** Cospe no cascalho do cais, cheira o vento com a testa franzida e estala as juntas calejadas.
 **Quer / Evita:** Beber em paz e caçar quem trafica criança / desenterrar memória podre ou ouvir sermão de porto.
 **Trato:** Desconhecido: manda seguir caminho. Aliado: guarda as costas resmungando. Inimigo: chega junto e fecha a conta rápido.
 - "Tá tapando a pouca luz dessa mesa e trazendo cheiro de encrenca. Desembucha o que veio buscar."
 - "Manda seus marujos guardarem as pistolas agora. Não quero limpar tábua ensanguentada antes de terminar meu copo."
-<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Bento Arruda","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Bento Arruda","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","vigia"]} -->
 
 ## CAN-JEAN-GREY — Verônica Paes
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: ATO-RAC-01`
@@ -244,11 +244,11 @@ Rank: SSS · Região: Novo Mundo · Papel: Mestre do ferro; exige lugar acima da
 <!-- dados: {"_col":"NPC_BANK","_ord":150,"id":"CAN-MAGNETO","name":"Salomão Peixoto","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-013 — Davi Cardoso
-`cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · local: LOC-008 · coleção: NPC_BANK · raça: ATO-RAC-04`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grande Linha · local: LOC-008 · coleção: NPC_BANK · raça: ATO-RAC-04`
 **Papel:** Coordenador do Refúgio de Raiz-Dura; protege despertos de caçadores.
 **Aparência:** Courino largo e firme de rosto franco, pele escura e espessa com marcas discretas de calo nos cotovelos e sobrancelhas grossas, cabelo preto bem curto e barba aparada rente ao queixo, camisa simples de algodão cáqui com mangas dobradas sob colete acolchoado verde-escuro, molho de chaves de latão preso no cinto e botinas de couro grosso.
 **Raça:** Courino
-<!-- dados: {"_col":"NPC_BANK","_ord":174,"id":"NPC-013","name":"Davi Cardoso","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":"LOC-008","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":174,"id":"NPC-013","name":"Davi Cardoso","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grande Linha","locId":"LOC-008","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## pessoa-clovis-chaves — Clóvis Chaves
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-01`
@@ -268,7 +268,7 @@ ID: a definir; 71 anos; Carpinteiro de barcos sem ferro; Atol do Ferro Vivo (Nov
 
 ## pessoa-eliane-lacerda — Eliane Lacerda
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-03`
-ID: a definir; 39 anos; Bibliotecária e professora de abrigo; Refúgio de Raiz-Dura (Grand Line); Sem poder (—)
+ID: a definir; 39 anos; Bibliotecária e professora de abrigo; Refúgio de Raiz-Dura (Grande Linha); Sem poder (—)
 **Rotina:** Manhã dá aulas de leitura; tarde organiza livros didáticos; noite acalma recém-chegados; madrugada corrige cadernos.
 **Quer/Teme:** Conseguir livros novos para as turmas; caçadores descobrirem o endereço das famílias dos alunos.
 **Segredo/Laço:** Guarda cartas não enviadas de jovens que ainda têm medo de escrever aos pais; irmã de Renan Coelho.
@@ -280,11 +280,11 @@ ID: a definir; 39 anos; Bibliotecária e professora de abrigo; Refúgio de Raiz-
 **Papel:** Bibliotecária e professora de abrigo; quer conseguir livros novos para as turmas.
 **Aparência:** Grotense de estatura baixa e ombros pacientes, olhos fundos atentos e pele áspera cor de ocre claro, orelhas longas semiescondidas por mecha lisa de cabelo preto preso em coque simples, óculos redondos de aro de cobre, blusa fechada cor de aveia sob avental de tecido azul cheio de giz e saia longa de linho prático.
 **Raça:** Grotense
-<!-- dados: {"_col":"WORLD_FOLK","_ord":81,"id":"PESSOA-ELIANE-LACERDA","name":"Eliane Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"bibliotecária e professora de abrigo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":81,"id":"PESSOA-ELIANE-LACERDA","name":"Eliane Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"bibliotecária e professora de abrigo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grande Linha","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","Grande Linha"]} -->
 
 ## pessoa-kauan-duarte — Kauan Duarte
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-01`
-ID: a definir; 11 anos; Ajudante de rede; Atol da Maré Rasa (East Blue); Sem poder (—)
+ID: a definir; 11 anos; Ajudante de rede; Atol da Maré Rasa (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã conserta malhas com a avó; tarde cata caranguejo na areia; noite conta estrelas; madrugada dorme fundo.
 **Quer/Teme:** Ver o mar aberto além do recife; os vizinhos brigarem com seus amigos do atol.
 **Segredo/Laço:** Faz pulseirinhas de concha para dar a qualquer criança que chega chorando; neto de Clóvis Chaves e Terezinha Cruz.
@@ -296,11 +296,11 @@ ID: a definir; 11 anos; Ajudante de rede; Atol da Maré Rasa (East Blue); Sem po
 **Papel:** Ajudante de rede; quer ver o mar aberto além do recife.
 **Aparência:** Humano miúdo e alegre de pele bronzeada de praia, joelhos sujos de areia fina e cabelo castanho crespo cortado curto, camiseta larga de algodão claro coberta até a manga, bermuda simples de tecido grosso amarrada com barbante, chinelo gasto na areia e um punhado de pulseirinhas de concha presas ao pulso esquerdo.
 **Raça:** Humano dos Atóis
-<!-- dados: {"_col":"WORLD_FOLK","_ord":82,"id":"PESSOA-KAUAN-DUARTE","name":"Kauan Duarte","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de rede","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":82,"id":"PESSOA-KAUAN-DUARTE","name":"Kauan Duarte","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de rede","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-miriam-porto — Miriam Porto
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-02`
-ID: a definir; 34 anos; Barqueira de abrigo civil; Refúgio de Raiz-Dura (Grand Line); Sem poder (—)
+ID: a definir; 34 anos; Barqueira de abrigo civil; Refúgio de Raiz-Dura (Grande Linha); Sem poder (—)
 **Rotina:** Manhã revisa velas; tarde leva carga entre atóis; noite ancora longe de portos grandes; madrugada vigia o canal.
 **Quer/Teme:** Comprar vela cinza que suma na neblina; cair em revista de navios-sentinelas.
 **Segredo/Laço:** Tem fundo falso sob barris de peixe para esconder jovens em fuga; prima de Iago Viana.
@@ -312,7 +312,7 @@ ID: a definir; 34 anos; Barqueira de abrigo civil; Refúgio de Raiz-Dura (Grand 
 **Papel:** Barqueira de abrigo civil; quer comprar vela cinza que suma na neblina.
 **Aparência:** Nacarada enxuta de braços fortes de remo, pele clara de reflexo pérola marcado por finas escamas nas têmporas e no dorso dos punhos, cabelo castanho preso sob lenço cinza desbotado, camisa de manga comprida azul-acinzentada, calça de lona grossa presa por cinto de corda e bolsa de luneta pendurada no quadril.
 **Raça:** Nacarado
-<!-- dados: {"_col":"WORLD_FOLK","_ord":83,"id":"PESSOA-MIRIAM-PORTO","name":"Miriam Porto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de abrigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":83,"id":"PESSOA-MIRIAM-PORTO","name":"Miriam Porto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de abrigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grande Linha","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Grande Linha"]} -->
 
 ## pessoa-renan-coelho — Renan Coelho
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-03`
@@ -322,7 +322,7 @@ ID: a definir; 27 anos; Pescador de mergulho; Atol Abissal da Fenda Azul (Ilha d
 **Segredo/Laço:** Enxerga no breu submerso, mas leva lanterna desligada para não chamar atenção; irmão de Eliane Lacerda.
 **Costume:** Esfrega alga no vidro da máscara antes de saltar na água.
 **Pedido/Sem ajuda:** Corda nova de sinalização; corta o turno pela metade e ganha menos.
-**Marco 6 (Pacto dos dois atóis):** Guia barcos de abrigo pelas rotas sob a Red Line.
+**Marco 6 (Pacto dos dois atóis):** Guia barcos de abrigo pelas rotas sob a Linha Vermelha.
 - "A água funda assusta quem olha de cima, mas lá embaixo é mais calmo que o cais."
 - "Se a corda puxar duas vezes, sobe devagar. Nada de pressa na pressão."
 **Papel:** Pescador de mergulho; quer comprar barco próprio.
@@ -332,7 +332,7 @@ ID: a definir; 27 anos; Pescador de mergulho; Atol Abissal da Fenda Azul (Ilha d
 
 ## pessoa-terezinha-cruz — Terezinha Cruz
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-01`
-ID: a definir; 68 anos; Remendadeira de redes; Atol da Maré Rasa (East Blue); Sem poder (—)
+ID: a definir; 68 anos; Remendadeira de redes; Atol da Maré Rasa (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã estende redes na areia; tarde costura furos conversando; noite ferve peixe; madrugada dorme leve.
 **Quer/Teme:** Ver o atol livre de caçadores; o neto crescer achando que diferença é culpa.
 **Segredo/Laço:** Deixa comida pronta no muro dos fundos para viajantes perseguidos; avó de Kauan Duarte.
@@ -344,23 +344,23 @@ ID: a definir; 68 anos; Remendadeira de redes; Atol da Maré Rasa (East Blue); S
 **Papel:** Remendadeira de redes; quer ver o atol livre de caçadores.
 **Aparência:** Humana idosa e miúda de costas levemente curvadas, pele morena marcada de rugas finas ao redor da boca firme e olhos claros espertos, cabelo branco preso em trança única sob lenço vermelho desbotado, vestido estampado de algodão fresco com bolso fundo para agulha de osso, xale leve nos ombros e sandália baixa de couro.
 **Raça:** Humano dos Atóis
-<!-- dados: {"_col":"WORLD_FOLK","_ord":85,"id":"PESSOA-TEREZINHA-CRUZ","name":"Terezinha Cruz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remendadeira de redes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":85,"id":"PESSOA-TEREZINHA-CRUZ","name":"Terezinha Cruz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remendadeira de redes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-iago-viana — Iago Viana
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-02`
-ID: a definir; 15 anos; Ajudante de convés civil; Atol da Maré Rasa (East Blue); Fator Mutante (est. 1, mãos quentes); Rank D
+ID: a definir; 15 anos; Ajudante de convés civil; Atol da Maré Rasa (Mar do Leste); Fator Mutante (est. 1, mãos quentes); Rank D
 **Rotina:** Manhã enrola cabos no barco; tarde carrega cestos; noite aquece café sem fogo; madrugada dorme.
-**Quer/Teme:** Trabalhar num cargueiro da Grand Line; queimar corda e ser expulso.
+**Quer/Teme:** Trabalhar num cargueiro da Grande Linha; queimar corda e ser expulso.
 **Segredo/Laço:** Usa luvas grossas no calor para esconder mãos quentes; primo de Miriam Porto.
 **Costume:** Mergulha as mãos no balde de água salgada sempre que fica nervoso.
 **Pedido/Sem ajuda:** Luvas novas sem furo; queima o dedo numa corda e chama atenção do chefe.
 **Marco 6 (Pacto dos dois atóis):** Tira as luvas sem medo de ser denunciado.
 - "Deixa que eu esquento esse bule de café rápido, só não conta para o dono do barco."
 - "O mar é grande demais para ficar com medo do próprio corpo a vida toda."
-**Papel:** Ajudante de convés civil; quer trabalhar num cargueiro da Grand Line.
+**Papel:** Ajudante de convés civil; quer trabalhar num cargueiro da Grande Linha.
 **Aparência:** Nacarado magro e espigado de sorriso tímido, pele clara salpicada por placas pequenas de nácar opaco nos pulsos e perto das orelhas, cabelo castanho liso caído sobre a testa, camisa de algodão cru bem coberta com mangas até o punho, luvas grossas de lona marrom mesmo no calor, calça de sarja escura dobrada e sandália resistente de corda.
 **Raça:** Nacarado
-<!-- dados: {"_col":"WORLD_FOLK","_ord":86,"id":"PESSOA-IAGO-VIANA","name":"Iago Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de convés civil","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","gift":"esquenta as mãos o bastante para ferver uma caneca","regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":86,"id":"PESSOA-IAGO-VIANA","name":"Iago Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de convés civil","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","gift":"esquenta as mãos o bastante para ferver uma caneca","regionBase":"Mar do Leste","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-dalia-soares — Dália Soares
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum) · raça: ATO-RAC-05`
@@ -379,7 +379,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 <!-- dados: {"_col":"WORLD_FOLK","_ord":87,"id":"PESSOA-DALIA-SOARES","name":"Dália Soares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lavadeira de uniformes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## ATO-CAN-moira-mactaggert — Mônica Couto
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -393,7 +393,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-fera-hank-mccoy — Teodoro Pimenta
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -407,7 +407,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-anjo-warren — Lauro Camargo
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -421,7 +421,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-psylocke-betsy — Soraya Brandão
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Colégio do Refúgio Alto
@@ -463,7 +463,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-emma-frost — Cláudia Diniz
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
@@ -491,7 +491,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-senhor-sinistro — Gaspar Tavares
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
@@ -505,7 +505,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-juggernaut-cain — Rômulo Bezerra
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Liga do Ferro Livre
@@ -519,7 +519,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-banshee-sean — Galdino Moraes
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -533,7 +533,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-magia-illyana — Lívia Bicalho
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
 **Facção:** Colégio do Refúgio Alto
@@ -547,7 +547,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-dazzler-alison — Mirela Salles
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Colégio do Refúgio Alto
@@ -589,7 +589,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-forge — Nélson Barreto
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -603,7 +603,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-toad-mortimer — Cícero Guedes
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: canônico · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: canônico · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
@@ -617,7 +617,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-CAN-pyro-st-john — Otávio Mendonça
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Atol do Ferro Vivo · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Atol do Ferro Vivo · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol do Ferro Vivo
 **Facção:** Liga do Ferro Livre
@@ -631,7 +631,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** criação do jogo
 
 ## ATO-ORG-01 — Aldo Barqueiro
-`mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol da Maré Rasa
 **Facção:** Colégio do Refúgio Alto
@@ -642,7 +642,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-02 — Nívia Professora
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -653,7 +653,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-03 — Otávio Jardineiro
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -664,7 +664,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-04 — Lígia Cozinheira
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -675,7 +675,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-05 — Cássio Aprendiz
-`mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Atol da Maré Rasa
 **Facção:** Colégio do Refúgio Alto
@@ -686,7 +686,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-06 — Dionísio Vigia
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Mansão do Refúgio Alto
 **Facção:** Colégio do Refúgio Alto
@@ -807,7 +807,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-17 — Joana Barqueira
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
@@ -818,7 +818,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-18 — Raimundo Costureiro
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
@@ -829,7 +829,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-19 — Kátia Sentinela
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Túneis Morlock do Cais
 **Facção:** Povo das Galerias Baixas
@@ -840,7 +840,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-20 — Fábio Médico
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -851,7 +851,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-21 — Sílvia Rastreio
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -862,7 +862,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-22 — Nélson Faroleiro
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Ilha Muir (Laboratório)
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -873,7 +873,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-23 — Alana Piloto
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Sede da Ilha da Neblina
 **Facção:** Patrulha do Norte (Sede da Neblina)
@@ -884,7 +884,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-24 — Damião Porteiro
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
@@ -895,7 +895,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-25 — Celeste Leiloeira
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
@@ -906,7 +906,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-26 — Válter Mercador
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
@@ -917,7 +917,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-27 — Patrícia Mensageira
-`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Porto de Madripoor
 **Facção:** Salão dos Anéis de Cera
@@ -928,7 +928,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Fonte:** adaptacao/atois-dos-despertos
 
 ## ATO-ORG-28 — Tadeu Oficial
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Zona das Sentinelas de Ferro · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Zona das Sentinelas de Ferro · coleção: DESPERTOS_PERSONAGENS · raça: ATO-RAC-01`
 **Cultura:** Atóis dos Despertos (X-Men / Marvel)
 **Ilha:** Zona das Sentinelas de Ferro
 **Facção:** Ofício das Caças de Bronze
@@ -960,7 +960,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Raça:** Humano dos Atóis
 **Fonte:** adaptacao/atois-dos-despertos
 ## ATO-ORG-31 — Inácio Figueira
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Vigia do trapiche de madeira que acalma cães e bêbados apenas sustentando o olhar na maré baixa.
 **Aparência:** Humano magro de pele curtida pelo sol, cabelos grisalhos ralos presos sob boné de lona azul, camisa branca de mangas dobradas e calça de sarja manchada de piche no cais de madeira de Enseada da Bruma Serena.
 **Raça:** Humano dos Atóis
@@ -974,7 +974,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não cobro pedágio de barco pequeno, só exijo que ninguém acorde a rua antes do galo cantar."
 
 ## ATO-ORG-32 — Rosália Bentes
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Aprendiz de leitura de ventos que sopra névoa rala sobre o tanque de iscas para manter o peixe fresco.
 **Aparência:** Nacarada esguia de pele pérola com placas finas de nácar nas têmporas, trança grisalha presa com barbante cru, túnica bege de algodão fechado até o pescoço e sandálias de corda à beira das pedras brancas de Recife de Prata Alto.
 **Raça:** Nacarado
@@ -988,7 +988,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Minha mestra mandou deixar o recado seco na porta da sala. Quem quiser abrigo precisa explicar antes o que traz no porão."
 
 ## ATO-ORG-33 — Tarcísio Barroca
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Carregador de lastro que ajusta o equilíbrio de cavilhas e pregos grossos sem encostar a marreta no casco.
 **Aparência:** Grotense baixo e largo de pele cor de barro úmido, orelhas compridas voltadas para o eco do muro, olhos fundos atentos, colete de lona parda sobre camisa sem gola e cinto cheio de tarugos de madeira nas rampas estreitas de Pontal da Bruma Escarpado.
 **Raça:** Grotense
@@ -1002,7 +1002,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Lá embaixo a pedra fala quando vem bota pesada. Se eu erguer a mão, você apaga o lampião e encosta na parede."
 
 ## ATO-ORG-34 — Zenaide Borba
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Arrumadora de estaleiro que segura mastros trincados no braço e fareja óleo de lamparina derramado no breu.
 **Aparência:** Courina de ossatura pesada e antebraços cobertos por pelo grosso escuro, placas opacas nos joelhos e nós dos dedos, macacão de brim cinza arregaçado e botas de bico chato junto aos guindastes negros de Atol do Marinheiro Negro.
 **Raça:** Courino
@@ -1016,7 +1016,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Vocês riem do meu couro até a primeira corrente de ferro arrebentar. Depois todo mundo procura minhas costas."
 
 ## ATO-ORG-35 — Lindomar Caires
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Soldador de boias que solta estalos quentes nos dedos para fechar emendas de lata e corrente velha.
 **Aparência:** Ferrino seco de pele cinza-chumbo riscada por veios metálicos nos antebraços, limalha fina presa sob as unhas, cabelo crespo rente, avental de raspa chamuscado e óculos de aro grosso pendurados no pescoço sob a fumaça da oficina de Ilha de Ferro Mística.
 **Raça:** Ferrino
@@ -1030,7 +1030,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Fica longe dessa chapa enquanto ela estala quente. Queimadura de carga demora duas luas pra deixar de coçar."
 
 ## ATO-ORG-36 — Odete Nogueira
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Cobradora de recibos e corretora de passagens que some do corredor de pedra antes de uma briga começar.
 **Aparência:** Mudante de porte médio e pele lisa em tom de oliva lavado que imita a parede atrás dela, cabelos castanhos curtos moldados para trás, capa fina vinho com bolsos internos e luvas de seda barata diante das arcadas ventosas de Enseada do Trovão Solitária.
 **Raça:** Mudante
@@ -1044,7 +1044,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não pergunta qual era o meu rosto na maré passada. Hoje eu sou quem consegue o visto sem chamar guarda."
 
 ## ATO-ORG-37 — Anselmo Bivar
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Pescador de garatéia que recupera anzóis, chaves e fivelas perdidas no fundo lodoso apenas esticando a palma.
 **Aparência:** Humano corado de ombros largos marcados por alça de cesto, cabelos loiros queimados de sal, calça arregaçada até o joelho, camiseta cinza remendada e chapéu de palha furado no alto do molhe calmo de Canal do Dragão Esmeraldo.
 **Raça:** Humano dos Atóis
@@ -1058,7 +1058,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A Marinha achava que era truque de ímã até ver meu braço dormente depois de erguer meia âncora velha."
 
 ## ATO-ORG-38 — Celso Beraldo
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Açougueiro de baleia seca e peixe grande cujos cortes cicatrizam rápido demais para qualquer faca de cozinha assustá-lo.
 **Aparência:** Humano forte e baixo de pele morena clara, barba cheia grisalha, avental branco encardido sobre camisa listrada e cutelo liso apoiado na tábua pesada dentro da barraca de tábuas tortas de Cabo da Baleia Velho.
 **Raça:** Humano dos Atóis
@@ -1072,7 +1072,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Cortei o polegar duas vezes hoje e já fechou sem nem deixar mancha. Nem me olha torto que eu desconto no preço."
 
 ## ATO-ORG-39 — Marinalva Toledano
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Enfermeira de posto pequeno que acalma insônia e pânico de recém-chegados soprando quietude curta entre os olhos.
 **Aparência:** Nacarada madura de pele azulada pálida e faixas estreitas de nácar no dorso das mãos, cabelos castanhos desbotados em coque frouxo, casaco cinza de lã fina e bolsa de pano com frascos de chá nas escadarias frias de Escarpada das Almas Profunda.
 **Raça:** Nacarado
@@ -1086,7 +1086,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Eu só baixo o barulho dentro do seu peito por uns instantes. A coragem de sair da porta continua sendo problema seu."
 
 ## ATO-ORG-40 — Péricles Sarmento
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Foguista de caldeira e ferreiro de porto que descarrega clarões duros nos rebites para testar a têmpera do aço.
 **Aparência:** Ferrino alto de pele morena escura cortada por linhas de aço nas têmporas e nos punhos, peito largo sob colete de couro sem camisa por baixo, lenço vermelho amarrado no pescoço junto aos fornos de pedra de Vila da Névoa Mística.
 **Raça:** Ferrino
@@ -1100,7 +1100,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Quem manda prender quem nasceu com metal nas veias acaba precisando do nosso martelo quando o casco abre água."
 
 ## ATO-ORG-41 — Quitéria Gandra
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Hortelã costeira que levanta garoa morna sobre canteiros de raiz salgada quando o verão queima os telhados.
 **Aparência:** Humana robusta de pele parda sardenta, cabelos pretos cacheados amarrados com tira verde, vestido prático de algodão cru com bolsos fundos de semente e botina gasta de barro vermelho nas encostas baixas de Pontal dos Pescadores Selvagem.
 **Raça:** Humano dos Atóis
@@ -1114,7 +1114,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Leva essa raiz amarrada no pano úmido. Em terra seca ela vira palha, mas junto do barco aguenta viagem comprida."
 
 ## ATO-ORG-42 — Braz Fontoura
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Capitão de ronda particular que segura desordeiros no cais e rastreia fugas pelo cheiro de lona molhada.
 **Aparência:** Courino largo de ombros quadrados, maxilar pesado com barba curta cinzenta, pele grossa cheia de pequenas placas nas mãos e antebraços, casaco longo de marujo em verde-garrafa e bota de couro duro sobre as tábuas de Passagem do Vento Negra.
 **Raça:** Courino
@@ -1128,7 +1128,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não pago simpatia com ninguém. Me deram a ronda desta passagem, e quem passar torto volta com os pés amarrados."
 
 ## ATO-ORG-43 — Noêmia Rangel
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Recadeira de farol que imita a voz do contramestre para despistar curiosos na escada do porto.
 **Aparência:** Mudante jovem e ágil de pele lisa cor de areia que escurece perto do basalto, cabelos castanhos curtos com franja reta, jaqueta leve de linho escuro sobre blusa fechada e sacola de cartas presa por tira transversal no pátio ventoso de Farol do Temporal Bravo.
 **Raça:** Mudante
@@ -1142,7 +1142,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Carta cara não sobe escada de frente. Me paga o frete inteiro que eu apareço do outro lado da porta sem bater."
 
 ## ATO-ORG-44 — Viriato Pedrosa
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Remendador de lanternas de pedra que junta fragmentos de ferro caídos nas galerias só movendo o polegar.
 **Aparência:** Grotense idoso de costas curvadas, pele fosca em tom de ocre claro, orelhas compridas marcadas por pequenos cortes de escora, túnica grossa de lã marrom e sapatos baixos de sola de corda junto às bocas secas de Garganta do Fogo Morto Perdida.
 **Raça:** Grotense
@@ -1156,7 +1156,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "O mar de cima tem luz demais e paciência de menos. Prefiro minha lâmpada pequena e ninguém batendo na porta."
 
 ## ATO-ORG-45 — Lúcia Vasques
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Professora itinerante de tabuada que escuta o silêncio de alunos travados e apazigua tremedeiras de sala.
 **Aparência:** Humana de porte miúdo, pele negra brilhante, cabelos trançados com contas de madeira, saia comprida azul-escura com blusa branca abotoada até o colarinho e bolsa de pano com lousas pequenas junto ao píer ensolarado de Ilhote do Faroleiro Vibrante.
 **Raça:** Humano dos Atóis
@@ -1170,7 +1170,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Se quiser deixar giz ou caderno aqui, agradeço. Se veio atrás de nome de aluno, meu ouvido fecha na hora."
 
 ## ATO-ORG-46 — Nereu Camisão
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Secador de velas e cordas que atrai uma brisa mansa sempre que o sol some cedo atrás das dunas.
 **Aparência:** Humano comprido e enxuto de pele queimada, nariz largo, bigode branco aparado, camisa de flanela cinza desbotada e calça curta presa por corda nas dunas claras de Praia do Tubarão Dourada.
 **Raça:** Humano dos Atóis
@@ -1184,7 +1184,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Eu não sei fazer tempestade nem derrubar mastro. Só sei tirar a preguiça do ar quando o estaleiro precisa secar pano."
 
 ## ATO-ORG-47 — Jussara Belém
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Vigia de recife que aquece vidros de sinalização com clarões breves na ponta dos dedos nas noites sem lua.
 **Aparência:** Nacarada forte de pele clara azulada com escamas finas de nácar nos ombros, olhos secos de brilho frio, cabelos castanho-claros cortados acima do queixo, capa curta cinza sobre túnica fechada nos rochedos úmidos de Abrigo do Luar Nebuloso.
 **Raça:** Nacarado
@@ -1198,7 +1198,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A lente esquenta tanto quanto minha paciência. Não fica na frente da lamparina perguntando preço de carga."
 
 ## ATO-ORG-48 — Osório Meireles
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Vigia de alçapão que atravessa becos em saltos curtos e fecha porões de fuga antes da chegada da ronda.
 **Aparência:** Grotense atarracado de pele cinza-chumbo opaca, orelhas longas viradas para o portão da vila, cabelos escuros grossos, blusa de malha preta gasta e botas macias sem pregos na sola junto às fendas brancas de Costa do Faroleiro Branca.
 **Raça:** Grotense
@@ -1212,7 +1212,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Gente de cima anda fazendo barulho demais. Não é à toa que sempre batem na porta errada e deixam a gente em paz."
 
 ## ATO-ORG-49 — Tânia Sabino
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Estivadora de barris pesados que ampara madeira molhada no ombro e sente rachadura antes do casco estourar.
 **Aparência:** Courina alta de pele grossa e seca com pelos ralos nos braços, placas acinzentadas nos nós dos dedos, calça larga de lona azul, regata cinza de trabalho e faixa de tecido na testa no pátio inclinado de Monte de Prata Esmeraldo.
 **Raça:** Courino
@@ -1226,7 +1226,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não me chama de fraca nem de bruta. Eu só carrego o peso que dois caras de boca grande fingem que não viram."
 
 ## ATO-ORG-50 — Gideão Lino
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Contrabandista de ligas e pregos que trava amarras de aço de embarcações perseguidoras direto da ribanceira.
 **Aparência:** Ferrino musculoso de pele acinzentada e veios brilhantes subindo do punho ao pescoço, cabelos curtos raspados dos lados, jaqueta de lona escura aberta sobre camisa de malha e cinto pesado de elos junto aos paredões de Cabo da Serpente Místico.
 **Raça:** Ferrino
@@ -1240,7 +1240,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Quando o barco de bronze vira a ponta, não adianta rezar. O negócio é puxar o leme deles pra fora do canal."
 
 ## ATO-ORG-51 — Doralice Póvoas
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Garçonete de venda costeira que copia o sotaque dos fregueses e acalma confusões com recados baixos no balcão.
 **Aparência:** Mudante miúda de pele que oscila entre areia e tijolo claro conforme a lâmpada da venda, rosto móvel de sorriso rápido, cabelo preso em pano xadrez e avental limpo de algodão branco nas mesas de madeira de Recife do Coral Oculto.
 **Raça:** Mudante
@@ -1254,7 +1254,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não fica olhando meu rosto mudar com a lamparina. Pede a caneca e finge que é só cansaço do sal."
 
 ## ATO-ORG-52 — Romildo Neves
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Inspetor de lanternas de sinalização que dispara feixes secos pelo pulso para marcar embarcações fora de rota.
 **Aparência:** Humano alto e reto de pele oliva queimada, cabelo preto repartido com rigor, bigode fino grisalho, túnica fechada de oficial naval em cinza claro com botões de latão e botas lustradas no paredão de Atol da Alvorada Oculto.
 **Raça:** Humano dos Atóis
@@ -1268,7 +1268,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Cuidar do mar exige método, não discurso bonito. O brilho do meu pulso só sai quando o leme insiste em errar."
 
 ## ATO-ORG-53 — Amália Pinheiro
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Batedora de barcos de refúgio que empurra rajadas laterais nas velas para acelerar a saída de enseadas rasas.
 **Aparência:** Humana jovem e forte de pele morena clara, tranças grossas jogadas para o lado, camisa de pano cru amarrada na cintura, calça escura dobrada e cordão de nó marinheiro no pescoço nos flutuantes de Fondeadouro do Falcão Velho.
 **Raça:** Humano dos Atóis
@@ -1282,7 +1282,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não promete calma no mar aberto que eu não mando no tempo inteiro. Só te entrego um bom empurrão na saída."
 
 ## ATO-ORG-54 — Jairão Estrela
-`original: sim · mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Ajudante de conserto de redes que dá pequenos choques de carga em boias de cobre para espantar peixe ladrão.
 **Aparência:** Humano robusto e calmo de pele retinta, sorriso largo com dente falho, camisa xadrez gasta sobre bermuda grossa de algodão e alça de corda enrolada no ombro sobre as pranchas de Fondeadouro do Coral Distante.
 **Raça:** Humano dos Atóis
@@ -1296,7 +1296,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não tenho ambição de mandar em porto nenhum. Se sobrar sardinha na cesta e corda inteira na rede, já tô rindo."
 
 ## ATO-ORG-55 — Hortênsia Trigo
-`original: sim · mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Entregadora de pacotes finos que salta de telhado em telhado de barro nos dias de feira movimentada.
 **Aparência:** Humana de porte fino e pele oliva, cabelos pretos presos em coque baixo com grampo de madeira, capa cinza curta sobre túnica fechada de pano grosso e botina de lona leve nas vielas estreitas de Rocha de Prata Distante.
 **Raça:** Humano dos Atóis
@@ -1310,7 +1310,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Subo pela telha seca e desço no pátio do fundo antes do sino bater. Quem perde tempo na porta larga o lucro pra trás."
 
 ## ATO-ORG-56 — Valdir Seabra
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Arquivista de abrigo que lê o receio de recém-chegados pela respiração e acalma brigas em fila de sopa.
 **Aparência:** Humano enxuto de pele branca corada pelo frio, barba rala castanha, óculos redondos de ferro fino, suéter verde-musgo sob casaco de lã grossa e caderno encapado em couro preso à cintura na varanda de pedra de Santuário do Vento Esmeraldo.
 **Raça:** Humano dos Atóis
@@ -1324,7 +1324,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Quem chega gritando costuma estar com medo de não achar comida. Primeiro come a tigela quente, depois a gente conversa."
 
 ## ATO-ORG-57 — Palmira Dantas
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Mergulhadora de recifes que desfaz redemoinhos pequenos à mão para deixar passar botes de sementes.
 **Aparência:** Nacarada alta de pele branca-pérola com placas reluzentes nos antebraços e na clavícula, cabelo grisalho curto puxado para trás, roupa de mergulho de pano encerado cinza e arpão curto sem ponta de ferro junto às ondas fortes de Recife da Maré Feroz.
 **Raça:** Nacarado
@@ -1338,7 +1338,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "O vento não liga pra bandeira de governador nenhum. Quem teima contra o recife vira lenha molhada em meia hora."
 
 ## ATO-ORG-58 — Nilo Fontinelli
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Cavador de valas de drenagem que ergue ferragens enterradas de navios antigos antes que quebrem pás e picaretas.
 **Aparência:** Grotense corpulento de ombros curtos e pele fosca cor de argila fria, orelhas longas voltadas para trás, barba grisalha cerrada, gibão de couro escuro por cima de camisa de flanela e botas sujas de lama junto aos restos de casco de Monte dos Naufragados Solitário.
 **Raça:** Grotense
@@ -1352,7 +1352,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A gente limpa o que o povo de cima joga fora. Só não gosto quando vêm cobrar imposto pelo que ninguém mais quis."
 
 ## ATO-ORG-59 — Araci Loureiro
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Rastreadora contratada que fareja pólvora molhada e tecido queimado para impedir embarques clandestinos.
 **Aparência:** Courina musculosa de pele grossa bronzeada com placas acastanhadas nas articulações, cabelo preto espesso preso num nó alto, jaqueta de pano naval azul-marinho e cinto largo com algemas de couro cru no píer vigiado de Ilha do Segredo Esmeralda.
 **Raça:** Courino
@@ -1366,7 +1366,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não tenho raiva de quem carrega dom no sangue. Tenho raiva de quem faz bagunça no porto e sobra pra minha escala."
 
 ## ATO-ORG-60 — Claudemir Rocha
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Estivador de sucata que segura pranchas de ferro contra a ventania para evitar que barcos se choquem na doca.
 **Aparência:** Ferrino de porte largo e pele escura riscada por filamentos prateados do punho ao cotovelo, cabelo crespo grisalho, capa de chuva de lona amarela aberta sobre suéter preto e luvas de algodão sem dedos nas docas cinzentas de Porto de Ferro Oculto.
 **Raça:** Ferrino
@@ -1380,7 +1380,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "O pessoal de fora chama isso de truque perigoso até o dia em que o gelo fecha o porto e falta braço pro serviço."
 
 ## ATO-ORG-61 — Severina Matos
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Agente de leilões pequenos que troca de semblante no meio da praça para testar lances sem despertar suspeita.
 **Aparência:** Mudante de estatura mediana e pele clara acinzentada que muda sutilmente de matiz sob os toldos, olhos vivos castanhos, cabelos curtos escuros lisos, capa verde-clara sobre blusa fechada e caderneta de bolso amarrada ao pulso perto do mercado de Vila dos Golfinhos Dourada.
 **Raça:** Mudante
@@ -1394,7 +1394,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Me pagaram pra trocar três caras antes do pôr do sol. A quarta é por conta da casa se aparecer guarda."
 
 ## ATO-ORG-62 — Moisés Falcão
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Zelador de farol que afasta o nevoeiro espesso da entrada da barra com lufadas curtas na hora do crepúsculo.
 **Aparência:** Humano idoso de rosto largo e pele vermelha de vento gelado, sobrancelhas grossas brancas, gorro de tricô cinza sobre cabelos curtos, casaco acolchoado marrom e lanterna de azeite sempre limpa na torre alta de Refúgio das Estrelas Alto.
 **Raça:** Humano dos Atóis
@@ -1408,7 +1408,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Ninguém aqui me pergunta se o vento nasce no nariz ou no sangue. Basta o farol não apagar na hora errada."
 
 ## ATO-ORG-63 — Genoveva Macedo
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Salineira que endurece crostas de sal em blocos rápidos aquecendo as pás de madeira com leves descargas de calor.
 **Aparência:** Humana robusta de pele tostada e olhos apertados pelo sol, lenço branco amarrado sob o queixo para proteger os cabelos castanhos, camisa de manga comprida arregaçada e tamancos brancos de sal nas represas claras de Atol do Salitre Luminoso.
 **Raça:** Humano dos Atóis
@@ -1422,7 +1422,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A mão só esquenta quando eu esfrego forte, não é feitiçaria nem encrenca. Só me paga o preço justo pelo saco cheio."
 
 ## ATO-ORG-64 — Zaqueu Medrado
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Patrulheiro de gelo e neblina que usa placas de nácar nas mãos para desviar feixes de luz e cegar perseguições.
 **Aparência:** Nacarado jovem e alto de pele azul-clara riscada por lâminas de nácar do pulso ao ombro, cabelos grisalhos espetados pelo vento, olhos secos atentos, casaco comprido de lona cinza-claro e luvas abertas sobre as pedras escuras de Península do Fogo Morto Luminosa.
 **Raça:** Nacarado
@@ -1436,7 +1436,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A gente não sobe nessa ponta pra procurar briga. Só garante que a balsa passe antes que a ronda vire a curva."
 
 ## ATO-ORG-65 — Eurídice Galvão
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Benzedeira prática de doca que alivia tontura de mareio e acalma marinheiros agitados no porão de espera.
 **Aparência:** Grotense baixa de rosto arredondado, pele fosca em tom de ocre claro, orelhas longas meio dobradas sob lenço de lã, cabelos escuros trançados, xale cinza sobre vestido grosso de algodão escuro no cais branco de Rocha dos Naufragados Branca.
 **Raça:** Grotense
@@ -1450,7 +1450,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Se vier gente falando alto atrás de você, deixa que eu converso na porta. Minha cabeça sabe aquietar homem apressado."
 
 ## ATO-ORG-66 — Jordão Peçanha
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Serralheiro de muralha que arranca travas e grades de depósito quando a Liga precisa libertar barqueiros presos.
 **Aparência:** Ferrino troncudo e seco de pele morena com linhas cinza-ferro cruzando a nuca e as mãos, cabelos pretos encaracolados, colete sem mangas de couro grosso com rebites simples e cinto carregado de chaves velhas diante dos muros de pedra de Forte de Ferro Perdido.
 **Raça:** Ferrino
@@ -1464,7 +1464,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Quando a lei prende o trabalhador e solta o ladrão, meu ofício vira abrir porta na hora do silêncio."
 
 ## ATO-ORG-67 — Laís Bandeira
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Guarda-costas de cais que aguenta tombos e pancadas secas sem cair, escoltando carregamentos oficiais.
 **Aparência:** Humana alta de ombros fortes, pele clara marcada de sardas, cabelo ruivo curto bem preso atrás da orelha, casaco pesado de feltro azul sobre camisa branca fechada e botas reforçadas nas pranchas geladas de Fondeadouro da Maré Branco.
 **Raça:** Humano dos Atóis
@@ -1478,7 +1478,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "O contrato diz pra proteger a carga até a balança. Depois que assinarem o recibo, cada um cuida do próprio casco."
 
 ## ATO-ORG-68 — Teobaldo Lins
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Construtor de molhes que afunda estacas pesadas no ombro e fareja apodrecimento sob o limo marinho.
 **Aparência:** Courino largo e corcunda pelo peso das toras, pele espessa coberta de pelos cinzentos nos braços, placas escuras nos cotovelos e peito do pé, touca de lã marrom e avental de couro ensebado nas estacas molhadas de Angra das Almas Velha.
 **Raça:** Courino
@@ -1492,7 +1492,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não entro em briga de facção que não paga meu tijolo. Eu só cuido pra ninguém morrer afogado quando o trapiche ceder."
 
 ## ATO-ORG-69 — Mirtes Cavalcanti
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Intermediária de vistos de inverno que aparece nos escritórios vestindo o rosto do escrivão para colher carimbos.
 **Aparência:** Mudante de porte elegante, pele clara lisa que muda para tom de pedra molhada junto às colunas, cabelo castanho ondulado e curto, casaco de lã bordô abotoado até a gola e pasta de couro escura sob as arcadas brancas de Canal das Gaivotas Bravo.
 **Raça:** Mudante
@@ -1506,7 +1506,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Se você cruzar comigo na praça amanhã e eu não te cumprimentar, agradece. Quer dizer que a conversa rendeu dinheiro."
 
 ## ATO-ORG-70 — Ciro Aguiar
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Cuidadoso canoeiro de rio doce que espalha névoa rala sobre o lago quando precisa recolher mudas raras sem plateia.
 **Aparência:** Humano magro e ágil de pele morena avermelhada, cabelo preto comprido amarrado na nuca, calça curta de pano verde, camisa aberta no colarinho e remo estreito entalhado apoiado na beira das águas claras de Baía da Cascata Serena.
 **Raça:** Humano dos Atóis
@@ -1520,7 +1520,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Minha névoa não dura muito quando o sol esquenta, mas cobre o bastante pra ninguém contar quantos cestos saíram."
 
 ## ATO-ORG-71 — Norma Feitosa
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Funileira de fogões e caldeiras que ajusta tampas, aros e pregos tortos apenas inclinando o pulso aberto.
 **Aparência:** Humana de meia-idade com corpo forte, pele clara queimada de fogão, cabelo loiro acinzentado preso em pano azul, avental de couro cheio de manchas de fuligem e calça grossa cinza no galpão de pedra de Costa do Salitre Perdida.
 **Raça:** Humano dos Atóis
@@ -1534,7 +1534,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Se você trouxer mais sucata podre dizendo que é aço bom, eu faço a tampa virar chapéu na sua cabeça."
 
 ## ATO-ORG-72 — Heleodoro Gusmão
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Instrutor veterano de foco que ensina jovens despertos a segurar a própria mente quando o medo dispara o corpo.
 **Aparência:** Nacarado maduro de pele pérola fosca com placas largas de nácar atrás das orelhas e no peito das mãos, cabelos totalmente brancos curtos, túnica comprida azul-acinzentada fechada por cordão simples e cajado de freixo liso no pátio aberto de Santuário da Alvorada Profundo.
 **Raça:** Nacarado
@@ -1548,7 +1548,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "O abrigo não exige que você vire soldado. Só pede que você consiga atravessar a feira sem machucar o vizinho."
 
 ## ATO-ORG-73 — Mafalda Rezende
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Mensageira subterrânea que dá saltos breves entre pilares de pedra para levar mantimentos sem sair à rua nevada.
 **Aparência:** Grotense enxuta e ágil de pele cor de barro cinzento, orelhas longas e estreitas atentas ao som da queda-d'água, cabelos escuros presos sob toca marrom, jaqueta curta de lã grossa e bolsa de lona cruzada sobre o peito junto às passagens úmidas de Estreito da Cascata Selvagem.
 **Raça:** Grotense
@@ -1562,7 +1562,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Ninguém enxerga sombra em corredor de pedra se a gente não derrubar pedra na poça. Pisa onde eu pisar."
 
 ## ATO-ORG-74 — Abílio Caldas
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Reparador de relógios de bordo e lanternas que aquece soldas finas com um estalo curto da unha metálica.
 **Aparência:** Ferrino miúdo e curvado de pele acinzentada cheia de veios prateados nos pulsos, sobrancelhas brancas caídas sobre olhos miúdos, avental de couro cinza sobre camisa listrada e lupa de metal presa na testa na lojinha espremida de Cais dos Golfinhos Velho.
 **Raça:** Ferrino
@@ -1576,7 +1576,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não brinca com as molas aqui da mesa. Meu dedo esquenta rápido e já queimei duas camisas por distração."
 
 ## ATO-ORG-75 — Cândida Noronha
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Chefe de escolta de comboios que segura emboscadas com o corpo fechado e fareja cães de caça pelo vento seco.
 **Aparência:** Courina corpulenta e alta de pele escura grossa com placas largas nos ombros e nos nós dos dedos, cabelo castanho crespo raspado dos lados, capote de couro cinzento forrado de pele falsa e botas altas firmes nas encostas secas de Planalto do Penedo Esquecido.
 **Raça:** Courino
@@ -1590,7 +1590,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A gente não foge deixando mala para trás. Eu fico na retaguarda fechando o corredor até o último carro virar a curva."
 
 ## ATO-ORG-76 — Gilberto Fonseca
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Corretor de informações de porto que repassa avisos sutis de mente a mente enquanto finge vender amendoim torrado.
 **Aparência:** Mudante de porte médio e pele lisa em tom de tijolo lavado que muda discretamente junto às barracas, sorriso fácil, chapéu de palha baixa sobre cabelo castanho liso, avental de pano escuro com bolsos altos no mercado aberto de Pontal das Gaivotas Alto.
 **Raça:** Mudante
@@ -1604,7 +1604,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Segredo bom não dura no grito. Se eu deixar passar meia ideia errada pra você, me cobra no retorno da maré."
 
 ## ATO-ORG-77 — Zuleica Passos
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Oficial de artilharia sinalizadora que marca alvos fora da barra com pulsos claros emitidos pela lente do bracelete.
 **Aparência:** Humana esguia e firme de pele parda queimada de frio, cabelos pretos presos num coque baixo rígido, uniforme naval cinza-escuro de abotoamento duplo, luva metálica de fecho travado no braço direito e binóculo no peito na muralha de Abrigo do Segredo Negro.
 **Raça:** Humano dos Atóis
@@ -1618,7 +1618,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Gente indisciplinada acha regra chata até precisar de resgate no escuro. Mantém o barco na linha marcada."
 
 ## ATO-ORG-78 — Reinaldo Maia
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Catador de conchas que afasta mosquitos e maresia pesada criando uma brisa mansa ao redor da cesta aberta.
 **Aparência:** Humano magro e idoso de pele escura ressecada pelo sal, cabelo branco bem curto, camisa de algodão cru sem botões no colarinho, calça dobrada até o meio da canela e cesto trançado sobre as dunas calmas de Península das Conchas Solitária.
 **Raça:** Humano dos Atóis
@@ -1632,7 +1632,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Concha inteira vale moeda na feira, concha lascada vira presente pra criança. O mar sempre divide as coisas assim."
 
 ## ATO-ORG-79 — Marilu Coutinho
-`original: sim · mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Jovem ajudante de correio que encurta o trajeto pelas escadarias geladas saltando entre os degraus mais estreitos.
 **Aparência:** Humana adolescente de roupa comum bem coberta, pele clara corada, cabelos castanhos amarrados em rabo de cavalo, casaco de lã azul-marinho fechado até o pescoço, cachecol cinza, luvas de tricô e bolsa de pano cruzada no ombro diante das ladeiras de Pico dos Golfinhos Antigo.
 **Raça:** Humano dos Atóis
@@ -1646,7 +1646,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Eu só pulo até onde dá pra enxergar bem a pedra. Cair com carta molhada rende bronca da minha mãe."
 
 ## ATO-ORG-80 — Ademar Silveira
-`original: sim · mar: South Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Agrônomo prático da junta que remove pedaços de ferro perdidos do solo de cultivo para não queimar raízes novas.
 **Aparência:** Humano de porte médio e pele parda clara, bigode bem aparado, cabelos pretos curtos sob chapéu de palha larga, camisa verde-oliva com bolsos abotoados e luvas de algodão grosso nos terraços claros de Enseada de Prata Alta.
 **Raça:** Humano dos Atóis
@@ -1660,7 +1660,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não precisa entender de política pra cuidar de muda boa. Água doce na hora certa e mão paciente resolvem metade."
 
 ## ATO-ORG-81 — Altamiro Fagundes
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Conselheiro de escolta do abrigo que lê armadilhas de pensamento em negociadores antes do aperto de mão.
 **Aparência:** Humano alto e magro de pele parda ressecada, cabelos brancos longos presos em trança única nas costas, sobrecasaca de linho cinzento com gola levantada e bastão curto de madeira polida sobre os lajedos quentes de Cidadela da Fenda Rubra.
 **Raça:** Humano dos Atóis
@@ -1674,7 +1674,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não entro em mente alheia por esporte. Só tranco o corredor quando alguém vem de faca escondida sob a educação."
 
 ## ATO-ORG-82 — Solange Motta
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Navegadora de lagoas claras que corta tempestades curtas desviando rajadas de vento para fora da arrebentação.
 **Aparência:** Nacarada vigorosa de pele clara azulada com placas de nácar brilhando na testa e nos pulsos, cabelos castanhos desbotados curtos, colete branco de lona fina sobre camisa aberta e bússola de latão pendurada no pescoço nas águas rasas de Cais do Coral Branco.
 **Raça:** Nacarado
@@ -1688,7 +1688,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Se a junta pediu passagem segura, eu abro um corredor calmo até a boca do canal. O resto do mar continua por tua conta."
 
 ## ATO-ORG-83 — Bernardo Cordeiro
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Mecânico de casco submerso que segura chapas de aço frouxas no lugar enquanto os companheiros fogem pelos túneis.
 **Aparência:** Grotense forte e baixo de pele fosca cor de barro escuro, orelhas compridas marcadas de respingo de piche, cavanhaque ralo, macacão de brim grosso com joelheiras de couro e martelo curto de bronze preso à perna nas ruínas de Angra dos Naufragados Eterna.
 **Raça:** Grotense
@@ -1702,7 +1702,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "A gente aprende cedo que ferro pesado mata mais gente quando cai do que quando vira espada. Melhor ser eu quem puxa."
 
 ## ATO-ORG-84 — Sandro Bittencourt
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Chefe de guarda de estaleiro da Liga que fecha corredores inteiros apenas erguendo o tronco e farejando intrusos.
 **Aparência:** Courino imenso de pele espessa marrom-clara, pelos grossos escuros nos braços e placas opacas largas nos ombros e joelhos, cabeça raspada, colete de couro reforçado e calça militar escura nos trapiches pesados de Porto do Tubarão Dourado.
 **Raça:** Courino
@@ -1716,7 +1716,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Pode bater com barra de ferro se estiver com pressa de cair. Meu couro não abre na primeira visita."
 
 ## ATO-ORG-85 — Ivone Mascarenhas
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Vistoriadora de docas que dispara centelhas secas de bronze para testar cabos e impedir sabotagem em navios oficiais.
 **Aparência:** Ferrina esguia de pele cinza-chumbo atravessada por riscas metálicas nos pulsos e atrás das orelhas, cabelo crespo curto com tiara fina de couro, túnica fechada azul-aço com insígnias simples e botina de salto chato sobre as tábuas de Rocha da Maré Vibrante.
 **Raça:** Ferrino
@@ -1730,7 +1730,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Eu trabalho com conta certa e prazo curto. Se não gostou do meu carimbo, procura outro porto."
 
 ## ATO-ORG-86 — Hélio Valença
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Negociador clandestino que entra em salões fechados com rosto emprestado e desaparece num pulo antes da conta chegar.
 **Aparência:** Mudante alto e esguio de pele clara lisa que adota o tom de cal das paredes ao lado, olhos atentos âmbar, cabelos castanhos penteados para trás, paletó cinza-grafite sem broches e anel liso de osso nos becos estreitos de Vila do Segredo Fértil.
 **Raça:** Mudante
@@ -1744,7 +1744,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não jura fidelidade pro meu rosto de hoje. Antes do amanhecer eu nem lembro qual sobrancelha usei pra assinar o cheque."
 
 ## ATO-ORG-87 — Dina Siqueira
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Cozinheira de barraca que espanta fumaça pesada do braseiro com pequenas rajadas para servir peixe assado na areia.
 **Aparência:** Humana robusta de pele negra retinta, lenço laranja vivo preso sobre cabelos curtos, camisa leve branca sem nó, avental comprido de riscado azul e abano de palha preso na cintura junto às tendas abertas de Praia do Ouro Velho Luminosa.
 **Raça:** Humano dos Atóis
@@ -1758,12 +1758,12 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Aqui na minha mesa não se fala de caçador nem de política. Come o ensopado quente e limpa o prato."
 
 ## ATO-ORG-88 — Edmundo Nobre
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Prático de canal que desvia boias e âncoras soltas durante ressaca para guiar cargueiros entre pedras afiadas.
 **Aparência:** Humano de meia-idade com barriga larga e braços fortes, pele curtida cheia de sal, barba branca curta, camisa listrada desbotada, colete salva-vidas gasto e gorro vermelho de lã na popa da lancha de Canal do Horizonte Sereno.
 **Raça:** Humano dos Atóis
 **Ilha:** Canal do Horizonte Sereno
-**Facção:** Independente (prático de barra da Grand Line)
+**Facção:** Independente (prático de barra da Grande Linha)
 **Escola e sistema:** Puxo de Âncora e Prego (fator_mutante)
 **Laços:** Repassa cartas de maré para Miriam Porto e troca histórias velhas de tempestade com Bento Arruda quando ele aporta ali.
 **Voz:** Tom firme e resmungão de piloto veterano; bate o polegar no vidro da bússola e aponta com o queixo a próxima marca d'água.
@@ -1772,7 +1772,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Me paga antes de passar a barra. Depois que a água fica calma, todo capitão esquece quem segurou o leme."
 
 ## ATO-ORG-89 — Aurélia Campos
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Mediadora de cais que trava briga de marujos cansados e envia recados rápidos aos navios antes da neblina descer.
 **Aparência:** Nacarada alta e delgada de pele areia-branca com faixas estreitas de nácar nas maçãs do rosto e punhos, olhos claros firmes, cabelos grisalhos em trança lateral, capa longa azul-clara sobre calça de sarja na varanda de madeira de Abrigo da Alvorada Feroz.
 **Raça:** Nacarado
@@ -1786,7 +1786,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Posso te mostrar o cais certo pra descer sem alerta. Só não tenta me enganar porque eu noto quando a voz não bate."
 
 ## ATO-ORG-90 — Píndaro Lemos
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Contrabandista de água doce que salta entre pedras soltas e galerias escuras para abastecer famílias escondidas.
 **Aparência:** Grotense enxuto de pele ocre acinzentada, orelhas compridas atentas ao eco das cavernas, olhos fundos brilhantes, cabelos escuros raspados, mochila pesada de cantis de barro nas costas e calça de lona grossa junto à entrada pedregosa de Baía do Fogo Morto Solitária.
 **Raça:** Grotense
@@ -1800,7 +1800,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Na luz do dia eu sou lento e chato de achar conversa. Aqui na pedra fria ninguém alcança meu salto."
 
 ## ATO-ORG-91 — Valéria Brito
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Comandante de carga da Liga que arranca canhões inteiros das amuradas inimigas para abrir passagem aos barcos dos despertos.
 **Aparência:** Ferrina alta e musculosa de pele cinza-chumbo atravessada por largos veios metálicos nos braços e pescoço, cabelos pretos curtos em ondas duras, sobrecasaca sem mangas de couro preto e botas de bico reforçado sobre as pranchas escuras de Enseada do Horizonte Negra.
 **Raça:** Ferrino
@@ -1814,7 +1814,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Todo mundo quer conversa mansa quando tá com a mão no gatilho. A gente só aprende a ouvir quando o ferro responde igual."
 
 ## ATO-ORG-92 — Otacília Guerra
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Guia de escarpa que fareja chuva pesada e sustenta cabos de subida no ombro enquanto carregadores atravessam a neblina.
 **Aparência:** Courina de ombros largos e pescoço forte, pele grossa cor de areia queimada com placas nos joelhos e nós dos dedos, cabelos castanhos grisalhos presos em trança curta, túnica grossa verde-escura e corda grossa enrolada no tronco nos rochedos altos de Pico do Falcão Pacífico.
 **Raça:** Courino
@@ -1828,7 +1828,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Meu ombro aguenta a caixa mais pesada do teu porão. Só não sobe atrás de mim pisando no meu calcanhar."
 
 ## ATO-ORG-93 — César Alvarenga
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Capitão de interceptação que solta feixes claros e precisos pela palma para travar velas de embarcações suspeitas.
 **Aparência:** Humano robusto e direto de pele clara curtida de sol, cabelos castanhos bem aparados, cicatriz fina no queixo, casaco comprido de oficial em azul-aço com botões de latão e luvas grossas fechadas no convés aberto de Porto do Vagalume Feroz.
 **Raça:** Humano dos Atóis
@@ -1842,7 +1842,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Você acha que tá livre porque cruzou o cinturão de calma. Nessa faixa de mar, cada carga passa pela minha lista."
 
 ## ATO-ORG-94 — Bárbara Teixeira
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Escrivã discreta do salão que escuta intenção de traição antes que o leilão abra e entrega avisos mudos aos sócios.
 **Aparência:** Mudante de porte sereno e pele lisa oliva que muda suavemente junto à madeira escura do balcão, olhos castanhos atentos, cabelo preso em coque liso com alfinete de osso, vestido comprido fechado cinza-pérola e caderno de capa preta sob os arcos de Cais do Segredo Místico.
 **Raça:** Mudante
@@ -1856,7 +1856,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "O salão cobra silêncio primeiro e moeda depois. Se aprender a respeitar isso, sai daqui com lucro inteiro."
 
 ## ATO-ORG-95 — Tácio Drummond
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Barqueiro de travessia que segura neblina rala sobre pequenas ilhotas para esconder comboios de medicamentos.
 **Aparência:** Humano magro e resistente de pele morena clara queimada, cabelos pretos bagunçados pelo vento, blusa de lã cinza sob capa impermeável verde, calça arregaçada e remo comprido de madeira dura no atracadouro molhado de Canal do Temporal Eterno.
 **Raça:** Humano dos Atóis
@@ -1870,7 +1870,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Remédio seco vale mais que ouro quando o porto fecha. Se a gente perder essa carga hoje, amanhã ninguém levanta."
 
 ## ATO-ORG-96 — Nádia Ferraz
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Duelista de escolta que concentra clarões brancos nas placas de nácar dos pulsos para quebrar emboscadas em convés aberto.
 **Aparência:** Nacarada alta e atlética de pele branca-azulada salpicada por placas de nácar brilhantes nos ombros e antebraços, olhos claros frios, cabelos grisalhos em trança baixa firme, jaqueta curta azul-marinho sobre malha fechada cinza e luvas cortadas no alto de Garganta das Estrelas Brava.
 **Raça:** Nacarado
@@ -1884,7 +1884,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não tô aqui pra brigar por bandeira. Tô aqui pra garantir que todo aprendiz suba inteiro no próximo barco."
 
 ## ATO-ORG-97 — Simeão Bulhões
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Grotenses · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Carregador de sal e carvão que resiste à queda de pedras nos túneis e fareja gás velho antes de acender lanterna.
 **Aparência:** Grotense baixo e muito largo de pele fosca cor de barro avermelhado, orelhas compridas cobertas por lenço sujo de poeira, barba curta escura, camisa grossa sem gola aberta no peito e cinto de lona junto às galerias escorregadias de Santuário da Cascata Escarpado.
 **Raça:** Grotense
@@ -1898,7 +1898,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Pele grossa ajuda a aguentar pancada de pedra, mas não resolve falta de ar. Anda devagar que eu vou na frente."
 
 ## ATO-ORG-98 — Rute Vasconcelos
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Courinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Ajudante de carpintaria naval que aguenta vigas molhadas sozinha e fareja ferrugem oculta em cavilhas de casco velho.
 **Aparência:** Courina de ossatura pesada e antebraços com pelos grossos escuros, placas opacas nos nós dos dedos, cabelos pretos presos sob pano branco, macacão de lona cinza arregaçado e serrote largo pendurado no quadril no estaleiro inclinado de Praia das Almas Profunda.
 **Raça:** Courino
@@ -1912,7 +1912,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Não tenho paciência pra discurso de dono de frota. Ou paga o conserto direito ou afunda longe do meu cais."
 
 ## ATO-ORG-99 — Aristeu Bessa
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Ferrinos · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Ferreiro de barricadas que molda cabos de aço soltos no ar para reforçar portões antes de batidas de patrulha.
 **Aparência:** Ferrino alto e enxuto de pele escura cortada por linhas de ferro prateado nas mãos e atrás das orelhas, cabelo grisalho curto, avental de couro pesado sobre camisa preta fechada e botina reforçada no pátio ventoso de Pico do Vento Negro.
 **Raça:** Ferrino
@@ -1926,7 +1926,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Cansado de fugir de porto em porto eu tô faz tempo. Aqui em cima a gente amarra as próprias vigas e segura a porta."
 
 ## ATO-ORG-100 — Iolanda Faria
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · raça: Mudantes · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Corretora de mapas raros que troca de voz para imitar capitães ausentes e escapar de revistas no meio da praça.
 **Aparência:** Mudante de porte ágil e pele lisa cor de areia que escurece perto do muro de pedra, cabelos pretos curtos em corte reto, casaco leve marrom com botões ocultos e tubo fino de couro para cartas náuticas sob o braço no terraço de Planalto da Calmaria Alto.
 **Raça:** Mudante
@@ -1940,7 +1940,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Cópia boa se confere na luz do dia, e eu nunca faço negócio parada no mesmo lugar por muito tempo."
 
 ## ATO-ORG-101 — Leônidas Chagas
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Interrogador de posto avançado que trava pânico e desarmamento verbal em contrabandistas cercados na barra.
 **Aparência:** Humano magro e ereto de pele clara curtida de vento, olhos estreitos e frios, cabelos grisalhos penteados para trás, uniforme cinza-aço abotoado até a gola e luvas de couro preto nas galerias de pedra alta de Garganta do Trovão Velha.
 **Raça:** Humano dos Atóis
@@ -1954,7 +1954,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Quem navega limpo não tem motivo pra suar frio nessa mesa. Mostra logo o manifesto de carga e segue viagem."
 
 ## ATO-ORG-102 — Margarida Barbalho
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: civil · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Lavadeira e secadora de lonas que sopra brisa morna no varal alto mesmo quando as nuvens fecham cedo.
 **Aparência:** Humana madura e forte de pele morena avermelhada, sorriso franco, cabelos castanhos grisalhos presos em lenço branco, vestido de trabalho verde-claro com mangas curtas e cesta larga de vime no pátio aberto de Ilhote das Gaivotas Distante.
 **Raça:** Humano dos Atóis
@@ -1968,7 +1968,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Meu vento mal levanta folha seca, mas salva o varal antes do temporal. Já ajuda bastante neste fim de mundo."
 
 ## ATO-ORG-103 — Elias Pacheco
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Nacarados · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Jovem mensageiro de escola que cruza pontes alagadas em saltos curtos para avisar sobre tempestade repentina.
 **Aparência:** Nacarado adolescente de roupa cotidiana bem coberta, pele pérola com placas finas de nácar nos pulsos e têmporas, cabelo castanho claro curto, casaco leve bege fechado até o pescoço, calça escura de algodão e bolsa impermeável pendurada no cais de Refúgio dos Golfinhos Soberano.
 **Raça:** Nacarado
@@ -1982,7 +1982,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Ainda erro a distância quando a pedra tá molhada, mas nunca deixo carta cair na água salgada."
 
 ## ATO-ORG-104 — Cleuza Arantes
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Guardiã de viveiros que dispara estalos claros nas mãos para afastar predadores grandes sem queimar as mudas costeiras.
 **Aparência:** Humana atlética de pele parda escura, tranças curtas presas por faixa de fibra, blusa de tecido grosso cinza-claro, calça larga dobrada no tornozelo e luvas de couro fino amarradas ao cinto nos mangues protegidos de Costa do Dragão Esmeralda.
 **Raça:** Humano dos Atóis
@@ -1996,7 +1996,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Quem entra nesse canal sem lanterna verde leva susto certo. Não pergunto intenção no meio da maré cheia."
 
 ## ATO-ORG-105 — Júlio Madureira
-`original: sim · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · raça: Humanos dos Atóis · sistema: fator_mutante · coleção: DESPERTOS_PERSONAGENS`
 **Papel:** Escrivão de cais velho que lê o medo nos fregueses e acalma desentendimentos de balança antes de sair faca.
 **Aparência:** Humano miúdo de pele amarelada pelo sol, óculos de aro torto, cabelo branco repartido de lado, camisa de mangas compridas arregaçadas, colete marrom gasto e prancheta de madeira sob o braço nas bancas apinhadas de Pontal das Almas Antigo.
 **Raça:** Humano dos Atóis

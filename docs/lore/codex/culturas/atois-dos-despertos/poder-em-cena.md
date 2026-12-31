@@ -25,7 +25,7 @@ Em quem nunca treinou, o dom acorda na adolescência sem pedir licença: as mão
 
 ## Veterano
 **Em cena:** A aplicação fica criativa e cirúrgica: o mesmo dom que antes só assustava agora corta amarras à distância, ergue abrigo no recife ou lê movimentos sutis sem gastar fôlego à toa.
-**Treino no dia a dia:** Anos de mar aberto enfrentando caçadores e tempestades da Grand Line, aprendendo a usar o ambiente inteiro a favor do próprio traço.
+**Treino no dia a dia:** Anos de mar aberto enfrentando caçadores e tempestades da Grande Linha, aprendendo a usar o ambiente inteiro a favor do próprio traço.
 
 ## Mestre
 **Em cena:** Defesa e ataque fluem no mesmo gesto limpo; quem despertou mutação secundária mostra a mudança física consolidada sem perder a calma nem tremer a voz sob fogo pesado.

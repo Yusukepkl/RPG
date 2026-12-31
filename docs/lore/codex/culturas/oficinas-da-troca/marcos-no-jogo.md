@@ -1,7 +1,7 @@
 # Marcos no jogo: Oficinas da Troca (Fullmetal Alchemist)
 
 ## MARCO-9-1 — Salário de papel
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: South Blue · coleção: CULTURE_MILESTONES`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Mar do Sul · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Os mineiros de {ilha} recebem em vale. O vale só compra na loja do capataz, e a loja só vende vela.
 [mestre] **Sinal:** A balança da mina pesa um saco cheio e marca meio. {2} sobe nela, e o ponteiro diz que ele não pesa nada; ele fica vermelho por outro motivo. {1} fecha a oficina: nenhuma prótese do capataz ganha mais uma gota de óleo.
 [mestre] **Fim padrão 1:** O capataz de {ilha} fica com o braço de latão travado no meio de um discurso. {3} abre a balança na frente de todos e mostra o ímã. Os mineiros ficam com a mina e com um estoque enorme de vela.
@@ -15,10 +15,10 @@
 [mestre] **Lucrar 3:** O preço é ótimo. Ninguém ajuda a carregar.
 [mestre] **Assistir 1:** Trocar uma moeda por um vale, de lembrança
 [mestre] **Assistir 2:** O vale vale uma vela. A vela acaba em uma hora.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":48,"key":"9-1","culture":9,"n":1,"title":"Salário de papel","region":"South Blue","figures":["CAN-WINRY-ROCKBELL","CAN-EDWARD-ELRIC","CAN-ALPHONSE-ELRIC"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:levante:5","people:fac-mn:2"]],"ajudar":["§Ajudar 1","Greve come três vezes por dia","comida","§Ajudar 4"],"atrapalhar":["Escoltar o capataz até o cofre","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Mineiro sabe o peso das coisas","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":48,"key":"9-1","culture":9,"n":1,"title":"Salário de papel","region":"Mar do Sul","figures":["CAN-WINRY-ROCKBELL","CAN-EDWARD-ELRIC","CAN-ALPHONSE-ELRIC"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:levante:5","people:fac-mn:2"]],"ajudar":["§Ajudar 1","Greve come três vezes por dia","comida","§Ajudar 4"],"atrapalhar":["Escoltar o capataz até o cofre","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Mineiro sabe o peso das coisas","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-9-2 — As fotos do homem falante
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Um oficial em {ilha} mostra a foto da filha a todo mundo que encontra. Já mostrou a cinquenta pessoas, e nunca é a mesma foto.
 [mestre] **Sinal:** {1} mostra ao bando a foto de uma menina de triciclo, e outra, e outra. Atrás de cada uma, a lápis, tem um pedaço de rua. Dois homens de casaco comprido estão na mesma página do jornal há uma hora.
 [mestre] **Se o anterior mudou 1:** Uma das fotos é da mina livre do sul, com todos rindo.
@@ -33,10 +33,10 @@
 [mestre] **Lucrar 1:** Copiar os pedaços de rua para contrabando
 [mestre] **Lucrar 3:** Dá um mapa de esgoto muito bom. No meio dele tem um lugar onde nenhuma linha entra.
 [mestre] **Assistir 2:** O bando sabe agora o nome do ursinho. É difícil não gostar do homem.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":49,"key":"9-2","culture":9,"n":2,"title":"As fotos do homem falante","region":"Grand Line","figures":["CAN-MAES-HUGHES","CAN-RIZA-HAWKEYE","CAN-ROY-MUSTANG"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-MAES-HUGHES","heat:fac-gov-cp:1"]],"melhor":["§Fim melhor 1",["paz","heat:fac-gov-cp:1"]],"pior":["§Fim pior 1",["people:fac-gov-cp:3","fora:CAN-MAES-HUGHES"]],"ajudar":["§Ajudar 1","Quem lê jornal devagar corre depressa","nome","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","{3} não grita quando tem raiva","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Os túneis têm outro dono","§Lucrar 3"],"assistir":["Sentar e ver as fotos até o fim","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":49,"key":"9-2","culture":9,"n":2,"title":"As fotos do homem falante","region":"Grande Linha","figures":["CAN-MAES-HUGHES","CAN-RIZA-HAWKEYE","CAN-ROY-MUSTANG"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-MAES-HUGHES","heat:fac-gov-cp:1"]],"melhor":["§Fim melhor 1",["paz","heat:fac-gov-cp:1"]],"pior":["§Fim pior 1",["people:fac-gov-cp:3","fora:CAN-MAES-HUGHES"]],"ajudar":["§Ajudar 1","Quem lê jornal devagar corre depressa","nome","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","{3} não grita quando tem raiva","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Os túneis têm outro dono","§Lucrar 3"],"assistir":["Sentar e ver as fotos até o fim","§Assistir 2"]}} -->
 
 ## MARCO-9-3 — O bar das portas soldadas
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Um bar de {ilha} soldou as portas por dentro. O dono diz que é festa particular.
 [mestre] **Sinal:** Dentro do bar tem um homem com rabo de lagarto, uma moça que ouve através da parede e {1}, que chama todos de propriedade dele e serve primeiro quem tem mais medo. Do lado de fora, um senhor de tapa-olho pede para falar com a gerência.
 [mestre] **Se o anterior mudou 1:** As fotos do homem falante mostraram por onde eles vinham.
@@ -50,10 +50,10 @@
 [mestre] **Atrapalhar 4:** {2} paga em moeda nova e deseja boa noite. Lá dentro, alguém diz o nome do bando em voz alta.
 [mestre] **Lucrar 3:** Oito caixas do melhor rum. Em cada garrafa, a unha gravou um G.
 [mestre] **Assistir 2:** O balconista limpa o mesmo copo a noite toda.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":50,"key":"9-3","culture":9,"n":3,"title":"O bar das portas soldadas","region":"Grand Line","figures":["CAN-GREED","CAN-KING-BRADLEY","CAN-IZUMI-CURTIS"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-GREED","shock:ataque:3"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5","fora:CAN-GREED","heat:fac-gov:1"]],"ajudar":["Encostar os botes na porta do canal","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","A moça ouve através da parede","nome","§Atrapalhar 4","paga"],"lucrar":["Ficar com a adega depois da confusão","O dono chama aquilo de dele","§Lucrar 3"],"assistir":["Beber no bar da frente","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":50,"key":"9-3","culture":9,"n":3,"title":"O bar das portas soldadas","region":"Grande Linha","figures":["CAN-GREED","CAN-KING-BRADLEY","CAN-IZUMI-CURTIS"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-GREED","shock:ataque:3"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5","fora:CAN-GREED","heat:fac-gov:1"]],"ajudar":["Encostar os botes na porta do canal","§Ajudar 2","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","A moça ouve através da parede","nome","§Atrapalhar 4","paga"],"lucrar":["Ficar com a adega depois da confusão","O dono chama aquilo de dele","§Lucrar 3"],"assistir":["Beber no bar da frente","§Assistir 2"]}} -->
 
 ## MARCO-9-4 — Batidas debaixo do cais
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Em {ilha} batem por baixo do cais, sempre à mesma hora. Quem encosta o ouvido jura que é gente.
 [mestre] **Sinal:** Três batidas, pausa, três batidas. {1} já abriu um buraco no cais com a mão, e soldados apontam rifles para ele. {3} se ajoelha, encosta o elmo na pedra e pede silêncio. {2} tira a camisa, por solidariedade.
 [mestre] **Se o anterior mudou 1:** Gente do bar das portas soldadas reconheceu a batida: é o sinal deles.
@@ -64,7 +64,7 @@
 [mestre] **Atrapalhar 4:** As batidas mudam de ritmo. Depois ficam mais rápidas. O oficial paga olhando para o outro lado.
 [mestre] **Lucrar 3:** Uma mulher compra dois. O segundo ela segura dobrado, sem saber se vai usar.
 [mestre] **Assistir 2:** Três batidas, pausa. O bando responde com o pé.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":51,"key":"9-4","culture":9,"n":4,"title":"Batidas debaixo do cais","region":"Grand Line","figures":["CAN-SCAR","CAN-ALEX-LOUIS-ARMSTRONG","CAN-ALPHONSE-ELRIC"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","Uma das vozes lá embaixo conta piada."],"padrao":["§Fim padrão 1",["heat:fac-gov:1"]],"melhor":["§Fim melhor 1",["paz","heat:fac-gov:1"]],"pior":["§Fim pior 1",["shock:levante:7","heat:fac-gov:2","ferido:CAN-SCAR"]],"ajudar":["Escorar o buraco com madeira do navio","A pedra anda um dedo por batida","casco","§Ajudar 4"],"atrapalhar":["Chamar mais soldados","Quem está embaixo ouve tudo","nome","§Atrapalhar 4","paga"],"lucrar":["Vender cobertor aos parentes no cais","Quarenta famílias, uma conta","§Lucrar 3"],"assistir":["Encostar o ouvido no chão também","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":51,"key":"9-4","culture":9,"n":4,"title":"Batidas debaixo do cais","region":"Grande Linha","figures":["CAN-SCAR","CAN-ALEX-LOUIS-ARMSTRONG","CAN-ALPHONSE-ELRIC"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","Uma das vozes lá embaixo conta piada."],"padrao":["§Fim padrão 1",["heat:fac-gov:1"]],"melhor":["§Fim melhor 1",["paz","heat:fac-gov:1"]],"pior":["§Fim pior 1",["shock:levante:7","heat:fac-gov:2","ferido:CAN-SCAR"]],"ajudar":["Escorar o buraco com madeira do navio","A pedra anda um dedo por batida","casco","§Ajudar 4"],"atrapalhar":["Chamar mais soldados","Quem está embaixo ouve tudo","nome","§Atrapalhar 4","paga"],"lucrar":["Vender cobertor aos parentes no cais","Quarenta famílias, uma conta","§Lucrar 3"],"assistir":["Encostar o ouvido no chão também","§Assistir 2"]}} -->
 
 ## MARCO-9-5 — A maré dos cinco túneis
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -97,7 +97,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":53,"key":"9-6","culture":9,"n":6,"title":"A pedra que cresce","region":"Inferno","figures":["CAN-VAN-HOHENHEIM","CAN-EDWARD-ELRIC","CAN-SCAR"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-VAN-HOHENHEIM"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:9","ferido:CAN-EDWARD-ELRIC"]],"ajudar":["Fincar os marcos em volta da pedra","Ela cresce na direção de quem se mexe","ferida","§Ajudar 4"],"atrapalhar":["Quebrar um pedaço da pedra e levar","Ela continua crescendo na mala","casco","§Atrapalhar 4","paga"],"lucrar":["Marcar no mapa os veios que apareceram","O veio de hoje é outro amanhã","§Lucrar 3"],"assistir":["Medir o crescimento com um remo","§Assistir 2"]}} -->
 
 ## OFI-MAR-01 — A Feira de Molas em Rush Valley
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · figuras: OFI-ORG-02, OFI-ORG-05 · coleção: OFICINAS_MARCOS`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Mar do Oeste · figuras: OFI-ORG-02, OFI-ORG-05 · coleção: OFICINAS_MARCOS`
 [mestre] **Boato:** Dizem que jovens mecânicos em {ilha} apostaram um barril de óleo em quem ajusta uma junta mais rápido.
 [mestre] **Sinal:** Mesas cheias de peças brilham no sol de {ilha}; {1} aperta o parafuso final enquanto {2} confere o cronômetro.
 [mestre] **Fim padrão 1:** Os aprendizes dividem o prêmio em {ilha} e comemoram com leite gelado e torta.
@@ -113,7 +113,7 @@
 [mestre] **Assistir 2:** Dá para ver cedo quem confia no próprio ofício sem pressa.
 
 ## OFI-MAR-02 — A Água Limpa nas Ruínas Secas
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: South Blue · figuras: OFI-CAN-marco-tim, OFI-ORG-14 · coleção: OFICINAS_MARCOS`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Mar do Sul · figuras: OFI-CAN-marco-tim, OFI-ORG-14 · coleção: OFICINAS_MARCOS`
 [mestre] **Boato:** Viajantes avisam que o principal poço de {ilha} entupiu após vento forte cobrir a pedra.
 [mestre] **Sinal:** Famílias trazem baldes vazios até a praça de {ilha}; {1} mede a umidade da parede enquanto {2} amarra corda grossa.
 [mestre] **Fim padrão 1:** A comunidade reabre metade da vazão em {ilha} antes da tarde esquentar.
@@ -129,7 +129,7 @@
 [mestre] **Assistir 2:** Mostra claramente como a vila se sustenta unida.
 
 ## OFI-MAR-03 — O Vapor Vermelho em Briggs
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: North Blue · figuras: OFI-CAN-olivier-mira-armstrong, OFI-ORG-20 · coleção: OFICINAS_MARCOS`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Mar do Norte · figuras: OFI-CAN-olivier-mira-armstrong, OFI-ORG-20 · coleção: OFICINAS_MARCOS`
 [mestre] **Boato:** Mineiros relatam que uma caldeira apitou alto dentro da galeria de {ilha} obrigando recuo curto.
 [mestre] **Sinal:** Nuvens quentes sobem brancas sob o frio em {ilha}; {1} analisa os tubos em silêncio enquanto {2} fecha a válvula lateral.
 [mestre] **Fim padrão 1:** As equipes trocam o tubo gasto em {ilha} retomando trabalho no turno seguinte.
@@ -145,7 +145,7 @@
 [mestre] **Assistir 2:** Fica claro que ninguém sobrevive ali sem respeito à disciplina.
 
 ## OFI-MAR-04 — O Diário Perdido no Laboratório
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · figuras: OFI-CAN-ling-yao, OFI-ORG-26 · coleção: OFICINAS_MARCOS`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Mar do Oeste · figuras: OFI-CAN-ling-yao, OFI-ORG-26 · coleção: OFICINAS_MARCOS`
 [mestre] **Boato:** Corretores falam baixo sobre um caderno velho esquecido nos fundos lacrados de {ilha}.
 [mestre] **Sinal:** Lanternas piscam fracas na porta escura de {ilha}; {1} escuta passos distantes enquanto {2} testa o ferrolho.
 [mestre] **Fim padrão 1:** Os investigadores retiram apenas mapas parciais de {ilha} antes da ronda chegar.

@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## TKI-TRP-aeronave-capsula — Frotilha da Oficinas do Casco Dobrável
-`capitão: Lídia Mesquita · navio: Vento Claro · mar: Grand Line · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
+`capitão: Lídia Mesquita · navio: Vento Claro · mar: Grande Linha · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
 **Navio:** Vento Claro
 **Bandeira:** Bandeira azul clara com pequena cápsula branca sem letras
 **Tripulação:** Engenheiros rápidos, pilotos alegres e carregadores atentos.
@@ -12,7 +12,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** dragonball.fandom.com/wiki/Capsule_Corporation
 
 ## TKI-TRP-frota-laco-vermelho — Frota do Laço Vermelho
-`capitão: Oficiais Renegados · navio: Ferro Curto · mar: North Blue · tier: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
+`capitão: Oficiais Renegados · navio: Ferro Curto · mar: Mar do Norte · tier: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
 **Navio:** Ferro Curto
 **Bandeira:** Pano cinza escuro com faixa vermelha simples ao centro
 **Tripulação:** Soldados disciplinados, técnicos armados e mercenários pagos.
@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** dragonball.fandom.com/wiki/Red_Ribbon_Army
 
 ## TKI-TRP-corsarios-do-deserto-ki — Corsários da Areia Quente
-`capitão: Ramiro Freitas (antigo) · navio: Brisa Seca · mar: East Blue · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
+`capitão: Ramiro Freitas (antigo) · navio: Brisa Seca · mar: Mar do Leste · tier: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
 **Navio:** Brisa Seca
 **Bandeira:** Pano bege com marca vermelha fina em risco diagonal
 **Tripulação:** Ex-bandoleiros que hoje carregam água, fruta e recados sinceros.
@@ -28,7 +28,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** dragonball.fandom.com/wiki/Ramiro Freitas
 
 ## TKI-TRP-navio-do-torneio — Navio do Torneio Mundial
-`capitão: Comissão da Arena · navio: Sino Aberto · mar: East Blue · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
+`capitão: Comissão da Arena · navio: Sino Aberto · mar: Mar do Leste · tier: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_TRIPULACOES`
 **Navio:** Sino Aberto
 **Bandeira:** Bandeira laranja viva com pequeno sino amarelo simples
 **Tripulação:** Lutadores inscritos, juízes de campo e cozinheiros animados.

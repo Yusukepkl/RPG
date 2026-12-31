@@ -10,13 +10,13 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 [mestre] **Lore confirmada:** O feitiço antigo foi tramado por fora para envenenar os dois povos um contra o outro.
 
 ## GRI-LND-02 — O Primeiro Rei Mago na Torre
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_LENDAS`
+`mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_LENDAS`
 **Rumor:** Na colina perto de Hage existe um marco imenso lembrando o herói que enfrentou a sombra.
 **Fonte:** blackclover.fandom.com/wiki/Lumiere_Silvamillion_Clover
 [mestre] **Lore confirmada:** Ele guardou parte do próprio ideal em selos discretos esperando mãos mais justas.
 
 ## GRI-LND-03 — A Promessa do Subsolo de Copas
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_LENDAS`
+`mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_LENDAS`
 **Rumor:** Pescadores falam de uma cúpula brilhante debaixo do mar onde campeões disputam o direito de proteger a costa.
 **Fonte:** blackclover.fandom.com/wiki/Underwater_Temple
 [mestre] **Lore confirmada:** O templo esconde uma passagem antiga usada para desviar tempestades de mana.

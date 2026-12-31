@@ -1,7 +1,7 @@
 # Marcos no jogo: Serras da Respiração (Demon Slayer)
 
 ## MARCO-6-1 — O teleférico da madrugada
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · coleção: CULTURE_MILESTONES`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Os cabos que descem madeira da serra de {ilha} andam sozinhos de madrugada. Lenhador que sobe não desce.
 [mestre] **Sinal:** Um cesto de madeira desce a serra vazio, balançando, com uma bota dentro. {1} cheira o vento e aponta o terceiro poste. Uma moça com um bambu na boca, {2}, já está subindo pelo cabo.
 [mestre] **Fim padrão 1:** A coisa que usava os cabos de {ilha} fica presa no próprio cesto até o sol subir. {3} fez metade do serviço dormindo. Os lenhadores descem a pé, contando os dedos.
@@ -11,10 +11,10 @@
 [mestre] **Atrapalhar 4:** O encarregado paga para ninguém parar a serraria. De noite, os cestos descem cheios de outra coisa.
 [mestre] **Lucrar 3:** Compram, porque precisam. Um menino conta as toras em voz alta.
 [mestre] **Assistir 2:** Lá em cima, um raio cai de céu limpo. Depois outro. O vento traz um choro e um ronco.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":30,"key":"6-1","culture":6,"n":1,"title":"O teleférico da madrugada","region":"South Blue","figures":["CAN-TANJIRO-KAMADO","CAN-NEZUKO-KAMADO","CAN-ZENITSU-AGATSUMA","CAN-GIYU-TOMIOKA"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5"]],"ajudar":["Subir a serra e cortar os cabos do meio","O cabo corta de volta","ferida","§Ajudar 4"],"atrapalhar":["Dizer que na serra não tem ninguém","Lenhador tem família","nome","§Atrapalhar 4","paga"],"lucrar":["Vender madeira guardada pelo dobro","Vila de lenhador sabe quanto vale tora","§Lucrar 3"],"assistir":["Ficar de guarda no cais, com lampião","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":30,"key":"6-1","culture":6,"n":1,"title":"O teleférico da madrugada","region":"Mar do Sul","figures":["CAN-TANJIRO-KAMADO","CAN-NEZUKO-KAMADO","CAN-ZENITSU-AGATSUMA","CAN-GIYU-TOMIOKA"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5"]],"ajudar":["Subir a serra e cortar os cabos do meio","O cabo corta de volta","ferida","§Ajudar 4"],"atrapalhar":["Dizer que na serra não tem ninguém","Lenhador tem família","nome","§Atrapalhar 4","paga"],"lucrar":["Vender madeira guardada pelo dobro","Vila de lenhador sabe quanto vale tora","§Lucrar 3"],"assistir":["Ficar de guarda no cais, com lampião","§Assistir 2"]}} -->
 
 ## MARCO-6-2 — A balsa do sono bom
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** A balsa noturna que chega em {ilha} é tão confortável que ninguém quer desembarcar. Alguns não desembarcam mesmo.
 [mestre] **Sinal:** A balsa atraca, e ninguém se levanta. O óleo dos lampiões cheira a mel. No corredor, {1} acende um fogareiro, frita alho e canta alto e mal, e um passageiro abre o olho.
 [mestre] **Se o anterior mudou 1:** Os lenhadores salvos da serra mandaram carvão para o fogareiro.
@@ -27,10 +27,10 @@
 [mestre] **Atrapalhar 4:** Três relógios e uma carta de amor. {1} vê e pergunta, sem baixar a voz, se aquilo é o que o bando queria ser.
 [mestre] **Lucrar 3:** Pagam bocejando. No segundo bocejo, já estão com raiva.
 [mestre] **Assistir 2:** Alguém canta desafinado a noite toda. De manhã, faz falta.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":31,"key":"6-2","culture":6,"n":2,"title":"A balsa do sono bom","region":"Grand Line","figures":["CAN-KYOJURO-RENGOKU","CAN-INOSUKE-HASHIBIRA","CAN-AKAZA"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["ferido:CAN-KYOJURO-RENGOKU"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:6","ferido:CAN-KYOJURO-RENGOKU"]],"ajudar":["§Ajudar 1","O cheiro de mel também pega no bando","comida","§Ajudar 4"],"atrapalhar":["Revistar as malas de quem dorme","Um deles não está dormindo","nome","§Atrapalhar 4"],"lucrar":["Cobrar pelos botes de desembarque","Gente acordada faz conta","§Lucrar 3"],"assistir":["Esperar o sol no trapiche vizinho","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":31,"key":"6-2","culture":6,"n":2,"title":"A balsa do sono bom","region":"Grande Linha","figures":["CAN-KYOJURO-RENGOKU","CAN-INOSUKE-HASHIBIRA","CAN-AKAZA"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["ferido:CAN-KYOJURO-RENGOKU"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:6","ferido:CAN-KYOJURO-RENGOKU"]],"ajudar":["§Ajudar 1","O cheiro de mel também pega no bando","comida","§Ajudar 4"],"atrapalhar":["Revistar as malas de quem dorme","Um deles não está dormindo","nome","§Atrapalhar 4"],"lucrar":["Cobrar pelos botes de desembarque","Gente acordada faz conta","§Lucrar 3"],"assistir":["Esperar o sol no trapiche vizinho","§Assistir 2"]}} -->
 
 ## MARCO-6-3 — A casa que compra vozes
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Uma casa de música em {ilha} paga bem por cantor novo. Os cantores velhos não aparecem para contar.
 [mestre] **Sinal:** A rua das lanternas toca a mesma música em todas as janelas, na mesma voz. {1} odeia o arranjo e já prometeu fogos melhores para a noite. {2} prova o chá da casa, sorri e joga o resto na planta. A planta murcha.
 [mestre] **Se o anterior mudou 1:** Os passageiros da balsa reconheceram o cheiro de mel e avisaram.
@@ -44,10 +44,10 @@
 [mestre] **Lucrar 3:** O porão vira sala de visita. O piano ocupa o lugar da água.
 [mestre] **Assistir 1:** Pagar uma mesa e ouvir a música até o fim
 [mestre] **Assistir 2:** A música não tem fim. O bando sai no terceiro refrão igual.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":32,"key":"6-3","culture":6,"n":3,"title":"A casa que compra vozes","region":"Grand Line","figures":["CAN-TENGEN-UZUI","CAN-SHINOBU-KOCHO","CAN-KANAO-TSUYURI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","Com a balsa perdida, vieram poucos."],"padrao":["§Fim padrão 1",["shock:ataque:4","ferido:CAN-TENGEN-UZUI"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5"]],"ajudar":["Carregar os fogos telhado acima","Pólvora, telhado velho e lanterna acesa","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","A dona gosta da voz do capitão","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Dono que volta reconhece a cadeira","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":32,"key":"6-3","culture":6,"n":3,"title":"A casa que compra vozes","region":"Grande Linha","figures":["CAN-TENGEN-UZUI","CAN-SHINOBU-KOCHO","CAN-KANAO-TSUYURI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","Com a balsa perdida, vieram poucos."],"padrao":["§Fim padrão 1",["shock:ataque:4","ferido:CAN-TENGEN-UZUI"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:5"]],"ajudar":["Carregar os fogos telhado acima","Pólvora, telhado velho e lanterna acesa","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","A dona gosta da voz do capitão","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Dono que volta reconhece a cadeira","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-6-4 — A forja debaixo d'água
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · coleção: CULTURE_MILESTONES`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Alguém está abrindo as comportas de {ilha} de noite. Querem apagar a forja, que não apaga há cem anos.
 [mestre] **Sinal:** A água já cobre o primeiro degrau da oficina. {1} afia uma lâmina de cócoras em cima da bancada e não ouve ninguém. {2} passa balde e xinga. Na porta, {3} olha a água como quem tenta lembrar um nome.
 [mestre] **Se o anterior mudou 1:** Os músicos da rua das lanternas vieram fazer barulho para manter todo mundo acordado.
@@ -60,10 +60,10 @@
 [mestre] **Atrapalhar 4:** A água sobe calada. {1} levanta os olhos da lâmina pela primeira vez, e era melhor que não levantasse.
 [mestre] **Lucrar 3:** O bando sai com vinte barras e um olhar nas costas.
 [mestre] **Assistir 2:** Do sino dá para ver uma luzinha boiando no meio da água preta.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":33,"key":"6-4","culture":6,"n":4,"title":"A forja debaixo d'água","region":"South Blue","figures":["CAN-HOTARU-HAGANEZUKA","NPC-005","CAN-MUICHIRO-TOKITO"],"t":{"at":"SB-351","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:3","ferido:CAN-MUICHIRO-TOKITO"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:7"]],"ajudar":["Entrar na fila do balde","A noite é comprida, e a água é fria","dia","§Ajudar 4"],"atrapalhar":["Contar onde fica a segunda comporta","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Comprar aço antes que falte","O vendedor sabe por que está vendendo","§Lucrar 3"],"assistir":["Tocar o sino do cais de hora em hora","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":33,"key":"6-4","culture":6,"n":4,"title":"A forja debaixo d'água","region":"Mar do Sul","figures":["CAN-HOTARU-HAGANEZUKA","NPC-005","CAN-MUICHIRO-TOKITO"],"t":{"at":"SB-351","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:3","ferido:CAN-MUICHIRO-TOKITO"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:7"]],"ajudar":["Entrar na fila do balde","A noite é comprida, e a água é fria","dia","§Ajudar 4"],"atrapalhar":["Contar onde fica a segunda comporta","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Comprar aço antes que falte","O vendedor sabe por que está vendendo","§Lucrar 3"],"assistir":["Tocar o sino do cais de hora em hora","§Assistir 2"]}} -->
 
 ## MARCO-6-5 — Pedras morro acima
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Um gigante cego está ensinando quem quiser a empurrar pedra morro acima em {ilha}. Já tem trezentos empurrando.
 [mestre] **Sinal:** Trezentas pessoas empurram pedra ladeira acima, e metade desce de costas. {1} reza no alto e chora de orgulho. {2} parou para explicar alguma coisa a um novato e, depois de um minuto, desistiu.
 [mestre] **Se o anterior mudou 1:** A forja da jangada mandou picareta para todo mundo.
@@ -76,7 +76,7 @@
 [mestre] **Lucrar 3:** Vende muito. Quem mais compra é quem mais agradece, e isso incomoda.
 [mestre] **Assistir 1:** Sentar na sombra com os que já desistiram
 [mestre] **Assistir 2:** Até o meio da tarde, a metade da sombra levantou e voltou para a pedra.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":34,"key":"6-5","culture":6,"n":5,"title":"Pedras morro acima","region":"Grand Line","figures":["CAN-GYOMEI-HIMEJIMA","CAN-GIYU-TOMIOKA","CAN-SHINOBU-KOCHO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:4","ferido:CAN-SHINOBU-KOCHO"]],"ajudar":["Escolher uma pedra e empurrar","A pedra não liga para a fama do bando","dia","§Ajudar 4"],"atrapalhar":["Furar os botes do acampamento","Trezentas pessoas fortes e a pé","nome","§Atrapalhar 4","paga"],"lucrar":["Vender pomada e almoço no pé do morro","O gigante ouve moeda cair de longe","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":34,"key":"6-5","culture":6,"n":5,"title":"Pedras morro acima","region":"Grande Linha","figures":["CAN-GYOMEI-HIMEJIMA","CAN-GIYU-TOMIOKA","CAN-SHINOBU-KOCHO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:4","ferido:CAN-SHINOBU-KOCHO"]],"ajudar":["Escolher uma pedra e empurrar","A pedra não liga para a fama do bando","dia","§Ajudar 4"],"atrapalhar":["Furar os botes do acampamento","Trezentas pessoas fortes e a pé","nome","§Atrapalhar 4","paga"],"lucrar":["Vender pomada e almoço no pé do morro","O gigante ouve moeda cair de longe","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## MARCO-6-6 — A nuvem parada
 `cultura: Serras da Respiração (Demon Slayer) · região: Novo Mundo · coleção: CULTURE_MILESTONES`
@@ -95,7 +95,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":35,"key":"6-6","culture":6,"n":6,"title":"A nuvem parada","region":"Novo Mundo","figures":["CAN-MUZAN-KIBUTSUJI","CAN-GYOMEI-HIMEJIMA","CAN-GIYU-TOMIOKA","CAN-SHINOBU-KOCHO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-MUZAN-KIBUTSUJI","shock:batalha:6","ferido:CAN-GIYU-TOMIOKA"]],"melhor":["§Fim melhor 1",["paz","fora:CAN-MUZAN-KIBUTSUJI"]],"pior":["§Fim pior 1",["shock:batalha:9","ferido:CAN-GYOMEI-HIMEJIMA","ferido:CAN-SHINOBU-KOCHO"]],"ajudar":["Mirar os canhões do navio nas chaminés","O que está lá dentro também mira","casco","§Ajudar 4"],"atrapalhar":["Dar ao homem da janela a hora do ataque","Ele não gosta de dever a ninguém","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Cinza quente e parede solta","§Lucrar 3"],"assistir":["Contar as chaminés do convés","§Assistir 2"]}} -->
 
 ## SER-MAR-01 — A Noite do Carvão Molhado
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · figuras: SER-ORG-02, SER-ORG-05 · coleção: SERRAS_MARCOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · figuras: SER-ORG-02, SER-ORG-05 · coleção: SERRAS_MARCOS`
 [mestre] **Boato:** Dizem que chuvas pesadas inundaram os fornos da encosta em {ilha}, deixando famílias sem reserva para o inverno.
 [mestre] **Sinal:** Sacos de lenha secam debaixo de lonas em {ilha}; {1} empilha madeira firme enquanto {2} aquece chá para os velhos.
 [mestre] **Fim padrão 1:** A vila de {ilha} salva metade da fornada e segue o inverno apertando o cinto.
@@ -111,7 +111,7 @@
 [mestre] **Assistir 2:** Dá para ver cedo quanto suor sustenta cada forno aceso na serra.
 
 ## SER-MAR-02 — A Barra Falsa na Vila dos Ferreiros
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · figuras: SER-CAN-sanemi-shinazugawa, SER-ORG-11 · coleção: SERRAS_MARCOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · figuras: SER-CAN-sanemi-shinazugawa, SER-ORG-11 · coleção: SERRAS_MARCOS`
 [mestre] **Boato:** Mestres sussurram que um lote de areia solar misturada chegou ao cais de {ilha} antes da têmpera.
 [mestre] **Sinal:** Fornos esfriam cedo em {ilha}; {1} encara o carregador em silêncio enquanto {2} peneira os grãos escuros.
 [mestre] **Fim padrão 1:** Os ferreiros separam o lote ruim em {ilha} mas perdem dias de trabalho.
@@ -127,7 +127,7 @@
 [mestre] **Assistir 2:** Nenhuma espada segura uma noite longa se o metal nascer fraco.
 
 ## SER-MAR-03 — O Baile Calmo das Lanternas
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · figuras: SER-CAN-mitsuri-kanroji, SER-ORG-18 · coleção: SERRAS_MARCOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · figuras: SER-CAN-mitsuri-kanroji, SER-ORG-18 · coleção: SERRAS_MARCOS`
 [mestre] **Boato:** Viajantes dizem que duas casas musicais de {ilha} combinaram dividir a ronda depois de sumiços recentes.
 [mestre] **Sinal:** Lanternas vermelhas balançam em fila em {ilha}; {1} elogia os doces enquanto {2} tranca os fundos da cozinha.
 [mestre] **Fim padrão 1:** A festa de {ilha} fecha tranquila sem nenhum sinal de ataque.

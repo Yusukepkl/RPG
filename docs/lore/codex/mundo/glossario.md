@@ -120,10 +120,10 @@
 **Definição:** Pedra rara do mar que neutraliza usuários de Fruta do Diabo em contato físico.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":23,"term":"Kairouseki","category":"Economia","def":"§Definição"} -->
 
-## gl-log-pose — Log Pose
+## gl-log-pose — Ponteiro de Rota
 `categoria: Navegação · coleção: GLOSSARY_EXT_60`
-**Definição:** Bússola magnética indispensável para navegar na Grand Line e Novo Mundo.
-<!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":24,"term":"Log Pose","category":"Navegação","def":"§Definição"} -->
+**Definição:** Bússola magnética indispensável para navegar na Grande Linha e Novo Mundo.
+<!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":24,"term":"Ponteiro de Rota","category":"Navegação","def":"§Definição"} -->
 
 ## gl-mare-vermelha — Maré Vermelha
 `categoria: Navegação · coleção: GLOSSARY_EXT_60`
@@ -237,7 +237,7 @@
 
 ## gl-bioma-nevado — Bioma Nevado
 `categoria: Geografia · coleção: GLOSSARY_EXT_60`
-**Definição:** Arquipélagos glaciais do North Blue com risco de hipotermia e visibilidade baixa.
+**Definição:** Arquipélagos glaciais do Mar do Norte com risco de hipotermia e visibilidade baixa.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":47,"term":"Bioma Nevado","category":"Geografia","def":"§Definição"} -->
 
 ## gl-bioma-flutuante — Bioma Flutuante

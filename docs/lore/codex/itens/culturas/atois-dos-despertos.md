@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne oito objetos originais dos atóis e refúgios: duas armas, duas ferramentas, dois consumíveis, uma peça de navio e uma relíquia.
-- Percorre ilhas do East Blue, Grand Line, Ilha dos Homens-Peixe e Novo Mundo registradas no atlas.
+- Percorre ilhas do Mar do Leste, Grande Linha, Ilha dos Homens-Peixe e Novo Mundo registradas no atlas.
 - Mantém cada item dentro da faixa de rank da região de origem, com apenas um objeto de rank S no Novo Mundo.
 - Todos os itens são originais de carpinteiros sem metal, mergulhadores e escolas de abrigo — sem armas famosas das obras.
 - Traz quem fez, por quais mãos passou, efeito prático, custo de uso, limite e contramedida clara.
@@ -21,7 +21,7 @@
 **Descrição:** "Uma lança comprida de madeira escura e pesada, encaixada numa ponta branca de osso amarrada com fibra trançada. Não carrega um único grão de ferro."
 
 ## Funda de Corda de Rede
-**Ficha:** Arma · Rank E · Atol da Maré Rasa (East Blue)
+**Ficha:** Arma · Rank E · Atol da Maré Rasa (Mar do Leste)
 **Histórico:** Trançada por pescadores do atol para espantar aves saqueadoras e ladrões de cais sem chamar atenção de patrulhas.
 **Uso/Custo/Limite/Contra:** Arremessa pedras lisas ou bolotas de barro a boa distância e cabe enrolada no pulso; exige prática para não errar feio em vento cruzado; inútil contra escudo ou armadura; contramedida é avançar rápido fechando o espaço.
 **Falsificação:** Imitações usam barbante frouxo que arrebenta no primeiro giro forte.
@@ -45,7 +45,7 @@
 **Descrição:** "Uma máscara larga de borracha escura com aro de osso e vidro grosso levemente azulado. Ainda tem cheiro de sal e folha de alga nas bordas."
 
 ## Luvas de Algodão Grosso de Iago
-**Ficha:** Remédio ou consumível · Rank D · Atol da Maré Rasa (East Blue)
+**Ficha:** Remédio ou consumível · Rank D · Atol da Maré Rasa (Mar do Leste)
 **Histórico:** Costuradas com três camadas de pano tratado em água salgada para trabalhadores que lidam com cabos quentes ou dons térmicos miúdos.
 **Uso/Custo/Limite/Contra:** Protege as mãos contra queimadura de corda, brasa leve e calor próprio por várias viagens; perde a firmeza após muito suor e encolhe se secar no fogo; rasga contra lâmina afiada; contramedida é encharcar com óleo quente.
 **Falsificação:** Cópias têm só uma camada grossa por fora e pano fino por dentro, queimando a palma no primeiro uso.
@@ -53,7 +53,7 @@
 **Descrição:** "Um par de luvas grossas de algodão cru com palmas reforçadas e costuras firmes nos dedos. Cheiram a sal seco e aguentam segurar cabo fumegante."
 
 ## Água de Açúcar e Folha Calma
-**Ficha:** Remédio ou consumível · Rank B · Refúgio de Raiz-Dura (Grand Line)
+**Ficha:** Remédio ou consumível · Rank B · Refúgio de Raiz-Dura (Grande Linha)
 **Histórico:** Preparada por professoras de abrigo como Eliane Lacerda e lavadeiras como Dália Soares para acalmar jovens após sustos ou pressão mental.
 **Uso/Custo/Limite/Contra:** Corta tontura, tremor nas mãos e dor de cabeça após contato com ondas mentais leves; dá sede e sono suave se tomada em excesso; não cura ferimento físico; contramedida é sol forte que azeda o frasco.
 **Falsificação:** Imitações misturam só água açucarada morna, sem o gosto fresco e mentolado no fim.
@@ -171,7 +171,7 @@
 **Efeito:** Bússola dupla que alerta quando campo magnético altera o rumo do casco.
 **Custo e limite:** Não indica posição de inimigo sem metal.
 **Falsificação:** Bússola comum gira cega perto do atol magnético.
-**Quem quer:** Navegadores da Grand Line.
+**Quem quer:** Navegadores da Grande Linha.
 **Descrição curta:** Caixa pequena circular de latão fosco com dois ponteiros finos sob vidro grosso.
 **Fonte:** adaptacao/atois-dos-despertos
 

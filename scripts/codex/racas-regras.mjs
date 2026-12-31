@@ -125,7 +125,7 @@ const REGRAS = {
     lines: [
       { text: 'Um mestre de obra bate no ombro de {cap}, ouve o som e oferece trabalho num muro.' },
       { text: '{cap} testa o assoalho com o calcanhar antes de entrar. O dono da casa olha para o assoalho, ofendido, e depois olha de novo, preocupado.' },
-      { text: 'O queixo de {cap} bate com o frio. Um estivador pergunta se é código, e a doca inteira ri.', at: ['North Blue'] }
+      { text: 'O queixo de {cap} bate com o frio. Um estivador pergunta se é código, e a doca inteira ri.', at: ['Mar do Norte'] }
     ]
   },
   'SEL-RAC-05': {
@@ -164,7 +164,7 @@ const REGRAS = {
     lines: [
       { text: 'Um barqueiro olha a luz no braço de {cap} em vez de olhar o céu, e recolhe a vela.' },
       { text: 'Um pescador vira a rede do avesso quando {cap} passa. Contra má sorte, explica ele, sem ninguém perguntar.' },
-      { text: 'Crianças de gorro param para ver o pulso de {cap} brilhar contra a neve. Uma pergunta se apaga de noite.', at: ['North Blue'] }
+      { text: 'Crianças de gorro param para ver o pulso de {cap} brilhar contra a neve. Uma pergunta se apaga de noite.', at: ['Mar do Norte'] }
     ]
   },
   'ATO-RAC-03': {
@@ -298,11 +298,11 @@ const REGRAS = {
   'TKI-RAC-04': {
     name: 'Buziano', look: 'postura ereta, pele fria com brilho de madrepérola, casca dura nos ombros, nas canelas e nas mãos, veios violetas no pescoço',
     good: 'Mais vida, o frio não cansa e golpe de gelo dói menos', bad: 'A casca pesa na esquiva, e o calor cansa bem mais',
-    rules: { hp: 3, base: { esquiva: -3 }, skies: { frio: { breath: -3 }, calor: { breath: 4 } }, elem: { gelo: 0.85 }, prices: { 'North Blue': 0.95 }, meet: { likes: ['marinheiro_mercante'], dislikes: ['ambulante'] } },
+    rules: { hp: 3, base: { esquiva: -3 }, skies: { frio: { breath: -3 }, calor: { breath: 4 } }, elem: { gelo: 0.85 }, prices: { 'Mar do Norte': 0.95 }, meet: { likes: ['marinheiro_mercante'], dislikes: ['ambulante'] } },
     lines: [
       { text: 'Um vendedor de praia aperta a mão de {cap} e olha para a própria mão, como se tivesse comprado um peixe.' },
       { text: 'Começa a chover. A rua corre toda para o mesmo toldo, e {cap} continua a frase do meio da rua.' },
-      { text: 'Um mercador do norte deixa a chave do armazém com {cap} e a lista com outra pessoa.', at: ['North Blue'] }
+      { text: 'Um mercador do norte deixa a chave do armazém com {cap} e a lista com outra pessoa.', at: ['Mar do Norte'] }
     ]
   },
   'TKI-RAC-05': {
@@ -380,7 +380,7 @@ const REGRAS = {
     rules: { hp: 4, food: 1, skies: { frio: { breath: -3 }, calor: { breath: 4 } }, meet: { likes: ['marinheiro_mercante'], dislikes: ['cozinheiro_cais'] } },
     lines: [
       { text: 'O cozinheiro do cais serve {cap}, serve de novo e pergunta se o navio tem cozinheiro. Fala do coitado com carinho.' },
-      { text: 'Neva, e três pessoas sentam perto de {cap} sem pedir. Uma delas estende as mãos.', at: ['North Blue'] },
+      { text: 'Neva, e três pessoas sentam perto de {cap} sem pedir. Uma delas estende as mãos.', at: ['Mar do Norte'] },
       { text: 'Ainda não é meio-dia, e a panela atrasou. Quem conhece gente como {cap} deixa a conversa para depois.' }
     ]
   },
@@ -587,17 +587,17 @@ const REGRAS = {
     lines: [
       { text: 'Um freguês jura que gente como {cap} não sente fome. {cap} pede o segundo prato sem piscar.' },
       { text: '{cap} aponta fumaça no horizonte. O patrulheiro limpa a luneta, olha e limpa a luneta de novo.' },
-      { text: 'Neva de lado. {cap} para no meio da rua para ajeitar a gola, e a rua inteira espera lá de dentro.', at: ['North Blue'] }
+      { text: 'Neva de lado. {cap} para no meio da rua para ajeitar a gola, e a rua inteira espera lá de dentro.', at: ['Mar do Norte'] }
     ]
   },
   'FER-RAC-04': {
     name: 'Dunano', look: 'porte esguio e fibroso, pernas compridas e secas, pele cor de areia queimada e cílios duplos espessos sobre olhos âmbar',
     good: 'O calor não cansa, e sol forte é onde o passo sai melhor', bad: 'O frio cansa bem mais e prende o movimento, e no norte o porto cobra a mais',
-    rules: { skies: { calor: { breath: -4, esquiva: 3 }, frio: { breath: 4, esquiva: -5 } }, prices: { 'North Blue': 1.05 }, meet: { likes: ['marinheiro_mercante'], dislikes: ['guarda_cais'] } },
+    rules: { skies: { calor: { breath: -4, esquiva: 3 }, frio: { breath: 4, esquiva: -5 } }, prices: { 'Mar do Norte': 1.05 }, meet: { likes: ['marinheiro_mercante'], dislikes: ['guarda_cais'] } },
     lines: [
       { text: 'O guarda revista a trouxa de {cap}. Revista outra vez. Acha areia nas duas.' },
       { text: '{cap} atravessa o trapiche ao meio-dia sem sapato. Um menino tenta e volta aos pulos.' },
-      { text: '{cap} veste o casaco, depois o outro casaco. O dono da pensão oferece mais lenha e já diz o preço.', at: ['North Blue'] }
+      { text: '{cap} veste o casaco, depois o outro casaco. O dono da pensão oferece mais lenha e já diz o preço.', at: ['Mar do Norte'] }
     ]
   },
   'FER-RAC-05': {
@@ -780,11 +780,11 @@ const REGRAS = {
   'RUN-RAC-05': {
     name: 'Geadino', look: 'estatura alta, pele clara ou azulada, cabelo muito claro, olhos de cor gelada e geada fina nos cílios e nas unhas',
     good: 'O frio não cansa, a nevasca não atrapalha, e golpe de gelo dói menos', bad: 'O calor cansa bem mais, e fogo dói mais',
-    rules: { skies: { frio: { breath: -3 }, vento: { esquiva: 4 }, calor: { breath: 4 } }, elem: { gelo: 0.85, fogo: 1.15 }, prices: { 'North Blue': 0.95 }, meet: { likes: ['carpinteiro'], dislikes: ['taberneiro'] } },
+    rules: { skies: { frio: { breath: -3 }, vento: { esquiva: 4 }, calor: { breath: 4 } }, elem: { gelo: 0.85, fogo: 1.15 }, prices: { 'Mar do Norte': 0.95 }, meet: { likes: ['carpinteiro'], dislikes: ['taberneiro'] } },
     lines: [
       { text: 'Alguém pede a {cap} para segurar uma bebida. Volta dez minutos depois, e a bebida está no ponto.' },
       { text: 'O ferreiro convida {cap} para entrar na forja. {cap} prefere conversar da porta. Da porta da rua.' },
-      { text: 'A neve fecha a rua, e só {cap} anda nela. Três recados e um pão vão junto, de favor.', at: ['North Blue'] }
+      { text: 'A neve fecha a rua, e só {cap} anda nela. Três recados e um pão vão junto, de favor.', at: ['Mar do Norte'] }
     ]
   },
   'RUN-RAC-06': {

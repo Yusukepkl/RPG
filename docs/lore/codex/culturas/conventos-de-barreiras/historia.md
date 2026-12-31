@@ -50,7 +50,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Guerras e viradas:** Maldições especiais e usurpadores lutaram entre becos apertados até o romper da manhã.
 **Quedas e cicatrizes:** Dezenas de famílias ficaram sem casa e a autoridade dos conventos sofreu o pior golpe da memória recente.
 **Figuras marcantes:** Exorcistas jovens, aliados de outros conventos e espíritos de grau especial.
-**Legado hoje:** A Cratera de Shibuya e o estado de alerta constante nos portos do West Blue.
+**Legado hoje:** A Cratera de Shibuya e o estado de alerta constante nos portos do Mar do Oeste.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident
 
 ## CON-HIS-06 — As Colônias e a Vigília Atual

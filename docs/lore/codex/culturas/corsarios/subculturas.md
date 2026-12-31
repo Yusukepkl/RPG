@@ -3,8 +3,8 @@
 Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culinária, roupas, idioma e conflitos próprios dentro do mundo único.
 
 
-## COR-SUB-east-blue-vilas — Vilas e Estaleiros do East Blue
-`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: E–C · coleção: CORSARIOS_SUBCULTURAS`
+## COR-SUB-east-blue-vilas — Vilas e Estaleiros do Mar do Leste
+`mar: Mar do Leste · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do Mar do Leste · tier: E–C · coleção: CORSARIOS_SUBCULTURAS`
 **Governo:** Prefeitos civis, guildas de estivadores e postos pequenos da Marinha dividem o comando de cada enseada.
 **Costumes:** Acordar cedo para calafetar botes, dividir sobra da pesca com viúvas e encerrar disputas na queda de braço no cais.
 **Crenças:** Respeito à promessa feita diante do mastro, medo supersticioso de assobiar à noite no convés e reverência vaga a histórias de piratas antigos.
@@ -17,10 +17,10 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Taxas repentinas da Marinha regional, pequenos bandos cobrando proteção e falta constante de madeira boa para conserto.
 **Fonte:** onepiece.fandom.com/wiki/East_Blue
 
-## COR-SUB-grand-line-rotas — Portos de Bússola da Grand Line
-`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–S · coleção: CORSARIOS_SUBCULTURAS`
+## COR-SUB-grand-line-rotas — Portos de Bússola da Grande Linha
+`mar: Grande Linha · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grande Linha · tier: B–S · coleção: CORSARIOS_SUBCULTURAS`
 **Governo:** Reinos murados, guildas de engenharia naval e bases pesadas da Marinha se equilibram em torno das rotas magnéticas.
-**Costumes:** Calibrar o Log Pose antes de dormir, nunca desrespeitar um meteorologista de bordo e pagar pedágio de água antes da descarga.
+**Costumes:** Calibrar o Ponteiro de Rota antes de dormir, nunca desrespeitar um meteorologista de bordo e pagar pedágio de água antes da descarga.
 **Crenças:** Crença prática de que o clima escolhe quem passa; juramentos de irmão feitos com taças divididas sob tempestade aberta.
 **Tribos e grupos:** Carpinteiros de Water Seven, navegadores do Paraíso, corretores de informação e patrulhas de contra-almirantes.
 **Cidades e portos:** Alubarna, Water Seven, Sabaody, Porto da Fumaça Branca e Ilha dos Tambores.

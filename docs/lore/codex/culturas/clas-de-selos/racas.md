@@ -6,7 +6,7 @@ Povos das costas de névoa, dunas, mangues e ilhas de selos que formam esta trad
 `original: sim · cultura: Clãs de Selos (Naruto) · coleção: SELOS_RACAS`
 **Corpo:** Estatura mediana, mãos marcadas de tinta, calo ou remo, e fôlego versátil que aguenta tanto a garoa fria do norte quanto o vento seco das dunas. A pele, o cabelo e os olhos variam conforme a ilha onde a família finca estaca e cria filho.
 **Traços:** Levantam cedo para checar nós de amarração, secam folha de fibra sob telheiro de cedro e batem duas vezes na madeira antes de atravessar ponte velha. Carregam lenço oleado no bolso e contam moeda de olhos baixos quando o imposto do trapiche sobe.
-**Onde vive:** Vila da Folha Oculta, Arquipélago de Névoa-Tinta, Ilha da Folha Fria, Ponte da Geada Cinzenta e entrepostos menores da Grand Line e do Novo Mundo.
+**Onde vive:** Vila da Folha Oculta, Arquipélago de Névoa-Tinta, Ilha da Folha Fria, Ponte da Geada Cinzenta e entrepostos menores da Grande Linha e do Novo Mundo.
 **Como o mundo trata:** São a maioria visível nas filas de balsa, nas escolas costeiras e nas oficinas de papel impermeável. Nos portos fechados, costumam desconfiar de quem chega sem papel carimbado ou sem padrinho conhecido no cais.
 **Forças:** Aprendem ofícios variados depressa, suportam mudanças de clima com roupa simples e fecham acordo fácil com povos vizinhos. A mistura de famílias faz com que muitos herdem jeito tanto para selo de papel quanto para trabalho pesado de doca.
 **Fraquezas:** Não têm proteção natural contra salmoura, calor seco extremo ou neblina gelada que fecha o peito. Sem preparo ou ferramenta, perdem no escuro para quem enxerga através da bruma ou sente o piso vibrar com a ponta dos dedos.

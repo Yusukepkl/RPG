@@ -2,18 +2,18 @@
 
 ## Resumo
 - Seis ganchos de cena ligados a ritos de afogados, lâminas de nome próprio, pressão espiritual e vigília no Portal do Inferno.
-- Três eventos locais em ilhas do **East Blue**, **North Blue** e **Grand Line**, com foco em luto, família e rivalidade.
+- Três eventos locais em ilhas do **Mar do Leste**, **Mar do Norte** e **Grande Linha**, com foco em luto, família e rivalidade.
 - Dois eventos regionais espalhados pelo **Portal do Inferno** e pelo **Novo Mundo**, mexendo com rotas, sinos de proteção e honra.
-- Um evento raro no **South Blue** movido por fuga e perseguição pelos telhados, sem busca por objeto nem resgate grátis.
+- Um evento raro no **Mar do Sul** movido por fuga e perseguição pelos telhados, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras dos Treze Dojôs na região-base certa.
-- Nenhum evento repete a loja de Yoichi Kanno no East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete a loja de Yoichi Kanno no Mar do Leste, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão entra pelo sino de um dojô que toca fora de hora, por uma lâmina sem dono à venda ou por um velório que precisa de vigia.
 - Todo evento oferece três caminhos com risco e preço claros, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda respeito nos dojôs, acesso a forjas frias, segurança perto da Fenda Rubra e manchetes.
-- Ranks respeitam o teto de cada mar: **E–C** no East Blue, **D–B** no North Blue e South Blue, **B–S** na Grand Line, **S–SS** no Portal e **A–SSS** no Novo Mundo.
+- Ranks respeitam o teto de cada mar: **E–C** no Mar do Leste, **D–B** no Mar do Norte e Mar do Sul, **B–S** na Grande Linha, **S–SS** no Portal e **A–SSS** no Novo Mundo.
 
 ## Local 1 — As lanternas do cais molhado
-**Escopo:** Local · **Região:** East Blue (Ilha das Lanternas Molhadas) · **Faixa de rank:** E–C.
+**Escopo:** Local · **Região:** Mar do Leste (Ilha das Lanternas Molhadas) · **Faixa de rank:** E–C.
 
 **Envolvidos:** Viúvas de pescadores (civis) e um monge jovem do dojô local (`ID: a definir`, **Kenta Sato**, rank D) preparam o rito de soltar lanternas de papel na água para guiar afogados do temporal. Um dono de estaleiro supersticioso (civil, apoiado por vigias rank E) quer apagar tudo alegando que as luzes atraem almas famintas para seus barcos.
 
@@ -27,7 +27,7 @@
 **Consequências:** Ajudar acalma o luto da ilha e rende bênção simples e hospedagem gratuita. Atrapalhar quebra o rito e deixa o cais em silêncio tenso, com rumores de passos molhados no píer. Ignorar termina em tumulto rápido; metade das lanternas afunda apagada.
 
 ## Local 2 — A última barra de aço frio
-**Escopo:** Local · **Região:** North Blue (Ilha da Forja Silenciosa) · **Faixa de rank:** D–B.
+**Escopo:** Local · **Região:** Mar do Norte (Ilha da Forja Silenciosa) · **Faixa de rank:** D–B.
 
 **Envolvidos:** Dois irmãos ferreiros originais — **Lauro** (`ID: a definir`, rank D) e **Mirela** (`ID: a definir`, rank C) — brigam pela última barra de aço frio deixada pelo pai falecido. Lauro quer fundir a barra em ferramentas de pesca para salvar a família da fome; Mirela quer forjar uma lâmina para pagar a dívida do dojô local.
 
@@ -36,12 +36,12 @@
 **Três caminhos:**
 - **Comprar ferro comum no cais e propor dividir a barra ao meio:** risco de nenhum dos dois aceitar de primeira; preço em moedas do caixa e horas de conversa dura.
 - **Apoiar Mirela na forja da lâmina em troca de reparo no navio:** risco de Lauro sair da ilha levando os aprendizes; preço em perder mão de obra barata para manutenção futura.
-- **Apoiar Lauro na venda imediata da barra a um mercador:** risco de o dojô local cobrar a dívida com pressão espiritual na porta; preço em perder acesso a lâminas finas no North Blue.
+- **Apoiar Lauro na venda imediata da barra a um mercador:** risco de o dojô local cobrar a dívida com pressão espiritual na porta; preço em perder acesso a lâminas finas no Mar do Norte.
 
 **Consequências:** Ajudar a conciliar reabre a forja e dá desconto em aço de qualidade. Atrapalhar rompe a família e fecha a oficina por semanas. Ignorar deixa a briga travar o porto inteiro até um mestre intervir de fora.
 
 ## Local 3 — Aposta no pátio da geada
-**Escopo:** Local · **Região:** Grand Line — Paraíso (Mosteiro da Geada de Verão) · **Faixa de rank:** B–S.
+**Escopo:** Local · **Região:** Grande Linha — Paraíso (Mosteiro da Geada de Verão) · **Faixa de rank:** B–S.
 
 **Envolvidos:** **Kengo Shirai** (rank B) aceitou testar alunos do mosteiro em duelos de madeira só pelo prazer de lutar. Um mercador apostador (civil, com capangas rank B) espalhou bilhetes clandestinos pelo porto prometendo sangue real e subornou um juiz para trocar os bastões por aço sem corte cego.
 
@@ -66,7 +66,7 @@
 - **Vender a rota da barcaça aos agentes da Lâmina Muda:** risco de o sino nunca subir e o sussurro da Fenda piorar em todo o setor; preço em moedas altas, mas caçada dos Treze Dojôs.
 - **Ajudar os ferreiros a soldar provisoriamente o sino velho:** risco de a pressão espiritual derrubar quem não tem vontade firme; preço em dias de trabalho exaustivo e suor frio.
 
-**Consequências:** Ajudar restaura o toque do sino e estabiliza a navegação ao redor de GL-013. Atrapalhar abre uma semana de névoa pesada que força desvios caros na Grand Line. Ignorar atrasa a troca por dias, deixando dois navios de carga à deriva perto da fenda.
+**Consequências:** Ajudar restaura o toque do sino e estabiliza a navegação ao redor de GL-013. Atrapalhar abre uma semana de névoa pesada que força desvios caros na Grande Linha. Ignorar atrasa a troca por dias, deixando dois navios de carga à deriva perto da fenda.
 
 ## Regional 2 — Leilão de lâminas funerárias
 **Escopo:** Regional · **Região:** Novo Mundo (Fortaleza das Mil Pétalas e Arena de Ferro) · **Faixa de rank:** A–SSS.
@@ -83,9 +83,9 @@
 **Consequências:** Ajudar devolve as lâminas sem banho de sangue e reabre o comércio na fortaleza. Atrapalhar transforma o cais em campo de destroços e fecha o porto por semanas. Ignorar termina com Masaki Fujii recuperando tudo à força e a casa mercante falida.
 
 ## Raro 1 — O gato preto no mastro principal
-**Escopo:** Raro · **Região:** South Blue (porto vulcânico de mercadores) · **Faixa de rank:** D–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
+**Escopo:** Raro · **Região:** Mar do Sul (porto vulcânico de mercadores) · **Faixa de rank:** D–B no porto (visitante **S** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Reika Mochizuki** (Grand Line, rank S), em forma de gato preto, fugiu de uma mansão após pregar uma peça humilhante num mercador arrogante e escolheu a cesta da gávea do navio do capitão para tirar um cochilo. Quatro caçadores contratados pelo mercador (rank B–C) cercam o cais exigindo revistar todos os barcos.
+**Envolvidos:** **Reika Mochizuki** (Grande Linha, rank S), em forma de gato preto, fugiu de uma mansão após pregar uma peça humilhante num mercador arrogante e escolheu a cesta da gávea do navio do capitão para tirar um cochilo. Quatro caçadores contratados pelo mercador (rank B–C) cercam o cais exigindo revistar todos os barcos.
 
 **Como chega ao capitão:** Encontro ao subir a bordo: um gato preto de olhos dourados boceja na verga falando com voz grave que "não vale a pena brigar por tão pouco", enquanto os caçadores batem na prancha.
 
