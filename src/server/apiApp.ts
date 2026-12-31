@@ -5,10 +5,40 @@
 import express, { type Express } from 'express';
 import text2wav from 'text2wav';
 import {
-  NARRATIVE_MODEL,
+  dailyLimit,
   generateAiNarration,
-  isGeminiConfigured,
+  isNarrationOn,
+  narrationModel,
+  takeDailyLocal,
+  utcDay,
 } from './narrativeService.js';
+
+/**
+ * Conta do dia no Supabase (tabela narracao_uso, migração 20261231120000_narracao.sql), que vale para
+ * todas as cópias do servidor. Sem SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY, ou se o banco não
+ * responder, vale a conta deste servidor.
+ */
+export function makeDailyTaker(env: NodeJS.ProcessEnv, fetchImpl: typeof fetch = fetch): () => Promise<boolean> {
+  return async () => {
+    const limit = dailyLimit(env);
+    if (limit <= 0) return false;
+    const url = String(env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
+    const key = String(env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
+    if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url) || key.length < 20) return takeDailyLocal(limit);
+    try {
+      const resp = await fetchImpl(`${url}/rest/v1/rpc/narracao_tirar`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: key, Authorization: `Bearer ${key}` },
+        body: JSON.stringify({ p_dia: utcDay(), p_limite: limit }),
+      });
+      if (!resp.ok) return takeDailyLocal(limit);
+      const used = await resp.json();
+      return typeof used === 'number' && used > 0;
+    } catch {
+      return takeDailyLocal(limit);
+    }
+  };
+}
 
 const MAX_CACHE_ENTRIES = 160;
 const MAX_TEXT_LENGTH = 800;
@@ -178,15 +208,16 @@ export function createApiApp(app: Express = express()): Express {
   app.get('/api/narrate/status', (_req, res) => {
     res.json({
       ok: true,
-      available: isGeminiConfigured(process.env),
-      model: NARRATIVE_MODEL,
+      available: isNarrationOn(process.env),
+      model: narrationModel(process.env),
+      dailyLimit: dailyLimit(process.env),
       mutatesState: false,
     });
   });
 
   app.post('/api/narrate', async (req, res) => {
     const clientKey = req.ip || req.socket.remoteAddress || 'local';
-    const result = await generateAiNarration(req.body, { env: process.env, clientKey });
+    const result = await generateAiNarration(req.body, { env: process.env, clientKey, takeDaily: makeDailyTaker(process.env) });
     if (!result.ok) {
       res.status(result.status).json({
         ok: false,
