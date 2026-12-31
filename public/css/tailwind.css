@@ -1260,10 +1260,6 @@ video {
 .border-violet-500\/40 {
   border-color: rgb(122 91 192 / 0.4);
 }
-.bg-\[\#070b12\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(7 11 18 / var(--tw-bg-opacity, 1));
-}
 .bg-amber-400 {
   --tw-bg-opacity: 1;
   background-color: rgb(212 162 76 / var(--tw-bg-opacity, 1));
