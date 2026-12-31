@@ -1013,6 +1013,33 @@ function ensureVideoIntegrationState() {
   }
 }
 
+const FEMALE_PT_VOICE = /(maria|luciana|fernanda|helena|francisca|female|mulher|vitoria|vitória|joana|catarina|camila)/i;
+const MALE_PT_VOICE = /(daniel|antonio|antônio|ricardo|felipe|male|homem|faber|thiago|duarte)/i;
+
+/**
+ * Melhor voz em português do Brasil do aparelho (0.23.0, voz de qualidade no iPhone).
+ * No iPhone e no Mac, as vozes "Aprimorada", "Premium" ou "Enhanced" soam bem melhor que as
+ * comuns e não custam nada: o jogo escolhe uma delas quando o aparelho tem. Ordem: pt-BR antes
+ * de outro português, qualidade, o gênero pedido e voz do próprio aparelho.
+ */
+function bestPtBrDeviceVoice(voices, wantFemale) {
+  const list = Array.isArray(voices) ? voices.filter(v => v && /^pt/i.test(String(v.lang || ''))) : [];
+  if (!list.length) return null;
+  const score = (v) => {
+    const name = String(v.name || '');
+    let n = 0;
+    if (/pt[-_]BR/i.test(v.lang)) n += 100;
+    if (/(premium)/i.test(name)) n += 40;
+    else if (/(aprimorad|enhanced|melhorad|neural|natural)/i.test(name)) n += 30;
+    if (wantFemale ? FEMALE_PT_VOICE.test(name) : MALE_PT_VOICE.test(name)) n += 20;
+    else if (wantFemale ? MALE_PT_VOICE.test(name) : FEMALE_PT_VOICE.test(name)) n -= 10;
+    if (v.localService) n += 5;
+    if (/(compact|eloquence|grandma|grandpa|novelty)/i.test(name)) n -= 25;
+    return n;
+  };
+  return list.slice().sort((a, b) => score(b) - score(a))[0];
+}
+
 function speakPtBrFallback(cleanText, voiceObj, emotionTag, opts) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     if (!(opts && opts.silentToast)) showToast('Síntese de voz indisponível neste navegador.', 'err');
@@ -1026,10 +1053,8 @@ function speakPtBrFallback(cleanText, voiceObj, emotionTag, opts) {
     utter.volume = level.on ? level.master * level.voice : 0;
     const voices = window.speechSynthesis.getVoices() || [];
     const wantFemale = voiceObj && voiceObj.gender === 'F';
-    const ptVoices = voices.filter(v => /pt[-_]BR/i.test(v.lang) || /^pt/i.test(v.lang));
-    const genderMatch = ptVoices.find(v => wantFemale ? /(maria|luciana|fernanda|helena|francisca|female|mulher|vitoria)/i.test(v.name) : /(daniel|antonio|ricardo|felipe|male|homem|faber)/i.test(v.name));
-    if (genderMatch) utter.voice = genderMatch;
-    else if (ptVoices[0]) utter.voice = ptVoices[0];
+    const best = bestPtBrDeviceVoice(voices, wantFemale);
+    if (best) utter.voice = best;
 
     let pitch = voiceObj ? Number(voiceObj.pitch || 1) : 1;
     let rate = (voiceObj ? Number(voiceObj.rate || 1) : 1) * ((opts && Number(opts.rateMultiplier)) || 1);

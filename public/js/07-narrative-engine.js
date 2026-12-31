@@ -2066,7 +2066,55 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   }
 
   /** Tamanho máximo de cada texto da IA (os mesmos limites do servidor, src/server/narrativeService.ts). */
-  const AI_PROSE_MAX = Object.freeze({ atmosphericParagraph: 520, captainLine: 260, worldHook: 280 });
+  const AI_PROSE_MAX = Object.freeze({ atmosphericParagraph: 520, captainLine: 260, worldHook: 280, sceneParagraph: 600, memoryNote: 200 });
+  /** Cartas que o narrador deixa ao fim das cenas (a história que cresce). As mais velhas saem primeiro. */
+  const NARRATOR_CARDS_MAX = 30;
+
+  // ---- 0.23.0: o que o narrador por IA recebe da campanha (só texto, nada de número nem segredo) ----
+
+  /** Dia de hoje em UTC, como o servidor conta o limite do dia. */
+  function narratorUtcDay() { return new Date().toISOString().slice(0, 10); }
+
+  /** Cartas da história: as regras do mundo e as que cresceram nas cenas, as novas primeiro. */
+  function storyCardsForNarration(s) {
+    const cards = Array.isArray(s && s.storyCards) ? s.storyCards : [];
+    const fixas = cards.filter(c => c && c.source !== 'narrador');
+    const novas = cards.filter(c => c && c.source === 'narrador').slice(-5).reverse();
+    return [...novas, ...fixas].slice(0, 8)
+      .map(c => sanitizeNarrativeOutput(`${c.title || ''}: ${c.text || ''}`).slice(0, 220)).filter(Boolean);
+  }
+
+  /** Resumo da saga a partir do diário (as decisões e o que veio delas), do mais antigo ao mais novo. */
+  function sagaSummaryForNarration(s) {
+    const j = Array.isArray(s && s.journal) ? s.journal.slice(0, 12).reverse() : [];
+    const partes = j.map(e => e && (e.decision ? `${e.decision}: ${e.consequence || ''}` : e.text)).filter(Boolean);
+    let txt = sanitizeNarrativeOutput(partes.join(' · '));
+    if (txt.length > 700) txt = '…' + txt.slice(txt.length - 699);
+    return txt;
+  }
+
+  /** Escolhas lembradas (melhoria 40): as últimas decisões do capitão e o que veio delas. */
+  function pastChoicesForNarration(s) {
+    const j = Array.isArray(s && s.journal) ? s.journal : [];
+    return j.filter(e => e && e.decision).slice(0, 5)
+      .map(e => sanitizeNarrativeOutput(`${e.decision}: ${e.consequence || ''}`).slice(0, 200)).filter(Boolean);
+  }
+
+  /** Lembranças da memória do jogo ligadas à cena (nunca a camada do mestre). */
+  function memoriesForNarration(s) {
+    const vm = typeof window !== 'undefined' ? window.UVP_VECTOR_MEMORY : null;
+    if (!vm || typeof vm.retrieveContextForScene !== 'function') return [];
+    try {
+      return vm.retrieveContextForScene({ state: s, topK: 5 })
+        .filter(h => h && h.visibility !== 'gm_only')
+        .map(h => sanitizeNarrativeOutput(`${h.title || ''}: ${h.text || ''}`).slice(0, 240)).filter(Boolean);
+    } catch (err) { return []; }
+  }
+
+  /** O narrador está parado hoje porque o limite do dia acabou. */
+  function narratorPausedToday(s) {
+    return !!(s && s.meta && s.meta.narratorPausedDay === narratorUtcDay());
+  }
 
   /** Texto da IA limpo e cortado; o que não for texto vira vazio. */
   function aiProse(raw, max) {
@@ -2088,6 +2136,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const ps = Array.isArray(scene.paragraphs) ? scene.paragraphs : (scene.paragraphs = []);
       if (prose.atmosphericParagraph && ps.length > 0) ps[0] = { speaker: 'Narrador', emotion: 'Prosa Literária Enriquecida', text: prose.atmosphericParagraph };
       if (prose.captainLine && ps.length > 1) ps[1] = { speaker: ps[1].speaker || captainName, emotion: 'Firme e determinado', text: `"${prose.captainLine}"` };
+      // Cena inteira (0.23.0): os parágrafos do narrador entram no lugar do primeiro, um depois do outro.
+      if (Array.isArray(prose.sceneParagraphs) && prose.sceneParagraphs.length > 1 && ps.length > 0) {
+        const extra = prose.sceneParagraphs.slice(1).map(t => ({ speaker: 'Narrador', emotion: 'Cena do Narrador', text: t }));
+        ps.splice(1, 0, ...extra);
+      }
       if (prose.worldHook) {
         const hook = { speaker: 'Narrador', emotion: 'Gancho Vivo', text: prose.worldHook };
         const idx = ps.findIndex(p => p && p.emotion === 'Gancho Vivo');
@@ -2095,6 +2148,18 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         else ps.push(hook);
       }
       scene._aiEnriched = true;
+      // A história que cresce: a nota da cena vira uma carta (texto só; o motor não lê número dela).
+      if (prose.memoryNote && typeof state !== 'undefined' && state && Array.isArray(state.storyCards)) {
+        const id = 'sc-n-' + String(scene.id || (state.meta && state.meta.sceneNumber) || Date.now());
+        if (!state.storyCards.some(c => c && c.id === id)) {
+          state.storyCards.push({ id, source: 'narrador', title: sanitizeNarrativeOutput(scene.title || 'Cena').slice(0, 80), keys: sanitizeNarrativeOutput((state.currentIsland && state.currentIsland.name) || '').slice(0, 80), text: prose.memoryNote });
+          const doNarrador = state.storyCards.filter(c => c && c.source === 'narrador');
+          if (doNarrador.length > NARRATOR_CARDS_MAX) {
+            const sai = new Set(doNarrador.slice(0, doNarrador.length - NARRATOR_CARDS_MAX).map(c => c.id));
+            state.storyCards = state.storyCards.filter(c => !(c && sai.has(c.id)));
+          }
+        }
+      }
       return { ok: true };
     };
     const txEng = typeof window !== 'undefined' ? window.UVP_TRANSACTION_ENGINE : null;
@@ -2110,6 +2175,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
     const fromCampaign = target === state.currentScene;
     const askedFor = sceneKey();
+    if (narratorPausedToday(state)) {
+      return { ok: false, code: 'DAILY_LIMIT', error: 'O narrador por IA já chegou ao limite de hoje; a cena segue com a narração do jogo até amanhã.' };
+    }
     // A enciclopédia só é baixada por quem pede a prosa da IA. Se ela não chegar, a cena vai sem os trechos.
     if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) await window.UVP_CODEX_UNICO.carregar();
     const liveCtx = buildLiveNarrativeContext(typeof state !== 'undefined' ? state : null);
@@ -2163,7 +2231,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       localReputation: liveCtx.reputation.local,
       injuries: liveCtx.injuries.slice(0, 3),
       hull: liveCtx.ship.hull,
-      supplies: liveCtx.ship.supplies
+      supplies: liveCtx.ship.supplies,
+      // 0.23.0: a IA escreve a cena inteira, com a história até aqui; o motor segue decidindo tudo.
+      mode: (opts && opts.mode === 'prosa') ? 'prosa' : 'cena',
+      storyCards: storyCardsForNarration(state),
+      sagaSummary: sagaSummaryForNarration(state),
+      memories: memoriesForNarration(state),
+      pastChoices: pastChoicesForNarration(state)
     };
 
     try {
@@ -2174,6 +2248,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
       const data = await resp.json().catch(() => ({ ok: false, error: 'Resposta inválida do servidor.' }));
       if (!resp.ok || !data || !data.ok || !data.narration) {
+        // Sem saldo do dia: o jogo para de pedir até amanhã e segue com a narração do motor.
+        if (data && data.code === 'DAILY_LIMIT' && state && state.meta) state.meta.narratorPausedDay = narratorUtcDay();
         return {
           ok: false,
           status: resp.status,
@@ -2182,10 +2258,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         };
       }
       // Só estes três textos são lidos da resposta; qualquer outra chave é ignorada.
+      const cenaToda = Array.isArray(data.narration.sceneParagraphs)
+        ? data.narration.sceneParagraphs.slice(0, 5).map(t => aiProse(t, AI_PROSE_MAX.sceneParagraph)).filter(Boolean)
+        : [];
       const prose = {
-        atmosphericParagraph: aiProse(data.narration.atmosphericParagraph, AI_PROSE_MAX.atmosphericParagraph),
+        atmosphericParagraph: cenaToda[0] || aiProse(data.narration.atmosphericParagraph, AI_PROSE_MAX.atmosphericParagraph),
         captainLine: aiProse(data.narration.captainLine, AI_PROSE_MAX.captainLine).replace(/^["“]+|["”]+$/g, ''),
-        worldHook: aiProse(data.narration.worldHook, AI_PROSE_MAX.worldHook)
+        worldHook: aiProse(data.narration.worldHook, AI_PROSE_MAX.worldHook),
+        sceneParagraphs: cenaToda.length > 1 ? cenaToda : undefined,
+        memoryNote: aiProse(data.narration.memoryNote, AI_PROSE_MAX.memoryNote) || undefined
       };
       if (!prose.atmosphericParagraph && !prose.captainLine && !prose.worldHook) {
         return { ok: false, code: 'EMPTY_PROSE', error: 'A IA não devolveu texto para esta cena.' };
@@ -2496,7 +2577,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     mysteryTalk,
     readFreeMove,
     generateScene,
-    requestAiEnrichment
+    requestAiEnrichment,
+    narrationContext: Object.freeze({ storyCardsForNarration, sagaSummaryForNarration, pastChoicesForNarration, memoriesForNarration, narratorPausedToday })
   });
 })();
 // === /UVP_NARRATIVE_ENGINE ===

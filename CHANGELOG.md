@@ -29,6 +29,11 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Narrador e voz, parte 1 (0.23.0), desligado até a escolha da chave: o narrador por IA pode escrever a cena inteira, como um
+  mestre de mesa, com as cartas da história, o resumo da saga, as lembranças e as escolhas que o capitão já fez; o motor segue
+  decidindo tudo. Ele só liga com a chave e NARRATE_ENABLED=1 no servidor, tem limite por dia (conta no Supabase, tabela
+  narracao_uso) e, sem saldo, o jogo volta à narração do motor até o dia seguinte. A nota de cada cena vira uma carta da história.
+  No iPhone, a voz grátis do aparelho passa a ser a melhor em pt-BR que ele tiver (Aprimorada ou Premium).
 - Lore sem falhas, parte 2: o texto do códex que chega ao jogador não cita mais o nome das obras de origem, as wikis nem as
   etiquetas de autor; cinco personagens que nunca tinham ganhado nome original ganharam agora, e nomes antigos que sobraram nas
   culturas foram trocados.

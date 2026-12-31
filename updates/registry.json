@@ -30,12 +30,12 @@
       "size": 11917
     },
     "public/js/06-voice-audio-engine.js": {
-      "sha256": "7d1e86501d3f04a166ad7adb66470b4e8c732d517a332b56cfab4cc6317581f8",
-      "size": 86592
+      "sha256": "6702f4b72ba98119bf4c6cff25834e5215b127a4c4f7eb8d85d18189f6e6ffcd",
+      "size": 87678
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "f51aee62f32ee21242f9b711976416df63e553221780f1262c93a15631c2bb9c",
-      "size": 280614
+      "sha256": "291a00d391951ed1120f088e5ad6c39dcb13018b73597c67c7f47ba9b1aeedbb",
+      "size": 285887
     },
     "public/js/08-ui-renderers.js": {
       "sha256": "dfa092083a7285bca6b7904c91bdd2d82ac9344e05c3504086fb4e6d0e2a3a13",
