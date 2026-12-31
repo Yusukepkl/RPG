@@ -882,6 +882,7 @@ const ENGINE_PROOF = {
   UVP_WORLD_SIM: `(() => { const d = state.worldDay; return UVP_WORLD_SIM.advanceDays(1, 'prova').ok && state.worldDay === d + 1; })()`,
   UVP_WORLD_STEP_V3: `!!UVP_WORLD_STEP_V3.ensureV3State()`,
   UVP_LORE_MOTOR: `UVP_LORE_MOTOR.stats().npcs > 2000 && UVP_LORE_MOTOR.stats().mysteries === 195`,
+  UVP_TECNICAS_MESTRE: `UVP_TECNICAS_MESTRE.all().length === 3205 && UVP_TECNICAS_MESTRE.list('energia_amaldicoada').every(t => t.systemId === 'energia_amaldicoada')`,
   UVP_WORLD_SYNC: `(() => { UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: 'NPC-006', cause: 'prova' }); return UVP_WORLD_SYNC.isActorDead('NPC-006'); })()`
 };
 /** Só fila de registro antes do barramento existir; some quando ele assume (12). */
@@ -919,6 +920,7 @@ const READ_ONLY_API = {
   UVP_CULTURE_ENGINE: { schedule: 'agenda dos marcos, segredo do mundo que nenhuma tela mostra', codexMilestones: 'marcos de expansão das culturas/Runeterra elegíveis', codexEvents: 'eventos de expansão das culturas/Runeterra elegíveis', codexEventHere: 'evento do códex ativo no porto', actOnCodexEvent: 'executa escolha de evento do códex com custo e consequência' },
   UVP_MYSTERY_ENGINE: { drawIslandClue: 'sorteia e coleta a próxima pista pública da ilha (lore no motor)' },
   UVP_LORE_MOTOR: { stats: 'contagem das coleções de lore no motor', crewById: 'consulta tripulação do códex por ID', pickCodexLoot: 'sorteia saque/recompensa do códex por mar e rank (lore no motor parte 2)', listSpecialRules: 'lista regras especiais do códex (lore no motor parte 2)' },
+  UVP_TECNICAS_MESTRE: { classify: 'monta a ficha de uma técnica de mestre; usada por all() e exposta para prova', describe: 'classificação no cartão do livro de poderes (chamada pelo 04)', list: 'lista por sistema para prova e livro' },
   UVP_ARC1: { meetRival: 'marco chamado por dentro do arco; exposto para prova isolada', introduceAntagonist: 'marco chamado por dentro do arco; exposto para prova isolada' },
   UVP_LIVING_WORLD: { milestoneGuardedIslands: 'leitura das ilhas de marco', adjustPlayerRep: 'muda a reputação numa prova isolada', crewClash: 'briga de bandos numa prova isolada' },
   UVP_ENGINES_V6: { selfAudit: 'conferência dos motores V6' },
