@@ -273,7 +273,10 @@ await t('LM-27 no celular, a luta mostra os dois navios, os botões funcionam e 
     };
     const wait = 'await new Promise(ok => setTimeout(ok, 500));';
     const small = "[...el.querySelectorAll('*')].filter(x => !x.children.length && x.textContent.trim() && x.checkVisibility() && parseFloat(getComputedStyle(x).fontSize) < 11).length";
-    const a = await page.eval(`(async () => { ${DRIVER} sail(9); T.set(T.foe.id, F.getActorVitals(T.foe.id).maxHp); T.scene({ type: 'combat', techniqueId: 'TEC-001' }); fit(); renderJogar(); jumpToTab('jogar'); ${wait} const el = document.getElementById('cena-luta'); const ships = document.getElementById('cena-luta-navios').innerText;
+    const land = await page.eval(`(async () => { ${DRIVER} T.set(T.foe.id, F.getActorVitals(T.foe.id).maxHp); T.scene({ type: 'combat', techniqueId: 'TEC-001' }); T.tx(() => { v6().combat.fight.goal = null; }); renderJogar(); jumpToTab('jogar'); ${wait} const b = document.querySelector('[data-fight-order="duelo"]'); const q = document.getElementById('cena-luta-duelo'); return { seen: Boolean(b), text: q && q.innerText, ships: Boolean(document.getElementById('cena-luta-navios')) }; })()`);
+    assert.ok(land.seen && /^Força \d+ de 50/.test(land.text) && !land.ships, JSON.stringify(land));
+    await shoot('duelo-proposto', "document.getElementById('cena-luta')");
+    const a = await page.eval(`(async () => { ${DRIVER} fresh(); sail(9); T.set(T.foe.id, F.getActorVitals(T.foe.id).maxHp); T.scene({ type: 'combat', techniqueId: 'TEC-001' }); fit(); renderJogar(); jumpToTab('jogar'); ${wait} const el = document.getElementById('cena-luta'); const ships = document.getElementById('cena-luta-navios').innerText;
       return { ships, buttons: [...el.querySelectorAll('[data-fight-order]')].map(b => [b.dataset.fightOrder, Math.round(b.getBoundingClientRect().height) >= 32]), wide: document.documentElement.scrollWidth, small: ${small} }; })()`);
     assert.match(a.ships, /Teste: casco \d+%, velas \d+%, canhões \d+%/); assert.match(a.ships, /Navio de /);
     assert.deepEqual([a.buttons.map(b => b[0]).slice(0, 3), a.buttons.every(b => b[1]), a.wide <= 390, a.small], [['casco', 'velas', 'canhoes'], true, true, 0], JSON.stringify(a));

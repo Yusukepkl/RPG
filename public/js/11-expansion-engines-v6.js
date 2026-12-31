@@ -1988,7 +1988,7 @@
     const S = STREET_DUEL.settle[how];
     const cap = captainDisplayName();
     const name = fighterName(foeId);
-    const said = { ganhou: cap + ' venceu ' + name + ' num duelo limpo.', perdeu: cap + ' caiu de pé num duelo com ' + name + '.', quebrou: cap + ' quebrou a palavra num duelo com ' + name + '.', traido: name + ' quebrou a palavra num duelo com ' + cap + '.', recusou: cap + ' recusou o duelo de ' + name + '.' }[how];
+    const said = { ganhou: cap + ' venceu ' + name + ' num duelo limpo.', perdeu: cap + ' perdeu um duelo limpo para ' + name + '.', quebrou: cap + ' quebrou a palavra num duelo com ' + name + '.', traido: name + ' quebrou a palavra num duelo com ' + cap + '.', recusou: cap + ' recusou o duelo de ' + name + '.' }[how];
     ['honor', 'fame', 'infamy'].forEach(k => { if (S[k]) moveAxis(k, S[k]); });
     if (S.standing && !ensureState().voyage.active) noteIslandStanding(state.islandCode, S.standing, said, 'duelo');
     const rec = findKnownNpc(foeId);

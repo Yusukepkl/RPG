@@ -29,6 +29,10 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Luta no mundo e no mar, parte A (0.21.0): quem confia no capitão cobre ele na luta, e quem não confia hesita; dois amigos de verdade batem juntos;
+  duelo um contra um, aceito ou recusado, com palavra que pode ser quebrada; navio contra navio, com dano no casco, nas velas e nos canhões, e navio
+  que afunda; soltar, prender, chamar para o bando ou entregar quem caiu; saque de navio escolhido e dividido; água, comida e remédio que acabam no
+  mar; e atalhos por tempestade, recife e mar com dono, escolhidos no mapa.
 - Narrador e voz, parte 1 (0.23.0), desligado até a escolha da chave: o narrador por IA pode escrever a cena inteira, como um
   mestre de mesa, com as cartas da história, o resumo da saga, as lembranças e as escolhas que o capitão já fez; o motor segue
   decidindo tudo. Ele só liga com a chave e NARRATE_ENABLED=1 no servidor, tem limite por dia (conta no Supabase, tabela
