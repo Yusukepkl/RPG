@@ -84,7 +84,7 @@ async function rodar(prefixo) {
     }
   }
   // o menu do topo
-  await page.evaluate(() => { const b = document.querySelector('#mob-menu-btn, [aria-label="Menu"], [aria-label="Abrir menu"]'); if (b) b.click(); });
+  await page.evaluate(() => { const b = document.querySelector('.uvp-menu-btn'); if (b) b.click(); });
   await foto(prefixo + '-menu');
   await page.evaluate(() => { document.body.click(); });
 }
