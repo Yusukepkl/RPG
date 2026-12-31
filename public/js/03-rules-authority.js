@@ -235,11 +235,11 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Schema v3 & Arquivo Frio', ok: state.schemaVersion === CURRENT_SCHEMA_VERSION && Array.isArray(state.coldSceneArchive) },
     { name: 'Atomic Rollback & Contradição Canônica', ok: typeof publishSceneAtomic === 'function' && typeof checkCanonicalContradiction === 'function' },
     { name: 'Testemunhas, Economia Dinâmica & Cmd+K', ok: typeof recordEventWitness === 'function' && typeof getDynamicIslandPrice === 'function' && typeof proQuickSearch === 'function' },
-    { name: 'Acervo de Jutsus 3.000+ & trava Mar do Leste', ok: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000 && state.locks && state.locks.noManualJutsuAdd === true },
+    { name: 'Acervo de técnicas de selo 3.000+ & trava Mar do Leste', ok: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000 && state.locks && state.locks.noManualJutsuAdd === true },
     { name: 'Prisioneiros somente pela história (sem registro manual)', ok: state.locks && state.locks.noManualPrisonerAdd === true && typeof capturePrisonerFromStory === 'function' },
     { name: 'Livro-razão encadeado sem elo quebrado', ok: adb50VerifyLedgerChain().ok },
-    { name: 'Sistema Jujutsu Kaisen (Inatas, Domínios & Domínio Simples)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 && state.locks && state.locks.noManualJujutsuAdd === true },
-    { name: 'Sistemas Haki, Respiração, Nen & Ki', ok: typeof UNIVERSAL_POWERS_4 !== 'undefined' && UNIVERSAL_POWERS_4.length >= 60 && state.locks && state.locks.noManualPowerSystemAdd === true },
+    { name: 'Feitiçaria amaldiçoada (Inatas, Domínios & Domínio Simples)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 && state.locks && state.locks.noManualJujutsuAdd === true },
+    { name: 'Sistemas Haki, Respiração, Aura & Energia Vital', ok: typeof UNIVERSAL_POWERS_4 !== 'undefined' && UNIVERSAL_POWERS_4.length >= 60 && state.locks && state.locks.noManualPowerSystemAdd === true },
     { name: 'Catálogos de frutas, jutsus e poderes sem nome repetido', ok: adb50AuditAllDuplicates().ok === true },
     { name: 'Letra e barra do polegar do celular', ok: ['P', 'M', 'G'].includes(mobProState.fontSize) && typeof mobProEnsureThumbBar === 'function' },
     { name: 'Barramento único e transações', ok: Boolean(window.UVP_EVENT_BUS && window.UVP_TRANSACTION_ENGINE) },
@@ -1146,7 +1146,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     'Kage': 'Kágue',
     'Logia': 'Loguía',
     'Zoan': 'Zôan',
-    'Nen': 'Nên'
+    'Nen': 'Nên' // sistemas: nome antigo de propósito
   });
   /** Tira marcação e endereços do texto e troca nomes difíceis pela grafia que a voz pt-BR acerta. */
   function cleanForSpeech(text, useDict = true) {

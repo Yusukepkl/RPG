@@ -30,7 +30,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Guerras e viradas:** A resistência durou dias inteiros até que os mestres preferiram afundar parte dos registros no canal.
 **Quedas e cicatrizes:** Os sobreviventes fugiram em botes separados, espalhando o ofício do selo limpo por outros mares.
 **Figuras marcantes:** Mestres tintureiros e escribas anônimos que costuraram mapas no forro de casacos.
-**Legado hoje:** A técnica do Selo Shinobi usada ainda hoje para conter chakra e maldições nos portos.
+**Legado hoje:** A técnica do Selo dos Clãs usada ainda hoje para conter alento e maldições nos portos.
 **Fonte:** naruto.fandom.com/wiki/Uzushiogakure
 
 ## SEL-HIS-04 — As Guerras de Névoa e Fronteira

@@ -57,7 +57,7 @@
 **Detalhe 2:** Cosmologia da Origem (Três Versões Contraditórias):
 **Detalhe 3:** Versão Naval (Governo Mundial): O oceano sempre existiu; as ilhas emergiram como dádiva de ordem natural, e os mares devem ser unificados sob lei escrita.
 **Detalhe 4:** Versão dos Monges da Maré Cinza (ORG-007): O mundo já foi um continente único quebrado por Sete Campanários de Ressonância que cederam à pressão de uma energia negativa primordial — e a Fenda Rubra (GL-013) é a última cicatriz aberta.
-**Detalhe 5:** Versão dos Clãs do Vento Antigo (Arquipélago Shinobi): A terra não afundou por castigo, mas para separar linhagens que haviam aprendido a dobrar a própria vontade sobre a matéria (chakra, energia amaldiçoada e grimórios arcaicos).
+**Detalhe 5:** Versão dos Clãs do Vento Antigo (Arquipélago Shinobi): A terra não afundou por castigo, mas para separar linhagens que haviam aprendido a dobrar a própria vontade sobre a matéria (alento, energia amaldiçoada e grimórios arcaicos).
 **Detalhe 6:** Consequência agora: Cada facção justifica sua soberania usando sua própria versão da origem. Arqueólogos que tentam comparar sedimentos entre GL-013 e as Ilhas do Céu frequentemente desaparecem ou têm suas cartas confiscadas.
 <!-- dados: {"_col":"DB.eras","_ord":0,"id":"MEM-01","order":1,"title":"§Título","span":"outrora","mappedLoreEras":["era-01","era-02"],"summary":"§Resumo","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3","§Detalhe 4","§Detalhe 5","§Detalhe 6"]} -->
 
@@ -76,7 +76,7 @@
 **Título:** Lenda de Bordo — A Travessia e os Tratados de Farol (há muito tempo)
 **Resumo:** (Expansão direta da entrada canônica tempo da travessia em WORLD_ERAS_TIMELINE)
 **Detalhe 1:** (Expansão direta da entrada canônica tempo da travessia em WORLD_ERAS_TIMELINE)
-**Detalhe 2:** Tratado dos Quatro Faróis (outrora): Acordo entre navegadores clássicos, clãs shinobi costeiros e enclaves de grimório que estabeleceu portos neutros de reparo e água doce.
+**Detalhe 2:** Tratado dos Quatro Faróis (outrora): Acordo entre navegadores clássicos, clãs dos selos costeiros e enclaves de grimório que estabeleceu portos neutros de reparo e água doce.
 **Detalhe 3:** A Guerra dos Cem Selos (outrora – outrora): Conflito esquecido nos livros oficiais do Mar do Leste. Uma aliança de feiticeiros renegados tentou transformar a Fenda Rubra (GL-013) em um corredor permanente de travessia para contornar a Grande Linha. O resultado foi uma praga de maldições marítimas que exterminou 14 ilhas de médio porte.
 **Detalhe 4:** Desfecho & Consequência Atual: Para encerrar a guerra, nasceu a Ordem dos Guardiões da Cinza (ORG-004), que selou as entradas secundárias do Inferno e tornou GL-013 o único portal conhecido. A memória oficial foi suavizada para evitar pânico e expedições gananciosas.
 <!-- dados: {"_col":"DB.eras","_ord":2,"id":"MEM-01II","order":3,"title":"§Título","span":"há muito tempo","mappedLoreEras":["era-03","era-04"],"summary":"§Resumo","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3","§Detalhe 4"]} -->

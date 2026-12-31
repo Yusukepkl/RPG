@@ -35,7 +35,7 @@
 ## SKL-006 — Têmpera Intuitiva
 `sistema: SYS-008 · coleção: DB.passives`
 **Efeito:** Detecta microfissuras em aço/equipamento antes que quebre em batalha.
-**Evolução:** Ressonância de Liga (avalia compatibilidade com chakra/mana).
+**Evolução:** Ressonância de Liga (avalia compatibilidade com alento/mana).
 <!-- dados: {"_col":"DB.passives","_ord":5,"id":"SKL-006","name":"Têmpera Intuitiva","systemRef":"SYS-008","effect":"§Efeito","limitation":"Requer toque direto ou escuta próxima.","evolution":"§Evolução"} -->
 
 ## SKL-007 — Indexação de Grimório
@@ -60,11 +60,11 @@
 
 ## TEC-002 — Arpão de Sal Negro
 `sistema: SYS-003 · coleção: DB.techniques`
-**Descrição:** Projétil de aço revestido com fluxo breve de chakra elétrico para atravessar couro molhado.
+**Descrição:** Projétil de aço revestido com fluxo breve de alento elétrico para atravessar couro molhado.
 **Requisitos:** Controle básico de natureza relâmpago + cabo de aço.
 **Contramedida:** Isolamento com madeira seca ou corte da linha condutora.
 **Risco:** Choque de retorno se o usuário estiver descalço em água salgada.
-**Descrição (2):** Projétil de aço revestido com fluxo breve de chakra elétrico para atravessar couro molhado.
+**Descrição (2):** Projétil de aço revestido com fluxo breve de alento elétrico para atravessar couro molhado.
 <!-- dados: {"_col":"DB.techniques","_ord":1,"id":"TEC-002","name":"Arpão de Sal Negro","tag":"SYS-003 · Shinobi","systemRef":"SYS-003","fields":{"Descrição":"§Descrição","Requisitos":"§Requisitos","Alcance":"18m.","Duração":"1 impacto.","Custo":"Reserva média de chakra.","Limitação":"Pede 2 segundos de preparo visível.","Contramedida":"§Contramedida","Evolução":"Rede Voltaica de Canal.","Risco":"§Risco"},"description":"§Descrição (2)"} -->
 
 ## TEC-003 — Pulso de Cinza Densa
@@ -112,12 +112,12 @@
 
 ## TEC-008 — Selo de Mão Trancada
 `sistema: SYS-003 · coleção: DB.techniques`
-**Descrição:** Tira de pergaminho impermeável que reduz em 50% a circulação de chakra no membro tocado.
+**Descrição:** Tira de pergaminho impermeável que reduz em 50% a circulação de alento no membro tocado.
 **Requisitos:** Tinta mineral de LOC-003 + toque direto por 1 segundo.
 **Limitação:** Não funciona contra SYS-006 (mutantes biológicos) nem SYS-001 (Haki).
 **Contramedida:** Arrancar o selo ou cortar o papel antes de aderir.
 **Risco:** Se aplicado errado, sela a própria mão do usuário.
-**Descrição (2):** Tira de pergaminho impermeável que reduz em 50% a circulação de chakra no membro tocado.
+**Descrição (2):** Tira de pergaminho impermeável que reduz em 50% a circulação de alento no membro tocado.
 <!-- dados: {"_col":"DB.techniques","_ord":7,"id":"TEC-008","name":"Selo de Mão Trancada","tag":"SYS-003 · Fuinjutsu","systemRef":"SYS-003","fields":{"Descrição":"§Descrição","Requisitos":"§Requisitos","Alcance":"Contato.","Duração":"5 minutos ou até rasgar o papel.","Custo":"Reserva baixa de chakra.","Limitação":"§Limitação","Contramedida":"§Contramedida","Evolução":"Lacre de Quatro Pontos.","Risco":"§Risco"},"description":"§Descrição (2)"} -->
 
 ## TEC-009 — Muralha de Papel Duro
@@ -254,11 +254,11 @@
 
 ## TEC-024 — Combinação: Neblina & Lente
 `sistema: SYS-003 · coleção: DB.techniques`
-**Descrição:** Cria cortina de neblina baixa com chakra/cal enquanto um aliado em posição elevada usa lente de âmbar (LOC-009) para sinalizar o alvo oculto.
+**Descrição:** Cria cortina de neblina baixa com alento/cal enquanto um aliado em posição elevada usa lente de âmbar (LOC-009) para sinalizar o alvo oculto.
 **Requisitos:** Dois combatentes sincronizados + equipamento óptico.
 **Limitação:** Quebra se o observador perder ângulo elevado.
 **Risco:** Fogo amigo se a comunicação por sinal falhar.
-**Descrição (2):** Cria cortina de neblina baixa com chakra/cal enquanto um aliado em posição elevada usa lente de âmbar (LOC-009) para sinalizar o alvo oculto.
+**Descrição (2):** Cria cortina de neblina baixa com alento/cal enquanto um aliado em posição elevada usa lente de âmbar (LOC-009) para sinalizar o alvo oculto.
 <!-- dados: {"_col":"DB.techniques","_ord":23,"id":"TEC-024","name":"Combinação: Neblina & Lente","tag":"SYS-003 + SYS-008 · Tática Híbrida","systemRef":"SYS-003","fields":{"Descrição":"§Descrição","Requisitos":"§Requisitos","Alcance":"Até 100m de coordenação.","Duração":"2 minutos.","Custo":"Consumo baixo de ambos.","Limitação":"§Limitação","Contramedida":"Forçar combate interno fechado.","Evolução":"Cerco da Fenda Cega.","Risco":"§Risco"},"description":"§Descrição (2)"} -->
 
 ## TRILHA-1 — Trilha da Guarda da Lâmina Fria (LOC-003)

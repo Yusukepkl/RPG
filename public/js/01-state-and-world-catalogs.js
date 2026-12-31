@@ -1350,6 +1350,31 @@ function uvpMaresEmPortugues(obj, depth = 0) {
   return obj;
 }
 
+/**
+ * Técnicas de selo e feitiçaria em português (31/12): no save, só os campos de categoria, natureza e origem
+ * dessas técnicas mudam (o texto delas vem do códex). Fica antes de loadState, que roda na carga do arquivo.
+ */
+const UVP_TECNICAS_PT = Object.freeze({
+  category: { 'Ninjutsu': 'Arte Furtiva', 'Taijutsu': 'Arte Corporal', 'Genjutsu': 'Arte da Ilusão', 'Fūinjutsu': 'Arte de Selamento', 'Dōjutsu': 'Arte do Olhar', 'Kekkei Genkai': 'Herança de Sangue', 'Kekkei Tōta': 'Herança Tripla', 'Senjutsu': 'Arte do Eremita', 'Kinjutsu': 'Arte Proibida', 'Shinjutsu': 'Arte Divina', 'Kuchiyose': 'Invocação', 'Karma / Ferramenta Ninja': 'Marca e Ferramentas' }, // técnicas: nome antigo de propósito
+  nature: { 'Katon': 'Fogo', 'Suiton': 'Água', 'Doton': 'Terra', 'Fūton': 'Vento', 'Raiton': 'Raio', 'Yin': 'Espírito', 'Yang': 'Corpo', 'Yin-Yang': 'Espírito e corpo', 'Divino (Shinjutsu)': 'Divino' } // técnicas: nome antigo de propósito
+});
+/** Nomes dos sistemas de poder em português (31/12): no save, só o valor que é o nome inteiro de um sistema muda. */
+const UVP_SISTEMAS_PT = Object.freeze({ 'Chakra / Ninjutsu': 'Alento / Artes Furtivas', 'Reiatsu / Lâmina Espiritual': 'Lâmina Espiritual', 'Chakra': 'Alento', 'Reiatsu': 'Pressão Espiritual', 'Nen': 'Aura', 'Ki': 'Energia Vital' }); // sistemas: nome antigo de propósito
+function uvpTecnicasEmPortugues(obj, depth = 0) {
+  if (!obj || typeof obj !== 'object' || depth > 40) return obj;
+  if (Array.isArray(obj)) { obj.forEach((v, i) => { if (typeof v === 'string' && UVP_SISTEMAS_PT[v]) obj[i] = UVP_SISTEMAS_PT[v]; else uvpTecnicasEmPortugues(v, depth + 1); }); return obj; }
+  for (const k of Object.keys(obj)) {
+    const v = obj[k];
+    if (typeof v === 'string' && UVP_TECNICAS_PT[k]) {
+      const nv = UVP_TECNICAS_PT[k][v] || (k === 'nature' ? v.replace(/^(.+) \((?:Shakuton|Ranton|Jiton|Enton|Jinton|Bakuton|Mokuton|Futton|Hyōton|Yōton|Kōton|Shōton|Taifū)\)$/, '$1') : v);
+      if (nv !== v) obj[k] = nv;
+    } else if (typeof v === 'string' && k === 'origin' && /^(Canônico \((Naruto|Shippūden|Boruto)\)|Original \(Ilhas Shinobi\))$/.test(v)) obj[k] = 'Clãs de Selos'; // sistemas: nome antigo de propósito
+    else if (typeof v === 'string' && UVP_SISTEMAS_PT[v]) obj[k] = UVP_SISTEMAS_PT[v];
+    else if (v && typeof v === 'object') uvpTecnicasEmPortugues(v, depth + 1);
+  }
+  return obj;
+}
+
 let state = loadState();
 
 // === RELÓGIO ÚNICO DO MUNDO (UVP_CLOCK) ===
@@ -2450,6 +2475,7 @@ function migrateStateSchema(target) {
       }
     });
   }
+  uvpTecnicasEmPortugues(target);
   uvpMaresEmPortugues(target);
   target.schemaVersion = CURRENT_SCHEMA_VERSION;
   return target;
@@ -3050,8 +3076,8 @@ function proQuickSearch(query) {
   (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : []).filter(i => (i.name + ' ' + (i.sea || '')).toLowerCase().includes(q)).slice(0, 6).forEach(i => push('Ilha', `${i.name} (${i.sea})`, 'mundo'));
   (state && Array.isArray(state.npcs) ? state.npcs : []).filter(c => c && String(c.name || '').toLowerCase().includes(q)).slice(0, 6).forEach(c => push(c.status === 'rumor' ? 'Boato' : 'Pessoa', c.name, 'dossie'));
   (typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).filter(f => f.name.toLowerCase().includes(q)).slice(0, 4).forEach(f => push('Fruta do Diabo', f.name, 'codex'));
-  (typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []).filter(j => (j.name + ' ' + j.category + ' ' + j.nature).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jutsu', `${j.name} (${j.category} · ${j.rank})`, 'codex'));
-  (typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []).filter(j => (j.name + ' ' + j.category + ' ' + j.grade).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jujutsu Kaisen', `${j.name} (${j.category} · ${j.grade})`, 'codex'));
+  (typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []).filter(j => (j.name + ' ' + j.category + ' ' + j.nature).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Técnica de selo', `${j.name} (${j.category} · ${j.rank})`, 'codex'));
+  (typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []).filter(j => (j.name + ' ' + j.category + ' ' + j.grade).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Feitiçaria', `${j.name} (${j.category} · ${j.grade})`, 'codex'));
   (typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : []).filter(p => (p.system + ' ' + p.sub + ' ' + p.stage).toLowerCase().includes(q)).slice(0, 4).forEach(p => push(p.system, `${p.stage} (${p.sub})`, 'codex'));
   (gmMode ? ADVENTURE_RULES_33 : []).filter(r => r.title.toLowerCase().includes(q)).slice(0, 4).forEach(r => push('Regra', `${r.id}. ${r.title}`, 'banco'));
   (state.sceneArchive || []).filter(s => `${s.title || ''} ${s.text || ''}`.toLowerCase().includes(q)).slice(0, 4).forEach(s => push('Cena', s.title || s.id, 'codex'));

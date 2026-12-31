@@ -8,9 +8,9 @@
 **Sinal do dom:** Às vezes, quando ele levanta a voz, as gaivotas param no ar e o cachorro do cais se deita.
 <!-- dados: {"_col":"POWER_STAGE_LORE","_ord":0,"id":"haki","names":["Vontade Adormecida","Vontade Acesa","Vontade Firme","Vontade Negra","Vontade de Lenda"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
 
-## ESTAGIOS-chakra — Aprendiz de Selo a Sombra de Aldeia
+## ESTAGIOS-alento — Aprendiz de Selo a Sombra de Aldeia
 `coleção: POWER_STAGE_LORE`
-**Virada do terceiro estágio:** Selo decorado não basta: falta usar o chakra numa luta de verdade e sair dela inteiro.
+**Virada do terceiro estágio:** Selo decorado não basta: falta usar o alento numa luta de verdade e sair dela inteiro.
 **Virada do quarto estágio:** Falta gastar tudo o que há no corpo e achar mais um pouco, ou ouvir quem já achou.
 **Virada do quinto estágio:** Aldeia nenhuma entrega esse nome. Ele vem depois de vencer alguém com nome próprio.
 **Sinal do dom:** O copo de chá congela na mão dele quando o sono é ruim, e ninguém comenta.
@@ -32,7 +32,7 @@
 **Sinal do dom:** Uma folha preta aparece no meio do livro, some, e volta em outra página.
 <!-- dados: {"_col":"POWER_STAGE_LORE","_ord":3,"id":"mana","names":["Página em Branco","Primeiro Capítulo","Livro Aberto","Livro Marcado","Livro de Capa Rara"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
 
-## ESTAGIOS-reiatsu — Lâmina Calada a Liberação Final
+## ESTAGIOS-pressão espiritual — Lâmina Calada a Liberação Final
 `coleção: POWER_STAGE_LORE`
 **Virada do terceiro estágio:** A espada sabe o próprio nome e ainda não disse. Quer ver uma luta séria antes.
 **Virada do quarto estágio:** O espírito da lâmina só senta para conversar com quem já ficou sem forças diante dele.
@@ -58,11 +58,11 @@
 
 ## ESTAGIOS-ki — Braço Forte a Além do Muro
 `coleção: POWER_STAGE_LORE`
-**Virada do terceiro estágio:** O ki parou de crescer no saco de areia. Precisa de alguém que bata de volta.
+**Virada do terceiro estágio:** A Energia Vital parou de crescer no saco de areia. Precisa de alguém que bata de volta.
 **Virada do quarto estágio:** O corpo já é o muro. Falta passar por cima dele, com treino pesado ou com surra.
 **Virada do quinto estágio:** Depois daqui não há escola. Só um rival que não dê para vencer do jeito de sempre.
 **Sinal do dom:** Ele acorda com uma fome que assusta o cozinheiro e uma ferida a menos.
-<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":7,"id":"ki","names":["Braço Forte","Ki Sentido","Ki Solto","Ki Dobrado","Além do Muro"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":7,"id":"ki","names":["Braço Forte","Energia Vital Sentido","Energia Vital Solto","Energia Vital Dobrado","Além do Muro"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
 
 ## ESTAGIOS-ferro_negro — Braço Contratado a Último da Companhia
 `coleção: POWER_STAGE_LORE`
@@ -301,14 +301,14 @@
 **Sinal do dom:** O cartão simples abre passagem mas a aura firme no olhar anuncia quem sobreviveu.
 **Fonte:** hunterxhunter.fandom.com/wiki/Hunter_License
 
-## CAC-EST-voto-extremo-nen — Disciplina do Voto de Nen
+## CAC-EST-voto-extremo-nen — Disciplina do Voto de Aura
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ESTAGIOS`
 **Estágios:** Ten Básico → Zetsu e Ren → Hatsu Inicial → Voto Condicional → Domínio Pleno
 **Virada do terceiro estágio:** Criar uma regra honesta para o próprio dom multiplica a força sem depender de sorte.
 **Virada do quarto estágio:** Falta resistir à tentação de quebrar o limite na hora do desespero.
 **Virada do quinto estágio:** O domínio pleno transforma simples hábito diário em técnica impossível de copiar.
 **Sinal do dom:** A aura muda de calor quando a promessa é lembrada antes do passo inicial.
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## SER-EST-forja-do-sol — Disciplina do Aço Solar
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ESTAGIOS`
@@ -335,7 +335,7 @@
 **Virada do quarto estágio:** Falta segurar calma diante de adversário muito mais rápido sem perder o ritmo.
 **Virada do quinto estágio:** O quinto estágio exige coragem serena para proteger amigos mesmo exausto.
 **Sinal do dom:** O ar vibra leve e a poeira salta calma ao redor dos pés do lutador.
-**Fonte:** dragonball.fandom.com/wiki/Ki
+**Fonte:** dragonball.fandom.com/wiki/Energia Vital
 
 ## TKI-EST-despertar-da-aura — Caminho da Aura Elevada
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ESTAGIOS`

@@ -40,11 +40,11 @@ Rank: C · Região: Mar do Oeste · Papel: Quer se formar médico para atender d
 
 ## CAN-WING — Kazuo Yamada
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: Mar do Oeste · coleção: NPC_BANK · raça: CAC-RAC-01`
-**Papel:** Mestre de Nen que cobra fundamento, calma e paciência antes de qualquer truque.
+**Papel:** Mestre de Aura que cobra fundamento, calma e paciência antes de qualquer truque.
 **Aparência:** Humano de porte reto e pele oliva clara, cabelo preto curto com fios grisalhos nas têmporas e rosto sereno sem barba; veste camisa branca de algodão com mangas presas no antebraço, faixa de pano azul-petróleo na cintura, calça cinza simples e traz pó de giz branco nos dedos.
 **Raça:** Humano das Guildas
 **Voz (lore nova):**
-Rank: B · Região: Mar do Oeste · Papel: Mestre de Nen que cobra fundamento, calma e paciência antes de qualquer truque.
+Rank: B · Região: Mar do Oeste · Papel: Mestre de Aura que cobra fundamento, calma e paciência antes de qualquer truque.
 **Jeito:** Frases calmas, curtas e firmes de professor antigo; puxa base, fôlego e o estrago que atalho causa.
 **Gesto:** Esfrega o pó de giz entre os dedos e alinha as duas pontas da faixa da cintura antes de responder.
 **Quer / Evita:** Preparar aprendizes responsáveis / entregar técnica pesada para quem só quer mostrar serviço.
@@ -283,7 +283,7 @@ ID: a definir; 59 anos; Lapidadora de pedras; Porto da Cruz de Sal (Mar do Oeste
 
 ## pessoa-hugo-paiva — Hugo Paiva
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum) · raça: CAC-RAC-01`
-ID: a definir; 32 anos; Enfermeiro de ringue; Ilha da Arena Branca (Mar do Oeste); Nen (est.1, Ten básico); Rank D
+ID: a definir; 32 anos; Enfermeiro de ringue; Ilha da Arena Branca (Mar do Oeste); Aura (est.1, Ten básico); Rank D
 **Rotina:** Manhã prepara faixas e gelo; tarde costura cortes nos fundos da arena; noite limpa a maca; madrugada descansa.
 **Quer/Teme:** Abrir clínica própria; um lutador morrer na sua maca por teimosia.
 **Segredo/Laço:** Aprendeu o básico de Ten só para não desmaiar perto de lutadores agressivos; irmão de Mônica Braga.
@@ -331,7 +331,7 @@ ID: a definir; 48 anos; Barqueiro de leilão civil; Torre do Truque e das Corren
 
 ## pessoa-marli-guedes — Marli Guedes
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum) · raça: CAC-RAC-01`
-ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo Mundo); Nen (est. 1, sentir hostilidade); Rank A
+ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo Mundo); Aura (est. 1, sentir hostilidade); Rank A
 **Rotina:** Manhã troca lençóis; tarde confere quartos; noite serve jantar; madrugada vigia a porta trancada.
 **Quer/Teme:** Manter a estalagem inteira; dois bandos quebrarem o salão numa briga.
 **Segredo/Laço:** Sente quando um hóspede chega com intenção assassina e já dá a chave perto da saída; amiga de Evandro Cordeiro.

@@ -62,7 +62,7 @@
 **Como chega ao capitão:** Nota no jornal sobre vigias do Portal sofrendo insônia e alucinações; no posto anterior, um monge oferece pagamento alto por escolta de navio firme.
 
 **Três caminhos:**
-- **Escoltar a barcaça do sino até o guincho da Rocha:** risco de abordagem em neblina espessa por espadachins de Reiatsu; preço em velas cortadas e ferimentos sérios.
+- **Escoltar a barcaça do sino até o guincho da Rocha:** risco de abordagem em neblina espessa por espadachins de Pressão Espiritual; preço em velas cortadas e ferimentos sérios.
 - **Vender a rota da barcaça aos agentes da Lâmina Muda:** risco de o sino nunca subir e o sussurro da Fenda piorar em todo o setor; preço em moedas altas, mas caçada dos Treze Dojôs.
 - **Ajudar os ferreiros a soldar provisoriamente o sino velho:** risco de a pressão espiritual derrubar quem não tem vontade firme; preço em dias de trabalho exaustivo e suor frio.
 

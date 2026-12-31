@@ -16,7 +16,7 @@
 
 ## TR-018 — Lâminas de Sal #18
 `capitão: Talia Mire. · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: C · poder: 36 · membros: 9 · recompensa: 90000000 · coleção: LIVING_CREWS_600`
-**História:** Lutadores de templo costeiro passaram a viver no mar depois que o torneio local foi comprado por um nobre. Talia Mire treina o grupo no convés e quer um porto onde o ki se meça em combate limpo, sem juiz pago. A lâmina deles corta corda e orgulho com a mesma pressa.
+**História:** Lutadores de templo costeiro passaram a viver no mar depois que o torneio local foi comprado por um nobre. Talia Mire treina o grupo no convés e quer um porto onde a Energia Vital se meça em combate limpo, sem juiz pago. A lâmina deles corta corda e orgulho com a mesma pressa.
 **memberHistory 1 › detail:** Zara quebrou a placa do torneio comprado e fugiu com a faixa rasgada, porque recusava lutar para um juiz que já tinha vendido o resultado.
 **memberHistory 2 › detail:** Sora deixou o grupo quando Talia aceitou lutar numa arena comprada, pois ele tinha jurado nunca mais servir a juiz corrupto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":17,"id":"cr-018","code":"TR-018","name":"Lâminas de Sal #18","origin":"Original","captain":"Talia Mire.","sea":"Mar do Leste","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"C","power":36,"members":9,"bounty":90000000,"clock":3,"maxClock":5,"status":"Ativa no Mar do Leste · Poder 36 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
@@ -122,7 +122,7 @@
 ## TR-108 — Lâminas do Sino #108
 `capitão: Ayla Zara. · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: C · poder: 42 · membros: 3 · recompensa: 105000000 · coleção: LIVING_CREWS_600`
 **História:** Três lutadores de templo usam o sino do porto como sinal de desafio e recusam juiz pago. Ayla Zara foi expulsa do torneio depois de derrubar o campeão do nobre. O templo ainda pode apagar o nome delas enquanto a arena for de convés.
-**memberHistory 1 › detail:** Mirella recusou a bolsa do torneio comprado e subiu ao trio de Ayla, pois queria firmar o ki longe da taxa do templo.
+**memberHistory 1 › detail:** Mirella recusou a bolsa do torneio comprado e subiu ao trio de Ayla, pois queria firmar a Energia Vital longe da taxa do templo.
 **memberHistory 2 › detail:** Dante pousou a lâmina de treino no chão da arena e saiu, porque o pátio ainda cobrava o combate antigo.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":107,"id":"cr-108","code":"TR-108","name":"Lâminas do Sino #108","origin":"Original","captain":"Ayla Zara.","sea":"Mar do Leste","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"C","power":42,"members":3,"bounty":105000000,"clock":3,"maxClock":5,"status":"Ativa no Mar do Leste · Poder 42 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Saída","detail":"§memberHistory 2 › detail"}]} -->
 

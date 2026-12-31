@@ -31,11 +31,11 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Fonte:** adaptacao/ilhas-templo-ki
 [mestre] **Verdade do autor:** Rondas remanescentes e feras antigas ainda disputam o espaço sob lua cheia.
 
-## TKI-MYS-05 — Um lutador comum consegue sentir Ki sem mestre?
+## TKI-MYS-05 — Um lutador comum consegue sentir Energia Vital sem mestre?
 `mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
-**Pergunta:** Um lutador comum consegue sentir Ki sem mestre?
+**Pergunta:** Um lutador comum consegue sentir Energia Vital sem mestre?
 **O que o público sabe:** Tavernas dizem que é dom exclusivo de famílias lendárias.
-**Fonte:** dragonball.fandom.com/wiki/Ki
+**Fonte:** dragonball.fandom.com/wiki/Energia Vital
 [mestre] **Verdade do autor:** Qualquer um pode despertar a base com disciplina, embora o topo peça décadas e dom raro.
 
 ## TKI-MYS-06 — Por que o sino do cais toca sozinho antes de cada maré seca?

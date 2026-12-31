@@ -52,11 +52,11 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Crenças:** Culto ao mérito visível: a luta aberta mostra rápido quem domina ou não a própria aura.
 **Tribos e grupos:** Lutadores iniciantes, mestres de andar, treinadores privados e apostadores de cais.
 **Cidades e portos:** Torre Celestial e Ilha da Arena Branca.
-**Festas:** Torneios mensais dos andares altos e feira de professores de Nen.
+**Festas:** Torneios mensais dos andares altos e feira de professores de Aura.
 **Culinária:** Pratos fartos de carne grelhada, macarrão rápido, suco fresco e bolos doces de plateia.
 **Roupas:** Regatas de treino, faixas coloridas nos punhos, calças soltas e sapatos leves de salto baixo.
 **Idioma e gírias:** Fala rápida e competitiva; 'andar vazio' provoca quem foge de duelo marcado.
-**Conflitos:** Lutas injustas contra novatos sem Nen e apostas manipuladas nos porões.
+**Conflitos:** Lutas injustas contra novatos sem Aura e apostas manipuladas nos porões.
 **Fonte:** hunterxhunter.fandom.com/wiki/Heavens_Arena
 
 ## CAC-SUB-ilha-da-baleia-pesca — Vilas Pesqueiras da Ilha da Baleia

@@ -9,8 +9,8 @@
 
 ## PACTO-CHK — Selo da Serpente
 `coleção: POWER_PACTS`
-[mestre] **Oferta:** Alguém de fala mansa oferece uma marca na nuca. Diz que ela guarda chakra para as horas ruins, e que ele vai ter muitas.
-[mestre] **Preço:** A marca bebe o chakra calmo e deixa o outro; a mão perde a delicadeza.
+[mestre] **Oferta:** Alguém de fala mansa oferece uma marca na nuca. Diz que ela guarda alento para as horas ruins, e que ele vai ter muitas.
+[mestre] **Preço:** A marca bebe o alento calmo e deixa o outro; a mão perde a delicadeza.
 [mestre] **Ao selar:** A marca arde como sal em corte. Depois esfria, e isso é pior.
 [mestre] **Técnica 1 › Nota:** Manchas negras sobem pelo pescoço, e o golpe engrossa.
 <!-- dados: {"_col":"POWER_PACTS","_ord":1,"id":"PACTO-CHK","systemId":"chakra","name":"Selo da Serpente","offer":"§Oferta","price":"§Preço","sealed":"§Ao selar","uses":[],"techniques":[{"id":"CHK-99","name":"Marca que se Espalha","stage":2,"cost":14,"kind":"ataque","power":18,"note":"§Técnica 1 › Nota","selfDamage":4}],"known":["CAN-SASUKE-UCHIHA"]} -->

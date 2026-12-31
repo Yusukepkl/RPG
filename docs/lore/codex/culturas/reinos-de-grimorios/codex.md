@@ -7,7 +7,7 @@
 - Aos quinze anos o mago recebe o grimório numa Torre; páginas novas surgem com treino, amadurecimento e crises de vida ou morte.
 - Assinatura na prosa: páginas virando sozinhas, luz com cor de sentimento e, na Anti-Magia, ferro negro engolindo o brilho do feitiço.
 - A **Anti-Magia (`Anchi Mahō`)** nasce de um grimório de cinco folhas e só pode ser empunhada naturalmente por quem nasceu sem mana nenhuma.
-- `[adaptação]` Mana tem natureza **Arcano** (alcança maldições em parte); **Anti-Magia** corta apenas Mana ativa, nunca Haki, Chakra, Nen ou físico puro.
+- `[adaptação]` Mana tem natureza **Arcano** (alcança maldições em parte); **Anti-Magia** corta apenas Mana ativa, nunca Haki, Alento, Aura ou físico puro.
 - Técnicas de topo incluem **Método de Mana** (runas naturais), **Magia Verdadeira**, **Zona de Mana** e **Magia Proibida** (Mana Negativa que corrompe o corpo).
 - A nobreza concentra reservas altas por hereditariedade e despreza plebeus com pouca magia, empurrando rebeldes e desertores para o mar.
 - Sem grimório os feitiços perdem forma complexa; esgotar toda a mana derruba o mago em exaustão ou desmaio.
@@ -73,10 +73,10 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 ## Quem afeta quem — Mana e Anti-Magia
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Black Clover Wiki:
 
-- **Mana e Grimório (`Arcano / Mana`):** fere corpos físicos e matéria e **alcança maldições em parte** `[adaptação]` (menos eficiente que Haki/Reiatsu contra maldições puras). Feitiços elementais seguem afinidade e ciclo elemental (`Fogo > Vento > Raio > Terra > Água > Fogo`) contra Chakra e Logias `[adaptação]`. **Magia Verdadeira** e **Estágio Arcano/Santo** ferem demônios e entidades amaldiçoadas com eficiência muito maior.
-- **Anti-Magia (`Anulação nomeada` `[adaptação]`):** **corta e anula técnicas de Mana ativas** (feitiços, barreiras, armadilhas e maldições mágicas de mana). **Não corta Haki, Reiatsu, Chakra, Nen, Ki, Respiração nem Maldição de Jujutsu** `[adaptação]`. Sua maior fraqueza na própria wiki são **ataques físicos puros e objetos reais sem magia** (pedras, aço pesado do Ferro Negro, socos e projéteis comuns).
-- **Magia Proibida (`Arcano corrompido` `[adaptação]`):** quebra limites da cura e de barreiras comuns, mas carrega a mesma vulnerabilidade de entidades amaldiçoadas diante de **Espírito (Haki/Reiatsu)**, **Estágio Santo** e **Anti-Magia**.
-- **Outras anulações `[adaptação]`:** **Kairouseki e água do mar** não desligam Mana nem Anti-Magia; **Selo Shinobi** não corta feitiços de Mana em voo; **Anti-Magia** não desliga o **Fator Mutante** (biológico).
+- **Mana e Grimório (`Arcano / Mana`):** fere corpos físicos e matéria e **alcança maldições em parte** `[adaptação]` (menos eficiente que Haki/Pressão Espiritual contra maldições puras). Feitiços elementais seguem afinidade e ciclo elemental (`Fogo > Vento > Raio > Terra > Água > Fogo`) contra Alento e Logias `[adaptação]`. **Magia Verdadeira** e **Estágio Arcano/Santo** ferem demônios e entidades amaldiçoadas com eficiência muito maior.
+- **Anti-Magia (`Anulação nomeada` `[adaptação]`):** **corta e anula técnicas de Mana ativas** (feitiços, barreiras, armadilhas e maldições mágicas de mana). **Não corta Haki, Pressão Espiritual, Alento, Aura, Energia Vital, Respiração nem Maldição de Jujutsu** `[adaptação]`. Sua maior fraqueza na própria wiki são **ataques físicos puros e objetos reais sem magia** (pedras, aço pesado do Ferro Negro, socos e projéteis comuns).
+- **Magia Proibida (`Arcano corrompido` `[adaptação]`):** quebra limites da cura e de barreiras comuns, mas carrega a mesma vulnerabilidade de entidades amaldiçoadas diante de **Espírito (Haki/Pressão Espiritual)**, **Estágio Santo** e **Anti-Magia**.
+- **Outras anulações `[adaptação]`:** **Kairouseki e água do mar** não desligam Mana nem Anti-Magia; **Selo dos Clãs** não corta feitiços de Mana em voo; **Anti-Magia** não desliga o **Fator Mutante** (biológico).
 
 ## Personagens — Mar do Sul e Mar do Oeste
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#24-black-clover-reinos-de-grimórios--torres) (fora da região-base, só por boato ou evento raro):
@@ -106,7 +106,7 @@ Nos arquipélagos de torres da Grande Linha e do Mar do Oeste, o livro que cada 
 
 As roupas distinguem berço e posto logo de longe: mantos curtos com o brasão do esquadrão presos por broche metálico, botas altas de couro engraxado e bolsas laterais grossas onde o grimório viaja seco dentro de tecido impermeável. Nas tavernas e cozinhas dos quatro reinos, comem-se batatas assadas com sal grosso, sopas cremosas de abóbora, pães redondos de centeio quente e tortas de frutas secas servidas com chá de ervas ou sidra doce.
 
-As sete subculturas sustentam uma rivalidade constante entre nobreza maga, minas industriais, santuários de água e aldeias sem magia, vigiando três zonas perigosas: a Zona de Mana Grande, a Masmorra Flutuante do Diamante e o Abismo do Submundo das Espadas. Na regra do mundo, **Anti-Magia** corta apenas feitiços ativos de `mana` — nunca anula Haki, Chakra, Aura, Ki, Reiatsu nem maldições.
+As sete subculturas sustentam uma rivalidade constante entre nobreza maga, minas industriais, santuários de água e aldeias sem magia, vigiando três zonas perigosas: a Zona de Mana Grande, a Masmorra Flutuante do Diamante e o Abismo do Submundo das Espadas. Na regra do mundo, **Anti-Magia** corta apenas feitiços ativos de `mana` — nunca anula Haki, Alento, Aura, Energia Vital, Pressão Espiritual nem maldições.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Black Clover Wiki:

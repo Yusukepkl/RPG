@@ -10,7 +10,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Trocar ângulos depressa e buscar pontos menos firmes, como garganta e joelhos, fura o amparo antes que a aura se desloque. Também funciona empurrar fintas seguidas pra esgotar a calma de quem sustenta o corpo fechado.
 **Assinatura em cena:** Um brilho ralo contorna braços e ombros seguindo o sobe e desce regular do peito, enquanto o ar treme de leve perto da camisa. Quem encosta a poucos palmos sente uma intenção serena e firme na pele, quase como calor de brasa baixa.
 **Quem usa:** Alunos da Torre
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-02 — Soco de Impacto Puro
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Carga de Osso Firme · estágio: 3 · rank: B · coleção: CACADORES_TECNICAS`
@@ -19,7 +19,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Desviar pro lado interno e devolver um corte ou joelhada no flanco nu castiga quem arrisca a guarda aberta. Esticar uma lança longa ou empurrar um barril na altura do quadril também quebra o embalo antes do impacto chegar.
 **Assinatura em cena:** Antes mesmo de o ombro girar, a intenção pesa dura na pele de quem encara o punho fechado. Um zumbido curto vibra no antebraço até estourar num baque seco que levanta poeira e faz as tábuas gemerem sob as botas.
 **Quem usa:** Breno Galhardo e reforçadores
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-03 — Giro Crescente de Braço
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Carga de Osso Firme · estágio: 4 · rank: A · coleção: CACADORES_TECNICAS`
@@ -28,7 +28,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Encurtar a distância logo nas voltas iniciais e travar o cotovelo ou chutar o joelho de apoio impede que a força cresça. Rolar por baixo da linha do braço ou pôr um mastro entre os dois força o desperdício da carga inteira.
 **Assinatura em cena:** A cada círculo o ar tremula mais grosso ao redor do cotovelo armado, arrastando gotas de chuva e fiapos de corda pro redemoinho. O calor da intenção bate forte no rosto dos marujos a vários passos antes do estrondo surdo da batida.
 **Quem usa:** Rogério Campos
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-04 — Palma das Cem Orações
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Carga de Osso Firme · estágio: 5 · rank: SSS · coleção: CACADORES_TECNICAS`
@@ -37,7 +37,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Avançar com violência antes que o cumprimento comece ou travar espaço direto nos punhos tenta atrapalhar a abertura, ainda que seja tarefa duríssima. Aguentar a rajada exige ler a pausa da respiração atrás de cobertura maciça enquanto se busca alguma fresta fora da linha frontal.
 **Assinatura em cena:** Por uma batida de silêncio o vento parece parar enquanto a pele de quem observa arrepia com a intenção maciça acumulada nos braços do mestre. Em seguida clarões dourados irrompem pelo convés num estrondo contínuo e suave, igual a trovão caindo perto da água.
 **Quem usa:** Aurélio Fontoura
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-05 — Linha Fina de Aura
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Fiação de Aura Moldável · estágio: 2 · rank: C · coleção: CACADORES_TECNICAS`
@@ -46,7 +46,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Um golpe cortante rente à base da mão ou chama encostada no pulso desmancha a amarração antes que ela aperte. Mover-se em zigue-zague e manter o braço protegido dentro da manga também dificulta o primeiro nó.
 **Assinatura em cena:** Sob o sol aberto ou a lanterna do tombadilho, um risco translúcido quase invisível pisca rápido entre os dedos ocupados. O ar perto da costura treme de leve e deixa uma sensação fria nos pelos do antebraço de quem encara de perto.
 **Quem usa:** Olívia Dantas
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-06 — Goma Adesiva Curta
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Fiação de Aura Moldável · estágio: 3 · rank: A · coleção: CACADORES_TECNICAS`
@@ -55,7 +55,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Passar lâmina bem afiada na ligação logo após o toque ou aproximar fogo vivo perto da pele quebra a aderência antes da tração. Abandonar o escudo ou o pano agarrado também deixa o adversário puxando apenas tralha vazia.
 **Assinatura em cena:** Um estalo elástico discreto ecoa quando a linha salta do punho e gruda sem deixar mancha ou resíduo aparente. Quem acaba preso sente o ar repuxar a pele como teia morna que fica mais tensa quanto mais se força pra escapar.
 **Quem usa:** César Palhares
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-07 — Chicote de Faísca Viva
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Fiação de Aura Moldável · estágio: 4 · rank: S · coleção: CACADORES_TECNICAS`
@@ -64,7 +64,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Segurar posição em cima de lona seca, borracha grossa ou tábuas bem isoladas corta a ponte elétrica pelo piso. Manter distância segura e aguentar os primeiros avanços força a carga a murchar antes do golpe decisivo.
 **Assinatura em cena:** Pequenas centelhas azuladas estalam no cabelo, nos nós dos dedos e nas fivelas enquanto um cheiro limpo de ozônio mistura-se ao sal do mar. A intenção elétrica eriça os pelos da nuca dos vigias mais próximos como anúncio de tempestade seca.
 **Quem usa:** Caio Vasques
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-08 — Rede de Costura Oculta
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Fiação de Aura Moldável · estágio: 5 · rank: S · coleção: CACADORES_TECNICAS`
@@ -73,7 +73,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Aguçar a visão com aura concentrada denuncia a trama antes da corrida, e soltar fumaça grossa ou pó no ar revela a posição das linhas. Incendiar a entrada ou entrar pelo costado externo evita atravessar o corredor costurado.
 **Assinatura em cena:** Poeira suspensa e gotas miúdas param por um instante no ar parado, riscando linhas finas que atravessam de uma parede à outra. Um arrepio frio na nuca entrega o perigo no instante em que a camisa quase roça o primeiro fio.
 **Quem usa:** Olívia Dantas no auge
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-09 — Soco de Eco pelo Piso
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Disparo de Sopro Destacado · estágio: 2 · rank: C · coleção: CACADORES_TECNICAS`
@@ -82,7 +82,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Dar um salto curto quando a mão desce contra o chão deixa a onda passar vazia por debaixo das botas. Subir em caixote solto ou passar pra uma viga separada daquela fila de tábuas segura a pancada longe dos pés.
 **Assinatura em cena:** Um risco claro corre rápido pelas frestas da madeira em linha reta enquanto um baque oco sobe pelas solas. A intenção atinge primeiro os tornozelos de quem observa antes do estalo que sacode canecas e lança farpas pra cima.
 **Quem usa:** Fábio Correia
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-10 — Esfera de Força Direta
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Disparo de Sopro Destacado · estágio: 3 · rank: A · coleção: CACADORES_TECNICAS`
@@ -91,7 +91,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Dar um passo rápido pra fora da reta ou devolver o impacto com descarga de aura de peso parecido desvia o perigo. Proteger a guarnição atrás de mastro grosso ou vela dobrada absorve a força antes que ela alcance a amurada.
 **Assinatura em cena:** Um globo opaco e quente assobia forte ao riscar o convés, evaporando respingos de maré na passagem. O cheiro de ar aquecido e uma pressão seca no peito avisam o rumo do arremesso antes do estrondo que parte a madeira.
 **Quem usa:** Gilmar Brito
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-11 — Selo de Empréstimo
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Disparo de Sopro Destacado · estágio: 4 · rank: S · coleção: CACADORES_TECNICAS`
@@ -100,7 +100,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Negar a aproximação com disparos longos ou manter barreiras móveis entre os corpos evita que o marcador grude no ombro. Caso a dívida já tenha começado, bater com força máxima nos primeiros instantes quita o saldo antes que os juros sufoquem a reserva.
 **Assinatura em cena:** Uma figurinha flutuante e calada acompanha o ombro do alvo, marcando batidas mansas que só quem domina aura enxerga com clareza. Cada impacto libera um piscar pálido e um tilintar leve lembrando moeda caindo no ar trêmulo do convés.
 **Quem usa:** Jonas Azevedo
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-12 — Salão de Fuga Portátil
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Disparo de Sopro Destacado · estágio: 5 · rank: S · coleção: CACADORES_TECNICAS`
@@ -109,7 +109,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Vigiar cantos discretos, demolir muros marcados ou bloquear o acesso físico impede que alguém alcance a passagem antes da retirada. Pressionar diretamente o conjurador fora do abrigo também encurta o tempo em que as aberturas obedecem.
 **Assinatura em cena:** Um círculo escuro e macio brota rente à madeira ou pedra sem levantar serragem, bebendo a claridade das lanternas igual água parada em poço fundo. O ar junto à borda esfria de repente e derrama um silêncio grosso capaz de abafar o barulho das ondas lá fora.
 **Quem usa:** Eduardo Noronha
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-13 — Corrente de Captura
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Ofício de Voto e Ferramenta · estágio: 2 · rank: B · coleção: CACADORES_TECNICAS`
@@ -118,7 +118,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Cortar a corrente bem no instante em que os elos tomam corpo ou interpor uma barra de ferro grossa impede o laço de agarrar o pulso. Recuar pro lado aberto além do alcance da mão tira a utilidade da captura na passarela.
 **Assinatura em cena:** Um tilintar fino de metal novo acompanha o braço enquanto elos prateados surgem do ar que tremula em volta do pulso. O cheiro leve de forja limpa e a intenção tensa na pele avisam segundos antes de o gancho voar.
 **Quem usa:** Estêvão Matos
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-14 — Roleta da Arma Sorteada
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Ofício de Voto e Ferramenta · estágio: 3 · rank: A · coleção: CACADORES_TECNICAS`
@@ -127,7 +127,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Ler qual ferramenta saiu no sorteio e explorar logo a falha de cadência ou de alcance daquele modelo devolve a vantagem pro defensor. Encurtar distância contra arma comprida ou correr de clava pesada prolonga o incômodo até a aura baixar.
 **Assinatura em cena:** Um pequeno mostrador flutua e gira claro acima do punho com estalidos metálicos antes que a peça ganhe forma entre fiapos de luz. A textura da intenção pesa diferente no ar conforme o formato exato da arma que acaba de nascer.
 **Quem usa:** Simão Veríssimo
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-15 — Jaula de Voto Rígido
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Ofício de Voto e Ferramenta · estágio: 4 · rank: SS · coleção: CACADORES_TECNICAS`
@@ -136,7 +136,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Nunca entrar no grupo marcado pelo juramento e mandar outra pessoa encarar o duelista desmonta a vantagem mortal da corrente. Esquivar do primeiro arremesso ou pôr vigas e escudos entre o tronco e o gancho impede que a jaula se feche.
 **Assinatura em cena:** Uma luz fria percorre os elos fechados enquanto o ar volta a pesar grosso sobre os ombros de quem assiste à captura. No segundo em que o cadeado trava, o tilintar some de vez e só fica o chiado curto do fôlego cortado.
 **Quem usa:** Estêvão Matos
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-16 — Armazém de Ferramentas Vivas
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Ofício de Voto e Ferramenta · estágio: 5 · rank: S · coleção: CACADORES_TECNICAS`
@@ -145,7 +145,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Pressionar de dois lados com ritmo acelerado induz erro na escolha do equipamento e drena o foco até a falha. Acertar o conjurador diretamente desmancha as ferramentas de golpe e deixa os aliados adversários de mãos vazias no meio da prancha.
 **Assinatura em cena:** Bolsas vazias estufam e piscam claras no quadril antes que cada instrumento escorra pronto pro uso com cheiro fresco de ferro úmido. O ar perto dos braços ondula denso, carregando uma intenção inquieta que parece pesar sobre as tábuas.
 **Quem usa:** Especialistas raros
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-17 — Fumaça Moldada em Corda
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Regência de Ponta e Fumaça · estágio: 2 · rank: C · coleção: CACADORES_TECNICAS`
@@ -154,7 +154,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Rajadas laterais feitas com velas soltas, abanos largos ou estouro curto rasgam o molde antes que ele alcance as pernas. Avançar em linha reta contra o ponto de onde sai a baforada derruba a técnica direto na fonte.
 **Assinatura em cena:** Uma nuvem clara e densa serpenteia rente às pranchas sem subir pro céu, misturando cheiro de fumo seco com maresia salgada. Quem entra no meio da fumaça sente o ar grosso tremer na pele igual lã molhada encostada no pescoço.
 **Quem usa:** Valmir Cardoso
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-18 — Agulha de Disfarce
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Regência de Ponta e Fumaça · estágio: 3 · rank: A · coleção: CACADORES_TECNICAS`
@@ -163,7 +163,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Conferir o pulso acelerado, o compasso estranho da voz e a rigidez dura perto da nuca denuncia a alteração escondida na carne. Revistar gola e orelhas ainda na entrada do cais barra o infiltrado antes que ele alcance o navio.
 **Assinatura em cena:** Um pequeno estalo seco soa perto da nuca quando cada ponta some sob a pele sem derramar mais que uma gota clara. A intenção fina que treme rente ao rosto faz quem conversa de perto notar algo duro e alheio no olhar da figura.
 **Quem usa:** Álvaro Vasques
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-19 — Soldados de Fumaça
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Regência de Ponta e Fumaça · estágio: 4 · rank: S · coleção: CACADORES_TECNICAS`
@@ -172,7 +172,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Testar a linha com golpes rápidos separa logo quais vultos se desfazem sem peso nem sangue, poupando munição e esforço. Seguir o fio mais grosso de fumaça até atingir o corpo quieto do manipulador desmonta a tropa inteira de uma vez.
 **Assinatura em cena:** Silhuetas cinzentas marcham caladas pelas ruas de pedra e pelas pranchas sem soltar passo audível nem deixar pegada úmida. Um aroma acre de cachimbo morno e o tremor contínuo do ar fecham o trapiche inteiro como cortina pesada.
 **Quem usa:** Valmir Cardoso
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-20 — Dardo de Controle Total
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Regência de Ponta e Fumaça · estágio: 5 · rank: S · coleção: CACADORES_TECNICAS`
@@ -181,7 +181,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Vestir couraça fechada no pescoço e no peito, além de manter esquiva limpa diante do primeiro disparo, barra a entrada da agulha. Aliados atentos podem arrancar o dardo com cuidado ou nocautear o controlado antes que ele vire a arma contra o convés.
 **Assinatura em cena:** Um pino fino metálico cintila breve no ar antes de sumir sob a gola, seguido pelo instante estranho em que a vítima para de piscar. A intenção muda de dono na hora e o ar junto aos ombros treme num ritmo duro e mecânico demais.
 **Quem usa:** Válber Pimentel
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-21 — Toque de Memória
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Exceção de Juramento Raro · estágio: 3 · rank: A · coleção: CACADORES_TECNICAS`
@@ -190,7 +190,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Manter as mãos cobertas com luvas grossas, guardar distância de braço esticado ou recuar logo ao primeiro toque impede a extração. Caso a leitura já tenha ocorrido, sair do alcance do disparo evita que o segredo chegue ao companheiro do inimigo.
 **Assinatura em cena:** Um brilho pálido escorre breve pelos dedos abertos enquanto o ar entre os dois rostos parece estancar por uma batida. Quem sofre a leitura sente um zumbido leve no ouvido e o frio incômodo de uma mão mexendo em gavetas antigas.
 **Quem usa:** Helena Moura
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-22 — Livro de Habilidades Emprestadas
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Exceção de Juramento Raro · estágio: 5 · rank: SS · coleção: CACADORES_TECNICAS`
@@ -199,7 +199,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Quebrar qualquer condição exigida, cortar a conversa ou fechar o volume à força impede tanto o registro quanto o disparo da habilidade guardada. Pressionar pelos dois lados ao mesmo tempo obriga o usuário a largar a folha pra defender o peito.
 **Assinatura em cena:** Páginas grossas viram sozinhas com chiado seco de pergaminho mesmo quando não corre vento nenhum pela coberta. A intenção em volta do leitor troca de peso a cada página, fazendo o ar tremular ora quente, ora áspero feito sal grosso.
 **Quem usa:** Tomás Alvim
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-23 — En de Vigilância Ampla
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Exceção de Juramento Raro · estágio: 4 · rank: S · coleção: CACADORES_TECNICAS`
@@ -208,7 +208,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Fechar a própria aura em Zetsu perfeito ou deslizar por fenda funda fora da borda sensível evita denunciar a aproximação. Soltar iscas de madeira ou animais nadando na margem cansa o vigia e esconde a rota verdadeira da entrada.
 **Assinatura em cena:** Uma onda quase imperceptível pesa no ar parado como abafamento antes da chuva forte, apertando o ombro de quem cruza o contorno. Não existe clarão nem som algum, só a certeza fria na pele de que alguém acabou de perceber sua presença.
 **Quem usa:** Talin e mestres
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-24 — Julgamento por Silêncio
 `sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Exceção de Juramento Raro · estágio: 4 · rank: SS · coleção: CACADORES_TECNICAS`
@@ -217,7 +217,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `nen`, organiza
 **Contramedida:** Cumprir a letra exata do acordo até o prazo encerrar deixa o encontro passar sem cobrança nenhuma. Aproveitar alguma brecha nas palavras, agir de fora do espaço selado ou vencer o impasse na conversa calma contorna o risco sem quebrar o voto.
 **Assinatura em cena:** Um símbolo discreto acende no teto do pavilhão ou no velame acima das cabeças enquanto o barulho da discussão afunda de uma vez. A intenção pesada no peito de cada presente avisa sem palavras o preço imediato de dar um passo em falso.
 **Quem usa:** Mestres de contrato
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 
 ## CAC-TEC-025 — Calo de Corda Firme
 `original: sim · sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · escola: Carga de Osso Firme · estágio: 1 · rank: E · coleção: CACADORES_TECNICAS`

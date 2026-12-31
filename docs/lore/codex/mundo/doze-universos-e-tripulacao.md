@@ -25,7 +25,7 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
   Linha Vermelha e o Novo Mundo. Não há portais, dimensões paralelas, "outros universos"
   nem viajantes de outra realidade.
 - As obras de origem viram **tradições** deste mundo: ilhas, clãs, ordens, escolas
-  e linhagens. Um shinobi nasceu num arquipélago de névoa; um alquimista estudou
+  e linhagens. Um guerreiro dos selos nasceu num arquipélago de névoa; um alquimista estudou
   numa oficina de ilha mineira; um mutante é filho de um atol onde o gene desperta.
 - **Era única**, sem anos numéricos, sem calendário e sem timeskip.
 - **Ninguém tem "universo de origem" na criação.** O jogador escolhe **1 Fruta do Diabo
@@ -50,13 +50,13 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 | # | Tradição no mundo único (`POP_ARCHETYPES_12`) | Obra | Afinidade (`POWER_SYSTEMS_12`) | Natureza | Recurso |
 |---|---|---|---|---|---|
 | 1 | Corsários dos Mares Indomáveis | One Piece | Haki (`haki`) | Espírito | Vontade |
-| 2 | Clãs de Selos & Névoa Costeira | Naruto | Chakra / Ninjutsu (`chakra`) | Natureza | Chakra |
+| 2 | Clãs de Selos & Névoa Costeira | Naruto | Alento / Artes Furtivas (`alento`) | Natureza | Alento |
 | 3 | Conventos de Barreiras & Votos | Jujutsu Kaisen | Energia Amaldiçoada (`energia_amaldicoada`) | Maldição | Energia Amaldiçoada |
 | 4 | Reinos de Grimórios & Torres | Black Clover | Mana / Grimório (`mana`) | Arcano | Mana |
-| 5 | Dojôs da Lâmina Espiritual | Bleach | Reiatsu / Lâmina Espiritual (`reiatsu`) | Espírito | Reiatsu |
-| 6 | Guildas de Caçadores & Contratos | Hunter x Hunter | Nen (`nen`) | Vital | Aura |
+| 5 | Dojôs da Lâmina Espiritual | Bleach | Lâmina Espiritual (`pressão espiritual`) | Espírito | Pressão Espiritual |
+| 6 | Guildas de Caçadores & Contratos | Hunter x Hunter | Aura (`nen`) | Vital | Aura |
 | 7 | Serras da Respiração & Forja Solar | Demon Slayer | Respiração (`respiracao`) | Vital | Fôlego |
-| 8 | Ilhas-Templo de Disciplina & Ki | Dragon Ball | Ki (`ki`) | Vital | Ki |
+| 8 | Ilhas-Templo de Disciplina & Energia Vital | Dragon Ball | Energia Vital (`ki`) | Vital | Energia Vital |
 | 9 | Fortalezas do Ferro Negro & Sobrevivência | Berserk | Vontade de Ferro (`ferro_negro`) | Físico | Fúria |
 | 10 | Oficinas da Troca Equivalente | Fullmetal Alchemist | Alquimia (`alquimia`) | Matéria | Concentração |
 | 11 | Atóis dos Despertos & Linhagem Rara | X-Men / Marvel | Fator Mutante (`fator_mutante`) | Biológico | Vigor Genético |
@@ -82,9 +82,9 @@ não entrega estágio novo de presente: mostra o treino, o custo e o primeiro ac
 
 | Natureza | O que é | Regra para o narrador |
 |---|---|---|
-| Espírito / Vontade | Força da alma (Haki, Reiatsu) | Toca o imaterial: Logia, maldições, entidades. Vence maldição. |
-| Energia Vital | Energia do próprio corpo (Nen, Ki, Respiração) | Reforça golpes; alcança maldições só em parte. |
-| Couraça de Mangue-Pedra | Elementos moldados por técnica (chakra elemental, Logia) | Segue o ciclo elemental. **Não toca maldição.** |
+| Espírito / Vontade | Força da alma (Haki, Pressão Espiritual) | Toca o imaterial: Logia, maldições, entidades. Vence maldição. |
+| Energia Vital | Energia do próprio corpo (Aura, Energia Vital, Respiração) | Reforça golpes; alcança maldições só em parte. |
+| Couraça de Mangue-Pedra | Elementos moldados por técnica (alento elemental, Logia) | Segue o ciclo elemental. **Não toca maldição.** |
 | Maldição | Emoção negativa refinada (Jujutsu) | Invisível e intocável para quem não tem espírito, vital, arcano ou maldição. |
 | Arcano / Mana | Magia de grimório | Alcança maldição em parte. Cortado por Anti-Magia. |
 | Matéria | Transmutação (Alquimia, Paramecia) | Molda o mundo; não cria vida, não toca a alma nem maldição. |
@@ -98,12 +98,12 @@ vence água, água vence fogo. Quem vence ganha vantagem; quem perde, desvantage
 **Anulações nomeadas** (e só elas):
 
 - **Kairouseki / água do mar:** desliga a Fruta do Diabo enquanto há contato. Não
-  afeta Haki, chakra, mana ou qualquer afinidade.
-- **Anti-Magia:** corta técnicas de mana ativas. Não corta vontade, chakra, aura
+  afeta Haki, alento, mana ou qualquer afinidade.
+- **Anti-Magia:** corta técnicas de mana ativas. Não corta vontade, alento, aura
   nem maldição.
-- **Selo Shinobi:** sela a reserva de chakra e contém maldições. Exige preparo e
+- **Selo dos Clãs:** sela a reserva de alento e contém maldições. Exige preparo e
   contato.
-- **Voto quebrado:** quem quebra o próprio voto (Jujutsu ou Nen) perde a técnica
+- **Voto quebrado:** quem quebra o próprio voto (Jujutsu ou Aura) perde a técnica
   ligada a ele por um tempo.
 - **Zetsu:** o próprio usuário fecha a aura; some da percepção, mas fica sem
   defesa de aura.
@@ -148,9 +148,9 @@ no mar e o kairouseki a desliga.
 reinos a conhecem. As outras tradições têm nomes próprios para a vontade, mas
 reconhecem o Haki quando o veem.
 
-### 4.2 Naruto: Chakra e Ninjutsu
+### 4.2 Naruto: Alento e Ninjutsu
 
-**A energia.** Chakra é a mistura de energia física e espiritual, moldada pelo
+**A energia.** Alento é a mistura de energia física e espiritual, moldada pelo
 usuário. Dá forma (**transformação de forma**: esferas, lâminas, clones) e elemento
 (**transformação de natureza**: fogo, vento, raio, terra e água, cada um forte
 contra outro). Selos de mão guiam a moldagem. A energia natural, absorvida em
@@ -160,7 +160,7 @@ equilíbrio, leva ao **Modo Sábio**; desequilíbrio transforma o corpo.
 primeiro elemento. Veterano: dois elementos e técnica de assinatura. Mestre:
 selamento. Lendário: Modo Sábio do Mar, várias naturezas numa só técnica.
 
-**Regras e limites.** A reserva esgota: ficar sem chakra derruba o corpo. Selos
+**Regras e limites.** A reserva esgota: ficar sem alento derruba o corpo. Selos
 podem bloquear o fluxo. Elementos seguem o ciclo. **Jutsu elemental não toca
 maldição.** Kekkei genkai (linhagens) existem como raridade de clã, nunca como
 escolha de criação.
@@ -183,7 +183,7 @@ barreiras. Veterano: votos e Lampejo Negro ocasional. Mestre: técnica reversa.
 Lendário: expansão de domínio.
 
 **Regras e limites.** Quebrar um voto cobra caro. A técnica inata é uma só; o
-usuário a aprofunda, não troca. Espírito forte (Haki, Reiatsu) fere maldições com
+usuário a aprofunda, não troca. Espírito forte (Haki, Pressão Espiritual) fere maldições com
 vantagem. Matéria, físico, técnico e natureza não tocam maldição sem ajuda.
 
 **No mundo único.** Conventos de barreiras em ilhas de templo e cidades portuárias
@@ -202,15 +202,15 @@ encantadas e cúpulas. Veterano: cura e runas. Mestre: feitiço composto e
 fragmento anti-magia. Lendário: página proibida, com custo de vida.
 
 **Regras e limites.** Sem grimório os feitiços perdem forma. A afinidade é uma
-só. Anti-Magia corta mana ativa, mas não vontade, chakra, aura ou maldição.
+só. Anti-Magia corta mana ativa, mas não vontade, alento, aura ou maldição.
 
 **No mundo único.** Reinos de torres e ordens de cavaleiros-magos em ilhas
 continentais, que tratam o grimório como título de nobreza. Quem nasce sem mana é
 desprezado, o que gera rebeldes e piratas.
 
-### 4.5 Bleach: Reiatsu e Lâmina Espiritual
+### 4.5 Bleach: Pressão Espiritual e Lâmina Espiritual
 
-**A energia.** **Reiatsu** é a pressão espiritual de uma alma; quem a tem forte
+**A energia.** **Pressão Espiritual** é a pressão espiritual de uma alma; quem a tem forte
 esmaga o ar ao redor. O espadachim a canaliza numa **lâmina com nome e vontade
 próprios**. Ao aprender o nome, libera a primeira forma (**Shikai**); ao dominar o
 espírito da lâmina, a forma final (**Bankai**). **Kidō** são feitiços recitados de
@@ -228,9 +228,9 @@ maldição e Logia.
 acreditam que cada lâmina guarda uma alma. Funeral, luto e espíritos de afogados
 fazem parte da tradição.
 
-### 4.6 Hunter x Hunter: Nen
+### 4.6 Hunter x Hunter: Aura
 
-**A energia.** **Aura** é a força vital que escapa do corpo. Nen é controlá-la. Os
+**A energia.** **Aura** é a força vital que escapa do corpo. Aura é controlá-la. Os
 quatro princípios: **Ten** (manter a aura junto ao corpo), **Zetsu** (fechá-la),
 **Ren** (ampliá-la) e **Hatsu** (expressá-la numa habilidade pessoal). Técnicas
 avançadas combinam os princípios: **Gyo** nos olhos, **En** em campo, **Shu** em
@@ -270,9 +270,9 @@ Lâminas de metal de forja solar são as que melhor ferem o que é amaldiçoado.
 cor com o dono. Caçadores noturnos protegem vilas costeiras de criaturas que só
 saem no escuro.
 
-### 4.8 Dragon Ball: Ki
+### 4.8 Dragon Ball: Energia Vital
 
-**A energia.** **Ki** é a energia interior de todo ser vivo. Artistas marciais o
+**A energia.** **Energia Vital** é a energia interior de todo ser vivo. Artistas marciais o
 sentem, o disparam em rajadas e feixes, voam e o multiplicam por segundos em
 técnicas que cobram do corpo depois. A **energia coletiva** reúne ki emprestado de
 tudo ao redor numa esfera lenta e devastadora.
@@ -281,8 +281,8 @@ tudo ao redor numa esfera lenta e devastadora.
 carregado. Veterano: disco cortante e explosão de aura. Mestre: multiplicação do
 punho. Lendário: esfera coletiva.
 
-**Regras e limites.** Rajadas grandes esvaziam o corpo. Ki aparente denuncia a
-posição. Multiplicar o ki rasga músculos: o narrador cobra como ferimento de
+**Regras e limites.** Rajadas grandes esvaziam o corpo. Energia Vital aparente denuncia a
+posição. Multiplicar a Energia Vital rasga músculos: o narrador cobra como ferimento de
 alguns dias. **No mundo único não há transformações de raça alienígena**: ki é
 disciplina humana (ou de povos do mar), sem viagem espacial.
 
@@ -380,17 +380,17 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
 
 | # | Classe | O que faz a bordo | Subclasses sugeridas | Afinidades que combinam |
 |---|---|---|---|---|
-| 1 | **Capitão** | Decide o rumo, negocia, segura o moral (classe dos capitães NPC; veja a regra 6) | Estrategista, Diplomata, Carismático, Duelista | Haki (Conquistador), Ki, Reiatsu |
-| 2 | **Combatente** | Linha de frente nas abordagens, de perto ou de longe | Espadachim, Atirador, Lutador, Brutamontes, Duelista, Arqueiro, Arcano | Reiatsu, Respiração, Ferro Negro, Ki, Mana, Arsenal |
+| 1 | **Capitão** | Decide o rumo, negocia, segura o moral (classe dos capitães NPC; veja a regra 6) | Estrategista, Diplomata, Carismático, Duelista | Haki (Conquistador), Energia Vital, Pressão Espiritual |
+| 2 | **Combatente** | Linha de frente nas abordagens, de perto ou de longe | Espadachim, Atirador, Lutador, Brutamontes, Duelista, Arqueiro, Arcano | Pressão Espiritual, Respiração, Ferro Negro, Energia Vital, Mana, Arsenal |
 | 3 | **Artilheiro** | Canhões do navio, pólvora e batalha naval | Canhoneiro, Mestre de Pólvora, Sabotador, Engenheiro de Armas | Arsenal, Alquimia, Fator Mutante (carga cinética) |
-| 4 | **Navegador** | Rota, mapas, clima e correntes | Meteorologista, Cartógrafo, Astrônomo | Chakra (vento/água), Mana, Haki (Observação) |
+| 4 | **Navegador** | Rota, mapas, clima e correntes | Meteorologista, Cartógrafo, Astrônomo | Alento (vento/água), Mana, Haki (Observação) |
 | 5 | **Inventor** | Engenhos, armas e protótipos | Engenheiro, Armeiro, Alquimista, Artífice de Pólvora | Alquimia, Arsenal, Fator Mutante (magnetismo) |
 | 6 | **Carpinteiro Naval** | Casco, mastros e reparos | Mestre de Casco, Forjador, Calafate | Alquimia, Ferro Negro |
-| 7 | **Cozinheiro** | Comida, conservas e moral | Combatente, Herbalista, Mercador de Bordo | Ki, Respiração, Haki |
+| 7 | **Cozinheiro** | Comida, conservas e moral | Combatente, Herbalista, Mercador de Bordo | Energia Vital, Respiração, Haki |
 | 8 | **Médico** | Cura, venenos e doenças | Boticário, Cirurgião, Curandeiro Arcano | Mana (cura), Energia Amaldiçoada (técnica reversa), Fator Mutante |
-| 9 | **Timoneiro** | Manobra, abordagem e fuga | Piloto de Tempestade, Amarrador, Abordador | Chakra, Nen, Haki |
-| 10 | **Vigia** | Batedor, espião e sentinela | Batedor, Infiltrador, Sentinela, Caçador | Nen (Zetsu/En), Haki (Observação), Arsenal |
-| 11 | **Músico** | Moral, crônica, voz da tripulação | Cronista, Diplomata, Bardo de Guerra | Mana, Reiatsu (kidō recitado), Nen |
+| 9 | **Timoneiro** | Manobra, abordagem e fuga | Piloto de Tempestade, Amarrador, Abordador | Alento, Aura, Haki |
+| 10 | **Vigia** | Batedor, espião e sentinela | Batedor, Infiltrador, Sentinela, Caçador | Aura (Zetsu/En), Haki (Observação), Arsenal |
+| 11 | **Músico** | Moral, crônica, voz da tripulação | Cronista, Diplomata, Bardo de Guerra | Mana, Pressão Espiritual (kidō recitado), Aura |
 | 12 | **Especialista** | Uma função que só esse tripulante tem | Arqueólogo, Exorcista, Detetive, Selador, Estrategista, Caçador de Recompensas | Qualquer uma |
 
 **Regras de classe para o narrador:**
@@ -402,7 +402,7 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
    (`Combatente/Atirador`). **Atirador é subclasse de Combatente**: quem atira com
    arma de mão luta. Quem cuida dos canhões do navio é **Artilheiro**.
 3. A **afinidade** é independente da classe. Um `Cozinheiro/Combatente` pode ter
-   Ki, Haki ou nenhuma afinidade. A tabela só sugere combinações que soam bem.
+   Energia Vital, Haki ou nenhuma afinidade. A tabela só sugere combinações que soam bem.
 4. **Sem repetição no bando.** Cada Classe/Subclasse aparece **uma vez só** na
    tripulação, e **no máximo 2 membros** têm a mesma classe. O capitão conta. Um
    bando com capitão `Combatente/Lutador` ainda pode ter um braço direito
@@ -420,7 +420,7 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
 ## 6. Checklist do narrador ao usar um poder
 
 1. **De onde vem?** Afinidade (tradição) ou fruta. Nunca "outro universo".
-2. **Quanto custa?** Gasta o recurso do sistema (vontade, chakra, aura...). Sem
+2. **Quanto custa?** Gasta o recurso do sistema (vontade, alento, aura...). Sem
    recurso, sem técnica.
 3. **Toca o alvo?** Confira a natureza na seção 3 antes de narrar o dano.
 4. **Há anulação nomeada em jogo?** Só as cinco da seção 3.
@@ -440,7 +440,7 @@ ao lado, como na criação do jogador.
 
 | Atual | Novo valor | Motivo de lore |
 |---|---|---|
-| Kaelen Vento-Cortado · Espadachim · ref. "Yasuo (League of Legends)" | `Combatente/Espadachim` · Clãs de Selos (Naruto) · afinidade Chakra (vento) | League of Legends não é um dos 12 universos. Lâmina de vento e muralha cabem nas técnicas Lâmina de Vento e Muralha de Terra do chakra. |
+| Kaelen Vento-Cortado · Espadachim · ref. "Yasuo (League of Legends)" | `Combatente/Espadachim` · Clãs de Selos (Naruto) · afinidade Alento (vento) | League of Legends não é um dos 12 universos. Lâmina de vento e muralha cabem nas técnicas Lâmina de Vento e Muralha de Terra do alento. |
 | Tavio Mira-Certa · Atirador · "Atirador Arcano" | `Combatente/Atirador` · Reinos de Grimórios (Black Clover) · afinidade Mana | O título "Arcano" pede mana; a manopla da Mina vira o foco que molda o disparo, no lugar de um grimório. Atirador agora é subclasse de Combatente. |
 | Sora Maré-Alta · Navegadora | `Navegador/Meteorologista` · Corsários (One Piece) · afinidade Haki (Observação) | "Aquela que Enganou o Mar" combina com ler intenções e o próprio mar antes de todos. |
 | Mina Forja-Fina · Inventora | `Inventor/Alquimista` · Oficinas da Troca Equivalente (FMA) · afinidade Alquimia | A manopla protótipo nasce de transmutação; explica por que ela vira ameaça ao Governo. |
@@ -452,12 +452,12 @@ Os títulos futuros (alcunhas) continuam como ganchos, não como eventos travado
 
 | Bando (id) | Tripulante: classe atual → Classe/Subclasse | Tradição e afinidade | Motivo de lore |
 |---|---|---|---|
-| Corsários da Lâmina Cinza (`sn-01`) | Riven Kael: Capitão/Duelista → `Capitão/Duelista` · Dante Vesper: Imediato/Estrategista → `Especialista/Estrategista` | Dojôs da Lâmina Espiritual (Bleach) · Reiatsu | Ex-duelistas de arquipélago: esgrima com lâmina de nome próprio. |
-| Bando do Selo Carmesim (`sn-02`) | Renzo Kuro: Capitão/Shinobi Naval → `Capitão/Selador` · Aya Shinkai: Apoio → `Especialista/Selador` | Clãs de Selos (Naruto) · Chakra; Aya mantém a Paramecia | O texto já diz "ilha de cultura shinobi". |
-| Matilha de Bronze (`sn-03`) | Bram Orlov: Capitão/Lutador → `Capitão/Lutador` | Ilhas-Templo de Ki (Dragon Ball) · Ki | Boxe de ferro e convés: ki como disciplina de operário. |
+| Corsários da Lâmina Cinza (`sn-01`) | Riven Kael: Capitão/Duelista → `Capitão/Duelista` · Dante Vesper: Imediato/Estrategista → `Especialista/Estrategista` | Dojôs da Lâmina Espiritual (Bleach) · Pressão Espiritual | Ex-duelistas de arquipélago: esgrima com lâmina de nome próprio. |
+| Bando do Selo Carmesim (`sn-02`) | Renzo Kuro: Capitão/Guerreiro Naval dos Selos → `Capitão/Selador` · Aya Shinkai: Apoio → `Especialista/Selador` | Clãs de Selos (Naruto) · Alento; Aya mantém a Paramecia | O texto já diz "ilha de cultura dos selos". |
+| Matilha de Bronze (`sn-03`) | Bram Orlov: Capitão/Lutador → `Capitão/Lutador` | Ilhas-Templo de Ki (Dragon Ball) · Energia Vital | Boxe de ferro e convés: ki como disciplina de operário. |
 | Filhos do Eclipse (`sn-04`) | Nyxia Sol: Capitã/Ocultista → `Capitão/Exorcista` · Corvo Bell: Atirador → `Combatente/Atirador` | Conventos de Barreiras (Jujutsu) · Energia Amaldiçoada; Nyxia mantém a Paramecia | Navegam à noite atrás de artefatos: maldições e barreiras. |
 | Galeão dos Sete Nós (`sn-05`) | Ciro Valen: Capitão/Oficial Desertor → `Capitão/Estrategista` | Corsários (One Piece) · Haki | Desertor da Marinha: aprendeu Haki no serviço. |
-| Bruma de Esmeralda (`sn-06`) | Lira Maren: Capitã/Espadachim → `Capitão/Espadachim` · Vex Hallow: Alquimista/Combatente → `Inventor/Combatente` | Guildas de Caçadores (HxH) · Nen (Zetsu para infiltração); Vex: Alquimia + mantém a Zoan | Espionagem e fuga casam com fechar a aura. |
+| Bruma de Esmeralda (`sn-06`) | Lira Maren: Capitã/Espadachim → `Capitão/Espadachim` · Vex Hallow: Alquimista/Combatente → `Inventor/Combatente` | Guildas de Caçadores (HxH) · Aura (Zetsu para infiltração); Vex: Alquimia + mantém a Zoan | Espionagem e fuga casam com fechar a aura. |
 | Fornalha do Sul (`sn-07`) | Krag Ferreiro: Capitão/Mestre de Martelo → `Capitão/Brutamontes` · Tessa Brasa: Artilheira/Engenheira → `Artilheiro/Engenheiro de Armas` | Fortalezas do Ferro Negro (Berserk) · Vontade de Ferro | "Armas artesanais e combate físico acima de fruta" é o Ferro Negro. |
 | Coroa Quebrada (`sn-08`) | Alec Draven: Capitão/Guerreiro → `Capitão/Combatente` | Serras da Respiração (Demon Slayer) · Respiração | Nobres rebeldes com sabre: formas de espada treinadas em família. |
 | Sereias da Fenda (`sn-09`) | Naiara Costa: Capitã/Navegadora-Combatente → `Capitão/Navegador` · Orin Sal: Vigia/Atirador → `Vigia/Atirador` | Atóis dos Despertos (X-Men) · Fator Mutante (respirar e enxergar no fundo) | Mergulho onde barcos comuns afundam pede um dom do corpo. |
@@ -480,8 +480,8 @@ funcionários de porto, artesãos, camponeses, monges que nunca lutaram. Um NPC
 civil tem só:
 
 - **Profissão** (ex.: pescadora, leiloeiro, tesoureira, aprendiz de ferreiro).
-- **Tradição de origem**, quando ajuda o tom (uma criança de vila shinobi sabe
-  o que é um selo, mesmo sem chakra treinado). Pode ficar vazia.
+- **Tradição de origem**, quando ajuda o tom (uma criança de vila dos selos sabe
+  o que é um selo, mesmo sem alento treinado). Pode ficar vazia.
 - Personalidade, ambição e segredo, como hoje.
 
 Só NPCs que lutam ou usam poder recebem **Classe/Subclasse, afinidade e rank**. O
@@ -514,18 +514,18 @@ classe, afinidade e rank.
 |---|---|---|---|---|---|---|---|
 | NPC-001 Dário Mendonça | Comerciante de sal, Sal-Frio | Civil | Corsários (One Piece) | Profissão: comerciante de conservas | — | — | Gente de porto do Mar do Leste. |
 | NPC-002 Verena Lacerda | Tesoureira, Porto de Cobre | Civil | Portos de Detetives (DC) | Profissão: tesoureira | — | — | Porto de contratos e auditoria; o mundo dos cartéis passa pela mesa dela. |
-| NPC-003 Kaori Takeda | Anciã shinobi, Névoa-Tinta | Combatente | Clãs de Selos (Naruto) | Especialista/Selador | Chakra (est. 4) | A | Guardiã de pergaminhos selados. |
+| NPC-003 Kaori Takeda | Anciã dos selos, Névoa-Tinta | Combatente | Clãs de Selos (Naruto) | Especialista/Selador | Alento (est. 4) | A | Guardiã de pergaminhos selados. |
 | NPC-004 Marisa Corrêa | Tenente da Marinha | Combatente | Corsários (One Piece) | Combatente/Espadachim | Haki (est. 2, só Observação) | C | Oficial jovem; Haki começando, como pede a regra de Haki tardio. |
 | NPC-005 Heitor Viana | Líder da Forja Livre | Combatente | Serras da Respiração (Demon Slayer) | Carpinteiro Naval/Forjador | Respiração (est. 2) | C | Forja solar e fôlego de operário. |
 | NPC-006 Kiko Ferraz | Leiloeiro do Anel Zero | Civil | Guildas de Caçadores (HxH) | Profissão: leiloeiro clandestino | — | — | Leilões e contratos são o mundo dos caçadores; ele só vende. |
 | NPC-007 Beatriz Alencar | Reitora, Três Bibliotecas | Combatente | Reinos de Grimórios (Black Clover) | Especialista/Arqueólogo | Mana (est. 3) | B | "Filosofia do Grimório Aberto". |
-| NPC-008 Renji Sato | Ferreiro de lâminas frias | Combatente | Dojôs da Lâmina Espiritual (Bleach) | Inventor/Armeiro | Reiatsu (est. 3) | B | Estuda ligas que resistem a choque espiritual (lâmina Quebra-Eco). |
+| NPC-008 Renji Sato | Ferreiro de lâminas frias | Combatente | Dojôs da Lâmina Espiritual (Bleach) | Inventor/Armeiro | Pressão Espiritual (est. 3) | B | Estuda ligas que resistem a choque espiritual (lâmina Quebra-Eco). |
 | NPC-009 Haruki Nishi | Abade de Cinza-Branca | Combatente | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista | Energia Amaldiçoada (est. 4) | A | Rituais noturnos e silêncio ao anoitecer contêm maldições. |
 | NPC-010 Tomás Nogueira | Cartógrafo renegado | Civil | Corsários (One Piece) | Profissão: cartógrafo | — | — | Mapas verdadeiros, sem poder. |
 | NPC-011 Sílvia Rocha | Médica da Forja Salgada | Civil | Oficinas da Troca (FMA) | Profissão: médica | — | — | Usa remédios de alquimistas, mas não transmuta. |
 | NPC-012 Íris Monteiro | Guardiã da Fenda Rubra | Combatente | Fortalezas do Ferro Negro (Berserk) | Vigia/Sentinela | Vontade de Ferro (est. 4) | A | GL-013 e a quarentena pedem aço consagrado e nervos de ferro. |
 | NPC-013 Davi Cardoso | Coordenador de Raiz-Dura | Combatente | Atóis dos Despertos (X-Men) | Especialista/Protetor | Fator Mutante (est. 3, pele endurecida) | B | "Pacto do Sangue Mutável": protege despertos de caçadores. |
-| NPC-014 Clarice Ventura | Mestra-navegadora, Nuvem-de-Âmbar | Combatente | Ilhas-Templo de Ki (Dragon Ball) | Navegador/Piloto de Tempestade | Ki (est. 3, voo curto) | B | Ilha no céu; sentir ki e voar curto salvam quem cai. |
+| NPC-014 Clarice Ventura | Mestra-navegadora, Nuvem-de-Âmbar | Combatente | Ilhas-Templo de Ki (Dragon Ball) | Navegador/Piloto de Tempestade | Energia Vital (est. 3, voo curto) | B | Ilha no céu; sentir ki e voar curto salvam quem cai. |
 | CHAR-001 Caio Valença | Capitão rival | Combatente | Corsários (One Piece) | Capitão/Estrategista | Haki (est. 2) | C | Rival em ascensão; cresce junto com o jogador. |
 | CHAR-002 Helena Mourão | Inventora itinerante | Combatente | Oficinas da Troca (FMA) | Inventor/Alquimista | Alquimia (est. 3) | B | Mentora natural da Mina e da manopla. |
 
@@ -534,9 +534,9 @@ classe, afinidade e rank.
 | Antagonista | Tradição | Classe/Subclasse | Afinidade | Rank | Motivo |
 |---|---|---|---|---|---|
 | ANT-01 Comodoro Artur Vilela | Corsários (One Piece) | Capitão/Estrategista | Haki (est. 4) | A | Ameaça política da Marinha; a força dele é o cargo. |
-| ANT-02 Marechal de Doca Vítor Andrade | Ilhas-Templo de Ki (Dragon Ball) | Combatente/Lutador | Ki (est. 4) | A | Lei do respeito prático na Bastilha: ganha quem aguenta. |
-| ANT-03 Renata "Agulha" Mendes | Guildas de Caçadores (HxH) | Vigia/Caçador | Nen (est. 4) | A | Caçadora de recompensa que mira despertos. |
-| ANT-04 Kuroda Takeshi | Dojôs da Lâmina Espiritual (Bleach) | Combatente/Espadachim | Reiatsu (est. 4, Shikai) | S | "Lâmina Muda": seita de espadachins escondida na névoa. |
+| ANT-02 Marechal de Doca Vítor Andrade | Ilhas-Templo de Ki (Dragon Ball) | Combatente/Lutador | Energia Vital (est. 4) | A | Lei do respeito prático na Bastilha: ganha quem aguenta. |
+| ANT-03 Renata "Agulha" Mendes | Guildas de Caçadores (HxH) | Vigia/Caçador | Aura (est. 4) | A | Caçadora de recompensa que mira despertos. |
+| ANT-04 Kuroda Takeshi | Dojôs da Lâmina Espiritual (Bleach) | Combatente/Espadachim | Pressão Espiritual (est. 4, Shikai) | S | "Lâmina Muda": seita de espadachins escondida na névoa. |
 | ANT-05 Irmão Caelo | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista (renegado) | Energia Amaldiçoada (est. 4) | A | Quer romper barreiras e soltar maldições. |
 | ANT-06 Sombra do Cais | Portos de Detetives (DC) | Vigia/Infiltrador | Arsenal do Vigilante (est. 3) | B | Vigilante ambíguo de beco. |
 
@@ -572,13 +572,13 @@ Os textos acima são paráfrases próprias. Nenhum trecho foi copiado das obras 
 das wikis. Para conferir detalhes, consulte:
 
 - One Piece Wiki: [Haki](https://onepiece.fandom.com/wiki/Haki), [Armamento](https://onepiece.fandom.com/wiki/Haki/Armament_Haki), [Fruta do Diabo](https://onepiece.fandom.com/wiki/Devil_Fruit)
-- Narutopedia: [Transformação de natureza](https://naruto.fandom.com/wiki/Nature_Transformation), [Transformação de forma](https://naruto.fandom.com/wiki/Shape_Transformation), [Chakra](https://naruto.fandom.com/wiki/Chakra)
+- Narutopedia: [Transformação de natureza](https://naruto.fandom.com/wiki/Nature_Transformation), [Transformação de forma](https://naruto.fandom.com/wiki/Shape_Transformation), [Alento](https://naruto.fandom.com/wiki/Alento)
 - Jujutsu Kaisen Wiki: [Energia amaldiçoada](https://jujutsu-kaisen.fandom.com/wiki/Cursed_Energy), [Votos vinculantes](https://jujutsu-kaisen.fandom.com/wiki/Binding_Vow), [Expansão de domínio](https://jujutsu-kaisen.fandom.com/wiki/Domain_Expansion)
 - Black Clover Wiki: [Grimório](https://blackclover.fandom.com/wiki/Grimoire), [Mana](https://blackclover.fandom.com/wiki/Mana), [Anti-Magia](https://blackclover.fandom.com/wiki/Anti_Magic)
-- Bleach Wiki: [Reiatsu](https://bleach.fandom.com/wiki/Reiatsu), [Zanpakutō](https://bleach.fandom.com/wiki/Zanpakut%C5%8D), [Glossário](https://bleach.fandom.com/wiki/Glossary)
-- Hunter x Hunter Wiki: [Nen](https://hunterxhunter.fandom.com/wiki/Nen), [Ken](https://hunterxhunter.fandom.com/wiki/Ken)
+- Bleach Wiki: [Pressão Espiritual](https://bleach.fandom.com/wiki/Pressão Espiritual), [Zanpakutō](https://bleach.fandom.com/wiki/Zanpakut%C5%8D), [Glossário](https://bleach.fandom.com/wiki/Glossary)
+- Hunter x Hunter Wiki: [Aura](https://hunterxhunter.fandom.com/wiki/Aura), [Ken](https://hunterxhunter.fandom.com/wiki/Ken)
 - Kimetsu no Yaiba Wiki: [Estilos de respiração](https://kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles), [Hinokami Kagura](https://kimetsu-no-yaiba.fandom.com/wiki/Hinokami_Kagura)
-- Dragon Ball Wiki: [Ki](https://dragonball.fandom.com/wiki/Ki), [Página principal](https://dragonball.fandom.com/wiki/Main_Page)
+- Dragon Ball Wiki: [Energia Vital](https://dragonball.fandom.com/wiki/Energia Vital), [Página principal](https://dragonball.fandom.com/wiki/Main_Page)
 - Berserk Wiki: [Cerimônia de sacrifício](https://berserk.fandom.com/wiki/Sacrificial_Ceremony), [Armadura Berserker](https://berserk.fandom.com/wiki/Berserker_Armor)
 - Fullmetal Alchemist Wiki: [Alquimia](https://fma.fandom.com/wiki/Alchemy)
 - X-Men Wiki e Marvel Database: [Mutantes](https://x-men.fandom.com/wiki/Mutants), [Mutante (Wikipedia)](https://en.wikipedia.org/wiki/Mutant_(Marvel_Comics))

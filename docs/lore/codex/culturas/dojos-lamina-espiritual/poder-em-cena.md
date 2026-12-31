@@ -1,7 +1,7 @@
 # Poder em Cena: Dojôs da Lâmina Espiritual
 
 ## Resumo
-- Guia sensorial de Reiatsu, Zanpakutō e Kidō para a IA narradora descrever cenas sem explicar regras.
+- Guia sensorial de Pressão Espiritual, Zanpakutō e Kidō para a IA narradora descrever cenas sem explicar regras.
 - Segue os cinco estágios exatos de `codex-culturas/dojos-lamina-espiritual.md`: Desperto, Treinado, Veterano, Mestre e Lendário.
 - Mostra como a pressão espiritual aparece primeiro em gente comum perto de aço frio ou neblina.
 - Descreve imagem, som, peso no ar e rotina diária de treino nos dojôs, forjas e mosteiros.

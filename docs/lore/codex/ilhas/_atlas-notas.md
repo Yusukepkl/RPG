@@ -17,7 +17,7 @@
 ## Regras aplicadas nesta revisão
 
 1. **Mundo único, era única.** Saiu tudo que falava em outro planeta, espaço, Soul Society, "outro universo" ou "Dia 1". O Inferno é um lugar físico sob o Portal (`GL-013`), na Grande Linha.
-2. **Tradições pelo nome do jogo.** Cada ilha usa o nome completo da tradição, com a obra entre parênteses: Corsários dos Mares Indomáveis (Haki), Clãs de Selos & Névoa Costeira (Chakra), Conventos de Barreiras & Votos (Energia Amaldiçoada), Reinos de Grimórios & Torres (Mana), Dojôs da Lâmina Espiritual (Reiatsu), Guildas de Caçadores & Contratos (Nen), Serras da Respiração & Forja Solar (Respiração), Ilhas-Templo de Disciplina & Ki (Ki), Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro), Oficinas da Troca Equivalente (Alquimia), Atóis dos Despertos & Linhagem Rara (Fator Mutante) e Portos de Detetives & Cartéis Sombrios (Arsenal do Vigilante). Fruta do Diabo é à parte e combina com qualquer afinidade.
+2. **Tradições pelo nome do jogo.** Cada ilha usa o nome completo da tradição, com a obra entre parênteses: Corsários dos Mares Indomáveis (Haki), Clãs de Selos & Névoa Costeira (Alento), Conventos de Barreiras & Votos (Energia Amaldiçoada), Reinos de Grimórios & Torres (Mana), Dojôs da Lâmina Espiritual (Pressão Espiritual), Guildas de Caçadores & Contratos (Aura), Serras da Respiração & Forja Solar (Respiração), Ilhas-Templo de Disciplina & Energia Vital (Energia Vital), Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro), Oficinas da Troca Equivalente (Alquimia), Atóis dos Despertos & Linhagem Rara (Fator Mutante) e Portos de Detetives & Cartéis Sombrios (Arsenal do Vigilante). Fruta do Diabo é à parte e combina com qualquer afinidade.
 3. **Rank dentro da faixa da região** (`REGION_DIFFICULTY`): Mar do Leste E–C; Mar do Oeste E–B; North e Mar do Sul D–B; Grande Linha B–S; Ilha dos Homens-Peixe B–A; Ilhas do Céu B–SS; Novo Mundo A–SSS; Portal S–SS; Inferno SS–SSS. As exceções que vêm do códex estão em "Pendências".
 4. **Classe/Subclasse.** Toda pessoa com poder tem classe no formato do jogo. A classe Capitão fica só para capitães NPC. Demônios, maldições, apóstolos e homúnculos são entidades, escritos como "— (demônio)" e semelhantes. Pugilato de Maré Funda e Dials são técnica ou equipamento, não afinidade.
 5. **Personagens das obras na região de casa** (seção 2 de `personagens-das-obras.md`). Fora dela, só aparecem como boato, lenda ou evento raro com motivo.
@@ -34,8 +34,8 @@
 | 03 | Baía dos Cascos Mortos | Mar do Leste | Corsários | Juno Faísca (C) | LOC-012 |
 | 04 | Vila do Laranjal (Costa do Circo Vermelho) | Mar do Leste | Corsários | Félix Palheta (C) |  |
 | 05 | Encosta de Syrup | Mar do Leste | Corsários | Osvaldo Pena (C) |  |
-| 06 | Ilhota do Casco de Tartaruga | Mar do Leste | Ki | Ramiro Freitas (C) |  |
-| 07 | Porto do Sino Dourado | Mar do Leste | Ki | Débora Balbino (C) |  |
+| 06 | Ilhota do Casco de Tartaruga | Mar do Leste | Energia Vital | Ramiro Freitas (C) |  |
+| 07 | Porto do Sino Dourado | Mar do Leste | Energia Vital | Débora Balbino (C) |  |
 | 08 | Atol da Maré Rasa | Mar do Leste | Despertos | Jussara Lima (D) |  |
 | 09 | Ilha das Lanternas Molhadas | Mar do Leste | Lâmina Espiritual | Tatsuo Hori (C) |  |
 | 10 | Ilha da Balança Torta | Mar do Leste | Caçadores | Rui Galvão (C) |  |
@@ -89,16 +89,16 @@
 | 58 | Posto de Vigia da Corrente Ascendente | Ilha dos Homens-Peixe e recifes abissais | Corsários | Capitão-Guarda Nereu Espadarte (A) |  |
 | 59 | Bolha do Mercado das Pérolas Negras | Ilha dos Homens-Peixe e recifes abissais | Corsários | Hélio "Corvo-d'Água" Amaral (A) |  |
 | 60 | Recife dos Reis do Mar Silenciosos | Ilha dos Homens-Peixe e recifes abissais | Corsários | Mestre Kenji Kurokawa (A) |  |
-| 61 | Nuvem-de-Âmbar | Ilhas do Céu | Ki | Clarice Ventura (B) | LOC-009 |
+| 61 | Nuvem-de-Âmbar | Ilhas do Céu | Energia Vital | Clarice Ventura (B) | LOC-009 |
 | 62 | Portal das Nuvens Altas (Estação do Mar Branco) | Ilhas do Céu | Corsários | Inspetor-Guarda Kiro Alado (B) |  |
 | 63 | Praia dos Anjos | Ilhas do Céu | Corsários | Capitão da Patrulha Branca McKinley (B) |  |
 | 64 | Jardim Superior da Terra Real | Ilhas do Céu | Corsários | Teobaldo Cordeiro (S) |  |
 | 65 | Vila dos Guerreiros das Ruínas de Ouro | Ilhas do Céu | Corsários | Aruã (A) |  |
-| 66 | Torre do Vazio e do Templo Celeste | Ilhas do Céu | Ki | Zaren (SS) |  |
+| 66 | Torre do Vazio e do Templo Celeste | Ilhas do Céu | Energia Vital | Zaren (SS) |  |
 | 67 | Ilha-Nuvem da Tormenta de Vento (Ateliê dos Dials) | Ilhas do Céu | Corsários | Mestre-Artífice Soren Vento-Seco (A) |  |
-| 68 | Mirante das Pedras Flutuantes | Ilhas do Céu | Ki | Mestre Hakuji do Ar Fino (A) |  |
+| 68 | Mirante das Pedras Flutuantes | Ilhas do Céu | Energia Vital | Mestre Hakuji do Ar Fino (A) |  |
 | 69 | Ilha-Cais do Balão de Seda (Mercado dos Descidos) | Ilhas do Céu | Corsários | Navegadora Celina Brisa-Alta (B) |  |
-| 70 | Nuvem-Tempestade do Trovão Calado | Ilhas do Céu | Ki | Sentinela-Mestre Raiden Koga (S) |  |
+| 70 | Nuvem-Tempestade do Trovão Calado | Ilhas do Céu | Energia Vital | Sentinela-Mestre Raiden Koga (S) |  |
 | 71 | Bastilha de Escória | Novo Mundo | Caçadores | Marechal de Doca Vítor Andrade (A) | LOC-010 |
 | 72 | Ilha da Fênix Azul (Vale das Cinzas Quentes) | Novo Mundo | Corsários | Marco (SS) |  |
 | 73 | Castelo das Sombras Partidas | Novo Mundo | Corsários | Dante Vasconcelos (SSS) |  |
@@ -108,7 +108,7 @@
 | 77 | Montanha Murada dos Cinco Portões | Novo Mundo | Caçadores | Heitor Vasques (SS) |  |
 | 78 | Templo da Noite Sem Sol | Novo Mundo | Respiração | Benedito Sino (SS) |  |
 | 79 | Atol do Ferro Vivo | Novo Mundo | Despertos | Salomão Peixoto (SSS) |  |
-| 80 | Cratera do Punho do Céu | Novo Mundo | Ki | Vasco Caires (SSS) |  |
+| 80 | Cratera do Punho do Céu | Novo Mundo | Energia Vital | Vasco Caires (SSS) |  |
 | 81 | Cidadela da Fenda Rubra | Portal do Inferno | Ferro Negro | Roque Valente (S) | LOC-007 |
 | 82 | Forte das Correntes Frias (Anel de Quarentena Norte) | Portal do Inferno | Corsários | Hermínio Galvão (S) |  |
 | 83 | Escolho dos Sete Selos | Portal do Inferno | Conventos | Daisuke Taniguchi (S) |  |
@@ -144,13 +144,13 @@ O estranho é normal: bússola comum mente, Ponteiro de Rota é obrigatório e o
 ## 6. Ilha dos Homens-Peixe e recifes abissais (faixa B–A)
 Dez mil metros abaixo da superfície, sob a Linha Vermelha, dentro de bolhas duplas de ar alimentadas pela luz das raízes solares. Um furo na resina custa o navio inteiro. Passagem obrigatória entre Paraíso e Novo Mundo. Ranks locais de B a A.
 ## 7. Ilhas do Céu (faixa B–SS)
-Acima do Mar Branco, onde o ar é fino e a terra real vale mais que ouro. Só chega quem sobrevive ao jato de água que explode do mar e sobe ao céu, às rotas de vento vertical ou a balões de nuvem-fósforo. Dominam Dials celestes, Haki da Observação (que o povo do céu chama de Mantra) e mestres de Ki que vivem acima das nuvens. Qualquer chama descontrolada ou tiro de pólvora pode perfurar o piso de nuvem densa.
+Acima do Mar Branco, onde o ar é fino e a terra real vale mais que ouro. Só chega quem sobrevive ao jato de água que explode do mar e sobe ao céu, às rotas de vento vertical ou a balões de nuvem-fósforo. Dominam Dials celestes, Haki da Observação (que o povo do céu chama de Mantra) e mestres de Energia Vital que vivem acima das nuvens. Qualquer chama descontrolada ou tiro de pólvora pode perfurar o piso de nuvem densa.
 ## 8. Novo Mundo (faixa A–SSS)
 A segunda metade da Grande Linha: clima impossível, três agulhas de Ponteiro de Rota brigando ao mesmo tempo e ilhas onde o poder de um único nome substitui leis, marés e bandeiras. Aqui vivem os grandes mestres das doze tradições, Fruta do Diabo despertas, Haki avançado e facções que derrubam frotas inteiras. Quem entra sem preparo vira história curta de taverna.
 ## 9. Portal do Inferno (setor GL-013) (faixa S–SS)
 Zona de quarentena militar e mística na Grande Linha, no limite mais hostil do oceano único. O mar escurece, o céu carrega cinza fina e todas as bússolas apontam pra uma única fissura geológica e espiritual no mar: GL-013 (LOC-007 — Cidadela da Fenda Rubra), o ÚNICO acesso físico ao Inferno. As ilhas 82 a 90 formam o anel de contenção, forja consagrada e apoio ao redor do setor — nenhuma delas abre outro portal. Aqui ninguém sobrevive sem aço consagrado, disciplina espiritual ou fôlego de veterano.
 ## 10. Inferno (faixa SS–SSS)
-Um lugar físico real deste mesmo mundo, escondido sob a fissura única de GL-013 — não existe outro universo nem outra porta de entrada. O céu aqui é uma abóbada escura de rocha rachada cortada por veios de brasa baixa; a neve é cinza fria, as chamas queimam gelando o sangue e a maioria das criaturas tem corpo maldito onde aço comum sem consagração pouco resolve — espírito firme, Haki, Reiatsu, Energia Amaldiçoada ou aço consagrado fazem a diferença entre viver e virar eco no escuro.
+Um lugar físico real deste mesmo mundo, escondido sob a fissura única de GL-013 — não existe outro universo nem outra porta de entrada. O céu aqui é uma abóbada escura de rocha rachada cortada por veios de brasa baixa; a neve é cinza fria, as chamas queimam gelando o sangue e a maioria das criaturas tem corpo maldito onde aço comum sem consagração pouco resolve — espírito firme, Haki, Pressão Espiritual, Energia Amaldiçoada ou aço consagrado fazem a diferença entre viver e virar eco no escuro.
 ## O que mudou em relação à base do Gemini
 
 Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dials e Pugilato de Maré Funda como técnica, classes de entidade), estas ilhas tiveram a história mexida:

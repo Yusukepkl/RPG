@@ -1,4 +1,4 @@
-# Eventos da Cultura: Ilhas-Templo de Disciplina & Ki
+# Eventos da Cultura: Ilhas-Templo de Disciplina & Energia Vital
 
 ## Resumo
 - Seis ganchos de cena ligados a torneios marciais, templos suspensos, disciplina de ki, apostas limpas e escolas rivais.

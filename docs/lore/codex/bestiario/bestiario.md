@@ -267,7 +267,7 @@
 ## bst-31 — Tigre de Pergaminho
 `família: Feras de Clãs & Grimório · mar: Mar do Leste · bioma: floresta · tier: B · era: era-04 · coleção: BESTIARY_CATALOG_60`
 **Rumor:** Um desenho antigo de tinta negra que respira quando a lua bate.
-**Lore confirmada:** Invocação antiga deixada por clãs shinobi errantes; responde apenas ao selo gravado em sua coleira.
+**Lore confirmada:** Invocação antiga deixada por clãs dos selos errantes; responde apenas ao selo gravado em sua coleira.
 **Ecologia:** Permanece adormecido em paredes e portas seladas.
 **Sinais de alerta:** Cheiro de tinta fresca em ruína abandonada.
 **Fraqueza:** Romper o selo no papel ou encharcar a superfície.
@@ -318,7 +318,7 @@
 ## bst-37 — Serpente-Runa de Pedra
 `família: Feras de Clãs & Grimório · mar: Mar do Sul · bioma: ruinas · tier: A · era: era-04 · coleção: BESTIARY_CATALOG_60`
 **Rumor:** Desenrola-se de pilares quando alguém mente diante do altar.
-**Lore confirmada:** Guardiã litúrgica esculpida pelas Ordens do Grimório; reage a mana, chakra e energia vital intensa.
+**Lore confirmada:** Guardiã litúrgica esculpida pelas Ordens do Grimório; reage a mana, alento e energia vital intensa.
 **Fraqueza:** Reduzir emissão de energia e mover-se devagar.
 <!-- dados: {"_col":"BESTIARY_CATALOG_60","_ord":36,"id":"bst-37","name":"Serpente-Runa de Pedra","family":"Feras de Clãs & Grimório","sea":"Mar do Sul","biome":"ruinas","tier":"A","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada","ecology":"Permanece imóvel sob luz plena.","warningSigns":"Runas gravadas mudam de cor lentamente.","weakness":"§Fraqueza","lootRisk":"Relíquia textual preservada no altar.","eraRef":"era-04","seen":false} -->
 

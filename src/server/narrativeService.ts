@@ -16,7 +16,7 @@ export interface NarrateRequestPayload {
   affinity: string;
   /** Raça e corpo do capitão quando ele não é humano (ex.: "Coralino: ombros largos, guelras..."). Só prosa. */
   captainLook: string;
-  /** Resumo em texto dos sistemas de poder do capitão (ex.: "Ki (Dragon Ball, estágio Treinado)"). Só prosa. */
+  /** Resumo em texto dos sistemas de poder do capitão (ex.: "Energia Vital (Dragon Ball, estágio Treinado)"). Só prosa. */
   powers: string[];
   /** Tripulantes no formato "Nome (Classe/Subclasse)", até 11. Só prosa: a IA não muda a tripulação. */
   crew: string[];

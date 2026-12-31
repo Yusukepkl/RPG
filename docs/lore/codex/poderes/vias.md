@@ -36,7 +36,7 @@
 
 ## VIA-CHK-FOGO — Natureza Fogo
 `original: sim · coleção: POWER_PATHS`
-**Resumo:** O chakra sobe pela garganta quente feito caldeira de vapor. Quem nasce com esse calor seca a própria caneca só de segurar e vive chamuscando a barra da vela no treino.
+**Resumo:** O alento sobe pela garganta quente feito caldeira de vapor. Quem nasce com esse calor seca a própria caneca só de segurar e vive chamuscando a barra da vela no treino.
 **Limite:** Aguaceiro grosso e vento molhado de alto-mar arrancam metade da força do fogo.
 **Técnica 1 › Nota:** Sopra uma nuvem baixa de cinza quente direto nos olhos do rival.
 **Técnica 2 › Nota:** Espalha fagulhas pequenas por vários ângulos para fechar a saída.
@@ -336,10 +336,10 @@
 
 ## VIA-KIX-EREMITA — Fôlego de Gruta
 `original: sim · coleção: POWER_PATHS`
-**Resumo:** Pausa longa, respiração contada e paciência de quem vigia farol sem companhia. O ki baixa quase a zero e explode inteiro no instante certo.
+**Resumo:** Pausa longa, respiração contada e paciência de quem vigia farol sem companhia. A Energia Vital baixa quase a zero e explode inteiro no instante certo.
 **Limite:** Um ataque de raiva joga fora semanas inteiras de contenção.
 **Técnica 1 › Nota:** Quem rastreia aura sente apenas um sopro pequeno, igual ave parada no galho.
-<!-- dados: {"_col":"POWER_PATHS","_ord":45,"id":"VIA-KIX-EREMITA","systemId":"ki","name":"Fôlego de Gruta","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"KIX-40","name":"Ki Apagado","stage":1,"cost":6,"kind":"mobilidade","power":0,"note":"§Técnica 1 › Nota"},{"id":"KIX-41","name":"Mão Sobre a Ferida","stage":2,"cost":14,"kind":"cura","power":0,"note":"Empresta um pouco do próprio ki.","heal":14},{"id":"KIX-42","name":"Feixe em Espiral","stage":4,"cost":26,"kind":"ataque","power":25,"note":"Demora a juntar e não desvia de nada."}],"known":["CAN-PICCOLO","CAN-GOHAN","NPC-014"]} -->
+<!-- dados: {"_col":"POWER_PATHS","_ord":45,"id":"VIA-KIX-EREMITA","systemId":"ki","name":"Fôlego de Gruta","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"KIX-40","name":"Energia Vital Apagado","stage":1,"cost":6,"kind":"mobilidade","power":0,"note":"§Técnica 1 › Nota"},{"id":"KIX-41","name":"Mão Sobre a Ferida","stage":2,"cost":14,"kind":"cura","power":0,"note":"Empresta um pouco do própria Energia Vital.","heal":14},{"id":"KIX-42","name":"Feixe em Espiral","stage":4,"cost":26,"kind":"ataque","power":25,"note":"Demora a juntar e não desvia de nada."}],"known":["CAN-PICCOLO","CAN-GOHAN","NPC-014"]} -->
 
 ## VIA-KIX-GUERREIRO — Corpo de Rebote
 `original: sim · coleção: POWER_PATHS`
@@ -496,42 +496,42 @@
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
 **Resumo:** Doutrina de equilíbrio, passo sem rangido nas tábuas, selos de contenção e lâminas curtas de guarda costeira ou mosteiro.
 **Limite:** Veda agir por rixa pessoal; qualquer dúvida divide o foco entre o corpo e o selo.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-das-sombras — Pacto-do-Breu
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
 **Resumo:** Uso de tinta grossa e da própria projeção no chão para avançar, cercar e riscar o alvo sem deixar pegada no convés.
 **Limite:** Suga fôlego rápido e empurra o praticante para longe da luz do porto e até da confiança dos colegas.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-VIA-selos-de-barreira-de-ionia — Selos de Barreira de Ionia
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
 **Resumo:** Tiras de papel encerado e traços a carvão em madeira que travam invasão de bando e sossegam convés castigado.
 **Limite:** Pede tempo para riscar direito e cede quando leva porrada bruta ou corrosão de fenda roxa.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-VIA-estilo-wuju — Respiro de Aço Liso
 `sistema: reiatsu · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
 **Resumo:** Escuta serena do espírito no aço, corte limpo e arranco súbito sem alarde nem careta.
 **Limite:** Um lapso de raiva entorta a postura e escancara a guarda inteira.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-VIA-cacadores-de-azakana — Caçadores de Azakana
 `sistema: reiatsu · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
 **Resumo:** Ofício de farejar culpa e medo para perseguir espectros miúdos e trancá-los em duas facas.
 **Limite:** Quem evita encarar o próprio pavor acaba servido de prato para a próxima máscara que cruzar a baía.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-VIA-danca-das-laminas — Dança das Lâminas
 `sistema: reiatsu · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
 **Resumo:** Governo leve de várias lâminas soltas no ar, guiadas pelo jogo de ombro, braço e quadril.
 **Limite:** Exige convés largo e cabeça fria; se o compasso quebra, todas as facas empacam de uma vez.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-VIA-escola-do-vento — Escola do Vento
@@ -760,8 +760,8 @@
 
 ## SEL-VIA-fuinjutsu-de-pergaminho — Lacre de Papel Impermeável
 `original: sim · sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
-**Resumo:** Risco de pincel em folha encerada para guardar carga, travar fluxo de chakra e segurar praga desde que haja preparo e toque direto.
-**Limite:** Pede tinta seca, mesa quieta e calma; **não** toca Nen, Ki, Reiatsu nem Haki.
+**Resumo:** Risco de pincel em folha encerada para guardar carga, travar fluxo de alento e segurar praga desde que haja preparo e toque direto.
+**Limite:** Pede tinta seca, mesa quieta e calma; **não** toca Aura, Energia Vital, Pressão Espiritual nem Haki.
 **Quem usa:** Haruo Nishimura, cartógrafos de atalaia e arquivistas da costa.
 **Fonte:** criação do jogo
 
@@ -781,8 +781,8 @@
 
 ## SEL-VIA-taijutsu-punho-suave — Toque de Nó Vital
 `original: sim · sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
-**Resumo:** Toques curtos de palma aberta feitos para fechar válvulas internas de chakra e desmontar o oponente sem pingar sangue no tablado.
-**Limite:** Só rende no corpo a corpo; em quem não carrega rede interna de chakra, vira apenas empurrão leve.
+**Resumo:** Toques curtos de palma aberta feitos para fechar válvulas internas de alento e desmontar o oponente sem pingar sangue no tablado.
+**Limite:** Só rende no corpo a corpo; em quem não carrega rede interna de alento, vira apenas empurrão leve.
 **Quem usa:** Ryohei Morita, Yumi Morita e guardas de clã insular.
 **Fonte:** criação do jogo
 
@@ -859,7 +859,7 @@
 ## GRI-VIA-esgrima-anti-magia — Ferro que Cala Mana
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
 **Resumo:** Ferro largo e mal-humorado que atravessa e desfaz conjuração ativa de mana na base do muque puro.
-**Limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; esmaga ombro e pulso em luta demorada.
+**Limite:** Não corta Haki, Alento, Aura, Energia Vital, Pressão Espiritual nem maldições; esmaga ombro e pulso em luta demorada.
 **Quem usa:** Cadu Rebite.
 **Fonte:** criação do jogo
 
@@ -886,7 +886,7 @@
 
 ## DOJ-VIA-zanjutsu-de-corte — Esgrima de Fio Acordado
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: comum · coleção: DOJOS_VIAS`
-**Resumo:** Jogo seco de pulso e quadril que empurra Reiatsu direto pelo fio de uma lâmina acordada até partir coisa que ferro comum nem arranha.
+**Resumo:** Jogo seco de pulso e quadril que empurra Pressão Espiritual direto pelo fio de uma lâmina acordada até partir coisa que ferro comum nem arranha.
 **Limite:** Espada ordinária vaza pressão pelos lados e trinca na terceira aparada séria.
 **Quem usa:** Hayato Iwata, Masaki Fujii, Raizo Hori e comandantes de divisão.
 **Fonte:** criação do jogo
@@ -1012,7 +1012,7 @@
 
 ## TKI-VIA-escola-kame-ondas — Palma de Onda Direta
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
-**Resumo:** Ajeita o próprio Ki entre as palmas e empurra o feixe reto à frente, limpo como bala de canhão sem fumaça.
+**Resumo:** Ajeita o própria Energia Vital entre as palmas e empurra o feixe reto à frente, limpo como bala de canhão sem fumaça.
 **Limite:** Sem base bem calçada e peito cheio, o pulmão arriado cobra caro já no segundo disparo.
 **Quem usa:** Léo Castilho, Sabino Calixto, Tito Gandra e Danilo Castilho.
 **Fonte:** criação do jogo
@@ -1027,7 +1027,7 @@
 ## TKI-VIA-estilo-namek-regenerar — Método do Estiramento Verde
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
 **Resumo:** Puxa reserva funda do peito para esticar alcance do braço, fechar arranhão e segurar castigo sem arregar.
-**Limite:** Remendar membro partido esgota quase todo o Ki numa só tacada.
+**Limite:** Remendar membro partido esgota quase todo a Energia Vital numa só tacada.
 **Quem usa:** Zaren, Jorel e Omir.
 **Fonte:** criação do jogo
 

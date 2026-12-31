@@ -52,11 +52,11 @@ Povos das costas de névoa, dunas, mangues e ilhas de selos que formam esta trad
 
 ## SEL-RAC-05 — Anilados
 `original: sim · cultura: Clãs de Selos (Naruto) · coleção: SELOS_RACAS`
-**Corpo:** Ossatura fina, postura ereta e pele marcada desde o berço por linhas naturais cor de anil, musgo escuro ou fuligem verde nos pulsos, na clavícula e atrás das orelhas. Os traços mudam de nitidez quando a maré vira ou quando o chakra corre com força sob a carne.
+**Corpo:** Ossatura fina, postura ereta e pele marcada desde o berço por linhas naturais cor de anil, musgo escuro ou fuligem verde nos pulsos, na clavícula e atrás das orelhas. Os traços mudam de nitidez quando a maré vira ou quando o alento corre com força sob a carne.
 **Traços:** Passam a ponta do dedo nas marcas do antebraço para conferir se a umidade subiu antes de abrir um pergaminho caro. Gostam de escrever recado curto na dobra interna do pulso e tratam qualquer tinta derramada na mesa como falta de capricho séria.
 **Onde vive:** Bairros altos do Arquipélago de Névoa-Tinta, arquivos do Vale das Duas Estátuas, Atalaia do Redemoinho e pequenos abrigos da Casa das Tintas Costuradas.
 **Como o mundo trata:** Escribas e capitães de navio contratam anilados para farejar contrato adulterado e ler rastro de selo em porta lacrada. Por causa dessa fama, contrabandistas fogem do balcão quando reconhecem os riscos azuis aparecendo por baixo da manga dobrada.
-**Forças:** Sentem ondulação sutil de chakra em papel, corda ou pessoa próxima, e têm mão estável para traçar selo miúdo mesmo com o convés balançando. A sensibilidade da pele avisa mudança brusca de tempestade antes do barômetro estalar.
+**Forças:** Sentem ondulação sutil de alento em papel, corda ou pessoa próxima, e têm mão estável para traçar selo miúdo mesmo com o convés balançando. A sensibilidade da pele avisa mudança brusca de tempestade antes do barômetro estalar.
 **Fraquezas:** Tinta corrosiva, salmoura fervendo ou veneno de contato ardem direto nos sulcos da pele e deixam tontura feia. O corpo esguio aguenta mal pancada direta, e excesso de leitura de fluxo num porto barulhento provoca dor de cabeça que tira o sono.
 **Elemento ou afinidade:** Yin e selos
 **Nomes comuns:** Aoi, Sumire, Shizuka, Kotaro, Misaki, Tsubaki, Nobuo, Chisato

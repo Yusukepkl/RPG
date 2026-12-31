@@ -58,7 +58,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Corvo negro lustroso de olhar atento pousado em corda de navio ao lado de uma chave pequena para escala.
 **Fonte:** naruto.fandom.com/wiki/Crow
 
-## SEL-BST-tubarao-de-chakra — Tubarão Caçador da Bruma
+## SEL-BST-tubarao-de-alento — Tubarão Caçador da Bruma
 `mar: Mar do Norte · bioma: oceano · tier: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Ronda os canais da Névoa Fria seguindo navios que soltam fumaça escura.
 **Lore confirmada:** Predador robusto atraído por barulho forte na água e vazamento de energia.
@@ -127,7 +127,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 ## SEL-BST-raposa-de-caudas-seladas — Eco da Raposa das Caudas Seladas
 `mar: Novo Mundo · bioma: vulcanica · tier: SSS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_BESTIARIO`
 **Rumor:** Uma presença imensa de pelo alaranjado aparece em pesadelos perto da Cratera das Bestas.
-**Lore confirmada:** Manifestação antiga de chakra concentrado guardada sob múltiplos selos nas ilhas fechadas.
+**Lore confirmada:** Manifestação antiga de alento concentrado guardada sob múltiplos selos nas ilhas fechadas.
 **Ecologia:** Habita apenas as lendas vivas e o fundo selado da Cratera das Bestas.
 **Sinais de alerta:** Vento quente cheirando a fumaça e pressão no peito que assusta todos os animais.
 **Fraqueza:** Apenas selos complexos em conjunto, sabedoria natural ou força igual contêm sua fúria.

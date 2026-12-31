@@ -4220,7 +4220,9 @@
   const AXIS_LETTERS = Object.freeze(['E', 'E+', 'D', 'D+', 'C', 'C+', 'B', 'B+', 'A', 'A+', 'S']);
   const LEGACY_AFFINITY_TO_SYSTEM = Object.freeze({
     'haki': 'haki', 'chakra': 'chakra', 'ki': 'ki', 'energia amaldiçoada': 'energia_amaldicoada',
-    'magia / grimório': 'mana', 'magia/grimório': 'mana', 'fator mutante': 'fator_mutante'
+    'magia / grimório': 'mana', 'magia/grimório': 'mana', 'fator mutante': 'fator_mutante',
+    // Nomes em português (31/12): o save antigo traduzido ao abrir continua achando o sistema.
+    'alento': 'chakra', 'alento / artes furtivas': 'chakra', 'energia vital': 'ki', 'aura': 'nen', 'lâmina espiritual': 'reiatsu'
   });
   const LEGACY_SYS_TO_POWER = Object.freeze({
     'SYS-001': 'haki', 'SYS-002': 'akuma_no_mi', 'SYS-003': 'chakra', 'SYS-004': 'energia_amaldicoada',

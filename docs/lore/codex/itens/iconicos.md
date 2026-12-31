@@ -1,6 +1,6 @@
 # Itens icônicos
 
-## icone-katana-kusanagi-lamina-shinobi — Garça-de-Cobre, Exemplar de Nevoeiro
+## icone-katana-kusanagi-lamina-dos selos — Garça-de-Cobre, Exemplar de Nevoeiro
 `original: sim · slot: arma · eixo: PD · sistema: chakra · tipo: Espada · tier: SS · preço: 2000000 · coleção: CURATED_ICONIC_ITEMS`
 **bg:** Exemplar mais velho do sabre de pele de arraia cinza e aço escuro que saiu da serra enevoada. Passou pela mão de três donos de cais sem criar um único dente no fio, mesmo conduzindo faísca seca na chuva.
 <!-- dados: {"_col":"CURATED_ICONIC_ITEMS","_ord":0,"name":"Garça-de-Cobre, Exemplar de Nevoeiro","slot":"arma","axis":"PD","system":"chakra","kind":"Espada","tier":"SS","origin":"Anime (Shinobi)","method":"Com dono / personagem","owner":"Jiro Kagawa","bg":"§bg","price":2000000} -->

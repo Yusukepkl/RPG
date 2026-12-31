@@ -186,226 +186,226 @@
 **Descrição:** Permite enxergar músculos, sangue e articulações do inimigo em câmera lenta.
 <!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":26,"id":"RS-16","system":"Respiração","sub":"Estado Avançado","stage":"Mundo Transparente","rank":"Mestre","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## NN-01 — Nen: Princípio Básico — Ten (Manto)
-`sistema: Nen · ramo: Princípio Básico · estágio: Ten (Manto) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
+## NN-01 — Aura: Princípio Básico — Ten (Manto)
+`sistema: Aura · ramo: Princípio Básico · estágio: Ten (Manto) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Disciplina constante de contenção de aura.
 **Limite:** Protege pouco contra golpes de Hatsu avançado.
 **Descrição:** Mantém a aura fluindo suavemente ao redor do corpo, retardando o envelhecimento e contendo perda energética.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":27,"id":"NN-01","system":"Nen","sub":"Princípio Básico","stage":"Ten (Manto)","rank":"Base","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":27,"id":"NN-01","system":"Aura","sub":"Princípio Básico","stage":"Ten (Manto)","rank":"Base","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
 
-## NN-02 — Nen: Princípio Básico — Zetsu (Anulação)
-`sistema: Nen · ramo: Princípio Básico · estágio: Zetsu (Anulação) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
+## NN-02 — Aura: Princípio Básico — Zetsu (Anulação)
+`sistema: Aura · ramo: Princípio Básico · estágio: Zetsu (Anulação) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Zera completamente a defesa física de aura.
 **Limite:** Um único golpe com aura em estado Zetsu pode ser fatal.
 **Descrição:** Fecha todos os nós de aura, tornando a presença indetectável e acelerando recuperação de fadiga.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":28,"id":"NN-02","system":"Nen","sub":"Princípio Básico","stage":"Zetsu (Anulação)","rank":"Base","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":28,"id":"NN-02","system":"Aura","sub":"Princípio Básico","stage":"Zetsu (Anulação)","rank":"Base","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
 
-## NN-03 — Nen: Princípio Básico — Ren (Explosão)
-`sistema: Nen · ramo: Princípio Básico · estágio: Ren (Explosão) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
+## NN-03 — Aura: Princípio Básico — Ren (Explosão)
+`sistema: Aura · ramo: Princípio Básico · estágio: Ren (Explosão) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Gasta reserva rapidamente se mantido em máximo.
 **Descrição:** Amplifica abruptamente o volume de aura projetada para ataque e intimidação.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":29,"id":"NN-03","system":"Nen","sub":"Princípio Básico","stage":"Ren (Explosão)","rank":"Base","cost":"§Custo","limit":"Consumo alto sem treino de resistência.","desc":"§Descrição","tier":"E"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":29,"id":"NN-03","system":"Aura","sub":"Princípio Básico","stage":"Ren (Explosão)","rank":"Base","cost":"§Custo","limit":"Consumo alto sem treino de resistência.","desc":"§Descrição","tier":"E"} -->
 
-## NN-04 — Nen: Princípio Básico — Hatsu (Expressão Pessoal)
-`sistema: Nen · ramo: Princípio Básico · estágio: Hatsu (Expressão Pessoal) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
-**Custo:** Depende da afinidade nata no hexágono de Nen.
+## NN-04 — Aura: Princípio Básico — Hatsu (Expressão Pessoal)
+`sistema: Aura · ramo: Princípio Básico · estágio: Hatsu (Expressão Pessoal) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
+**Custo:** Depende da afinidade nata no hexágono de Aura.
 **Limite:** Aprender categorias opostas reduz eficiência em até 60%.
 **Descrição:** Manifestação única e individual da aura, moldada por personalidade, treino e votos.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":30,"id":"NN-04","system":"Nen","sub":"Princípio Básico","stage":"Hatsu (Expressão Pessoal)","rank":"Base","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":30,"id":"NN-04","system":"Aura","sub":"Princípio Básico","stage":"Hatsu (Expressão Pessoal)","rank":"Base","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
 
-## NN-05 — Nen: Técnica Avançada — Gyo (Foco Ocular/Local)
-`sistema: Nen · ramo: Técnica Avançada · estágio: Gyo (Foco Ocular/Local) · rank: Intermediário · tier: C · coleção: UNIVERSAL_POWERS_4`
+## NN-05 — Aura: Técnica Avançada — Gyo (Foco Ocular/Local)
+`sistema: Aura · ramo: Técnica Avançada · estágio: Gyo (Foco Ocular/Local) · rank: Intermediário · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Concentra aura em um ponto, enfraquecendo o restante.
 **Descrição:** Concentra aura nos olhos para enxergar aura oculta com In ou em um membro para reforço.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":31,"id":"NN-05","system":"Nen","sub":"Técnica Avançada","stage":"Gyo (Foco Ocular/Local)","rank":"Intermediário","cost":"§Custo","limit":"Deixa partes não cobertas vulneráveis.","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":31,"id":"NN-05","system":"Aura","sub":"Técnica Avançada","stage":"Gyo (Foco Ocular/Local)","rank":"Intermediário","cost":"§Custo","limit":"Deixa partes não cobertas vulneráveis.","desc":"§Descrição","tier":"C"} -->
 
-## NN-06 — Nen: Técnica Avançada — In (Ocultação)
-`sistema: Nen · ramo: Técnica Avançada · estágio: In (Ocultação) · rank: Intermediário · tier: C · coleção: UNIVERSAL_POWERS_4`
+## NN-06 — Aura: Técnica Avançada — In (Ocultação)
+`sistema: Aura · ramo: Técnica Avançada · estágio: In (Ocultação) · rank: Intermediário · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Controle sútil sem interromper o fluxo do Hatsu.
 **Limite:** Revelado imediatamente por quem ativa Gyo nos olhos.
 **Descrição:** Torna a aura e habilidades conjuradas/emitidas invisíveis aos olhos comuns.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":32,"id":"NN-06","system":"Nen","sub":"Técnica Avançada","stage":"In (Ocultação)","rank":"Intermediário","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":32,"id":"NN-06","system":"Aura","sub":"Técnica Avançada","stage":"In (Ocultação)","rank":"Intermediário","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
-## NN-07 — Nen: Técnica Avançada — En (Campo Sensorial)
-`sistema: Nen · ramo: Técnica Avançada · estágio: En (Campo Sensorial) · rank: Avançado · tier: B · coleção: UNIVERSAL_POWERS_4`
+## NN-07 — Aura: Técnica Avançada — En (Campo Sensorial)
+`sistema: Aura · ramo: Técnica Avançada · estágio: En (Campo Sensorial) · rank: Avançado · tier: B · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Exaustão altíssima proporcional ao raio do círculo.
 **Limite:** Poucos mestres sustentam raios grandes por horas.
 **Descrição:** Expande o Ten/Ren ao redor do corpo para sentir forma e movimento de tudo no raio.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":33,"id":"NN-07","system":"Nen","sub":"Técnica Avançada","stage":"En (Campo Sensorial)","rank":"Avançado","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":33,"id":"NN-07","system":"Aura","sub":"Técnica Avançada","stage":"En (Campo Sensorial)","rank":"Avançado","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
-## NN-08 — Nen: Técnica Avançada — Shu (Envolvimento)
-`sistema: Nen · ramo: Técnica Avançada · estágio: Shu (Envolvimento) · rank: Intermediário · tier: C · coleção: UNIVERSAL_POWERS_4`
+## NN-08 — Aura: Técnica Avançada — Shu (Envolvimento)
+`sistema: Aura · ramo: Técnica Avançada · estágio: Shu (Envolvimento) · rank: Intermediário · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Exige aura estável transferida ao objeto.
 **Descrição:** Reveste armas, cordas ou ferramentas com aura para multiplicar resistência e dano.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":34,"id":"NN-08","system":"Nen","sub":"Técnica Avançada","stage":"Shu (Envolvimento)","rank":"Intermediário","cost":"§Custo","limit":"Perde efeito se o objeto for solto.","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":34,"id":"NN-08","system":"Aura","sub":"Técnica Avançada","stage":"Shu (Envolvimento)","rank":"Intermediário","cost":"§Custo","limit":"Perde efeito se o objeto for solto.","desc":"§Descrição","tier":"C"} -->
 
-## NN-09 — Nen: Técnica Avançada — Ken (Defesa Sustentada)
-`sistema: Nen · ramo: Técnica Avançada · estágio: Ken (Defesa Sustentada) · rank: Avançado · tier: B · coleção: UNIVERSAL_POWERS_4`
+## NN-09 — Aura: Técnica Avançada — Ken (Defesa Sustentada)
+`sistema: Aura · ramo: Técnica Avançada · estágio: Ken (Defesa Sustentada) · rank: Avançado · tier: B · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Exige cerca de 10x mais foco que o Ten comum.
 **Descrição:** Mantém um manto elevado e equilibrado de Ren por todo o corpo durante o combate.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":35,"id":"NN-09","system":"Nen","sub":"Técnica Avançada","stage":"Ken (Defesa Sustentada)","rank":"Avançado","cost":"§Custo","limit":"Fadiga intensa em lutas muito longas.","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":35,"id":"NN-09","system":"Aura","sub":"Técnica Avançada","stage":"Ken (Defesa Sustentada)","rank":"Avançado","cost":"§Custo","limit":"Fadiga intensa em lutas muito longas.","desc":"§Descrição","tier":"B"} -->
 
-## NN-10 — Nen: Técnica Avançada — Ko (Concentração Total)
-`sistema: Nen · ramo: Técnica Avançada · estágio: Ko (Concentração Total) · rank: Avançado · tier: B · coleção: UNIVERSAL_POWERS_4`
+## NN-10 — Aura: Técnica Avançada — Ko (Concentração Total)
+`sistema: Aura · ramo: Técnica Avançada · estágio: Ko (Concentração Total) · rank: Avançado · tier: B · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Deixa 0% de aura defendendo o resto do corpo.
 **Limite:** Um contra-ataque fora do ponto concentrado é mortal.
 **Descrição:** Reúne 100% da aura em um único punho ou lâmina para impacto máximo.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":36,"id":"NN-10","system":"Nen","sub":"Técnica Avançada","stage":"Ko (Concentração Total)","rank":"Avançado","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":36,"id":"NN-10","system":"Aura","sub":"Técnica Avançada","stage":"Ko (Concentração Total)","rank":"Avançado","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
-## NN-11 — Nen: Técnica Avançada — Ryu (Fluxo Dinâmico)
-`sistema: Nen · ramo: Técnica Avançada · estágio: Ryu (Fluxo Dinâmico) · rank: Mestre · tier: A · coleção: UNIVERSAL_POWERS_4`
+## NN-11 — Aura: Técnica Avançada — Ryu (Fluxo Dinâmico)
+`sistema: Aura · ramo: Técnica Avançada · estágio: Ryu (Fluxo Dinâmico) · rank: Mestre · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Cálculo instantâneo em tempo real entre ataque e defesa.
 **Limite:** Qualquer erro de divisão cria abertura grave.
 **Descrição:** Ajusta a porcentagem de aura (ex.: 70% ataque / 30% defesa) dinamicamente a cada troca.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":37,"id":"NN-11","system":"Nen","sub":"Técnica Avançada","stage":"Ryu (Fluxo Dinâmico)","rank":"Mestre","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":37,"id":"NN-11","system":"Aura","sub":"Técnica Avançada","stage":"Ryu (Fluxo Dinâmico)","rank":"Mestre","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## NN-12 — Nen: Categoria Hatsu — Reforço (Enhancement)
-`sistema: Nen · ramo: Categoria Hatsu · estágio: Reforço (Enhancement) · rank: 100% Natural · tier: A · coleção: UNIVERSAL_POWERS_4`
+## NN-12 — Aura: Categoria Hatsu — Reforço (Enhancement)
+`sistema: Aura · ramo: Categoria Hatsu · estágio: Reforço (Enhancement) · rank: 100% Natural · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Consumo direto de energia física e aura.
 **Limite:** Pouca versatilidade mágica sem voto extra.
 **Descrição:** Amplifica força, cura, durabilidade e impacto de armas ou punhos.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":38,"id":"NN-12","system":"Nen","sub":"Categoria Hatsu","stage":"Reforço (Enhancement)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":38,"id":"NN-12","system":"Aura","sub":"Categoria Hatsu","stage":"Reforço (Enhancement)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## NN-13 — Nen: Categoria Hatsu — Emissão (Emission)
-`sistema: Nen · ramo: Categoria Hatsu · estágio: Emissão (Emission) · rank: 100% Natural · tier: A · coleção: UNIVERSAL_POWERS_4`
+## NN-13 — Aura: Categoria Hatsu — Emissão (Emission)
+`sistema: Aura · ramo: Categoria Hatsu · estágio: Emissão (Emission) · rank: 100% Natural · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Aura se dispersa mais rápido longe do corpo.
 **Limite:** Exige treino intenso para manter distância longa.
 **Descrição:** Descola a aura do corpo para projéteis, teletransporte ou bestas autônomas.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":39,"id":"NN-13","system":"Nen","sub":"Categoria Hatsu","stage":"Emissão (Emission)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":39,"id":"NN-13","system":"Aura","sub":"Categoria Hatsu","stage":"Emissão (Emission)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## NN-14 — Nen: Categoria Hatsu — Transmutação (Transmutation)
-`sistema: Nen · ramo: Categoria Hatsu · estágio: Transmutação (Transmutation) · rank: 100% Natural · tier: A · coleção: UNIVERSAL_POWERS_4`
+## NN-14 — Aura: Categoria Hatsu — Transmutação (Transmutation)
+`sistema: Aura · ramo: Categoria Hatsu · estágio: Transmutação (Transmutation) · rank: 100% Natural · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Risco de dano ao próprio usuário se a propriedade for nociva (ex.: raio/ácido).
 **Limite:** Exige familiaridade sensorial profunda com o elemento copiado.
 **Descrição:** Altera as propriedades da própria aura (elasticidade, eletricidade, calor, veneno).
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":40,"id":"NN-14","system":"Nen","sub":"Categoria Hatsu","stage":"Transmutação (Transmutation)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":40,"id":"NN-14","system":"Aura","sub":"Categoria Hatsu","stage":"Transmutação (Transmutation)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## NN-15 — Nen: Categoria Hatsu — Manipulação (Manipulation)
-`sistema: Nen · ramo: Categoria Hatsu · estágio: Manipulação (Manipulation) · rank: 100% Natural · tier: S · coleção: UNIVERSAL_POWERS_4`
+## NN-15 — Aura: Categoria Hatsu — Manipulação (Manipulation)
+`sistema: Aura · ramo: Categoria Hatsu · estágio: Manipulação (Manipulation) · rank: 100% Natural · tier: S · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Requer condição prévia clara para assumir controle.
 **Limite:** Geralmente vence quem cumprir primeiro sua condição de disparo.
 **Descrição:** Controla objetos reais, criaturas ou pessoas por meio da aura.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":41,"id":"NN-15","system":"Nen","sub":"Categoria Hatsu","stage":"Manipulação (Manipulation)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":41,"id":"NN-15","system":"Aura","sub":"Categoria Hatsu","stage":"Manipulação (Manipulation)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
-## NN-16 — Nen: Categoria Hatsu — Conjuração (Conjuration)
-`sistema: Nen · ramo: Categoria Hatsu · estágio: Conjuração (Conjuration) · rank: 100% Natural · tier: S · coleção: UNIVERSAL_POWERS_4`
+## NN-16 — Aura: Categoria Hatsu — Conjuração (Conjuration)
+`sistema: Aura · ramo: Categoria Hatsu · estágio: Conjuração (Conjuration) · rank: 100% Natural · tier: S · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Exige visualização hiper-detalhada e voto para poderes especiais.
 **Limite:** Não cria itens verdadeiramente indestrutíveis ou absolutos sem custo fatal.
 **Descrição:** Materializa armas, correntes, salas ou criaturas físicas a partir da aura.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":42,"id":"NN-16","system":"Nen","sub":"Categoria Hatsu","stage":"Conjuração (Conjuration)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":42,"id":"NN-16","system":"Aura","sub":"Categoria Hatsu","stage":"Conjuração (Conjuration)","rank":"100% Natural","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
-## NN-17 — Nen: Categoria Hatsu — Especialização (Specialization)
-`sistema: Nen · ramo: Categoria Hatsu · estágio: Especialização (Specialization) · rank: Raro · tier: S · coleção: UNIVERSAL_POWERS_4`
+## NN-17 — Aura: Categoria Hatsu — Especialização (Specialization)
+`sistema: Aura · ramo: Categoria Hatsu · estágio: Especialização (Specialization) · rank: Raro · tier: S · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Frequentemente atrelado a restrições severas ou linhagem.
 **Limite:** Impossível de aprender normalmente fora da afinidade inata.
 **Descrição:** Habilidades únicas fora das cinco categorias (roubo de poder, leitura de futuro, etc.).
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":43,"id":"NN-17","system":"Nen","sub":"Categoria Hatsu","stage":"Especialização (Specialization)","rank":"Raro","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":43,"id":"NN-17","system":"Aura","sub":"Categoria Hatsu","stage":"Especialização (Specialization)","rank":"Raro","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
-## NN-18 — Nen: Lei Fundamental — Voto e Limitação (Seiyaku)
-`sistema: Nen · ramo: Lei Fundamental · estágio: Voto e Limitação (Seiyaku) · rank: Contrato · tier: SS · coleção: UNIVERSAL_POWERS_4`
+## NN-18 — Aura: Lei Fundamental — Voto e Limitação (Seiyaku)
+`sistema: Aura · ramo: Lei Fundamental · estágio: Voto e Limitação (Seiyaku) · rank: Contrato · tier: SS · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Quanto mais arriscada a condição, maior o multiplicador de poder.
-**Limite:** Quebrar um voto de risco mortal apaga o Nen ou mata o usuário.
+**Limite:** Quebrar um voto de risco mortal apaga a Aura ou mata o usuário.
 **Descrição:** Impõe regras voluntárias que multiplicam exponencialmente a potência de um Hatsu.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":44,"id":"NN-18","system":"Nen","sub":"Lei Fundamental","stage":"Voto e Limitação (Seiyaku)","rank":"Contrato","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SS"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":44,"id":"NN-18","system":"Aura","sub":"Lei Fundamental","stage":"Voto e Limitação (Seiyaku)","rank":"Contrato","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SS"} -->
 
-## KI-01 — Ki: Controle Básico — Percepção & Ocultação de Ki
-`sistema: Ki · ramo: Controle Básico · estágio: Percepção & Ocultação de Ki · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
+## KI-01 — Energia Vital: Controle Básico — Percepção & Ocultação de Energia Vital
+`sistema: Energia Vital · ramo: Controle Básico · estágio: Percepção & Ocultação de Energia Vital · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
 **Limite:** Pode ser enganado por técnicas de ocultação perfeita.
-**Descrição:** Lê a magnitude e direção da energia vital sem aparelhos, e suprime o próprio Ki para zero.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":45,"id":"KI-01","system":"Ki","sub":"Controle Básico","stage":"Percepção & Ocultação de Ki","rank":"Base","cost":"Concentração sensorial constante.","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
+**Descrição:** Lê a magnitude e direção da energia vital sem aparelhos, e suprime o própria Energia Vital para zero.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":45,"id":"KI-01","system":"Energia Vital","sub":"Controle Básico","stage":"Percepção & Ocultação de Energia Vital","rank":"Base","cost":"Concentração sensorial constante.","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
 
-## KI-02 — Ki: Controle Básico — Bukūjutsu (Voo)
-`sistema: Ki · ramo: Controle Básico · estágio: Bukūjutsu (Voo) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
-**Limite:** Queda imediata se o usuário perder consciência ou zerar o Ki.
-**Descrição:** Voo livre e manobras aéreas de alta velocidade manipulando o Ki sob o corpo.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":46,"id":"KI-02","system":"Ki","sub":"Controle Básico","stage":"Bukūjutsu (Voo)","rank":"Base","cost":"Fluxo contínuo moderado de Ki.","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
+## KI-02 — Energia Vital: Controle Básico — Bukūjutsu (Voo)
+`sistema: Energia Vital · ramo: Controle Básico · estágio: Bukūjutsu (Voo) · rank: Base · tier: E · coleção: UNIVERSAL_POWERS_4`
+**Limite:** Queda imediata se o usuário perder consciência ou zerar a Energia Vital.
+**Descrição:** Voo livre e manobras aéreas de alta velocidade manipulando a Energia Vital sob o corpo.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":46,"id":"KI-02","system":"Energia Vital","sub":"Controle Básico","stage":"Bukūjutsu (Voo)","rank":"Base","cost":"Fluxo contínuo moderado de Energia Vital.","limit":"§Limite","desc":"§Descrição","tier":"E"} -->
 
-## KI-03 — Ki: Técnica Clássica — Kamehameha
-`sistema: Ki · ramo: Técnica Clássica · estágio: Kamehameha · rank: Icônica · tier: C · coleção: UNIVERSAL_POWERS_4`
+## KI-03 — Energia Vital: Técnica Clássica — Kamehameha
+`sistema: Energia Vital · ramo: Técnica Clássica · estágio: Kamehameha · rank: Icônica · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Tempo curto de concentração; alto desgaste em carga máxima.
 **Limite:** Pode ser absorvida, desviada ou superada em choque de feixes.
-**Descrição:** Onda azul concentrada de Ki disparada pelas palmas das mãos.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":47,"id":"KI-03","system":"Ki","sub":"Técnica Clássica","stage":"Kamehameha","rank":"Icônica","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+**Descrição:** Onda azul concentrada de Energia Vital disparada pelas palmas das mãos.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":47,"id":"KI-03","system":"Energia Vital","sub":"Técnica Clássica","stage":"Kamehameha","rank":"Icônica","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
-## KI-04 — Ki: Técnica Clássica — Galick Gun / Masenko
-`sistema: Ki · ramo: Técnica Clássica · estágio: Galick Gun / Masenko · rank: Icônica · tier: C · coleção: UNIVERSAL_POWERS_4`
+## KI-04 — Energia Vital: Técnica Clássica — Galick Gun / Masenko
+`sistema: Energia Vital · ramo: Técnica Clássica · estágio: Galick Gun / Masenko · rank: Icônica · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Limite:** Vulnerável a flanqueamento durante o carregamento.
-**Descrição:** Disparos diretos de Ki de altíssima pressão e penetração.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":48,"id":"KI-04","system":"Ki","sub":"Técnica Clássica","stage":"Galick Gun / Masenko","rank":"Icônica","cost":"Gasto elevado de Ki concentrado.","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+**Descrição:** Disparos diretos de Energia Vital de altíssima pressão e penetração.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":48,"id":"KI-04","system":"Energia Vital","sub":"Técnica Clássica","stage":"Galick Gun / Masenko","rank":"Icônica","cost":"Gasto elevado de Energia Vital concentrado.","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
-## KI-05 — Ki: Técnica Clássica — Makankōsappō
-`sistema: Ki · ramo: Técnica Clássica · estágio: Makankōsappō · rank: Perfurante · tier: C · coleção: UNIVERSAL_POWERS_4`
+## KI-05 — Energia Vital: Técnica Clássica — Makankōsappō
+`sistema: Energia Vital · ramo: Técnica Clássica · estágio: Makankōsappō · rank: Perfurante · tier: C · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Carregamento demorado na ponta dos dedos.
 **Limite:** Exige proteção aliada durante a carga inicial.
-**Descrição:** Feixe espiral de Ki capaz de perfurar inimigos muito mais fortes que o usuário.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":49,"id":"KI-05","system":"Ki","sub":"Técnica Clássica","stage":"Makankōsappō","rank":"Perfurante","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+**Descrição:** Feixe espiral de Energia Vital capaz de perfurar inimigos muito mais fortes que o usuário.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":49,"id":"KI-05","system":"Energia Vital","sub":"Técnica Clássica","stage":"Makankōsappō","rank":"Perfurante","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
-## KI-06 — Ki: Técnica Clássica — Kienzan (Disco Destrutor)
-`sistema: Ki · ramo: Técnica Clássica · estágio: Kienzan (Disco Destrutor) · rank: Cortante · tier: B · coleção: UNIVERSAL_POWERS_4`
+## KI-06 — Energia Vital: Técnica Clássica — Kienzan (Disco Destrutor)
+`sistema: Energia Vital · ramo: Técnica Clássica · estágio: Kienzan (Disco Destrutor) · rank: Cortante · tier: B · coleção: UNIVERSAL_POWERS_4`
 **Limite:** Pode ser esquivado por velocidade superior.
 **Descrição:** Disco giratório ultrafino capaz de cortar quase qualquer matéria ou armadura.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":50,"id":"KI-06","system":"Ki","sub":"Técnica Clássica","stage":"Kienzan (Disco Destrutor)","rank":"Cortante","cost":"Controle refinado de fio de Ki.","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":50,"id":"KI-06","system":"Energia Vital","sub":"Técnica Clássica","stage":"Kienzan (Disco Destrutor)","rank":"Cortante","cost":"Controle refinado de fio de Energia Vital.","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
-## KI-07 — Ki: Técnica Clássica — Shin Kikōhō
-`sistema: Ki · ramo: Técnica Clássica · estágio: Shin Kikōhō · rank: Proibida · tier: B · coleção: UNIVERSAL_POWERS_4`
+## KI-07 — Energia Vital: Técnica Clássica — Shin Kikōhō
+`sistema: Energia Vital · ramo: Técnica Clássica · estágio: Shin Kikōhō · rank: Proibida · tier: B · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Drena diretamente a própria energia vital do usuário.
 **Limite:** Repetição excessiva causa colapso fatal.
 **Descrição:** Rajadas retangulares de pressão monumental capazes de imobilizar seres muito superiores.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":51,"id":"KI-07","system":"Ki","sub":"Técnica Clássica","stage":"Shin Kikōhō","rank":"Proibida","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":51,"id":"KI-07","system":"Energia Vital","sub":"Técnica Clássica","stage":"Shin Kikōhō","rank":"Proibida","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
-## KI-08 — Ki: Técnica Suprema — Genki Dama (Bola Espiritual)
-`sistema: Ki · ramo: Técnica Suprema · estágio: Genki Dama (Bola Espiritual) · rank: Planeta · tier: B · coleção: UNIVERSAL_POWERS_4`
+## KI-08 — Energia Vital: Técnica Suprema — Genki Dama (Bola Espiritual)
+`sistema: Energia Vital · ramo: Técnica Suprema · estágio: Genki Dama (Bola Espiritual) · rank: Planeta · tier: B · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Exige paz de espírito e doação voluntária de energia ao redor.
 **Limite:** Demora longo preparo e exige vulnerabilidade total de guarda.
 **Descrição:** Concentra energia de plantas, animais e pessoas em uma esfera purificadora colossal.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":52,"id":"KI-08","system":"Ki","sub":"Técnica Suprema","stage":"Genki Dama (Bola Espiritual)","rank":"Planeta","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":52,"id":"KI-08","system":"Energia Vital","sub":"Técnica Suprema","stage":"Genki Dama (Bola Espiritual)","rank":"Planeta","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
-## KI-09 — Ki: Utilidade & Selo — Shunkan Idō (Teletransporte)
-`sistema: Ki · ramo: Utilidade & Selo · estágio: Shunkan Idō (Teletransporte) · rank: Avançada · tier: B · coleção: UNIVERSAL_POWERS_4`
-**Custo:** Exige sentir uma assinatura de Ki no destino.
-**Limite:** Não leva para lugares sem vida ou com Ki totalmente oculto.
-**Descrição:** Deslocamento instantâneo até a assinatura de Ki localizada.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":53,"id":"KI-09","system":"Ki","sub":"Utilidade & Selo","stage":"Shunkan Idō (Teletransporte)","rank":"Avançada","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+## KI-09 — Energia Vital: Utilidade & Selo — Shunkan Idō (Teletransporte)
+`sistema: Energia Vital · ramo: Utilidade & Selo · estágio: Shunkan Idō (Teletransporte) · rank: Avançada · tier: B · coleção: UNIVERSAL_POWERS_4`
+**Custo:** Exige sentir uma assinatura de Energia Vital no destino.
+**Limite:** Não leva para lugares sem vida ou com Energia Vital totalmente oculto.
+**Descrição:** Deslocamento instantâneo até a assinatura de Energia Vital localizada.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":53,"id":"KI-09","system":"Energia Vital","sub":"Utilidade & Selo","stage":"Shunkan Idō (Teletransporte)","rank":"Avançada","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
-## KI-10 — Ki: Utilidade & Selo — Mafuba (Onda de Contenção)
-`sistema: Ki · ramo: Utilidade & Selo · estágio: Mafuba (Onda de Contenção) · rank: Selo · tier: A · coleção: UNIVERSAL_POWERS_4`
+## KI-10 — Energia Vital: Utilidade & Selo — Mafuba (Onda de Contenção)
+`sistema: Energia Vital · ramo: Utilidade & Selo · estágio: Mafuba (Onda de Contenção) · rank: Selo · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Consome energia vital e requer recipiente com talismã.
 **Limite:** Pode ser revertida por um oponente muito atento.
 **Descrição:** Aprisiona alvos imortais ou superiores dentro de um recipiente selado.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":54,"id":"KI-10","system":"Ki","sub":"Utilidade & Selo","stage":"Mafuba (Onda de Contenção)","rank":"Selo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":54,"id":"KI-10","system":"Energia Vital","sub":"Utilidade & Selo","stage":"Mafuba (Onda de Contenção)","rank":"Selo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## KI-11 — Ki: Multiplicador — Kaio-ken (x2 → x20)
-`sistema: Ki · ramo: Multiplicador · estágio: Kaio-ken (x2 → x20) · rank: Risco · tier: A · coleção: UNIVERSAL_POWERS_4`
+## KI-11 — Energia Vital: Multiplicador — Kaio-ken (x2 → x20)
+`sistema: Energia Vital · ramo: Multiplicador · estágio: Kaio-ken (x2 → x20) · rank: Risco · tier: A · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Multiplica o poder mas destrói fibras musculares em excesso.
-**Limite:** Sem controle de Ki perfeito, rasga o próprio corpo.
+**Limite:** Sem controle de Energia Vital perfeito, rasga o próprio corpo.
 **Descrição:** Aura vermelha que multiplica força, velocidade e sentidos instantaneamente.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":55,"id":"KI-11","system":"Ki","sub":"Multiplicador","stage":"Kaio-ken (x2 → x20)","rank":"Risco","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":55,"id":"KI-11","system":"Energia Vital","sub":"Multiplicador","stage":"Kaio-ken (x2 → x20)","rank":"Risco","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
-## KI-12 — Ki: Transformação — Super Saiyajin (1 / 2 / 3)
-`sistema: Ki · ramo: Transformação · estágio: Super Saiyajin (1 / 2 / 3) · rank: Lendária · tier: S · coleção: UNIVERSAL_POWERS_4`
-**Custo:** SSJ3 drena Ki brutalmente e reduz tempo útil.
+## KI-12 — Energia Vital: Transformação — Super Saiyajin (1 / 2 / 3)
+`sistema: Energia Vital · ramo: Transformação · estágio: Super Saiyajin (1 / 2 / 3) · rank: Lendária · tier: S · coleção: UNIVERSAL_POWERS_4`
+**Custo:** SSJ3 drena Energia Vital brutalmente e reduz tempo útil.
 **Limite:** Gatilho emocional e linhagem compatível.
 **Descrição:** Saltos exponenciais de poder, velocidade e aura dourada em três estágios clássicos.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":56,"id":"KI-12","system":"Ki","sub":"Transformação","stage":"Super Saiyajin (1 / 2 / 3)","rank":"Lendária","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":56,"id":"KI-12","system":"Energia Vital","sub":"Transformação","stage":"Super Saiyajin (1 / 2 / 3)","rank":"Lendária","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
-## KI-13 — Ki: Transformação Divina — Super Saiyajin Deus & Blue
-`sistema: Ki · ramo: Transformação Divina · estágio: Super Saiyajin Deus & Blue · rank: Divina · tier: SS · coleção: UNIVERSAL_POWERS_4`
-**Custo:** Exige contenção absoluta de Ki para não vazar.
+## KI-13 — Energia Vital: Transformação Divina — Super Saiyajin Deus & Blue
+`sistema: Energia Vital · ramo: Transformação Divina · estágio: Super Saiyajin Deus & Blue · rank: Divina · tier: SS · coleção: UNIVERSAL_POWERS_4`
+**Custo:** Exige contenção absoluta de Energia Vital para não vazar.
 **Limite:** Mudanças bruscas reduzem o rendimento sem treino divino.
-**Descrição:** Substitui o Ki mortal por Ki Divino calmo e de altíssima eficiência.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":57,"id":"KI-13","system":"Ki","sub":"Transformação Divina","stage":"Super Saiyajin Deus & Blue","rank":"Divina","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SS"} -->
+**Descrição:** Substitui a Energia Vital mortal por Energia Vital Divino calmo e de altíssima eficiência.
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":57,"id":"KI-13","system":"Energia Vital","sub":"Transformação Divina","stage":"Super Saiyajin Deus & Blue","rank":"Divina","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SS"} -->
 
-## KI-14 — Ki: Ápice Divino — Instinto Superior (Presságio / Completo)
-`sistema: Ki · ramo: Ápice Divino · rank: Anjo · tier: SSS · coleção: UNIVERSAL_POWERS_4`
+## KI-14 — Energia Vital: Ápice Divino — Instinto Superior (Presságio / Completo)
+`sistema: Energia Vital · ramo: Ápice Divino · rank: Anjo · tier: SSS · coleção: UNIVERSAL_POWERS_4`
 **stage:** Instinto Superior (Presságio / Completo)
 **Custo:** Coração completamente sereno; desgaste muscular extremo ao manter.
 **Limite:** Emoções fortes quebram a fluidez automática do corpo.
 **Descrição:** O corpo desvia e contra-ataca de modo autônomo sem depender do pensamento consciente.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":58,"id":"KI-14","system":"Ki","sub":"Ápice Divino","stage":"§stage","rank":"Anjo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SSS"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":58,"id":"KI-14","system":"Energia Vital","sub":"Ápice Divino","stage":"§stage","rank":"Anjo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SSS"} -->
 
-## KI-15 — Ki: Ápice Divino — Ultra Ego (Hakai)
-`sistema: Ki · ramo: Ápice Divino · estágio: Ultra Ego (Hakai) · rank: Destruição · tier: SSS · coleção: UNIVERSAL_POWERS_4`
+## KI-15 — Energia Vital: Ápice Divino — Ultra Ego (Hakai)
+`sistema: Energia Vital · ramo: Ápice Divino · estágio: Ultra Ego (Hakai) · rank: Destruição · tier: SSS · coleção: UNIVERSAL_POWERS_4`
 **Custo:** Converte dano recebido em crescimento — risco real de colapso.
 **Limite:** Exige mentalidade pura de destruição e tolerância à dor extrema.
 **Descrição:** Quanto mais luta e apanha, mais elevado fica o poder de destruição do usuário.
-<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":59,"id":"KI-15","system":"Ki","sub":"Ápice Divino","stage":"Ultra Ego (Hakai)","rank":"Destruição","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SSS"} -->
+<!-- dados: {"_col":"UNIVERSAL_POWERS_4","_ord":59,"id":"KI-15","system":"Energia Vital","sub":"Ápice Divino","stage":"Ultra Ego (Hakai)","rank":"Destruição","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"SSS"} -->

@@ -64,7 +64,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Lore confirmada:** Entidade atraída por restos de relíquias poderosas deixadas sem selo.
 **Ecologia:** Vagueia perto de santuários descuidados e mercados clandestinos.
 **Sinais de alerta:** Cheiro de papel queimado e silêncio repentino dos sinos.
-**Fraqueza:** Selo Shinobi preparado, energia positiva ou Haki firme.
+**Fraqueza:** Selo dos Clãs preparado, energia positiva ou Haki firme.
 **Espólio e risco:** Traz risco grave de contágio ao porto inteiro.
 **Aparência:** Figura esguia acinzentada cercada por brasas frias junto a um baú pequeno para escala.
 **Fonte:** adaptacao/conventos-de-barreiras

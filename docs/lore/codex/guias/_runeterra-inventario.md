@@ -224,12 +224,12 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 ## Escolas e vias (34)
 - `RUN-VIA-vontade-de-sentina` — **Vontade de Sentina** (haki · Águas de Sentina) · fonte: `universe/runeterra`
 - `RUN-VIA-culto-de-nagakabouros` — **Culto de Nagakabouros** (haki · Águas de Sentina) · fonte: `universe/runeterra`
-- `RUN-VIA-ordem-kinkou` — **Mosteiro-do-Prumo** (chakra · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-ordem-das-sombras` — **Pacto-do-Breu** (chakra · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-selos-de-barreira-de-ionia` — **Selos de Barreira de Ionia** (chakra · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-estilo-wuju` — **Respiro de Aço Liso** (reiatsu · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-cacadores-de-azakana` — **Caçadores de Azakana** (reiatsu · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-danca-das-laminas` — **Dança das Lâminas** (reiatsu · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-ordem-kinkou` — **Mosteiro-do-Prumo** (alento · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-ordem-das-sombras` — **Pacto-do-Breu** (alento · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-selos-de-barreira-de-ionia` — **Selos de Barreira de Ionia** (alento · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-estilo-wuju` — **Respiro de Aço Liso** (pressão espiritual · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-cacadores-de-azakana` — **Caçadores de Azakana** (pressão espiritual · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-danca-das-laminas` — **Dança das Lâminas** (pressão espiritual · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-escola-do-vento` — **Escola do Vento** (respiracao · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-monges-de-shojin` — **Monges de Shojin** (ki · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-andarilhos-espirituais-de-freljord` — **Andarilhos Espirituais de Freljord** (ki · Freljord) · fonte: `universe/runeterra`
@@ -1932,7 +1932,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-rengar-furor-da-cacada` — **Furor da Caçada (Rengar R)** (Rengar R) · fonte: `lol-ddragon/16.24.1/Rengar#R`
 - `RUN-HAB-riven-lamina-runica` — **Lâmina Rúnica (Riven P)** (Riven P) · fonte: `lol-ddragon/16.24.1/Riven#P`
 - `RUN-HAB-riven-asas-quebradas` — **Asas Quebradas (Riven Q)** (Riven Q) · fonte: `lol-ddragon/16.24.1/Riven#Q`
-- `RUN-HAB-riven-explosao-de-ki` — **Explosão de Ki (Riven W)** (Riven W) · fonte: `lol-ddragon/16.24.1/Riven#W`
+- `RUN-HAB-riven-explosao-de-ki` — **Explosão de Energia Vital (Riven W)** (Riven W) · fonte: `lol-ddragon/16.24.1/Riven#W`
 - `RUN-HAB-riven-valentia` — **Valentia (Riven E)** (Riven E) · fonte: `lol-ddragon/16.24.1/Riven#E`
 - `RUN-HAB-riven-lamina-do-exilio` — **Lâmina do Exílio (Riven R)** (Riven R) · fonte: `lol-ddragon/16.24.1/Riven#R`
 - `RUN-HAB-rumble-tita-do-ferro-velho` — **Titã do Ferro-Velho (Rumble P)** (Rumble P) · fonte: `lol-ddragon/16.24.1/Rumble#P`
@@ -1975,7 +1975,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-shaco-caixinha-surpresa` — **Caixinha-Surpresa (Shaco W)** (Shaco W) · fonte: `lol-ddragon/16.24.1/Shaco#W`
 - `RUN-HAB-shaco-veneno-de-dois-gumes` — **Veneno de Dois Gumes (Shaco E)** (Shaco E) · fonte: `lol-ddragon/16.24.1/Shaco#E`
 - `RUN-HAB-shaco-alucinacoes` — **Alucinações (Shaco R)** (Shaco R) · fonte: `lol-ddragon/16.24.1/Shaco#R`
-- `RUN-HAB-shen-barreira-de-ki` — **Barreira de Ki (Shen P)** (Shen P) · fonte: `lol-ddragon/16.24.1/Shen#P`
+- `RUN-HAB-shen-barreira-de-ki` — **Barreira de Energia Vital (Shen P)** (Shen P) · fonte: `lol-ddragon/16.24.1/Shen#P`
 - `RUN-HAB-shen-ataque-crepusculo` — **Ataque Crepúsculo (Shen Q)** (Shen Q) · fonte: `lol-ddragon/16.24.1/Shen#Q`
 - `RUN-HAB-shen-refugio-espiritual` — **Roda de Lanternas Claras (Shen W)** (Shen W) · fonte: `lol-ddragon/16.24.1/Shen#W`
 - `RUN-HAB-shen-corrida-das-sombras` — **Corrida das Sombras (Shen E)** (Shen E) · fonte: `lol-ddragon/16.24.1/Shen#E`

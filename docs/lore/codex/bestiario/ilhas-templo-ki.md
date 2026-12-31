@@ -53,7 +53,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Lore confirmada:** Praga braba deixada para trás por testes antigos em solo seco.
 **Ecologia:** Dorme enterrado em fendas quentes nas crateras do Novo Mundo.
 **Sinais de alerta:** Chão seco abrindo em roda sob passos leves demais.
-**Fraqueza:** Rajada seca de Ki ou fogo seguido antes que salte no pescoço.
+**Fraqueza:** Rajada seca de Energia Vital ou fogo seguido antes que salte no pescoço.
 **Espólio e risco:** Ruim demais em grupo; erro de iniciante é rir do tamanho.
 **Aparência:** Bicho miúdo de raiz seca cor de ferrugem com espinhos nas costas, agachado junto a um capacete rachado para escala.
 **Fonte:** criação do jogo
@@ -779,7 +779,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Lore confirmada:** Grou alto e esguio de envergadura extraordinária, plumagem branca manchada de fuligem nas pontas e pernas rijas feito ferro batido. O impacto rápido das asas gera rajada seca capaz de apagar fogueira e jogar lutador desatento fora da pedra estreita.
 **Ecologia:** Habita topos isolados cobertos por névoa espessa acima das tempestades do Novo Mundo. Caça serpente aérea, lagarto de encosta e peixes grandes de lago alto.
 **Sinais de alerta:** Silêncio súbito na neblina, fenda reta abrindo no vapor à frente e batida funda cortando o ar frio.
-**Fraqueza:** Abaixar a postura rente à laje e esconder o ki tira a provocação imediata; o bico longo emperra em fendas estreitas quando a ave erra o mergulho.
+**Fraqueza:** Abaixar a postura rente à laje e esconder a Energia Vital tira a provocação imediata; o bico longo emperra em fendas estreitas quando a ave erra o mergulho.
 **Espólio e risco:** Pena mestre da asa aguenta calor de forja e é disputada por artesãos raros; encarar o bicho em borda estreita de montanha costuma terminar em queda sem volta.
 **Aparência:** Grou enorme de penas brancas com pontas cor de cinza e bico preto longo pousado em laje envolta em nuvem baixa, junto a um pequeno altar de pedra para escala.
 **Fonte:** criação do jogo

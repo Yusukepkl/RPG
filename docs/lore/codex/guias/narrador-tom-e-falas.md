@@ -132,13 +132,13 @@ a usa.
 |---|---|
 | Haki | Pressão no ar, joelhos que cedem, golpe que acerta antes de chegar |
 | Fruta do Diabo | O corpo faz o que corpo não faz; o mar puxa quando chega perto |
-| Chakra e Ninjutsu | Mãos rápidas, ar frio na nuca, fumaça que some sem vento |
+| Alento e Ninjutsu | Mãos rápidas, ar frio na nuca, fumaça que some sem vento |
 | Energia Amaldiçoada | Cheiro de ferro, sombra no lugar errado, cansaço que pesa na alma |
 | Mana e Grimório | Páginas que viram sozinhas, luz com cor de sentimento |
-| Reiatsu | Peso espiritual, vela que se apaga, silêncio que aperta o ouvido |
-| Nen | Ar que tremula em volta da pessoa, intenção que se sente na pele |
+| Pressão Espiritual | Peso espiritual, vela que se apaga, silêncio que aperta o ouvido |
+| Aura | Ar que tremula em volta da pessoa, intenção que se sente na pele |
 | Respiração | Respiro que assobia, lâmina que deixa rastro de água ou fogo |
-| Ki | Chão que racha sob o pé, cabelo que levanta, brilho na pele |
+| Energia Vital | Chão que racha sob o pé, cabelo que levanta, brilho na pele |
 | Vontade de Ferro | Corpo que continua depois de dever parar, ferro que range |
 | Alquimia | Palmas juntas, cheiro de ozônio, matéria que muda e cobra troca |
 | Fator Mutante | O corpo trai a pessoa, o gene acorda em hora ruim |

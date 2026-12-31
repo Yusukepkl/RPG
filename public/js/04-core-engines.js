@@ -1396,17 +1396,17 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'jutsus',
-    label: 'Técnicas de selo (chakra)',
+    label: 'Técnicas de selo',
     shortLabel: 'Selos',
-    domainType: 'Técnica de Chakra',
-    energySource: 'Chakra (físico + espiritual)',
+    domainType: 'Técnica de alento',
+    energySource: 'Alento (corpo + espírito)',
     schemaFields: ['id', 'name', 'category', 'rank', 'nature', 'origin', 'cost', 'limit', 'desc'],
-    rulesSummary: 'Ranks S/SS/A/B/C/D/E exigem domínio de natureza e reserva compatível de Chakra; selos e limitações preservados.',
+    rulesSummary: 'Ranks S/SS/A/B/C/D/E exigem domínio de natureza e reserva compatível de alento; selos e limitações preservados.',
     filterALabel: 'Categoria',
     filterBLabel: 'Rank',
     isBuiltIn: true,
     getRecords: () => (typeof JUTSUS_CATALOG_3000 !== 'undefined' && Array.isArray(JUTSUS_CATALOG_3000)) ? JUTSUS_CATALOG_3000 : [],
-    getFilterAOptions: () => ['Todos', 'Ninjutsu', 'Taijutsu', 'Genjutsu', 'Fuinjutsu', 'Senjutsu', 'Kinjutsu', 'Shinjutsu', 'Kenjutsu'],
+    getFilterAOptions: () => ['Todos', 'Arte Furtiva', 'Arte Corporal', 'Arte da Ilusão', 'Arte de Selamento', 'Arte do Eremita', 'Arte Proibida', 'Arte Divina', 'Arte do Olhar', 'Invocação', 'Herança de Sangue', 'Herança Tripla', 'Marca e Ferramentas'],
     getFilterBOptions: () => ['Todos', 'SS', 'S', 'A', 'B', 'C', 'D', 'E'],
     matchFilterA: (r, val) => val === 'Todos' || norm(r.category).includes(norm(val)),
     matchFilterB: (r, val) => val === 'Todos' || String(r.rank || '').toUpperCase() === val.toUpperCase(),
@@ -1416,7 +1416,7 @@ function fullRereadIntegration() {
       name: r.name,
       category: r.category + ' (' + r.nature + ')',
       tier: codexRank('ability', r),
-      cost: r.cost || 'Chakra variável',
+      cost: r.cost || 'Alento variável',
       limit: r.limit || 'Requer domínio de selos/natureza'
     }),
     renderCard: (r) =>
@@ -1484,7 +1484,7 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'universal_powers',
-    label: 'Poderes Universais (Haki, Nen, Ki, Respiração)',
+    label: 'Poderes Universais (Haki, Aura, Energia Vital, Respiração)',
     shortLabel: 'Universais',
     domainType: 'Disciplinas de Vontade & Corpo',
     energySource: 'Vontade / Aura / Vitalidade',
@@ -1494,7 +1494,7 @@ function fullRereadIntegration() {
     filterBLabel: 'Rank',
     isBuiltIn: true,
     getRecords: () => (typeof UNIVERSAL_POWERS_4 !== 'undefined' && Array.isArray(UNIVERSAL_POWERS_4)) ? UNIVERSAL_POWERS_4 : [],
-    getFilterAOptions: () => ['Todos', 'Haki', 'Nen', 'Ki', 'Respiração'],
+    getFilterAOptions: () => ['Todos', 'Haki', 'Aura', 'Energia Vital', 'Respiração'],
     getFilterBOptions: () => ['Todos', 'Básico', 'Intermediário', 'Avançado', 'Mestre'],
     matchFilterA: (r, val) => val === 'Todos' || norm(r.system).includes(norm(val)),
     matchFilterB: (r, val) => val === 'Todos' || norm(r.rank).includes(norm(val)),

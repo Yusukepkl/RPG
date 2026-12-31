@@ -1,4 +1,4 @@
-# Itens e Relíquias: Ilhas-Templo de Disciplina & Ki
+# Itens e Relíquias: Ilhas-Templo de Disciplina & Energia Vital
 
 ## Resumo
 - Reúne oito objetos originais das ilhas de treino: duas armas, duas ferramentas, dois consumíveis, uma peça de navio e uma relíquia.
@@ -431,7 +431,7 @@
 `original: sim · tipo: arma · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** arma
 **Sistema:** ki
-**Origem:** Vale dos Imperadores de Ki
+**Origem:** Vale dos Imperadores de Energia Vital
 **Quem usa:** Oficiais de cobrança e desertor veterano da Frota do Dízimo Branco.
 **Feito por:** Arsenal branco das rotas geladas do Novo Mundo
 **Efeito:** Lâmina fina e rija que conduz aura de ki ao longo do fio sem esquentar o punho, abrindo casco de madeira dura e corrente fina.
@@ -691,7 +691,7 @@
 `original: sim · tipo: defesa · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** defesa
 **Sistema:** ki
-**Origem:** Vale dos Imperadores de Ki
+**Origem:** Vale dos Imperadores de Energia Vital
 **Quem usa:** Comandantes de abordagem e veteranos de choque da Frota do Dízimo Branco.
 **Feito por:** Mestres blindadores das docas geladas do Novo Mundo
 **Efeito:** Duas placas esmaltadas curvas amortecem onda direta de ki e aparam ponta de lâmina pesada sem deixar o tórax duro demais.
@@ -951,7 +951,7 @@
 `original: sim · tipo: peca_navio · sistema: ki · rank: SS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** peca_navio
 **Sistema:** ki
-**Origem:** Vale dos Imperadores de Ki
+**Origem:** Vale dos Imperadores de Energia Vital
 **Quem usa:** Navios de escolta velozes e capitães que ousam desviar de correntes pesadas no Novo Mundo.
 **Feito por:** Estaleiro blindado remanescente da Frota do Dízimo Branco
 **Efeito:** Assenta o casco em mar picado e absorve parte do recuo quando alguém dispara feixe pesado de ki direto do tombadilho.
@@ -1315,7 +1315,7 @@
 `original: sim · tipo: reliquia · sistema: ki · rank: SS · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
 **Tipo:** reliquia
 **Sistema:** ki
-**Origem:** Vale dos Imperadores de Ki
+**Origem:** Vale dos Imperadores de Energia Vital
 **Quem usa:** Guardas do cofre branco e capitães que confiscaram baús de cobrança no Novo Mundo.
 **Feito por:** Serralheria blindada do primeiro império de cobrança do vale
 **Efeito:** Tranca pesada de aço branco e ferro que resiste a pancada bruta e descarga de ki sem entortar o arco nem soltar pino interno.
