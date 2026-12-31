@@ -3405,6 +3405,50 @@ function renderCrewGrowthHtml(member) {
       </div>`;
 }
 
+/** A história de um tripulante: só o que ele já contou ao capitão. */
+function renderCrewStoryHtml(member) {
+  const m = member.isCaptain ? null : (state.crew || []).find(c => c.name === member.name);
+  const s = m ? window.UVP_CREW_ENGINE.storyOf(m.id) : null;
+  if (!s) return '';
+  const row = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
+  const d = s.dream;
+  return `<div id="ficha-historia" class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2 text-xs">
+        <strong class="text-slate-100">O que você sabe de ${esc(m.name)}</strong>
+        ${s.open ? row(esc(s.past)) : row('Ainda quase nada. De noite, quem senta perto escuta.', 'text-slate-400')}
+        ${s.secret ? row(esc(s.secret)) : ''}
+        ${d ? row(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(d.label)}`) + renderProgressBarHtml('Com a sua ajuda', d.helped, d.steps, 'bg-amber-400') : ''}
+        ${d && d.helped < d.steps ? row(d.missing ? `Para ajudar de novo, falta: ${esc(d.missing)}.` : 'Hoje dá para ajudar. A escolha aparece na cena.', 'text-slate-400') : ''}
+        ${d && d.clash ? row('O que essa pessoa quer não cabe no que você disse querer.', 'text-rose-200') : ''}
+        ${s.love ? row(`<strong class="text-violet-200">Com ${esc(s.love.name)}:</strong> ${esc(s.love.text)}`) : ''}
+        ${s.love && s.love.captain ? `<details class="space-y-2"><summary class="cursor-pointer text-slate-300 py-2">Terminar o romance</summary>${row(`${esc(m.name)} vai sentir, o bando vai notar, e não tem volta.`, 'text-slate-400')}<button type="button" class="uvp-btn-line w-full mt-2" data-end-love="${esc(m.id)}">Terminar com ${esc(m.name)}</button></details>` : ''}
+      </div>`;
+}
+
+/** Escala, ânimo, sonho do capitão e quem já saiu do bando. */
+function renderAboardHtml() {
+  const v = window.UVP_CREW_ENGINE.aboard();
+  const box = (id, title, body) => `<div id="${id}" class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-xs"><h3 class="font-bold text-amber-200">${title}</h3>${body}</div>`;
+  const line = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
+  const crew = state.crew || [];
+  const mood = v.mood;
+  const post = (p) => `<label class="block space-y-1"><span class="text-slate-100 font-semibold">${esc(p.label)}</span> <span class="text-slate-400">${esc(p.hint)}</span>
+          <select data-shift="${p.id}" class="uvp-input">
+            <option value="">Ninguém</option>
+            ${crew.map(m => `<option value="${esc(m.id)}" ${m.id === p.memberId ? 'selected' : ''}>${esc(m.name)} (${esc(window.UVP_CREW_ENGINE.crewClassText(m))})</option>`).join('')}
+          </select>
+          ${p.memberId ? line(p.ok ? 'Em boas mãos.' : esc(p.name + ' ' + p.why) + '. Vai dar problema no mar.', p.ok ? 'text-emerald-200' : 'text-rose-200') : ''}</label>`;
+  const c = v.captain;
+  const HOW = { paz: 'saiu em paz', frio: 'saiu sem despedida', desercao: 'fugiu de madrugada', motim: 'foi embora no motim' };
+  return `
+      ${crew.length ? box('vida-animo', 'Ânimo do bando', renderProgressBarHtml('Moral', Math.round(mood.morale), 100, mood.morale >= 60 ? 'bg-emerald-400' : mood.morale >= 35 ? 'bg-amber-400' : 'bg-rose-500')
+        + renderProgressBarHtml('Lealdade', Math.round(mood.loyalty), 100, mood.loyalty >= 60 ? 'bg-emerald-400' : mood.loyalty >= 35 ? 'bg-amber-400' : 'bg-rose-500')
+        + (v.mutiny ? line('Há facas na mesa. O motim espera uma resposta na cena.', 'text-rose-200') : mood.morale < 45 ? line('Com o ânimo assim, saem brigas. Mais baixo, gente vai embora.', 'text-rose-200') : '')
+        + (v.leaving ? line(`${esc(v.leaving)} quer deixar o bando. A conversa é no próximo porto.`, 'text-amber-200') : '')) : ''}
+      ${crew.length ? box('vida-escala', 'Escala a bordo', line('Vale no mar, no navio do bando. Posto vazio não ajuda nem atrapalha.', 'text-slate-400') + v.shifts.map(post).join('')) : ''}
+      ${c.dream || c.past || c.love ? box('vida-capitao', 'O que o bando sabe de você', (c.past ? line(esc(c.past)) : '') + (c.dream ? line(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(c.dream.label)}`) + line(c.dream.next ? `${Number(c.dream.now).toLocaleString('pt-BR')} de ${Number(c.dream.next).toLocaleString('pt-BR')} ${esc(c.dream.unit)}` : 'Chegou onde disse que chegaria.', 'text-slate-400') : '') + (c.love ? line(`<strong class="text-violet-200">Com ${esc(c.love.name)}:</strong> ${esc(c.love.text)}`) : '')) : ''}
+      ${v.left.length ? box('vida-saidas', 'Quem já foi do bando', v.left.map(x => line(`<strong class="text-slate-100">${esc(x.name)}</strong> · ${esc(x.role)} · ${HOW[x.how]} no dia ${x.day}${x.place ? ', em ' + esc(x.place) : ''}`)).join('')) : ''}`;
+}
+
 function renderCrewFullSheetHtml(member) {
   const voice = (typeof getVoiceForCharacter === 'function')
     ? getVoiceForCharacter(member.isCaptain ? 'Capitão' : member.name)
@@ -3435,6 +3479,7 @@ function renderCrewFullSheetHtml(member) {
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><div class="text-[9px] uppercase text-slate-400">Dublador pt-BR</div><strong class="text-sky-200">${voice ? esc(voice.name) : 'A definir'}</strong></div>
       </div>
       ${captainBodyHtml(member)}
+      ${renderCrewStoryHtml(member)}
       ${renderCrewGrowthHtml(member)}
 
       ${(() => {
@@ -3856,9 +3901,10 @@ function renderTripulacaoV2() {
       </div>
     `;
   } else if (tripSubTab === 'vida') {
-    const cats = ['Todos'].concat(CREW_LIFE_SCENES.map(x => x.cat));
+    const cats = ['Todos'].concat([...new Set(CREW_LIFE_SCENES.map(x => x.cat).concat((state.crewLifeEvents || []).map(e => e.cat)))]);
     const shownVida = (state.crewLifeEvents || []).filter(e => tripVidaCat === 'Todos' || e.cat === tripVidaCat);
     bodyHtml = `
+      ${renderAboardHtml()}
       <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-500/30 space-y-1 text-xs">
         <div class="font-bold text-amber-200 text-[11px]">Entre uma cena e outra</div>
         <div class="text-[11px] text-slate-300">Quem está sem tarefa convive: conversa, compete, cuida. Cada momento mexe na relação dos dois.</div>
@@ -3931,6 +3977,16 @@ function renderTripulacaoV2() {
   `;
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
+  el.querySelectorAll('[data-shift]').forEach(sel => sel.addEventListener('change', () => {
+    const r = window.UVP_CREW_ENGINE.assignShift(sel.dataset.shift, sel.value);
+    showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
+    renderTripulacaoV2();
+  }));
+  el.querySelectorAll('[data-end-love]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_CREW_ENGINE.act({ act: 'romance', choice: 'fim', memberId: b.dataset.endLove });
+    showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
+    renderTripulacaoV2();
+  }));
   bindCaptainGearHandlers(el);
   wireDesks(el, renderTripulacaoV2);
   el.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));

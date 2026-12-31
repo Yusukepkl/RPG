@@ -1690,6 +1690,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (calm && window.UVP_CREW_ENGINE) {
       const told = fresh(window.UVP_CREW_ENGINE.news(), { once: true, inOrder: true });
       if (told) paragraphs.push({ speaker: 'Narrador', emotion: 'O bando', text: told });
+      const shared = window.UVP_CREW_ENGINE.lifeOfScene(sceneNumber);
+      if (shared) paragraphs.push({ speaker: 'Narrador', emotion: 'Vida entre eles', text: shared.text });
     }
 
     // Gente de passagem e o bando do chapéu de palha: um sinal na prosa e o convite nas opções.
@@ -1957,14 +1959,16 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (calm && !bedridden && crewEngine) {
       const shown = {};
       const invites = [];
+      const urgent = [];
       crewEngine.sceneOffers(sceneNumber).forEach(o => {
-        if (!(o.key in shown)) shown[o.key] = Boolean(fresh([{ key: 'opcao-bando|' + o.key, text: o.key }], { rest: o.rest || 2 }));
+        if (!(o.key in shown)) shown[o.key] = Boolean(o.first) || Boolean(fresh([{ key: 'opcao-bando|' + o.key, text: o.key }], { rest: o.rest || 2 }));
         if (!shown[o.key]) return;
-        const { key, rest, id, ...option } = o;
-        invites.push(Object.assign({ id: `opt-${sceneNumber}-bando-${id}` }, option));
+        const { key, rest, id, first, ...option } = o;
+        (first || key === 'fruta' ? urgent : invites).push(Object.assign({ id: `opt-${sceneNumber}-bando-${id}` }, option));
       });
       // Escolha sem volta vem na frente; o resto espera a vez no fim.
-      if (shown.fruta) options.unshift(...invites); else options.push(...invites);
+      options.unshift(...urgent);
+      options.push(...invites);
     }
     if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
@@ -2876,7 +2880,7 @@ function tellFight(res, ea, scene) {
   } else if (result === 'luta' && me.hp < me.maxHp * 0.35) {
     endBits.push(say([`${cap} já respira pela boca e pisa torto.`, `O sangue entra no olho de ${cap}, e o cais fica meio vermelho.`, `As mãos de ${cap} tremem. ${foe} reparou.`], { key: 'luta-mal|' }));
   } else if (result === 'luta' && other.hp < other.maxHp * 0.35) {
-    endBits.push(say([`${foe} está de pé por teimosia.`, `${foe} troca a mão da arma. A outra já não fecha.`, `${foe} olha para a saída, e todo mundo vê.`], { key: 'luta-quase|' }));
+    endBits.push(say([`${foe} está de pé por teimosia.`, `${foe} troca a mão da arma. A outra já não fecha.`, `${foe} olha para a saída, e todo mundo vê.`, `${foe} ri, mas a risada sai molhada.`, `${foe} procura apoio com a mão e só acha ar.`], { key: 'luta-quase|' }));
   }
   if (res.dead) {
     endBits.push(say([`${res.dead.name} não levanta mais. O bando fica em volta, e ninguém sabe o que fazer com as mãos.`, `Quando alguém chega até ${res.dead.name}, já não há pressa. ${res.dead.name} morreu ali.`, `${res.dead.name} morreu olhando para o bando. Alguém tira o casaco e cobre o rosto, devagar.`], { key: 'bando-morte|' }));
@@ -2888,7 +2892,7 @@ function tellFight(res, ea, scene) {
     if (a.debt === 'perdoada') { endBits.push(`${foe} não vai mais cobrar. Também não vai esquecer.`); notes.push(`Dívida com ${a.lender} encerrada na briga. ${a.lender} agora é inimigo do capitão.`); }
     if (a.debt === 'continua') { endBits.push(say([`${a.lender} vai saber disso ainda hoje, e vai mandar alguém maior.`, `Bater em quem cobra não apaga a conta. ${a.lender} só vai cobrar mais alto.`], { key: 'divida-continua|' })); notes.push(`A dívida com ${a.lender} continua.`); }
     if (a.raid && a.raid.won) { endBits.push(say([`Os marinheiros do ${a.raid.ship} abrem o porão sem olhar para ninguém. O bando passa a tarde carregando caixa.`, `O porão do ${a.raid.ship} muda de dono, caixa por caixa. Um grumete decora o rosto de cada um.`], { key: 'saque-porao|' })); notes.push(`Saque do ${a.raid.ship}: +${a.raid.berries.toLocaleString('pt-BR')} B$ e +${a.raid.supplies}% de mantimentos.`); }
-    if (a.raid && !a.raid.won) { endBits.push(`O ${a.raid.ship} segue viagem com a carga e com a história.`); notes.push(`Saque do ${a.raid.ship}: nada no porão, e a fama ficou.`); }
+    if (a.raid && !a.raid.won) { endBits.push(say([`O ${a.raid.ship} segue viagem com a carga e com a história.`, `Do convés do ${a.raid.ship}, alguém acena com o chapéu. Não é gentileza.`, `O ${a.raid.ship} vai ficando pequeno, com o porão cheio.`], { key: 'saque-perdido|' })); notes.push(`Saque do ${a.raid.ship}: nada no porão, e a fama ficou.`); }
     if (a.duel) {
       const d = a.duel;
       endBits.push(!d.honored ? say([`Os dois bandos veem ${cap} sair do círculo. Ninguém diz nada, e isso é o pior.`, `${d.name} fica sozinho no meio da roda, olhando as costas de ${cap}.`], { key: 'duelo-largado|' })
