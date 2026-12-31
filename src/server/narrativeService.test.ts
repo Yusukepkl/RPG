@@ -50,16 +50,16 @@ test('validateNarrateRequest rejects invalid payloads and GM secret fields', () 
 });
 
 test('validateNarrateRequest keeps the captain power summary as short prose only', () => {
-  const longLine = 'Ki (Dragon Ball, estágio Treinado) '.repeat(10);
+  const longLine = 'Energia Vital (Dragon Ball, estágio Treinado) '.repeat(10);
   const res = validateNarrateRequest({
     captainName: 'Kairo',
     location: 'Enseada da Bruma Serena',
-    powers: ['Ki (Dragon Ball, estágio Treinado)', '<b>Haki</b>', longLine, 'quarto', 42],
+    powers: ['Energia Vital (Dragon Ball, estágio Treinado)', '<b>Haki</b>', longLine, 'quarto', 42],
   });
   assert.equal(res.ok, true);
   if (res.ok) {
     assert.ok(res.data.powers.length <= 3);
-    assert.equal(res.data.powers[0], 'Ki (Dragon Ball, estágio Treinado)');
+    assert.equal(res.data.powers[0], 'Energia Vital (Dragon Ball, estágio Treinado)');
     assert.ok(res.data.powers.every((p) => p.length <= 80 && !p.includes('<')));
   }
   const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });

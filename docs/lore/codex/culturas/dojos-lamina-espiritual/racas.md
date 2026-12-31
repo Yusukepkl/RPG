@@ -22,7 +22,7 @@ Povos das muralhas caiadas de lanternas, salinas secas, barcas de travessia e p�
 **Como o mundo trata:** Oficiais e arquivistas respeitam a memória comprida e o pulso parado para registrar patrulha e cuidar de ferido em pátio aberto. Gente de cais baixo acha que gessano tem sangue ralo e costuma brincar que eles nunca pagam bebida quente de boa vontade.
 **Forças:** Sentem o eco de fôlego frio em volta de lâminas, sinos e bainhas mesmo atrás de porta fechada ou cortina de chuva. A cabeça calma segura tremor na mão sob pressão espiritual forte e aguenta vigília noturna comprida sem cochilar.
 **Fraquezas:** O tronco leve leva pior pancada cheia de braço pesado ou coice de vaga na amurada molhada. Sol a pino e forno de ferreiro deixam a pele ressecada e ardendo depressa, derrubando a paciência antes do fim da tarde.
-**Elemento ou afinidade:** Reiatsu frio e eco de lâmina
+**Elemento ou afinidade:** Pressão Espiritual frio e eco de lâmina
 **Nomes comuns:** Shiori, Takahiro, Mitsuki, Seiji, Keisuke, Ayaka, Nobu, Fumika
 **Fonte:** criação do jogo
 

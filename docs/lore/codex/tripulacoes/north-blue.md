@@ -289,7 +289,7 @@
 
 ## TR-248 — Lâminas da Névoa #248
 `capitão: Ayla Zara. · mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
-**História:** Ninjas exilados que usam ilusões macabras para confundir e afundar frotas de carga no meio da noite. Com Ayla Zara no leme, roubam relíquias místicas de galeões reais para conjurar feras feitas de puro chakra aquático.
+**História:** Ninjas exilados que usam ilusões macabras para confundir e afundar frotas de carga no meio da noite. Com Ayla Zara no leme, roubam relíquias místicas de galeões reais para conjurar feras feitas de puro alento aquático.
 **memberHistory 1 › detail:** Mirella utilizou técnicas silenciosas para furtar madeiras nobres do estoque militar e reformar a própria caravela.
 **memberHistory 2 › detail:** Dante dissipou sua presença entre as brumas litorâneas escapando de interrogatório feito por guardas do rei.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":247,"id":"cr-248","code":"TR-248","name":"Lâminas da Névoa #248","origin":"Original","captain":"Ayla Zara.","sea":"Mar do Norte","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":3,"maxClock":5,"status":"Ativa no Mar do Norte · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->

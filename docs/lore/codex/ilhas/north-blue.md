@@ -2165,7 +2165,7 @@
 `mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Mar do Norte · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** O dono da arena, um lutador decadente que manda na ilha com seus capangas.
 **Conflito atual:** O grande torneio da ilha foi comprado por um nobre estrangeiro, e os lutadores honestos estão sendo derrubados antes de lutar.
-**História:** O Cais da Alvorada Esmeraldo nasceu em volta de um templo de artes marciais cujos monges foram expulsos por apostadores. Hoje a arena atrai lutadores de todo o mar, e o ki que eles liberam deixa marcas nas pedras do cais.
+**História:** O Cais da Alvorada Esmeraldo nasceu em volta de um templo de artes marciais cujos monges foram expulsos por apostadores. Hoje a arena atrai lutadores de todo o mar, e a Energia Vital que eles liberam deixa marcas nas pedras do cais.
 **Boato:** Corre que um monge do antigo templo ainda treina escondido nas colinas e ensina a disparar energia pelas mãos.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":959,"id":960,"code":"NB-260","name":"Cais da Alvorada Esmeraldo","sea":"Mar do Norte","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":6,"tier":"B","region":"Mar do Norte","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"sem_lei","stance":"tolera","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -2936,7 +2936,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 
 **Aparência.** Paredões negros de basalto cercam canais estreitos onde a neblina nunca sobe acima do mastro e bandeiras de pano gasto marcam passagens seguras. Casinhas de madeira escura se agarram às pedras sobre uma câmara submersa que só aparece na maré mais seca.
 
-**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra e selamento). Os paredões e a névoa tornam a navegação cega pra navios da Marinha, dando aos clãs de selos controle total das rotas de escolta e dos arquivos de pergaminho do Mar do Norte.
+**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Alento e selamento). Os paredões e a névoa tornam a navegação cega pra navios da Marinha, dando aos clãs de selos controle total das rotas de escolta e dos arquivos de pergaminho do Mar do Norte.
 
 **Quem manda.** O Conselho de Anciões do clã (liderado pela anciã Kaori Takeda, Códex NPC-003) dita quem pode atracar (a anciã já não luta, só defende a vila); forasteiro é vigiado desde o primeiro passo no cais.
 
@@ -2946,7 +2946,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Harumi**, catadora de algas. Quer juntar moedas pra comprar um barco com cabine fechada pro pai velho. Segredo: viu um desertor do clã mergulhar perto da câmara submersa duas noites atrás carregando um tubo de bambu.
 3. **Davi**, escrevente de carga. Quer sair vivo do contrato com um mercador do Mar do Oeste que veio comprar pergaminhos. Segredo: trocou uma folha de manifesto de carga por um frasco de remédio pra febre.
 
-**Com poder.** **Shiro Takeda** · Vigia/Batedor · Chakra (estágio 2, selos de contenção e passo sobre a água) · rank C. Neto da anciã Kaori e chefe dos batedores de névoa. Anda sobre a água fria sem fazer onda e desconfia de qualquer forasteiro que pergunte pela câmara submersa ou pela gruta Koryo.
+**Com poder.** **Shiro Takeda** · Vigia/Batedor · Alento (estágio 2, selos de contenção e passo sobre a água) · rank C. Neto da anciã Kaori e chefe dos batedores de névoa. Anda sobre a água fria sem fazer onda e desconfia de qualquer forasteiro que pergunte pela câmara submersa ou pela gruta Koryo.
 
 **Conflito.** Jovens do clã inflamados por Kuroda Takeshi (ANT-04) tentam abrir a gruta Koryo atrás das lâminas antigas (EVT-003), e um deles fugiu com um pergaminho de selamento pro canal externo. O conselho trancou todo navio estrangeiro na barra até a revista terminar. Esperar custa dias de comida no frio; sair sem autorização bota batedores de névoa no rastro do casco.
 
@@ -2970,7 +2970,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Ecossistema:** Boreal insular e abissal nos canais profundos.
 **Fauna:** Corvos marinhos silenciosos, baleias de barbatanas claras e enguias elétricas de água gelada.
 **Flora:** Cedros escuros, líquens prateados e raiz-de-ferro usada em tintas de selo.
-**Recursos naturais:** Pedra-ardósia fina, resina impermeável, tinta mineral para selos shinobi e peixe de óleo denso.
+**Recursos naturais:** Pedra-ardósia fina, resina impermeável, tinta mineral para selos dos selos e peixe de óleo denso.
 **Recursos econômicos:** Produção de pergaminhos impermeáveis, manutenção de espadas frias e serviços de escolta discreta.
 **População:** ~26.000 habitantes divididos entre 7 clãs costeiros.
 **Civilização predominante:** Clãs de Selos (Naruto). Vila de selos nos paredões; a câmara submersa guarda pergaminhos.
@@ -3006,7 +3006,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 
 **Aparência.** Uma ponte inacabada de pedra e madeira apodrecida avança sobre o estreito gelado onde barcos de transporte pagam pedágio caro pra cruzar a névoa. No cais pobre da margem oeste, operários aquecem as mãos em latões de brasa enquanto olham o canal sumir no branco.
 
-**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra elemental de água e gelo). A névoa grossa do estreito vira arma nas mãos de desertores shinobi contratados por magnatas de transporte pra travar obras concorrentes.
+**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Alento elemental de água e gelo). A névoa grossa do estreito vira arma nas mãos de desertores dos selos contratados por magnatas de transporte pra travar obras concorrentes.
 
 **Quem manda.** O dono da frota de balsas paga capangas e mercenários pra manter o monopólio da travessia; o mestre de obras só segura os operários no grito e na promessa.
 
@@ -3016,7 +3016,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Inari**, garoto do cais (10 anos). Quer parar de ter medo toda vez que alguém grita na entrada da vila. Segredo: esconde embaixo da cama o machado quebrado do padrasto que enfrentou os cobradores sozinho.
 3. **Marina**, cozinheira do acampamento. Quer fazer a sopa render até o fim da semana com metade da farinha molhada. Segredo: aceitou dinheiro de um olheiro pra dizer que horas os operários voltam da ponte.
 
-**Com poder.** **Genji Sakuma (obra: Naruto)** · Combatente/Espadachim · Chakra (estágio 3, água e névoa densa) · rank B. Desertor caro de lâmina enorme que some na bruma e corta pelo som da respiração; não liga pra moral, só pro contrato e pro próprio nome.
+**Com poder.** **Genji Sakuma (obra: Naruto)** · Combatente/Espadachim · Alento (estágio 3, água e névoa densa) · rank B. Desertor caro de lâmina enorme que some na bruma e corta pelo som da respiração; não liga pra moral, só pro contrato e pro próprio nome.
 
 **Conflito.** Os capangas da companhia de balsas cercaram o depósito de madeira da ponte e deixaram um mercenário de névoa vigiando a margem. Queimar a obra paga em ouro vivo; defender os operários bota o bando de frente com uma espada enorme no meio da neblina cega.
 
@@ -3039,7 +3039,7 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 
 **Aparência.** Pinheiros altos dobram sob o vento cortante atrás de uma vila cercada por muros baixos de tronco e telhados de ardósia. Perto do cais há um pátio escolar onde crianças treinam equilíbrio em estacas molhadas antes da aula de leitura.
 
-**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra básico e academia). É uma ilha de formação e retaguarda onde famílias shinobi criam os filhos longe das rotas pesadas da Grande Linha.
+**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Alento básico e academia). É uma ilha de formação e retaguarda onde famílias dos selos criam os filhos longe das rotas pesadas da Grande Linha.
 
 **Quem manda.** O Conselho da Vila e os professores da academia cuidam da segurança interna; a Marinha mantém apenas um farol de vigia na ponta sul.
 
@@ -3049,14 +3049,14 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 2. **Gilberto**, lenheiro. Quer derrubar árvores na encosta norte sem levar multa por pisar em área de armadilha de treino. Segredo: achou um bilhete cifrado preso numa flecha no mato e guardou no bolso sem saber pra quem dar.
 3. **Rute**, costureira de capas de chuva. Quer mandar um lote de capas pro porto vizinho sem perder metade no pedágio. Segredo: costura bolsos ocultos pra alunos escondendo bombas de fumaça fora da aula.
 
-**Com poder.** **Fumio Nakano (obra: Naruto)** · Especialista/Professor · Chakra (estágio 2, selos de contenção e clones simples) · rank D. Professor paciente que se mete na frente de lâmina sem pensar duas vezes se alguém ameaçar um órfão ou aluno da vila.
+**Com poder.** **Fumio Nakano (obra: Naruto)** · Especialista/Professor · Alento (estágio 2, selos de contenção e clones simples) · rank D. Professor paciente que se mete na frente de lâmina sem pensar duas vezes se alguém ameaçar um órfão ou aluno da vila.
 
 **Conflito.** Um contramestre pirata tenta recrutar adolescentes da academia oferecendo fama fácil e roubou dois selos básicos do depósito da escola pra provar força. Ajudar a recuperar sem barulho ganha abrigo seguro no inverno; acobertar o roubo fecha a ilha inteira pro navio.
 
-**Boato no porto.** Um aprendiz barulhento chamado Taro Kinoshita anda desafiando todo marinheiro que desce na doca pra provar que já sabe controlar chakra melhor que os veteranos.
+**Boato no porto.** Um aprendiz barulhento chamado Taro Kinoshita anda desafiando todo marinheiro que desce na doca pra provar que já sabe controlar alento melhor que os veteranos.
 **História (lore nova):**
 **Origem:** Nasceu como vila de lenhadores e curandeiros protegida por pinheiros altos e muros baixos de tronco.
-**Dois casos antigos:** No tempo dos avós, o povoado acolheu instrutores de chakra que ergueram a pequena academia perto da mata. Uma geração depois, uma nevasca dura isolou a ilha por semanas e salvou a vila só porque as reservas de ervas e caldo foram divididas por igual.
+**Dois casos antigos:** No tempo dos avós, o povoado acolheu instrutores de alento que ergueram a pequena academia perto da mata. Uma geração depois, uma nevasca dura isolou a ilha por semanas e salvou a vila só porque as reservas de ervas e caldo foram divididas por igual.
 **Marca visível:** Os troncos mais antigos do muro ainda mostram marcas de machado da primeira paliçada.
 **Discordância:** Os professores acham que a academia mantém a ilha segura; os pescadores temem que ela chame atenção indesejada da Marinha.
 **Ditado local:** "Pinheiro torto aguenta o vento que quebra o mastro reto."
@@ -3172,7 +3172,7 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 
 **Aparência.** Oficinas de pedra cinzenta se alinham ao redor de um lago escuro que nunca congela por causa das nascentes fundas sob o cais. Os ferreiros trabalham sem cantar e resfriam cada lâmina na água gelada que solta vapor espesso sobre as docas.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu e metalurgia espiritual). As águas minerais da ilha temperam ligas capazes de suportar choque de pressão espiritual sem trincar, atraindo espadachins e armeiros de todo o Mar do Norte.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual e metalurgia espiritual). As águas minerais da ilha temperam ligas capazes de suportar choque de pressão espiritual sem trincar, atraindo espadachins e armeiros de todo o Mar do Norte.
 
 **Quem manda.** A Guilda das Lâminas Frias regula quem compra minério e quem pode entrar na oficina principal; briga com espada sacada na rua custa confisco imediato.
 
@@ -3182,7 +3182,7 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 2. **Emília**, polidora de bainhas. Quer aprender a forjar a própria lâmina apesar de os mestres dizerem que ela só serve pro acabamento. Segredo: sabe reconhecer pela batida do dedo quando uma espada tá rachada por dentro.
 3. **Lucas**, remador do correio. Quer comprar um casaco de lã grossa que não encharque na travessia. Segredo: trouxe uma carta lacrada de um dojô da Grande Linha oferecendo fortuna por um fragmento de metal daqui.
 
-**Com poder.** **Renji Sato (`NPC-008`)** · Inventor/Armeiro · Reiatsu (estágio 3, lâmina espiritual e estudo de ligas) · rank B. Ferreiro metódico que estuda um fragmento antigo chamado Quebra-Eco sem saber quem o forjou; só aceita trabalho pra quem trata a espada como parceira.
+**Com poder.** **Renji Sato (`NPC-008`)** · Inventor/Armeiro · Pressão Espiritual (estágio 3, lâmina espiritual e estudo de ligas) · rank B. Ferreiro metódico que estuda um fragmento antigo chamado Quebra-Eco sem saber quem o forjou; só aceita trabalho pra quem trata a espada como parceira.
 
 **Conflito.** Agentes disfarçados de mercadores estão tentando roubar o fragmento de liga fria da oficina enquanto um comprador rico oferece pagar em ouro pelo silêncio do porto. Defender a forja gera inimigo armado na saída da baía; ajudar o roubo destrói qualquer chance de forjar aço espiritual no futuro.
 
@@ -3205,7 +3205,7 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 
 **Aparência.** Cruzes de madeira pálida e sinos de bronze congelado cobrem o morro atrás de um mosteiro de espada voltado pro mar cinzento. Quando o vento norte sopra forte, os sinos tocam sozinhos e os marinheiros baixam a voz até atracar.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu). O mosteiro local guia as almas de marinheiros perdidos nas tempestades de inverno e treina duelistas que ouvem o próprio aço no silêncio do frio.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual). O mosteiro local guia as almas de marinheiros perdidos nas tempestades de inverno e treina duelistas que ouvem o próprio aço no silêncio do frio.
 
 **Quem manda.** O Capitão do Dojô do Morro preside os ritos e decide disputas de honra; o porto pequeno vive das ofertas de barcos que vêm deixar o nome dos mortos.
 
@@ -3215,7 +3215,7 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 2. **Mateus**, pescador de bacalhau. Quer sair da seca de peixe que tá deixando a vila sem sal nem moeda. Segredo: pescou uma bainha de metal negro na rede semana passada e escondeu embaixo do barco.
 3. **Soraia**, aprendiz de escriba funerária. Quer catalogar todos os navios perdidos no Mar do Norte sem deixar nenhuma família sem resposta. Segredo: achou nomes de três barcos que afundaram no mesmo ponto exato fora da rota.
 
-**Com poder.** **Mestra Akemi Sōda** · Combatente/Espadachim · Reiatsu (estágio 3, lâmina de nome próprio e kidō de selamento) · rank B. Capitã do Dojô do Morro. Ouve a lâmina antes de sacar, preside os ritos dos afogados e não deixa barco nenhum sair pro canal antes de o rito terminar, nem que o capitão seja amigo dela.
+**Com poder.** **Mestra Akemi Sōda** · Combatente/Espadachim · Pressão Espiritual (estágio 3, lâmina de nome próprio e kidō de selamento) · rank B. Capitã do Dojô do Morro. Ouve a lâmina antes de sacar, preside os ritos dos afogados e não deixa barco nenhum sair pro canal antes de o rito terminar, nem que o capitão seja amigo dela.
 
 **Conflito.** Uma embarcação pesqueira voltou vazia com o gelo derretido no convés e o mosteiro proibiu saídas noturnas até purificar o canal. Desobedecer economiza dois dias mas expõe a tripulação a uma pressão sufocante na água; ajudar no rito custa tempo e um confronto frio no banco de areia.
 

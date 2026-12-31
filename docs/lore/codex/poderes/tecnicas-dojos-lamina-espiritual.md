@@ -1,12 +1,12 @@
 # Técnicas de Dojôs da Lâmina Espiritual (Bleach)
 
-Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, organizadas por escola e estágio, sem criar sistema paralelo.
+Todas as técnicas desta cultura seguem exclusivamente o sistema `pressão espiritual`, organizadas por escola e estágio, sem criar sistema paralelo.
 
 
 ## DOJ-TEC-01 — Corte Limpo de Bainha
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** O aprendiz libera o polegar na guarda, veste o aço com uma película fina de Reiatsu e saca num arco único que não passa de um braço de alcance. A talhada parte remo seco, vela enrolada ou corda de amarração, além de arranhar espíritos errantes que lâmina comum apenas atravessa. Em briga de trapiche ou abordagem apertada, garante o primeiro corte antes que o rival tire a arma da cintura.
-**Custo e limite:** Exige pulso calmo na saída da bainha; se a mão treme ou o pé escorrega no salitre, o fio sai torto e a Reiatsu se espalha sem força. Repetir o saque em sequência curta cansa o antebraço e tira firmeza da pegada.
+**Efeito:** O aprendiz libera o polegar na guarda, veste o aço com uma película fina de Pressão Espiritual e saca num arco único que não passa de um braço de alcance. A talhada parte remo seco, vela enrolada ou corda de amarração, além de arranhar espíritos errantes que lâmina comum apenas atravessa. Em briga de trapiche ou abordagem apertada, garante o primeiro corte antes que o rival tire a arma da cintura.
+**Custo e limite:** Exige pulso calmo na saída da bainha; se a mão treme ou o pé escorrega no salitre, o fio sai torto e a Pressão Espiritual se espalha sem força. Repetir o saque em sequência curta cansa o antebraço e tira firmeza da pegada.
 **Contramedida:** Um passo oblíquo para fora da linha do braço armado ou aparar bem perto do punho, onde a alavanca do aço é menor, desmonta o corte antes que ganhe embalo. Pressionar o oponente colado ao peito também impede a bainha de correr livre.
 **Assinatura em cena:** Um clarão prateado fino risca a neblina e logo some, deixando o ouvido apertado por um instante curto. O pavio da lamparina próxima encolhe enquanto o metal desliza da madeira sem raspar.
 **Quem usa:** Aprendizes e tenentes
@@ -14,8 +14,8 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-02 — Varredura Dupla de Pressão
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Cruzando dois talhos largos pela frente do peito, o veterano arremessa uma onda seca de Reiatsu que varre o convés por meia dúzia de passos à frente, podendo até alcançar o bote atracado ao lado. O empurrão espiritual derruba abordadores agrupados, rasga velas baixas e joga barris vazios contra a amurada. Numa defesa de passarela, abre respiro limpo para reorganizar a guarda da tripulação sem recuar um palmo.
-**Custo e limite:** Pede espaço aberto para completar o giro amplo do aço; em porão estreito ou entre pilhas de carga, a ponta trava no teto e quebra o impulso. Lançar várias varreduras seguidas pesa nos ombros e consome boa parte da Reiatsu acumulada.
+**Efeito:** Cruzando dois talhos largos pela frente do peito, o veterano arremessa uma onda seca de Pressão Espiritual que varre o convés por meia dúzia de passos à frente, podendo até alcançar o bote atracado ao lado. O empurrão espiritual derruba abordadores agrupados, rasga velas baixas e joga barris vazios contra a amurada. Numa defesa de passarela, abre respiro limpo para reorganizar a guarda da tripulação sem recuar um palmo.
+**Custo e limite:** Pede espaço aberto para completar o giro amplo do aço; em porão estreito ou entre pilhas de carga, a ponta trava no teto e quebra o impulso. Lançar várias varreduras seguidas pesa nos ombros e consome boa parte da Pressão Espiritual acumulada.
 **Contramedida:** Avançar de cabeça baixa pelo vão central entre os dois arcos encurta a distância antes que a pressão se forme. Usar o mastro ou uma viga maciça como anteparo quebra o empurrão pela metade e deixa o espadachim vulnerável no fechamento.
 **Assinatura em cena:** O assobio seco da lâmina corta a conversa do cais, e os panos esticados estalam como quem leva tapa de vento frio. Um peso abafado fecha o tímpano de quem está na linha do arco antes de a poeira voar.
 **Quem usa:** Renji e veteranos
@@ -23,8 +23,8 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-03 — Fio de Pétalas Cortantes
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 4 · rank: S · coleção: DOJOS_TECNICAS`
-**Efeito:** Pronunciando o nome da espada, o mestre desfaz a folha de aço numa nuvem densa de estilhaços miúdos carregados de Reiatsu que cerca o convés inteiro ou o vão entre dois barcos. Conduzida pelo giro do punho, a enxurrada retalha cordame, perfura escudos reforçados e alcança grupos inteiros, até espíritos sem forma firme ou inimigos feitos de fumaça. Basta uma inclinação precisa da mão para mudar a rota da tempestade e trancar qualquer fuga pela amurada.
-**Custo e limite:** Guiar milhares de fragmentos exige olhos atentos e reserva pesada de Reiatsu; fumaça espessa, borrifo pesado de onda ou escuridão fechada tiram o controle fino sobre a nuvem. Ao redor de companheiros misturados na briga, qualquer vacilo corta amigo junto com rival.
+**Efeito:** Pronunciando o nome da espada, o mestre desfaz a folha de aço numa nuvem densa de estilhaços miúdos carregados de Pressão Espiritual que cerca o convés inteiro ou o vão entre dois barcos. Conduzida pelo giro do punho, a enxurrada retalha cordame, perfura escudos reforçados e alcança grupos inteiros, até espíritos sem forma firme ou inimigos feitos de fumaça. Basta uma inclinação precisa da mão para mudar a rota da tempestade e trancar qualquer fuga pela amurada.
+**Custo e limite:** Guiar milhares de fragmentos exige olhos atentos e reserva pesada de Pressão Espiritual; fumaça espessa, borrifo pesado de onda ou escuridão fechada tiram o controle fino sobre a nuvem. Ao redor de companheiros misturados na briga, qualquer vacilo corta amigo junto com rival.
 **Contramedida:** Mergulhar direto na zona calma colada ao corpo do espadachim, onde os fragmentos evitam passar para não ferir o dono, quebra o ritmo da defesa. Golpes rápidos de flanco ou estouros de poeira que fecham a linha de vista forçam o mestre a recolher o metal.
 **Assinatura em cena:** Uma névoa rosada e pálida gira como florada solta no meio da maresia enquanto as lanternas da proa perdem a chama de uma só vez. O chiado miúdo lembra um punhado de agulhas tinindo juntas sob um silêncio espesso que aperta o peito.
 **Quem usa:** Masaki Fujii
@@ -33,7 +33,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 ## DOJ-TEC-04 — Sol Negro em Lâmina Única
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 5 · rank: SSS · coleção: DOJOS_TECNICAS`
 **Efeito:** Na liberação derradeira da espada, o mestre recolhe uma pressão espiritual descomunal e um calor seco dentro de um único fio escurecido, capaz de fender a coberta inteira e partir um casco de guerra ao meio com uma só descida. O alcance acompanha a linha de visão até o navio adversário, vaporizando água da superfície, derretendo correntes de ferro e ferindo fundo qualquer ser material ou espiritual na rota. Em batalha naval decidida no limite, um único golpe encerra a abordagem e vira a maré do embate inteiro.
-**Custo e limite:** Drena a reserva de Reiatsu quase até o fundo e seca tanto a umidade em volta que queima as mãos do espadachim e ameaça incendiar o próprio tabuado. Sustentar a lâmina acesa por tempo demais castiga os pulmões, racha tábuas próximas e pode abalar o equilíbrio do navio se descarregada perto do mastro.
+**Custo e limite:** Drena a reserva de Pressão Espiritual quase até o fundo e seca tanto a umidade em volta que queima as mãos do espadachim e ameaça incendiar o próprio tabuado. Sustentar a lâmina acesa por tempo demais castiga os pulmões, racha tábuas próximas e pode abalar o equilíbrio do navio se descarregada perto do mastro.
 **Contramedida:** Jamais aparar de frente: a única saída viável é dispersar a frota, fugir da linha reta antes da descida e atrasar o mestre até a carga esgotar a carne. Jogar água salgada em massa no ar ou investir enquanto o calor ainda se junta no punho ajuda a ganhar tempo, mas não apaga a força da espada sozinho.
 **Assinatura em cena:** A brisa morre na hora, velas de cera derretem sem chama e o sal na borda estala em cinza seca antes mesmo do corte descer. O céu parece perder a cor sob uma borda escura e ardente, enquanto a calmaria pesada esmaga o som do mar batendo no costado.
 **Quem usa:** Bunzo Okamoto
@@ -41,7 +41,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-05 — Laço Branco de Contenção
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Com os dedos em arco e a recitação curta do verso, o oficial projeta um cordão luminoso de Reiatsu que cruza poucos passos e se enrola nos pulsos e antebraços do alvo. A amarra segura ladrões de doca, marujos desatentos e espíritos rasos pelo tempo de uma abordagem, travando o uso de facas e pistolas leves. Serve bem em patrulha de cais quando capturar alguém vivo vale mais do que sujar as tábuas de sangue.
+**Efeito:** Com os dedos em arco e a recitação curta do verso, o oficial projeta um cordão luminoso de Pressão Espiritual que cruza poucos passos e se enrola nos pulsos e antebraços do alvo. A amarra segura ladrões de doca, marujos desatentos e espíritos rasos pelo tempo de uma abordagem, travando o uso de facas e pistolas leves. Serve bem em patrulha de cais quando capturar alguém vivo vale mais do que sujar as tábuas de sangue.
 **Custo e limite:** A corda espiritual arrebenta depressa contra músculos muito brutos ou pressão espiritual bem acima da do conjurador. Sem apoio firme nos pés ou se o alvo se mover antes do nó fechar, o fio se desfaz no ar à toa.
 **Contramedida:** Romper a cadência do verso com um grito seco, arremesso de rede ou chute no joelho antes da última sílaba impede a amarra de se formar. Quem já caiu no laço ainda pode esfregá-lo numa quina viva ou arrastar o conjurador fora do prumo para afrouxar o aperto.
 **Assinatura em cena:** Um murmúrio medido baixa o tom das vozes ao redor enquanto um barbante alvo nasce frio em volta dos braços do prisioneiro. O lampião da guarita oscila para baixo com o peso discreto que desce sobre o trapiche.
@@ -50,17 +50,17 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-06 — Chama Pálida de Hadō
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Recitando o encantamento curto, o praticante junta uma esfera azulada de Reiatsu quente na palma e a lança em linha reta por várias braças entre caixas e mastros. A explosão seca racha barricadas de madeira leve, acende lona solta e empurra adversários descuidados contra a amurada sem depender de pólvora molhada. Em tempestade no mar, substitui com folga o tiro de garrucha quando a umidade apaga qualquer estopim.
+**Efeito:** Recitando o encantamento curto, o praticante junta uma esfera azulada de Pressão Espiritual quente na palma e a lança em linha reta por várias braças entre caixas e mastros. A explosão seca racha barricadas de madeira leve, acende lona solta e empurra adversários descuidados contra a amurada sem depender de pólvora molhada. Em tempestade no mar, substitui com folga o tiro de garrucha quando a umidade apaga qualquer estopim.
 **Custo e limite:** Se pular o verso inteiro para disparar rápido, a esfera encolhe, perde metade da distância e não fura madeira reforçada. Soltar disparos seguidos sem tomar fôlego aquece os dedos até doer e desgasta rápido a reserva espiritual.
-**Contramedida:** Interpor uma defesa firme de Reiatsu ou simplesmente saltar para fora da reta limpa resolve antes do estouro. Atrás de um barril cheio de água ou viga grossa de carvalho, o calor se espalha pela superfície e deixa o alvo inteiro.
+**Contramedida:** Interpor uma defesa firme de Pressão Espiritual ou simplesmente saltar para fora da reta limpa resolve antes do estouro. Atrás de um barril cheio de água ou viga grossa de carvalho, o calor se espalha pela superfície e deixa o alvo inteiro.
 **Assinatura em cena:** Uma centelha azulada estoura no ar salgado com estalo limpo, soltando fumaça clara que sobe sem cheiro de enxofre. Logo antes da chama nascer, o som das ondas parece abafar sob um aperto breve nos ouvidos.
 **Quem usa:** Oficiais das divisões
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-07 — Muralha de Seis Selos
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Ao fechar o verso completo com a palma aberta, seis placas finas e translúcidas de Reiatsu erguem-se em círculo na altura do peito, formando barreira fechada que segura balas de canhão leves, arpões e rajadas espirituais vindas de barcos próximos. Enquanto a cerca dura, protege não só o conjurador, mas também os feridos e o timoneiro amontoados logo atrás do leme. Em tiroteio entre embarcações, compra fôlegos decisivos para reparar o leme ou responder ao fogo.
-**Custo e limite:** Manter as seis peças suspensas prende o conjurador no mesmo pedaço de tábua; dar um passo largo desfaz a malha na hora. Um cerco contínuo de golpes pesados drena a Reiatsu depressa e racha a face que aguenta mais impacto.
+**Efeito:** Ao fechar o verso completo com a palma aberta, seis placas finas e translúcidas de Pressão Espiritual erguem-se em círculo na altura do peito, formando barreira fechada que segura balas de canhão leves, arpões e rajadas espirituais vindas de barcos próximos. Enquanto a cerca dura, protege não só o conjurador, mas também os feridos e o timoneiro amontoados logo atrás do leme. Em tiroteio entre embarcações, compra fôlegos decisivos para reparar o leme ou responder ao fogo.
+**Custo e limite:** Manter as seis peças suspensas prende o conjurador no mesmo pedaço de tábua; dar um passo largo desfaz a malha na hora. Um cerco contínuo de golpes pesados drena a Pressão Espiritual depressa e racha a face que aguenta mais impacto.
 **Contramedida:** Atacar de cima do cordame ou mergulhar pelo espaço aberto sob o arco inferior encontra o ponto sem cobertura. Forçar o conjurador a encarar dois flancos ao mesmo tempo obriga a defesa a afinar até ceder sob uma investida firme.
 **Assinatura em cena:** Seis chapas pálidas giram devagar em volta da cintura com um tilintar fino de vidro molhado, abafando o estrondo dos tiros. As chamas presas ao castelo de popa murcham e morrem juntas quando a proteção firma no piso.
 **Quem usa:** Veteranos de Kidō
@@ -68,7 +68,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-08 — Selo da Cadeira Negra
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** Entoando uma cadeia longa de versos solenes, o mestre abre um campo vasto de Reiatsu pesada que derruba tábuas e projeta trancas escuras capazes de prender até capitães rebeldes num assento espiritual por horas. A pressão esmaga o fôlego do alvo, fecha braços e pernas e impede a fuga de inimigos cuja força partiria qualquer corrente de ferro no oceano. Aplicada sobre um convés rival tomado por amotinados, domina a ponta do combate naval sem destruir o casco que ainda se quer capturar.
+**Efeito:** Entoando uma cadeia longa de versos solenes, o mestre abre um campo vasto de Pressão Espiritual pesada que derruba tábuas e projeta trancas escuras capazes de prender até capitães rebeldes num assento espiritual por horas. A pressão esmaga o fôlego do alvo, fecha braços e pernas e impede a fuga de inimigos cuja força partiria qualquer corrente de ferro no oceano. Aplicada sobre um convés rival tomado por amotinados, domina a ponta do combate naval sem destruir o casco que ainda se quer capturar.
 **Custo e limite:** Exige preparo sem pressa, postura imóvel e uma reserva espiritual colossal que costuma deixar o conjurador pálido e tonto no fim do cântico. Se o solo abaixo rachar durante o fechamento, a malha perde âncora e escapa força pelas fendas.
 **Contramedida:** Não dar tempo ao canto é a saída mais honesta: atirar em linha cruzada, lançar bomba de fumaça ou derrubar o piso sob os pés do mestre antes da última trava. Depois de preso, apenas atingir a origem ou aguardar o enfraquecimento do conjurador abre fresta para escapar.
 **Assinatura em cena:** Travas negras se cruzam no ar acima da sombra do prisioneiro enquanto a madeira range sob um peso invisível. A quietude engole os gritos do convés inteiro, e até a brasa do fogão da cozinha esfria sem um sopro de vento.
@@ -77,7 +77,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-09 — Passo Curto de Sombra
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** O discípulo solta um pulso breve de Reiatsu nas solas e desloca o corpo dois ou três passos para o lado num relance, saindo da trajetória de sabre ou arpão curto. Funciona bem sobre o convés firme para escapar de um bote encostado na amurada ou alcançar o ombro de um sentinela distraído. Não vence grandes vãos, mas decide pequenas trocas no corpo a corpo em cima da madeira.
+**Efeito:** O discípulo solta um pulso breve de Pressão Espiritual nas solas e desloca o corpo dois ou três passos para o lado num relance, saindo da trajetória de sabre ou arpão curto. Funciona bem sobre o convés firme para escapar de um bote encostado na amurada ou alcançar o ombro de um sentinela distraído. Não vence grandes vãos, mas decide pequenas trocas no corpo a corpo em cima da madeira.
 **Custo e limite:** Em chão escorregadio de óleo, lodo de cais ou convés lotado de barris, o pé perde firmeza e a arrancada vira escorregão feio. Usado por quem ainda carece de equilíbrio, entrega as costas se cair no lado errado da escada.
 **Contramedida:** Em vez de seguir o rosto, vigiar o balanço do quadril e cobrir a saída mais provável fecha a brecha onde o pé vai pousar. Espalhar corda frouxa ou cacos sobre a passarela obriga o rival a frear o salto.
 **Assinatura em cena:** Um estalo seco sacode a tábua atrás do lugar onde o batedor estava, e um sopro rápido curva o pavio da lanterna próxima. Por uma fração breve, o ar parece mais denso onde a bota empurrou o chão.
@@ -86,8 +86,8 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-10 — Rastro Duplo de Neblina
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Afinando o ritmo da Reiatsu nos tornozelos, o veterano dispara por metade do convés ou salta até o topo da verga deixando uma silhueta fugaz exatamente onde estava um instante antes. Enquanto o adversário golpeia o vulto parado, o atacante de verdade já contorna o flanco aberto ou corta a adriça da vela inimiga. Em duelo de abordagem sob neblina e chuva, mantém o grupo rival virando o pescoço sem acertar alvo nenhum.
-**Custo e limite:** Repetir o truque sem intervalo rasga o fôlego, queima as panturrilhas e espalha Reiatsu sem precisão, fazendo a imagem sumir antes da hora. Onde a água bate no joelho ou o piso balança forte na ressaca, o arranco encurta pela metade.
+**Efeito:** Afinando o ritmo da Pressão Espiritual nos tornozelos, o veterano dispara por metade do convés ou salta até o topo da verga deixando uma silhueta fugaz exatamente onde estava um instante antes. Enquanto o adversário golpeia o vulto parado, o atacante de verdade já contorna o flanco aberto ou corta a adriça da vela inimiga. Em duelo de abordagem sob neblina e chuva, mantém o grupo rival virando o pescoço sem acertar alvo nenhum.
+**Custo e limite:** Repetir o truque sem intervalo rasga o fôlego, queima as panturrilhas e espalha Pressão Espiritual sem precisão, fazendo a imagem sumir antes da hora. Onde a água bate no joelho ou o piso balança forte na ressaca, o arranco encurta pela metade.
 **Contramedida:** Ignorar a vista e ler o ataque pelo rangido real das tábuas ou pela percepção espiritual (Reikaku) denuncia na hora o lado verdadeiro. Uma varredura ampla de corrente ou rajada de areia obriga o usuário a sair da linha prevista.
 **Assinatura em cena:** Um vulto quieto permanece parado diante do mastro enquanto o talho já rasga o ar vindo de través. O ouvido esquerdo aperta um segundo antes de o clarão da candeia tremer no centro.
 **Quem usa:** Reika Mochizuki e Aya Morimoto
@@ -105,7 +105,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 ## DOJ-TEC-12 — Relâmpago Contínuo de Shunkō
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
 **Efeito:** Unindo o passo explosivo a rajadas constantes de Kidō sobre ombros, costas e punhos, o mestre cruza o espaço entre navios em movimento como flecha viva e despeja socos capazes de partir mastros e arrombar portas reforçadas. Cada arrancada levanta lufadas fortes que varrem atiradores da amurada e desmancham a formação inimiga no centro do convés. No auge de uma guerra naval, a investida elétrica derruba vários veteranos antes mesmo que um canhão consiga girar a mira.
-**Custo e limite:** O esforço brutal rasga as mangas e a gola do uniforme, deixa os braços em carne viva e seca a reserva de Reiatsu em poucos minutos corridos. Se o corpo cair sem pausa logo depois da carga, tremores fortes impedem até segurar um copo d'água.
+**Custo e limite:** O esforço brutal rasga as mangas e a gola do uniforme, deixa os braços em carne viva e seca a reserva de Pressão Espiritual em poucos minutos corridos. Se o corpo cair sem pausa logo depois da carga, tremores fortes impedem até segurar um copo d'água.
 **Contramedida:** Segurar distância larga atrás de embarcações rápidas, espalhar fumaça espessa para negar rota reta e obrigar o mestre a gastar saltos vazios acaba esgotando a descarga. Trocar força cara a cara só rende osso partido e derrota imediata.
 **Assinatura em cena:** Redemoinhos claros de vento e estalos azulados giram sem descanso nos ombros enquanto o peso no ar aperta a garganta de quem olha. Cada pisada deixa a tábua chamuscada e apaga o lampião mais próximo num estalo seco.
 **Quem usa:** Reika Mochizuki
@@ -122,7 +122,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-14 — Chuva de Setas Rápidas
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Corda de Clarão Tensionado · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Puxando a corda em rajada contínua, o arqueiro solta dezenas de flechas curtas de Reiatsu em leque aberto, varrendo a largura inteira de uma rua portuária ou o convés descoberto de uma escuna vizinha. A saraivada obriga a guarnição a baixar a cabeça, impede recarga de canhões e fura velas baixas para travar a fuga do barco. Em cobertura de recuo, mantém uma leva de abordadores presa atrás das caixas enquanto a âncora sobe.
+**Efeito:** Puxando a corda em rajada contínua, o arqueiro solta dezenas de flechas curtas de Pressão Espiritual em leque aberto, varrendo a largura inteira de uma rua portuária ou o convés descoberto de uma escuna vizinha. A saraivada obriga a guarnição a baixar a cabeça, impede recarga de canhões e fura velas baixas para travar a fuga do barco. Em cobertura de recuo, mantém uma leva de abordadores presa atrás das caixas enquanto a âncora sobe.
 **Custo e limite:** Espalhar tantos tiros ao mesmo tempo tira a força individual de cada dardo e prejudica a mira contra um alvo isolado que corre veloz. Manter a cadência cansa os dedos e seca depressa as partículas reunidas em volta do ombro.
 **Contramedida:** Correr em zigue-zague quebrando a linha de visão ou abrigar-se sob um teto sólido, escotilha ou chapa larga de madeira atravessa a chuva sem ferimento grave. Encostar rapidamente no arqueiro força o embate curto, onde o arco rende mal.
 **Assinatura em cena:** Estalos claros despencam em sequência apertada como granizo branco batendo nas telhas e na amurada. A mudez áspera antes da saraivada pesa tanto que o grito de alerta sai abafado na garganta dos vigias.
@@ -149,8 +149,8 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-17 — Garra Fria das Dunas
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** O guerreiro puxa Reiatsu áspera para a superfície da pele e faz crescer uma camada fina de osso pálido cobrindo pulsos e antebraços por poucos fôlegos. Os golpes ganham peso capaz de amassar chapas de cobre, rachar remos e arrastar um oponente armado dois passos para trás no tabuado. Em briga curta no cais ou porão apertado, serve bem para aparar sabre de raspão e revidar sem recuar.
-**Custo e limite:** O endurecimento irrita os nervos e acorda uma impaciência quente que leva o usuário a bater sem cuidar da guarda, gastando Reiatsu acima da conta. Se insistir por tempo demais, a placa óssea resseca a pele e dói forte nas dobras dos pulsos.
+**Efeito:** O guerreiro puxa Pressão Espiritual áspera para a superfície da pele e faz crescer uma camada fina de osso pálido cobrindo pulsos e antebraços por poucos fôlegos. Os golpes ganham peso capaz de amassar chapas de cobre, rachar remos e arrastar um oponente armado dois passos para trás no tabuado. Em briga curta no cais ou porão apertado, serve bem para aparar sabre de raspão e revidar sem recuar.
+**Custo e limite:** O endurecimento irrita os nervos e acorda uma impaciência quente que leva o usuário a bater sem cuidar da guarda, gastando Pressão Espiritual acima da conta. Se insistir por tempo demais, a placa óssea resseca a pele e dói forte nas dobras dos pulsos.
 **Contramedida:** Recusar a troca franca contra os antebraços blindados: girar em círculo e esperar o excesso de ímpeto abrir o tronco para o revide. Chutar os tornozelos ou travar o braço abaixo da linha do ombro anula a vantagem do peso extra.
 **Assinatura em cena:** Um estalo seco de osso duro sobe pelos punhos enquanto o ar em volta fica pesado e morno como areia antes da noite. A fumaça de um cachimbo próximo trava reta e perde o cheiro por um instante curto.
 **Quem usa:** Guerreiros das dunas
@@ -158,16 +158,16 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-18 — Disparo Denso de Cero
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 3 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Reunindo Reiatsu comprimida na ponta dos dedos ou na palma numa esfera escarlate ou azulada, o combatente dispara um jato largo que atravessa o vão entre dois barcos com força de artilharia. A rajada arranca amuradas de carvalho, espalha estilhaços pelos corredores e derruba vários marujos alinhados na mesma direção. Em combate naval tenso, abre buraco na defesa inimiga sem esperar canhão recarregar.
+**Efeito:** Reunindo Pressão Espiritual comprimida na ponta dos dedos ou na palma numa esfera escarlate ou azulada, o combatente dispara um jato largo que atravessa o vão entre dois barcos com força de artilharia. A rajada arranca amuradas de carvalho, espalha estilhaços pelos corredores e derruba vários marujos alinhados na mesma direção. Em combate naval tenso, abre buraco na defesa inimiga sem esperar canhão recarregar.
 **Custo e limite:** O instante breve em que a luz cresce entre os dedos denuncia exatamente para onde o disparo vai, dando aviso a quem olha de longe. Usar sem pausa esquenta o antebraço até perder tato e puxa uma fatia alta da reserva espiritual.
-**Contramedida:** Saltar para fora do corredor reto antes que o zunido vire disparo evita o grosso do estrago. Espadachins fortes também conseguem fender a onda ao meio com um corte pesado de Reiatsu, espalhando o fogo para os lados longe da tripulação.
+**Contramedida:** Saltar para fora do corredor reto antes que o zunido vire disparo evita o grosso do estrago. Espadachins fortes também conseguem fender a onda ao meio com um corte pesado de Pressão Espiritual, espalhando o fogo para os lados longe da tripulação.
 **Assinatura em cena:** Um brilho redondo cresce devagar zunindo fino nos dedos até rasgar o ar com um peso que aperta a caixa do peito. As luzes na proa dobram e se apagam no segundo exato em que o feixe deixa a mão.
 **Quem usa:** Héctor Bazán e Espadas
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-19 — Lança Verde de Relâmpago
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 4 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** Moldando uma haste comprida e vibrante de Reiatsu esmeralda, o mestre a arremessa com força colossal para atravessar dezenas de braças e detonar num clarão capaz de partir rochedos inteiros ou despedaçar uma frota pequena ancorada na enseada. A explosão ergue muralhas de espuma salgada, racha cascos reforçados e joga qualquer sobrevivente desatento direto ao mar. Em cerco de baía, basta um arremesso bem medido para forçar navios pesados a fugir do canal.
+**Efeito:** Moldando uma haste comprida e vibrante de Pressão Espiritual esmeralda, o mestre a arremessa com força colossal para atravessar dezenas de braças e detonar num clarão capaz de partir rochedos inteiros ou despedaçar uma frota pequena ancorada na enseada. A explosão ergue muralhas de espuma salgada, racha cascos reforçados e joga qualquer sobrevivente desatento direto ao mar. Em cerco de baía, basta um arremesso bem medido para forçar navios pesados a fugir do canal.
 **Custo e limite:** O raio da explosão torna a haste perigosa demais em espaço fechado ou quando aliados ainda brigam perto do alvo, arriscando afundar a própria embarcação junto. Errar a distância custa caro na reserva e deixa o braço trêmulo até a próxima pausa.
 **Contramedida:** Pressionar a luta em curta distância entre caixas e cabines impede o arremesso seguro sem ferir o dono. Em mar aberto, dispersar os botes bem longe uns dos outros e atacar o flanco antes da carga fechar corta o estrago pela metade.
 **Assinatura em cena:** Um risco verde-esmeralda corta a neblina escura sem ruído por um respiro inteiro antes que o estrondo engula o porto. O peso espiritual esmaga os ouvidos de quem assiste, e a água parada em volta se eriça antes da onda chegar.
@@ -176,7 +176,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-20 — Coroa da Matilha Branca
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** Liberando Reiatsu pálida em rajadas contínuas que correm juntas como uma alcateia silenciosa, o mestre cerca um pátio portuário inteiro ou o convés de várias embarcações ao mesmo tempo. Cada feixe persegue brechas na guarda inimiga e explode em cadeia ao tocar madeira, aço ou carne, desarmando formações veteranas antes que consigam reagir. No pico de uma batalha naval, mantém frotas rivais presas sob bombardeio espiritual sem deixar um canto seguro para manobrar o leme.
+**Efeito:** Liberando Pressão Espiritual pálida em rajadas contínuas que correm juntas como uma alcateia silenciosa, o mestre cerca um pátio portuário inteiro ou o convés de várias embarcações ao mesmo tempo. Cada feixe persegue brechas na guarda inimiga e explode em cadeia ao tocar madeira, aço ou carne, desarmando formações veteranas antes que consigam reagir. No pico de uma batalha naval, mantém frotas rivais presas sob bombardeio espiritual sem deixar um canto seguro para manobrar o leme.
 **Custo e limite:** Manter tantas descargas vivas de uma só vez consome a reserva espiritual em poucos fôlegos e cobre o peito de cansaço frio difícil de recuperar em pleno mar. A atenção dividida entre vários focos enfraquece a guarda imediata junto ao corpo.
 **Contramedida:** Fechar proteção firme em arco curto e atacar os focos pelos flancos impede que a matilha se reúna inteira sobre o mesmo ponto. Resistir atrás de cobertura maciça até a exaustão cobrar preço ou forçar duelo colado ao corpo reduz a força da enxurrada.
 **Assinatura em cena:** Nuvens alvas e baixas deslizam sobre as pranchas como lobos quietos, enquanto cada candeia ao alcance se apaga em fila muda. O ar perde a umidade e uma mudez apertada engole até o barulho do costado raspando na doca.
@@ -185,7 +185,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-21 — Escudo do Braço Antigo
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Despertando a lembrança guardada numa peça estimada junto ao braço, o usuário reveste o antebraço direito com uma placa firme de Reiatsu escura. A proteção segura pauladas pesadas, lâminas curtas de pirata comum e até arranhões de espíritos rasos numa troca curta no convés. Em escaramuça de taverna ou beco molhado, substitui com vantagem um broquel pesado sem ocupar os dedos.
+**Efeito:** Despertando a lembrança guardada numa peça estimada junto ao braço, o usuário reveste o antebraço direito com uma placa firme de Pressão Espiritual escura. A proteção segura pauladas pesadas, lâminas curtas de pirata comum e até arranhões de espíritos rasos numa troca curta no convés. Em escaramuça de taverna ou beco molhado, substitui com vantagem um broquel pesado sem ocupar os dedos.
 **Custo e limite:** Se a cabeça oscilar ou a lembrança ligada ao adorno se perder em pânico, a camada murcha e some em meio ao golpe. Não protege pernas nem costas, e aparar ferro brutal demais devolve um choque dolorido direto no ombro.
 **Contramedida:** Quebrar o ritmo da troca com fintas rápidas e atingir o lado desprotegido ou as costelas contorna a defesa inteira. Provocar raiva ou desgaste emocional prolongado ajuda a rachar o foco que mantém a placa de pé.
 **Assinatura em cena:** Uma faixa escura ganha relevo denso sobre o couro e o pulso enquanto a chama próxima cede baixo diante da pressão. Há um aperto suave no ouvido sempre que o aço inimigo escorrega no revestimento sem atravessar.
@@ -194,7 +194,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-22 — Impulso Curto de Bota
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Puxando a lembrança presa em botas gastas de muita caminhada, o praticante comprime Reiatsu na sola e dispara em saltos curtos que vencem muros baixos, cordames e o vão estreito entre o cais e uma chalupa. Permite escapar rápido de uma emboscada no porto ou alcançar o topo de uma pilha de caixotes para ganhar vista melhor do beco. Em perseguição urbana, vira a vantagem para quem conhece cada telhado ao redor.
+**Efeito:** Puxando a lembrança presa em botas gastas de muita caminhada, o praticante comprime Pressão Espiritual na sola e dispara em saltos curtos que vencem muros baixos, cordames e o vão estreito entre o cais e uma chalupa. Permite escapar rápido de uma emboscada no porto ou alcançar o topo de uma pilha de caixotes para ganhar vista melhor do beco. Em perseguição urbana, vira a vantagem para quem conhece cada telhado ao redor.
 **Custo e limite:** Pede ponto de apoio firme na saída; poça funda, convés encharcado de óleo ou lodo solto roubam o impulso e derrubam o saltador de cara. Usar em salto longo demais torce o tornozelo na aterrissagem dura.
 **Contramedida:** Prever o ponto de pouso e deixar lança armada, rede aberta ou barraca vazia esperando ali corta a fuga sem perseguir. Forçar a disputa para cima de areia fofa ou água rasa desmonta o salto antes que comece.
 **Assinatura em cena:** Um clarão curto e morno brota junto ao calcanhar bem antes de o corpo subir sem esforço aparente. Sobra só o ar parado batendo na barra da calça e um leve peso que some quando a sola toca o alto.
@@ -203,7 +203,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-23 — Punho da Terra Calada
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Canalizando a memória do objeto querido pelo braço inteiro até o nó dos dedos, o veterano despeja um soco franco carregado de Reiatsu que abre cratera em muro de pedra, racha tábuas grossas de casco e empurra adversários de guarda fechada por meio convés. A onda de choque atravessa escudos metálicos e desestrutura formações compactas atrás de barricadas improvisadas. Em tomada de porto ou abordagem de nau pesada, abre brecha onde nenhum aríete comum passaria.
+**Efeito:** Canalizando a memória do objeto querido pelo braço inteiro até o nó dos dedos, o veterano despeja um soco franco carregado de Pressão Espiritual que abre cratera em muro de pedra, racha tábuas grossas de casco e empurra adversários de guarda fechada por meio convés. A onda de choque atravessa escudos metálicos e desestrutura formações compactas atrás de barricadas improvisadas. Em tomada de porto ou abordagem de nau pesada, abre brecha onde nenhum aríete comum passaria.
 **Custo e limite:** Exige distância de braço e base firme dos pés no momento do impacto, deixando o tronco exposto se o alvo desviar na hora exata. Um único erro drena força pesada do ombro e pode rachar as juntas antes que o punho recupere o prumo.
 **Contramedida:** Girar para fora da linha do ombro armado evita o encontro direto e entrega a cintura descoberta ao revide imediato. Disparar de longe ou derrubar o equilíbrio do piso antes do passo final desfaz a alavanca inteira.
 **Assinatura em cena:** Um estrondo surdo vibra por dentro do tabuado e levanta uma nuvem rasa de pó enquanto velas no raio de meio convés se apagam secas. A quietude curta antes do baque aperta a nuca e deixa os dentes dormentes por um instante.
@@ -212,7 +212,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-24 — Trama de Objeto Vivo
 `sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 5 · rank: S · coleção: DOJOS_TECNICAS`
-**Efeito:** O mestre derrama sua vontade e sua Reiatsu inteira dentro do bem estimado, revestindo uma arma, escudo ou até um abrigo pequeno com trama espiritual capaz de resistir a bombardeios navais e partir defesas pesadas de topo. Quando a peça atua no auge de um combate no mar, cada batida devolve a própria força guardada na história daquele objeto, sustentando a tripulação inteira diante de um cerco que parecia perdido. Em duelo final, transforma algo gasto e comum numa peça decisiva que vira a sorte da batalha.
+**Efeito:** O mestre derrama sua vontade e sua Pressão Espiritual inteira dentro do bem estimado, revestindo uma arma, escudo ou até um abrigo pequeno com trama espiritual capaz de resistir a bombardeios navais e partir defesas pesadas de topo. Quando a peça atua no auge de um combate no mar, cada batida devolve a própria força guardada na história daquele objeto, sustentando a tripulação inteira diante de um cerco que parecia perdido. Em duelo final, transforma algo gasto e comum numa peça decisiva que vira a sorte da batalha.
 **Custo e limite:** Forçar o laço acima da conta ameaça trincar ou partir o objeto para sempre, levando embora a técnica junto com a perda do adorno. Esgota a reserva espiritual em poucos minutos e exige vigília emocional absoluta que deixa o dono exausto depois.
 **Contramedida:** Prolongar a batalha à distância para forçar desgaste contínuo sobre a trama ou arrancar o item da mão do dono desfaz a ligação sem encarar a força máxima de frente. Golpes repetidos sobre uma fissura aberta apressam a quebra definitiva.
 **Assinatura em cena:** Um brilho quente e constante corre por cada costura e risco antigo do objeto, enquanto o ar em volta engrossa até sufocar o cheiro do sal. O ouvido pesa com a calmaria funda de quem segura algo vivo, e as tochas da sala murcham todas para o lado do dono.
@@ -221,7 +221,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-025 — Pique de Raspa em Cabo
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 1 · rank: E · coleção: DOJOS_TECNICAS`
-**Efeito:** O aprendiz desliza a face da lâmina por cima da corda alheia, pingando uma crosta fina de reiatsu que aquece o cânhamo e parte a amarra no ponto exato onde a mão segura. Em briga de atracação, solta o bote inimigo da estaca sem precisar enfrentar o grupo inteiro que vem pela prancha.
+**Efeito:** O aprendiz desliza a face da lâmina por cima da corda alheia, pingando uma crosta fina de pressão espiritual que aquece o cânhamo e parte a amarra no ponto exato onde a mão segura. Em briga de atracação, solta o bote inimigo da estaca sem precisar enfrentar o grupo inteiro que vem pela prancha.
 **Custo e limite:** A película se desfaz depressa quando encosta em corrente de ferro ou madeira úmida de piche. Se o discípulo empurrar forte demais, escorrega a ponta e deixa o tronco aberto.
 **Contramedida:** Dar folga súbita no cabo ou jogar o peso do corpo para fora do eixo rouba o ponto de apoio do raspe. Um empurrão curto no antebraço armado desmonta a saída inteira.
 **Assinatura em cena:** Um fiapo acinzentado corre no aço antes de a corda chiar como se levasse brasa fria. Perto do punho, a maresia cheira a pedra seca e o pavio da lanterna balança curto.
@@ -230,7 +230,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-026 — Estocada do Prego Molhado
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 1 · rank: E · coleção: DOJOS_TECNICAS`
-**Efeito:** Em vez de rodar o ombro, o novato junta reiatsu apenas na pontinha do aço e empurra um toque reto que fura barril fino, raspa couro endurecido e espanta espírito raso agarrado à proa. Funciona bem em corredor de porão onde balançar a folha larga só rende lasca na viga baixa.
+**Efeito:** Em vez de rodar o ombro, o novato junta pressão espiritual apenas na pontinha do aço e empurra um toque reto que fura barril fino, raspa couro endurecido e espanta espírito raso agarrado à proa. Funciona bem em corredor de porão onde balançar a folha larga só rende lasca na viga baixa.
 **Custo e limite:** O alcance mal passa da própria passada e perde força se o tornozelo não fincar firme no estrado. Descarregar a ponta sem acertar nada torce o pulso e deixa a guarda alta demais.
 **Contramedida:** Girar o ombro para dentro do golpe ou desviar o aço com uma tampa de panela grossa manda o ferro para o vazio. Avançar rente ao peito depois do desvio encerra a troca.
 **Assinatura em cena:** Apenas a extremidade da lâmina empalidece num ponto branco que apaga antes de alguém piscar. Um zumbido seco vibra dentro da tábua atingida e fecha o ouvido por um sopro.
@@ -239,7 +239,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-027 — Rebote de Guarda Seca
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Ao sentir o choque de facão ou remo vindo de lado, o praticante endurece a guarda da espada com uma lâmina rasa de reiatsu que devolve o tranco direto no punho do atacante. Numa abordagem apressada, o estalo abre espaço para o contra-golpe antes mesmo de o adversário recuperar o prumo.
+**Efeito:** Ao sentir o choque de facão ou remo vindo de lado, o praticante endurece a guarda da espada com uma lâmina rasa de pressão espiritual que devolve o tranco direto no punho do atacante. Numa abordagem apressada, o estalo abre espaço para o contra-golpe antes mesmo de o adversário recuperar o prumo.
 **Custo e limite:** Segurar golpes muito pesados racha a camada espiritual e faz o braço formigar por vários respiros. Precisa ler o momento exato da batida, porque acionar cedo gasta fôlego à toa.
 **Contramedida:** Mudar o ritmo para uma finta curta ou empurrar com o escudo sem oferecer impacto seco passa por cima da reação. Golpes baixos no joelho ignoram completamente o ferro erguido.
 **Assinatura em cena:** Uma lasca alva estala no encontro do metal como se dois seixos batessem embaixo d'água. O suor no rosto dos lutadores recua um instante e o silêncio aperta a guarda da espada.
@@ -248,7 +248,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-028 — Talho Baixo de Costado
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Agachando sob o balanço de uma vela baixa, o discípulo corre a lâmina quase raspando o convés para varrer pernas e derrubar caixotes atrás do alvo. O arrasto de reiatsu morde madeira podre e força o rival a pular, perdendo equilíbrio bem na beira da amurada.
+**Efeito:** Agachando sob o balanço de uma vela baixa, o discípulo corre a lâmina quase raspando o convés para varrer pernas e derrubar caixotes atrás do alvo. O arrasto de pressão espiritual morde madeira podre e força o rival a pular, perdendo equilíbrio bem na beira da amurada.
 **Custo e limite:** Tábuas soltas, cabos enrolados ou poça de óleo seguram o passo baixo e transformam a queda em tombo vergonhoso. O pescante da visão fica curto enquanto o tronco vai curvado.
 **Contramedida:** Saltar sobre a linha da folha ou bater o salto da bota direto contra o dorso do aço prende a investida no chão. Manter distância acima de um remo corta o proveito da rasteira.
 **Assinatura em cena:** Um risco pálido varre a poeira salgada do tabuado sem levantar som de atrito. O lampião colocado perto do rodapé encolhe a chama e inclina como se uma brisa gelada passasse ali.
@@ -257,7 +257,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-029 — Risco de Ponta na Névoa
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Quando o nevoeiro encobre o cais, o espadachim solta um corte reto que empurra uma fita fina de reiatsu capaz de rasgar a bruma por alguns passos e marcar o contorno de quem se esconde atrás da fumaça. Serve bem em patrulha noturna para testar pilhas de rede antes de botar o pé dentro delas.
+**Efeito:** Quando o nevoeiro encobre o cais, o espadachim solta um corte reto que empurra uma fita fina de pressão espiritual capaz de rasgar a bruma por alguns passos e marcar o contorno de quem se esconde atrás da fumaça. Serve bem em patrulha noturna para testar pilhas de rede antes de botar o pé dentro delas.
 **Custo e limite:** A fita quase não machuca quem tem couro duro e se perde rápido contra rajada forte de vento lateral. Usar em ambiente muito seco faz a energia evaporar mal sai da bainha.
 **Contramedida:** Trocar de posição logo após ouvir o assobio deixa a marcação passando no vazio. Esticar uma lona encharcada à frente engole o sopro fino sem delatar o abrigo atrás.
 **Assinatura em cena:** Um filete translúcido abre caminho na névoa parada como régua de giz sobre pano escuro. Logo atrás do rasgo, a umidade condensa em gotinhas miúdas que pingam juntas no piso.
@@ -266,7 +266,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-030 — Curva de Fio Salgado
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 2 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Girando o punho na saída da defesa, o guerreiro entorta o rastro de reiatsu ao redor do escudo alheio para morder o flanco exposto ou rasgar a correia do ombro. Numa troca apertada sobre prancha de embarque, evita bater de frente com rodelas de ferro e resolve a pendenga pelo lado menos vigiado.
+**Efeito:** Girando o punho na saída da defesa, o guerreiro entorta o rastro de pressão espiritual ao redor do escudo alheio para morder o flanco exposto ou rasgar a correia do ombro. Numa troca apertada sobre prancha de embarque, evita bater de frente com rodelas de ferro e resolve a pendenga pelo lado menos vigiado.
 **Custo e limite:** Exige espaço lateral livre; perto da parede do casario ou entre mastros, a curva morre na madeira antes de fechar. Repetir demais cansa o punho e deixa a ponta bamba.
 **Contramedida:** Acompanhar o giro colando o cotovelo à costela bloqueia o ângulo torto antes da chegada. Pressionar para trás num recuo curto obriga a curva a perder força no vazio.
 **Assinatura em cena:** Uma meia-lua acinzentada desenha um arco fora do prumo no ar úmido enquanto as velas próximas se encolhem para trás. O estalo lembra linha de pesca rompendo em noite fria.
@@ -284,7 +284,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-032 — Corte de Verga Apoiada
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Usando a própria espada encostada ao mastro ou à amurada como mola, o lutador carrega reiatsu no encaixe e dispara um talho descendente capaz de fender tampas de escotilha e quebrar escudos de madeira reforçada. Em abordagens a navio mercante, abre a passagem da carga em poucos segundos sem esperar machado.
+**Efeito:** Usando a própria espada encostada ao mastro ou à amurada como mola, o lutador carrega pressão espiritual no encaixe e dispara um talho descendente capaz de fender tampas de escotilha e quebrar escudos de madeira reforçada. Em abordagens a navio mercante, abre a passagem da carga em poucos segundos sem esperar machado.
 **Custo e limite:** Depende de uma peça firme por perto para ganhar pressão; no meio do convés vazio vira um golpe comum e demorado. Forçar madeira velha demais costuma rachar o próprio apoio antes da hora.
 **Contramedida:** Cortar o ângulo se afastando da base do mastro ou empurrar uma pipa rolante para cima do espadachim estraga o preparo. Fogo ou tiro de sal em direção ao rosto interrompe a carga antes da soltura.
 **Assinatura em cena:** O ponto onde o aço beija o tronco solta um chiado agudo e uma nuvem curta de lascas alvas. Na descida, o peso no ar faz o gorro dos marujos vizinhos pender sem vento.
@@ -302,7 +302,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-034 — Sopro Longo da Lâmina
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Sacudindo a espada na horizontal depois de reunir reiatsu até a guarda, o espadachim arremessa uma cunha rasa de pressão que cruza metade da largura de uma doca e derruba lanternas, redes e atiradores apoiados atrás de sacas. Em confronto de beira d'água, estende a mão armada sem obrigar o dono a pisar no charco inimigo.
+**Efeito:** Sacudindo a espada na horizontal depois de reunir pressão espiritual até a guarda, o espadachim arremessa uma cunha rasa de pressão que cruza metade da largura de uma doca e derruba lanternas, redes e atiradores apoiados atrás de sacas. Em confronto de beira d'água, estende a mão armada sem obrigar o dono a pisar no charco inimigo.
 **Custo e limite:** Perde força depressa ao rasgar chuva pesada ou rajada de temporal de través. Despachar muitas cunhas sem pausar resseca a garganta e esvazia o fôlego antes de uma briga fechada.
 **Contramedida:** Abaixar-se atrás de uma pilha de barris de água salgada ou girar uma chapa de ferro de encontro à borda desvia o corte para cima. Encurtar o espaço correndo pelos lados mata o alcance longo.
 **Assinatura em cena:** Uma fita cinzenta e afiada rasga a calmaria com cheiro de ferro lavado em água fria. A brisa em cima das poças fica parada até a lâmina imaginária terminar de varrer o cais.
@@ -311,7 +311,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-035 — Rasgo de Proa a Popa
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 3 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Correndo de encontro à borda com a espada apontada para baixo, o veterano risca um sulco comprido de reiatsu pelas tábuas que solta cavilha, racha barraca de lona e sacode quem tenta ficar de pé sobre o convés. Na defesa de embarcação cercada, corta a linha de avanço inteira e obriga o bando rival a escolher um lado para pular.
+**Efeito:** Correndo de encontro à borda com a espada apontada para baixo, o veterano risca um sulco comprido de pressão espiritual pelas tábuas que solta cavilha, racha barraca de lona e sacode quem tenta ficar de pé sobre o convés. Na defesa de embarcação cercada, corta a linha de avanço inteira e obriga o bando rival a escolher um lado para pular.
 **Custo e limite:** O esforço exige corrida livre sem obstáculo e consome boa fatia da energia antes mesmo da colisão corpo a corpo. Em piso de pedra maciça, o rasgo apenas lasca a superfície e ricocheteia no braço.
 **Contramedida:** Atravessar uma âncora pequena ou rolar um barril cheio diante da ponta desvia o curso e faz o usuário perder a passada. Subir para o cordame livra os pés do tremor nas tábuas.
 **Assinatura em cena:** Uma cicatriz escura acende em fagulhas pálidas ao longo da madeira enquanto o chão vibra surdo sob as botas. Um aperto pesado toma o ouvido de quem fica de um lado e do outro da linha.
@@ -329,7 +329,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-037 — Chicote de Lascas Cinzentas
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Desatando a espada em segmentos presos por fios de reiatsu, o veterano açoita a largura de um canal ou o espaço entre dois veleiros, alcançando atiradores empoleirados em vergas altas. Quando recolhe a linha, o metal varre tudo de volta e deixa o cais coberto de remos partidos e corda solta.
+**Efeito:** Desatando a espada em segmentos presos por fios de pressão espiritual, o veterano açoita a largura de um canal ou o espaço entre dois veleiros, alcançando atiradores empoleirados em vergas altas. Quando recolhe a linha, o metal varre tudo de volta e deixa o cais coberto de remos partidos e corda solta.
 **Custo e limite:** A corrente esticada demora a retornar se algum segmento prender em viga ou gancho de guindaste, deixando o dono desprotegido perto do peito. O peso das peças cobra os músculos do ombro em poucos giros.
 **Contramedida:** Avançar por baixo da barriga do chicote enquanto ele ainda abre alcance coloca o rival cara a cara com o punho vazio. Enfiar uma barra pesada no vão da articulação emperra a volta das placas.
 **Assinatura em cena:** Um chocalhar áspero de metal solto rasga o ar acompanhado de pó metálico cinza que não se apaga com a brisa. A quietude abafa o berro dos marujos um segundo antes do estalo final.
@@ -338,7 +338,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-038 — Crescente de Brisa Partida
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Girando o corpo num único plano acima dos ombros, o guerreiro solta uma lâmina crescente de reiatsu tão larga quanto o portal de um armazém, derrubando mastros leves e apagando fileiras de atiradores. Em perseguição de mar aberto, alcança a popa de uma escuna vizinha e rasga o leme na altura do pino.
+**Efeito:** Girando o corpo num único plano acima dos ombros, o guerreiro solta uma lâmina crescente de pressão espiritual tão larga quanto o portal de um armazém, derrubando mastros leves e apagando fileiras de atiradores. Em perseguição de mar aberto, alcança a popa de uma escuna vizinha e rasga o leme na altura do pino.
 **Custo e limite:** Pede respiro profundo antes do giro e deixa as costas abertas se o rival saltar sobre a trajetória. Sob chuva grossa ou ventania de frente, a crescente se inclina e perde ponta antes de bater.
 **Contramedida:** Rolar de bruços colado à amurada faz o golpe passar alto sobre a cabeça sem causar dano grave. Erguer uma barreira sólida bem na linha da cintura absorve o centro e quebra o arco ao meio.
 **Assinatura em cena:** Um halo cinza-azulado desenha metade de uma lua fria sobre a espuma do mar, secando borrifo no ar. O estalo lembra vela mestra rasgando de ponta a ponta num golpe só de ventania.
@@ -347,7 +347,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-039 — Parada de Quilha Muda
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Encravando a ponta da espada nas tábuas, o espadachim espalha uma película espessa de reiatsu na madeira ao redor que ancora seu corpo contra onda alta, rajada de vento e tranco de aríete. Na borda de um navio em tempestade, sustenta a posição firme enquanto empurra de volta qualquer investida de frente.
+**Efeito:** Encravando a ponta da espada nas tábuas, o espadachim espalha uma película espessa de pressão espiritual na madeira ao redor que ancora seu corpo contra onda alta, rajada de vento e tranco de aríete. Na borda de um navio em tempestade, sustenta a posição firme enquanto empurra de volta qualquer investida de frente.
 **Custo e limite:** Enquanto o aço fica pregado no piso, o dono não pode perseguir ninguém nem defender o alto das costas com a própria folha. Retirar a lâmina às pressas pode quebrar a tábua presa sob a ponta.
 **Contramedida:** Dar a volta com calma e atirar ou arremessar pedra por trás força o abandono da âncora espiritual. Quebrar ou alagar a seção de madeira ao redor desfaz o apoio sem encostar no guerreiro.
 **Assinatura em cena:** O tabuado para de ranger num raio de vários passos e as gotas de chuva parecem assentar sem quicar perto da ponta. Um silêncio espesso envolve as botas, segurando o fôlego de quem chega perto.
@@ -383,7 +383,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-043 — Golpe de Dois Ecos
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** O lutador desfere um talho aparentemente simples que rasga primeiro o ferro e, um respiro atrasado, deixa estourar uma segunda onda de reiatsu dentro do mesmo corte. Escudos e couraças que seguraram a primeira pancada racham na segunda sem dar aviso ao braço que defende.
+**Efeito:** O lutador desfere um talho aparentemente simples que rasga primeiro o ferro e, um respiro atrasado, deixa estourar uma segunda onda de pressão espiritual dentro do mesmo corte. Escudos e couraças que seguraram a primeira pancada racham na segunda sem dar aviso ao braço que defende.
 **Custo e limite:** Precisa manter o braço inteiro alinhado até o segundo estouro, o que atrasa a transição para defesa nova. Errar a distância do primeiro golpe joga o eco inteiro no ar vazio e cansa os tendões do pulso.
 **Contramedida:** Afastar o corpo inteiro após aparar a primeira folha, sem confiar que o bloqueio encerrou o golpe, evita a onda atrasada. Bater forte no cotovelo do atacante entre as duas batidas corta a ligação.
 **Assinatura em cena:** O primeiro choque soa baixo e abafado, mas o ar estremece num segundo estalo bem dentro da fenda aberta. O ouvido dói como se alguém batesse sino rachado atrás do pescoço.
@@ -392,7 +392,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-044 — Muralha de Aço Vivo
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Girando a folha desperta à frente do peito em cadência fechada, o veterano ergue uma cortina de reiatsu densa que desvia balas, estilhaços de casco e até feixes espirituais vindos do barco inimigo. Permite cobrir o timoneiro ou o médico enquanto a embarcação atravessa um estreito vigiado.
+**Efeito:** Girando a folha desperta à frente do peito em cadência fechada, o veterano ergue uma cortina de pressão espiritual densa que desvia balas, estilhaços de casco e até feixes espirituais vindos do barco inimigo. Permite cobrir o timoneiro ou o médico enquanto a embarcação atravessa um estreito vigiado.
 **Custo e limite:** Segurar o giro contínuo trava as pernas quase no mesmo lugar e consome energia depressa em troca pesada. Uma fenda no compasso causada por escorregão abre espaço imediato direto no rosto.
 **Contramedida:** Não despejar tiros isolados no centro: atirar de cima da gávea ou atacar dois flancos ao mesmo tempo força a cortina a rachar. Derrubar a madeira sob o pé do defensor desfaz o eixo do escudo.
 **Assinatura em cena:** Um disco cinza-brilhante vibra diante da guarda com som constante de serra afiando pedra. As gotas de espuma que batem no arco viram neblina antes mesmo de encostar na madeira atrás.
@@ -401,7 +401,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-045 — Sino Partido no Convés
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 5 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Descarregando reiatsu contida por vários fôlegos numa estocada reta no vazio, o mestre cria uma onda seca de estrondo que atravessa paredes de cabine, parte vigas mestras e atinge todos os inimigos alinhados além da amurada. Serve para silenciar baterias fechadas atrás de portas grossas sem se expor na entrada.
+**Efeito:** Descarregando pressão espiritual contida por vários fôlegos numa estocada reta no vazio, o mestre cria uma onda seca de estrondo que atravessa paredes de cabine, parte vigas mestras e atinge todos os inimigos alinhados além da amurada. Serve para silenciar baterias fechadas atrás de portas grossas sem se expor na entrada.
 **Custo e limite:** O recuo empurra o ombro do espadachim vários palmos para trás e exige respiro longo antes de sacar outra vez. Se disparada de muito perto contra casco metálico, o eco volta forte contra o próprio tímpano.
 **Contramedida:** Abandonar a linha reta e abrir escotilhas laterais para vazar o estrondo reduz o estrago dentro das salas. Atirar ou avançar em diagonal enquanto o mestre segura a respiração impede o tiro.
 **Assinatura em cena:** A madeira da proa estala como sino de bronze partido enquanto uma bolha alva fura a névoa inteira. As velas de sebo do navio inteiro se apagam no exato instante da pancada seca.
@@ -437,7 +437,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-049 — Sentença da Maré Quebrada
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Esgrima de Fio Acordado · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** No auge do domínio da lâmina, o espadachim atravessa a linha de visão de uma frota com um talho de reiatsu pura que rasga a água ao meio e empurra barcos inteiros fora de rota antes de explodir em duas ondas. Derruba barreiras espirituais densas, parte escudos pesados e deixa o horizonte limpo para a travessia seguinte.
+**Efeito:** No auge do domínio da lâmina, o espadachim atravessa a linha de visão de uma frota com um talho de pressão espiritual pura que rasga a água ao meio e empurra barcos inteiros fora de rota antes de explodir em duas ondas. Derruba barreiras espirituais densas, parte escudos pesados e deixa o horizonte limpo para a travessia seguinte.
 **Custo e limite:** A execução exige calma absoluta e drena força física a ponto de deixar as pernas trêmulas após o encerramento. Qualquer vacilo na mira vira desperdício caro contra o oceano vazio.
 **Contramedida:** Pressionar o mestre antes que o pulso se alinhe ou sumir do eixo reto com manobra brusca de vela pode salvar o casco. Não há defesa de ferro comum que aguente o encontro frontal.
 **Assinatura em cena:** A brisa do alto para junto com as gaivotas, e um rasgo negro contornado de luz pálida desce calado até abrir a água. O estrondo só chega depois, comprimindo o ar dentro da cabine e calando o porto.
@@ -446,7 +446,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-050 — Estalo de Dedo no Sal
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 1 · rank: E · coleção: DOJOS_TECNICAS`
-**Efeito:** Murmurando uma sílaba curta, o aprendiz bate o polegar no médio e solta uma pipoca fina de reiatsu capaz de espantar rato de porão, acender pavio úmido ou cutucar o rosto de quem se aproxima demais. Não derruba ninguém forte, mas resolve briga de balcão e sinaliza aviso discreto no escuro.
+**Efeito:** Murmurando uma sílaba curta, o aprendiz bate o polegar no médio e solta uma pipoca fina de pressão espiritual capaz de espantar rato de porão, acender pavio úmido ou cutucar o rosto de quem se aproxima demais. Não derruba ninguém forte, mas resolve briga de balcão e sinaliza aviso discreto no escuro.
 **Custo e limite:** Perde efeito depois de poucos passos e desaparece por completo contra rajada forte de vento salgado. Estalar várias vezes em seguida deixa a ponta dos dedos dormente e vermelha.
 **Contramedida:** Ignorar a ardência rasa e manter o avanço firme desmonta o susto inicial. Uma manga grossa ou pano dobrado diante do rosto segura o estalo sem deixar marca.
 **Assinatura em cena:** Uma fagulha branca chia no meio do ar parado com cheiro leve de pederneira seca. O lampião da mesa balança um tanto enquanto o som lembra cascalho batendo em vidro.
@@ -464,16 +464,16 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-052 — Nó de Barbante Branco
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Apontando o indicador com o canto baixo, o praticante laça os tornozelos de quem corre pela prancha com um cordão fino de reiatsu que dá tranco e leva o fugitivo ao chão. Ajuda patrulheiros de cais a conter marujo briguento sem quebrar madeira nem machucar gente inocente.
+**Efeito:** Apontando o indicador com o canto baixo, o praticante laça os tornozelos de quem corre pela prancha com um cordão fino de pressão espiritual que dá tranco e leva o fugitivo ao chão. Ajuda patrulheiros de cais a conter marujo briguento sem quebrar madeira nem machucar gente inocente.
 **Custo e limite:** O fio não aguenta puxão violento de alguém muito forte e se desmancha se o conjurador desviar os olhos antes de fechar o verso. Em água funda ou areia solta, a laçada escorrega sem prender.
-**Contramedida:** Saltar no instante em que a voz começa a subir escapa do laço baixo. Passar uma faca embebida de reiatsu ou esfregar o tornozelo na quina viva de uma viga arrebenta a amarra.
+**Contramedida:** Saltar no instante em que a voz começa a subir escapa do laço baixo. Passar uma faca embebida de pressão espiritual ou esfregar o tornozelo na quina viva de uma viga arrebenta a amarra.
 **Assinatura em cena:** Um risco pálido rasteja entre as frestas das tábuas e enlaça a bota num aperto frio sem som de corda. As gaivotas pousadas na borda batem asa inquietas diante da pressão curta.
 **Quem usa:** Emi Yoshida e patrulheiros da Baía
 **Fonte:** criação do jogo
 
 ## DOJ-TEC-053 — Tábua de Vidro Ralo
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Erguendo a palma aberta depois de duas palavras rápidas, o iniciado forma uma chapa estreita de reiatsu diante do peito que desvia pedrada, dardo de madeira ou facada descuidada. Funciona bem como improviso de defesa quando a espada ainda está presa na bainha ou a mão esquerda segura um ferido.
+**Efeito:** Erguendo a palma aberta depois de duas palavras rápidas, o iniciado forma uma chapa estreita de pressão espiritual diante do peito que desvia pedrada, dardo de madeira ou facada descuidada. Funciona bem como improviso de defesa quando a espada ainda está presa na bainha ou a mão esquerda segura um ferido.
 **Custo e limite:** Quebra em estilhaços no encontro com ferro pesado ou golpe espiritual forte, devolvendo um choque desagradável no pulso. Não protege as pernas nem cobre ataques vindos do flanco aberto.
 **Contramedida:** Girar o golpe para a lateral ou chutar a canela enquanto a palma fica esticada passa direto pela chapa. Disparos contínuos racham o vidro espiritual bem antes de o verso recompor.
 **Assinatura em cena:** Uma placa translúcida vibra diante da roupa com reflexo opaco de água de poça. Quando o aço toca a face dela, soa um tinido agudo e a chama da candeia atrás encolhe.
@@ -482,7 +482,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-054 — Faísca de Breu Seco
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Entoando um verso curto de aquecimento, o oficial dispara uma borbulha morna de reiatsu que gruda em lona solta, barril de sebo ou rede seca e acende labareda curta que espalha fumaça clara. Em fuga por estreito, cria sinal no alto ou confunde batedores que seguem no encalço.
+**Efeito:** Entoando um verso curto de aquecimento, o oficial dispara uma borbulha morna de pressão espiritual que gruda em lona solta, barril de sebo ou rede seca e acende labareda curta que espalha fumaça clara. Em fuga por estreito, cria sinal no alto ou confunde batedores que seguem no encalço.
 **Custo e limite:** Contra chuva fechada ou madeira encharcada, a chama morre em fumaça cinza sem pegar fogo direito. Lançar sem fôlego firme pode chamuscar o punho da própria camisa.
 **Contramedida:** Abafar o ponto aceso com balde de água do mar ou pano molhado corta a labareda na hora. Dar passo lateral rápido tira o corpo da trajetória reta da bola quente.
 **Assinatura em cena:** Uma gota alaranjada atravessa o espaço deixando rastro de cinza pálida sem cheiro de óleo. O estalo seco na hora da saída faz o ouvido fechar leve por um instante.
@@ -500,7 +500,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-056 — Sopro de Cinza Quente
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Expirando com força ao fim de um canto ritmado, o veterano manda uma lufada quente de reiatsu em leque aberto que empurra abordadores para trás, arde os olhos e despeja poeira seca sobre a mira adversária. Ótimo para limpar a entrada de um corredor antes de recuar com a carga.
+**Efeito:** Expirando com força ao fim de um canto ritmado, o veterano manda uma lufada quente de pressão espiritual em leque aberto que empurra abordadores para trás, arde os olhos e despeja poeira seca sobre a mira adversária. Ótimo para limpar a entrada de um corredor antes de recuar com a carga.
 **Custo e limite:** Em área aberta contra vento de frente, a nuvem volta direta contra a própria cara do conjurador. Usar sem pausa resseca a língua e obriga a tossir feio antes de falar outro verso.
 **Contramedida:** Cobrir nariz e vista com gola molhada ou mergulhar baixo onde a lufada sobe menos espessa permite atravessar sem perder rumo. Bater na boca do conjurador antes do sopro desfaz a frase.
 **Assinatura em cena:** Uma onda morna e cinzenta sai sem fumaça preta, secando a espuma no rosto de quem encara a boca aberta. O calor estranho apaga lanterna fraca em vez de acender.
@@ -527,7 +527,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-059 — Chicote de Estalo Pálido
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Transformando o verso num comando seco, o conjurador alonga uma tira fina de reiatsu azul-clara que estala como relho sobre armas, lanternas e ombros do rival em distância média. Ótimo para castigar mãos que tentam puxar estopim de canhão ou derrubar o chapéu de um atirador sobre o mastro.
+**Efeito:** Transformando o verso num comando seco, o conjurador alonga uma tira fina de pressão espiritual azul-clara que estala como relho sobre armas, lanternas e ombros do rival em distância média. Ótimo para castigar mãos que tentam puxar estopim de canhão ou derrubar o chapéu de um atirador sobre o mastro.
 **Custo e limite:** O estalo fere mais pelo susto e pela queimadura fria do que pelo peso, raramente derrubando gente blindada. Se a ponta prender em madeira molhada, o retorno volta lento e deixa o braço descoberto.
 **Contramedida:** Avançar para cima do conjurador enquanto ele recolhe a linha encurta a distância onde o relho perde chicotada. Aparar com cabo grosso de remo desvia a fita sem deixar marca.
 **Assinatura em cena:** Uma linha luminosa rasga a meia-luz e estala com ruído seco que ecoa pelos tonéis da coberta. O ar no ponto atingido cheira a roupa molhada batida na pedra fria.
@@ -536,7 +536,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-060 — Arco de Três Pregos
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 3 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Cravando três gestos sucessivos no ar durante a recitação, o veterano dispara três hastes curtas de reiatsu que pregam a sombra ou a roupa do oponente numa viga, mastro ou tábua próxima. Em abordagens apertadas, deixa o rival imobilizado no canto enquanto o resto da guarnição trata da vela.
+**Efeito:** Cravando três gestos sucessivos no ar durante a recitação, o veterano dispara três hastes curtas de pressão espiritual que pregam a sombra ou a roupa do oponente numa viga, mastro ou tábua próxima. Em abordagens apertadas, deixa o rival imobilizado no canto enquanto o resto da guarnição trata da vela.
 **Custo e limite:** Precisa de uma parede ou tronco firme logo atrás da vítima para que a trava tenha onde apoiar. No meio do mar aberto ou contra inimigo agachado sem fundo próximo, a técnica vira apenas três cutucadas fracas.
 **Contramedida:** Girar o corpo de lado ou arrancar o manto antes da última haste bater solta a peça sem prender a carne. Atravessar a área em corrida rápida faz as pontas acertarem a madeira vazia.
 **Assinatura em cena:** Três faixas escuras com ponta brilhante riscam a parede em triângulo antes de silenciar o ruído em volta do alvo. A madeira por trás range como se levasse martelada de prego frio.
@@ -545,7 +545,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-061 — Roda de Fagulha Brava
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Girando os dois antebraços ao fechar o verso, o praticante arremessa um anel ardente de reiatsu que rola pelo convés derrubando barris, estourando barricadas leves e acendendo a borda de lonas secas. Nas docas estreitas, varre um grupo inteiro que tenta entrar em fila pela mesma passarela.
+**Efeito:** Girando os dois antebraços ao fechar o verso, o praticante arremessa um anel ardente de pressão espiritual que rola pelo convés derrubando barris, estourando barricadas leves e acendendo a borda de lonas secas. Nas docas estreitas, varre um grupo inteiro que tenta entrar em fila pela mesma passarela.
 **Custo e limite:** Se bater em viga curva ou monte irregular de carga, o anel salta fora de rumo e ameaça queimar o próprio cordame amigo. Exige pausa curta depois do arremesso para esfriar as palmas.
 **Contramedida:** Saltar de lado fora do corredor reto ou abrir uma escotilha à frente manda a roda direto para o fundo do porão. Uma rajada de água salgada tira metade do calor antes da colisão.
 **Assinatura em cena:** Um aro branco-azulado corre raspando o assoalho e deixando marcas secas onde a tinta descasca. O zunido lembra pedra de amolar rodando forte na calada da noite.
@@ -554,7 +554,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-062 — Gaiola de Vigas Frias
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Traçando uma cruz no peito durante um canto pausado, o oficial faz brotar do chão seis ripas rígidas de reiatsu que se fecham sobre o alvo como caixa de estivador. Segura piratas fortes, criaturas agitadas ou um companheiro tomado pelo pânico durante uma travessia tensa.
+**Efeito:** Traçando uma cruz no peito durante um canto pausado, o oficial faz brotar do chão seis ripas rígidas de pressão espiritual que se fecham sobre o alvo como caixa de estivador. Segura piratas fortes, criaturas agitadas ou um companheiro tomado pelo pânico durante uma travessia tensa.
 **Custo e limite:** Não aguenta pancadas contínuas de gente com energia espiritual bem acima da do conjurador. Se o piso inclinar brusco numa onda grande, as ripas racham no encaixe inferior e abrem fuga.
 **Contramedida:** Golpear sempre a junção superior onde as ripas se encontram desmonta a caixa muito mais rápido que empurrar os lados. Silenciar o recitador antes do último traço aborta a prisão inteira.
 **Assinatura em cena:** Hastes claras brotam das frestas da madeira com ruído de gelo quebrando e abafam o som de quem grita lá dentro. As lanternas próximas entortam a luz para dentro da estrutura.
@@ -563,7 +563,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-063 — Bote de Pressão em Linha
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Recitando um verso áspero e apontando as duas palmas juntas, o veterano dispara uma cunha comprimida de reiatsu que empurra botes leves fora da rota, arromba portas trancadas por trave e joga abordadores direto para o mar. Funciona bem quando o intento não é matar, mas livrar a borda do navio num piscar de olhos.
+**Efeito:** Recitando um verso áspero e apontando as duas palmas juntas, o veterano dispara uma cunha comprimida de pressão espiritual que empurra botes leves fora da rota, arromba portas trancadas por trave e joga abordadores direto para o mar. Funciona bem quando o intento não é matar, mas livrar a borda do navio num piscar de olhos.
 **Custo e limite:** Pede apoio firme nas pernas porque o recuo empurra o usuário para trás na mesma proporção do golpe. Atirar com vento forte de proa entorta a força e encurta o alcance útil.
 **Contramedida:** Largar o peso baixo agarrado à amurada reduz o empurrão e impede o banho forçado. Esquivar em diagonal ao ver as palmas se unirem deixa a pressão rasgando o mar vazio.
 **Assinatura em cena:** Um tambor invisível estoura entre as mãos abertas enquanto uma faixa grossa de ar trêmulo corre pelas pranchas. Os panos soltos no convés estalam para trás numa sacudida seca.
@@ -581,7 +581,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-065 — Lança de Fumaça Seca
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 4 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Entrecortando as sílabas em ritmo fechado, o mestre estira o braço e dispara um dardo longo de reiatsu escura que atravessa paredes de madeira, fura sacas de areia e atinge atiradores escondidos dentro do casario. No meio de batalha naval, perfura a cabine do leme de um lado ao outro sem depender de canhão.
+**Efeito:** Entrecortando as sílabas em ritmo fechado, o mestre estira o braço e dispara um dardo longo de pressão espiritual escura que atravessa paredes de madeira, fura sacas de areia e atinge atiradores escondidos dentro do casario. No meio de batalha naval, perfura a cabine do leme de um lado ao outro sem depender de canhão.
 **Custo e limite:** Se encurtar o verso para disparar na pressa, a lança perde a capacidade de furar madeira grossa e vira um golpe apenas superficial. O disparo revela de imediato a linha onde o conjurador está apoiado.
 **Contramedida:** Correr em linha quebrada e não confiar em abrigo de tábua fina escapa do eixo reto do dardo. Interpor placa espessa de chumbo ou balde cheio de salmoura densa detém a ponta pela metade.
 **Assinatura em cena:** Uma seta cinza-escura fura o nevoeiro deixando cheiro forte de madeira tostada sem chama nenhuma. O som lembra folha de zinco rasgada depressa bem perto do ouvido.
@@ -608,7 +608,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-068 — Trovão de Sílaba Única
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Condensando um verso inteiro numa palavra só cuspida com força, o praticante desata uma explosão cilíndrica de reiatsu azul-branca que arranca corrimãos, desmonta caixas de artilharia e joga inimigos de guarda alta direto para o convés inferior. Resolve cercos apertados quando não há tempo para recitar uma reza comprida.
+**Efeito:** Condensando um verso inteiro numa palavra só cuspida com força, o praticante desata uma explosão cilíndrica de pressão espiritual azul-branca que arranca corrimãos, desmonta caixas de artilharia e joga inimigos de guarda alta direto para o convés inferior. Resolve cercos apertados quando não há tempo para recitar uma reza comprida.
 **Custo e limite:** O esforço agride as cordas vocais e deixa a garganta rouca e dolorida, impedindo novo uso rápido. A onda é curta demais para atingir embarcações afastadas além do comprimento da prancha.
 **Contramedida:** Ler o enchimento do peito antes do grito e girar para trás de uma viga grossa quebra o impacto central. Uma defesa bem fechada sobre o tronco suporta o empurrão sem soltar a arma.
 **Assinatura em cena:** Um silêncio duro antecede a palavra curta, logo seguido por clarão seco que abafa o mar por alguns respiros. Fica no ar cheiro de sal queimado e um tinido alto nos ouvidos vizinhos.
@@ -626,7 +626,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-070 — Fecho de Quilha e Arame
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 5 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Entoando um selo solene sobre um casco inteiro, o veterano amarra o navio adversário ao próprio mar com malhas espessas de reiatsu que travam o leme, pesam a popa e impedem qualquer manobra de fuga. Em perseguição de frota ou captura de contrabandistas, transforma uma fragata rápida em prancha parada esperando abordagem.
+**Efeito:** Entoando um selo solene sobre um casco inteiro, o veterano amarra o navio adversário ao próprio mar com malhas espessas de pressão espiritual que travam o leme, pesam a popa e impedem qualquer manobra de fuga. Em perseguição de frota ou captura de contrabandistas, transforma uma fragata rápida em prancha parada esperando abordagem.
 **Custo e limite:** Requer contato visual contínuo com o casco e fôlego largo durante todo o fechamento do canto. Se o mar ficar agitado demais ou a embarcação bater contra rocha, as malhas partem em estalos secos.
 **Contramedida:** Rasgar a superfície ao redor com lâmina espiritual ou jogar âncoras com carga para cortar as cordas invisíveis sob a linha d'água liberta o casco. Atacar o navio do conjurador cancela o foco.
 **Assinatura em cena:** Faixas claras descem das amuradas até furar a espuma sem espirrar gota nenhuma. O mar em torno do casco fica chapado como mesa de pedra, segurando até o balanço natural da onda.
@@ -653,7 +653,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-073 — Caixão de Chumbo Frio
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** Desenhando uma caixa fechada no ar através de cântico longo, o mestre encerra um alvo poderoso ou uma bateria inteira dentro de paredes espessas de reiatsu negra que esmagam o ar lá dentro e rasgam aço com pura pressão. Em confrontos de topo em alto-mar, neutraliza o chefe rival num golpe só mesmo sob cobertura pesada.
+**Efeito:** Desenhando uma caixa fechada no ar através de cântico longo, o mestre encerra um alvo poderoso ou uma bateria inteira dentro de paredes espessas de pressão espiritual negra que esmagam o ar lá dentro e rasgam aço com pura pressão. Em confrontos de topo em alto-mar, neutraliza o chefe rival num golpe só mesmo sob cobertura pesada.
 **Custo e limite:** O verso demorado expõe o conjurador sem movimento e leva quase toda a reserva espiritual ao encerramento. Se o inimigo quebrar a primeira face antes do fecho completo, o golpe inteiro desaba sem efeito.
 **Contramedida:** Não deixar o conjurador respirar livre: atirar fumaça, quebrar o piso ou arremessar lâmina antes da última linha impede o caixão de fechar. Força bruta bem focada num único canto ainda consegue abrir brecha.
 **Assinatura em cena:** Chapas escuras nascem nos quatro cantos da vítima fechando a luz por completo com ruído metálico profundo. O mar abaixo baixa um palmo sob o peso bruto e o cheiro de sal cede a ar frio.
@@ -662,7 +662,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-074 — Canto que Apaga o Porto
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Versos de Barreira e Estalo · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** Liberando uma cadeia antiga de versos proibidos sem pular uma única pausa, o mestre cobre uma enseada larga com pulso contínuo de reiatsu capaz de calar velas, rachar cascos alinhados e apagar chamas e sinais espirituais em cadeia. Em disputa final de baía, transforma uma batalha caótica em terreno silencioso sob o domínio absoluto da sua própria mão.
+**Efeito:** Liberando uma cadeia antiga de versos proibidos sem pular uma única pausa, o mestre cobre uma enseada larga com pulso contínuo de pressão espiritual capaz de calar velas, rachar cascos alinhados e apagar chamas e sinais espirituais em cadeia. Em disputa final de baía, transforma uma batalha caótica em terreno silencioso sob o domínio absoluto da sua própria mão.
 **Custo e limite:** Deixa o usuário à beira do desmaio ao término do verso e queima o ar em volta até faltar fôlego até para quem está ao lado. Não pode ser mantida quando ferimentos graves cortam o compasso do pulmão.
 **Contramedida:** A única saída real é cortar a recitação cedo com ataque coordenado de vários pontos ou sair da baía inteira antes da última estrofe. Qualquer barco longe da borda ainda escapa do aperto mais fundo.
 **Assinatura em cena:** Todas as lanternas da costa e dos barcos encolhem e apagam em fileira enquanto o som da rebentação some por inteiro. Um peso seco toma o ouvido de todo mundo e a névoa congela parada em cima da água.
@@ -671,7 +671,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-075 — Troca de Pé na Prancha
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 1 · rank: E · coleção: DOJOS_TECNICAS`
-**Efeito:** Soltando um empurrão breve de reiatsu sob o arco do pé, o aprendiz troca o lugar dos calcanhares e desliza meio passo para fora da linha de uma paulada ou de um jato de água suja. Ajuda bastante sobre a prancha estreita de desembarque onde um passo atrapalhado manda o novato direito para a baía.
+**Efeito:** Soltando um empurrão breve de pressão espiritual sob o arco do pé, o aprendiz troca o lugar dos calcanhares e desliza meio passo para fora da linha de uma paulada ou de um jato de água suja. Ajuda bastante sobre a prancha estreita de desembarque onde um passo atrapalhado manda o novato direito para a baía.
 **Custo e limite:** A manobra rende bem menos quando a madeira tá encharcada de limo ou cheia de escamas de peixe. Forçar a troca de pés carregando baú pesado desequilibra os joelhos e rasga o sapato.
 **Contramedida:** Golpear largo na horizontal em vez de apontar estocada reta pega o alvo mesmo após o desvio curto. Jogar sal grosso ou graxa na passarela transforma o truque em queda certa.
 **Assinatura em cena:** Um sopro seco sai da sola da bota levantando um fiapo de poeira para o lado contrário do salto. A chama do lampião encostado no píer dá uma piscada curta junto ao estalo.
@@ -689,7 +689,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-077 — Salto de Borda Seca
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Apoiando o calcanhar na amurada, o praticante descarrega reiatsu para baixo e alcança o convés de um bote encostado ou o beiral de um armazém baixo sem usar corda. Em fuga apressada de patrulha de porto, cruza o vão escuro entre embarcações antes que alguém solte a âncora.
+**Efeito:** Apoiando o calcanhar na amurada, o praticante descarrega pressão espiritual para baixo e alcança o convés de um bote encostado ou o beiral de um armazém baixo sem usar corda. Em fuga apressada de patrulha de porto, cruza o vão escuro entre embarcações antes que alguém solte a âncora.
 **Custo e limite:** Pede apoio rígido na borda; amurada podre ou lona frouxa afunda no instante do impulso e rouba metade do salto. O pouso duro machuca os tornozelos se o chão abaixo tiver caixote solto.
 **Contramedida:** Vigiar a linha da borda e erguer um remo ou vara no ponto exato do salto interrompe a descida no ar. Ampliar o vão de água entre os barcos obriga o fugitivo a nadar em vez de pular.
 **Assinatura em cena:** A madeira da borda da embarcação dá um estalo oco e seca o borrifo em volta da bota antes de o corpo subir. Um vento curto empurra a capa para cima e some sem deixar eco.
@@ -707,7 +707,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-079 — Avanço de Tábua Muda
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Amaciando a descida do peso com uma camada fina de reiatsu nas solas, o discípulo percorre alguns passos até o inimigo sem fazer as tábuas velhas rangerem sob a bota. Numa vigília noturna em trapiche de madeira, permite chegar perto do vigia antes que o grito de alarme acorde o navio.
+**Efeito:** Amaciando a descida do peso com uma camada fina de pressão espiritual nas solas, o discípulo percorre alguns passos até o inimigo sem fazer as tábuas velhas rangerem sob a bota. Numa vigília noturna em trapiche de madeira, permite chegar perto do vigia antes que o grito de alarme acorde o navio.
 **Custo e limite:** Não apaga ruído de ferro batendo na cintura, respiração forte nem estalo de osso no joelho. Se a tábua estiver solta por completo, o peso ainda faz ela bater na viga de baixo.
 **Contramedida:** Espalhar cacos de concha, pedrisco seco ou sininhos de barbante pelo chão entrega qualquer pisada leve. Patrulhas em dupla vigiando sempre as costas um do outro cortam o ganho da chegada quieta.
 **Assinatura em cena:** O assoalho engole cada pisada num silêncio anormal, enquanto o pó miúdo não sobe junto às botas. Quem está encostado na amurada sente apenas um leve aperto nos ouvidos logo atrás.
@@ -734,7 +734,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-082 — Passada Rasa na Maré
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Espalhando uma chapa fina de reiatsu sob as solas em movimento acelerado, o usuário corre alguns passos por cima da água rasa do cais ou da espuma perto da praia sem afundar. Bom para contornar uma barricada de porto quando o único caminho livre fica logo ao lado das estacas molhadas.
+**Efeito:** Espalhando uma chapa fina de pressão espiritual sob as solas em movimento acelerado, o usuário corre alguns passos por cima da água rasa do cais ou da espuma perto da praia sem afundar. Bom para contornar uma barricada de porto quando o único caminho livre fica logo ao lado das estacas molhadas.
 **Custo e limite:** Não aguenta parada nem caminhada lenta: se o pé hesitar um segundo, a água engole a canela até o joelho. Onda alta ou redemoinho de maré rompe a chapa espiritual sob a sola imediatamente.
 **Contramedida:** Disparar um arpão ou estilhaço na superfície da água logo à frente quebra a tensão da passada. Esperar o corredor retornar ao cais firme deixa ele sem fôlego e fácil de encurralar.
 **Assinatura em cena:** Anéis curtos e claros abrem-se sobre a superfície sem erguer espuma alta atrás dos passos. A água fica mansa e parada num corredor fino que dura só o instante da travessia.
@@ -770,7 +770,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-086 — Vulto Falso no Barril
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Ao arrancar do ponto onde estava, o corredor deixa presa uma casquinha fina de reiatsu com seu formato parado junto às caixas, ganhando um respiro precioso enquanto já circula atrás do oponente. Em brigas de rua ou convés apertado, engana até veteranos apressados que batem com tudo no vazio.
+**Efeito:** Ao arrancar do ponto onde estava, o corredor deixa presa uma casquinha fina de pressão espiritual com seu formato parado junto às caixas, ganhando um respiro precioso enquanto já circula atrás do oponente. Em brigas de rua ou convés apertado, engana até veteranos apressados que batem com tudo no vazio.
 **Custo e limite:** O vulto não se mexe, não respira nem aguenta luz muito clara que entrega o contorno vazio logo de cara. Criar cópias demais em sequência exaure as pernas e embota a visão periférica.
 **Contramedida:** Esquecer a aparência por um instante e ouvir a direção real do peso nas tábuas denuncia onde o inimigo surgiu. Um jato largo de areia ou água desmancha a forma vazia sem esforço.
 **Assinatura em cena:** A figura que ficou para trás tem contorno pálido e faz as chamas ao redor apagarem devagar antes de desfazer em névoa. Um frio seco belisca a nuca de quem já está sendo contornado.
@@ -824,7 +824,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-092 — Ponta de Agulha no Ar
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Trote de Salto Curto · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Condensando reiatsu em pequena almofada invisível logo debaixo da sola, o veterano apoia o pé no próprio ar vazio para dar outro impulso acima das velas ou mudar de direção longe do chão. Em combate entre barcos afastados, cruza vãos largos por cima dos mastros sem nunca pisar na água.
+**Efeito:** Condensando pressão espiritual em pequena almofada invisível logo debaixo da sola, o veterano apoia o pé no próprio ar vazio para dar outro impulso acima das velas ou mudar de direção longe do chão. Em combate entre barcos afastados, cruza vãos largos por cima dos mastros sem nunca pisar na água.
 **Custo e limite:** Cada apoio aéreo exige gasto pesado de energia e só sustenta o corpo por uma fração mínima antes de ceder. Chuva de vento forte empurra o saltador fora da rota se o núcleo perder firmeza.
 **Contramedida:** Cobrir o espaço alto com rajadas de flechas, redes ou disparos espirituais impede a troca de direção segura. Pressionar a aterrissagem com fogo ou obstáculo obriga o mestre a gastar ainda mais força no alto.
 **Assinatura em cena:** Pequenos anéis claros estalam e encolhem sob os calcanhares no vazio, vibrando como gotas caídas numa superfície de ferro. A calmaria breve aperta o ouvido de quem olha de baixo para cima.
@@ -1121,7 +1121,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-125 — Soco de Nó de Osso
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 1 · rank: E · coleção: DOJOS_TECNICAS`
-**Efeito:** Espremendo reiatsu áspera para fora dos nós dos dedos, o aprendiz engrossa a pele da mão com uma crosta branca dura que racha madeira fina e dobra caneca de lata em briga de balcão. Na abordagem curta de cais, substitui soco inglês sem pesar no bolso nem deixar rastro de ferro na mão.
+**Efeito:** Espremendo pressão espiritual áspera para fora dos nós dos dedos, o aprendiz engrossa a pele da mão com uma crosta branca dura que racha madeira fina e dobra caneca de lata em briga de balcão. Na abordagem curta de cais, substitui soco inglês sem pesar no bolso nem deixar rastro de ferro na mão.
 **Custo e limite:** A crosta dói e repuxa a junta se a mão continuar fechada por muito tempo. Acertar chapa grossa ou pedra maciça racha a cobertura branca e deixa o dedo sangrando fácil.
 **Contramedida:** Aparar com cabo de vassoura ou desviar para trás fora da linha do punho evita o osso duro. Manter distância com vara ou remo tira o ganho da pancada curta.
 **Assinatura em cena:** Os nós da mão estalam secos como seixos raspando e ficam pálidos por um segundo antes do baque. O cheiro de cal e ar morno sobe leve ao redor do punho.
@@ -1139,7 +1139,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-127 — Borda Dura no Antebraço
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Correndo reiatsu firme sob a pele da manga, o praticante endurece o lado externo do antebraço o bastante para aparar porrete, facão curto ou chute seco sem quebrar o osso. Numa escaramuça em taverna cheia de gente, funciona como escudo rápido enquanto a outra mão prepara o revide.
+**Efeito:** Correndo pressão espiritual firme sob a pele da manga, o praticante endurece o lado externo do antebraço o bastante para aparar porrete, facão curto ou chute seco sem quebrar o osso. Numa escaramuça em taverna cheia de gente, funciona como escudo rápido enquanto a outra mão prepara o revide.
 **Custo e limite:** Protege apenas uma faixa estreita e fica mole quando o golpe chega com peso espiritual acima do próprio limite. Insistir no endurecimento deixa vergões duros e doloridos quando a camada baixa.
 **Contramedida:** Trocar o golpe para as costelas ou puxar a perna de apoio ignora a defesa do braço. Acertar duas pancadas seguidas no mesmo osso acaba rachando a dureza e quebrando a postura.
 **Assinatura em cena:** A pele ao longo do osso ganha brilho opaco e seco, soltando som de madeira batendo em pedra ao receber o aço. A maresia perto do cotovelo parece ficar parada e morna.
@@ -1148,7 +1148,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-128 — Arranhão de Unha Fria
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Afinando a pressão nas pontas dos dedos, o lutador risca uma rasgada curta de reiatsu que rasga vela enrolada, abre barriga de saco de carga e deixa corte ardente no ombro de quem se aproxima sem guarda. Ótima opção para quem perdeu a arma na água e ainda precisa segurar a prancha do navio.
+**Efeito:** Afinando a pressão nas pontas dos dedos, o lutador risca uma rasgada curta de pressão espiritual que rasga vela enrolada, abre barriga de saco de carga e deixa corte ardente no ombro de quem se aproxima sem guarda. Ótima opção para quem perdeu a arma na água e ainda precisa segurar a prancha do navio.
 **Custo e limite:** Alcança apenas quem está bem colado e quase não entra em couro curtido nem em cota de ferro. Forçar a mão contra ferro maciço lasca a ponta dos dedos e atrasa a pegada em cordas.
 **Contramedida:** Vestir braçadeira firme ou manter o rival além do alcance do braço com um arpão curto corta o estrago. Segurar o pulso na saída do golpe fecha os dedos sem deixar a palma abrir.
 **Assinatura em cena:** Riscos pálidos saltam curtos diante das unhas enquanto o ar solta um sibilo seco de lixa em osso. A chama de qualquer vela próxima inclina afastando-se da mão.
@@ -1157,7 +1157,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-129 — Pisada de Duna Curta
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 1 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Batendo o pé firme nas tábuas com reiatsu bruta, o guerreiro solta uma sacudida seca que balança barris vazios, esparrama areia e faz quem pisa perto perder o equilíbrio por um átimo. Em duelo de trapiche apertado, quebra a mira de quem tenta atirar ou aparar de pé firme.
+**Efeito:** Batendo o pé firme nas tábuas com pressão espiritual bruta, o guerreiro solta uma sacudida seca que balança barris vazios, esparrama areia e faz quem pisa perto perder o equilíbrio por um átimo. Em duelo de trapiche apertado, quebra a mira de quem tenta atirar ou aparar de pé firme.
 **Custo e limite:** A vibração some logo após alguns palmos e perde força quase inteira sobre pedra maciça ou piso alagado. Bater forte demais em tábua podre afunda o próprio pé no vão do porão.
 **Contramedida:** Pular um instante antes do baque ou manter os joelhos flexionados e soltos anula a perda de prumo. Aproveitar o apoio perdido na descida da bota para empurrar o ombro derruba o autor.
 **Assinatura em cena:** Um baque seco e oco sobe pelos pés como se o chão cedesse um pouco antes de firmar. Fios de pó branco erguem-se do estrado e pousam lentos de volta.
@@ -1175,7 +1175,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-131 — Esfera Rasa de Garganta
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Juntando energia bruta na boca ou na palma, o praticante cospe uma bala pequena de reiatsu que voa reta até partir tábuas leves, estourar caixas e acertar vigias na amurada vizinha. Mais veloz que um tiro grande e carregada de calor seco, resolve embates curtos quando não dá tempo de sacar.
+**Efeito:** Juntando energia bruta na boca ou na palma, o praticante cospe uma bala pequena de pressão espiritual que voa reta até partir tábuas leves, estourar caixas e acertar vigias na amurada vizinha. Mais veloz que um tiro grande e carregada de calor seco, resolve embates curtos quando não dá tempo de sacar.
 **Custo e limite:** A bola perde força além de um convés de distância e não derruba porta grossa nem escudo reforçado. Disparar várias sem respiro resseca o peito e queima a palma aberta.
 **Contramedida:** Girar o tronco fora da linha reta ou segurar uma tampa pesada de barril diante do corpo bloqueia a esfera inteira. Atacar logo quando a luz pequena acende na boca interrompe o disparo.
 **Assinatura em cena:** Um clarão rubro-claro nasce breve e dispara com estalo seco de chicote curto. A fumaça branca que sai cheira a pedra esquentada ao sol da tarde.
@@ -1195,14 +1195,14 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
 **Efeito:** Reunindo energia espessa no tronco inteiro, o guerreiro veste costelas e ombros com uma camada opaca rígida que aguenta tiros de pistola comum, pauladas e golpes rasos de sabre enquanto continua andando para frente. Permite abrir caminho num corredor estreito sem recuar diante de fogo leve.
 **Custo e limite:** Pesada e rígida, trava parte do giro da cintura e rouba fôlego se mantida por vários minutos corridos. A proteção deixa cabeça, pescoço e pernas expostos a ataques bem mirados.
-**Contramedida:** Abandonar o centro do peito e focar golpes baixos nos tornozelos ou no queixo desmancha o avanço. Lâminas carregadas de reiatsu concentrada racham a placa e deixam a carne sem defesa.
+**Contramedida:** Abandonar o centro do peito e focar golpes baixos nos tornozelos ou no queixo desmancha o avanço. Lâminas carregadas de pressão espiritual concentrada racham a placa e deixam a carne sem defesa.
 **Assinatura em cena:** O peito estala baixo enquanto uma luz leitosa recobre o tecido e deixa o ar ao redor mais quente e parado. Um silêncio denso segura o som das balas leves que batem sem entrar.
 **Quem usa:** Bento Cinza e guardas das dunas
 **Fonte:** criação do jogo
 
 ## DOJ-TEC-134 — Arremesso de Farpa Óssea
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 2 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Arrancando lascas rígidas formadas sobre a própria palma, o praticante atira três espinhos pálidos de reiatsu que cravam em mastros, travam cordames e rasgam a perna de quem tenta fugir pela passarela. Serve como surpresa útil depois de um bloqueio corpo a corpo para punir quem recua rindo.
+**Efeito:** Arrancando lascas rígidas formadas sobre a própria palma, o praticante atira três espinhos pálidos de pressão espiritual que cravam em mastros, travam cordames e rasgam a perna de quem tenta fugir pela passarela. Serve como surpresa útil depois de um bloqueio corpo a corpo para punir quem recua rindo.
 **Custo e limite:** Cada farpa sai curta e perde pontaria sob rajada forte de vento lateral. Criar demais de uma vez arranha a palma e queima os dedos até o fim da luta.
 **Contramedida:** Girar uma prancha de madeira ou usar o próprio mastro como abrigo absorve os espinhos sem risco. Avançar rápido colado ao guerreiro impede o movimento largo de arremesso.
 **Assinatura em cena:** Estalos secos acompanham a saída das três hastes brancas que zunem baixo pelo ar salgado. O pavio da vela sobre a mesa dobra para o lado em que as farpas passaram.
@@ -1211,7 +1211,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-135 — Uivo que Racha Barril
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 3 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Enchendo o peito de pressão bruta, o veterano solta um berro rasgado de reiatsu que explode em cone à sua frente, derrubando pilhas de barris, estourando vidraças de cabine e desconcertando o passo de quem tenta investir em grupo. Em beco ou porão fechado, o eco devolve confusão geral à guarnição rival.
+**Efeito:** Enchendo o peito de pressão bruta, o veterano solta um berro rasgado de pressão espiritual que explode em cone à sua frente, derrubando pilhas de barris, estourando vidraças de cabine e desconcertando o passo de quem tenta investir em grupo. Em beco ou porão fechado, o eco devolve confusão geral à guarnição rival.
 **Custo e limite:** O esforço agride fortemente a garganta e deixa o guerreiro sem voz firme para comandar o bando depois. Em alto-mar aberto com ventania forte, o cone se perde antes de atingir o outro convés.
 **Contramedida:** Cobrir os ouvidos com as palmas e enfiar-se atrás de viga grossa quebra o impacto da voz. Investir pelas costas enquanto o tórax ainda recolhe o fôlego cala o uivo cedo demais.
 **Assinatura em cena:** O ar na frente da boca entorta em anéis brancos enquanto o barulho das ondas afunda sob o rugido rouco. Toda lanterna próxima apaga ou treme forte com o sopro áspero.
@@ -1220,7 +1220,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-136 — Rajada Rubra de Palma
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Esticando a mão aberta até reunir uma bola brilhante escarlate na palma, o guerreiro dispara um feixe grosso de reiatsu que cruza o vão entre embarcações, rompe amuradas de carvalho e arremessa grupos de marujos pelos ares. Em escaramuça naval rápida, funciona como peça de artilharia que nunca falha por pólvora molhada.
+**Efeito:** Esticando a mão aberta até reunir uma bola brilhante escarlate na palma, o guerreiro dispara um feixe grosso de pressão espiritual que cruza o vão entre embarcações, rompe amuradas de carvalho e arremessa grupos de marujos pelos ares. Em escaramuça naval rápida, funciona como peça de artilharia que nunca falha por pólvora molhada.
 **Custo e limite:** O brilho crescendo na palma denuncia bem antes para onde vai o tiro e expõe o braço sem defesa. Disparar sem descanso esgota energia velozmente e deixa a mão quente e dormente.
 **Contramedida:** Saltar de lado antes que o zunido suba escapa da faixa grossa do jato. Espadachins fortes conseguem fender o feixe de encontro ao fio e jogar a força para as laterais sobre a água.
 **Assinatura em cena:** Uma esfera vermelha vibra agudo entre os dedos esticados até romper o ar num risco largo e cego. O mar abaixo borbulha leve e toda chama da proa encolhe no disparo.
@@ -1238,7 +1238,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-138 — Passo Rasgado no Areial
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Explodindo reiatsu bruta sob as botas em vez de deslizar calado, o veterano dispara em arranque áspero que atravessa areia solta, tábuas quebradas e até poças rasas sem perder embalo nem derrapar. Bom para fechar distância em cima de arqueiros que se escondem atrás de terreno ruim esperando desacelerar o rival.
+**Efeito:** Explodindo pressão espiritual bruta sob as botas em vez de deslizar calado, o veterano dispara em arranque áspero que atravessa areia solta, tábuas quebradas e até poças rasas sem perder embalo nem derrapar. Bom para fechar distância em cima de arqueiros que se escondem atrás de terreno ruim esperando desacelerar o rival.
 **Custo e limite:** O estalo alto do arranque avisa toda a praça onde o salto começou e queima as panturrilhas depressa. Curvas fechadas em meio ao impulso são difíceis e podem lançar o dono contra o mastro.
 **Contramedida:** Em vez de tentar segurar a corrida, esperar no eixo certo e dar um passo oblíquo faz o guerreiro passar reto e perder a posição. Estender correntes baixas entre pilares transforma o salto em queda pesada.
 **Assinatura em cena:** Um estrondo abafado explode na partida levantando nuvem grossa de poeira e água salgada antes do corpo riscar o ar. O vento deslocado abana lonas e apaga velas pelo caminho inteiro.
@@ -1274,7 +1274,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-142 — Couraça de Osso Novo
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Revestindo o corpo inteiro com placas grossas e articuladas de reiatsu dura, o guerreiro ignora tiros de mosquete, cortes leves e estilhaços de casco durante uma investida direta através da linha de fogo inimiga. Em abordagem de navio armado, lidera a tomada da ponte sem perder ritmo mesmo sob chuva de aço.
+**Efeito:** Revestindo o corpo inteiro com placas grossas e articuladas de pressão espiritual dura, o guerreiro ignora tiros de mosquete, cortes leves e estilhaços de casco durante uma investida direta através da linha de fogo inimiga. Em abordagem de navio armado, lidera a tomada da ponte sem perder ritmo mesmo sob chuva de aço.
 **Custo e limite:** O esforço contínuo resseca a pele e esgota o fôlego muito depressa, transformando a defesa em fardo quando a luta estica. Deixa a energia exposta em torno das juntas onde as placas dobram.
 **Contramedida:** Recusar o choque direto e acertar repetidamente as dobras do joelho e da axila racha a couraça mais cedo. Forçar o guerreiro a gastar energia correndo em círculos esgota o tempo da camada dura.
 **Assinatura em cena:** Uma malha opaca branca estala sobre ombros, braços e pernas como armadura viva de calcário. As chamas próximas perdem calor e ficam retas como se o ar tivesse endurecido.
@@ -1292,7 +1292,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-144 — Vaga Seca de Impacto
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Cravando ambos os punhos no chão do convés ou na água rasa da doca, o mestre lança uma onda de reiatsu opaca que viaja por baixo da superfície até arrebentar barcos leves, soltar âncoras e derrubar tropas inteiras da linha de frente. Desmonta barricadas sólidas sem precisar tocá-las com os próprios ombros.
+**Efeito:** Cravando ambos os punhos no chão do convés ou na água rasa da doca, o mestre lança uma onda de pressão espiritual opaca que viaja por baixo da superfície até arrebentar barcos leves, soltar âncoras e derrubar tropas inteiras da linha de frente. Desmonta barricadas sólidas sem precisar tocá-las com os próprios ombros.
 **Custo e limite:** Em terreno rochoso muito irregular ou de cascalho solto, a força se espalha para os lados e perde alcance. O tranco nas juntas deixa os punhos inchados e duros de fechar por um bom tempo.
 **Contramedida:** Subir em vigas, cordas ou mastros tira o corpo do caminho da onda que corre no piso. Atacar o mestre no ar enquanto ele abaixa para tocar o convés interrompe a descarga antes de partir.
 **Assinatura em cena:** A superfície do cais ondula seca como areia movida por terremoto até estourar num estrondo opaco. As lamparinas penduradas nas cabines saltam para cima e morrem sem fumaça.
@@ -1319,7 +1319,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-147 — Trovão de Máscara Aberta
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 5 · rank: S · coleção: DOJOS_TECNICAS`
-**Efeito:** Liberando uma camada pálida sobre o rosto e deixando a reiatsu bruta correr livre pelos membros, o mestre ganha força física assustadora e velocidade áspera capaz de rachar cascos blindados com os punhos e estilhaçar defesas espirituais com um único chute. Em duelo final no convés, atropela qualquer guarda hesitante.
+**Efeito:** Liberando uma camada pálida sobre o rosto e deixando a pressão espiritual bruta correr livre pelos membros, o mestre ganha força física assustadora e velocidade áspera capaz de rachar cascos blindados com os punhos e estilhaçar defesas espirituais com um único chute. Em duelo final no convés, atropela qualquer guarda hesitante.
 **Custo e limite:** A fúria áspera encurta a paciência e torna difícil manter plano fino ou parar antes do exagero. Quando a camada facial se quebra por desgaste, o cansaço pesado abate os músculos e deixa o corpo vulnerável.
 **Contramedida:** Alongar a luta à distância, forçando saltos e golpes vazios atrás de fumaça ou obstáculo, acaba estourando o tempo curto da liberação. Nunca aceitar troca de soco colada ao peito enquanto a máscara dura.
 **Assinatura em cena:** Um estalo áspero fecha os traços sob uma placa clara enquanto o ar em volta engrossa quente e seco como forno de barro. Até o estandarte do mastro principal cai parado sob a pressão dura.
@@ -1337,7 +1337,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-149 — Juízo do Osso Frio
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Quebra da Carranca Branca · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** No cume da escola, o mestre junta toda a densidade fria da sua reiatsu numa descarga vertical esmagadora que afunda um píer de pedra, desmancha ondas altas e quebra escudos maciços de topo como se fossem giz seco. Decide uma disputa de capitães numa só pancada muda que para o porto inteiro.
+**Efeito:** No cume da escola, o mestre junta toda a densidade fria da sua pressão espiritual numa descarga vertical esmagadora que afunda um píer de pedra, desmancha ondas altas e quebra escudos maciços de topo como se fossem giz seco. Decide uma disputa de capitães numa só pancada muda que para o porto inteiro.
 **Custo e limite:** Deixa os pulmões queimados e as pernas pesadas como ferro após a descarga, impedindo nova ofensiva prolongada. Falhar o cálculo do ponto exato desperdiça energia colossal contra água e pedra vazia.
 **Contramedida:** Jamais encarar o encontro no eixo central: espalhar o bando, sair da zona da sombra antes da queda e cansar o mestre até o limite do corpo são as únicas rotas de sobrevivência.
 **Assinatura em cena:** Uma coluna opaca branca apaga toda a luz em torno e seca as nuvens acima da baía antes de cair sem ruído. A água recua em círculo fundo, e um aperto gélido cala todos os vigias da costa.
@@ -1346,7 +1346,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-150 — Punho do Dedal de Cobre
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 1 · rank: E · coleção: DOJOS_TECNICAS`
-**Efeito:** Despertando a memória de anos de costura presa num dedal gasto, o aprendiz endurece a ponta do dedo médio com uma pontinha de reiatsu escura que fura couro duro, solta prego frouxo e dá peteleco doído na mão de ladrão de banca. Serve bem em feira movimentada para abrir caminho ou defender o bolso sem chamar atenção de patrulha.
+**Efeito:** Despertando a memória de anos de costura presa num dedal gasto, o aprendiz endurece a ponta do dedo médio com uma pontinha de pressão espiritual escura que fura couro duro, solta prego frouxo e dá peteleco doído na mão de ladrão de banca. Serve bem em feira movimentada para abrir caminho ou defender o bolso sem chamar atenção de patrulha.
 **Custo e limite:** A proteção cobre somente a falange e falha logo que a ponta esbarra em ferro pesado ou aço espiritual. Se a pessoa esquecer ou largar o dedal numa mesa, a técnica some inteira até pegá-lo de volta.
 **Contramedida:** Bater no pulso aberto ou derrubar o objeto miúdo da mão encerra o truque na hora. Uma luva grossa de trabalho absorve o toque pequeno sem deixar marca.
 **Assinatura em cena:** Um reflexo acobreado fosco envolve o dedo enquanto o ar bem ao lado fica parado e morno. Um estalinho seco acompanha cada batida leve no balcão ou no pano.
@@ -1391,7 +1391,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-155 — Chave que Tranca Gongo
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 2 · rank: D · coleção: DOJOS_TECNICAS`
-**Efeito:** Girando uma chave velha presa a um fio no ar diante do ouvido, o praticante espalha uma película muda de reiatsu sobre fechadura, trava ou sino de aviso, impedindo que qualquer pancada faça barulho forte por alguns respiros. Em entrada discreta de porão ou depósito de carga, cala o alarme antes de arrombar a porta.
+**Efeito:** Girando uma chave velha presa a um fio no ar diante do ouvido, o praticante espalha uma película muda de pressão espiritual sobre fechadura, trava ou sino de aviso, impedindo que qualquer pancada faça barulho forte por alguns respiros. Em entrada discreta de porão ou depósito de carga, cala o alarme antes de arrombar a porta.
 **Custo e limite:** Não segura um grito humano nem apaga o som de uma parede inteira caindo. Exige foco contínuo girando a peça nos dedos; parar o movimento devolve o barulho ao mundo imediatamente.
 **Contramedida:** Bater diretamente em outra peça fora da cobertura pequena ou vigiar a tranca com olhos atentos denuncia a invasão sem depender de ouvido. Cortar o fio que segura a chave acaba com o truque.
 **Assinatura em cena:** Os dentes gastos do metal soltam uma vibração miúda que parece chupar o som para dentro do punho fechado. Um silêncio espesso pousa nas tábuas ao redor do trinco por momentos.
@@ -1436,7 +1436,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-160 — Martelo da Bigorna Velha
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 3 · rank: C · coleção: DOJOS_TECNICAS`
-**Efeito:** Acordando o suor de décadas num cabo velho de martelo ou malho de carpinteiro, o praticante descarrega uma pancada de reiatsu que afunda chapas de ferro, racha rodas de carroça e abre fenda nas portas maciças do depósito. Em abordagens a navio blindado, vira ferramenta de combate e conserto bruto ao mesmo tempo.
+**Efeito:** Acordando o suor de décadas num cabo velho de martelo ou malho de carpinteiro, o praticante descarrega uma pancada de pressão espiritual que afunda chapas de ferro, racha rodas de carroça e abre fenda nas portas maciças do depósito. Em abordagens a navio blindado, vira ferramenta de combate e conserto bruto ao mesmo tempo.
 **Custo e limite:** Exige espaço amplo para embalar o braço e pesa demais se usado seguido contra gente veloz que salta para fora da rota. Uma rachadura antiga no cabo de madeira ameaça abrir ainda mais com cada uso.
 **Contramedida:** Entrar bem colado antes do arco completo descer impede a cabeça do martelo de ganhar velocidade. Desviar para o flanco aberto expõe as costelas inteiras ao contra-ataque rápido.
 **Assinatura em cena:** O cabo gasto ganha um brilho grosso de brasa fria que vibra até o osso do ombro antes da batida surda. O eco lembra martelada firme dentro de casco vazio em estaleiro calado.
@@ -1445,7 +1445,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-161 — Guarda-Chuva de Ferrugem
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Abrindo um guarda-chuva rasgado preso a lembranças antigas, o veterano estende o pano em cúpula de reiatsu que desvia tiros, estilhaços de madeira e jatos de energia vindos do alto, enquanto o cabo reforçado apara ataques curtos. Bom para proteger feridos ou escoltar gente importante em cais descoberto sob chuva de tiros.
+**Efeito:** Abrindo um guarda-chuva rasgado preso a lembranças antigas, o veterano estende o pano em cúpula de pressão espiritual que desvia tiros, estilhaços de madeira e jatos de energia vindos do alto, enquanto o cabo reforçado apara ataques curtos. Bom para proteger feridos ou escoltar gente importante em cais descoberto sob chuva de tiros.
 **Custo e limite:** As varetas antigas entortam se levarem duas pancadas de artilharia seguidas e exigem pausa para aprumar. Vento lateral forte tenta arrancar a peça da mão como vela solta de mastro.
 **Contramedida:** Atacar sempre por baixo da aba aberta ou contornar pelas costas onde o pano não fecha o ângulo. Bater com golpe pesado de cima diretamente na ponteira quebra o eixo inteiro da arma.
 **Assinatura em cena:** O tecido remendado fica liso como tampa de aço escuro enquanto a chuva para de tamborilar em cima dele. O ar debaixo da copa fica calado e seco mesmo no temporal.
@@ -1463,7 +1463,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-163 — Avental de Fio Grosso
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 3 · rank: B · coleção: DOJOS_TECNICAS`
-**Efeito:** Vestindo o avental sujo de oficina ou cozinha e enchendo a trama de reiatsu compacta, o artesão resiste a estilhaços de casco, brasas, facadas de raspão e até chibatadas de energia sem perder agilidade nos braços. Excelente para quem precisa lutar no meio do convés em chamas ou segurar o timão sob ataque direto.
+**Efeito:** Vestindo o avental sujo de oficina ou cozinha e enchendo a trama de pressão espiritual compacta, o artesão resiste a estilhaços de casco, brasas, facadas de raspão e até chibatadas de energia sem perder agilidade nos braços. Excelente para quem precisa lutar no meio do convés em chamas ou segurar o timão sob ataque direto.
 **Custo e limite:** A proteção cobre apenas a frente do corpo, deixando cabeça, braços descobertos e costas livres para quem contornar. Calor extremo por tempo longo aquece demais o pano preso contra o peito.
 **Contramedida:** Fintar pela frente para fazer o artesão travar e então girar para atacar as costas desprotegidas. Golpes finos de estocada concentrada ainda acham espaço para atravessar a trama grossa.
 **Assinatura em cena:** O couro ou pano gasto adquire contorno opaco e denso que segura as faíscas sem acender nem deixar cheiro de queimado. Um peso firme parece prender a barra da vestimenta no chão.
@@ -1490,7 +1490,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-166 — Escudo da Taberna Antiga
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 4 · rank: A · coleção: DOJOS_TECNICAS`
-**Efeito:** Derramando toda a afeição acumulada num tampo velho de mesa, porta ou placa de estalagem, o mestre ergue uma muralha espessa de reiatsu escura que barra balas de canhão leves, arpões pesados e cortes espirituais de veteranos. Abre abrigo sólido no meio do cais aberto para proteger um bando inteiro enquanto a retirada fecha.
+**Efeito:** Derramando toda a afeição acumulada num tampo velho de mesa, porta ou placa de estalagem, o mestre ergue uma muralha espessa de pressão espiritual escura que barra balas de canhão leves, arpões pesados e cortes espirituais de veteranos. Abre abrigo sólido no meio do cais aberto para proteger um bando inteiro enquanto a retirada fecha.
 **Custo e limite:** O peso espiritual dessa memória cansa o braço rápido e reduz a corrida a poucos passos lentos. Se um golpe bruto demais abrir fenda no tampo querido, o choque emocional abala o foco do dono junto.
 **Contramedida:** Não desperdiçar tiros de frente no centro duro: flanquear com gente rápida ou bater por cima e por baixo acha as beiras sem proteção. Prolongar o cerco até o desgaste dobrar o braço abre a defesa inteira.
 **Assinatura em cena:** Um clarão escuro corre pelas manchas e riscos da madeira antes de o ar engrossar como cortina de chumbo à frente. Os disparos que batem ali caem surdos, quase sem estilhaço.
@@ -1553,7 +1553,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 
 ## DOJ-TEC-173 — Fortaleza de Coisa Gasta
 `original: sim · sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · escola: Vínculo de Talismã Caseiro · estágio: 5 · rank: SS · coleção: DOJOS_TECNICAS`
-**Efeito:** Canalizando sua alma inteira para dentro de um objeto querido do navio ou do lar, o mestre cobre uma embarcação completa ou um trapiche com uma trama espessa de reiatsu que devolve parte do choque de bombardeios pesados e segura firme a estrutura mesmo quando a madeira abaixo range partida. Sustenta a tripulação inteira através de cercos desesperados no oceano.
+**Efeito:** Canalizando sua alma inteira para dentro de um objeto querido do navio ou do lar, o mestre cobre uma embarcação completa ou um trapiche com uma trama espessa de pressão espiritual que devolve parte do choque de bombardeios pesados e segura firme a estrutura mesmo quando a madeira abaixo range partida. Sustenta a tripulação inteira através de cercos desesperados no oceano.
 **Custo e limite:** Forçar o laço acima do limite ameaça rachar para sempre a peça estimada, levando o poder inteiro embora junto com o adorno. Drena a energia quase até o fundo e deixa o dono exausto após poucos minutos.
 **Contramedida:** Prolongar o cerco de longe para gastar o vínculo sem enfrentar o contra-impacto ou encontrar o objeto fonte para arrancá-lo da guarda resolve sem confronto frontal. Pancadas constantes numa mesma rachadura apressam a quebra.
 **Assinatura em cena:** Cada risco, costura e prego da estrutura acende em luz quente e opaca enquanto o ar fora dela engrossa pesado. O ouvido pesa numa calmaria funda e toda tocha próxima aponta para o centro.

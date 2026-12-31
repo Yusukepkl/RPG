@@ -8,7 +8,7 @@
 - **Votos Vinculantes (`Shibari`)** trocam risco e restrição por poder; `[adaptação]` quebrar o próprio voto desliga a técnica ligada a ele por um tempo.
 - **Lampejo Negro (`Clarão de Breu`)** amplifica o golpe num microssegundo raro (ninguém usa à vontade); **Técnica Reversa** gera Energia Positiva para curar e destruir maldições.
 - **Expansão de Domínio (`Ryōiki Tenkai`)** é o auge: ergue barreira com acerto garantido, mas gasta reserva colossal e esgota a técnica ao fechar.
-- `[adaptação]` Maldições são intocáveis a Chakra elemental, Logia sem Haki, Alquimia e aço comum; **Haki e Reiatsu** as vencem com vantagem.
+- `[adaptação]` Maldições são intocáveis a Alento elemental, Logia sem Haki, Alquimia e aço comum; **Haki e Pressão Espiritual** as vencem com vantagem.
 - **Restrição Celestial** de energia zero (apenas dois casos históricos) dá corpo de aço e ignora barreiras e a maioria dos domínios.
 - A Marinha contrata exorcistas às escondidas porque soldados comuns não enxergam o que ataca suas patrulhas em portos amaldiçoados.
 
@@ -69,8 +69,8 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 ## Quem afeta quem — Maldições, Barreiras e Anulações
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Jujutsu Kaisen Wiki:
 
-- **Maldições (`Maldição`):** **invisíveis e intocáveis** para quem não tem Espírito, Vital, Arcano ou Maldição `[adaptação]`. **Haki e Reiatsu (`Espírito`) vencem maldições com vantagem** `[adaptação]`. **Nen, Ki e Respiração (`Vital`)** e **Mana (`Arcano`)** alcançam maldições **em parte** `[adaptação]`. **Energia Positiva (Técnica Reversa)** desintegra corpos de espíritos amaldiçoados.
-- **O que não toca maldições `[adaptação]`:** Ninjutsu elemental (Chakra), Logias sem Haki, Alquimia, Paramecia comum, aço comum e Arsenal sem selo passam direto sem ferir — exigem **aço consagrado** (Ferro Negro), **forja solar** (Respiração), **selos ocultistas** (Detetives) ou **Selo Shinobi (`Fūinjutsu`)** para conter ou ferir em parte.
+- **Maldições (`Maldição`):** **invisíveis e intocáveis** para quem não tem Espírito, Vital, Arcano ou Maldição `[adaptação]`. **Haki e Pressão Espiritual (`Espírito`) vencem maldições com vantagem** `[adaptação]`. **Aura, Energia Vital e Respiração (`Vital`)** e **Mana (`Arcano`)** alcançam maldições **em parte** `[adaptação]`. **Energia Positiva (Técnica Reversa)** desintegra corpos de espíritos amaldiçoados.
+- **O que não toca maldições `[adaptação]`:** Ninjutsu elemental (Alento), Logias sem Haki, Alquimia, Paramecia comum, aço comum e Arsenal sem selo passam direto sem ferir — exigem **aço consagrado** (Ferro Negro), **forja solar** (Respiração), **selos ocultistas** (Detetives) ou **Selo dos Clãs (`Fūinjutsu`)** para conter ou ferir em parte.
 - **Expansão de Domínio:** o acerto garantido atravessa defesas comuns, mas cede a técnicas antidomínio, a um Domínio mais refinado ou a ataque externo na casca.
 - **Restrição Celestial (energia zero):** atravessa barreiras sem alarme e não é reconhecida pelo acerto garantido da maioria dos domínios fechados; ainda precisa de Ferramenta Amaldiçoada ou aço consagrado para exorcizar maldições.
 - **Outras anulações `[adaptação]`:** **Voto quebrado** desliga a técnica ligada a ele por um tempo; **Kairouseki, água do mar e Anti-Magia não desligam Energia Amaldiçoada**. Demônios, apóstolos e homúnculos de outras culturas seguem a mesma vulnerabilidade das maldições.
@@ -104,7 +104,7 @@ Nos portos fechados do Mar do Oeste e nas ilhas próximas ao Portal do Inferno, 
 
 O vestuário combina sobriedade monástica e praticidade portuária: uniformes escuros de botão fechado, sandálias ou botas de borracha silenciosas, luvas grossas para mexer em relíquias antigas e pequenas caixas de incenso presas à cintura. Nas mesas simples dos conventos e hospedarias, servem-se caldos claros de legumes com gengibre, bolinhos de trigo cozidos no vapor, chá preto bem forte para atravessar turnos noturnos e conservas secas para patrulhas no nevoeiro.
 
-O idioma dos portos usa cautelas curtas: diz-se 'véu baixo' para noite tranquila, 'barulho demais' para lugar onde a maldição está crescendo e 'tributo pago' para voto cumprido. As sete subculturas sustentam três zonas perigosas de alta ameaça: a Cratera de Shibuya, as Tumbas da Estrela Caída e a Colônia dos Jogos Sombrios. Na regra do mundo, quem quebra um voto vinculante perde a técnica ligada a ele por um tempo; Haki e Reiatsu alcançam maldições com vantagem, enquanto força elemental pura não as toca.
+O idioma dos portos usa cautelas curtas: diz-se 'véu baixo' para noite tranquila, 'barulho demais' para lugar onde a maldição está crescendo e 'tributo pago' para voto cumprido. As sete subculturas sustentam três zonas perigosas de alta ameaça: a Cratera de Shibuya, as Tumbas da Estrela Caída e a Colônia dos Jogos Sombrios. Na regra do mundo, quem quebra um voto vinculante perde a técnica ligada a ele por um tempo; Haki e Pressão Espiritual alcançam maldições com vantagem, enquanto força elemental pura não as toca.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Jujutsu Kaisen Wiki:

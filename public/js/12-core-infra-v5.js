@@ -2282,7 +2282,7 @@
     }),
     Object.freeze({
       id: 'artes_marciais_ki',
-      label: 'Ilhas-Templo de Disciplina & Ki (Tradição Dragon Ball)',
+      label: 'Ilhas-Templo de Disciplina & Energia Vital (Tradição Dragon Ball)',
       cultureMatch: /ki|arte marcial|brawler|punho|torneio|templo|ermit/i,
       origin: 'Escolas marciais de cais e penhascos que rejeitam atalhos e treinam impacto físico puro.',
       trait: 'Faixas surradas de linho, treino sob maré pesada e leitura instintiva de intenção em combate.',

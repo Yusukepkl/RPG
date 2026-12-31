@@ -572,8 +572,8 @@
       { name: 'Brief da narradora V2 íntegro', ok: brief.locksIntact && !!brief.islandName },
       { name: 'Coerência de cena (sem mortos vivos / Manopla 1/1)', ok: coh.ok },
       { name: 'Catálogo de frutas (350+)', ok: typeof FRUITS_CATALOG !== 'undefined' && FRUITS_CATALOG.length >= 350 },
-      { name: 'Catálogo de jutsus (3000+)', ok: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000 },
-      { name: 'Catálogo Jujutsu (120+)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 },
+      { name: 'Catálogo de técnicas de selo (3000+)', ok: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000 },
+      { name: 'Catálogo de feitiçaria (120+)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 },
       { name: 'Poderes universais (60+)', ok: typeof UNIVERSAL_POWERS_4 !== 'undefined' && UNIVERSAL_POWERS_4.length >= 60 },
       { name: 'Vozes pt-BR (1.050+)', ok: typeof VOICE_LIBRARY_PTBR !== 'undefined' && VOICE_LIBRARY_PTBR.length >= 1052 },
       { name: 'Tripulações Supernova (10)', ok: safeArray(state.supernovaCrews).filter(c => c && !c.player).length === 10 }

@@ -406,7 +406,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Longe da luz das raízes solares, lanternas roxas iluminam barracas de lona densa onde mercadores do Novo Mundo, homens-peixe exilados e caçadores trocam pérolas raras, mapas de corrente e informação quente. O silêncio aqui é caro: cada mesa tem vigia próprio e ninguém senta de costas pra entrada da bolha.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece) dividindo espaço com Guildas de Caçadores & Contratos (Hunter x Hunter — Nen). Por ficar fora da jurisdição direta do Palácio Real, a bolha virou entreposto neutro de contratos caros entre os dois lados da Linha Vermelha.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece) dividindo espaço com Guildas de Caçadores & Contratos (Hunter x Hunter — Aura). Por ficar fora da jurisdição direta do Palácio Real, a bolha virou entreposto neutro de contratos caros entre os dois lados da Linha Vermelha.
 
 **Quem manda.** O Síndico das Pérolas Negras cobra comissão de 10% sobre qualquer negócio e contrata caçadores de aura pra garantir que ninguém saque arma dentro do mercado.
 
@@ -416,9 +416,9 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Cícero**, carregador de baús blindados. Quer quitar a dívida do barco que perdeu tentando subir pro Novo Mundo sem Ponteiro de Rota de três agulhas. Segredo: decorou a combinação do cofre de um cliente distraído.
 3. **Lia**, garçonete de caldo de lula. Quer conseguir um novo Ponteiro de Rota de três pontas pro irmão navegador. Segredo: escuta negócios de capitães de recompensa alta e vende pistas soltas pros caçadores.
 
-**Com poder.** **Hélio "Corvo-d'Água" Amaral** · Especialista/Caçador · Nen (estágio 4, En adaptado à umidade e Emissão) · rank A. Caçador licenciado que cobra segurança do mercado e vende pistas reais do Novo Mundo; sente qualquer pessoa escondida a trinta metros mesmo no breu.
+**Com poder.** **Hélio "Corvo-d'Água" Amaral** · Especialista/Caçador · Aura (estágio 4, En adaptado à umidade e Emissão) · rank A. Caçador licenciado que cobra segurança do mercado e vende pistas reais do Novo Mundo; sente qualquer pessoa escondida a trinta metros mesmo no breu.
 
-**Conflito.** Um leilão relâmpago botou à venda um Ponteiro de Rota de três agulhas calibrado pro Novo Mundo junto com o segredo de rota de um navio desaparecido, mas dois compradores armados querem levar o lote sem pagar. Entrar no lance seca o tesouro; tomar à força fora da bolha acende caçada de Nen no meio do oceano.
+**Conflito.** Um leilão relâmpago botou à venda um Ponteiro de Rota de três agulhas calibrado pro Novo Mundo junto com o segredo de rota de um navio desaparecido, mas dois compradores armados querem levar o lote sem pagar. Entrar no lance seca o tesouro; tomar à força fora da bolha acende caçada de Aura no meio do oceano.
 
 **Boato no porto.** Corre entre os compradores que um médico de fogo que regenera ferida no Novo Mundo anda procurando remédios raros — e que o preço das cartas náuticas subiu desde que a Marinha endureceu o cerco na ilha judicial.
 **História (lore nova):**
@@ -439,7 +439,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Na beira exata onde o fundo do mar despenca pro breu total, uma bolha estreita cerca um pequeno templo de pedra salgada cercado por sinos submersos que nunca tocam sem motivo. Vultos colossais de Reis do Mar passam devagar do lado de fora da membrana, olhando sem atacar quem respeita o silêncio do lugar.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece) junto de Dojôs da Lâmina Espiritual (Bleach — Reiatsu). Os sinos e o mosteiro abissal foram erguidos pra acalmar o peso das almas de centenas de tripulações implodidas na descida e evitar que o medo agite os Reis do Mar da fossa.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece) junto de Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual). Os sinos e o mosteiro abissal foram erguidos pra acalmar o peso das almas de centenas de tripulações implodidas na descida e evitar que o medo agite os Reis do Mar da fossa.
 
 **Quem manda.** O Abade-Espadachim do Recife guarda os sinos e oferece abrigo de uma noite a navios feridos; quem grita, dispara tiro ou despeja sangue fora da bolha é expulso na hora pro escuro.
 
@@ -449,7 +449,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 2. **Nair**, tecelã de mortalhas de alga. Quer costurar o nome de cada barco perdido nas faixas do templo antes de perder a vista. Segredo: guarda a bandeira rasgada de um bando antigo que desapareceu tentando achar uma rota secreta pro Inferno.
 3. **Davi**, aprendiz de lanterna. Quer vencer o medo da escuridão lá fora da bolha. Segredo: notou que os Reis do Mar andam nadando mais inquietos pro lado norte desde o começo da semana.
 
-**Com poder.** **Mestre Kenji Kurokawa** · Combatente/Espadachim · Reiatsu (estágio 4, Shikai silenciosa que dissipa choque e acalma pressão) · rank A. Espadachim calado que largou as guerras do Novo Mundo pra guardar a fossa; uma única descarga da lâmina dele apaga lanternas e faz até veterano ajoelhar antes de sacar arma.
+**Com poder.** **Mestre Kenji Kurokawa** · Combatente/Espadachim · Pressão Espiritual (estágio 4, Shikai silenciosa que dissipa choque e acalma pressão) · rank A. Espadachim calado que largou as guerras do Novo Mundo pra guardar a fossa; uma única descarga da lâmina dele apaga lanternas e faz até veterano ajoelhar antes de sacar arma.
 
 **Conflito.** Um capitão desesperado com o casco furado tentou disparar canhão pra espantar um Rei do Mar perto da bolha, agitando a água e ameaçando rasgar a membrana do templo inteiro. Acalmar a situação e rebocar o navio sem barulho custa esforço e parte da resina reserva; fugir na correria deixa o templo desprotegido e acorda um predador colossal no rastro do casco.
 
@@ -597,17 +597,17 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Ditado local:** "Palavra quebrada na tenda não tem segunda chance."
 **Subcultura:** Povos Alados das Ilhas do Céu
 **Clima:** Vento seco entre árvores gigantes e névoa espessa protegendo as trilhas escondidas
-**Vizinhos e rotas:** Passagem alta rumo à Torre do Vazio e aos mirantes dos monges de Ki
+**Vizinhos e rotas:** Passagem alta rumo à Torre do Vazio e aos mirantes dos monges de Energia Vital
 **Rivalidades:** Guerreiros orgulhosos ainda resistem a acordos que diluam a memória do sino antigo
 
 ## atlas-torre-do-vazio-e-do-templo-celeste — Torre do Vazio e do Templo Celeste
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
-**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 
 **Aparência.** Acima até das ilhas-nuvem comuns, uma torre finíssima de pedra branca sustenta um platô redondo de azulejo claro, palmeiras imóveis e silêncio quase absoluto. O ar é tão rarefeito que qualquer civil despreparado precisa sentar a cada dez passos pra não escurecer a vista.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — controle fino de espírito, voo, rajadas limpas e regeneração do povo verde). É o ponto mais alto de meditação do céu inteiro, onde apenas quem limpa a mente e domina o próprio fôlego aguenta ficar de pé.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — controle fino de espírito, voo, rajadas limpas e regeneração do povo verde). É o ponto mais alto de meditação do céu inteiro, onde apenas quem limpa a mente e domina o próprio fôlego aguenta ficar de pé.
 
 **Quem manda.** Os guardiões do templo decidem quem sobe o último lance da torre; política de pirata, bandeira de Marinha e dinheiro do Mar Azul não compram nem um copo d'água aqui em cima.
 
@@ -617,9 +617,9 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Jorel**, aprendiz curandeiro do povo verde. Quer fortalecer seu dom de cura pra aliviar ferimentos que remédio comum não fecha. Segredo: sente uma pressão estranha vindo do setor distante onde o mar encontra a fenda vermelha.
 3. **Mestre Karin**, gato ancião da torre intermediária. Quer cultivar suas sementes raras em paz e testar se quem escala a torre tem paciência de verdade. Segredo: só entrega uma semente inteira quando vê que a pessoa não vai desperdiçá-la por vaidade.
 
-**Com poder.** **Zaren (obra: Dragon Ball)** · Especialista/Mestre · Ki (estágio 5, rajada focalizada, voo, extensão corporal e regeneração) · rank SS. Guerreiro austero de braços cruzados que mede caráter em três segundos de silêncio; treina apenas quem aguenta disciplina real e despacha arrogantes de volta pro Mar Branco sem levantar a voz.
+**Com poder.** **Zaren (obra: Dragon Ball)** · Especialista/Mestre · Energia Vital (estágio 5, rajada focalizada, voo, extensão corporal e regeneração) · rank SS. Guerreiro austero de braços cruzados que mede caráter em três segundos de silêncio; treina apenas quem aguenta disciplina real e despacha arrogantes de volta pro Mar Branco sem levantar a voz.
 
-**Conflito.** Dois lutadores do Novo Mundo escalaram a torre exigindo sementes curativas pra uma guerra particular lá embaixo, ameaçando destruir os jardins da plataforma intermediária. Ajudar a expulsar os invasores exige aguentar pressão de Ki acima do limite comum; tentar barganhar com eles pra evitar luta irrita o mestre do templo e fecha as portas da torre pra tripulação por tempo indefinido.
+**Conflito.** Dois lutadores do Novo Mundo escalaram a torre exigindo sementes curativas pra uma guerra particular lá embaixo, ameaçando destruir os jardins da plataforma intermediária. Ajudar a expulsar os invasores exige aguentar pressão de Energia Vital acima do limite comum; tentar barganhar com eles pra evitar luta irrita o mestre do templo e fecha as portas da torre pra tripulação por tempo indefinido.
 
 **Boato no porto.** Quem desceu da torre jura que lá de cima dá pra ver o oceano inteiro curvar num arco só — e que, muito ao longe, a fenda rubra parece um furo escuro na pele do mundo.
 **História (lore nova):**
@@ -669,11 +669,11 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 ## atlas-mirante-das-pedras-flutuantes — Mirante das Pedras Flutuantes
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
-**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 
 **Aparência.** Dezenas de lajes de pedra escura boiam devagar no meio de um anel de nuvens baixas, presas umas às outras por correntes grossas que rangem com o vento. Plataformas de madeira foram pregadas nos rochedos onde lutadores saltam de pedra em pedra no silêncio da manhã.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — equilíbrio corporal, salto aéreo e controle de centro de gravidade). O ar fino e o chão instável punem quem briga pesado ou sem controle de respiração, atraindo artistas marciais em retiro.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — equilíbrio corporal, salto aéreo e controle de centro de gravidade). O ar fino e o chão instável punem quem briga pesado ou sem controle de respiração, atraindo artistas marciais em retiro.
 
 **Quem manda.** Nenhum governador manda nas pedras; a regra é o código seco do dojô suspenso: quem derruba alguém pro abismo de propósito perde direito de pouso em toda a ilha.
 
@@ -683,9 +683,9 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Yumi**, cozinheira do refeitório suspenso. Quer conseguir arroz e sal do Mar Azul sem precisar pagar três vezes o valor pros atravessadores. Segredo: guarda remédio forte pro mestre, que esconde uma dor antiga nas costelas.
 3. **Beto**, discípulo de primeiro ano. Quer conseguir cruzar três pedras seguidas sem usar corda de segurança. Segredo: fugiu de uma dívida de jogo no Mar do Norte e morre de medo de caçador de recompensas subir atrás dele.
 
-**Com poder.** **Mestre Hakuji do Ar Fino** · Combatente/Lutador · Ki (estágio 4, passo aéreo curto, absorção de queda e palma de onda limpa) · rank A. Velho magro de barba amarrada que luta de olhos fechados pra não se distrair com o balanço das pedras; derruba brutamontes usando o próprio peso do adversário contra o ar vazio.
+**Com poder.** **Mestre Hakuji do Ar Fino** · Combatente/Lutador · Energia Vital (estágio 4, passo aéreo curto, absorção de queda e palma de onda limpa) · rank A. Velho magro de barba amarrada que luta de olhos fechados pra não se distrair com o balanço das pedras; derruba brutamontes usando o próprio peso do adversário contra o ar vazio.
 
-**Conflito.** Um grupo de caçadores de recompensas subiu de balão pra arrastar Beto de volta ao Mar Azul e ameaça cortar a corrente da pedra do refeitório se ninguém entregar o rapaz. Defender o mirante exige luta tensa sobre pedras móveis com risco de queda no vazio; entregar o discípulo evita o combate, mas quebra o código de hospitalidade e fecha o treino de Ki do mestre.
+**Conflito.** Um grupo de caçadores de recompensas subiu de balão pra arrastar Beto de volta ao Mar Azul e ameaça cortar a corrente da pedra do refeitório se ninguém entregar o rapaz. Defender o mirante exige luta tensa sobre pedras móveis com risco de queda no vazio; entregar o discípulo evita o combate, mas quebra o código de hospitalidade e fecha o treino de Energia Vital do mestre.
 
 **Boato no porto.** Viajantes comentam que as pedras só flutuam aqui porque a ilha inteira gira em cima de uma veia antiga de cristal de âmbar escondida no fundo do mar de nuvens.
 **História (lore nova):**
@@ -735,11 +735,11 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 ## atlas-nuvem-tempestade-do-trovao-calado — Nuvem-Tempestade do Trovão Calado
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
-**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 
 **Aparência.** Um banco espesso de nuvem chumbo gira lento em volta de um rochedo negro onde relâmpagos brancos riscam o céu sem fazer barulho nenhum. O cheiro de metal quente domina o ar e a bússola gira descontrolada antes mesmo da âncora tocar o chão.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball) somados a Haki celeste de alta resistência. Só quem reveste o corpo com disciplina espiritual ou Ki aguenta a carga estática constante sem ter o coração parado pela descarga silenciosa da tempestade.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball) somados a Haki celeste de alta resistência. Só quem reveste o corpo com disciplina espiritual ou Energia Vital aguenta a carga estática constante sem ter o coração parado pela descarga silenciosa da tempestade.
 
 **Quem manda.** Ninguém constrói cidade aqui; um pequeno posto avançado de sentinelas vigia o olho da tormenta pra impedir que piratas saqueiem o metal magnetizado do centro e acordem a nuvem inteira.
 
@@ -749,7 +749,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Vera**, observadora de raios. Quer registrar o ciclo exato das descargas mudas pra provar que a tempestade segue um relógio antigo. Segredo: desconfia que existe um artefato enterrado no centro que suga o som dos trovões.
 3. **Caio**, carregador de lanternas de vidro grosso. Quer cumprir seu mês de contrato no posto e nunca mais pisar num lugar sem som. Segredo: ouviu passos perto do farol de cobre numa noite em que toda a equipe estava dentro do abrigo.
 
-**Com poder.** **Sentinela-Mestre Raiden Koga** · Vigia/Sentinela · Ki (estágio 4, absorção e desvio de descarga elétrica + passo veloz) · rank S. Veterano silencioso cheio de cicatrizes finas de raio nos antebraços; segura a fronteira da tormenta sozinho e testa qualquer visitante medindo se a postura aguenta o primeiro estalo do ar sem recuar.
+**Com poder.** **Sentinela-Mestre Raiden Koga** · Vigia/Sentinela · Energia Vital (estágio 4, absorção e desvio de descarga elétrica + passo veloz) · rank S. Veterano silencioso cheio de cicatrizes finas de raio nos antebraços; segura a fronteira da tormenta sozinho e testa qualquer visitante medindo se a postura aguenta o primeiro estalo do ar sem recuar.
 
 **Conflito.** Uma expedição pirata do Novo Mundo entrou no olho da tempestade usando correntes de aço pra arrancar o núcleo metálico enterrado no centro, fazendo os raios mudos se espalharem em direção às ilhas vizinhas. Ajudar Raiden a interromper a extração exige combate duro debaixo de chuva estática com desgaste físico alto; aproveitar a brecha pra coletar metal magnetizado enriquece o estoque do navio, mas transforma a tempestade inteira num perigo mortal pro retorno ao Mar Azul.
 
@@ -872,7 +872,7 @@ Códex: `ANT-04`, `EVT-003`
 
 **Aparência.** Um monólito cinzento partido ao meio abriga um templo silencioso sem teto onde um sino rachado de ferro balança sem tocar. Tapetes de cinza fina cobrem os degraus e os discípulos de vestes escuras se comunicam apenas por gestos secos de mão.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu condensada, corte silencioso e doutrina radical da Seita Lâmina Muda). A seita montou retiro perto de GL-013 acreditando que o barulho do mundo distrai o fio da espada e que o silêncio da fenda purifica o espírito.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual condensada, corte silencioso e doutrina radical da Seita Lâmina Muda). A seita montou retiro perto de GL-013 acreditando que o barulho do mundo distrai o fio da espada e que o silêncio da fenda purifica o espírito.
 
 **Quem manda.** O Mestre Gen Shirasagi, braço direito de Kuroda Takeshi (Códex: ANT-04), controla o rochedo e recruta espadachins amargurados ou fanáticos dispostos a cortar qualquer laço com o mundo comum. O próprio Kuroda passa a maior parte do tempo no Mar do Norte, de olho na gruta Koryo de Névoa-Tinta (EVT-003), e só desce até aqui pra marcar os novos.
 
@@ -882,7 +882,7 @@ Códex: `ANT-04`, `EVT-003`
 2. **Dona Soraia**, barcaça de mantimentos. Quer entregar sacos de arroz no cais e ir embora antes que os monges façam perguntas. Segredo: ouviu o mestre negociar uma entrega secreta de aço amaldiçoado com gente de fora.
 3. **Lino**, escultor de pedra. Quer terminar as estelas do pátio e receber o pagamento prometido em prata. Segredo: viu prisioneiros vendados sendo levados pra uma gruta debaixo do sino ontem à noite.
 
-**Com poder.** **Mestre Gen Shirasagi (Seita Lâmina Muda)** · Combatente/Espadachim · Reiatsu (estágio 4, Shikai silenciosa que anula o som em volta e corta aura de defesa) · rank S. Mestre frio e implacável que trata compaixão como ruído inútil; luta em silêncio absoluto, quebrando o ritmo de adversários acostumados a ler o som do vento e do aço.
+**Com poder.** **Mestre Gen Shirasagi (Seita Lâmina Muda)** · Combatente/Espadachim · Pressão Espiritual (estágio 4, Shikai silenciosa que anula o som em volta e corta aura de defesa) · rank S. Mestre frio e implacável que trata compaixão como ruído inútil; luta em silêncio absoluto, quebrando o ritmo de adversários acostumados a ler o som do vento e do aço.
 
 **Conflito.** A Seita Lâmina Muda prendeu desertores e espadachins visitantes na gruta sob o sino pra forçá-los a passar num ritual de corte espiritual perto da emanação da fenda. Invadir a gruta pra libertar os presos coloca a tripulação em duelo direto contra Shirasagi e seus discípulos num terreno sem som; negociar a troca por informação ou equipamento pesado evita o massacre, mas fortalece a seita no setor.
 
@@ -1137,7 +1137,7 @@ Códex: `ORG-004`
 
 **Aparência.** Uma ilha lisa de rocha preta sem vegetação esconde uma descida em espiral até um salão amplo e quase sem luz, onde faixas escuras de contenção prendem uma única cadeira no centro do piso. Não há som de onda, vento ou inseto — apenas um silêncio cortante que faz a própria respiração parecer barulhenta demais.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu abissal e hipnose sensorial completa contida por selos de restrição). A prisão foi escavada sob a fenda justamente porque nenhuma fortaleza da superfície aguentava segurar a pressão espiritual do prisioneiro.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual abissal e hipnose sensorial completa contida por selos de restrição). A prisão foi escavada sob a fenda justamente porque nenhuma fortaleza da superfície aguentava segurar a pressão espiritual do prisioneiro.
 
 **Quem manda.** Os selos da cadeira impedem que Sadao Ueda se levante, mas qualquer visitante que converse com ele por mais de dois minutos sai em dúvida se o caminho de volta ainda é real.
 
@@ -1147,9 +1147,9 @@ Códex: `ORG-004`
 2. **Selma**, espiã perdida de uma facção do Novo Mundo. Quer descobrir se o prisioneiro sabe onde está a saída alternativa que seu chefe prometeu existir. Segredo: já descobriu que não existe outra saída, mas morre de medo de voltar de mãos vazias.
 3. **Breno**, mensageiro de lâmpada. Quer trocar o óleo das lanternas da escadaria e sair da ilha antes que o silêncio lhe dê enjoo. Segredo: ouviu o prisioneiro descrever com precisão um segredo que ele nunca contou a ninguém.
 
-**Com poder.** **Sadao Ueda (obra: Bleach — selado na cadeira)** · Especialista/Estrategista · Reiatsu (estágio 5, pressão espiritual esmagadora e hipnose absoluta de todos os sentidos) · rank SSS. Prisioneiro calmo de voz educada que não precisa erguer a mão pra virar aliados uns contra os outros; quem baixa a guarda espiritual ou tenta barganhar poder descobre tarde demais que já está preso na ilusão.
+**Com poder.** **Sadao Ueda (obra: Bleach — selado na cadeira)** · Especialista/Estrategista · Pressão Espiritual (estágio 5, pressão espiritual esmagadora e hipnose absoluta de todos os sentidos) · rank SSS. Prisioneiro calmo de voz educada que não precisa erguer a mão pra virar aliados uns contra os outros; quem baixa a guarda espiritual ou tenta barganhar poder descobre tarde demais que já está preso na ilusão.
 
-**Conflito.** Selma pretende enfraquecer um dos lacres externos pra forçar o prisioneiro a responder suas perguntas, arriscando soltar uma onda de Reiatsu que colapsa a escadaria inteira. Deter a espiã e selar a entrada exige sangue-frio sob pressão mental intensa e vigilância contra ilusão; ouvir o que Aizen oferece em troca de uma simples conversa pode render uma pista verdadeira sobre o núcleo do Inferno, mas planta uma semente de desconfiança perigosa dentro da própria tripulação.
+**Conflito.** Selma pretende enfraquecer um dos lacres externos pra forçar o prisioneiro a responder suas perguntas, arriscando soltar uma onda de Pressão Espiritual que colapsa a escadaria inteira. Deter a espiã e selar a entrada exige sangue-frio sob pressão mental intensa e vigilância contra ilusão; ouvir o que Aizen oferece em troca de uma simples conversa pode render uma pista verdadeira sobre o núcleo do Inferno, mas planta uma semente de desconfiança perigosa dentro da própria tripulação.
 
 **Boato no porto.** Espadachins veteranos avisam que, se você sair desta ilha achando que ganhou uma discussão contra o homem da cadeira, é sinal certo de que perdeu na primeira frase.
 **História (lore nova):**
@@ -1269,7 +1269,7 @@ Códex: `ORG-004`
 
 **Aparência.** Um anel de navios encalhados e podres forma um atol macabro num trecho de mar tão parado que parece óleo preto espelhado. Velas rasgadas pendem imóveis e o som abafado de ordens navais antigas ecoa quando a névoa baixa encosta nos cascos.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual somados a Corsários dos Mares Indomáveis (Haki residual de veteranos mortos misturado a Reiatsu pesada que se recusa a descansar). São os restos de frotas inteiras que tentaram conquistar o Inferno pela força bruta e ficaram presas na calmaria.
+**Poder dominante.** Dojôs da Lâmina Espiritual somados a Corsários dos Mares Indomáveis (Haki residual de veteranos mortos misturado a Pressão Espiritual pesada que se recusa a descansar). São os restos de frotas inteiras que tentaram conquistar o Inferno pela força bruta e ficaram presas na calmaria.
 
 **Quem manda.** O Almirante-Fantasma Henrique "Vontade-Cega" Albuquerque caminha pelo convés de sua nau capitânia partida, ainda exigindo continência e julgando piratas e marujos que cruzam seu cemitério de navios.
 
@@ -1678,11 +1678,11 @@ Códex: `MYS-001`, `EVT-006`
 ## SEL-ZNP-cratera-das-bestas — Cratera das Bestas (Bacia da Maré Roxa)
 `mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: SSS · coleção: SELOS_ZONAS`
 **Autoridade:** Patrulha conjunta das cinco vilas em anéis distantes de pedra.
-**Perigo ambiental:** Terreno rachado que ainda exala calor súbito e ressonância de chakra selvagem capaz de enlouquecer animais pequenos.
-**Criaturas e eventos:** Criaturas envolvidas: feras gigantes corrompidas e sombras de chakra puro. Eventos: vazamento de selo, choque entre facções renegadas e resgate de guarda ferido.
+**Perigo ambiental:** Terreno rachado que ainda exala calor súbito e ressonância de alento selvagem capaz de enlouquecer animais pequenos.
+**Criaturas e eventos:** Criaturas envolvidas: feras gigantes corrompidas e sombras de alento puro. Eventos: vazamento de selo, choque entre facções renegadas e resgate de guarda ferido.
 **História:** Cicatriz de um combate lendário onde selos gigantes foram cravados para segurar bestas de poder descomunal.
 **Fonte:** naruto.fandom.com/wiki/Tailed_Beast
-[mestre] **Segredo:** Os pilares cravados no fundo não contêm apenas uma criatura — seguram uma falha de chakra que cresce se os cinco anéis se desalinham.
+[mestre] **Segredo:** Os pilares cravados no fundo não contêm apenas uma criatura — seguram uma falha de alento que cresce se os cinco anéis se desalinham.
 
 ## CON-ZNP-cratera-de-shibuya — Cratera de Shibuya (Véu de Ferro)
 `mar: Mar do Oeste · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS · coleção: CONVENTOS_ZONAS`
@@ -1787,7 +1787,7 @@ Códex: `MYS-001`, `EVT-006`
 `mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SSS · coleção: CACADORES_ZONAS`
 **Autoridade:** Sem bandeira; evitado até por capitães veteranos.
 **Perigo ambiental:** Neblina densa espelhada que induz cansaço extremo e esconde predadores silenciosos em círculo.
-**Criaturas e eventos:** Criaturas envolvidas: Serpente de Névoa e Pantera de Nen. Eventos: perda de rumo, silêncio no convés e ataque coordenado.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Névoa e Pantera de Aura. Eventos: perda de rumo, silêncio no convés e ataque coordenado.
 **História:** Ilhota envolta em névoa eterna citada em diários antigos de expedições perdidas.
 **Fonte:** adaptacao/guildas-de-cacadores
 [mestre] **Segredo:** O cheiro adocicado antes da tormenta indica aproximação do centro perigoso.
@@ -1828,7 +1828,7 @@ Códex: `MYS-001`, `EVT-006`
 **Fonte:** dragonball.fandom.com/wiki/Hyperbolic_Time_Chamber
 [mestre] **Segredo:** Ficar além do limite sem suprimentos leva à perda total do senso de distância da porta.
 
-## TKI-ZNP-vale-dos-imperadores-ki — Vale dos Imperadores de Ki
+## TKI-ZNP-vale-dos-imperadores-ki — Vale dos Imperadores de Energia Vital
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SSS · coleção: KI_ZONAS`
 **Autoridade:** Sem bandeira firme; cobrado por tropas renegadas.
 **Perigo ambiental:** Crateras profundas marcadas por pressão bruta, tempestades secas e vento carregando faíscas.

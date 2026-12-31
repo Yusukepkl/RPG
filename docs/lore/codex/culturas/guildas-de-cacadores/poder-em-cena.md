@@ -1,7 +1,7 @@
 # Poder em Cena: Guildas de Caçadores & Contratos
 
 ## Resumo
-- Guia sensorial de Nen e Aura para a IA narradora descrever cenas concretas sem explicar regras.
+- Guia sensorial de Aura e Aura para a IA narradora descrever cenas concretas sem explicar regras.
 - Segue os cinco estágios exatos de `codex-culturas/guildas-de-cacadores.md`: Desperto, Treinado, Veterano, Mestre e Lendário.
 - Mostra como a aura aparece primeiro em quem nunca abriu os poros sob instrução formal.
 - Descreve imagem, sensação na pele, som no ar e treino diário em arenas e portos neutros.

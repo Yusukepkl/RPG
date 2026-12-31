@@ -100,7 +100,7 @@ export const COLECOES = [
   { nomeColecao: 'POWER_PACTS', expr: 'POWER_PACTS', ...fixo('poderes/pactos.md', 'Pactos de poder (só do mestre)'), id: p => p.id, nome: p => p.name, mestre: true },
   { nomeColecao: 'UNIVERSAL_POWERS_4', expr: 'UNIVERSAL_POWERS_4', ...fixo('poderes/estagios-universais.md', 'Poderes em estágios (Haki e outros)'), id: u => u.id, nome: u => `${u.system}: ${u.sub} — ${u.stage}` },
   { nomeColecao: 'FRUITS_CATALOG', expr: 'FRUITS_CATALOG', arquivo: f => `poderes/frutas-${slug(f.type || 'outras')}.md`, titulo: f => `Akuma no Mi: ${f.type || 'outras'}`, id: f => `fruta-${slug(f.name)}`, nome: f => f.name },
-  { nomeColecao: 'JUTSUS_CATALOG_3000', expr: 'JUTSUS_CATALOG_3000', arquivo: j => `poderes/jutsus-${slug(j.category)}.md`, titulo: j => `Jutsus: ${j.category}`, id: j => j.id, nome: j => j.name },
+  { nomeColecao: 'JUTSUS_CATALOG_3000', expr: 'JUTSUS_CATALOG_3000', arquivo: j => `poderes/selos-${slug(j.category)}.md`, titulo: j => `Técnicas de selo: ${j.category}`, id: j => j.id, nome: j => j.name },
   { nomeColecao: 'JUJUTSU_CATALOG', expr: 'JUJUTSU_CATALOG', ...fixo('poderes/feiticaria.md', 'Técnicas de feitiçaria (Energia Amaldiçoada)'), id: j => j.id, nome: j => j.name },
   { nomeColecao: 'DB.passives', expr: `${DB}.passives`, ...fixo('poderes/passivas-e-tecnicas.md', 'Passivas, técnicas e trilhas da base'), id: p => p.id, nome: p => p.name },
   { nomeColecao: 'DB.techniques', expr: `${DB}.techniques`, ...fixo('poderes/passivas-e-tecnicas.md', 'Passivas, técnicas e trilhas da base'), id: t => t.id, nome: t => t.name },

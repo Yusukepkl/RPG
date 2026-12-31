@@ -102,22 +102,22 @@ Grande Linha. Os ninjas mais fortes atuam no Novo Mundo.
 
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
-| Taro Kinoshita | Combatente/Lutador | Chakra (est. 1) | E | Mar do Norte | Aprendiz barulhento de uma vila de selos. |
-| Hanae Tanabe | Vigia/Infiltrador | Chakra (est. 2, gelo) | C | Mar do Norte | Fiel a um único mestre; agulhas e espelhos de gelo. |
-| Genji Sakuma | Combatente/Espadachim | Chakra (est. 3, água) | B | Mar do Norte | Espadachim desertor da névoa, mercenário caro. |
-| Fumio Nakano | Especialista/Professor | Chakra (est. 2) | D | Mar do Norte | Professor de academia que protege os órfãos da vila. |
-| Yumi Morita | Combatente/Lutador | Chakra (est. 3) | B | Grande Linha | Herdeira tímida de um clã de olhos que veem o chakra. |
-| Koji Hayakawa | Combatente/Lutador | Chakra (est. 3, só corpo) | B | Grande Linha | Não molda chakra; vence por treino e portões do corpo. |
-| Renzo Shimada | Especialista/Estrategista | Chakra (est. 3, sombras) | B | Grande Linha | Estrategista preguiçoso que prende inimigos na sombra. |
-| Seiji Okada | Capitão/Estrategista | Chakra (est. 4, raio) | S | Grande Linha | Mestre de equipe que copia técnicas alheias. |
-| Takeshi Oshiro | Combatente/Lutador | Chakra (est. 4) | S | Grande Linha | Lutador de corpo puro, rival eterno de Seiji Okada. |
-| Nabil Darwish | Capitão/Combatente | Chakra (est. 4, areia) | S | Grande Linha | Líder de uma ilha de deserto que controla a areia. |
-| Daigo Mizuno | Combatente/Espadachim | Chakra (est. 4, água) | S | Novo Mundo | Espadachim de espada que devora chakra. |
-| Goro Ishida | Especialista/Espião | Chakra (est. 5, sábio) | SS | Novo Mundo | Sábio errante que espiona organizações e escreve livros. |
-| Kyosuke Sawada | Especialista/Cientista | Chakra (est. 5) | SS | Novo Mundo | Cientista renegado que busca imortalidade. |
-| Tetsuo Kagawa | Vigia/Infiltrador | Chakra (est. 5, fogo, ilusões) | SS | Novo Mundo | Membro de uma organização secreta; esconde a verdade. |
-| Jiro Kagawa | Combatente/Espadachim | Chakra (est. 5, fogo e raio) | SS | Novo Mundo | Vingador solitário com olhos de clã. |
-| Yuto Akiyama | Capitão/Lutador | Chakra (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
+| Taro Kinoshita | Combatente/Lutador | Alento (est. 1) | E | Mar do Norte | Aprendiz barulhento de uma vila de selos. |
+| Hanae Tanabe | Vigia/Infiltrador | Alento (est. 2, gelo) | C | Mar do Norte | Fiel a um único mestre; agulhas e espelhos de gelo. |
+| Genji Sakuma | Combatente/Espadachim | Alento (est. 3, água) | B | Mar do Norte | Espadachim desertor da névoa, mercenário caro. |
+| Fumio Nakano | Especialista/Professor | Alento (est. 2) | D | Mar do Norte | Professor de academia que protege os órfãos da vila. |
+| Yumi Morita | Combatente/Lutador | Alento (est. 3) | B | Grande Linha | Herdeira tímida de um clã de olhos que veem o alento. |
+| Koji Hayakawa | Combatente/Lutador | Alento (est. 3, só corpo) | B | Grande Linha | Não molda alento; vence por treino e portões do corpo. |
+| Renzo Shimada | Especialista/Estrategista | Alento (est. 3, sombras) | B | Grande Linha | Estrategista preguiçoso que prende inimigos na sombra. |
+| Seiji Okada | Capitão/Estrategista | Alento (est. 4, raio) | S | Grande Linha | Mestre de equipe que copia técnicas alheias. |
+| Takeshi Oshiro | Combatente/Lutador | Alento (est. 4) | S | Grande Linha | Lutador de corpo puro, rival eterno de Seiji Okada. |
+| Nabil Darwish | Capitão/Combatente | Alento (est. 4, areia) | S | Grande Linha | Líder de uma ilha de deserto que controla a areia. |
+| Daigo Mizuno | Combatente/Espadachim | Alento (est. 4, água) | S | Novo Mundo | Espadachim de espada que devora alento. |
+| Goro Ishida | Especialista/Espião | Alento (est. 5, sábio) | SS | Novo Mundo | Sábio errante que espiona organizações e escreve livros. |
+| Kyosuke Sawada | Especialista/Cientista | Alento (est. 5) | SS | Novo Mundo | Cientista renegado que busca imortalidade. |
+| Tetsuo Kagawa | Vigia/Infiltrador | Alento (est. 5, fogo, ilusões) | SS | Novo Mundo | Membro de uma organização secreta; esconde a verdade. |
+| Jiro Kagawa | Combatente/Espadachim | Alento (est. 5, fogo e raio) | SS | Novo Mundo | Vingador solitário com olhos de clã. |
+| Yuto Akiyama | Capitão/Lutador | Alento (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
 
 ### 2.3 Jujutsu Kaisen: Conventos de Barreiras & Votos
 
@@ -163,18 +163,18 @@ Soul Society: o "outro lado" é um mistério religioso, não um lugar visitável
 
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
-| Kengo Shirai | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grande Linha | Ama brigar; esconde a força real para lutar mais. |
-| Makoto Sano | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grande Linha | Último de uma linhagem de arqueiros espirituais. |
-| Saki Murata | Médico/Curandeiro | Reiatsu (est. 3) | B | Grande Linha | Cura recusando que o ferimento tenha acontecido. |
-| Sayuri Kanzaki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grande Linha | Espadachim de lâmina de gelo, nobre por adoção. |
-| Riku Narita | Combatente/Espadachim | Reiatsu (est. 4) | A | Grande Linha | Lâmina de serpente; veio das ruas. |
-| Renya Komatsu | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grande Linha | O capitão mais jovem; dragão de gelo. |
-| Reika Mochizuki | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grande Linha | A mais rápida; vive disfarçada de gato. |
-| Masaki Fujii | Capitão/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Nobre frio de lâmina feita de mil pétalas. |
-| Raizo Hori | Capitão/Brutamontes | Reiatsu (est. 5) | SS | Novo Mundo | Vive pela luta; se segura para ela durar. |
-| Yoichi Kanno | Inventor/Cientista | Reiatsu (est. 5) | SS | Mar do Leste (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
-| Hayato Iwata | Combatente/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
-| Sadao Ueda | Especialista/Estrategista | Reiatsu (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
+| Kengo Shirai | Combatente/Lanceiro | Pressão Espiritual (est. 3) | B | Grande Linha | Ama brigar; esconde a força real para lutar mais. |
+| Makoto Sano | Combatente/Arqueiro | Pressão Espiritual (est. 3, arco) | B | Grande Linha | Último de uma linhagem de arqueiros espirituais. |
+| Saki Murata | Médico/Curandeiro | Pressão Espiritual (est. 3) | B | Grande Linha | Cura recusando que o ferimento tenha acontecido. |
+| Sayuri Kanzaki | Combatente/Espadachim | Pressão Espiritual (est. 4, gelo) | A | Grande Linha | Espadachim de lâmina de gelo, nobre por adoção. |
+| Riku Narita | Combatente/Espadachim | Pressão Espiritual (est. 4) | A | Grande Linha | Lâmina de serpente; veio das ruas. |
+| Renya Komatsu | Capitão/Espadachim | Pressão Espiritual (est. 4, gelo) | S | Grande Linha | O capitão mais jovem; dragão de gelo. |
+| Reika Mochizuki | Vigia/Infiltrador | Pressão Espiritual (est. 4) | S | Grande Linha | A mais rápida; vive disfarçada de gato. |
+| Masaki Fujii | Capitão/Espadachim | Pressão Espiritual (est. 5) | SS | Novo Mundo | Nobre frio de lâmina feita de mil pétalas. |
+| Raizo Hori | Capitão/Brutamontes | Pressão Espiritual (est. 5) | SS | Novo Mundo | Vive pela luta; se segura para ela durar. |
+| Yoichi Kanno | Inventor/Cientista | Pressão Espiritual (est. 5) | SS | Mar do Leste (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
+| Hayato Iwata | Combatente/Espadachim | Pressão Espiritual (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
+| Sadao Ueda | Especialista/Estrategista | Pressão Espiritual (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
 
 ### 2.6 Hunter x Hunter: Guildas de Caçadores & Contratos
 
@@ -182,18 +182,18 @@ Guildas em portos neutros; a licença de caçador abre portas em qualquer mar.
 
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
-| Fábio Correia | Médico/Combatente | Nen (est. 2) | C | Mar do Oeste | Quer ser médico de graça para quem não pode pagar. |
-| Kazuo Yamada | Especialista/Professor | Nen (est. 3) | B | Mar do Oeste | Mestre de Nen que ensina com paciência e severidade. |
-| Téo Amaral | Combatente/Lutador | Nen (est. 3) | B | Grande Linha | Garoto de ilha procurando o pai caçador. |
-| Caio Vasques | Vigia/Infiltrador | Nen (est. 4, raio) | A | Grande Linha | Herdeiro fugido de uma família de assassinos. |
-| Estêvão Matos | Especialista/Caçador | Nen (est. 4, correntes) | A | Grande Linha | Último de um clã; caça quem roubou os olhos do seu povo. |
-| Igor Savela | Combatente/Lutador | Nen (est. 4) | A | Grande Linha | Torturador da Roda dos Doze Pés Sujos; quanto mais apanha, pior fica. |
-| Beatriz Nóbrega | Especialista/Professor | Nen (est. 4) | S | Grande Linha | Mestra que parece criança; caçadora de joias. |
-| César Palhares | Combatente/Duelista | Nen (est. 4) | S | Grande Linha | Mágico que caça lutadores fortes por diversão. |
-| Heitor Vasques | Vigia/Assassino | Nen (est. 5) | SS | Novo Mundo | Chefe da família de assassinos, numa montanha murada. |
-| Tomás Alvim | Capitão/Ladrão | Nen (est. 5, livro) | SS | Novo Mundo | Líder da Roda dos Doze Pés Sujos; rouba habilidades. |
-| Dante Amaral | Especialista/Arqueólogo | Nen (est. 5) | SS | Novo Mundo | Caçador lendário que some quando é procurado. |
-| Aurélio Fontoura | Especialista/Mestre | Nen (est. 5) | SSS | Novo Mundo | Velho presidente das guildas, mais rápido que a oração. |
+| Fábio Correia | Médico/Combatente | Aura (est. 2) | C | Mar do Oeste | Quer ser médico de graça para quem não pode pagar. |
+| Kazuo Yamada | Especialista/Professor | Aura (est. 3) | B | Mar do Oeste | Mestre de Aura que ensina com paciência e severidade. |
+| Téo Amaral | Combatente/Lutador | Aura (est. 3) | B | Grande Linha | Garoto de ilha procurando o pai caçador. |
+| Caio Vasques | Vigia/Infiltrador | Aura (est. 4, raio) | A | Grande Linha | Herdeiro fugido de uma família de assassinos. |
+| Estêvão Matos | Especialista/Caçador | Aura (est. 4, correntes) | A | Grande Linha | Último de um clã; caça quem roubou os olhos do seu povo. |
+| Igor Savela | Combatente/Lutador | Aura (est. 4) | A | Grande Linha | Torturador da Roda dos Doze Pés Sujos; quanto mais apanha, pior fica. |
+| Beatriz Nóbrega | Especialista/Professor | Aura (est. 4) | S | Grande Linha | Mestra que parece criança; caçadora de joias. |
+| César Palhares | Combatente/Duelista | Aura (est. 4) | S | Grande Linha | Mágico que caça lutadores fortes por diversão. |
+| Heitor Vasques | Vigia/Assassino | Aura (est. 5) | SS | Novo Mundo | Chefe da família de assassinos, numa montanha murada. |
+| Tomás Alvim | Capitão/Ladrão | Aura (est. 5, livro) | SS | Novo Mundo | Líder da Roda dos Doze Pés Sujos; rouba habilidades. |
+| Dante Amaral | Especialista/Arqueólogo | Aura (est. 5) | SS | Novo Mundo | Caçador lendário que some quando é procurado. |
+| Aurélio Fontoura | Especialista/Mestre | Aura (est. 5) | SSS | Novo Mundo | Velho presidente das guildas, mais rápido que a oração. |
 
 ### 2.7 Demon Slayer: Serras da Respiração & Forja Solar
 
@@ -212,13 +212,13 @@ amaldiçoadas que só saem à noite e morrem ao sol.
 | Emília Malva | Médico/Boticário | Respiração (est. 4, inseto) | A | Grande Linha | Fraca para cortar cabeças; mata com veneno. |
 | Renato Remanso | Combatente/Espadachim | Respiração (est. 4, água) | S | Grande Linha | Pilar calado que acha que não merece o posto. |
 | Gonçalo Lareira | Combatente/Espadachim | Respiração (est. 4, chama) | S | Grande Linha | Pilar caloroso que protege todos a qualquer custo. |
-| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grande Linha | Ex-shinobi espalhafatoso de lâminas duplas. |
+| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grande Linha | Ex-guerreiro dos selos espalhafatoso de lâminas duplas. |
 | Saulo Garoa | Combatente/Espadachim | Respiração (est. 4, névoa) | S | Grande Linha | Prodígio que esquece tudo e luta como névoa. |
 | Nestor Tarimba | — (demônio) | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Demônio lutador que despreza os fracos. |
 | Benedito Sino | Combatente/Brutamontes | Respiração (est. 5, pedra) | SS | Novo Mundo | Monge cego e gigante, o mais forte dos pilares. |
 | Virgílio Lacre | — (demônio) | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | Primeiro demônio; se esconde entre humanos e teme o sol. |
 
-### 2.8 Dragon Ball: Ilhas-Templo de Disciplina & Ki
+### 2.8 Dragon Ball: Ilhas-Templo de Disciplina & Energia Vital
 
 Ilhas-templo e torneios. **Sem espaço**: saiyajins são uma linhagem rara de uma
 ilha extinta, de cabelo espetado e cauda; namekuseijins são um povo verde de uma
@@ -228,15 +228,15 @@ ilha isolada.
 |---|---|---|---|---|---|
 | Gervásio Balbino | Civil (lutador de palco) | — | — | Mar do Leste | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
 | Lídia Mesquita | Civil (Inventora) | — | — | Mar do Leste | Gênia de engenhocas de uma família rica. |
-| Ramiro Freitas | Combatente/Lutador | Ki (est. 2) | C | Mar do Leste | Ex-bandido do deserto; luta bem, perde na hora errada. |
-| Débora Balbino | Combatente/Lutador | Ki (est. 2) | C | Mar do Leste | Filha do campeão; justiceira de cidade. |
-| Sabino Calixto | Especialista/Mestre | Ki (est. 5) | S | Mar do Leste (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
-| Tito Gandra | Combatente/Lutador | Ki (est. 4) | A | Grande Linha | Monge baixinho e leal, cheio de truques. |
-| Aldo Seixas | Combatente/Lutador | Ki (est. 4) | A | Grande Linha | Disciplina rígida e terceiro olho. |
-| Zaren | Especialista/Mestre | Ki (est. 5) | SS | Ilhas do Céu | Do povo verde; regenera membros e treina guerreiros. |
-| Danilo Castilho | Combatente/Lutador | Ki (est. 5) | SS | Novo Mundo | Prefere estudar; poder enorme quando os seus correm perigo. |
-| Vasco Caires | Capitão/Lutador | Ki (est. 5) | SSS | Novo Mundo | Príncipe da linhagem extinta; orgulho maior que o mar. |
-| Léo Castilho | Combatente/Lutador | Ki (est. 5) | SSS | Novo Mundo | Lutador ingênuo que vive para achar alguém mais forte. |
+| Ramiro Freitas | Combatente/Lutador | Energia Vital (est. 2) | C | Mar do Leste | Ex-bandido do deserto; luta bem, perde na hora errada. |
+| Débora Balbino | Combatente/Lutador | Energia Vital (est. 2) | C | Mar do Leste | Filha do campeão; justiceira de cidade. |
+| Sabino Calixto | Especialista/Mestre | Energia Vital (est. 5) | S | Mar do Leste (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
+| Tito Gandra | Combatente/Lutador | Energia Vital (est. 4) | A | Grande Linha | Monge baixinho e leal, cheio de truques. |
+| Aldo Seixas | Combatente/Lutador | Energia Vital (est. 4) | A | Grande Linha | Disciplina rígida e terceiro olho. |
+| Zaren | Especialista/Mestre | Energia Vital (est. 5) | SS | Ilhas do Céu | Do povo verde; regenera membros e treina guerreiros. |
+| Danilo Castilho | Combatente/Lutador | Energia Vital (est. 5) | SS | Novo Mundo | Prefere estudar; poder enorme quando os seus correm perigo. |
+| Vasco Caires | Capitão/Lutador | Energia Vital (est. 5) | SSS | Novo Mundo | Príncipe da linhagem extinta; orgulho maior que o mar. |
+| Léo Castilho | Combatente/Lutador | Energia Vital (est. 5) | SSS | Novo Mundo | Lutador ingênuo que vive para achar alguém mais forte. |
 
 ### 2.9 Berserk: Fortalezas do Ferro Negro & Sobrevivência
 

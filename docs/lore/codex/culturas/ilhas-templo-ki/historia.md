@@ -37,7 +37,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · era: era-04 · coleção: KI_HISTORIA`
 **Era:** era-04
 **Resumo:** Restos antigos da milícia soltaram máquinas poderosas e convocaram duelo mortal num atol deserto.
-**Guerras e viradas:** Jovens lutadores aprenderam a conter o Ki e deixar antigos inimigos escolherem vida pacata.
+**Guerras e viradas:** Jovens lutadores aprenderam a conter a Energia Vital e deixar antigos inimigos escolherem vida pacata.
 **Quedas e cicatrizes:** Algumas ilhas ainda carregam crateras lisas lembrando aquele verão tenso.
 **Figuras marcantes:** Danilo Castilho, Artur Mesquita e Androides 16, 17 e 18.
 **Legado hoje:** O perdão difícil que transformou armas antigas em guardiões tranquilos de floresta.
@@ -57,7 +57,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · era: era-06 · coleção: KI_HISTORIA`
 **Era:** era-06
 **Resumo:** Hoje antigos rivais treinam lado a lado em pátios abertos enquanto engenheiros ajudam barcos civis.
-**Guerras e viradas:** As torres celestes vigiam qualquer alteração estranha de Ki vinda do leste.
+**Guerras e viradas:** As torres celestes vigiam qualquer alteração estranha de Energia Vital vinda do leste.
 **Quedas e cicatrizes:** A paz segue animada, porém sempre interrompida quando o próximo torneio abre inscrições.
 **Figuras marcantes:** Léo Castilho, Vasco Caires, Zaren, Lídia Mesquita e a nova geração.
 **Legado hoje:** Uma cultura otimista onde toda derrota vira convite para comer bem e treinar mais.

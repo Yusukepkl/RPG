@@ -188,7 +188,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Lutador franco de apetite enorme que 
 
 ## NPC-014 — Clarice Ventura
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 3 · rank: B · região: Ilhas do Céu · local: LOC-009 · coleção: NPC_BANK · raça: TKI-RAC-04`
-**Papel:** Mestra-navegadora de Nuvem-de-Âmbar; sente o ki e voa curto.
+**Papel:** Mestra-navegadora de Nuvem-de-Âmbar; sente a Energia Vital e voa curto.
 **Aparência:** Buziana esguia de pele fria cor de marfim e veios azulados nas têmporas, cabelo cinza-escuro cortado rente à nuca, jaqueta forrada de lã azul-ardósia com gola alta contra o vento, lenço creme enrolado no pescoço, luvas curtas sem ponta nos dedos e bolsa de mapas a tiracolo.
 **Raça:** Buziano
 <!-- dados: {"_col":"NPC_BANK","_ord":175,"id":"NPC-014","name":"Clarice Ventura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":3,"rank":"B","regionBase":"Ilhas do Céu","locId":"LOC-009","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu","navegador"]} -->
@@ -282,7 +282,7 @@ ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (Mar do Le
 
 ## pessoa-yara-fonseca — Yara Fonseca
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-01`
-ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuantes (Ilhas do Céu); Ki (est. 1, salto leve); Rank B
+ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuantes (Ilhas do Céu); Energia Vital (est. 1, salto leve); Rank B
 **Rotina:** Manhã sobe escada com baldes; tarde treina golpes; noite medita; madrugada dorme exausta.
 **Quer/Teme:** Dominar o voo curto antes do inverno; desapontar os mestres por pressa.
 **Segredo/Laço:** Sobe no alto do mirante só para tentar ver navios lá embaixo; prima de Saulo Vieira.
@@ -314,7 +314,7 @@ ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (Mar do Leste);
 
 ## pessoa-dalva-marques — Dalva Marques
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-06`
-ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo Mundo); Ki (est. 1, fôlego); Rank A
+ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo Mundo); Energia Vital (est. 1, fôlego); Rank A
 **Rotina:** Manhã corta algodão grosso; tarde costura uniformes; noite remenda rasgos; madrugada dorme tarde.
 **Quer/Teme:** Criar tecido que aguente vento de aura; faltar linha reforçada no torneio.
 **Segredo/Laço:** Reforça ombros de lutadores pobres sem cobrar extra; irmã de Kika Monteiro e esposa de Vitorino Gama.
@@ -469,9 +469,9 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-freeza-imperador — Belchior Toledo
-`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Vale dos Imperadores de Energia Vital · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
-**Ilha:** Vale dos Imperadores de Ki
+**Ilha:** Vale dos Imperadores de Energia Vital
 **Facção:** Frota do Dízimo Branco
 **Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Educado até o osso e podre de soberba; agradece devagar enquanto manda queimar o cais.
@@ -867,9 +867,9 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-27 — Brenda Batedora
-`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Vale dos Imperadores de Energia Vital · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
-**Ilha:** Vale dos Imperadores de Ki
+**Ilha:** Vale dos Imperadores de Energia Vital
 **Facção:** Patrulha da Nuvem Dourada
 **Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Rastreia sobras de tropa renegada ocultando o próprio rastro entre crateras secas.
@@ -878,9 +878,9 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-28 — Clodoaldo Sentinela
-`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Vale dos Imperadores de Energia Vital · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
-**Ilha:** Vale dos Imperadores de Ki
+**Ilha:** Vale dos Imperadores de Energia Vital
 **Facção:** Sem bando
 **Via e sistema:** Prática do Pouso Alto (ki)
 **Voz:** Manda cobrir o rosto antes do vento trazer poeira faiscante sobre o abrigo.
@@ -1164,9 +1164,9 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 ## TKI-ORG-49 — Evaristo Lacerda
 `original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Desertor de navio cobrador que hoje vigia passagens estreitas e vende aviso discreto a contrabandistas que ajudam vilas pobres.
-**Aparência:** Buziano alto de porte ereto, pele de madrepérola marcada de sal frio, casca dura opaca cobrindo canelas e ombros e veios azul-escuro saltados no pescoço magro. Veste capa curta parda sobre gibão fechado preto e cinto gasto sem fivela brilhante nas lajes estreitas do Vale dos Imperadores de Ki.
+**Aparência:** Buziano alto de porte ereto, pele de madrepérola marcada de sal frio, casca dura opaca cobrindo canelas e ombros e veios azul-escuro saltados no pescoço magro. Veste capa curta parda sobre gibão fechado preto e cinto gasto sem fivela brilhante nas lajes estreitas do Vale dos Imperadores de Energia Vital.
 **Raça:** Buziano
-**Ilha:** Vale dos Imperadores de Ki
+**Ilha:** Vale dos Imperadores de Energia Vital
 **Facção:** Independente (ex-cobrador desertor)
 **Escola e sistema:** `Freio de Rastro Vital` (`ki`)
 **Laços:** Evita patrulhas ligadas a Belchior Toledo e repassa pistas sobre comboios de arrecadação para Brenda Batedora.

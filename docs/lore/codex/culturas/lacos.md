@@ -7,7 +7,7 @@
 - Mostra o que uma cultura compra, aprende ou troca com a outra no dia a dia dos cais.
 - Traz uma frase curta que um lado diz do outro pelas costas e uma cena concreta de encontro em porto.
 - Alinha-se às seções 9 e 12 de `faccoes-e-bandos.md`, aos marcos e ao catálogo de anulações oficiais.
-- Nenhum texto inventa anulação de poder fora de Kairouseki, Anti-Magia, Selo Shinobi, Voto quebrado e Zetsu.
+- Nenhum texto inventa anulação de poder fora de Kairouseki, Anti-Magia, Selo dos Clãs, Voto quebrado e Zetsu.
 - Mantém o mundo único: sem datas numéricas, termos de jogo nem segredos dos arcos 2 a 5.
 - Cada par fica em até 110 palavras para consulta rápida da IA narradora quando duas tradições cruzam no convés.
 - Entregue em seis lotes de 11 pares na branch `gemini/lore` como bloco 4/5.
@@ -102,11 +102,11 @@
 
 ## Clãs de Selos × Conventos de Barreiras
 **Tom:** aliança
-**Motivo:** O Selo Shinobi contém maldições com preparo e contato, o que levou clãs e conventos a trocarem técnicas de contenção no Portal.
+**Motivo:** O Selo dos Clãs contém maldições com preparo e contato, o que levou clãs e conventos a trocarem técnicas de contenção no Portal.
 **Troca:** Clãs vendem papel resistente e tinta seca; conventos trocam sinos de vigília e avisos de surtos no Mar do Oeste.
 **Pelas costas:** "Eles gastam dez páginas de voto para fazer o que um selo limpo resolve em dois traços."
 **Cena de porto:** No Escolho dos Sete Selos, uma noviça de barreiras segura a lanterna enquanto um papeleiro de Névoa-Tinta troca uma tira rasgada pela ventania.
-**História do laço:** Quando maldições cercaram o Portal no passado, selos shinobi ajudaram a segurar as fendas enquanto freiras levantavam cortinas.
+**História do laço:** Quando maldições cercaram o Portal no passado, selos dos selos ajudaram a segurar as fendas enquanto freiras levantavam cortinas.
 
 ## Clãs de Selos × Reinos de Grimórios
 **Tom:** desconfiança
@@ -552,7 +552,7 @@
 **Tom:** respeito
 **Motivo:** A Mosteiro-do-Prumo e a Pacto-do-Breu de Ionia reconhecem nos clãs de selos a mesma disciplina silenciosa de guarda.
 **Troca:** Trocam tintas resistentes à maré, pergaminhos de vedação e sinais discretos de patrulha na névoa.
-**Pelas costas:** "Shinobis acham Ionia sonhadora demais; mestres de Ionia acham os clãs apressados para selar o que mal ouviram."
+**Pelas costas:** "Guerreiros dos selos acham Ionia sonhadora demais; mestres de Ionia acham os clãs apressados para selar o que mal ouviram."
 **Cena de porto:** No cais de Porto das Barcas Pintadas, um batedor de névoa compara nós de papel com um discípulo Kinkou enquanto a chuva engrossa.
 
 ## RUN-LAC-03 — Runeterra × Conventos de Barreiras
@@ -652,7 +652,7 @@
 **Motivo:** A disciplina silenciosa de Ionia e da Mosteiro-do-Prumo lembra diretamente o código antigo dos clãs de selos.
 **Troca:** Trocando papel impermeável, tinta fria e sinais de patrulha entre os arquipélagos da névoa e Porto das Barcas Pintadas.
 **Pelas costas:** "Os mestres de Ionia demoram demais ouvindo árvore, mas nunca furam palavra em ronda."
-**Cena de porto:** Num píer úmido do norte, um batedor shinobi testa a dobra de um papel de selo ao lado de um vigia Kinkou.
+**Cena de porto:** Num píer úmido do norte, um batedor dos selos testa a dobra de um papel de selo ao lado de um vigia Kinkou.
 **História do laço:** O primeiro pacto de troca nasceu quando um bote de Ionia salvou aprendizes perdidos no nevoeiro fechado.
 
 ## CON-LAC-runeterra — Conventos de Barreiras × Runeterra
@@ -703,7 +703,7 @@
 ## TKI-LAC-runeterra — Ilhas-Templo de Ki × Runeterra
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · par: Runeterra · coleção: KI_LACOS`
 **Tom:** respeito
-**Motivo:** Lutadores de Ionia e da Capital do Oeste admiram a coragem aberta e o treino incessante dos templos de Ki.
+**Motivo:** Lutadores de Ionia e da Capital do Oeste admiram a coragem aberta e o treino incessante dos templos de Energia Vital.
 **Troca:** Intercâmbio de ligas leves, cartas náuticas altas, técnicas de equilíbrio e receitas fartas de porto.
 **Pelas costas:** "Os mestres de lá comem por três, mas levantam de qualquer queda sorrindo."
 **Cena de porto:** Num pátio aberto sob sol firme, um aluno de quimono laranja cumpre saudações diante de um viajante de Ionia.

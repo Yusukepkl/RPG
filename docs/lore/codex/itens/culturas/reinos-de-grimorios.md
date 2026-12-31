@@ -23,7 +23,7 @@
 ## Adaga de Ferro Fosco de Biblioteca
 **Ficha:** Arma · Rank A · Escarpa das Três Bibliotecas (Grande Linha)
 **Histórico:** Forjada por um serralheiro curioso com sobra de minério escuro trazido por um viajante, guardada anos num cofre de arquivo.
-**Uso/Custo/Limite/Contra:** Lâmina densa capaz de rasgar barreiras fracas de mana e aparar feitiços curtos em contato direto; pesa muito para o tamanho e cansa o punho; não afeta Haki, chakra, aura nem maldição; contramedida é atacar com arma física comum ou de longe.
+**Uso/Custo/Limite/Contra:** Lâmina densa capaz de rasgar barreiras fracas de mana e aparar feitiços curtos em contato direto; pesa muito para o tamanho e cansa o punho; não afeta Haki, alento, aura nem maldição; contramedida é atacar com arma física comum ou de longe.
 **Falsificação:** Imitações são aço pintado de preto que risca fácil na pedra e não apaga brilho de mana.
 **Quem procura:** O arquivista-chefe da Escarpa e dois duelistas de torre que disputam a peça.
 **Descrição:** "Uma adaga curta de metal escuro e áspero que parece engolir a luz do lampião. É pesada demais para o tamanho e tem o cabo envolto em couro cru."
@@ -71,7 +71,7 @@
 ## Marcador de Página em Metal Escuro
 **Ficha:** Relíquia · Rank S · Escarpa das Três Bibliotecas (Grande Linha)
 **Histórico:** Lâmina finíssima de metal escuro esquecida dentro de um tomo antigo da terceira torre; passou por três bibliotecas antes de desaparecer.
-**Uso/Custo/Limite/Contra:** Ao tocar um feitiço de mana ativo ou livro encantado, corta o fluxo de mana por um instante (Anti-Magia); exige contato direto e esquenta até queimar os dedos se segurado demais; não afeta vontade, chakra, aura nem maldição; contramedida é atacar sem depender de mana.
+**Uso/Custo/Limite/Contra:** Ao tocar um feitiço de mana ativo ou livro encantado, corta o fluxo de mana por um instante (Anti-Magia); exige contato direto e esquenta até queimar os dedos se segurado demais; não afeta vontade, alento, aura nem maldição; contramedida é atacar sem depender de mana.
 **Falsificação:** Imitações são chapas de ferro pintadas que dobram fácil e não esfriam o ar ao redor de mana.
 **Quem procura:** A diretoria das Três Bibliotecas e caçadores de relíquias da Grande Linha.
 **Descrição:** "Uma tira fina de metal negro e áspero com um cordão gasto na ponta. Quando encosta em tinta mágica, um estalo seco apaga o brilho na hora."
@@ -97,7 +97,7 @@
 **Quem usa:** Portadores raros como Cadu Rebite.
 **Feito por:** Forja antiga esquecida
 **Efeito:** Lâmina pesada e áspera usada em Anti-Magia para cortar feitiços ativos de mana.
-**Custo e limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; pesa demais para mãos comuns.
+**Custo e limite:** Não corta Haki, Alento, Aura, Energia Vital, Pressão Espiritual nem maldições; pesa demais para mãos comuns.
 **Falsificação:** Cópia de ferro pintado pesa leve demais na guarda.
 **Aparência:** Espada grande larga de aço preto fosco, cabo enrolado em pano gasto e marca velha na guarda.
 **Fonte:** blackclover.fandom.com/wiki/Demon-Slayer_Sword
@@ -656,7 +656,7 @@
 **Quem usa:** Carcereiros de porto alto e escoltas da Casa do Espigão Fino.
 **Feito por:** Serralheria trancada abaixo dos arquivos antigos.
 **Efeito:** Ao fechar nos pulsos de quem usa mana, interrompe o fluxo que liga o corpo ao grimório enquanto o contato durar. Mantém o preso só no músculo e na conversa até chegar à cela de pedra.
-**Custo e limite:** Pesam como âncora pequena e machucam a pele se o detento puxar sem parar. Não prendem vontade, chakra, aura nem força física bruta, deixando um lutador forte arrebentar a corrente comum do meio.
+**Custo e limite:** Pesam como âncora pequena e machucam a pele se o detento puxar sem parar. Não prendem vontade, alento, aura nem força física bruta, deixando um lutador forte arrebentar a corrente comum do meio.
 **Falsificação:** Ferros pintados de chumbo soltam casquinhas na dobradiça e permitem que o prisioneiro acenda uma faísca mesmo com os pulsos colados.
 **Aparência:** Par de argolas grossas de metal negro áspero com trava de pino quadrado, unidas por elo curto de ferro batido sem brilho.
 **Fonte:** criação do jogo
@@ -799,7 +799,7 @@
 **Quem usa:** Combatentes sem mana nenhuma no corpo e guardiões de cofre antigo.
 **Feito por:** Forja perdida nos subterrâneos da torre.
 **Efeito:** Girada em distância curta, enrosca em feitiços ativos de mana e apaga sua forma com um chiado seco, derrubando escudos e laços luminosos em pleno ar. Serve também para desarmar cajado encantado no puxão.
-**Custo e limite:** Cansa brutalmente braço e costas e rasga a palma se enrolada direto sem luva grossa. Se usada contra quem luta com vontade, chakra, aura ou aço comum, funciona apenas como uma corrente pesada de ferro.
+**Custo e limite:** Cansa brutalmente braço e costas e rasga a palma se enrolada direto sem luva grossa. Se usada contra quem luta com vontade, alento, aura ou aço comum, funciona apenas como uma corrente pesada de ferro.
 **Falsificação:** Correntes comuns de âncora só arrastam o feitiço sem silenciá-lo e deixam marcas brilhantes de queimadura nos elos.
 **Aparência:** Três braças de elos chatos e muito pesados de metal negro fosco, com ponta de garra curta sem fio e punho enrolado em couro cru rachado.
 **Fonte:** criação do jogo
@@ -1319,7 +1319,7 @@
 **Quem usa:** Guerreiros sem mana e batedores de infiltração que precisam de saque rápido.
 **Feito por:** Forja reservada com lingotes raros trazidos dos cofres da torre.
 **Efeito:** Em contato direto, parte cordões, barreiras finas e dardos ativos de mana sem exigir um pingo de magia do dono. Por ser curta, entra com facilidade em briga de cabine ou beco estreito onde lâmina grande enrosca.
-**Custo e limite:** Pesa mais que um sabre comum do mesmo tamanho e exige punho forte para não girar na mão. Não interfere em vontade, chakra, aura, maldição nem golpe de aço puro.
+**Custo e limite:** Pesa mais que um sabre comum do mesmo tamanho e exige punho forte para não girar na mão. Não interfere em vontade, alento, aura, maldição nem golpe de aço puro.
 **Falsificação:** Lâminas de aço pintado de preto fazem barulho claro ao bater em outra espada e deixam brilho de mana escorregar intacto pela folha.
 **Aparência:** Espada curta de fio reto em metal negro poroso e sem reflexo, com guarda simples em barra e empunhadura enrolada em couro seco.
 **Fonte:** criação do jogo

@@ -1544,7 +1544,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grande Linha · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** O mestre do templo decide os assuntos da ilha depois de meditar no alto da escadaria.
 **Conflito atual:** Uma serpente gigante saiu do fundo do vale e se enrolou no templo, e os discípulos não conseguem expulsá-la.
-**História:** O planalto sobe em degraus de pedra até um templo onde lutadores treinam o ki ao nascer do sol. Do alto, o vale parece uma serpente adormecida, e os moradores juram que é exatamente isso. Viajantes são bem-vindos se aceitarem subir a escadaria a pé.
+**História:** O planalto sobe em degraus de pedra até um templo onde lutadores treinam a Energia Vital ao nascer do sol. Do alto, o vale parece uma serpente adormecida, e os moradores juram que é exatamente isso. Viajantes são bem-vindos se aceitarem subir a escadaria a pé.
 **Boato:** Os discípulos contam que o mestre já derrubou a serpente do vale com um golpe só, mas preferiu deixá-la viva como guardiã.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1581,"id":1582,"code":"GL-182","name":"Planalto da Serpente Oculto","sea":"Grande Linha","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":7,"tier":"A","region":"Grande Linha","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -1561,7 +1561,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grande Linha · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Um velho mestre de artes marciais governa o pico e só recebe quem vence um de seus discípulos.
 **Conflito atual:** Um discípulo expulso do templo voltou com um bando e desafiou o mestre para um duelo sob a lua cheia.
-**História:** O pico tem encostas cobertas de pomares que só dão fruto nas noites de lua, e o templo fica no topo entre as árvores. Os lutadores colhem as frutas para recuperar o ki depois dos treinos. Os moradores tratam forasteiros como possíveis ladrões de colheita.
+**História:** O pico tem encostas cobertas de pomares que só dão fruto nas noites de lua, e o templo fica no topo entre as árvores. Os lutadores colhem as frutas para recuperar a Energia Vital depois dos treinos. Os moradores tratam forasteiros como possíveis ladrões de colheita.
 **Boato:** Dizem que uma fruta dourada cresce no pomar do mestre e que quem a come luta a noite inteira sem cansar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1583,"id":1584,"code":"GL-184","name":"Pico do Luar Fértil","sea":"Grande Linha","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":6,"tier":"B","region":"Grande Linha","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -1626,7 +1626,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grande Linha · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Grande Linha · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** O ancião de um clã de selos governa o cabo e mantém a paz entre as famílias ninjas.
 **Economia:** Barreiras contra a maré, pergaminhos de invocação e treino de ninjas aprendizes.
-**Conflito atual:** As marés estão passando dos selos de contenção, e o ancião precisa escolher qual família vai reforçá-los com o próprio chakra.
+**Conflito atual:** As marés estão passando dos selos de contenção, e o ancião precisa escolher qual família vai reforçá-los com o próprio alento.
 **História:** O cabo é batido por ondas violentas que escalam os rochedos e lavam as casas mais baixas. Clãs de ninjas cravaram selos de contenção nas pedras para domar a maré. Visitantes são tolerados, mas nunca levados até os santuários do clã.
 **Boato:** Um pescador jura que viu um ninja correndo sobre as ondas da maré feroz com uma criança nos braços.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1591,"id":1592,"code":"GL-192","name":"Cabo da Maré Feroz","sea":"Grande Linha","culture":"Clãs de Selos (Naruto)","danger":8,"tier":"S","region":"Grande Linha","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
@@ -1645,7 +1645,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Economia:** Salitre, pólvora de selo e bombas de fumaça vendidas a quem paga sem perguntar.
 **Conflito atual:** Uma explosão destruiu o depósito principal de salitre, e o clã caça o sabotador entre os comerciantes.
 **História:** A ilha brilha à noite porque o salitre das cavernas devolve a luz da lua como cristal. Um clã de ninjas especializado em explosivos minera o salitre e fabrica pólvora para selos de fogo. Visitantes são vigiados de perto e expulsos ao menor sinal de curiosidade.
-**Boato:** Um contrabandista diz que no fundo das minas existe um salitre azul capaz de explodir só com o toque do chakra.
+**Boato:** Um contrabandista diz que no fundo das minas existe um salitre azul capaz de explodir só com o toque do alento.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1593,"id":1594,"code":"GL-194","name":"Ilha do Salitre Luminosa","sea":"Grande Linha","culture":"Clãs de Selos (Naruto)","danger":7,"tier":"A","region":"Grande Linha","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-195 — Atol da Cascata Sereno
@@ -1696,7 +1696,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Autoridade:** O líder de um clã ferreiro governa a vila escondida e decide quem pode entrar na névoa.
 **Economia:** Armas de ferro forjadas com selos, facas de arremesso e armaduras leves para ninjas.
 **Conflito atual:** O minério de ferro da vila está acabando, e o clã discute se deve abrir as portas para comerciantes estrangeiros.
-**História:** A vila fica escondida numa névoa espessa entre montanhas de ferro, e só quem conhece os selos de passagem encontra o caminho. Ninjas ferreiros forjam armas imbuídas de chakra há gerações. Toleram visitantes que tragam minério, mas os vigiam de perto.
+**História:** A vila fica escondida numa névoa espessa entre montanhas de ferro, e só quem conhece os selos de passagem encontra o caminho. Ninjas ferreiros forjam armas imbuídas de alento há gerações. Toleram visitantes que tragam minério, mas os vigiam de perto.
 **Boato:** Um comerciante diz que um ferreiro da vila forjou uma lâmina que corta a própria névoa e abre o caminho para quem a empunha.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1599,"id":1600,"code":"GL-200","name":"Vila de Ferro Perdida","sea":"Grande Linha","culture":"Clãs de Selos (Naruto)","danger":7,"tier":"A","region":"Grande Linha","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -1988,7 +1988,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 `mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grande Linha · zona: Superfície · tradição: ki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
 **Autoridade:** Um mestre de artes marciais expulso de seu templo, que governa a angra com punhos e discípulos fanáticos.
 **Conflito atual:** O mestre renegado desafia todo marinheiro que atraca, e quem perde é obrigado a servir no templo por uma estação inteira.
-**História:** A angra fica escondida atrás de bancos de névoa que brilham prateados sob a lua. Um templo de lutadores foi tomado por discípulos que treinam o ki à força, quebrando pedra com as mãos nuas até sangrar. Os barcos que entram costumam sair sem a tripulação completa.
+**História:** A angra fica escondida atrás de bancos de névoa que brilham prateados sob a lua. Um templo de lutadores foi tomado por discípulos que treinam a Energia Vital à força, quebrando pedra com as mãos nuas até sangrar. Os barcos que entram costumam sair sem a tripulação completa.
 **Boato:** Há quem diga que, na lua cheia, o mestre renegado solta um grito capaz de dissipar a névoa da angra inteira.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1634,"id":1635,"code":"GL-235","name":"Angra do Luar Nebulosa","sea":"Grande Linha","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":6,"tier":"B","region":"Grande Linha","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -2362,7 +2362,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Autoridade:** Um velho mestre de selos que cuida do cais e recebe amigos com chá de arroz.
 **Economia:** Arroz torrado, papel de selo e conserto de barcos pequenos.
 **Conflito atual:** Um ninja renegado está rondando o cais à procura do velho mestre, e os aliados do cais pedem reforço.
-**História:** O cais fica no pé de uma escarpa, entre fogueiras apagadas que guardam a memória de uma batalha antiga entre clãs. O velho mestre de selos mora ali e ensina aos jovens da vila a esconder o chakra do inimigo. A vila é amiga de quem já ajudou, e qualquer aliado encontra ali um lugar seco para dormir.
+**História:** O cais fica no pé de uma escarpa, entre fogueiras apagadas que guardam a memória de uma batalha antiga entre clãs. O velho mestre de selos mora ali e ensina aos jovens da vila a esconder o alento do inimigo. A vila é amiga de quem já ajudou, e qualquer aliado encontra ali um lugar seco para dormir.
 **Boato:** As crianças do cais contam que o velho mestre tem um selo nas costas que prende uma fera de fogo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1679,"id":1680,"code":"GL-280","name":"Cais do Fogo Morto Escarpado","sea":"Grande Linha","culture":"Clãs de Selos (Naruto)","danger":6,"tier":"B","region":"Grande Linha","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -2529,8 +2529,8 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 **Autoridade:** Um monge lutador de cabeça raspada que guarda o estreito e cobra a passagem em treino.
 **Economia:** Pilotagem noturna, chá de ervas revigorantes e hospedagem para lutadores viajantes.
 **Conflito atual:** Os vagalumes do estreito estão se apagando, e o monge acredita que alguém está sugando a energia vital da ilha.
-**História:** O estreito é uma passagem entre ilhas de mata densa, iluminada à noite por nuvens de vagalumes que guiam os barcos. Monges lutadores vivem nos templos das margens, treinando o ki em silêncio para não espantar os insetos. Forasteiros são tolerados, desde que respeitem o silêncio e aceitem um treino amistoso.
-**Boato:** Fala-se que o monge do estreito consegue juntar o ki dos vagalumes na palma da mão e soltar um raio de luz.
+**História:** O estreito é uma passagem entre ilhas de mata densa, iluminada à noite por nuvens de vagalumes que guiam os barcos. Monges lutadores vivem nos templos das margens, treinando a Energia Vital em silêncio para não espantar os insetos. Forasteiros são tolerados, desde que respeitem o silêncio e aceitem um treino amistoso.
+**Boato:** Fala-se que o monge do estreito consegue juntar a Energia Vital dos vagalumes na palma da mão e soltar um raio de luz.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1699,"id":1700,"code":"GL-300","name":"Estreito do Vagalume Silencioso","sea":"Grande Linha","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":8,"tier":"S","region":"Grande Linha","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## GL-301 — Canal do Faroleiro Fértil
@@ -3466,7 +3466,7 @@ Códex: `ORG-006`, `NPC-013`, `ANT-03`, `LOC-008`, `EVT-007`
 
 **Com poder.** **Davi Cardoso (`NPC-013`)** · Especialista/Protetor · Fator Mutante (estágio 3, pele endurecida contra lâmina e tiro) · rank B. Coordenador firme e desconfiado de qualquer navio novo; abre abrigo só pra quem respeita o segredo do canal e prova não trabalhar pra caçadores.
 
-**Conflito.** A caçadora de recompensas Renata "Agulha" Mendes (ANT-03) localizou o canal de entrada e bloqueou a saída sul com um navio rápido exigindo três jovens despertos em troca de não denunciar as coordenadas à Marinha. Romper o cerco coloca o bando contra aura de Nen letal; entregar alguém quebra qualquer pacto e marca o navio como traidor nos atóis.
+**Conflito.** A caçadora de recompensas Renata "Agulha" Mendes (ANT-03) localizou o canal de entrada e bloqueou a saída sul com um navio rápido exigindo três jovens despertos em troca de não denunciar as coordenadas à Marinha. Romper o cerco coloca o bando contra aura de Aura letal; entregar alguém quebra qualquer pacto e marca o navio como traidor nos atóis.
 
 **Boato no porto.** Falam com respeito de uma navegadora desperta chamada Tempestade que dobra furacão com as mãos — e de um velho mal-humorado de garras que aparece onde caçador passa do limite e some antes do amanhecer.
 **História (lore nova):**
@@ -3486,12 +3486,12 @@ Códex: `ORG-006`, `NPC-013`, `ANT-03`, `LOC-008`, `EVT-007`
 **História:** Bancos de nuvem compacta repousam sobre rochas de âmbar leve que brilham ao entardecer. Só se chega por uma corrente vertical rara, que os guardiões vigiam do templo no topo. No porto, o torneio de todo ano decide quem tem voz no conselho da nuvem.
 **Boato:** Os artesãos sussurram que um cristal do tamanho de uma casa dorme no centro da nuvem, e que tirá-lo derrubaria a ilha no mar.
 **Atlas (lore nova):**
-**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`  
 
 **Aparência.** Terraços de nuvem dourada e densa se empilham como degraus luminosos sob um céu azul quase preto, ligados por pontes de cipó celeste e pilares de âmbar leve. O ar fino tem cheiro doce de resina seca e faz a voz ecoar longe quando o vento para.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — controle de fôlego, leitura de presença e voo curto) misturado a tecnologia de Dials celestes. Os cristais flutuantes da ilha (ITEM-008) respondem a vibração de Ki e mantêm o platô estável acima das tempestades do Mar Branco.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — controle de fôlego, leitura de presença e voo curto) misturado a tecnologia de Dials celestes. Os cristais flutuantes da ilha (ITEM-008) respondem a vibração de Energia Vital e mantêm o platô estável acima das tempestades do Mar Branco.
 
 **Quem manda.** O Conselho dos Guardiões do Âmbar controla a extração dos cristais e proíbe terminantemente pólvora aberta ou fogo sem lanterna selada no cais aéreo.
 
@@ -3501,7 +3501,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 2. **Soraia**, lapidadora de âmbar. Quer polir um cristal puro o bastante pra estabilizar o sino do templo central. Segredo: sentiu um tremor seco vindo debaixo do templo toda vez que a pressão das nuvens cai à noite.
 3. **Davi Celeste**, garoto das cordas. Quer aprender a ler correntes de ar com Clarice Ventura e virar navegador de navio grande. Segredo: viu um homem de capa escura medindo a espessura da nuvem perto das raízes do templo ontem de madrugada.
 
-**Com poder.** **Clarice Ventura (`NPC-014`)** · Navegador/Piloto de Tempestade · Ki (estágio 3, salto longo, leitura de vento e voo curto sustentado) · rank B. Navegadora de nuvem que conhece cada corrente vertical do setor; detesta barulho de pólvora porque sabe que uma faísca errada racha a nuvem sob o templo e derruba metade do cais.
+**Com poder.** **Clarice Ventura (`NPC-014`)** · Navegador/Piloto de Tempestade · Energia Vital (estágio 3, salto longo, leitura de vento e voo curto sustentado) · rank B. Navegadora de nuvem que conhece cada corrente vertical do setor; detesta barulho de pólvora porque sabe que uma faísca errada racha a nuvem sob o templo e derruba metade do cais.
 
 **Conflito.** Mercadores armados do Mar Azul querem embarcar cristais flutuantes à força ameaçando acender barris de pólvora no meio da praça. Ajudar Clarice a desarmar o grupo sem tiro exige precisão rápida e arrisca ferimento em combate corpo a corpo; deixar os mercadores negociarem sob ameaça preserva o casco do navio visitante, mas racha a confiança do Conselho e faz o preço dos cristais triplicar.
 
@@ -3743,7 +3743,7 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 
 **Aparência.** Muralhas de barro cozido seguram tempestades de areia dourada fora de um porto seco onde barcaças de carga sobem um rio largo cortado por eclusas. O ar arde na garganta de dia e gela de madrugada, com cheiro de cominho, suor de camelo e água racionada.
 
-**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra elemental de terra e areia) em plena Grande Linha. A ilha-deserto inteira sobrevive porque seu líder e os seladores de duna seguram as tempestades que engoliriam o rio e os poços em uma única semana.
+**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Alento elemental de terra e areia) em plena Grande Linha. A ilha-deserto inteira sobrevive porque seu líder e os seladores de duna seguram as tempestades que engoliriam o rio e os poços em uma única semana.
 
 **Quem manda.** O líder da cidadela de areia governa com apoio do conselho de irrigação; quem desvia água das eclusas responde direto à guarda das muralhas.
 
@@ -3753,7 +3753,7 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 2. **Yasmim**, vendedora de mantos de linho. Quer juntar moedas pra comprar um barco fluvial pro irmão mais velho. Segredo: esconde no depósito um mensageiro ferido que fugiu de agentes de um corsário do governo.
 3. **Kaki**, menino aguadeiro (10 anos). Quer ver a chuva cair de verdade sem precisar pagar imposto de poço. Segredo: conhece os túneis de drenagem secos que passam por baixo da muralha leste.
 
-**Com poder.** **Nabil Darwish (obra: Naruto)** · Capitão/Combatente · Chakra (estágio 4, areia defensiva e esmagamento) · rank S. Líder calado e quase inabalável; a areia reage sozinha antes de qualquer golpe encostar nele, e ele não tolera forasteiro brincando com a sede do povo.
+**Com poder.** **Nabil Darwish (obra: Naruto)** · Capitão/Combatente · Alento (estágio 4, areia defensiva e esmagamento) · rank S. Líder calado e quase inabalável; a areia reage sozinha antes de qualquer golpe encostar nele, e ele não tolera forasteiro brincando com a sede do povo.
 
 **Conflito.** Agentes infiltrados entupiram a comporta principal do rio pra culpar um bando estrangeiro e forçar guerra comercial no porto. Limpar a comporta sob ataque no túnel seco exige fôlego e custa emboscada; ignorar deixa o navio preso no rio baixo sem água pra cruzar o mar.
 
@@ -3810,19 +3810,19 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 
 **Aparência.** Um porto de fachadas douradas e janelas gradeadas cerca um prédio de leilões onde carruagens blindadas descarregam caixotes sob escolta de caçadores licenciados. O clima muda de sol forte pra garoa gelada em dez minutos, mas nenhum comprador sai da fila enquanto o martelo não bate.
 
-**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Nen avançado). É a praça central de contratos e leilões de alto risco do Paraíso, onde votos de aura e licenças de caçador valem mais que bandeira de reino.
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Aura avançado). É a praça central de contratos e leilões de alto risco do Paraíso, onde votos de aura e licenças de caçador valem mais que bandeira de reino.
 
 **Quem manda.** O Conselho dos Leiloeiros e a mesa regional da Guilda dos Caçadores; quem quebra a trégua dentro do salão ganha recompensa automática pela própria cabeça.
 
 **Gente comum.**
 
-1. **Seu Osório**, avaliador de joias e relíquias. Quer se aposentar com os olhos ainda bons pra distinguir ouro de latão banhado. Segredo: sabe que metade das relíquias do lote de amanhã é falsificação feita com Nen de conjuração que some depois de um dia.
+1. **Seu Osório**, avaliador de joias e relíquias. Quer se aposentar com os olhos ainda bons pra distinguir ouro de latão banhado. Segredo: sabe que metade das relíquias do lote de amanhã é falsificação feita com Aura de conjuração que some depois de um dia.
 2. **Helena**, garçonete do salão privado. Quer pagar a faculdade de medicina da irmã fora da Grande Linha. Segredo: anota os números de navio de cada comprador mascarado pra um informante de fora.
 3. **Renato**, guarda de porta. Quer terminar o leilão da temporada sem precisar puxar o revólver. Segredo: tá com medo real porque viu um mágico de rosto pintado rindo sozinho no corredor dos fundos.
 
-**Com poder.** **Estêvão Matos (obra: Hunter x Hunter)** · Especialista/Caçador · Nen (estágio 4, correntes conjuradas com voto severo) · rank A. Frio, preciso e obcecado pela própria caçada; protege quem tá sob seu contrato, mas vira tempestade de ferro se sentir cheiro da Roda dos Doze Pés Sujos.
+**Com poder.** **Estêvão Matos (obra: Hunter x Hunter)** · Especialista/Caçador · Aura (estágio 4, correntes conjuradas com voto severo) · rank A. Frio, preciso e obcecado pela própria caçada; protege quem tá sob seu contrato, mas vira tempestade de ferro se sentir cheiro da Roda dos Doze Pés Sujos.
 
-**Conflito.** Um lote roubado no leilão sumiu do cofre principal e a segurança trancou o porto inteiro exigindo revista em todos os navios atracados. Esperar a revista entrega qualquer item ilegal do porão; sair furando as correntes da baía coloca caçadores de Nen no encalço do navio.
+**Conflito.** Um lote roubado no leilão sumiu do cofre principal e a segurança trancou o porto inteiro exigindo revista em todos os navios atracados. Esperar a revista entrega qualquer item ilegal do porão; sair furando as correntes da baía coloca caçadores de Aura no encalço do navio.
 
 **Boato no porto.** Dois garotos teimosos — um de vara de pesca e outro rápido como raio — andam fazendo bico no cais, enquanto um mágico chamado César Palhares escolhe o próximo adversário olhando direto pra quem tenta esconder aura.
 **História (lore nova):**
@@ -3843,7 +3843,7 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 
 **Aparência.** Palmeiras inclinadas carregam gelo fino nas folhas sobre um porto onde neva mesmo quando o mar ao redor tá quente e cheio de vapor. No alto da escadaria congelada, um mosteiro de telhado azul guarda espadas de capitães mortos em fileiras silenciosas.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu de alto grau). A ilha fica sobre um cruzamento de correntes frias e cemitérios de naufrágio da Grande Linha, onde só espadachins capazes de controlar pressão espiritual seguram o gelo e a paz dos mortos.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual de alto grau). A ilha fica sobre um cruzamento de correntes frias e cemitérios de naufrágio da Grande Linha, onde só espadachins capazes de controlar pressão espiritual seguram o gelo e a paz dos mortos.
 
 **Quem manda.** A Capitania do Mosteiro regula quem entra no pátio das lâminas; na vila baixa, os pescadores de águas termais vendem caldo quente e casaco de pele.
 
@@ -3853,9 +3853,9 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 2. **Válter**, guia de gelo. Quer comprar botas novas com cravos de ferro pra não escorregar no cais. Segredo: achou uma espada rachada no gelo que faz a mão congelar mesmo dentro da luva e não entregou no mosteiro.
 3. **Cida**, cozinheira de sopa de peixe. Quer pagar o conserto da chaminé que tá jogando fumaça pra dentro do salão. Segredo: abriga no depósito de lenha um espadachim ferido que fugiu de uma briga de honra.
 
-**Com poder.** **Sayuri Kanzaki (obra: Bleach)** · Combatente/Espadachim · Reiatsu (estágio 4, lâmina de gelo e kidō de contenção) · rank A. Disciplinada, direta e rigorosa com o dever; congela o chão num piscar se alguém desrespeitar o cemitério ou ameaçar os civis da escadaria.
+**Com poder.** **Sayuri Kanzaki (obra: Bleach)** · Combatente/Espadachim · Pressão Espiritual (estágio 4, lâmina de gelo e kidō de contenção) · rank A. Disciplinada, direta e rigorosa com o dever; congela o chão num piscar se alguém desrespeitar o cemitério ou ameaçar os civis da escadaria.
 
-**Conflito.** Um grupo de mercenários chegou pra roubar uma espada de nome antigo do salão de relíquias e plantou bombas de pólvora na base da escadaria pra distrair os monges. Ajudar a segurar o mosteiro cobra ferida fria e dívida com os ladrões; aproveitar a confusão pra saquear o cais vira caçada de Reiatsu em mar aberto.
+**Conflito.** Um grupo de mercenários chegou pra roubar uma espada de nome antigo do salão de relíquias e plantou bombas de pólvora na base da escadaria pra distrair os monges. Ajudar a segurar o mosteiro cobra ferida fria e dívida com os ladrões; aproveitar a confusão pra saquear o cais vira caçada de Pressão Espiritual em mar aberto.
 
 **Boato no porto.** Dizem que o capitão mais jovem dos dojôs, Renya Komatsu, passou pela rota norte do Paraíso montando vigia porque alguém anda mexendo nas correntes frias perto da Linha Vermelha.
 **História (lore nova):**
@@ -4760,7 +4760,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 ## CAC-ILH-ilha-da-ganancia-anel — Ilha da Ganância (Anel das Cartas)
 `mar: Grande Linha · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: A–S · tipo: ilha · coleção: CACADORES_ILHAS`
 **Autoridade:** Guardiões contratados sob regras rígidas de jogo
-**Economia:** Itens raros, ervas de cura e disputas de Nen
+**Economia:** Itens raros, ervas de cura e disputas de Aura
 **Conflito atual:** Apenas quem aceita os termos escritos consegue cruzar o cais protegido.
 **História:** Ilha circular verde cercada de recifes simétricos e pequenas vilas de desafio.
 **Clima e vizinhos:** Brisa quente estável com noites claras estreladas.

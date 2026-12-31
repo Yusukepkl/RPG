@@ -71,9 +71,9 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Kimetsu no Yaiba Wiki:
 
 - **Respiração (`Vital`):** multiplica força, velocidade e corte físicos. Contra **demônios e entidades amaldiçoadas**, o golpe humano comum apenas rasga carne que fecha — é a **lâmina de forja solar** (e sobretudo a **Lâmina Vermelho-Brilhante**) que fere e mata de verdade `[adaptação]`.
-- **Demônios (`Maldição` `[adaptação]`):** regeneram contra aço comum, alquimia e golpes físicos puros; sofrem vantagem diante de **Espírito (Haki/Reiatsu)**, **forja solar**, **glicínia** e **luz do sol**.
-- **Contra Chakra, Mana, Nen e Ki:** disputa de velocidade, leitura e corte; o **Mundo Transparente** oferece vantagem enorme na leitura de golpes físicos.
-- **Outras anulações `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo Shinobi** não cortam a Respiração (que é fôlego corporal); veneno severo ou ferida nos pulmões derrubam a técnica.
+- **Demônios (`Maldição` `[adaptação]`):** regeneram contra aço comum, alquimia e golpes físicos puros; sofrem vantagem diante de **Espírito (Haki/Pressão Espiritual)**, **forja solar**, **glicínia** e **luz do sol**.
+- **Contra Alento, Mana, Aura e Energia Vital:** disputa de velocidade, leitura e corte; o **Mundo Transparente** oferece vantagem enorme na leitura de golpes físicos.
+- **Outras anulações `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo dos Clãs** não cortam a Respiração (que é fôlego corporal); veneno severo ou ferida nos pulmões derrubam a técnica.
 
 ## Personagens — Mar do Sul e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#27-demon-slayer-serras-da-respiração--forja-solar) (fora da região-base, só por boato ou evento raro):
@@ -96,7 +96,7 @@ Pilares da Grande Linha e figuras de topo do Novo Mundo:
 |---|---|---|---|---|---|
 | Renato Remanso | Combatente/Espadachim | Respiração (est. 4, água) | S | Grande Linha | Pilar calado que acha que não merece o posto. |
 | Gonçalo Lareira | Combatente/Espadachim | Respiração (est. 4, chama) | S | Grande Linha | Pilar caloroso que protege todos a qualquer custo. |
-| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grande Linha | Ex-shinobi espalhafatoso de lâminas duplas. |
+| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grande Linha | Ex-guerreiro dos selos espalhafatoso de lâminas duplas. |
 | Saulo Garoa | Combatente/Espadachim | Respiração (est. 4, névoa) | S | Grande Linha | Prodígio que esquece tudo e luta como névoa. |
 | Nestor Tarimba | — (demônio) | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Demônio lutador que despreza os fracos. |
 | Benedito Sino | Combatente/Brutamontes | Respiração (est. 5, pedra) | SS | Novo Mundo | Monge cego e gigante, o mais forte dos pilares. |

@@ -254,126 +254,126 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Fumaça leve de incenso sobe de uma chaleira de barro morna, fecha roxo e arranhão no barco inteiro e desembaraça a cabeça para o lance seguinte. O peito volta ao compasso calmo enquanto o olho lê a próxima manobra.
 **Custo e limite:** Só assenta quando não tem berro nem aço raspando junto da orelha. Restaura fôlego e dá clareza, mas não tira do convés nenhum invasor já com a bota plantada lá dentro.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-vontade-de-ionia — Giro de Folha Branca
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um redemoinho de folhas brancas enrosca tornozelo e capa de quem está no meio do tumulto e arrasta o sujeito de volta à margem segura. Onde a lâmina brilhava antes sobram só poeira seca e ar vazio.
 **Custo e limite:** Pede vista desimpedida e corrente de ar obediente para suspender o peso do alvo. Afastar alguém não encerra a ameaça: o sujeito respira fundo atrás da linha e se apronta para voltar.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-marca-fatal — Carimbo de Pena Trocada
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um risco encarnado corta o ar entre dois lados, arranca a sentença curta que pesava sobre um companheiro e cola o mesmo fim frágil na garganta de um rival. O aliado toma ar inteiro enquanto a tinta opaca endurece.
 **Custo e limite:** Só dispara se já houver alguém condenado a cair no próprio time para repassar o fardo. Se o adversário desmanchar o traço ou tombar antes da troca, a marca apaga nos dedos de quem lançou.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-pocao-de-vida — Garrafinha de Salgueiro
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um golinho de porcelana derrama caldo morno de casca de salgueiro sobre corte aberto ou tábua lascada. A cor volta à cara pálida e o casco para de ranger, enquanto o cheiro doce cobre o sal por um instante.
 **Custo e limite:** Serve só para talho raso e cansaço ligeiro; não emenda osso partido nem mastro rachado. Tomar dois seguidos embrulha o estômago e esvazia num tapa a caixinha de remédio do porão.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-manter-a-uniao — Laço de Fita Trocada
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Duas fitas claras cruzam o convés e fazem dois companheiros trocarem de piso num piscar de olho. No meio do cruzamento, uma película fina fecha em volta de ambos e segura a primeira pancada que vinha cheia.
 **Custo e limite:** Pede chão enxuto e os dois de pé, sem grade nem água correndo no meio do caminho. A proteção aguenta um choque só e cobra joelho virado se a madeira estiver ensopada.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-retorno — Assobio de Puxa-Remo
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um assobio de bambu puxa um único parceiro pelo ombro com rajada curta e o deposita agachado atrás dos barris de abrigo. Ele cai inteiro, sacode a roupa e limpa a arma antes de tornar à briga.
 **Custo e limite:** Só puxa gente da própria tripulação, nunca serve para varrer inimigo do cais. Tirar um corpo da linha abre um claro bem na frente por onde o rival avança rindo.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-disciplinas-gemeas — Balança de Duas Guardas
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** No mesmo suspiro o lutador escolhe o lado: solta a palma seca para rasgar guarda ou enterra o calcanhar na tábua para aguentar tranco pesado sem recuar. Não sobra gesto desperdiçado nem postura torta.
 **Custo e limite:** Entrega só uma face por vez; ler errado deixa o punho frouxo ou a costela escancarada. A rigidez se desfaz assim que a primeira pancada se resolve.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-impeto — Arranque de Calcanhar Seco
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** O calcanhar bate forte na madeira e joga o atacante na frente de todo mundo, com o corte chegando antes de o rival erguer o escudo. Dura um piscar de lamparina, tempo exato de roubar a vez.
 **Custo e limite:** Feito para abrir a disputa, porque depois do bote as pernas ficam compridas e o equilíbrio escapa fácil. Se a defesa inimiga segurar o susto, o revide acha porta aberta.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-fantasma — Cortina de Névoa Rasa
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um véu úmido embaça o contorno de quem corre, deixando o sujeito escorregar por cabo alto e passarela estreita sem esbarrar na vista da vigia comum. Atrás da cortina fica só um rastro gelado no ar.
 **Custo e limite:** O disfarce rasga na hora se alguém bater a mão no ombro ou jogar lanterna forte de perto. Quem olha do cesto da gávea ou conhece o rangido do cordame ainda tranca a passagem.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-alvorada-e-crepusculo — Trio de Tinta e Bruma
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Tinta clara e breu de lula escorrem sobre um guerreiro e desenham ao lado dele dois duplos iguais no passo e no jeito de segurar a lâmina. O trio corre junto por um instante e logo desmancha em bruma.
 **Custo e limite:** Cobra fôlego medido e chão largo para as cópias não trombarem em caixote ou parede. Cada projeção some depois de um único golpe ou de qualquer tranco certeiro no contorno.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-sementes-semeadas — Punhado de Caroço Quente
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Caroços secos giram dentro da manga e acendem ânimo quieto em todos que esperam atrás da linha. Cada companheiro na reserva solta o ombro preso e fica com a pegada mais dura para a hora de entrar.
 **Custo e limite:** Alcança só quem aguarda fora do choque; não remenda talho de quem já sangra na proa. Se o entrevero acabar ali mesmo, o gesto vira apenas cheiro de flor seca no vento.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-refugio-espiritual — Roda de Lanternas Claras
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Uma roda de lanternas claras paira acima do lutador, engole o próximo baque forte e desvia a força do revide para aliviar os cortes do bando inteiro. Fica no ar cheiro de cedro molhado e chuva calma.
 **Custo e limite:** A barreira se desfaz no primeiro toque inimigo e a melhora só vem se o protegido acertar o contra-ataque. Se recuar ou travar sem bater, as lanternas apagam à toa.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-sombra-distorcida — Vulto de Nanquim Vivo
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um borrão de nanquim salta do assoalho para cobrir um parceiro em apuros, puxando o corpo real ao abrigo enquanto a cópia levanta a espada para revidar. Dura só o choque e escorre como fumaça fria.
 **Custo e limite:** Precisa de meia-luz ou vulto marcado no piso para encaixar a troca sem erro. Se o movimento for cortado no meio, o aliado fica cravado exatamente onde apanhava.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-tempestade-de-aco — Roda de Bainha Baixa
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um giro baixo da bainha solta um pião prateado de ar que pega as pernas de quem vinha correndo, tira a bota do piso e vira o sujeito de barriga para cima. A poeira sobe enquanto o corte dele sai torto.
 **Custo e limite:** Só colhe quem já avança em campo aberto na frente da linha. Inimigo fincado longe ou atrás de muro nem sente o vento antes de a rajada morrer.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-irrupcao-sombria — Estouro de Fuligem Preta
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Pólvora de fuligem explode sobre o bolo de gente e embrulha todo lutador engajado num manto cinza que manda cada um desabar após o próximo golpe. Cara assustada some na névoa enquanto o ferro desce uma última vez.
 **Custo e limite:** Manobra arriscada demais, pois marca amigo e rival agarrados na mesma briga. Em convés aberto sob rajada forte de popa, a fuligem voa longe e pode errar os mais espertos.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-negacao — Badalada de Ar Cortado
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** O sino de latão solta uma batida seca enquanto a mão aberta parte o ar e desfaz uma manobra ou feitiço adversário antes que chegue ao alvo. Sobram só cheiro de pavio apagado e poeira parada.
 **Custo e limite:** Tem que pegar o truque ainda voando antes da pancada. Não segura golpe imediato demais para o ouvido seguir nem barra lâmina descendo à queima-roupa.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-perspicacia-das-eras — Faísca de Papel Velho
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** A lamparina gira sobre um maço de papéis velhos e ilumina um rabisco esquecido na beira da margem, trazendo à memória um truque ou solução que ninguém esperava. O olho lê ligeiro e a mão já muda o plano.
 **Custo e limite:** Depende da sorte na hora de pescar algo útil para o sufoco do momento. Sem tempo de testar o achado, ideia boa para cerco longo mal salva de um murro na boca.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-guardiao-de-ki — Casulo de Seda de Popa
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Fios macios de seda envolvem os ombros de um companheiro que aguarda na retaguarda, preparando escudo contra o primeiro impacto e clareando o olhar para a jogada seguinte. O ar ao redor fica morno e leve.
 **Custo e limite:** Protege apenas um aliado ainda fora do bolo principal. Se a urgência pedir acudir quem já leva pancada na frente, a seda espera quieta sem ajudar ninguém.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-dizimar — Quebra-Tabuado Pesado
@@ -968,35 +968,35 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** A palma limpa bate firme no meio do peito adversário com um estalo seco de taquara, esvaziando o pulmão do sujeito enquanto um discípulo silencioso sai da névoa para segurar o espaço livre.
 **Custo e limite:** Entra rápido na contenda, mas pode ser aparada por contra-feitiço antes do encosto; o rival perde só a batida imediata e volta a firmar a espada assim que puxa ar novo.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-furia-do-dragao — Roda de Calcanhar Quente
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** O lutador roda sobre um pé só sem fazer barulho e solta um chute em arco com bafo de brasa que joga o oponente de costas contra o batente ou o líder do outro lado, limpando a frente.
 **Custo e limite:** Pede preparo demorado e base firme no tabuado, abrindo flanco evidente para quem quer travar o giro; se o alvo recuar um passo, o chute estoura apenas no ar quente.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-onda-sonica — Anel de Assobio
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Dois dedos riscam o vento salgado e mandam um aro agudo que acusa o ponto exato do rival no meio da cerração, puxando-o para a briga aberta e preparando o avanço logo atrás.
 **Custo e limite:** Sai num estalo sem chance de desvio fácil, mas o tinido entrega também onde está quem lançou e a continuação exige encurtar a distância sem levar corte no caminho.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-meditacao-profunda — Fôlego de Incenso
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Os olhos fecham atrás de um fio de fumaça perfumada enquanto a algazarra do convés some dentro do peito, puxando duas manobras guardadas na lembrança com menos cansaço se outros gestos já correram antes.
 **Custo e limite:** Acontece rápido e em silêncio, mas pesa demais na cabeça se feito sem ritmo prévio e não levanta guarda nem aço imediato quando a lâmina rival já está encostada.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-retirada — Puxão de Seda
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Folhas soltas redemoinham em torno de um companheiro encurralado e o deslizam para fora do arco da espada inimiga, deixando caminho limpo para devolvê-lo à peleja num ângulo melhor depois.
 **Custo e limite:** Sai com leveza sob aperto, mas deixa um buraco aberto na parede de defesa caso o adversário avance sobre a vaga; voltar para o convés pede um novo tempo antes do próximo corte.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-fervor-noxiano — Brasa de Chicote
@@ -1192,42 +1192,42 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um leque largo dobra a brisa em redemoinho fino, recolhendo um aliado para a retaguarda ao mesmo tempo que empurra um oponente ou barricada firme para fora do meio da disputa.
 **Custo e limite:** Acontece ligeiro no calor do duelo, porém obriga a tirar o próprio parceiro da linha; se o inimigo abater ou arrastar esse aliado antes do vento girar, o sopro passa em branco.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-caprichos — Troça do Esquilo
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Faíscas roxas estalam com uma risada curta e viram um combatente armado num roedor miúdo e arisco, calando malha, maldição e encanto enquanto a pelagem durar.
 **Custo e limite:** Dispara num piscar sem abertura de defesa, mas escorrega em capitães e líderes principais e desfaz assim que a cena vira, devolvendo o oponente inteiro ao tamanho de sempre.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-determinacao-individual — Clareira do Soprar Único
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Uma respiração funda imobiliza o capim alto antes de empurrar uma parede de vento limpo por todo o pátio, varrendo qualquer outro lutador ou abrigo e deixando só um escolhido de pé na arena.
 **Custo e limite:** Pede silêncio demorado e controle quase exaustivo que suga a reserva espiritual inteira; além de dar tempo para resposta rival, manda embora o próprio apoio e isola o único sobrevivente.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-nananinanao — Fita de Desdém
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um traço veloz de pano no ar desvia um feitiço pequeno ou truque barato do oponente, dissolvendo tudo em fagulhas coloridas com um estalo zombeteiro antes de tocar no alvo.
 **Custo e limite:** Responde rápido a manobras miúdas, mas rompe na hora diante de rituais pesados ou truques súbitos que não cruzam o campo; pede atenção alerta e não para lâmina de ferro.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-go-get-it — Sombra de Pano
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um rodopio de seda devolve o combatente para a cobertura atrás enquanto uma cópia rala de neblina segue na frente para concluir a pancada sem quebrar o embalo da briga.
 **Custo e limite:** Sai ágil no auge da refrega, mas a figura de névoa é fraca e desmancha no primeiro empurrão ou no fim da avançada; guardar o original em segurança pede espaço para voltar depois.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-punhos-pulsantes — Atadura de Compasso
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** As tiras nos pulsos cintilam em batida seca e despertam cada junta do braço do lutador, pesando o primeiro soco e dobrando a cadência de quem já bate rápido demais para o olho seguir.
 **Custo e limite:** Acende de estalo sem brecha para travar o gesto, mas exige tendão firme e só vira golpe duplo em quem já domina o primeiro tempo acelerado.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-os-ceus-caem — Chuva de Calhaus Brancos
@@ -1716,36 +1716,36 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 ## RUN-FEI-lamina-da-vanguarda — Revoada de Andorinhas de Aço
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** O espadachim levanta dois dedos enrolados em fita de pano cru e uma nuvem de lâminas estreitas salta da bainha feito pássaros claros. Os ferros cortam o ar em curva seca, obrigando o adversário a pular de lado para proteger o pescoço enquanto o resto do grupo espia a brecha. Cada giro assobia mais agudo que vento em cordame.
-**Custo e limite:** Preparo lento que cobra equilíbrio limpo e foco total no reiatsu antes de soltar a revoada. As lâminas se desmancham logo após o primeiro voo e deixam o lançador aberto a ataques retos no peito.
-**Sistema base:** reiatsu
+**Custo e limite:** Preparo lento que cobra equilíbrio limpo e foco total na Pressão Espiritual antes de soltar a revoada. As lâminas se desmancham logo após o primeiro voo e deixam o lançador aberto a ataques retos no peito.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-sincopacao — Troca de Sapatos no Ar
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Na fração em que o corte desce, duas faixas de tecido chicoteiam pelo pátio e dois aliados trocam de posição sem derramar suor. Quem ia tomar a pancada pesada aparece ileso atrás da fila, enquanto o parceiro pronto para aparar assume o lugar na ponta do ferro. A mudança acaba antes de o olho rival acompanhar.
 **Custo e limite:** Desvio súbito que quebra a mira sem dar tempo de correção. Precisa de dois aliados firmes e soltos na mesma arena; sozinho no convés, o truque de pés simplesmente não existe.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-danca-desafiadora — Giro da Recusa Cortante
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Com uma torção limpa de pulso e manto, o lutador usa o peso do próprio rival para empurrá-lo de volta ao fim da fila, longe da briga quente. No mesmo embalo, um par de facas leves avança na frente forçando o inimigo a recolher a guarda antes de acertar o passo. É jeito educado de mandar alguém sair da frente com ferro perto do nariz.
 **Custo e limite:** Movimento lento que exige ler o balanço do corpo inimigo antes do empurrão, aceitando corte rápido ou escudo alto para travar. Afasta o alvo apenas por um tempo; ele volta inteiro depois.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-conduzir-e-seguir — Passo de Bambu Quebrado
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um empurrão firme no ombro esconde o companheiro atrás da neblina de bambu, tirando a pele do alcance da espada adversária. A mesma volta de quadril já deixa na palma um par de lâminas finas prontas para a investida seguinte. Em Ionia, recuar no tempo certo costuma custar mais caro ao inimigo do que correr às cegas.
-**Custo e limite:** Saída rápida que falha se o rival derrubar o aliado antes do puxão fechar. Protege uma cabeça por vez e obriga a trazer o sujeito de volta à roda mais tarde, gastando ritmo de reiatsu.
-**Sistema base:** reiatsu
+**Custo e limite:** Saída rápida que falha se o rival derrubar o aliado antes do puxão fechar. Protege uma cabeça por vez e obriga a trazer o sujeito de volta à roda mais tarde, gastando ritmo de pressão espiritual.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-sombras-do-passado — Tropa de Fumaça em Pé
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Todos os aliados no pátio somem em nuvem cinza num estalo e recuam em segurança para a retaguarda, mas seus moldes continuam cravados no tabuado feitos de bruma sólida. As cópias avançam repetindo o passo e o corte, porém se desmancham em poeira logo ao fim do ataque. O inimigo rasga ar vazio enquanto os donos verdadeiros já limpam a lâmina.
 **Custo e limite:** Troca rápida que ainda pode ser barrada por anulação antes de o grupo recuar. Puxa todo mundo real de uma vez e deixa no lugar só bonecos descartáveis que não aguentam defesa comprida.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-epifania-constelada — Vigília do Céu Aberto
@@ -2466,28 +2466,28 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um pano leve de seda cinzenta cai sobre um único companheiro bem na hora em que flechas e feitiços inimigos estreitam o cerco. O tiro varre um vulto vazio que só guarda cheiro de sal antigo e se desmancha em farrapos secos.
 **Custo e limite:** O gesto rápido só cobre quem virou alvo isolado de disparo vindo de fora; golpe largo de varredura ou aço cara a cara rasga o tecido sem pena.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-sete-vidas — Sentinela de Beira-Cais
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** O ar chia nas fendas da passarela e, num piscar de olhos, um vigia silencioso brota de costas retas com a lança atravessada. O sujeito mede a distância sem fazer barulho, pronto para travar o primeiro avanço que passar.
 **Custo e limite:** O chamado súbito cobra caro da reserva espiritual de Ionia e bota apenas um sentinela na fileira; se o rival abrir mais de uma brecha ao mesmo tempo, ele não cobre tudo sozinho.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-encanto — Pisca-Passo de Seda
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um rastro branco de seda perfumada corta o ar em arco curto e puxa um parceiro para fora do perigo antes que a pancada desça. Enquanto ele recua, o brilho rápido deixa um oponente torto, com a guarda aberta para quem vier depois.
 **Custo e limite:** O truque súbito não fere ninguém sozinho e cobra a saída imediata de quem segurava o miolo da briga; usado fora de hora, entrega terreno de graça.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-filhos-da-floresta — Ronda de Três Ecos
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** A brisa balança lanternas de papel sobre a amurada e puxa um companheiro de volta para o abrigo da popa. Quando a reserva está gorda, três vultos claros dos veteranos que recuaram antes irrompem juntos com lâminas translúcidas de lembrança.
 **Custo e limite:** A manobra rápida raspa quase todo o fôlego acumulado para levantar os três ecos, e eles viram névoa no fim da escaramuça ou depois de soltar um único golpe.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-juntos-resistimos — Parede de Dois Ombros
@@ -2830,42 +2830,42 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um pano grosso cai de lado sobre a briga e folhas secas giram em volta de um combatente já ferido, tirando o alvo dali antes da próxima lâmina. Serve tanto para salvar aliado por um triz quanto para varrer intruso cansado do convés.
 **Custo e limite:** A saída rápida só puxa quem já perdeu firmeza ou sangrou bastante; gente inteira e bem encouraçada ignora o truque e continua plantada no lugar.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-emboscada-do-dragao — Par de Serpentes de Tinta
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Tinta esverdeada escorre do ar e vira duas serpentes curtas de escama fumacenta, que mergulham juntas sem esperar sinal. O bote repentino obriga a guarda inimiga a gastar braço e olho antes da hora.
 **Custo e limite:** O preparo lento mostra o rabisco no céu antes da mordida; as duas figuras se desmancham logo após o impacto, cobrando pressa para aproveitar a abertura.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-dos-kinkou — Batida de Oco de Bambu
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Duas batidas ocas em bambu seco atravessam o pátio e trazem um vigia de pano no rosto na hora ou na virada seguinte do embate. Junto da chegada, um gesto discreto rearruma os truques que o comandante guarda no bolso.
 **Custo e limite:** O toque lento pede fôlego calmo e algum silêncio para ecoar direito; se o corredor estiver cheio de fumaça e berro, o reforço atrasa.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-tempestade-de-laminas — Roda de Facas Soltas
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** A cada giro de pulso, mais um facão salta da manga e acompanha o corte num arco brilhante. A roda de aço solto deixa o ar chiando e multiplica os próximos avanços numa chuva curta de espetadas.
-**Custo e limite:** A armação lenta deixa a guarda inteira aberta no começo do giro; exige fôlego firme de reiatsu e desanda se o rival cortar a cadência antes do segundo volteio.
-**Sistema base:** reiatsu
+**Custo e limite:** A armação lenta deixa a guarda inteira aberta no começo do giro; exige fôlego firme de pressão espiritual e desanda se o rival cortar a cadência antes do segundo volteio.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-ioniano — Trinca de Seixo Verde
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Três seixos lisos rolam na palma da mão e acendem em tom de jade, abrindo escolha imediata entre um recuo ligeiro, um gole quente que acalma o corte ou uma troca exata de lugar entre dois companheiros.
 **Custo e limite:** Gesto súbito e barato que se apaga assim que uma opção sai; o recurso puxado precisa servir logo ou vira poeira quieta antes do respiro seguinte.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-apoio-moral — Escora de Ombro Amigo
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um aro azulado fecha o ombro do parceiro no segundo exato da batida, engolindo o baque pesado sem deixar arranhão passar para o couro. O gasto cai bastante quando o conjurador já escorou outro companheiro na mesma peleja.
 **Custo e limite:** O amparo súbito trinca depois de segurar um único golpe forte; se o oponente emendar duas estocadas leves seguidas, a segunda entra direto na carne.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-consulta-celeste — Clarão de Convés Inteiro
@@ -3235,36 +3235,36 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 ## RUN-FEI-estilo-wuju — Respiro de Aço Liso
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um passo quieto por cima de folhas secas acende o fio da lâmina com assobio limpo, pondo mais peso no próximo corte de um parceiro enquanto traz à cabeça o jeito manso de meditar pro que vier depois. Vento úmido de bambu apara uma mecha solta do rival antes mesmo do choque.
-**Custo e limite:** Acerto súbito levinho de reiatsu que só afia o golpe imediato sem segurar contragolpe; o respiro de meditação que ele prepara ainda cobra fôlego próprio para render fruto.
-**Sistema base:** reiatsu
+**Custo e limite:** Acerto súbito levinho de pressão espiritual que só afia o golpe imediato sem segurar contragolpe; o respiro de meditação que ele prepara ainda cobra fôlego próprio para render fruto.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-isca-fascinante — Fita de Seda no Nariz
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um laço de pano vermelho roda no ar com campainha fina e riso de deboche, puxando o olho e as pernas do rival justo pro mano a mano que o aliado escolheu; se o provocador já segura ferro, a distração ainda rende uma ideia fresca no calor da briga. O oponente avança bufando sem sacar que caiu na armadilha.
-**Custo e limite:** Chamariz súbito de reiatsu que não dá couro nem braço extra contra bloqueio pesado; se ninguém do bando estiver armado naquele momento, a surpresa vai embora.
-**Sistema base:** reiatsu
+**Custo e limite:** Chamariz súbito de pressão espiritual que não dá couro nem braço extra contra bloqueio pesado; se ninguém do bando estiver armado naquele momento, a surpresa vai embora.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-alma-indigna — Ventania de Expulso
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Uma lufada de folhas e clarão prateado parte primeiro cordas e armas coladas no alvo, virando tudo em caco no chão, e depois varre o rival ou marco pra longe da peleja, de volta ao fundo do cais. O estalo seco deixa o sujeito de mão vazia e fora do passo.
-**Custo e limite:** Empurrão rápido de reiatsu bem caro sem uma fieira de truques antes; joga o alvo pra escanteio sem acabar com ele de vez, abrindo chance de voltar com fôlego novo.
-**Sistema base:** reiatsu
+**Custo e limite:** Empurrão rápido de pressão espiritual bem caro sem uma fieira de truques antes; joga o alvo pra escanteio sem acabar com ele de vez, abrindo chance de voltar com fôlego novo.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-escolha-decisiva — Balança de Duas Lâminas
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Com duas facas curvas que parecem cochichar culpa e raiva, o combatente escolhe num piscar se aperta o braço pra rasgar mais fundo ou firma o joelho pra aguentar pancada — e o eco do rito repete a dose se alguém já empunha arma sob pacto. Suor quente chia no punho fechado sobre o ferro.
-**Custo e limite:** Escolha súbita enxuta em reiatsu que rende pouco sem aço juramentado em campo e morre assim que aquela troca termina, punindo quem escolhe o lado errado no susto.
-**Sistema base:** reiatsu
+**Custo e limite:** Escolha súbita enxuta em pressão espiritual que rende pouco sem aço juramentado em campo e morre assim que aquela troca termina, punindo quem escolhe o lado errado no susto.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-tecnica-dos-ventos-gemeos — Duplo de Folha Molhada
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Folhas rodopiando racham em duas e levantam o molde passageiro de um subalterno igualzinho ao escolhido, andando rente ao ombro do conjurador; quando copiam um rival, a ventania fechada bate no rosto dele e entorta sua guarda. Cheiro de garoa fina engole o som do passo dobrado.
-**Custo e limite:** Cópia lenta de reiatsu que não imita gente graúda e só entrega um vulto ralo que se apaga depois da primeira carga, expondo o conjurador enquanto a brisa fecha o desenho.
-**Sistema base:** reiatsu
+**Custo e limite:** Cópia lenta de pressão espiritual que não imita gente graúda e só entrega um vulto ralo que se apaga depois da primeira carga, expondo o conjurador enquanto a brisa fecha o desenho.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-sentenca-divina — Cúpula de Fogo Branco
@@ -3501,22 +3501,22 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 ## RUN-FEI-quebra-cranio — Dois Socos de Ringue
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Dois punhos dourados despencam com estrondo de ringue clandestino, entortando a base de dois rivais de uma vez até ambos cambalearem com vista turva e mão no queixo, enquanto uma moeda gira e cai seca na palma do lutador. Suor voa alto no meio do berreiro da plateia.
-**Custo e limite:** Bordoada lenta de reiatsu que deixa o sujeito parado armando o salto duplo e fura se os alvos recuarem antes da batida; além disso, só deixa tonto sem rasgar carne.
-**Sistema base:** reiatsu
+**Custo e limite:** Bordoada lenta de pressão espiritual que deixa o sujeito parado armando o salto duplo e fura se os alvos recuarem antes da batida; além disso, só deixa tonto sem rasgar carne.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-apostas-na-mesa — Ficha no Balcão Riscado
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Na roda barulhenta da arena do porto, duas fichas de latão batem na madeira marcada enquanto apostas trocam de mão. O sujeito fareja o fôlego do povo, puxa dois trunfos da manga do gibão e volta moedas pesadas pra faixa com sorriso de quem nunca paga a conta.
 **Custo e limite:** Lance súbito que entra entre dois berros da arquibancada; porém prende parte da reserva em fichas paradas e entrega o jogo se o rival cortar o ritmo antes da virada.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-ta-fora — Chute da Roda!
 `original: sim · sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um empurrão seco no ombro e uma rasteira jogam o lutador pra fora do tablado antes da lâmina inimiga descer. O amigo rola em segurança entre as palmas, ou o rival voa por cima das cordas enquanto uma moeda gira no ar e cai tinindo na mão de quem mandou sair.
-**Custo e limite:** Saída rápida no meio da troca; mandar invasor voar longe custa bem mais reiatsu que recolher parceiro, e quem larga o círculo perde qualquer postura ou encargo carregado até ali.
-**Sistema base:** reiatsu
+**Custo e limite:** Saída rápida no meio da troca; mandar invasor voar longe custa bem mais pressão espiritual que recolher parceiro, e quem larga o círculo perde qualquer postura ou encargo carregado até ali.
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-estrela-cadente — Lasca Quente do Céu
@@ -3593,7 +3593,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Uma aragem morna com cheiro de folha de hortelã e água fervida varre a amurada e tira o ardume de pólvora da garganta. Os cortes rasos acalmam, a cabeça da companheirada limpa o nevoeiro e duas saídas guardadas no alforje de bordo vêm parar direto na palma da mão.
 **Custo e limite:** Alívio súbito que cobra caro da reserva espiritual para juntar respiro e lucidez num lance só; fecha apenas desgaste fresco da hora, sem colar osso partido nem desfazer ferida velha.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-era-dos-dragoes — Rebate das Escamas Antigas
@@ -3740,14 +3740,14 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um redemoinho em curva pega a cintura do inimigo igual bote virado na rebentação e o cospe de volta para a retaguarda, encharcado e tonto. Além de tirá-lo da linha da frente, o refluxo trava a entrada de qualquer reforço fresco logo atrás.
 **Custo e limite:** Giro lento que denuncia a direção pela onda antes de pegar o alvo e rala mais em chão seco ou laje rígida; quem finca o pé em rocha viva só recua um palmo.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-danca-empirea — Giro das Pétalas de Aço
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um rodopio de folhas secas e aço rasante risca uma meia-lua no ar, apara o feitiço ou golpe rival em pleno voo, empurra um agressor para trás e desperta acima do convés a silhueta alada de um combatente em espírito. Defesa, despejo e contra-ataque saem num único passo ensaiado.
 **Custo e limite:** Resposta rápida de exigência alta que cobra concentração limpa e reserva gorda para segurar as três partes juntas; qualquer tropeço ou barulho no compasso apaga a visão antes do fecho.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-escudo-negro — Redoma de Chumbo Violeta
@@ -3922,21 +3922,21 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um pólen quente abre no ar e fecha o alvo — seja amigo ou adversário — num casulo de pétala e cipó dorminhoco. Lá dentro a pessoa sai da briga num sono bem guardado e só reaparece no lance seguinte, inteira e pronta para agir.
 **Custo e limite:** Truque rápido que tanto livra um companheiro da pancada feia quanto empurra um perigo para depois; só que o casulo devolve o ocupante descansado e larga o equipamento dele solto no assoalho.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-danca-dos-espiritinhos — Repasse de Faísca Verde
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Enquanto um aliado dá um pulo para trás saindo da mira, vagalumes claros descolam do ombro dele numa ciranda curta e correm para outro camarada. A volta passa todo o vigor e o fôlego espiritual guardados, juntando a força em quem vai segurar a próxima pancada.
 **Custo e limite:** Movimento rápido que cobra tirar um corpo da dianteira para engordar outro; se o primeiro não trazia vigor nenhum ou tombar antes do salto, a transferência morre seca.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-ventania-de-aco — Duplo Estalo de Barlavento
 `original: sim · sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um silvo fino de metal atravessa as cordas do topo em duas rajadas seguidas que derrubam a postura do rival e viram o rosto dele para as tábuas. Mesmo quando tenta levantar o escudo na próxima investida, o eco da lufada volta a tontear e segura a entrada dele na briga.
 **Custo e limite:** Corte rápido que agarra um único oponente e esbarra em barreira de feitiço ou anulação direta; diante de turma grande, segura o valentão da frente sem parar os vizinhos.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-FEI-bencaos-veladas — Coberta de Lã Clara

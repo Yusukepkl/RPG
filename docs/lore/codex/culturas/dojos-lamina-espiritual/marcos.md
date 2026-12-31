@@ -2,7 +2,7 @@
 
 ## Resumo
 - Seis grandes marcos em ordem que movem os Treze Dojôs, a seita Lâmina Muda e o traidor selado no Inferno.
-- Inspiram-se nas viradas clássicas da tradição de Reiatsu adaptadas a mosteiros costeiros, ilhas de névoa e funerais do mar.
+- Inspiram-se nas viradas clássicas da tradição de Pressão Espiritual adaptadas a mosteiros costeiros, ilhas de névoa e funerais do mar.
 - Evoluem do resgate de uma espadachim condenada no Mar do Norte até o julgamento no Novo Mundo e o tremor na Prisão Negra.
 - Cruzam diretamente com a **Marinha**, o **Convento das Maldições**, os **Clãs de Selos** e os **Guardiões da Cinza**.
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para o capitão escolher se entra ou ignora.

@@ -88,6 +88,8 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
   variable: DEAL_RULES"). Agora cada arquivo do jogo publicado leva a versão do próprio conteúdo, a página não fica guardada, e
   um teste abre o jogo montado no motor do Safari a cada PR.
 - Limpeza do repositório, parte 1: saíram os relatórios da versão 5 (`docs/master`, `docs/arquivo`), as fotos de conferência antigas (`production/qa/evidence`), os pacotes e inventários de update antigos (`updates/packages`, `updates/audits`, menos o retrato do teste de base) e os scripts que só serviam a eles, além dos três scripts que fizeram a migração do códex em 23/12. Tudo segue no histórico do git.
+- Técnicas de selo (3.085) e de feitiçaria (120) todas em português: categorias (Arte Furtiva, Arte da Ilusão, Herança de Sangue...), elementos (fogo, vento, raio...), origem e textos sem as palavras da obra de origem. Os nomes das técnicas já eram nossos. Save antigo troca os campos ao abrir. Script `scripts/codex/tecnicas-em-portugues.mjs`.
+- Nomes dos sistemas de poder em português: Chakra / Ninjutsu vira Alento / Artes Furtivas, Reiatsu vira Lâmina Espiritual (recurso: Pressão Espiritual), Nen vira Aura e Ki vira Energia Vital, na criação, no livro de poderes e no códex. Haki fica, como Governo Mundial. Os nomes das culturas ficam (são chave do save). Save antigo troca o nome ao abrir. Script `scripts/codex/sistemas-em-portugues.mjs`.
 
 ---
 

@@ -7,7 +7,7 @@
 - Mutações secundárias raras podem surgir anos depois, ampliando o corpo ou o dom sem nunca virar catálogo de poderes soltos.
 - A classificação **Ômega** designa o mutante cujo dom não tem limite superior conhecido dentro da própria área (como mente, gelo ou metal).
 - Natureza **Biológica**: é o próprio corpo — cansa, adoece e sangra como carne, mas **nenhuma técnica de anulação desliga o gene**.
-- **Kairouseki, água do mar, Anti-Magia e Selo Shinobi** não apagam um dom mutante.
+- **Kairouseki, água do mar, Anti-Magia e Selo dos Clãs** não apagam um dom mutante.
 - Reinos e a Marinha temem os despertos: parte os caça, parte tenta alistá-los; a tensão entre esconder ou assumir o dom define essa cultura.
 - O treino não inventa um segundo dom: refina precisão, alcance, resistência física e controle para não ferir aliados por acidente.
 - `[adaptação]` Em jogo, cada personagem escolhe um só dom principal; o Despertar Ômega cobra desgaste sério no corpo.
@@ -69,10 +69,10 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 ## Quem afeta quem — Biológico
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]`:
 
-- **Biológico (`Fator Mutante`):** como o poder é fisiologia e não energia mística, **nenhuma técnica anula o gene** — **Kairouseki, água do mar, Anti-Magia e Selo Shinobi não desligam o dom**.
+- **Biológico (`Fator Mutante`):** como o poder é fisiologia e não energia mística, **nenhuma técnica anula o gene** — **Kairouseki, água do mar, Anti-Magia e Selo dos Clãs não desligam o dom**.
 - **Contra Maldições e Imateriais:** dons físicos (garras, pele de aço, metal) **não tocam o imaterial** sem apoio externo; dons mentais ou energéticos podem atingir conforme a natureza do alvo `[adaptação]`.
-- **Contra Espírito (`Haki` / `Reiatsu`):** vontade forte ajuda a resistir a telepatia e a impor pressão física; contra dons elementais ou magnéticos, vale alcance e leitura.
-- **Contra Chakra, Mana, Nen e Ki:** disputam em potência, terreno e criatividade; um telepata ou controlador de metal vira o jogo contra adversários armados de aço.
+- **Contra Espírito (`Haki` / `Pressão Espiritual`):** vontade forte ajuda a resistir a telepatia e a impor pressão física; contra dons elementais ou magnéticos, vale alcance e leitura.
+- **Contra Alento, Mana, Aura e Energia Vital:** disputam em potência, terreno e criatividade; um telepata ou controlador de metal vira o jogo contra adversários armados de aço.
 - **Fraquezas reais:** sono, veneno, asfixia, exaustão e limites específicos de cada dom (madeira contra magnetismo, visor contra rajada óptica).
 
 ## Personagens — Mar do Leste e Grande Linha

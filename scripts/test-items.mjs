@@ -199,7 +199,7 @@ t('IT-05: tabela de dano por rank da arma (mesmo golpe, mesmo alvo) sobe com o r
     });
     return rows;
   })()`);
-  console.log('  Tabela (capitão Ki estágio 5 × NPC-004, golpe básico, fadiga zerada):');
+  console.log('  Tabela (capitão Energia Vital estágio 5 × NPC-004, golpe básico, fadiga zerada):');
   r.forEach(x => console.log('   ', x.rank.padEnd(9), 'PD', x.PD.padEnd(3), 'arma +' + String(x.poder).padEnd(3), 'dano', String(x.dano).padStart(3), x.durabilidade === null ? '' : 'durab. ' + x.durabilidade));
   for (let i = 1; i < r.length; i++) assert.ok(r[i].dano >= r[i - 1].dano, 'dano caiu de ' + r[i - 1].rank + ' para ' + r[i].rank);
   for (let i = 2; i < r.length; i++) assert.ok(r[i].dano > r[i - 1].dano || r[i].poder === r[i - 1].poder, 'rank maior com mais poder tem de bater mais: ' + r[i].rank);

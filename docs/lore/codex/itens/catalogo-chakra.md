@@ -1,4 +1,4 @@
-# Itens: chakra
+# Itens: alento
 
 ## IT-0001 — Sabre Garça-de-Cobre
 `original: sim · tipo: Espada · tier: SS · preço: 2000000 · sistema: chakra · slot: arma · eixo: PD · poder: 19 · coleção: ITEMS_CATALOG`
@@ -117,23 +117,23 @@
 ## IT-CHK-5-APR — Pílula de soldado (feitura de aprendiz)
 `grau: aprendiz · tipo: Pílula · tier: D · preço: 21430 · sistema: chakra · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Pílula de rank D: devolve 15 de energia.
-**História:** Concentrado de ervas que devolve chakra em batalha.
+**História:** Concentrado de ervas que devolve alento em batalha.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":49,"id":"IT-CHK-5-APR","baseId":"IB-CHK-5","grade":"aprendiz","name":"Pílula de soldado (feitura de aprendiz)","kind":"Pílula","tier":"D","price":21430,"origin":"Naruto","method":"À venda por mercador","owner":"Sem dono","system":"chakra","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":1,"restores":"energy","amount":15,"islandCode":"NB-282","islandName":"Planalto dos Corvos Pacífico"} -->
 
 ## IT-CHK-5-OFI — Pílula de soldado (feitura de oficial)
 `grau: oficial · tipo: Pílula · tier: C · preço: 45300 · sistema: chakra · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Pílula de rank C: devolve 22 de energia.
-**História:** Concentrado de ervas que devolve chakra em batalha.
+**História:** Concentrado de ervas que devolve alento em batalha.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":50,"id":"IT-CHK-5-OFI","baseId":"IB-CHK-5","grade":"oficial","name":"Pílula de soldado (feitura de oficial)","kind":"Pílula","tier":"C","price":45300,"origin":"Naruto","method":"À venda por mercador","owner":"Sem dono","system":"chakra","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":2,"restores":"energy","amount":22,"islandCode":"EB-212","islandName":"Cabo da Calmaria Sereno"} -->
 
 ## IT-CHK-5-MES — Pílula de soldado (feitura de mestre)
 `grau: mestre · tipo: Pílula · tier: B · preço: 143700 · sistema: chakra · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Pílula de rank B: devolve 30 de energia.
-**História:** Concentrado de ervas que devolve chakra em batalha.
+**História:** Concentrado de ervas que devolve alento em batalha.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":51,"id":"IT-CHK-5-MES","baseId":"IB-CHK-5","grade":"mestre","name":"Pílula de soldado (feitura de mestre)","kind":"Pílula","tier":"B","price":143700,"origin":"Naruto","method":"Mercado Negro (rara)","owner":"Sem dono","system":"chakra","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":3,"restores":"energy","amount":30,"islandCode":"SB-302","islandName":"Cabo das Gaivotas Rochoso"} -->
 
 ## IT-CHK-5-LEN — Pílula de soldado (feitura de lenda)
 `grau: lenda · tipo: Pílula · tier: A · preço: 237500 · sistema: chakra · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Propriedades:** Pílula de rank A: devolve 40 de energia.
-**História:** Concentrado de ervas que devolve chakra em batalha.
+**História:** Concentrado de ervas que devolve alento em batalha.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":52,"id":"IT-CHK-5-LEN","baseId":"IB-CHK-5","grade":"lenda","name":"Pílula de soldado (feitura de lenda)","kind":"Pílula","tier":"A","price":237500,"origin":"Naruto","method":"Mercado Negro (rara)","owner":"Sem dono","system":"chakra","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":3,"restores":"energy","amount":40,"islandCode":"NM-138","islandName":"Abrigo dos Corvos Rochoso"} -->

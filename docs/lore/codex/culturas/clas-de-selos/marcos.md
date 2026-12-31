@@ -53,7 +53,7 @@
 **Antes no mundo:** Marco 4 resolvido; o código revelado expõe que a Irmandade do Saco de Cinzas planeja romper o grande selo central do arquipélago.
 **Sinais antes:** *Boato:* as três pontes de cedro foram erguidas e nenhum barco comum atraca lá. *Manchete:* "ARQUIPÉLAGO DE SELOS SOB ATAQUE NO NOVO MUNDO". *No porto:* cinza negra cai no convés mesmo com o céu limpo.
 **Sem o capitão:** A Irmandade do Saco de Cinzas quebra o muro externo; Naruto segura o centro da ilha enquanto Sasuke e Tetsuo Kagawa acertam contas antigas no penhasco, encerrando a facção de Kyosuke Sawada no arquipélago.
-**Outros 2 desfechos:** (1) O selo central racha e libera tempestades de chakra que mudam o clima do setor por meses; (2) Sasuke rompe de vez com a vila e parte caçando o alto conselho.
+**Outros 2 desfechos:** (1) O selo central racha e libera tempestades de alento que mudam o clima do setor por meses; (2) Sasuke rompe de vez com a vila e parte caçando o alto conselho.
 **Entradas e preços:** *Ajudar:* evacuar civis pelas pontes de cedro, pagando dano pesado no navio. *Atrapalhar:* cortar uma ponte para atrasar reforços, ganhando caçada geral. *Lucrar:* recolher pergaminhos caídos nos destroços, atraindo espiões. *Assistir:* observar de longe com luneta, poupando a tripulação.
 **O que muda depois:** Naruto firma posto de herói no Novo Mundo; Tetsuo Kagawa some de cena; Sasuke muda de alvo; o arquipélago passa meses em reconstrução.
 

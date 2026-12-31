@@ -41,7 +41,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Templo do Lago Cinza
 **Facção:** Dissidente do Templo do Lago Cinza
-**Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
+**Escola e sistema:** Mosteiro-do-Prumo (`alento`)
 **Laços:** Deixou a Mosteiro-do-Prumo e bateu porta contra Shen por achar a paciência dele devagar demais para guerra de costa; respeita o velho Kennen e caça gente da Pacto-do-Breu, Jhin e barcos vindos de Noxus atrás de confusão em Ionia.
 **Voz:** Enxuta, ligeira e sem saco para discurso de mestre. Testa o fio do punhal na unha e já calcula o telhado mais baixo por onde pula se der briga.
 **Fonte:** criação do jogo
@@ -667,7 +667,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Liga-da-Maré-Livre
-**Escola e sistema:** Dança das Lâminas (`reiatsu`)
+**Escola e sistema:** Dança das Lâminas (`pressão espiritual`)
 **Laços:** Defende o Pátio das Pontes Rubras em Ionia com apoio de Karma contra as incursões de Noxus; cortou fundo em Swain numa batalha dura e freia o fanatismo da própria Liga-da-Maré-Livre quando passam da medida.
 **Voz:** Límpida, firme e sem crueldade à toa, fala de colheita e de guerra com o mesmo tom sereno. Abre dois dedos e as cinco facas rodam num arco curto sem som.
 **Fonte:** criação do jogo
@@ -821,7 +821,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Liga-da-Maré-Livre
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Ouvinte e apoio de Irelia nos dias mais duros do Pátio das Pontes Rubras em Ionia; tenta frear os excessos da Liga-da-Maré-Livre quando a sede de revide ameaça pescadores comuns e mantém os olhos abertos contra as embarcações mandadas por Swain e por Noxus.
 **Voz:** Pausada e clara, segura discussão acalorada no cais sem nunca berrar. Fecha e abre o leque devagar, soltando ar fresco com cheiro de capim molhado.
 **Fonte:** criação do jogo
@@ -891,7 +891,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Cidadela da Bruma Baixa
 **Facção:** Pacto-do-Breu
-**Escola e sistema:** Pacto-do-Breu (`chakra`)
+**Escola e sistema:** Pacto-do-Breu (`alento`)
 **Laços:** Garoto de rua trazido de Noxus e lapidado na Cidadela da Bruma Baixa em Ionia; trava disputa diária de pulso contra a voz dentro da própria arma e encara com desprezo as rondas quietas de Shen e Akali da Mosteiro-do-Prumo.
 **Voz:** Impaciente e metida, interrompe a própria frase para discutir com um chiado baixo vindo do ferro. Aperta o cabo do anzol com força até os nós dos dedos ficarem brancos.
 **Fonte:** criação do jogo
@@ -905,7 +905,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Felpudo
 **Ilha:** Templo do Lago Cinza
 **Facção:** Mosteiro-do-Prumo
-**Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
+**Escola e sistema:** Mosteiro-do-Prumo (`alento`)
 **Laços:** Veterano respeitado no comando da Mosteiro-do-Prumo em Ionia; segura a retaguarda de Shen nas negociações difíceis, ensinou manobra de telhado a Akali e fica alerta toda vez que Kayn, a Pacto-do-Breu ou galeras de Noxus se aproximam.
 **Voz:** Saltitante e ligeira, fala emendando frases sem perder o fôlego mesmo depois de pular dois telhados. Estala dois dardos de cobre soltando uma centelha azul seca.
 **Fonte:** criação do jogo
@@ -1142,7 +1142,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Vila do Cabo Limpo
 **Facção:** Mosteiro-do-Corte-Único
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Último instrutor veterano da Vila do Cabo Limpo em Ionia depois do ataque químico de Singed sob ordens de Noxus; passa broncas e disciplina a Wukong e mantém rancor quieto guardado para Singed e Swain.
 **Voz:** Pausada e econômica, corrige afobação com calma que dói mais que grito. Encosta o polegar no nó do cabo sem desencostar a lâmina da bainha.
 **Fonte:** criação do jogo
@@ -1699,7 +1699,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Templo do Lago Cinza
 **Facção:** Mosteiro-do-Prumo
-**Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
+**Escola e sistema:** Mosteiro-do-Prumo (`alento`)
 **Laços:** Chefe paciente do Templo do Lago Cinza em Ionia que reparte deveres com Kennen; carrega cuidado firme pela ex-discípula Akali mesmo quando seguem rumos opostos e sai ao mar sempre que os desvarios de Jhin ameaçam rasgar o equilíbrio entre os vivos e o outro lado.
 **Voz:** Calma, reta e econômica, mantém o mesmo tom baixo mesmo de frente para provocação feia. Apoia o cutelo de latão contra o bastão fazendo o ar esfriar um dedo em volta.
 **Fonte:** criação do jogo
@@ -2256,7 +2256,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Porto das Barcas Pintadas
 **Facção:** Caçador de assombrações
-**Escola e sistema:** Caçadores de Azakana (`reiatsu`)
+**Escola e sistema:** Caçadores de Azakana (`pressão espiritual`)
 **Laços:** Irmão mais velho de Yasuo em Ionia; caiu em duelo no passado e retornou preso à própria máscara para rastrear espíritos de remorso pelos portos sem guardar desejo de vingança contra o irmão.
 **Voz:** Baixa, pausada e grave, escuta remorso alheio sem soltar sermão nem piada boba. Corre um palmo da adaga escura para fora da bainha vigiando o canto do trapiche.
 **Fonte:** criação do jogo
@@ -2284,7 +2284,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Mosteiro dos Sinos de Barro
 **Facção:** Guardiã das trilhas altas
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cuida das subidas do Mosteiro dos Sinos de Barro em Ionia; cruza o mesmo juramento antigo que prende Zaahen, troca notícias com os monges de Kazuo Morita e vigia as encostas contra barcos saqueadores e espíritos tortos.
 **Voz:** Calma, clara e hospitaleira até o limite da soleira, oferece sopa morna mas fecha a porta sem tremer se vier briga. Bate os dois sinos de barro em compasso baixo.
 **Fonte:** criação do jogo
@@ -2338,7 +2338,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Cidadela da Bruma Baixa
 **Facção:** Pacto-do-Breu
-**Escola e sistema:** Pacto-do-Breu (`chakra`)
+**Escola e sistema:** Pacto-do-Breu (`alento`)
 **Laços:** Líder da Pacto-do-Breu em Ionia e antigo companheiro de Shen na Mosteiro-do-Prumo; rompeu os votos para barrar Noxus, orienta Kayn, caça Jhin e vive em choque com Shen, Akali e Xayah.
 **Voz:** Baixa, lisa e sem remorso, descarta rito antigo que não segura lâmina na praia. Fecha as luvas de ferro enquanto o duplo atrás dele dobra os ombros sozinho.
 **Fonte:** criação do jogo
@@ -3117,7 +3117,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Vigilantes de trilha ligados ao Guardião do Cedro Torto em Ionia; resguardam os bosques onde circulam Ivern e Lillia e despistam cortadores enviados por Noxus.
 **Voz:** Cadenciada e baixa, um abre o aviso na esquerda do atalho e o outro conclui atrás da moita. Trocam um assovio de pássaro e desaparecem no capim.
 **Fonte:** criação do jogo
@@ -3130,7 +3130,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Artesão veterano que serve a Pacto-do-Breu em Ionia; fabrica equipamento leve para gente como a Agulha de Breu e mantém picuinha silenciosa com Shen e a Mosteiro-do-Prumo.
 **Voz:** Plácida e arrastada, responde sem tirar os olhos da pincelada fresca na madeira. Assopra a laca preta antes de erguer o rosto na penumbra.
 **Fonte:** criação do jogo
@@ -3156,7 +3156,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Ancião respeitado em Ionia pelo Apitador de Copa Alta e pela guarda das florestas; cuida dos bosques ao lado de Ivern e tranca trilhas contra serradores vindos de Noxus.
 **Voz:** Pausada e firme, fala com quem traz machado como quem avisa uma criança perto de fogão aceso. Apoia a mão enrugada no tronco rachado pela tempestade.
 **Fonte:** criação do jogo
@@ -3182,7 +3182,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Guarda rural fiel ao Guardião do Cedro Torto em Ionia; mantém passagens limpas contra emboscadas do Fura-Saco da Curva Seca e restos de bandos desgarrados de Noxus.
 **Voz:** Objetiva e desconfiada, confere cada curva do mato antes de liberar a passagem da carroça. Cruza a vareta na altura do peito até ver o rosto do viajante.
 **Fonte:** criação do jogo
@@ -3195,7 +3195,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Artesã procurada pelos santuários de Ionia; seus trabalhos respeitam a disciplina de Shen, Karma e Yone, longe das trapaças praticadas pela Pacto-do-Breu.
 **Voz:** Mansa e cutucante, garante que o rosto escolhido na banca denuncia o viajante mais rápido que o passaporte. Passa o polegar no verniz liso de uma peça recém-cortada.
 **Fonte:** criação do jogo
@@ -3208,7 +3208,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Discípula jovem das lições antigas do vento em Ionia; observa a história cheia de arestas de Yasuo e Yone e presta ajuda aos barcos de pesca perto do Pátio das Pontes Rubras.
 **Voz:** Alegre e apressada, comenta virada de brisa como velho contramestre que lê marola. Solta um fiapo de barbante no ar para conferir para onde corre a corrente.
 **Fonte:** criação do jogo
@@ -3221,7 +3221,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Guardiã das escadarias do Pátio das Pontes Rubras em Ionia; resguarda cerimônias conduzidas por Karma e Irelia e barra provocadores da Liga-da-Maré-Livre.
 **Voz:** Educada mas dura como batente de carvalho, nunca engrossa a voz nem diante de capitão barulhento. Inclina o tronco de leve e encosta o bastão no degrau.
 **Fonte:** criação do jogo
@@ -3234,7 +3234,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Instrutor querido nos pátios do Pátio das Pontes Rubras onde rala o Vassoureiro do Pátio Sul; compartilha respeito com Kazuo Morita, Tetsuro Kanda e Irelia na proteção serena de Ionia.
 **Voz:** Tranquila e gozadora, corrige erro de pé com piada leve sem nunca humilhar novato na frente da turma. Dá duas batidinhas secas no assoalho com o cabo da vassoura.
 **Fonte:** criação do jogo
@@ -3247,7 +3247,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Vigília discreta das pontes de Ionia ouvida por gente ligada a Karma e à Mosteiro-do-Prumo; percebe emboscadas preparadas pela Pacto-do-Breu antes que o sangue corra.
 **Voz:** Rente ao silêncio e cortante, fica minutos calada antes de largar a única frase que estraga o plano do mentiroso. Levanta dois dedos a aba do chapéu sem piscar.
 **Fonte:** criação do jogo
@@ -3260,7 +3260,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Andarilho das encostas altas de Ionia que troca exercícios de respiração com Kazuo Morita e Yunara; abastece o porto do Pátio das Pontes Rubras com raiz medicinal de altitude.
 **Voz:** Lenta e grave, solta nuvenzinhas de vapor enquanto organiza o preço das ervas na balança. Puxa o ar fundo pelo nariz antes de responder.
 **Fonte:** criação do jogo
@@ -3273,7 +3273,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Nome respeitado nos trapiches e mosteiros de Ionia; enxota valentões da Liga-da-Maré-Livre e abre caminho seguro para caravanas de mantimento que chegam no Pátio das Pontes Rubras.
 **Voz:** Franca e bem-humorada no susto, avisa onde o chute vai pegar antes de levantar o calcanhar. Dá dois pulinhos soltos sobre as tábuas testando o vão da doca.
 **Fonte:** criação do jogo
@@ -3299,7 +3299,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Viajante disciplinada em Ionia alinhada ao modo quieto de Kazuo Morita e Yunara; desvia das confusões da Liga-da-Maré-Livre e mantém pontes isoladas fora de briga.
 **Voz:** Educada mas fria, encerra conversa comprida com um gesto curto de cabeça sem ofender ninguém. Dá um passo para o canto da trilha deixando espaço aberto.
 **Fonte:** criação do jogo
@@ -3312,7 +3312,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
+**Escola e sistema:** Mosteiro-do-Prumo (`alento`)
 **Laços:** Agente silenciosa da Mosteiro-do-Prumo às ordens de Shen e Kennen em Ionia; atua ao lado da Mateira do Junco Fundo contendo a ousadia da Pacto-do-Breu e de Kayn.
 **Voz:** Calma e milimétrica, explica perigo de entrar em beco errado como quem avisa sobre buraco no trapiche. Enrola o punho numa tira de seda antes de subir o muro.
 **Fonte:** criação do jogo
@@ -3325,7 +3325,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Aprendiz teimoso do pátio comandado pelo Tio da Vassoura Curta em Ionia; admira o rigor de Kazuo Morita e Tetsuro Kanda enquanto carrega baldes no Pátio das Pontes Rubras.
 **Voz:** Alegre e atropelada, mistura respeito sério com orgulho de quem acabou de acertar o primeiro passo firme. Esfrega as mãos cheias de pó na calça antes de falar.
 **Fonte:** criação do jogo
@@ -3338,7 +3338,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Guia fluvial respeitado perto do Pátio das Pontes Rubras em Ionia; segue os preceitos de equilíbrio de Karma e desmancha sabotagens deixadas em diques por gente de Noxus.
 **Voz:** Mansa e paciente, trata rio cheio como mula teimosa que só obedece quem dá espaço. Bate a ponta da vara graduada na beira da tábua.
 **Fonte:** criação do jogo
@@ -3351,7 +3351,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Articulador clandestino da Liga-da-Maré-Livre em Ionia; repassa recados ao Recadeiro do Telhado Baixo e ao Fura-Saco da Curva Seca pelas costas de Karma e Irelia para comprar ferro contra Noxus.
 **Voz:** Rápida e rente à mesa, nunca repete nome nem porto em voz alta quando tem gente de pé perto da porta. Empurra uma tigela morna de chá para abrir o assunto.
 **Fonte:** criação do jogo
@@ -3364,7 +3364,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Estafeta querida das vilas costeiras de Ionia que acompanha o reflorestamento incentivado por Ivern e Karma após os ataques de Noxus no Pátio das Pontes Rubras.
 **Voz:** Tagarela e animada, entrega a fofoca fresca do cais vizinho antes mesmo de achar o envelope certo no saco. Ajeita a alça de lona no ombro com um sorriso largo.
 **Fonte:** criação do jogo
@@ -3377,7 +3377,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Espadachim noturno ligado à rigidez da Pacto-do-Breu em Ionia; testa estrangeiros nos cais vazios perto do Pátio das Pontes Rubras e evita esbarrar em Shen ou Akali.
 **Voz:** Seca e contida, calcula a largura da ponte e a posição do pé antes de oferecer cumprimento. Gira o pulso devagar testando a folga da espada no pano.
 **Fonte:** criação do jogo
@@ -3390,7 +3390,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
+**Escola e sistema:** Mosteiro-do-Prumo (`alento`)
 **Laços:** Exploradora da Mosteiro-do-Prumo sob as ordens de Shen e Kennen em Ionia; mapeia trilhas junto à Ponta-Fina de Seda Escura e segue rastro de emboscadas deixadas por Jhin.
 **Voz:** Segura e impaciente com demora, sempre corta duas horas de caminhada quando a maré baixa direito. Abre o mapa sobre um caixote e aponta a curva do riacho.
 **Fonte:** criação do jogo
@@ -3403,7 +3403,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Braço duro da Liga-da-Maré-Livre que obedece ao Corretor de Porão Seco em Ionia; seus saques a cargas de Noxus e extorsões contra viajantes já lhe renderam bronca séria de Irelia e Karma.
 **Voz:** Rápida e debochada, prefere metade do saco entregue na paz do que briga barulhenta que chama guarda. Bate a chapa do cutelo na bota esperando resposta.
 **Fonte:** criação do jogo
@@ -3416,7 +3416,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Curandeiro dos jardins de Ionia afinado à calma defendida por Karma; atende feridos no Pátio das Pontes Rubras sem exigir ouro e fecha a porta para recados da Pacto-do-Breu.
 **Voz:** Serena e direta, fala devagar enquanto lava o ferimento com água fervida. Aperta uma folha macia entre os dedos soltando cheiro fresco de hortelã-brava.
 **Fonte:** criação do jogo
@@ -3429,7 +3429,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Irmão mais velho de Yasuo e discípulo disciplinado do Respiro de Aço Liso em Ionia; persegue os rastros do fugitivo de cais em cais em torno de Pátio das Pontes Rubras, dividido entre o dever de sangue e o peso de ter que enfrentá-lo.
 **Voz:** Baixa, seca e cansada de tanta estrada, corta conversa mole com uma olhada rápida e guarda os dedos longe do cabo enquanto ainda busca resposta.
 **Fonte:** criação do jogo
@@ -3442,7 +3442,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Pacto-do-Breu (`chakra`)
+**Escola e sistema:** Pacto-do-Breu (`alento`)
 **Laços:** Infiltradora da Pacto-do-Breu em Ionia treinada ao lado de Kayn; desvia cargas enviadas de Noxus para Pátio das Pontes Rubras e vive driblando as patrulhas de Shen, Kennen e Akali pelos telhados.
 **Voz:** Fina e sem pressa, trata vigília de madrugada como quem confere ferrolho antes de deitar e quase sempre escolhe falar já recuando para o canto escuro.
 **Fonte:** criação do jogo
@@ -5006,7 +5006,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Formou base firme em Ionia sob as instruções de Kazuo Morita; fecha o cerco junto com Bastão de Cedro contra qualquer desembarque vindo de Noxus.
 **Voz:** Calma e precisa, prefere corrigir a base do aprendiz com dois toques no pé do que dar sermão comprido. Firma o calcanhar na laje molhada e sobe as mãos.
 **Fonte:** criação do jogo
@@ -5019,7 +5019,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Guardião de mosteiro em Ionia parceiro de Kazuo Morita e de Palma de Bambu; trava passagens de vila ao lado de Bastão de Cedro quando tropas de fora invadem a costa.
 **Voz:** Grave e pachorrenta, fala sem apressar mesmo com o barulho de madeira estalando perto do portão. Trava as botas na junta da pedra e fecha os antebraços na frente do peito.
 **Fonte:** criação do jogo
@@ -5032,7 +5032,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Acompanha o trabalho de Kazuo Morita, Karma e Yunara em Ionia; orienta Dorso de Basalto e outros discípulos quando patrulhas de Noxus ou a Pacto-do-Breu rondam os terraços.
 **Voz:** Baixa e direta, aponta vício de ombro ou passo curto sem erguer a voz. Para o badalo do sino com o polegar e inclina a testa em direção ao adversário.
 **Fonte:** criação do jogo
@@ -5045,7 +5045,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Colega antigo de Kazuo Morita e instrutor exigente de Palma de Bambu em Ionia; barra salteadores da Liga-da-Maré-Livre e tropas de fora nas pontes da serra.
 **Voz:** Seca e comedida, dá sempre um aviso educado antes de varrer os pés do intruso. Testa o peso do cedro batendo a ponteira de ferro duas vezes na laje.
 **Fonte:** criação do jogo
@@ -5465,7 +5465,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cresceu ouvindo os conselhos de Karma em Pátio das Pontes Rubras e as piadas sem pé nem cabeça de Lulu em Ionia. Costuma levar unguento novo para o Tio Noz-Moscada testar nos bichos machucados.
 **Voz:** Sincera e afobada, confessa logo quando ainda não sabe se a garrafada dá dor de barriga. Agita o vidrinho contra a luz antes de estender a rolha.
 **Fonte:** criação do jogo
@@ -5926,7 +5926,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
-**Escola e sistema:** Pacto-do-Breu (`chakra`)
+**Escola e sistema:** Pacto-do-Breu (`alento`)
 **Laços:** Empregam truques aprendidos com a Pacto-do-Breu nos paredões de Terraços da Cabra Alta em Monte Targon, apoiando Diana e Aphelios. Cortam o avanço de espiões de Noxus que sobem escondidos pela mata.
 **Voz:** Curta e cortada, trocam sinal seco com os dedos e mal falam com forasteiro. Somem atrás de um bloco de pedra antes que a conversa esfrie.
 **Fonte:** criação do jogo
@@ -6271,7 +6271,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Acompanha a cadência de Irelia e de Soraia Compasso-Fino no pátio de Pátio das Pontes Rubras em Ionia; ergue o peito dos defensores toda vez que barcos de Noxus apontam na baía.
 **Voz:** Em coro e brincalhona, um começa o recado e o outro termina enquanto aperta as cordas do couro. Marcam a sílaba forte com a mão aberta na madeira.
 **Fonte:** criação do jogo
@@ -6284,7 +6284,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Veterana respeitada em Pátio das Pontes Rubras, na costa de Ionia, que formou a Rute Poda-Fina e a Tânia Giro-de-Telha; luta ombro a ombro com Irelia quando tropas de Noxus cruzam o estreito.
 **Voz:** Seca e precisa, corta qualquer movimento afobado com uma estalada curta do leque de madeira. Gira os pulsos sem mexer os ombros.
 **Fonte:** criação do jogo
@@ -6297,7 +6297,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Discípula aplicada de Soraia Compasso-Fino em Pátio das Pontes Rubras e fã discreta de Irelia; ajuda o Hélio Sopra-Búzio a proteger os pomares de Ionia contra incursões vindas de Noxus.
 **Voz:** Mansa e atenta, fala baixo para não assustar pássaro em cima do galho. Passa um pedaço de flanela úmida no fio do aço.
 **Fonte:** criação do jogo
@@ -6310,7 +6310,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Vigia o litoral pedregoso perto de Pátio das Pontes Rubras em Ionia sob coordenação de Irelia e Karma; toca o alerta toda vez que velas armadas de Noxus apontam além da rebentação.
 **Voz:** Grossa e direta, responde olhando para o movimento da maré antes de olhar para quem chegou. Passa o polegar pela borda lisa do búzio.
 **Fonte:** criação do jogo
@@ -6323,7 +6323,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Corre recados secretos entre os telhados de Pátio das Pontes Rubras para gente de Irelia e Soraia Compasso-Fino; engana espiões de Noxus e evita esbarrar nas rondas da Pacto-do-Breu em Ionia.
 **Voz:** Saltitante e zombeteira, quase nunca termina duas frases parada no mesmo caixote. Enrola o pano no antebraço sem olhar.
 **Fonte:** criação do jogo
@@ -6336,7 +6336,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cuida dos santuários de beira de estrada em Pátio das Pontes Rubras, seguindo o respeito aos costumes de Karma e Shen; mantém as passagens de Ionia abertas a quem chega cansado do mar.
 **Voz:** Mansa e inabalável, serve água fresca ao andarilho exausto e corta abuso com uma frase só. Encosta o bordão na parede antes de varrer o degrau.
 **Fonte:** criação do jogo
@@ -6349,7 +6349,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Pacto-do-Breu (`chakra`)
+**Escola e sistema:** Pacto-do-Breu (`alento`)
 **Laços:** Come o pão que o diabo amassou nos treinos da Pacto-do-Breu perto de Pátio das Pontes Rubras sob a cobrança de Kayn; foge das buscas de Shen e Akali pelas ruelas úmidas de Ionia.
 **Voz:** Sufocada e tensa, responde depressa como quem teme acordar o vizinho do andar de baixo. Aperta e solta a faixa do pulso esquerdo.
 **Fonte:** criação do jogo
@@ -6361,7 +6361,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Aparência:** Criaturinha redonda de água turquesa do tamanho de um coco verde, barriguinha balançando a cada pulo, duas antenas finas de espuma e olhos escuros do tamanho de grãos de feijão.
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Brinca pelas fontes próximas a Pátio das Pontes Rubras junto do Piabas de Farol; ajuda as vilas defendidas por Karma e Irelia em Ionia a achar água boa longe dos postos avançados de Noxus.
 **Voz:** Não fala; estala bolhas na superfície da poça e solta um chuvisco contente quando alguém bate palma perto. Salta entre duas lajes molhadas.
 **Fonte:** criação do jogo
@@ -6373,7 +6373,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Aparência:** Centenas de lambaris prateados de barbatana cor de coral que nadam juntos em forma de leque, deixando um rastro claro fácil de ver mesmo em água escura.
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cruza os rios rasos ao redor de Pátio das Pontes Rubras com a Bolinha de Cacimba e atende ao jeito calmo do Prático de Eclusa Mansa; orienta botes de Ionia contra redemoinhos que travam embarcações estrangeiras.
 **Voz:** Não fala; faz um chiado baixinho de nadadeiras cortando a água toda vez que um remo desce no canal. Rodeia a madeira do cais em fila.
 **Fonte:** criação do jogo
@@ -8002,7 +8002,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cuida das margens de Ionia em acordo com a Avó Tomoe, Guarda-Rio, Ivern e Ahri; fecha estradas de escoamento quando tropas de Noxus ou serrarias clandestinas aparecem com machado novo.
 **Voz:** Educada na primeira frase e pedra na segunda, não levanta a voz mas também não sai do meio da trilha. Limpa a terra do podão com o polegar.
 **Fonte:** criação do jogo
@@ -8015,7 +8015,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cruzou trilhas de Ionia com Ahri, Yasuo e Lillia em noites de neblina; empurra viajantes cansados para longe das emboscadas montadas pela Pacto-do-Breu.
 **Voz:** Fina e distraída, lembra de curvas de rio que já secaram há três gerações. Aponta um montículo de seixos claros na margem.
 **Fonte:** criação do jogo
@@ -8028,7 +8028,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Carrega recado falado entre aldeias de Ionia que resistem a Noxus; respeita a escola errante de Yasuo, ouve conselhos de Karma e passa notícia fresca pra Kiyomi Guarda-Cedro.
 **Voz:** Solta e cantada, emenda um assobio fino no meio do aviso só para testar se o eco volta da mata. Ajeita o nó do barbante.
 **Fonte:** criação do jogo
@@ -8041,7 +8041,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Mantém correspondência rara com Ahri nas matas costeiras de Ionia; contém rapazes esquentados para não cair na briga aberta defendida por Xayah.
 **Voz:** Firme de avó que já separou briga pior, pede educação sem perder o olhar atento sobre a mão do estranho. Dobra um pano seco no antebraço.
 **Fonte:** criação do jogo
@@ -8054,7 +8054,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Buscam abrigo depois das invasões de Noxus em Ionia perto dos pátios mantidos por Karma e das rotas guardadas por Irelia; fogem do aliciamento raivoso da Liga-da-Maré-Livre.
 **Voz:** Cansada e cortês, falam baixo para não assustar o dono do galpão e perguntam logo onde fica a torneira. Seguram as alças da trouxa.
 **Fonte:** criação do jogo
@@ -8688,7 +8688,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Trabalha nos bastidores apertados de Pátio das Pontes Rubras preparando cenas tortas junto de A Bonequeira do Verniz para os espetáculos macabros de Jhin. Corre longe das patrulhas da Mosteiro-do-Prumo lideradas por Shen e Akali.
 **Voz:** Rápida e irritadiça em sussurro, reclama de marca fora do lugar e detesta artista que tropeça em barbante. Fecha a lanterna com um tapa leve.
 **Fonte:** criação do jogo
@@ -8701,7 +8701,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Passa noites em Pátio das Pontes Rubras lapidando peças sob encomenda para o teatro cruel de Jhin, dividindo a bancada com Encarregada da Ribalta. Seu capricho doentio revira o estômago de pintores sensíveis como Hwei.
 **Voz:** Calma e absorvida, fala de cada junta de madeira como se o boneco reclamasse de frio. Pinga verniz num olho de vidro.
 **Fonte:** criação do jogo
@@ -8714,7 +8714,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
+**Escola e sistema:** Mosteiro-do-Prumo (`alento`)
 **Laços:** Treina firme no Templo do Lago Cinza seguindo as lições pacientes de Shen e Kennen contra os atalhos da Pacto-do-Breu. Acha bonito o destemor de Akali, mas ainda respeita o sino de recolher.
 **Voz:** Educada e aplicada, repete a instrução em voz baixa para não perder o passo e pede desculpa até ao vento. Segura a vassoura bem reta.
 **Fonte:** criação do jogo
@@ -9304,7 +9304,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Aplica anotações antigas de equilíbrio usadas na terra do bastão de Wukong; abastece o pátio de Tetsuro Kanda em Ionia com cabos e bainhas acertadas no milímetro.
 **Voz:** Atenta e miúda, explica cada curva da madeira com calma de relojoeiro. Roda o cabo entre os dedos.
 **Fonte:** criação do jogo
@@ -9317,7 +9317,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Puxa o ritmo do dojo de Tetsuro Kanda em Ionia; quando a Pacto-do-Breu e Kayn avançaram sobre o pátio, cedeu ao aperto e deixou a arma amaldiçoada de Marisela Teia de Sutura, dobrar seu pulso.
 **Voz:** Rápida e teimosa, corta qualquer bronca com um pedido de mais um assalto. Acerta a postura batendo o calcanhar no chão.
 **Fonte:** criação do jogo
@@ -9330,7 +9330,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Encantado
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Divide o pátio de Tetsuro Kanda com Soraia Quebra-Bambu, ouvindo histórias de Wukong em Ionia; ajuda a vigiar os portões do Pátio das Pontes Rubras contra rondas da Pacto-do-Breu.
 **Voz:** Leve e irônica, ri do próprio escorregão antes que os outros zoem e baixa o tom na entrada do salão. Inclina a cabeça com respeito.
 **Fonte:** criação do jogo
@@ -9343,7 +9343,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Sobreviveu à fumaça espalhada por Singed na Vila do Cabo Limpo em Ionia; dá apoio quieto a Tetsuro Kanda e lembra aos novatos quanto custa um ataque vindo de Noxus.
 **Voz:** Firme e baixa, conta desgraça sem gritar nem enfeitar, só para impedir que a pressa repita o erro. Ajeita o pavio da lanterna.
 **Fonte:** criação do jogo
@@ -9356,7 +9356,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Segue a cadência espiritual respeitada por Karma e Kazuo Morita em Ionia; puxa nuvem carregada sobre vales ressecados depois da passagem de tropas de Noxus.
 **Voz:** Cadenciada e grave, fala no passo largo da batida do tambor. Tira uma nota funda da pele esticada.
 **Fonte:** criação do jogo
@@ -9382,7 +9382,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Brumoso
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Testa a calma de Tetsuro Kanda, Wukong e Toshio das Copas em Ionia quando a bruma fecha os pátios silenciosos do Pátio das Pontes Rubras.
 **Voz:** Quase um assovio de bambu, faz pergunta curta em vez de dar ordem e espera em silêncio. Baixa a ponta do cajado.
 **Fonte:** criação do jogo
@@ -9394,7 +9394,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Aparência:** Felino esguio de pelo cor de ferrugem manchado, orelhas picadas de briga, cauda fina em anéis cor de carvão e olhos verdes fixos nas gaivotas.
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Ronda os muros do Pátio das Pontes Rubras perto dos sentinelas de Irelia em Ionia, enxotando bicho peçonhento e denunciando batedor barulhento com um salto seco.
 **Voz:** Não fala; ronrona baixo quando alguém larga comida na pedra e some no galho mais alto ao menor estalo. Chicoteia a ponta da cauda.
 **Fonte:** criação do jogo
@@ -9406,7 +9406,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Aparência:** Garça encorpada de penas cinza-azuladas com bordas acobreadas, duas penas compridas como fitas atrás dos pés e bico pálido curvo.
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Reconhecida pelos abrigos de Karma e lembrada nas partituras antigas de Sona em Ionia; aparece nos pátios do Pátio das Pontes Rubras depois de dias duros de vento e combate.
 **Voz:** Não fala; dá um piado duplo que parece sino longe no cais e desacelera o peito de quem escuta. Dobra o pescoço de lado.
 **Fonte:** criação do jogo
@@ -9912,7 +9912,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Mantém as contas em ordem nos galpões mantidos por Sett em Ionia; confere o fechamento noturno junto de Mestre Teodoro, o Prumo e barra forasteiro vindo de Noxus que tenta sair fiado.
 **Voz:** Serena e pontuda, resolve confusão citando número exato de copos quebrados. Passa o dedo molhado numa página do caderno.
 **Fonte:** criação do jogo
@@ -9925,7 +9925,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Pega bico de fim de semana nos pátios que Sett controla em Ionia; torce para o Lauro do Gongo e o Veterano acalmarem os cabeças quentes antes que a porta saia dos gonzos.
 **Voz:** Educada mas miúda, escolhe palavra macia para não azedar freguês já emborcado. Aperta o cabo do remo contra o peito.
 **Fonte:** criação do jogo
@@ -9938,7 +9938,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Faz o nome nos tablados mantidos por Sett em Ionia; escuta as leituras de Mestre Teodoro, o Prumo e costuma trocar soco com desafiantes que aportam vindos de Noxus.
 **Voz:** Solta e bem-disposta, brinca com a plateia sem esquecer o alcance do oponente. Torce a toalha e salpica o chão.
 **Fonte:** criação do jogo
@@ -9951,7 +9951,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Frequenta a arquibancada baixa das casas de Sett em Ionia; troca palpite seco com a Dona Sumire do Talão e o Nando Casca-de-Cidra sobre cada forasteiro que cruza o cais.
 **Voz:** Lenta e precisa, anuncia o golpe vencedor enquanto os dois lutadores ainda ajustam a base. Aponta a borda do tablado com o bambu.
 **Fonte:** criação do jogo
@@ -9964,7 +9964,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cuida do balcão comprido nos salões de Sett em Ionia; serve copo cheio para a plateia enquanto sopra recado discreto à Dona Sumire do Talão e a Mestre Teodoro, o Prumo.
 **Voz:** Alegre e macia, desvia briga antes do primeiro empurrão oferecendo tira-gosto na conta da casa. Desliza a caneca pela madeira úmida.
 **Fonte:** criação do jogo
@@ -9977,7 +9977,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Ganha canto seco nos galpões de Sett em Ionia; ajusta o pano na mão do Lauro do Gongo e põe freio em novato que desembarca achando que é dono do porto.
 **Voz:** Cansada e cortante, fala sem erguer o tom enquanto puxa a atadura até ficar firme. Dá dois tapas secos no punho do aprendiz.
 **Fonte:** criação do jogo
@@ -10235,7 +10235,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Vive perto dos brejos do Pátio das Pontes Rubras em Ionia, ouvida por seguidores de Karma e pela aprendiz Airis; aponta mudança de vento para pescadores que fogem de barcaças de Noxus.
 **Voz:** Quieta e objetiva, entrega aviso direto do tempo em vez de soltar charada comprida. Aponta uma nuvem baixa sobre o canal.
 **Fonte:** criação do jogo
@@ -10248,7 +10248,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cuida das mudas próximas ao Pátio das Pontes Rubras em Ionia aprendendo tempo de colheita com o Dona Fumiko da Lagoa; segue os passos serenos de Karma atendendo feridos da disputa contra Noxus.
 **Voz:** Calma e prática, ensina a dosar folha com paciência para ninguém desperdiçar raiz em fervura longa. Esfrega um galho entre os dedos.
 **Fonte:** criação do jogo
@@ -10619,7 +10619,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cruza as trilhas em volta de Pátio das Pontes Rubras levando encomendas fechadas para gente de confiança de Karma e de Irelia. Conhece o turno de cada porteiro em Ionia e não abre carta nem sob ameaça de faca.
 **Voz:** Educada e apressada, cumprimenta todo guarda pelo apelido e recusa qualquer conversa que segure o relógio. Checa a cera do lacre com o polegar.
 **Fonte:** criação do jogo
@@ -10631,7 +10631,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Aparência:** Quatro figuras achatadas feitas de espuma amarelada, tiras de sargaço e conchas de mexilhão presas como olhos. Quicam de lado sobre a onda curta deixando anéis finos de sal no ar.
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Frequentam as mesmas enseadas mansas da Bolinha de Cacimba ao redor de Pátio das Pontes Rubras em Ionia. Adoram empurrar canoa de pescador local para fora do raso e virar remo de forasteiro mal-educado.
 **Voz:** Não falam; estalam como rolha soltando de garrafa molhada e batem as conchas quando o barco desencalha. Quicam em fila na espuma.
 **Fonte:** criação do jogo
@@ -11050,7 +11050,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Aparência:** Nódoa elástica cor de anil sujo esticada entre frestas da parede, com dois olhos amarelos redondos que piscam torto e garras chatas parecidas com sombra de garfo.
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
-**Escola e sistema:** Pacto-do-Breu (`chakra`)
+**Escola e sistema:** Pacto-do-Breu (`alento`)
 **Laços:** Saiu da Figueira das Oficinas atrás de uma moradora farta de festa e acabou se acostumando ao frio das Ilhas das Sombras. Faz por mímica tudo o que a dona tem preguiça de dizer na cara dos outros.
 **Voz:** Não fala; solta um assobio murcho de fole furado quando alguém chega perto demais e arma careta gigante no reboco. Estica os dedos tortos.
 **Fonte:** criação do jogo
@@ -11163,7 +11163,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Cuida dos canteiros fundos do Pátio das Pontes Rubras em Ionia; troca sementes raras com Lillia, Ivern e Vó Kasumi do Pilão para abastecer as canoas que levam remédio pela baía.
 **Voz:** Sem pressa, cheira a folha antes de dar opinião e não deixa ninguém arrancar broto novo. Limpa o barro da pá com uma estopa.
 **Fonte:** criação do jogo
@@ -11176,7 +11176,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Vigila as fontes mais altas do Pátio das Pontes Rubras em Ionia sob o olhar sereno de Karma e perto da mata onde circula Lillia; protege a Bisca do Pólen de lenhadores abusados.
 **Voz:** Curta e serena, soa como água batendo em pedra rasa quando a maré baixa. Apoia a ponta do cajado numa poça limpa.
 **Fonte:** criação do jogo
@@ -11189,7 +11189,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Trabalha em silêncio no Pátio das Pontes Rubras em Ionia ao lado de Ivern, Lillia e da Hanae Canteiro-Baixo; já costurou muito fugitivo que escapou de navios vindos de Noxus.
 **Voz:** Áspera por fora e cuidadosa na dose, resmunga de bota enlameada pisando no canteiro antes de entregar o remédio. Chacoalha um vidrinho de pasta.
 **Fonte:** criação do jogo
@@ -11202,7 +11202,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Encantado
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
-**Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
+**Escola e sistema:** Respiro de Aço Liso (`pressão espiritual`)
 **Laços:** Dá voltas entre as hortas do Pátio das Pontes Rubras em Ionia sob a proteção da Dama da Bica Verde e em boa companhia com Lillia; deixa fruta madura perto de quem respeita os ramos.
 **Voz:** Aguda e inquieta, ri entre um zumbido e outro e só devolve o que pegou em troca de açúcar ou moeda lustrosa. Bate o chocalho no ar.
 **Fonte:** criação do jogo
@@ -11385,7 +11385,7 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Artesãos costeiros de Ionia
-**Escola e sistema:** Selos de Barreira de Ionia (`chakra`)
+**Escola e sistema:** Selos de Barreira de Ionia (`alento`)
 **Laços:** Trabalha perto das docas do Pátio das Pontes Rubras em Ionia em sintonia com os costumes de Karma; abastece barqueiros que temem borrasca pesada e corsário atrevido.
 **Voz:** Atenção de professora de escola pequena, aponta onde colar a tira para o respingo não desmanchar a tinta. Sopra a folha recém-pintada.
 **Fonte:** criação do jogo

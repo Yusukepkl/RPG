@@ -21,7 +21,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 **Quem usa:** Sabino Calixto e Léo Castilho
 **Fonte:** dragonball.fandom.com/wiki/List_of_techniques
 
-## TKI-TEC-03 — Disco Cortante de Ki
+## TKI-TEC-03 — Disco Cortante de Energia Vital
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Palma de Onda Direta · estágio: 4 · rank: A · coleção: KI_TECNICAS`
 **Efeito:** Molda a energia numa lâmina chata e giratória acima da mão erguida antes de lançá-la a grande distância entre barcos ou ao longo de uma enseada estreita. O fio atravessa cabos grossos, vergas inteiras, chapas de cobre e rochedos costeiros que segurariam balas leves de canhão. Em combate de grupo, parte mastros de apoio e obriga defesas pesadas a se desmontarem sem encostar no atirador.
 **Custo e limite:** Exige mira limpa e braço firme no arremesso, pois a trajetória reta quase não aceita correção depois de solta. O esforço cobra caro nos tendões dos dedos e deixa a palma exposta ao calor enquanto gira.
@@ -410,7 +410,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 
 ## TKI-TEC-046 — Racha-Recife de Palma Unida
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Palma de Onda Direta · estágio: 5 · rank: S · coleção: KI_TECNICAS`
-**Efeito:** Aperta as palmas com o ki enovelado no centro do tórax e dispara um dardo largo de pressão que parte rochedos submersos, muralha de doca e o costado reforçado de um galeão blindado. Na ponta do impacto, levanta coluna alta de salmoura quente que apaga velas e derruba vigias no alto.
+**Efeito:** Aperta as palmas com a Energia Vital enovelado no centro do tórax e dispara um dardo largo de pressão que parte rochedos submersos, muralha de doca e o costado reforçado de um galeão blindado. Na ponta do impacto, levanta coluna alta de salmoura quente que apaga velas e derruba vigias no alto.
 **Custo e limite:** Sugando fundo a reserva do corpo, deixa a visão escurecendo nas bordas e exige longas horas de descanso silencioso depois. Em espaço fechado, a pressão refletida machuca os ouvidos e arrebenta o teto em volta.
 **Contramedida:** Abordar sem pausa enquanto as mãos recuam junto ao peito interrompe o aperto vital antes da soltura. À distância, afundar a embarcação fora da linha ou abrigar atrás de encosta maciça é o único recurso seguro.
 **Assinatura em cena:** Um clarão branco-azulado engole a cor do céu perto das mãos e acende o suor do pescoço como brasa viva. As lajes de pedra cedem em volta dos calcanhares antes de o jorro romper a baía.
@@ -932,7 +932,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 
 ## TKI-TEC-104 — Deslize sem Brisa
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 1 · rank: D · coleção: KI_TECNICAS`
-**Efeito:** Segurando o fôlego e contendo o ki junto às coxas, cruza um trecho curto de passarela ou depósito sem deixar escapar aquele calor repentino de quem corre com pressa. Serve para fechar a distância até um vigia de costas no cais antes de ele virar o rosto.
+**Efeito:** Segurando o fôlego e contendo a Energia Vital junto às coxas, cruza um trecho curto de passarela ou depósito sem deixar escapar aquele calor repentino de quem corre com pressa. Serve para fechar a distância até um vigia de costas no cais antes de ele virar o rosto.
 **Custo e limite:** Exige passos curtos e macios sobre piso limpo; qualquer lasca podre ou balde solto denuncia a passagem pelo som. Não funciona em corrida aberta nem segurando bagagem que range.
 **Contramedida:** Espalhar cacos de concha, pedrinhas ou corda seca diante do portão denuncia o passo antes mesmo de o calor chegar. Vigias que confiam na visão periférica e no espelho da água percebem a sombra deslizando.
 **Assinatura em cena:** A roupa cola quieta junto às pernas e nenhum fio de cabelo acompanha o balanço rápido do corpo. A sola das botas pousa de lado para não arrancar rangido algum da tábua velha.
@@ -941,7 +941,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 
 ## TKI-TEC-105 — Troca de Peso Falso
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 2 · rank: D · coleção: KI_TECNICAS`
-**Efeito:** Esconde a maior parte do ki dentro do tronco e deixa apenas uma lasca solta vibrando no braço, fazendo um rival menos experiente acreditar que o golpe vai vir bem mais fraco do que realmente é. Em duelo de praça ou abordagem apertada, puxa a guarda do adversário para baixo na hora errada.
+**Efeito:** Esconde a maior parte da Energia Vital dentro do tronco e deixa apenas uma lasca solta vibrando no braço, fazendo um rival menos experiente acreditar que o golpe vai vir bem mais fraco do que realmente é. Em duelo de praça ou abordagem apertada, puxa a guarda do adversário para baixo na hora errada.
 **Custo e limite:** Um golpe rápido vindo de longe pode pegar o praticante ainda meio recolhido se ele errar o momento de liberar a reserva. Veteranos percebem o descompasso pela firmeza das pernas e da mandíbula.
 **Contramedida:** Ignorar o tamanho aparente do brilho e olhar apenas o giro do quadril e a largura dos pés revela o peso verdadeiro. Atacar primeiro sem dar folga quebra a encenação antes do choque.
 **Assinatura em cena:** Apenas o punho dianteiro exibe brilho frouxo e amarelado enquanto o ombro de trás permanece completamente apagado. No instante do encontro, uma veia grossa pula na têmpora com a subida brusca.
@@ -952,7 +952,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 2 · rank: D · coleção: KI_TECNICAS`
 **Efeito:** Apura a leitura de presença dentro de cerração espessa, fumaça de pólvora ou noite sem lua para localizar a posição de um barco inimigo mesmo quando a lanterna foi apagada. Permite orientar o timoneiro em canal estreito sem depender de luneta limpa.
 **Custo e limite:** Não aponta recife submerso, rocha lisa nem casco deserto carregado só pela maré. Manter a atenção esticada por longo trecho dentro da neblina resseca os olhos e pesa nos ombros.
-**Contramedida:** Apagar todo foco de brasa e recolher o ki da tripulação junta faz a embarcação sumir no meio do cinza. Navegar com o som abafado por panos molhados nos remos fecha o resto da pista.
+**Contramedida:** Apagar todo foco de brasa e recolher a Energia Vital da tripulação junta faz a embarcação sumir no meio do cinza. Navegar com o som abafado por panos molhados nos remos fecha o resto da pista.
 **Assinatura em cena:** Os olhos ficam quietos e fixos num ponto cinzento da bruma enquanto a pele em volta das pálpebras esquenta de leve. Os dedos indicam devagar o rumo certo sem precisar olhar a bússola.
 **Quem usa:** Clarice Ventura e timoneiros treinados
 **Fonte:** criação do jogo
@@ -977,7 +977,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 
 ## TKI-TEC-109 — Escuta de Pulso Nervoso
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 2 · rank: C · coleção: KI_TECNICAS`
-**Efeito:** Presta atenção nas pequenas oscilações do ki alheio durante uma negociação de mesa para sentir quando um comprador está mentindo, tremendo de medo ou pronto para virar o banco e sacar adaga. Ajuda capitães cautelosos a ler o clima de uma sala antes de fechar acordo pesado.
+**Efeito:** Presta atenção nas pequenas oscilações da Energia Vital alheio durante uma negociação de mesa para sentir quando um comprador está mentindo, tremendo de medo ou pronto para virar o banco e sacar adaga. Ajuda capitães cautelosos a ler o clima de uma sala antes de fechar acordo pesado.
 **Custo e limite:** Falha contra gente fria de natureza que sabe controlar o próprio susto ou contra quem nunca despertou ki. Não lê pensamento algum, apenas o aperto repentino do peito ou da garganta.
 **Contramedida:** Manter a respiração uniforme e o olhar parado num copo de água segura o tremor interno durante boa parte da conversa. Usar um intermediário sem treino que não sabe da cilada anula a leitura.
 **Assinatura em cena:** O ouvinte apoia o queixo nos dedos dobrados em silêncio e acompanha o ritmo das têmporas do outro como quem conta passos. O ar entre as cadeiras fica parado até alguém mudar de tom.
@@ -997,7 +997,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 3 · rank: C · coleção: KI_TECNICAS`
 **Efeito:** Mantém o corpo quase apagado durante a corrida curta e joga toda a força na sola e no punho apenas no último palmo antes de tocar o alvo. Derruba escudeiros preparados para um choque fraco e economiza energia valiosa em confrontos que se arrastam pelo convés.
 **Custo e limite:** Errar o compasso por pouco expõe o tronco sem nenhuma proteção diante da arma inimiga. Alternar silêncio e subida seca seguidas vezes machuca o peito e deixa a respiração entrecortada.
-**Contramedida:** Forçar o atacante a se defender com fintas rápidas e seguidas obriga a acender o ki mais cedo do que desejava. Observar a velocidade do pé em vez do calor corporal desmonta a surpresa.
+**Contramedida:** Forçar o atacante a se defender com fintas rápidas e seguidas obriga a acender a Energia Vital mais cedo do que desejava. Observar a velocidade do pé em vez do calor corporal desmonta a surpresa.
 **Assinatura em cena:** A pele parece opaca até o último instante, quando um clarão amarelo vivo salta nos nós dos dedos e some no mesmo piscar. Uma lasca curta racha a tábua só no ponto seco do encontro.
 **Quem usa:** Artur Mesquita e combatentes ágeis
 **Fonte:** criação do jogo
@@ -1013,7 +1013,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 
 ## TKI-TEC-113 — Véu de Mercado Cheio
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 3 · rank: B · coleção: KI_TECNICAS`
-**Efeito:** Dilui o próprio ki em camadas baixas até se misturar exatamente ao burburinho morno de carregadores, vendedoras e marinheiros bêbados em uma doca lotada. Permite caminhar à luz do dia ao lado de perseguidores experientes que varrem a praça atrás de sinais fortes.
+**Efeito:** Dilui o própria Energia Vital em camadas baixas até se misturar exatamente ao burburinho morno de carregadores, vendedoras e marinheiros bêbados em uma doca lotada. Permite caminhar à luz do dia ao lado de perseguidores experientes que varrem a praça atrás de sinais fortes.
 **Custo e limite:** Quebra de imediato se o praticante puxar arma, der um salto alto ou tentar ouvir longe com força demais. Só rende resultado de verdade em lugar cheio de gente agitada por perto.
 **Contramedida:** Bloquear as saídas estreitas e conferir rostos, sapatos e cicatrizes de perto acha o fugitivo sem precisar de percepção de ki. Acender confusão falsa obriga os guerreiros escondidos a se protegerem e saírem do véu.
 **Assinatura em cena:** Nenhum fio de brilho destaca a pessoa da turma que carrega caixas na rampa do cais. Os passos acertam o mesmo tempo arrastado dos carregadores ao redor enquanto o queixo fica baixo.
@@ -1067,7 +1067,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ki`, organizad
 
 ## TKI-TEC-119 — Sussurro de Intenção Parada
 `original: sim · sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · escola: Freio de Rastro Vital · estágio: 4 · rank: A · coleção: KI_TECNICAS`
-**Efeito:** Desarma completamente qualquer cheiro de agressividade no próprio ki mesmo estando com a mão parada no cabo da arma a poucos passos do alvo. A calma absoluta adormece o instinto de perigo do adversário, abrindo brecha limpa para o primeiro movimento decisivo.
+**Efeito:** Desarma completamente qualquer cheiro de agressividade no própria Energia Vital mesmo estando com a mão parada no cabo da arma a poucos passos do alvo. A calma absoluta adormece o instinto de perigo do adversário, abrindo brecha limpa para o primeiro movimento decisivo.
 **Custo e limite:** Exige frieza rara para não deixar a raiva ou a pressa escapar pelo olhar na hora errada. Um adversário bem desconfiado que julga toda aproximação como ameaça ainda mantém a guarda erguida mesmo sem sentir perigo.
 **Contramedida:** Estabelecer distância mínima fixa para qualquer estranho no convés e jamais deixar mão alheia ir ao cabo sem reagir primeiro. Ler o ângulo da bota pronta para avançar supera a falta de calor hostil.
 **Assinatura em cena:** O rosto do praticante fica calmo e morno como o de um artesão em hora de almoço enquanto o corpo escorre na direção certa. Não há qualquer tremor nos ombros até o golpe já estar a caminho.

@@ -15,7 +15,7 @@
 - Oito moradores dos arquipélagos de névoa, pontes frias e dunas entre Mar do Norte, Grande Linha e Novo Mundo.
 - Mostra quem ferve fibra para papel de selo, conduz balsa na geada, ferve caldo no cais e registra manifestos em cedro.
 - Inclui duas crianças/adolescentes (11 e 16 anos), um idoso (71 anos) e dois trabalhadores de embarcações civis.
-- Seis não têm poder nem rank; dois jovens têm controle leve de chakra voltado a vigia e compressa quente.
+- Seis não têm poder nem rank; dois jovens têm controle leve de alento voltado a vigia e compressa quente.
 - A vida local acompanha neblina espessa, tinta resistente ao sal, eclusas de deserto e selos de alerta nos portões.
 - Os laços ligam oficinas familiares de papel, comadres de doca, primos em mares diferentes e irmãos separados pelo oceano.
 - Costumes incluem tira de papel em branco no mastro civil, pano oleado contra garoa e carimbo de cera verde.
@@ -85,11 +85,11 @@ Rank: D · Região: Mar do Norte · Papel: Mestre de escola costeira que segura 
 
 ## CAN-HINATA-HYUGA — Yumi Morita
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-05`
-**Papel:** Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
+**Papel:** Herdeira reservada de um clã com olhos que enxergam o fluxo de alento.
 **Aparência:** Anilada esguia de postura ereta, pele oliva clara com finos riscos naturais cor de anil descendo dos pulsos até a clavícula, cabelo castanho-escuro liso na altura das costas e olhos escuros com aro azulado discreto. Veste quimono curto de linho cor de aveia, faixa larga verde-musgo na cintura e mangas dobradas com cuidado sobre uma calça escura de viagem.
 **Raça:** Anilado
 **Voz (lore nova):**
-Rank: B · Região: Grande Linha · Papel: Herdeira reservada de um clã com olhos que enxergam o fluxo de chakra.
+Rank: B · Região: Grande Linha · Papel: Herdeira reservada de um clã com olhos que enxergam o fluxo de alento.
 **Jeito:** Fala baixa e cuidadosa que vira pedra na hora ruim; puxa atenção ao detalhe, respeito e fôlego firme.
 **Gesto:** Alisa a dobra da manga de linho e firma os pés sem tirar o olho do ponto onde o ar ondula.
 **Quer / Evita:** Seguir o próprio passo sem perder a calma / ouvir as cobranças antigas da casa onde nasceu.
@@ -100,11 +100,11 @@ Rank: B · Região: Grande Linha · Papel: Herdeira reservada de um clã com olh
 
 ## CAN-ROCK-LEE — Koji Hayakawa
 `original: sim · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: SEL-RAC-01`
-**Papel:** Não molda chakra; vence no calo, na corrida e na força do corpo.
+**Papel:** Não molda alento; vence no calo, na corrida e na força do corpo.
 **Aparência:** Humano compacto e musculoso de pele dourada de praia, cabelo preto bem curto repartido de lado, sobrancelhas retas e antebraços marcados de calo e arranhão de corda. Veste regata cinza de malha grossa, calça de algodão bege ajustada nos tornozelos e longas tiras de pano cru enroladas firme nas canelas sujas de areia molhada.
 **Raça:** Humano das Pontes
 **Voz (lore nova):**
-Rank: B · Região: Grande Linha · Papel: Não molda chakra; vence no calo, na corrida e na força do corpo.
+Rank: B · Região: Grande Linha · Papel: Não molda alento; vence no calo, na corrida e na força do corpo.
 **Jeito:** Frases limpas, formais e empolgadas; conta repetição em voz alta e fala de suor, disciplina e pé no chão.
 **Gesto:** Dá um tapa seco nas tiras de pano das canelas e bate o calcanhar duas vezes nas tábuas.
 **Quer / Evita:** Alcançar quem nasceu com dom na base da rotina diária / inventar desculpa quando erra um passo.
@@ -178,11 +178,11 @@ Rank: S · Região: Grande Linha · Papel: Chefe de porto árido que move areia 
 **Aparência:** Brumano alto e maciço de pele verde-água acinzentada, fendas branquiais fundas atrás do maxilar, escamas grossas nos antebraços e cabelo preto crespo e úmido jogado para trás. Veste casaco aberto de oleado escuro sobre calça de sarja larga, cinto com argola de ferro e carrega um arpão pesado de latão apoiado nas tábuas molhadas.
 **Raça:** Brumano
 **Voz (lore nova):**
-Rank: S · Região: Novo Mundo · Papel: Espadachim de arpão largo que suga chakra de quem cruza o gume.
+Rank: S · Região: Novo Mundo · Papel: Espadachim de arpão largo que suga alento de quem cruza o gume.
 **Jeito:** Educação pesada e riso rouco de baleeiro; fala de mentira de porto, apetite por luta dura e fôlego alheio.
 **Gesto:** Bate a haste do arpão largo de latão nas tábuas molhadas e enxuga a água salgada do queixo.
 **Quer / Evita:** Achar briga que preste num mar cheio de gente falsa / lembrar das ordens podres que já cumpriu.
-**Trato:** Desconhecido: cortesia que dá arrepio. Aliado: cumpre a parte sem chiado. Inimigo: sorri enquanto suga o chakra.
+**Trato:** Desconhecido: cortesia que dá arrepio. Aliado: cumpre a parte sem chiado. Inimigo: sorri enquanto suga o alento.
 - "Que fluxo gordo você carrega, capitão. Meu arpão já estalou úmido só de sentir isso de perto."
 - "Leva na esportiva o tom de conversa. Agora mostra se aguenta mais fôlego na água que na língua."
 <!-- dados: {"_col":"NPC_BANK","_ord":35,"id":"CAN-KISAME-HOSHIGAKI","name":"Daigo Mizuno","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Novo Mundo","locId":null,"place":"","role":"Espadachim de espada que devora chakra.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
@@ -243,7 +243,7 @@ Rank: SS · Região: Novo Mundo · Papel: Espadachim solitário que cobra rastro
 **Quer / Evita:** Fechar o rastro que segue sem plateia / remexer na culpa e nos nomes da família.
 **Trato:** Desconhecido: ignora se não travar passagem. Aliado: cobre um lance e desaparece. Inimigo: corta antes do segundo grito.
 - "Abre caminho. Não vim gastar fôlego em briga miúda de trapiche."
-- "Sabe onde foi quem deixou esse rastro de chakra? Fala logo. Se não sabe, guarda a voz."
+- "Sabe onde foi quem deixou esse rastro de alento? Fala logo. Se não sabe, guarda a voz."
 <!-- dados: {"_col":"NPC_BANK","_ord":39,"id":"CAN-SASUKE-UCHIHA","name":"Jiro Kagawa","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Vingador solitário com olhos de clã.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-NARUTO-UZUMAKI — Yuto Akiyama
@@ -263,7 +263,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Jovem líder de porto que carrega um 
 
 ## NPC-003 — Kaori Takeda
 `cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Selador · estágio: 4 · rank: A · região: Mar do Norte · local: LOC-003 · coleção: NPC_BANK · raça: SEL-RAC-05`
-**Papel:** Anciã shinobi de Névoa-Tinta, guardiã de pergaminhos selados.
+**Papel:** Anciã dos selos de Névoa-Tinta, guardiã de pergaminhos selados.
 **Aparência:** Anilada idosa de estatura baixa e coluna reta, pele macia com rugas finas e sulcos cor de musgo antigo marcando têmporas e antebraços, cabelo branco enrolado com grampo de cedro. Veste capa acolchoada cor de chumbo sobre quimono escuro de mangas ajustadas e carrega no peito um estojo cilíndrico de madeira escura amarrado com cordão encerado.
 **Raça:** Anilado
 <!-- dados: {"_col":"NPC_BANK","_ord":164,"id":"NPC-003","name":"Kaori Takeda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"A","regionBase":"Mar do Norte","locId":"LOC-003","place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","especialista"]} -->
@@ -318,7 +318,7 @@ ID: a definir; 11 anos; Entregadora de recados; Arquipélago de Névoa-Tinta (Ma
 
 ## pessoa-tomoaki-abe — Tomoaki Abe
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-06`
-ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (Mar do Norte); Chakra (est. 1, passos leves); Rank: D
+ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (Mar do Norte); Alento (est. 1, passos leves); Rank: D
 **Rotina:** Manhã corre na escadaria; tarde vigia barcos no cais; noite come arroz com peixe; madrugada treina equilíbrio.
 **Quer/Teme:** Passar na prova de escolta da Ordem; falhar na primeira ronda real.
 **Segredo/Laço:** Esconde caderno de poemas bobos sob o colchão; primo de Eiji Morimoto.
@@ -366,7 +366,7 @@ ID: a definir; 33 anos; Piloto de barcaça fluvial; Reino das Dunas de Areia Viv
 
 ## pessoa-noemi-shimizu — Noemi Shimizu
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum) · raça: SEL-RAC-01`
-ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (Mar do Norte); Chakra (est. 1, compressa quente); Rank: D
+ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (Mar do Norte); Alento (est. 1, compressa quente); Rank: D
 **Rotina:** Manhã colhe ervas; tarde troca curativos; noite tritura raízes; madrugada atende emergências do cais.
 **Quer/Teme:** Montar enfermaria com telhado seco; faltar remédio em febre de inverno.
 **Segredo/Laço:** Trata feridos de qualquer bandeira sem anotar nome; irmã de Kojiro Saito.
@@ -401,7 +401,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros))
 **Ilha:** Vila da Folha Oculta (Enseada dos Cedros)
 **Facção:** Vilas da Folha Costeira
-**Classe e poder:** Médico/Combatente · Chakra médico e soco que racha tábua
+**Classe e poder:** Médico/Combatente · Alento médico e soco que racha tábua
 **Aparência:** Mulher jovem e firme de pele morena, cabelo preto ondulado preso em trança curta no ombro e olhos castanhos vivos. Veste túnica creme de algodão cru, avental verde-oliva de boticária cheio de bolsos e bolsa de couro com frascos no quadril perto da doca de cedros.
 **Raça:** Humano das Pontes
 **Voz:** Direta, prática e sem paciência pra marmanjo que esconde febre ou corte aberto.
@@ -418,7 +418,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grande Linha)
 **Ilha:** Vila da Folha Oculta (Enseada dos Cedros) / Rotas da Grande Linha
 **Facção:** Mesa dos Cinco Cais
-**Classe e poder:** Líder/Médico · Chakra médico e força de quebra-mar
+**Classe e poder:** Líder/Médico · Alento médico e força de quebra-mar
 **Aparência:** Mulher madura e forte de pele clara com sardas nos antebraços, cabelo castanho-grisalho cortado na altura dos ombros e preso com grampo de osso. Veste blusa branca de mangas dobradas sob colete azul-marinho e apoia o cotovelo num balcão de cedro ao lado de uma garrafa de barro.
 **Raça:** Humano das Pontes
 **Voz:** Voz grave, impaciente e irônica; mistura bronca seca com cuidado fundo por quem trabalha consigo.
@@ -690,7 +690,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Cultura e subcultura:** Clãs de Selos (Naruto) (Caverna Ryuchi / Rotas Frias)
 **Ilha:** Caverna Ryuchi / Rotas Frias
 **Facção:** Irmandade do Saco de Cinzas / Errante
-**Classe e poder:** Especialista/Médico · Chakra médico e serpentes
+**Classe e poder:** Especialista/Médico · Alento médico e serpentes
 **Aparência:** Homem de meia-idade de estatura baixa e ombros estreitos, pele amarelada, cabelo castanho-escuro ralo repartido ao meio e pequeno bigode aparado, sem óculos, com cicatriz estreita no queixo. Veste casaco comprido verde-escuro com bolsos fundos cheios de frascos de vidro âmbar e luvas de couro claro gastas, anotando num caderno molhado sob o teto úmido da gruta.
 **Raça:** Humano das Pontes
 **Voz:** Gentil até demais, cuidadoso nas perguntas; anota tudo o que os outros soltam sem notar.
@@ -1098,7 +1098,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Forte das Sombras Pacífico
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Compra fibra seca direto da oficina de Hideo Tanaka e troca recados de frete com Hideo Tinta-Verde.
 **Voz:** Seca, apressada e prática; lambe o polegar direito antes de alisar cada tira de papel antes do carimbo.
 **Fonte:** criação do jogo
@@ -1112,7 +1112,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Canal das Gaivotas Bravo
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Estudou sinais de névoa com Rina Bruma-Alta e entrega boletins semanais a Hanae Tanabe.
 **Voz:** Pausada, quase murmurada, sem pressa; gira uma lente pequena de quartzo entre os dedos enquanto observa o horizonte.
 **Fonte:** criação do jogo
@@ -1126,7 +1126,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Porto de Ferro Oculto
 **Facção:** Independente (escola do cais)
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Aluno barulhento da turma de Fumio Nakano e parceiro de corrida matinal de Taro Kinoshita.
 **Voz:** Rápida e saltitante, perde o fôlego no meio da frase; bate o balde na coxa esquerda quando quer atenção.
 **Fonte:** criação do jogo
@@ -1140,7 +1140,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Estreito da Cascata Selvagem
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Divide patrulha de mata com Kenji Cerca-Fechada e compra frascos de vidro com Noemi Shimizu.
 **Voz:** Fina e arranhada, com um leve zumbido no fim das vogais; bate duas vezes na tampa do cesto de vime antes de abrir qualquer aviso.
 **Fonte:** criação do jogo
@@ -1154,7 +1154,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Santuário do Abismo Dourado
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Trabalhou anos sob supervisão de Kaori Takeda e recebe encomendas fechadas de Yumi Semente.
 **Voz:** Precisa, calma e quase cortante; gira um pincel seco entre o indicador e o médio enquanto lê assinaturas.
 **Fonte:** criação do jogo
@@ -1168,7 +1168,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Baía do Ouro Velho Esmeralda
 **Facção:** Independente (freteiro de canal)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Toma caldo todas as noites na barraca de Yoko Hayashi e divide rotas de pedra com Badalada de Cais Limpo Fujimoto.
 **Voz:** Grave, franca e bem-humorada; cospe no cabo do remo antes de empurrar a embarcação pra longe do píer.
 **Fonte:** criação do jogo
@@ -1182,7 +1182,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Garganta das Conchas Ardente
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Troca desenhos de comportas por carta com Samir Areia-Limpa e trabalha ao lado de Shinji Pedra-Alta.
 **Voz:** Ritmada, baixa e segura; bate a ponta da cunha de ferro no chão duas vezes pra testar a firmeza da pedra.
 **Fonte:** criação do jogo
@@ -1196,7 +1196,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Ilhote da Bruma Selvagem
 **Facção:** Independente (salgador de palafitas)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Vende corda encerada para Taro Remo-Curto e entrega conchas inteiras ao depósito de Maki Brisa-Fria.
 **Voz:** Curta, ágil e com risinho seco; esfrega as almofadas dos dedos no joelho seco enquanto fala de correnteza.
 **Fonte:** criação do jogo
@@ -1210,7 +1210,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Rocha do Coral Alta
 **Facção:** Bando dos Sete Ferros do Canal
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Já cruzou lâminas com Genji Sakuma anos atrás e observa de longe os passos de Juzo Dente-de-Sal.
 **Voz:** Rouca, econômica e desafiadora; estala os nós dos dedos contra a haste de ferro a cada pergunta que faz.
 **Fonte:** criação do jogo
@@ -1224,7 +1224,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Farol da Serpente Sereno
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Repassa cartas molhadas para Sora Tinteiro e aprende manutenção de lentes com Rina Bruma-Alta.
 **Voz:** Cristalina e direta, fala contando batidas; sopra curto um apito mudo de latão pra conferir o vento.
 **Fonte:** criação do jogo
@@ -1238,7 +1238,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Costa do Salitre Perdida
 **Facção:** Independente (docas do norte)
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Entrega pacotes leves junto com Riku Papel-Torto e pega sobras de chá quente com Harumi Chá-de-Sal.
 **Voz:** Acanhada e resmungona, mas certeira nos prazos; enxuga a testa com o punho da camisa antes de falar.
 **Fonte:** criação do jogo
@@ -1252,7 +1252,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Recife do Falcão Soberano
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Mantém contato por bilhete selado com Satoshi Morikawa e apoia o trabalho discreto de Kaori Takeda.
 **Voz:** Calma, severa e sem rodeio; pressiona a unha do polegar contra a cera do estojo enquanto mede o interlocutor.
 **Fonte:** criação do jogo
@@ -1266,7 +1266,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Angra das Almas Velha
 **Facção:** Independente (guarda-mata local)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Compra cães treinados ou troca faro com Daiki Cão-Velho e repassa fios encontrados a Tetsuo Fio-Morto.
 **Voz:** Miúda, inquieta e atenta a barulho; inclina o ouvido pro lado e esfrega as unhas grossas uma na outra.
 **Fonte:** criação do jogo
@@ -1280,7 +1280,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Ilha do Vagalume Sagrada
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Divide histórias velhas de faróis com Osamu Cinza-Mansa e alerta a patrulha de Haruo Nishimura quando há movimento estranho.
 **Voz:** Arrastada, firme e bem-humorada; limpa o vidro de uma luneta curta com a ponta do cachecol antes de responder.
 **Fonte:** criação do jogo
@@ -1294,7 +1294,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Refúgio das Estrelas Alto
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Fornece plaquetas de barro cru para Aki Argila-Branca e divide receitas de cola seca com Kana Folha-Baixa.
 **Voz:** Forte, cadenciada e paciente; bate com o nó dos dedos numa tigela de barro pra escutar se tem rachadura.
 **Fonte:** criação do jogo
@@ -1308,7 +1308,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Península do Fogo Morto Luminosa
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Responde a ordens discretas de Fumika Shimizu e evita cruzar o caminho de Kaito Sombra-Curta.
 **Voz:** Baixa, polida e imóvel; mantém os dedos unidos dentro das mangas enquanto fala, sem piscar.
 **Fonte:** criação do jogo
@@ -1322,7 +1322,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Fondeadouro da Maré Branco
 **Facção:** Independente (guarda de armazém)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Aprendeu o primeiro nó de guia com Daiki Cão-Velho e compra peixe seco na bancada de Maki Brisa-Fria.
 **Voz:** Animada e ríspida, mistura ordem seca com risada curta; assobia baixinho entre os dentes pra acalmar os bichos.
 **Fonte:** criação do jogo
@@ -1336,7 +1336,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Abrigo do Segredo Negro
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Vende casacos quentes para Tomoaki Abe e entrega fita de reforço a Satsuki Ono nas tardes de sexta.
 **Voz:** Doce, ligeira e pragmática; morde a ponta do fio de linha entre os dentes enquanto avalia costuras rasgadas.
 **Fonte:** criação do jogo
@@ -1350,7 +1350,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Cais da Calmaria Distante
 **Facção:** Bando dos Sete Ferros do Canal
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Troca restos de ferro bom com Juzo Dente-de-Sal e evita dívida aberta com Kana Watanabe.
 **Voz:** Seca, cadenciada e rouca; bate duas vezes com a tenaz na beira da bigorna antes de dar o preço.
 **Fonte:** criação do jogo
@@ -1364,7 +1364,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Enseada da Bruma Serena
 **Facção:** Independente (papelaria local)
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Compra caixas de papel grosso enviadas de longe por Hideo Tanaka e conversa por carta com Satsuki Ono.
 **Voz:** Mansa, falante e cheia de causo; alisa a capa dos cadernos empilhados com a palma seca.
 **Fonte:** criação do jogo
@@ -1378,7 +1378,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Cabo da Baleia Velho
 **Facção:** Independente (colônia de pesca)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Troca mapas de maré com Taro Remo-Curto e manda peixe salgado uma vez por mês para Ryohei Morita.
 **Voz:** Lenta, calma e bem-disposta; limpa o sal da bochecha com o dorso do pulso antes de apontar o mar.
 **Fonte:** criação do jogo
@@ -1392,7 +1392,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Recife de Prata Alto
 **Facção:** Independente (marisqueiros locais)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Escreve recados curtos com o apoio de Sora Tinteiro e guarda barbantes fortes para Tetsuo Fio-Morto.
 **Voz:** Viva, rápida e brincalhona; bate dois moluscos um contra o outro pra ver se estão cheios enquanto conversa.
 **Fonte:** criação do jogo
@@ -1406,7 +1406,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Ilha do Crepúsculo Branca
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Admira a disciplina de Ryohei Morita e corresponde-se por carta com Fumio Nakano sobre métodos de ensino.
 **Voz:** Clara, metódica e gentil sem ser frouxa; encosta os dois indicadores unidos em frente ao peito antes de explicar.
 **Fonte:** criação do jogo
@@ -1420,7 +1420,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Baía dos Corvos Perdida
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Troca folhas secas com Hideo Tanaka e manda pomadas suaves de cera para Noemi Shimizu.
 **Voz:** Miúda, risonha e meio zumbida quando a garganta seca; abana o chapéu de palha devagar pra afastar pólen.
 **Fonte:** criação do jogo
@@ -1434,7 +1434,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Atol do Marinheiro Negro
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Aprendeu verniz de sal com Sora Tinteiro e guarda cartas velhas confiadas por Kaori Takeda.
 **Voz:** Mansa, ligeira e irônica; gira a borda da pasta de madeira no chão entre os pés enquanto descreve mapas.
 **Fonte:** criação do jogo
@@ -1448,7 +1448,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Monte dos Naufragados Solitário
 **Facção:** Independente (mateiros do norte)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Aprendeu a soltar armadilhas velhas ao lado de Tetsuo Fio-Morto e avisa quando aparece gente estranha perto de Kenji Cerca-Fechada.
 **Voz:** Rápida e desconfiada, mede cada saída antes de sentar; passa a unha pelo nó de um barbante fino no bolso.
 **Fonte:** criação do jogo
@@ -1462,7 +1462,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Ilhote do Tubarão Cinzento
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Envia lentes finas para Rina Bruma-Alta e colabora nos experimentos de verniz úmido de Sora Tinteiro.
 **Voz:** Clara e metódica, sem desperdiçar sílaba; sopra devagar no vidro e limpa com pedaço de flanela cinza.
 **Fonte:** criação do jogo
@@ -1476,7 +1476,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Pico dos Golfinhos Antigo
 **Facção:** Independente (carpinteiros de trapiche)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Compra vigas secas de cedro na serralheria de Shinji Pedra-Alta e troca recados com Badalada de Cais Limpo Fujimoto.
 **Voz:** Solta, cheia de graça seca e sotaque arrastado; bate o joelho contra o pilar molhado pra testar o eco oco.
 **Fonte:** criação do jogo
@@ -1490,7 +1490,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Passagem da Alvorada Vibrante
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Trabalha aos fins de semana sob cuidado de Hideo Tanaka e disputa corridas de entrega na rua com Kana Folha-Baixa.
 **Voz:** Doce, ligeira e compenetrada; sopra as pontas dos dedos gelados antes de segurar uma folha recém-tirada do tanque.
 **Fonte:** criação do jogo
@@ -1504,7 +1504,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Praia do Dragão Fértil
 **Facção:** Independente (pátio de treino civil)
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Manda alunos promissores visitar Fumio Nakano e troca dicas de postura firme com Eiji Olho-Claro.
 **Voz:** Alta, meio zumbida quando se empolga, e cheia de bronca amiga; bate a palma das mãos secas com estalo curto.
 **Fonte:** criação do jogo
@@ -1518,7 +1518,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Escarpada do Horizonte Escarpada
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Acompanha obras costeiras junto de Shinji Pedra-Alta e troca amostras de barro seco com Samir Areia-Limpa.
 **Voz:** Grave, lenta e sem enfeite; esfrega poeira cinza entre o polegar e o indicador enquanto mede a mistura.
 **Fonte:** criação do jogo
@@ -1532,7 +1532,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Enseada do Vulcão Nebulosa
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Reporta movimentações discretas a Kaori Takeda e já interrogou Kaito Sombra-Curta duas vezes no porto.
 **Voz:** Serena, cortante e espaçada; encosta dois dedos nos próprios traços do pulso quando o ar fica pesado.
 **Fonte:** criação do jogo
@@ -1546,7 +1546,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Atol do Faroleiro Feroz
 **Facção:** Independente (vigilância do farol)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Pede café forte e ervas de garganta na oficina de Noemi Shimizu e troca turnos com Taro Remo-Curto.
 **Voz:** Rouca de soprar vento salgado, alterna bom humor com aviso apressado; sacode a concha antes de levar à boca.
 **Fonte:** criação do jogo
@@ -1560,7 +1560,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Pontal do Trovão Luminoso
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Respeita a calma de Yoko Hayashi e evita deixar Taro Kinoshita entrar em confusão de taverna quando o jovem aparece no porto.
 **Voz:** Firme, pausada e de poucas risadas; gira o punho esquerdo em círculo curto até estalar o pulso antes de andar.
 **Fonte:** criação do jogo
@@ -1574,7 +1574,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Pontal dos Pescadores Selvagem
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Troca amostras de argila fina com Aki Argila-Branca quando barcos do leste cruzam a rota, e mantém negócio fixo com Hideo Tanaka.
 **Voz:** Tranquila, educada e de frase curta; passa o polegar sobre a borda do tubo de couro antes de fechar o nó.
 **Fonte:** criação do jogo
@@ -1588,7 +1588,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Farol do Temporal Bravo
 **Facção:** Independente (obra costeira)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Discute métodos de cisterna por carta com Samir Areia-Limpa e manda ervas secas do leste para Harumi Chá-de-Sal.
 **Voz:** Forte, risonha e direta; encosta o cabo de madeira da pá no chão pra marcar distância enquanto explica.
 **Fonte:** criação do jogo
@@ -1602,7 +1602,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Rocha do Vulcão Esquecida
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Aprende truques de espelho em cartas mandadas por Rina Bruma-Alta e compra barbantes finos com Riku Papel-Torto.
 **Voz:** Ligeira e curiosa, com pausas pra observar o céu; vira a cabeça um pouco pro lado quando o vento troca de rumo.
 **Fonte:** criação do jogo
@@ -1616,7 +1616,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Vila da Névoa Mística
 **Facção:** Independente (barcos pequenos)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Escuta histórias de canal vindas de Maki Brisa-Fria e guarda conchas claras para entregar ao avô de Satsuki Ono.
 **Voz:** Mansa e ligeira, ri fácil dos próprios erros; sopra dois nós nos dedos secos pra imitar pássaro da praia.
 **Fonte:** criação do jogo
@@ -1630,7 +1630,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Canal do Dragão Esmeraldo
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Recebe avisos sobre contrabandistas de Tetsuo Fio-Morto e mantém desconfiança educada diante de Kaito Sombra-Curta.
 **Voz:** Baixa, curta e cansada; desliza o polegar sobre a borda de uma moeda lisa enquanto faz perguntas.
 **Fonte:** criação do jogo
@@ -1644,7 +1644,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Planalto das Conchas Luminoso
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Manda lotes carimbados para Hideo Tinta-Verde e troca dicas de tinta estável com Sora Tinteiro.
 **Voz:** Calma, clara e um tanto severa; sopra a tinta recém-passada em duas rajadas leves antes de dobrar a tira.
 **Fonte:** criação do jogo
@@ -1658,7 +1658,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Monte do Horizonte Sereno
 **Facção:** Independente (docas do oeste)
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Inspira-se na teimosia de Koji Hayakawa e comenta boatos de treino de Takeshi Oshiro com os amigos do cais.
 **Voz:** Empolgada, limpa e franca; bate os punhos abertos um contra o outro duas vezes antes de carregar um fardo.
 **Fonte:** criação do jogo
@@ -1672,7 +1672,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Pico da Calmaria Alto
 **Facção:** Independente (feira itinerante)
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Vende pó de resina para Mei-Ling Capa-Cinza e troca fórmulas de cheiro neutro com Daiki Cão-Velho.
 **Voz:** Levemente zumbida e irônica, sem pressa; gira uma caixinha redonda de lata entre os dedos da mão esquerda.
 **Fonte:** criação do jogo
@@ -1686,7 +1686,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Passagem do Vento Negra
 **Facção:** Irmandade do Saco de Cinzas
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Já trocou contratos de maré com Daigo Mizuno e evita aportar onde a ronda de Seiji Okada costuma ancorar.
 **Voz:** Grave, educada e seca como tábua de carvalho; bate com o nó do indicador na própria bússola antes de negociar.
 **Fonte:** criação do jogo
@@ -1700,7 +1700,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Praia do Tubarão Dourada
 **Facção:** Independente (oleiros do bairro baixo)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Recebe argila crua mandada por Aki Argila-Branca e troca histórias de velhas enchentes com Osamu Cinza-Mansa.
 **Voz:** Mansa, calma e cheia de provérbio de obra; bate uma telha contra outra pra mostrar o som seco.
 **Fonte:** criação do jogo
@@ -1714,7 +1714,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Recife da Maré Feroz
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Mantém troca constante de desenhos técnicos com Samir Areia-Limpa e admira as muralhas erguidas por Goro Cunha-Dura.
 **Voz:** Baixa, reta e sem pressa; gira o cordão do prumo em volta do dedo médio enquanto avalia a inclinação do dique.
 **Fonte:** criação do jogo
@@ -1728,7 +1728,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Atol do Salitre Luminoso
 **Facção:** Independente (guarda das salinas)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Envia resina de mangue para Kenji Cerca-Fechada e já ajudou Hana Onda-Calma a recuperar um bote perdido na corrente.
 **Voz:** Cortada, rápida e cheia de risada abafada; passa a palma áspera nos joelhos secos antes de apontar o mangue.
 **Fonte:** criação do jogo
@@ -1742,7 +1742,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Baía da Cascata Serena
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Recebe conselhos de ótica em cartas de Rina Bruma-Alta e compra barbantes encerados de Sora Tinteiro.
 **Voz:** Clara, solta e atenta ao barulho da água; inclina o espelho pequeno no quadril pra testar a luz do dia.
 **Fonte:** criação do jogo
@@ -1756,7 +1756,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Pontal das Gaivotas Alto
 **Facção:** Independente (brigada de incêndio local)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Troca amostras de insetos com Kureha Nishiwaki e manda cera limpa para Hideo Tanaka.
 **Voz:** Fina, apressada e prática, com leve zumbido quando fala baixo; bate duas vezes no fundo do frasco de vidro antes de soltar aviso.
 **Fonte:** criação do jogo
@@ -1770,7 +1770,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Ilha do Segredo Esmeralda
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Estudou antigos selos de invocação perto de Kaori Takeda e já trocou rotas secretas com Goro Ishida em passagem antiga pelo sul.
 **Voz:** Pausada, respeitosa e seca; desliza o indicador sobre o pergaminho fechado antes de soltar qualquer nome.
 **Fonte:** criação do jogo
@@ -1784,7 +1784,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Forte de Ferro Perdido
 **Facção:** Bando dos Sete Ferros do Canal
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Estudou técnicas de base observando Ryohei Morita e já trocou apostas amistosas de corrida com Koji Hayakawa.
 **Voz:** Curta, seca e exigente; bate a lateral da mão aberta no antebraço oposto duas vezes antes de corrigir alguém.
 **Fonte:** criação do jogo
@@ -1798,7 +1798,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Garganta do Fogo Morto Perdida
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Compra massa resistente ao calor de Aki Argila-Branca e troca recibos mensais com Kuroba Cano-Alto.
 **Voz:** Seca, risonha às vezes e firme nas regras; cheira a ponta do próprio polegar pra testar fumaça de óleo.
 **Fonte:** criação do jogo
@@ -1812,7 +1812,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Cais das Estrelas Bravo
 **Facção:** Independente (pilotos do oeste)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Repassa recados de vento a Layla Darwish quando cruza navios de carga e visita Yoko Hayashi sempre que sobe ao norte.
 **Voz:** Viva, limpa e sem paciência pra enrolação; dá dois toques rápidos no apito de osso pendurado no pescoço.
 **Fonte:** criação do jogo
@@ -1826,7 +1826,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Pontal da Bruma Escarpado
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Envia marcações de recife para Rina Bruma-Alta e compra barbantes impermeáveis de Tetsuo Fio-Morto.
 **Voz:** Sussurrada, curta e precisa; passa o fio molhado entre o indicador e o polegar enquanto calcula profundidade.
 **Fonte:** criação do jogo
@@ -1840,7 +1840,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Ilhote dos Pescadores Pacífico
 **Facção:** Independente (trapiche dos pescadores)
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Admira a rotina teimosa de Koji Hayakawa e divide pratos de peixe com Bena Lino nas viagens costeiras.
 **Voz:** Brincalhona e enxuta; estica os dedos longos pra trás num gesto elástico antes de segurar qualquer caixa.
 **Fonte:** criação do jogo
@@ -1854,7 +1854,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Vila dos Golfinhos Dourada
 **Facção:** Independente (oficina de papelaria)
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Recebe lotes de papel grosso vindos de Hideo Tanaka e manda envelopes costurados para Kojiro Saito em viagens raras.
 **Voz:** Leve, organizada e direta; alisa o canto das folhas dobradas com uma espátula pequena de osso.
 **Fonte:** criação do jogo
@@ -1868,7 +1868,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Península das Conchas Solitária
 **Facção:** Irmandade do Saco de Cinzas
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Aprendeu a manter bruma no sol com Hanae Tanabe e evita dívida com Noriko Araki nos portos de troca.
 **Voz:** Calma, fria e sem pressa; gira uma concha achatada no dorso da mão enquanto mede o vento.
 **Fonte:** criação do jogo
@@ -1882,7 +1882,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Refúgio da Calmaria Oculto
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Conversa por cartas sobre nascentes salgadas com Eiji Morimoto e manda mudas medicinais para Noemi Shimizu.
 **Voz:** Pausada, grave e hospitaleira; pousa a palma inteira no muro seco antes de responder qualquer pergunta sobre água.
 **Fonte:** criação do jogo
@@ -1896,7 +1896,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Praia das Gaivotas Esmeralda
 **Facção:** Independente (correio costeiro)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Troca aves bem treinadas com Fares Vento-Curto e entrega bilhetes fechados para Mei-Ling Capa-Cinza.
 **Voz:** Fina, saltitante e meio zumbida quando está com pressa; assovia três notas baixas antes de soltar o saquinho de couro.
 **Fonte:** criação do jogo
@@ -1910,7 +1910,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Canal do Temporal Eterno
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Respeita a seriedade de Yumi Morita e já dividiu guarda de ponte sob chuva com Takeshi Oshiro.
 **Voz:** Seca, apressada e sem pose; ajusta o nó da atadura no pulso direito com os dentes antes de responder.
 **Fonte:** criação do jogo
@@ -1924,7 +1924,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Monte da Névoa Sagrado
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Consulta planos de comporta diretamente com Nabil Darwish e supervisiona reforços feitos por Samir Areia-Limpa.
 **Voz:** Firme, grave e sem sobras; bate a ponta de uma cunha de ferro no chão pra conferir onde a rocha soa oca.
 **Fonte:** criação do jogo
@@ -1938,7 +1938,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Pico do Falcão Pacífico
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Cumpre vigias discretas sob olhar de Seiji Okada e já trocou leitura de sombras com Renzo Shimada.
 **Voz:** Fria, medida e silenciosa nos intervalos; vira o prisma de vidro entre dois dedos enquanto observa o cais.
 **Fonte:** criação do jogo
@@ -1952,7 +1952,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Porto do Vagalume Feroz
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Envia lanternas de resina para Kuroba Cano-Alto e compra pós de selo de Naila Fio-de-Ouro.
 **Voz:** Curta, zumbida no fundo da garganta e bem-humorada; dá dois tapinhas na lata perfurada pra acalmar os insetos.
 **Fonte:** criação do jogo
@@ -1966,7 +1966,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Passagem do Faroleiro Cinzenta
 **Facção:** Independente (práticos da rota central)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Divide segredos de correnteza com Eiji Morimoto e avisa Mei-Ling Capa-Cinza quando a rota fecha por três dias.
 **Voz:** Pausada, firme e com um ar prático; molha os lábios e assopra curto um apito fino de chifre antes de apontar o mar.
 **Fonte:** criação do jogo
@@ -1980,7 +1980,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Praia do Ouro Velho Luminosa
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Compra resinas raras em encomendas de Hideo Tanaka e mantém respeito distante por Kaori Takeda.
 **Voz:** Direta, viva e meio severa com gente descuidada; bate a ponta da régua de cedro duas vezes na borda do balcão.
 **Fonte:** criação do jogo
@@ -1994,7 +1994,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Garganta do Trovão Velha
 **Facção:** Independente (equipe de cabos)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Troca nós de escalada com Fares Vento-Curto e entrega fita de sinal para Kuroba Cano-Alto.
 **Voz:** Baixa, seca e sem frescura; cheira a ponta de uma corda queimada de raio antes de decidir se presta.
 **Fonte:** criação do jogo
@@ -2008,7 +2008,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Escarpada da Serpente Alta
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Trabalhou em emergências de cais ao lado de Mieko Sakamoto e troca exercícios de base com Eiji Olho-Claro.
 **Voz:** Grave, direta e sem paciência pra valentão; fecha o punho devagar e encosta a ponta do polegar na palma aberta.
 **Fonte:** criação do jogo
@@ -2022,7 +2022,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Cais do Coral Branco
 **Facção:** Independente (vidreiros do porto)
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Compra caixas de areia seca enviadas por Samir Areia-Limpa e troca histórias de caravana com Layla Darwish.
 **Voz:** Viva, irônica e clara; despeja um fio de areia fina na palma pra ver a direção da brisa antes de falar.
 **Fonte:** criação do jogo
@@ -2036,7 +2036,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Enseada do Horizonte Negra
 **Facção:** Independente (pedreiros da enseada)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Pede dicas de escora a Goro Cunha-Dura por carta e ajuda Kuroba Cano-Alto quando falta mão na tubulação.
 **Voz:** Mansa, cansada e bem-humorada; bate a cabeça do martelo numa tábua pra limpar o pó enquanto conta o estrago.
 **Fonte:** criação do jogo
@@ -2045,17 +2045,17 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 
 ## SEL-ORG-99 — Shizue Arisawa
 `original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: A · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
-**Papel:** Guardiã dos lacres de prisão e arquivo que contém relíquias de chakra e cartas confiscadas na rota central.
+**Papel:** Guardiã dos lacres de prisão e arquivo que contém relíquias de alento e cartas confiscadas na rota central.
 **Aparência:** Anilada madura de cinquenta e dois anos, cabelos pretos mesclados de prata presos com travessa de ferro, postura reta e linhas azul-escuras bem vivas nas clavículas e atrás das orelhas. Traja túnica escura de pano grosso, faixa vermelha queimada e carrega molho de chaves seladas na Cidadela da Fenda Rubra.
 **Raça:** Anilado
 **Ilha:** Cidadela da Fenda Rubra
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Mantém sigilo absoluto sobre pedidos de Eizo Tsuchiya e responde apenas a inspeções autorizadas por Mieko Sakamoto.
 **Voz:** Baixa, firme e quase metálica; aperta o molho de chaves na palma antes de olhar qualquer documento.
 **Fonte:** criação do jogo
 - "Selo de contenção não aceita pressa nem favor de amigo. Se o papel aqui dentro abrir sozinho, a cidadela inteira acorda."
-- "Não encosta a mão na grade. Mesmo sem brilho nenhum, o lacre sente quem carrega chakra agitado."
+- "Não encosta a mão na grade. Mesmo sem brilho nenhum, o lacre sente quem carrega alento agitado."
 
 ## SEL-ORG-100 — Hayami Oshiro
 `original: sim · mar: Grande Linha · cultura: Clãs de Selos (Naruto) · rank: B · raça: Brumanos · sistema: chakra · coleção: SELOS_ORIGINAIS`
@@ -2064,7 +2064,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Ilha do Vento Brava
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Troca relatórios de vento com Renzo Shimada e mantém distância cautelosa de Shunpei Fujimoto nos mercados de peça.
 **Voz:** Econômica, calma e sempre atenta ao céu; limpa a poeira fina da boca do apito com o canto da capa.
 **Fonte:** criação do jogo
@@ -2078,7 +2078,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Atol do Tubarão Esquecido
 **Facção:** Bando dos Sete Ferros do Canal
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Já desarmou truques de Naila Fio-de-Ouro em disputas antigas e troca alertas secos com Tetsuo Fio-Morto.
 **Voz:** Seca, rápida e desconfiada; enrola e desenrola um pedaço de arame entre os dedos enquanto conversa.
 **Fonte:** criação do jogo
@@ -2092,7 +2092,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Baía do Fogo Morto Solitária
 **Facção:** Independente (forneiro de porto)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Troca barro resistente ao fogo por tubos de metal com Kuroba Cano-Alto e conversa de peças antigas com Shunpei Fujimoto.
 **Voz:** Rouca, leve e meio zumbida nos fins de frase; bate duas raspadeiras de madeira pra tirar o pó das luvas.
 **Fonte:** criação do jogo
@@ -2106,7 +2106,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Pontal das Almas Antigo
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Respeita as ordens diretas de Nabil Darwish e ajuda Eiji Morimoto quando barcos de carga chegam atrasados.
 **Voz:** Curta, calma e grave; cruza os braços largos sobre o peito e bate com a ponta do sapato na borda de pedra.
 **Fonte:** criação do jogo
@@ -2120,7 +2120,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Rocha da Maré Vibrante
 **Facção:** Independente (porto civil)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Passa notícias frescas para Mei-Ling Capa-Cinza e manda saudações por correio ao primo Haruo Nishimura.
 **Voz:** Alegre, clara e cantarolada; testa um apito curto de bambu com dois soprinhos leves antes de contar novidade.
 **Fonte:** criação do jogo
@@ -2134,7 +2134,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Vila do Segredo Fértil
 **Facção:** Irmandade do Saco de Cinzas
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Vende equipamentos discretos usados por Noriko Araki e evita comentar sobre encontros passados com Eizo Tsuchiya.
 **Voz:** Pausada, polida e um pouco irônica; limpa o vidro menor da lente na ponta do lenço enquanto escolhe as palavras.
 **Fonte:** criação do jogo
@@ -2148,7 +2148,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Fondeadouro de Ferro Sagrado
 **Facção:** Independente (costura portuária)
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Compra carretéis fortes de Kana Folha-Baixa quando chegam do norte e remenda casacos velhos de Mei-Ling Capa-Cinza.
 **Voz:** Calma, arrastada e prática; corta o fio com uma tesourinha presa por barbante ao pescoço antes de responder.
 **Fonte:** criação do jogo
@@ -2162,7 +2162,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Costa do Dragão Esmeralda
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Divide exercícios de postura rigorosa com Eiji Olho-Claro e acompanha a rotina disciplinada de Yumi Morita.
 **Voz:** Baixa, reta e quase imóvel; encosta o indicador direito sobre a marca do pulso esquerdo pra medir o ritmo do próprio corpo.
 **Fonte:** criação do jogo
@@ -2176,7 +2176,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Estreito das Conchas Luminoso
 **Facção:** Independente (práticos do estreito)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Já orientou a barcaça de Eiji Morimoto na entrada sul e repassa conchas raras para Fares Vento-Curto.
 **Voz:** Ágil, bem-humorada e sem medo de silêncio; dá dois assopros curtos na mão fechada antes de soltar a amarra.
 **Fonte:** criação do jogo
@@ -2190,7 +2190,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Canal do Horizonte Sereno
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Compra resinas secas com Naila Fio-de-Ouro e repassa misturas reflexivas para Rina Bruma-Alta.
 **Voz:** Levemente zumbida e objetiva; fecha e abre a tampa de uma ampola pequena com o polegar enquanto fala.
 **Fonte:** criação do jogo
@@ -2204,7 +2204,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Planalto da Calmaria Alto
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Troca relatórios de drenagem diretamente com Samir Areia-Limpa e recebe visitas raras de Nabil Darwish em viagem de obra.
 **Voz:** Pousada, funda e sem pressa; dá um chute leve na base da estaca de ferro pra sentir se o barro assentou.
 **Fonte:** criação do jogo
@@ -2218,7 +2218,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Porto do Tubarão Dourado
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Repassa suspeitas de armadilha marítima a Renzo Shimada e mantém contrato antigo com Kuroba Cano-Alto.
 **Voz:** Baixa, curta e úmida; passa a unha pelo cabo encharcado pra conferir se alguém cortou fibras por dentro.
 **Fonte:** criação do jogo
@@ -2232,7 +2232,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Abrigo da Alvorada Feroz
 **Facção:** Independente (docas centrais)
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Admira a garra de Takeshi Oshiro e compra unguento fresco quando cruza com Kana Watanabe.
 **Voz:** Alegre, firme e direta; bate os dois antebraços um contra o outro antes de mostrar qualquer movimento.
 **Fonte:** criação do jogo
@@ -2241,12 +2241,12 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 
 ## SEL-ORG-113 — Kiyomi Arakawa
 `original: sim · mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · rank: S · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
-**Papel:** Guardiã de cofres e papéis de aliança que fecha baús de tratado contra invasores e roubo de chakra.
+**Papel:** Guardiã de cofres e papéis de aliança que fecha baús de tratado contra invasores e roubo de alento.
 **Aparência:** Humana de cinquenta e quatro anos, cabelo branco preso baixo por dois palitos de aço, postura firme e rosto marcado por linhas secas de vigília. Usa capa curta preta sobre túnica cinza de gola fechada e carrega rolos grossos de papel lacrado em cinta de couro diante da pedra úmida da Enseada do Falcão Soberana.
 **Raça:** Humano das Pontes
 **Ilha:** Enseada do Falcão Soberana
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Trata documentos sigilosos ao lado de Kojiro Saito e respeita o peso silencioso de Tetsuo Kagawa.
 **Voz:** Cortada, seca e baixa; encosta a ponta dos dedos num lacre vermelho escuro antes de autorizar passagem.
 **Fonte:** criação do jogo
@@ -2260,7 +2260,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Cabo do Vagalume Sagrado
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Troca avisos curtos de navegação com Jiro Kagawa e guarda respeito frio por Tetsuo Kagawa quando cruzam cais no escuro.
 **Voz:** Mínima, serena e gelada; gira o disco de vidro fosco entre o indicador e o polegar sem olhar duas vezes pro mesmo lado.
 **Fonte:** criação do jogo
@@ -2274,7 +2274,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Recife do Faroleiro Feroz
 **Facção:** Bando dos Sete Ferros do Canal
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Conhece o peso do arpão de Daigo Mizuno e respeita o pulso firme de Hana Onda-Calma nas águas difíceis.
 **Voz:** Grave, curta e cansada de mar grosso; bate o apito de ferro contra o peito pra tirar a água salgada de dentro.
 **Fonte:** criação do jogo
@@ -2288,7 +2288,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Ilha do Ouro Velho Esmeralda
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Divide planos de muralha com Goro Cunha-Dura e admira o vigor calmo de Jubei Nagashima em batalhas de cerco.
 **Voz:** Grave e curta, quase seca como pedra raspada; bate os nós das mãos ásperas na mesa uma vez antes de encerrar conversa.
 **Fonte:** criação do jogo
@@ -2302,7 +2302,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Atol do Trovão Luminoso
 **Facção:** Independente (vigilância do atol)
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Auxilia Talia Raio-Seco a achar fios partidos antes de tempestade e troca recados curtos com Yota Tambor.
 **Voz:** Baixa, seca e quase sem fôlego; bate a tampa de osso duas vezes pra acalmar as crias agitadas.
 **Fonte:** criação do jogo
@@ -2316,7 +2316,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Baía da Serpente Serena
 **Facção:** Independente (escolta de carga)
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Já treinou saltos no cais sob olhos de Dário Santana e acompanha as rondas de Ryoma Selo-Alto.
 **Voz:** Seca, breve e certeira; aperta o cabo grosso entre as palmas ásperas pra medir aderência antes de subir.
 **Fonte:** criação do jogo
@@ -2330,7 +2330,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Pontal do Coral Alto
 **Facção:** Independente (estiva do pontal)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Escuta desabafos raros de Yuto Akiyama quando o jovem passa no cais e pede ajuda médica a Satsuki Lótus.
 **Voz:** Mansa, cansada e sem rodeio; bate a ponta da alavanca de ferro nas pedras pra testar o encaixe.
 **Fonte:** criação do jogo
@@ -2344,7 +2344,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Rocha do Naufrágio Negra
 **Facção:** Irmandade do Saco de Cinzas
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Reporta boatos de cais diretamente a Goro Ishida e já trocou pistas secas com Tetsuo Kagawa.
 **Voz:** Curta, seca e sem enfeite; estica um fio cinza entre dois dedos pra testar o vento antes de falar.
 **Fonte:** criação do jogo
@@ -2353,12 +2353,12 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 
 ## SEL-ORG-121 — Takamasa Hiraoka
 `original: sim · mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · rank: SS · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
-**Papel:** Velho selador de tratados e anulações que contém maldições antigas e armas carregadas de chakra instável.
+**Papel:** Velho selador de tratados e anulações que contém maldições antigas e armas carregadas de alento instável.
 **Aparência:** Anilado alto e seco de sessenta e oito anos, cabelos brancos soltos nos ombros, postura firme como estaca e linhas cor de fuligem verde brilhando vivas da clavícula aos dedos longos. Traja túnica escura de algodão grosso sem bordado e segura um carimbo quadrado de ferro frio na Vila do Abismo Dourada.
 **Raça:** Anilado
 **Ilha:** Vila do Abismo Dourada
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Respeitado de longe por Noboru Morikawa e temido até em boatos de Kyosuke Sawada quando se fala em selos proibidos.
 **Voz:** Baixa, lentíssima e seca; apoia o carimbo quadrado de ferro sobre a mesa sem fazer ruído.
 **Fonte:** criação do jogo
@@ -2372,7 +2372,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Brumano
 **Ilha:** Forte da Bruma Selvagem
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Cumpriu vigias de costa ao lado de Daigo Mizuno antes de cortar laços e hoje ouve avisos de Nori Espiral.
 **Voz:** Fria, comedida e reta; limpa o sal do canto dos olhos com o pulso fechado antes de dar ordem.
 **Fonte:** criação do jogo
@@ -2386,7 +2386,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Santuário da Baleia Profundo
 **Facção:** Independente (resgate marítimo)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Entrega mantimentos de resgate para Satsuki Lótus e troca mapas de correnteza com Hana Onda-Calma.
 **Voz:** Rouca, seca e franca; bate o punho no peito pra soltar o ar antes de assoprar o osso.
 **Fonte:** criação do jogo
@@ -2400,7 +2400,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Casulino
 **Ilha:** Ilhote de Prata Bravo
 **Facção:** Casa das Tintas Costuradas
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Já treinou resistência junto de Raimundo Santana em tempos antigos e respeita a firmeza de Ryoma Selo-Alto.
 **Voz:** Curta, fina com leve zumbido no ar seco, sem pressa; gira o pulso até o anel rígido estalar uma vez.
 **Fonte:** criação do jogo
@@ -2414,7 +2414,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Argilense
 **Ilha:** Península do Crepúsculo Solitária
 **Facção:** Cooperativa de Papel e Cola do Norte
-**Escola e sistema:** `Lacre de Papel Impermeável` (`chakra`)
+**Escola e sistema:** `Lacre de Papel Impermeável` (`alento`)
 **Laços:** Envia caixas lacradas a salvo para Kojiro Saito e troca pó vulcânico com Kenjirou Matsuda sob contrato seco.
 **Voz:** Reta, baixa e comedida; limpa pó escuro do estojo com o dorso da mão antes de entregar qualquer papel.
 **Fonte:** criação do jogo
@@ -2428,7 +2428,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Refúgio dos Corvos Oculto
 **Facção:** Ronda Sem Nome do Conselho
-**Escola e sistema:** `Miragem de Bruma e Lente` (`chakra`)
+**Escola e sistema:** `Miragem de Bruma e Lente` (`alento`)
 **Laços:** Desconfia de cada movimento de Isao Kuroiwa e já trocou informações silenciosas com Goro Ishida na meia-noite do canal.
 **Voz:** Baixa, enxuta e fria; gira uma lâmina fina de vidro escuro entre o indicador e o médio.
 **Fonte:** criação do jogo
@@ -2442,7 +2442,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Garapeno
 **Ilha:** Fondeadouro dos Pescadores Silencioso
 **Facção:** Independente (guarda do dique)
-**Escola e sistema:** `Sintonia de Mar e Rocha` (`chakra`)
+**Escola e sistema:** `Sintonia de Mar e Rocha` (`alento`)
 **Laços:** Alerta os pescadores ao lado de Hana Onda-Calma e entrega avisos de rachadura para Goro Cunha-Dura.
 **Voz:** Calada, grave e direta; encosta a palma aberta na pedra fria por dois segundos antes de dar veredito.
 **Fonte:** criação do jogo
@@ -2456,7 +2456,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Abrigo do Temporal Fértil
 **Facção:** Independente (farol do abrigo)
-**Escola e sistema:** `Apito de Contrato Marinho` (`chakra`)
+**Escola e sistema:** `Apito de Contrato Marinho` (`alento`)
 **Laços:** Recebe recados de percussão vindos de Yota Tambor e repassa remédios secos a Satsuki Lótus.
 **Voz:** Direta, enxuta e meio rouca de vento; esfrega o lado do apito na manga seca antes de levar à boca.
 **Fonte:** criação do jogo
@@ -2470,7 +2470,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Anilado
 **Ilha:** Costa do Vulcão Gelada
 **Facção:** Bando dos Sete Ferros do Canal
-**Escola e sistema:** `Batedoria de Fio e Farejador` (`chakra`)
+**Escola e sistema:** `Batedoria de Fio e Farejador` (`alento`)
 **Laços:** Recolhe restos de argila explosiva deixados por Kenjirou Matsuda e respeita o olho atento de Nori Espiral.
 **Voz:** Fria, breve e quase seca; abre e fecha a pinça longa uma vez pra conferir a mola antes de falar.
 **Fonte:** criação do jogo
@@ -2484,7 +2484,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Raça:** Humano das Pontes
 **Ilha:** Estreito da Névoa Escarpado
 **Facção:** Mesa dos Cinco Cais
-**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`chakra`)
+**Escola e sistema:** `Taijutsu de Toque de Nó Vital` (`alento`)
 **Laços:** Já cruzou caminhos em respeito mudo com Hideki Kagawa e Masaru Kagawa anos atrás e hoje guarda a entrada ao lado de Ryoma Selo-Alto.
 **Voz:** Grave, cortada e sem floreio; aperta as tiras dos punhos até estalar o nó antes de encarar quem chega.
 **Fonte:** criação do jogo

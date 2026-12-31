@@ -156,7 +156,7 @@
 
 ## TR-137 — Corsários do Eclipse #137
 `capitão: Vespera Hect. · mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · tier: SSS · poder: 93 · membros: 8 · recompensa: 232500000 · coleção: LIVING_CREWS_600`
-**História:** Shinobis exilados que prestavam serviços de guarda acabaram virando bandidos do mar quando seus clãs sofreram acusações falsas. Utilizando ilusões e controle elemental, aterrorizam marinheiros imperiais sem nunca revelar identidades verdadeiras. Sonham em encontrar ruínas submersas onde possam reconstruir seu estilo de vida tradicional.
+**História:** Guerreiros dos selos exilados que prestavam serviços de guarda acabaram virando bandidos do mar quando seus clãs sofreram acusações falsas. Utilizando ilusões e controle elemental, aterrorizam marinheiros imperiais sem nunca revelar identidades verdadeiras. Sonham em encontrar ruínas submersas onde possam reconstruir seu estilo de vida tradicional.
 **memberHistory 1 › detail:** Talia precisou tapar buracos deixados pela ausência de oficiais de confiança, mortos subitamente por mercenários ocultos.
 **memberHistory 2 › detail:** Yuri incendiou registros financeiros de cassinos costeiros, saindo dos portos com recompensas enormes.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":136,"id":"cr-137","code":"TR-137","name":"Corsários do Eclipse #137","origin":"Original","captain":"Vespera Hect.","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","tier":"SSS","power":93,"members":8,"bounty":232500000,"clock":2,"maxClock":5,"status":"Ativa no Novo Mundo · Poder 93 (SSS).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
