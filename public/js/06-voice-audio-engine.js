@@ -1039,7 +1039,6 @@ function bestPtBrDeviceVoice(voices, wantFemale) {
   };
   return list.slice().sort((a, b) => score(b) - score(a))[0];
 }
-if (typeof window !== 'undefined') window.UVP_BEST_PT_VOICE = bestPtBrDeviceVoice;
 
 function speakPtBrFallback(cleanText, voiceObj, emotionTag, opts) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {

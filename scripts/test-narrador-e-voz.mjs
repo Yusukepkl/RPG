@@ -110,7 +110,7 @@ await t('NV-06 a voz do aparelho: pt-BR de qualidade primeiro, no gênero pedido
       { name: 'Grandpa (Português (Brasil))', lang: 'pt-BR', localService: true },
       { name: 'Samantha', lang: 'en-US', localService: true },
     ];
-    return { f: UVP_BEST_PT_VOICE(vozes, true).name, m: UVP_BEST_PT_VOICE(vozes, false).name, nada: UVP_BEST_PT_VOICE([{ name: 'Alex', lang: 'en-US' }], false) };
+    return { f: bestPtBrDeviceVoice(vozes, true).name, m: bestPtBrDeviceVoice(vozes, false).name, nada: bestPtBrDeviceVoice([{ name: 'Alex', lang: 'en-US' }], false) };
   `);
   assert.equal(r.f, 'Luciana (Aprimorada)');
   assert.equal(r.m, 'Felipe (Premium)');
