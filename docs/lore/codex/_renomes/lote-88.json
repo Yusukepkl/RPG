@@ -1,0 +1,60 @@
+{
+  "lote": 88,
+  "nota": "Nomes que ficaram de fora dos lotes 1 a 9 e trocados no fechamento da 0.14.0 (31/12). Era o lote-10 do PR 370, que por engano ocupou o nome do lote 10 dos Originais.",
+  "nomes": {
+    "CAN-JUBILEU": {
+      "nome": "Jussara Lima",
+      "trocar": [],
+      "antigo": "Jubileu"
+    },
+    "CAN-VAMPIRA-ROGUE": {
+      "nome": "Rosana Vidal",
+      "trocar": [
+        "Vampira"
+      ],
+      "antigo": "Vampira (Rogue)"
+    },
+    "CAN-HOMEM-DE-GELO-BOBBY-DRAKE": {
+      "nome": "Bruno Geada",
+      "trocar": [
+        "Homem de Gelo"
+      ],
+      "antigo": "Homem de Gelo (Bobby Drake)"
+    },
+    "CAN-RUKIA-KUCHIKI": {
+      "nome": "Sayuri Kanzaki",
+      "trocar": [
+        "Rukia",
+        "Kuchiki"
+      ],
+      "antigo": "Rukia Kuchiki"
+    },
+    "CAN-JIM-GORDON": {
+      "nome": "Gaspar Godinho",
+      "trocar": [
+        "Gordon"
+      ],
+      "antigo": "Jim Gordon"
+    },
+    "texto-oliver-queen": {
+      "nome": "Sandro Vianna",
+      "trocar": [],
+      "antigo": "Oliver Queen"
+    },
+    "texto-wyper": {
+      "nome": "Aruã",
+      "trocar": [],
+      "antigo": "Wyper"
+    },
+    "texto-zodd": {
+      "nome": "Tauro",
+      "trocar": [],
+      "antigo": "Zodd"
+    },
+    "texto-shihouin": {
+      "nome": "Shirasaka",
+      "trocar": [],
+      "antigo": "Shihouin"
+    }
+  }
+}
