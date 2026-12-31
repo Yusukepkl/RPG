@@ -732,6 +732,10 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   culture_event: { label: 'Tomar parte no que acontece no porto', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
+  crew_act: { label: 'Tratar de um assunto do bando', outside: true },
+  crew_lesson: { label: 'Pedir que um treine o outro', outside: true, once: 'dia' },
+  crew_fruit: { label: 'Decidir o destino da fruta', outside: true },
+  crew_school: { label: 'Pedir um mestre para alguém do bando', port: true },
   // Investigação, convívio e oficina de bordo
   social_act: { label: 'Conversar e fazer favores', outside: true },
   collect_clue: { label: 'Investigar uma pista' },
@@ -767,7 +771,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
-  explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
+  crew_act: 'crew_act', explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -4551,7 +4555,7 @@ const ARC1_RULES = Object.freeze({
     default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, combat_talk: 1, combat_try: 1, combat_guard: 1, combat_watch: 1, combat_goal: 1, combat_item: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
-    train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
+    crew_act: 3, train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
     mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */

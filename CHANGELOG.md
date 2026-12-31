@@ -46,6 +46,11 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Cara nova de jogo de celular: rodapé com Mapa, Bando, Aventura, Diário e Capitão; menu com som, busca, Códex e opções;
   cena com imagem no topo, narração em papel claro e escolhas em botões grandes; criação em quatro passos; Mapa com
   atalhos no lugar dos blocos empilhados; Bando em cartas; letras Lilita One e Nunito (PR 340).
+- Tripulante que cresce: cada um tem rank, caminho e estágio que sobem devagar por treino, luta e feito, com os mesmos muros do
+  capitão. O mais forte ensina quem sabe menos, uma escola de ilha abre um segundo caminho depois de semanas, e o Haki só acorda sob
+  pressão, um tipo de cada vez.
+- Fruta do Diabo achada na história, rara, com escolha na cena: alguém confia e come, perdendo o mar para sempre, ou ela é vendida ou jogada fora.
+- Gente forte pede prova ou favor antes de entrar no bando, e alguns recusam.
 
 **Saiu**
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.
