@@ -1608,6 +1608,10 @@ html body .uvp-crew-vacancy.is-on { border-style: solid; border-color: var(--cv-
 .uvp-captain-power-name { font-weight: 900; font-size: 0.9375rem; }
 .uvp-captain-power-stage { font-size: 0.8125rem; font-weight: 800; color: var(--cv-tide); }
 html body .uvp-power-book { margin-top: 0.875rem; }
+/* Cara nova: nada de letra de máquina de escrever nas telas; números alinhados com a letra do jogo. */
+html body .font-mono, html body .tabular-nums { font-family: var(--cv-font-ui); font-variant-numeric: tabular-nums; }
+/* Um bloco escondido some de verdade, mesmo quando a classe dele define display. */
+html body [hidden] { display: none !important; }
 .uvp-build-stamp { margin: 1rem 0 0; text-align: center; font-size: 0.75rem; color: var(--cv-muted); }
 .uvp-power-book-body { padding-top: 0.75rem; }
 .uvp-captain-power-next { font-size: 0.8125rem; color: var(--cv-muted); margin-top: 0.25rem; line-height: 1.4; }

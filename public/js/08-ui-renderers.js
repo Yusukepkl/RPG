@@ -4494,7 +4494,7 @@ function renderAtlasInteractiveSvgMap(container) {
         ${planPath ? `<path id="map-plan" d="${planPath}" fill="none" stroke="#FFF6E5" stroke-width="${(3 * u).toFixed(2)}" stroke-linecap="round" stroke-dasharray="${(2 * u).toFixed(2)} ${(9 * u).toFixed(2)}"/>` : ''}
         ${zonePins.slice().sort((a, b) => weight(a) - weight(b)).map(chartPin).join('')}
       </svg>
-      <p class="uvp-map-fog">${data.hiddenCount.toLocaleString('pt-BR')} ilhas ainda na neblina, no mundo todo</p>
+      <p class="uvp-map-fog">${Math.max(0, Number(seaR.islands || 0) - knownHere).toLocaleString('pt-BR')} ilhas deste mar ainda na neblina</p>
     </div>
     <div class="uvp-map-seas" role="group" aria-label="Mares">
       ${['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Ilha dos Homens-Peixe', 'Novo Mundo', 'Ilhas do Céu', 'Portal do Inferno', 'Inferno'].map(seaChip).join('')}
