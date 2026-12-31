@@ -61,37 +61,46 @@ async function foto(nome) {
   telas.push({ arq, nome, achados, texto: texto.slice(0, 6000) });
 }
 
-// 1) Abertura e criação (antes de começar)
+// 1) Abertura e criação pela tela, como o jogador faz
 await foto('abertura');
-for (let i = 0; i < 4; i++) {
-  const ok = await page.evaluate(() => { const b = document.getElementById('btn-step-next'); if (b && b.offsetParent) { b.click(); return true; } return false; });
+await page.fill('#init-cap-only', 'Nara Quilha').catch(() => {});
+for (let i = 0; i < 3; i++) {
+  await page.evaluate(() => { const b = document.getElementById('btn-step-next'); if (b && b.offsetParent) b.click(); });
   await foto('criacao-passo-' + (i + 2));
-  if (!ok) break;
 }
+await page.evaluate(() => { const b = document.getElementById('btn-start-campaign'); if (b) b.click(); });
+await page.waitForTimeout(2500);
+await foto('aventura-primeira-cena');
 
-// 2) Campanha pronta (arco 1 fechado, navio e 3 tripulantes) para ver as telas do jogo
-await page.evaluate(ARCS_DRIVER);
-await page.evaluate(() => { H.start(12345); if (typeof refreshAllPanels === 'function') refreshAllPanels(); });
-await page.waitForTimeout(1500);
-const tabs = await page.evaluate(() => [...document.querySelectorAll('.tab-btn')].map(b => b.dataset.tab));
-const doca = await page.evaluate(() => [...document.querySelectorAll('#mob-thumb-bar button')].map((b, i) => i + ':' + (b.textContent.trim() || b.getAttribute('aria-label') || '')));
-for (let i = 0; i < doca.length; i++) {
-  await page.evaluate(i => { const b = document.querySelectorAll('#mob-thumb-bar button')[i]; if (b) b.click(); }, i);
-  await foto('rodape-' + doca[i]);
-}
-for (const t of tabs) {
-  await page.evaluate(t => { _uvpActivateTab(t); window.scrollTo(0, 0); }, t);
-  await foto('aba-' + t);
-  const subs = await page.evaluate(t => [...document.querySelectorAll('#tab-' + t + ' .uvp-subnav-btn')].map(b => b.textContent.trim()), t);
-  for (let s = 0; s < subs.length; s++) {
-    await page.evaluate(([t, s]) => { const b = document.querySelectorAll('#tab-' + t + ' .uvp-subnav-btn')[s]; if (b) { b.click(); window.scrollTo(0, 0); } }, [t, s]);
-    await foto('aba-' + t + '-' + subs[s]);
+async function rodar(prefixo) {
+  const doca = await page.evaluate(() => [...document.querySelectorAll('#mob-thumb-bar button')].map(b => b.textContent.trim() || b.getAttribute('aria-label') || ''));
+  for (let i = 0; i < doca.length; i++) {
+    await page.evaluate(i => { const b = document.querySelectorAll('#mob-thumb-bar button')[i]; if (b) b.click(); window.scrollTo(0, 0); }, i);
+    await foto(prefixo + '-' + doca[i]);
+    const subs = await page.evaluate(() => [...document.querySelectorAll('.uvp-subnav-btn')].filter(b => b.offsetParent).map(b => b.textContent.trim()));
+    for (let s = 1; s < subs.length; s++) {
+      await page.evaluate(t => { const b = [...document.querySelectorAll('.uvp-subnav-btn')].filter(b => b.offsetParent).find(b => b.textContent.trim() === t); if (b) b.click(); window.scrollTo(0, 0); }, subs[s]);
+      await foto(prefixo + '-' + doca[i] + '-' + subs[s]);
+    }
   }
+  // o menu do topo
+  await page.evaluate(() => { const b = document.querySelector('#mob-menu-btn, [aria-label="Menu"], [aria-label="Abrir menu"]'); if (b) b.click(); });
+  await foto(prefixo + '-menu');
+  await page.evaluate(() => { document.body.click(); });
 }
+await rodar('novo');
+
+// 2) Campanha adiantada (arco 1 fechado, navio e 3 tripulantes), numa página nova
+await page.goto(base + '/game.html', { waitUntil: 'load' });
+await page.waitForFunction(() => window.UVP_CHARACTER_CREATION && document.querySelector('#tab-jogar *'), null, { timeout: 30000 });
+await page.evaluate(ARCS_DRIVER);
+await page.evaluate(() => { H.start(12345); if (typeof renderAll === 'function') renderAll(true); });
+await page.waitForTimeout(2000);
+await rodar('adiantado');
 await browser.close();
 server.close();
 
-const resumo = { erros, telas: telas.map(t => ({ arq: t.arq, nome: t.nome, achados: t.achados })), doca, tabs };
+const resumo = { erros, telas: telas.map(t => ({ arq: t.arq, nome: t.nome, achados: t.achados })) };
 fs.writeFileSync(path.join(OUT, 'relatorio.json'), JSON.stringify(resumo, null, 1));
 fs.writeFileSync(path.join(OUT, 'textos.json'), JSON.stringify(telas.map(t => ({ arq: t.arq, texto: t.texto })), null, 1));
 const cont = {};
