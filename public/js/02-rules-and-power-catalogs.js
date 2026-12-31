@@ -2634,7 +2634,9 @@ const COMBAT_ROUND = Object.freeze({
     cheer: 8, cheerMax: 24,
     fear: Object.freeze({ base: 15, perRank: 12, hurt: 25, captainLow: 15, perFallen: 10, front: -15, foeLow: -20, ordered: -10, perMorale: -0.3, runAt: 70, runPct: 35, max: 90,
       temperament: Object.freeze({ prudente: 10, impulsivo: -20, generoso: -5, orgulhoso: -10, curioso: 0, leal: -15, reservado: 5, brincalhao: 5 }) }),
-    obey: Object.freeze({ base: 80, perTension: -0.5, defianceTension: 3, temperament: Object.freeze({ leal: 20, prudente: 5, impulsivo: -20, orgulhoso: -15 }) })
+    obey: Object.freeze({ base: 80, perTension: -0.5, defianceTension: 3, temperament: Object.freeze({ leal: 20, prudente: 5, impulsivo: -20, orgulhoso: -15 }) }),
+    trust: Object.freeze({ neutral: 50, fearPer: 0.3, fearMax: 12, obeyPer: 0.4, high: 60, coverBelowPct: 60, coverPct: 50, low: 38, doubtPct: 40 }),
+    pair: Object.freeze({ bond: 75, restRounds: 3, basePct: 25, perBond: 1, maxPct: 60, mult: 1.35, winAffinity: 1, winTo: 70 })
   }),
   foe: Object.freeze({ aimCrewPct: 30, coverHitPct: 35 }),
   lowPct: 35,
@@ -2685,17 +2687,23 @@ function crewRoundPart(classId, subClassId) {
   return front ? 'frente' : classId === 'medico' ? 'cura' : classId === 'musico' ? 'voz' : 'apoio';
 }
 
+/** Coragem (ou medo, se negativa) que a confiança no capitão dá. Conta pura. */
+function trustCourage(trust) {
+  const T = COMBAT_ROUND.crew.trust;
+  return Number.isFinite(trust) ? Math.max(-T.fearMax, Math.min(T.fearMax, (trust - T.neutral) * T.fearPer)) : 0;
+}
+
 /**
  * O medo de um tripulante nesta rodada, de 0 a COMBAT_ROUND.crew.fear.max. Conta pura.
- * @param {{part: string, temperament: string, rankGap: number, hurt: boolean, captainLow: boolean, foeLow: boolean, fallen: number, morale: number, heart: number, order: string|null}} f
- *   rankGap = quantos ranks o inimigo está acima dele; heart = ânimo que o músico já deu
+ * @param {{part: string, temperament: string, rankGap: number, hurt: boolean, captainLow: boolean, foeLow: boolean, fallen: number, morale: number, heart: number, order: string|null, trust?: number}} f
+ *   rankGap = quantos ranks o inimigo está acima dele; heart = ânimo que o músico já deu; trust = confiança no capitão (50 não muda nada)
  * @returns {number}
  */
 function crewDread(f) {
   const F = COMBAT_ROUND.crew.fear;
   const n = F.base + F.perRank * Math.max(0, f.rankGap) + (f.hurt ? F.hurt : 0) + (f.captainLow ? F.captainLow : 0) + F.perFallen * f.fallen
     + (f.part === 'frente' ? F.front : 0) + (f.foeLow ? F.foeLow : 0) + (f.order === 'avancar' ? F.ordered : 0)
-    + F.perMorale * (f.morale - 50) + (F.temperament[f.temperament] || 0) - f.heart;
+    + F.perMorale * (f.morale - 50) + (F.temperament[f.temperament] || 0) - f.heart - trustCourage(f.trust);
   return Math.max(0, Math.min(F.max, Math.round(n)));
 }
 
@@ -2911,6 +2919,151 @@ const CREW_ROUND_ACTS = Object.freeze({
   hesitar: Object.freeze({ mark: 'Medo', lines: Object.freeze(['olha para {foe} e não sai do lugar', 'levanta a mão e não completa o gesto', 'dá um passo para trás e finge que era de propósito']) }),
   fugir: Object.freeze({ mark: 'Medo', lines: Object.freeze(['larga tudo e corre para a rua de trás', 'some no meio de quem assistia']) }),
   recuar: Object.freeze({ mark: 'Recuo', lines: Object.freeze(['sai do alcance de {foe} e espera', 'recua sem dar as costas']) })
+});
+
+/** Dois do bando que se conhecem bem batem juntos. {a} e {b} = quem ataca, {foe} = inimigo. */
+const CREW_DUO_LINES = Object.freeze([
+  '{a} abaixa, {b} passa por cima. Ninguém combinou isso, e {foe} também não esperava.',
+  '{a} bate de um lado, e {b} já está do outro. Os dois riem ao mesmo tempo.',
+  '{b} nem olha para o lado: sabe onde {a} vai estar. O golpe dos dois chega junto em {foe}.',
+  '{a} segura a atenção de {foe} por um segundo, e {b} usa o segundo inteiro.',
+  '{a} diz só o nome de {b}. É o bastante.'
+]);
+
+/**
+ * Duelo de rua (UVP_COMBAT_RESOLVER, ADR 0027): um contra um, com as duas partes de acordo.
+ * Quem chama é gente da ilha que não gosta do capitão (everyDays, pct, rankGap) ou o próprio capitão, no meio de uma luta (ask: a força
+ * do convite, que vale em COMBAT_ROUND.needs). betrayPct: quem quebra a palavra quando está perdendo, por lado. settle: o que cada fim
+ * muda; likes: o que o bando acha, por temperamento (positivo aproxima, negativo pesa).
+ */
+const STREET_DUEL = freezeDeep({
+  minHpPct: 60, everyDays: 6, pct: 35, rankGap: 1,
+  ask: { bySide: { marinha: 42, cacador: 48, outro: 56, civil: 0 }, perRank: 8, perHurt: -45, perMember: 4, maxCrew: 12 },
+  betrayPct: { marinha: 20, cacador: 45, outro: 35 },
+  settle: {
+    ganhou: { honor: 3, fame: 2, standing: 4, relation: 1, likes: { orgulhoso: 2, leal: 1, impulsivo: 1 } },
+    perdeu: { honor: 2, standing: 1, relation: 1, likes: { leal: 1 } },
+    quebrou: { honor: -5, infamy: 2, standing: -5, relation: -2, likes: { orgulhoso: -5, leal: -3, generoso: -3 } },
+    traido: { honor: 1, fame: 1, standing: 2, relation: -1, likes: { leal: 2, generoso: 1 } },
+    recusou: { fame: -1, standing: -1, likes: { orgulhoso: -3, impulsivo: -3, prudente: 2 } }
+  },
+  signs: [
+    '{foe} está parado no meio do caminho, sem ninguém do lado. "Você e eu. O resto assiste."',
+    '{foe} risca o chão com a ponta da bota e aponta para o outro lado do risco. Quem estava em volta entende antes do bando.',
+    '{foe} manda o recado por um menino: um contra um, hoje, sem dedo de fora. O menino quer saber a resposta para contar primeiro.'
+  ],
+  yes: [
+    '{cap} entrega o que pesa para o bando e pisa no espaço vazio. Ninguém entra, ninguém sai.',
+    '{foe} faz que sim com a cabeça. A roda se abre sozinha, do tamanho certo.'
+  ],
+  no: [
+    '{cap} diz que hoje não. {foe} encolhe os ombros, e a roda se desfaz com um muxoxo.',
+    '{cap} passa ao largo. {foe} não vai atrás, mas também não abaixa a voz.'
+  ],
+  askYes: ['"Só nós dois", diz {cap}. {foe} olha o bando, olha {cap} e concorda. Quem está em volta dá um passo para trás.', '{foe} aceita com um gesto curto. O bando baixa as armas sem gostar da ideia.'],
+  askNo: ['"Só nós dois", diz {cap}. {foe} ri e não abaixa a arma para ninguém.', '{foe} não aceita. Quem está ganhando não muda a regra.'],
+  broke: ['{cap} chama, e a regra acaba ali. A roda vaia.', 'A palavra dura até a primeira dificuldade. {foe} ri sem achar graça.'],
+  betrayed: ['{foe} assobia, e aparece gente que não estava na roda. O trato era outro.', '{foe} grita um nome, e o nome vem correndo. Lá se foi a palavra.']
+});
+
+/**
+ * Navio contra navio (ADR 0027). Só existe com navio próprio em alto-mar: a cada rodada os canhões dos dois lados falam.
+ * foeHull: o que o casco inimigo aguenta; foeShot: o que ele tira por salva; ours: a nossa salva (base e por nível dos canhões), vezes o
+ * estado deles; aimMult: o capitão que gasta a vez comandando os canhões; partMult: dano em velas e canhões, que são mais leves.
+ * leak: casco fraco faz água por dia no mar, até o carpinteiro ou um conserto; patch: o que o carpinteiro remenda, em terra e no mar.
+ * flee: fuga com velas inteiras; hail: quem aparece no caminho (UVP_VOYAGE_ENGINE).
+ */
+const SEA_FIGHT_RULES = freezeDeep({
+  foeHull: { E: 40, D: 55, C: 75, B: 100, A: 140, S: 190, SS: 250, SSS: 320 },
+  foeShot: { E: 4, D: 5, C: 7, B: 9, A: 12, S: 16, SS: 20, SSS: 25 },
+  ours: { base: 5, perLevel: 4, gunner: 1.3, ownWear: 1 }, aimMult: 2, partMult: 2.5, swing: 0.25,
+  aim: { hull: 50, rigging: 30, weapons: 20 }, mute: 10,
+  tornAt: 30, keepHull: 5,
+  leak: { below: 20, perDay: 3 }, patch: { port: 1, sea: 2, seaTo: 60 },
+  slowBelow: 50, slowMin: 0.6,
+  sink: { pursePct: 25, morale: 12 }, fresh: 70,
+  hail: { pct: 40, toll: { D: 1500, C: 4000, B: 12000, A: 40000, S: 120000 }, fleeRigging: 60, fleeWear: 5, volley: 12, ignored: 15 }
+});
+
+/** Quem barra o navio no caminho. {foe} = quem comanda, {ship} = o navio do bando, {fac} = de quem é o mar. */
+const SEA_HAIL_LINES = freezeDeep({
+  emboscada: ['Uma vela que estava longe não está mais. De lá, {foe} pede o cofre com muita educação e todos os canhões à mostra.', 'Dois botes saem de trás de uma pedra e um navio sai de trás dos botes. {foe} manda parar.', 'O navio que pedia socorro não precisava de socorro. {foe} pede o cofre do {ship}.'],
+  dono: ['Uma bandeira conhecida corta a proa do {ship}. Este mar tem dono, e {foe} veio cobrar em nome dele: {fac}.', '{foe} manda recolher as velas. Aqui se passa com licença, e a licença é paga. Quem manda é {fac}.'],
+  pagar: ['A bolsa passa de um convés para o outro num balde. {foe} conta duas vezes e deseja boa viagem.', '{cap} paga e não diz nada. O bando também não, e dá para ouvir.'],
+  fugiu: ['O {ship} pega o vento de lado e some atrás da própria espuma. {foe} fica para trás, menor a cada onda.', '{cap} manda soltar tudo o que segura vento. Quando olham para trás, não tem mais ninguém.'],
+  varado: ['As velas do {ship} não dão conta. A fuga dá certo, mas a salva de despedida também.', 'O {ship} escapa mancando, com um buraco que não estava ali.']
+});
+
+/**
+ * Atalhos escolhidos antes de zarpar (UVP_VOYAGE_ENGINE.routesFor). pct: chance de o atalho existir entre duas ilhas (sai da semente e não
+ * muda); cut: quanto ele encurta; weather e ambush: o que ele soma ao perigo; minDays: viagem curta não tem atalho.
+ */
+const SEA_ROUTES = freezeDeep({
+  minDays: 3,
+  tempestade: { label: 'Por dentro da tempestade', hint: 'Vento a favor e mar em cima do convés: casco e velas gastam todo dia.', pct: 60, cut: 30, weather: 35, ambush: 0, hull: 3, rigging: 5, fatigue: 4 },
+  recife: { label: 'Pelo meio dos recifes', hint: 'Mais curto, se ninguém errar. Errar abre o casco; navegador erra menos.', pct: 45, cut: 25, weather: 25, ambush: 0, hitPct: 28, hit: 12 },
+  dono: { label: 'Pelo mar que tem dono', hint: 'Mar limpo e vigiado. Se virem o navio, é pagar, correr ou brigar.', pct: 50, cut: 35, weather: 0, ambush: 35, hailPct: 30 }
+});
+
+/**
+ * Suprimentos em alto-mar. Barril seco e despensa vazia tiram ânimo, fôlego e força até o porto; dry: o que conta como vazio; strike: força de
+ * quem luta assim; nerve: quanto o medo cresce (em pontos de moral). heal: cura sem remédio no porão; dose: a cada quantos dias um ferido gasta um.
+ */
+const PROVISION_RULES = freezeDeep({ dry: 5, morale: 5, loyalty: 1, stamina: 10, strike: 0.85, nerve: 20, heal: 0.5, dose: 2, held: 1 });
+
+/**
+ * O que fazer com quem caiu (UVP_COMBAT_RESOLVER). days: por quanto tempo a escolha espera (o capitão pode sair da luta sem poder levantar); maxHeld: presos que cabem a bordo.
+ * likes: o que o bando acha, por temperamento.
+ */
+const FOE_FATE = freezeDeep({
+  days: 4, maxHeld: 3, heat: 2,
+  soltar: { honor: 2, infamy: -1, relation: 2, likes: { generoso: 2, leal: 1, prudente: -1, impulsivo: -1 }, said: 'poupou' },
+  prender: { infamy: 1, relation: -2, likes: { generoso: -3, reservado: -1, prudente: -1, orgulhoso: 1 }, said: 'levou preso' },
+  recrutar: { streetCred: 1, relation: 1, likes: { generoso: 1, curioso: 1, prudente: -2, orgulhoso: -2 }, said: 'chamou para o bando' },
+  entregar: { honor: -1, relation: -3, likes: { prudente: 1, leal: -1, generoso: -3, impulsivo: -2 }, said: 'entregou à Marinha' },
+  lines: {
+    ask: ['{foe} está no chão, vivo, e não olha para ninguém. O bando olha para {cap}.', 'Alguém chuta a arma de {foe} para longe. Falta decidir o resto.'],
+    soltar: ['{cap} aponta a saída com o queixo. {foe} vai embora devagar, esperando a mentira que não vem.', '{foe} pergunta por quê. {cap} não responde, porque também não sabe direito.'],
+    prender: ['{foe} desce para o porão com as mãos amarradas. Alguém do bando já reclama do cheiro.', 'Acham uma corda, um canto e um balde. {foe} agora mora ali.'],
+    recrutar: ['{cap} estende a mão. {foe} demora olhando para ela. Não é um sim, mas também não cospe.', '"Quem bate assim devia estar deste lado", diz {cap}. {foe} ri, e dói, e ri de novo.'],
+    entregar: ['O oficial confere o cartaz, confere a cara e paga sem levantar os olhos. {foe} não diz uma palavra.', '{foe} vai algemado cais acima. O dinheiro é bom, e ninguém do bando pega na sacola primeiro.']
+  }
+});
+
+/**
+ * Saque de navio com escolha. units, purse: o tamanho pelo rank de quem perdeu (purse vem de RAID_RULES.berries); medicine: parte de units em
+ * remédio; share: quanto fica com o navio em cada divisão, e o que o bando acha dela.
+ */
+const SPOILS_RULES = freezeDeep({
+  days: 4, units: { E: 4, D: 6, C: 8, B: 12, A: 16, S: 22, SS: 28, SSS: 36 }, supplies: 20, water: 20, medicine: 0.4,
+  share: {
+    igual: { keep: 0.5, morale: 4, likes: { generoso: 2, leal: 1, brincalhao: 1, curioso: 1, reservado: 1 } },
+    navio: { keep: 1, morale: -4, likes: { prudente: 1, generoso: -2, impulsivo: -2, orgulhoso: -2, brincalhao: -1 } },
+    lutou: { keep: 0.7, morale: 0, likes: {}, fought: 2, idle: -2 }
+  },
+  lines: {
+    ask: ['O porão do outro navio está aberto, e o {ship} não carrega tudo. {cap} escolhe o que atravessa a prancha.', 'Tem mais coisa ali do que braço para carregar, e fumaça chama visita. {cap} precisa escolher depressa.'],
+    comida: ['Barril, saco e caixa de remédio passam de mão em mão. Ninguém larga um presunto no caminho.', 'Hoje o porão do {ship} cheira a comida, e isso muda a cara de todo mundo.'],
+    carga: ['Aço e pólvora descem para o porão do {ship} devagar, que ninguém ali é louco.', 'A carga pesada balança na corda e desce. O {ship} afunda um dedo na água.'],
+    cofre: ['O cofre atravessa a prancha com quatro pessoas embaixo e o bando inteiro em volta.', 'Abrem o cofre a marteladas. Depois fica todo mundo em silêncio, contando com os olhos.'],
+    divide: ['O que veio está no meio do convés, e o bando está em volta. Falta dividir.', 'Ninguém pergunta como vai ser a divisão. Todo mundo está pensando nisso.'],
+    igual: ['{cap} divide em montes iguais e deixa os outros pegarem primeiro.', 'Parte igual para quem lutou, para quem remou e para quem cozinhou. O bando vai dormir falando alto.'],
+    navio: ['{cap} manda guardar tudo. O navio precisa, e ninguém discute, mas também ninguém ajuda a carregar.', 'Vai tudo para o porão. O silêncio desce junto.'],
+    lutou: ['{cap} dá mais a quem sangrou mais. Quem ficou longe olha para o próprio monte, que é menor.', 'Os que estavam na frente levam a parte da frente. É justo, e nem todo mundo gosta do que é justo.']
+  }
+});
+
+/** O que se vê dos dois navios na rodada. {ship} = o navio do bando, {foe} = quem comanda o outro. */
+const SEA_FIGHT_LINES = freezeDeep({
+  casco: ['Uma bala abre o costado do outro navio, e a água entra por onde não devia.', 'Os canhões do {ship} acham o casco do outro lado. A madeira estala até aqui.', 'Do {ship} sai uma salva baixa, rente à água. O outro navio aderna um palmo.'],
+  velas: ['A vela grande do outro navio rasga de cima a baixo. Ele perde o vento, e a pose.', 'Os canhões do {ship} miram alto. Um mastro do outro lado dobra e não volta.'],
+  canhoes: ['Uma bala entra pela portinhola de um canhão do outro navio. Depois disso, silêncio naquele lado.', 'O {ship} atira nos canhões que atiram nele. Um deles tomba para trás.'],
+  hull: ['Uma bala entra no casco do {ship}, e alguém já desce correndo com um balde.', 'O {ship} treme da proa à popa. Tem água onde não tinha.', 'A salva pega o {ship} de lado. Farpa voa para todo canto.'],
+  rigging: ['A vela do {ship} ganha um rasgo do tamanho de uma porta.', 'Uma bala corta os cabos do {ship}, e a verga fica pendurada, batendo.'],
+  weapons: ['Um canhão do {ship} salta do lugar e não atira mais tão cedo.', 'A salva acerta a bateria do {ship}. Um dos canhões vira de lado.'],
+  yield: ['O outro navio aderna, para e baixa a bandeira. {foe} fica olhando a água subir.', 'Do outro lado, largam os canhões para tirar água. {foe} levanta as mãos antes que alguém peça.'],
+  sunk: ['O {ship} geme uma última vez e desce de proa. O bando se agarra ao que boia. Horas depois, um pesqueiro joga uma corda.', 'A água chega ao convés do {ship}, e não tem mais o que fazer. O bando pula. Um barco de pesca, atraído pela fumaça, recolhe um por um.'],
+  keel: ['O {ship} aguenta por um fio, com a água na altura do joelho.', 'Mais uma dessas e o {ship} não volta. Todo mundo a bordo sabe.']
 });
 
 /**
