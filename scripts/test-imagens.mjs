@@ -117,7 +117,7 @@ try {
 
   await t('NAV-03 arquivo que não abre volta para a silhueta, nunca o ícone quebrado', async () => {
     await fresh({ acervo: [{ kind: 'ilha', name: 'Enseada da Bruma Serena', src: '/js/nao-existe.webp' }] });
-    await page.eval(`(document.getElementById('cena-imagens').scrollIntoView(), 1)`);
+    await page.eval(`(() => { const more = document.getElementById('jogar-mais'); if (more) more.open = true; document.getElementById('cena-imagens').scrollIntoView(); return 1; })()`);
     await until(`(() => { const b = document.querySelector('#cena-imagens [data-ilu-abrir^="ilha:"]'); return b.disabled && b.querySelector('img').src.startsWith('data:image/svg'); })()`, 'silhueta de volta');
   });
 

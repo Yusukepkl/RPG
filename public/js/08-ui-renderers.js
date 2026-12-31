@@ -4446,6 +4446,7 @@ function renderAtlasInteractiveSvgMap(container) {
     const { x, y } = p.coords;
     return `<g aria-hidden="true"><ellipse cx="${x}" cy="${y}" rx="${(r * 2.2).toFixed(2)}" ry="${(r * 1.5).toFixed(2)}" fill="#F2D79B"/><ellipse cx="${(x - r * 0.2).toFixed(2)}" cy="${(y - r * 0.15).toFixed(2)}" rx="${(r * 1.4).toFixed(2)}" ry="${(r * 0.95).toFixed(2)}" fill="#5FB36B"/></g>`;
   };
+  const chartLabels = [];
   const chartPin = (p) => {
     const isCur = p.code === data.currentCode;
     const isSel = Boolean(selected) && p.code === selected.code;
@@ -4453,9 +4454,9 @@ function renderAtlasInteractiveSvgMap(container) {
     const r = (isCur ? 9 : isSel ? 10 : 7) * u;
     const name = `${(window.UVP_ATLAS.getMarker(p.code) || {}).icon || ''} ${p.name}`.trim();
     const right = p.coords.x > zone.x + zone.w * 0.6;
-    const label = isCur || isSel
-      ? `<text x="${(p.coords.x + (right ? -1 : 1) * 14 * u).toFixed(2)}" y="${(p.coords.y - 12 * u).toFixed(2)}" text-anchor="${right ? 'end' : 'start'}" font-size="${(13 * u).toFixed(2)}" font-weight="900" fill="#FFF6E5" stroke="#08223A" stroke-width="${(3 * u).toFixed(2)}" paint-order="stroke">${esc(name)}</text>`
-      : '';
+    // O nome vai por cima do desenho, em HTML: no SVG a letra encolhe junto com a carta.
+    if (isCur || isSel) chartLabels.push({ name, x: (p.coords.x - vx) / vw * 100, y: (p.coords.y - vy) / vh * 100, right });
+    const label = '';
     const fill = isCur ? '#FFC23A' : isSel ? '#FFF6E5' : 'none';
     return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}" role="button" tabindex="0" aria-label="${esc(p.name)}${isCur ? ', o bando está aqui' : known ? '' : ', dá para ir'}">
           ${isCur ? `<circle cx="${p.coords.x}" cy="${p.coords.y}" r="${(r * 1.8).toFixed(2)}" fill="#FFC23A" opacity="0.35"/>` : ''}
@@ -4494,6 +4495,7 @@ function renderAtlasInteractiveSvgMap(container) {
         ${planPath ? `<path id="map-plan" d="${planPath}" fill="none" stroke="#FFF6E5" stroke-width="${(3 * u).toFixed(2)}" stroke-linecap="round" stroke-dasharray="${(2 * u).toFixed(2)} ${(9 * u).toFixed(2)}"/>` : ''}
         ${zonePins.slice().sort((a, b) => weight(a) - weight(b)).map(chartPin).join('')}
       </svg>
+      ${chartLabels.map(l => `<span class="uvp-map-label${l.right ? ' is-right' : ''}" style="left:${l.x.toFixed(2)}%;top:${l.y.toFixed(2)}%">${esc(l.name)}</span>`).join('')}
       <p class="uvp-map-fog">${Math.max(0, Number(seaR.islands || 0) - knownHere).toLocaleString('pt-BR')} ilhas deste mar ainda na neblina</p>
     </div>
     <div class="uvp-map-seas" role="group" aria-label="Mares">
