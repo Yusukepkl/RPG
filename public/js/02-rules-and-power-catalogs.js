@@ -2967,6 +2967,79 @@ const STREET_DUEL = freezeDeep({
 });
 
 /**
+ * Duelo contra chefão (ADR 0028). O chefe é um capitão do códex (LIVING_CREWS_600) que para numa ilha do mar do bando por uns dias e vai
+ * embora com ou sem o capitão. Assento desafiado e chefe do cais lutam pelas mesmas regras de luta.
+ * gapDays/stayDays: folga entre um chefe e outro, e quanto ele fica; hearDays: dias até o boato chegar a quem está num porto do mesmo mar.
+ * train/info: preparo, um dia por vez; strike e clash = o que cada treino soma no golpe e no choque.
+ * first: encontro antes da luta, sem sorteio (needs); trainSum/infoSum = o que o preparo ajuda. conversa: breath e guard = como o chefe
+ *   começa se ela der certo; morale e habit = o preço de perdê-la. choque: foeHpPct = a vida dele depois; hpPct e fatigue = o que custa perder.
+ * phases: vida (%) em que o chefe muda de jeito; modes: turns = ordem das vezes, hit = golpe dele, taken = golpe que ele leva.
+ * tell: força do golpe anunciado. clash: diferença que decide o choque e o que ele faz com cada lado.
+ * will: aguentar uma queda, com motivo, uma vez por luta; days = o corpo cobra depois. stepIn: quem entra na luta sem ser chamado.
+ * lesson: o que se aprende com o chefe, em sessões espaçadas. Nunca é o poder dele.
+ */
+const CHIEF_RULES = freezeDeep({
+  gapDays: [12, 20], stayDays: [30, 45], hearDays: 2, nearIslands: 8, healPct: 10,
+  train: { max: 3, hours: 24, strike: 0.04, clash: 4 }, info: { max: 3, hours: 24, price: 300 },
+  first: {
+    needs: 50, hours: 2,
+    conversa: { base: 44, axes: ['EI', 'IP'], perAxis: 0.6, trainSum: 0, infoSum: 7, breath: 60, guard: 50, morale: -4, habit: 2 },
+    choque: { base: 44, axes: ['PD', 'HT'], perAxis: 0.6, trainSum: 7, infoSum: 2, foeHpPct: 88, hpPct: 20, fatigue: 15 }
+  },
+  shipAlone: { pct: 30, hold: 0.3 },
+  phases: [60, 30], phaseBreath: 40,
+  modes: {
+    furia: { label: 'parte para tudo ou nada', turns: ['forte', 'golpe', 'forte'], hit: 1.1, taken: 1.1 },
+    muralha: { label: 'se fecha e espera o erro', turns: ['guarda', 'forte', 'guarda', 'golpe'], hit: 1, taken: 1 },
+    caca: { label: 'só tem olhos para o capitão', turns: ['golpe', 'forte', 'golpe'], hit: 1, taken: 1, speed: 12, onlyCaptain: true }
+  },
+  tell: 1.8,
+  clash: { edge: 6, breath: -15, win: { mine: 1.3, foe: 0.3 }, draw: { mine: 0.7, foe: 0.7 }, lose: { mine: 0.5, foe: 1.15, guard: -40 } },
+  will: { hpPct: 12, bond: 60, days: 5, lostDays: 90 }, standing: 8,
+  stepIn: { belowPct: 35, trust: 60, basePct: 40, perTrust: 1.5 },
+  lesson: { minRounds: 4, sessions: 6, restDays: 3, hours: 6,
+    kinds: {
+      folego: { label: 'dosar o fôlego no golpe forte', heavyExtra: -4 }, guarda: { label: 'segurar golpe pesado com o corpo todo', guardCost: 0.85 },
+      leitura: { label: 'ler o corpo antes do golpe', watch: 1 }, choque: { label: 'encontrar o golpe do outro no meio do caminho', clash: 5 }
+    } }
+});
+
+/** Frases do duelo contra chefão. {foe} = o chefe, {cap} = o capitão, {who} = alguém do bando, {crew} = o bando do chefe, {ilha} = onde ele está. */
+const CHIEF_LINES = freezeDeep({
+  rumor: 'Dizem no cais que {foe}, à frente de {crew}, parou em {ilha}. Quem veio de lá não quis contar o resto.',
+  poster: ['O cartaz de {foe} está pregado por cima de todos os outros. Alguém escreveu embaixo, a lápis: {ilha}.', 'Duas mesas falam baixo de {foe} e de {ilha}. Quando {cap} olha, mudam de assunto.'],
+  here: ['Metade das portas está fechada, e é dia de feira. {foe} está nesta ilha, e {crew} ocupa o melhor pedaço do cais.', 'Ninguém aponta, mas todo mundo olha para o mesmo lado. {foe} está ali, sem pressa.'],
+  back: ['{foe} continua na ilha. Depois daquele encontro, abre-se espaço quando {cap} passa.', 'Do outro lado do cais, {foe} vê {cap} e não desvia o olhar.'],
+  gone: '{foe} deixou {ilha} com {crew} e com tudo o que quis levar.',
+  train: ['{cap} repete o mesmo movimento até escurecer, pensando em {foe}.', 'O braço de {cap} pede para parar no meio da tarde. {cap} não para.', '{cap} treina contra um tronco amarrado em corda, que volta sempre de onde não se espera.'],
+  info: ['Quem perdeu para {foe} fala devagar e olha para a porta. {cap} paga a bebida e escuta.', 'Uma pessoa que remendou {foe} uma vez conta onde a linha passou. {cap} guarda cada detalhe.', '{cap} ouve a mesma briga contada por gente diferente e fica só com o que todos repetem.'],
+  talkWon: ['{cap} fala pouco e não recua. {foe} ri, mas é {foe} quem olha para o lado primeiro.', '"Você veio pedir ou avisar?" "Avisar", diz {cap}. {foe} demora a responder.'],
+  talkLost: ['{foe} escuta até o fim e diz, na frente de todos, o que {cap} mais teme. Acerta. O bando ouviu.', '{cap} começa bem e se perde no meio. {foe} só espera, e o silêncio faz o resto.'],
+  clashWon: ['Um golpe de cada lado, e é {foe} quem dá um passo para trás. O cais inteiro prende o ar.', '{cap} entra antes de {foe} terminar a frase. Quando os dois se afastam, a mão de {foe} está na costela.'],
+  clashLost: ['Um golpe só. {cap} acorda do outro lado de uma pilha de caixas, com {foe} já de costas, indo embora.', '{foe} nem tira o casaco. {cap} descobre no chão a distância que existe entre os dois.'],
+  go: ['{foe} levanta quando vê {cap} chegar. Quem estava perto já tinha ido embora.', '"Demorou", diz {foe}. {cap} não responde. Não veio para isso.'],
+  shipRobbed: 'Enquanto o bando inteiro estava em terra, alguém subiu no navio sem dono à vista e saiu com o que deu para carregar.',
+  tell: ['{foe} recua meio passo e enche o peito. O próximo golpe vem com tudo, e {foe} quer que {cap} saiba.', 'O chão range debaixo do pé de {foe}. Vem um golpe grande, e dá para ver de onde.', '{foe} abaixa o ombro e não faz som nenhum por um instante. Quem já apanhou na vida sabe o que vem depois.'],
+  furia: ['{foe} cospe no chão e ri. Daqui para a frente, não guarda mais nada.', '{foe} larga a paciência no mesmo lugar em que largou o casaco.'],
+  muralha: ['{foe} para de avançar. Fecha os braços, firma os pés e espera {cap} errar.', 'O jeito de {foe} muda: menos passos, menos brechas, nenhuma pressa.'],
+  caca: ['{foe} deixa de olhar para o resto. Só existe {cap} na frente.', '{foe} vira o corpo inteiro para {cap}. O bando grita, e é como se ninguém gritasse.'],
+  clash: {
+    win: ['Os dois golpes se encontram no meio, e é o braço de {foe} que cede.', 'O choque estala como mastro partindo. {foe} perde o apoio, {cap} não.'],
+    draw: ['Os dois golpes se encontram e param. Por um instante ninguém ganha, e os dois são jogados para trás.', 'O choque levanta poeira dos dois lados. {cap} e {foe} abrem distância sem combinar.'],
+    lose: ['Os dois golpes se encontram, e o de {foe} passa por cima.', '{cap} bate de frente com {foe} e sente o braço inteiro voltar.']
+  },
+  will: {
+    alguem: ['{cap} já estava caindo quando ouviu {who}. O joelho encosta no chão, e não passa disso.', 'Era para acabar ali. {cap} lembra de quem está atrás, {who}, e o corpo obedece mais uma vez.'],
+    revanche: ['{cap} já conhece esse chão, e não volta para ele hoje.', 'Da outra vez, foi aqui que acabou. {cap} finca a mão no chão e levanta.'],
+    sonho: ['{cap} contou ao bando aonde queria chegar. Não é aqui. As pernas entendem antes da cabeça.', 'Tudo escurece, menos uma coisa que {cap} prometeu em voz alta. {cap} fica de pé.']
+  },
+  stepIn: ['{who} não esperou ninguém chamar. O golpe que era de {cap} encontra {who} no meio.', 'Alguém grita o nome de {who}, tarde demais: {who} já está entre {foe} e {cap}.'],
+  lesson: ['O corpo dói, mas uma coisa ficou: o jeito como {foe} fazia aquilo. {cap} quer entender por quê.', '{cap} repassa a luta na cabeça até sobrar um movimento só. Dá para aprender com isso, sem copiar.'],
+  practice: ['{cap} erra o tempo e recomeça. Já erra menos que da outra vez.', '{cap} faz devagar o que quer fazer depressa um dia.', 'Quem passa vê {cap} parado, de olho fechado, e não entende que aquilo é treino.'],
+  learned: ['Um dia o corpo faz sozinho, e {cap} só repara depois. Não é o jeito de {foe}. É outro.', 'Não tem hora marcada. {cap} repete o movimento de sempre, e desta vez ele é seu.']
+});
+
+/**
  * Navio contra navio (ADR 0027). Só existe com navio próprio em alto-mar: a cada rodada os canhões dos dois lados falam.
  * foeHull: o que o casco inimigo aguenta; foeShot: o que ele tira por salva; ours: a nossa salva (base e por nível dos canhões), vezes o
  * estado deles; aimMult: o capitão que gasta a vez comandando os canhões; partMult: dano em velas e canhões, que são mais leves.
