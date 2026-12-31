@@ -3853,7 +3853,7 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 2. **Válter**, guia de gelo. Quer comprar botas novas com cravos de ferro pra não escorregar no cais. Segredo: achou uma espada rachada no gelo que faz a mão congelar mesmo dentro da luva e não entregou no mosteiro.
 3. **Cida**, cozinheira de sopa de peixe. Quer pagar o conserto da chaminé que tá jogando fumaça pra dentro do salão. Segredo: abriga no depósito de lenha um espadachim ferido que fugiu de uma briga de honra.
 
-**Com poder.** **Rukia Kuchiki (obra: Bleach)** · Combatente/Espadachim · Reiatsu (estágio 4, lâmina de gelo e kidō de contenção) · rank A. Disciplinada, direta e rigorosa com o dever; congela o chão num piscar se alguém desrespeitar o cemitério ou ameaçar os civis da escadaria.
+**Com poder.** **Sayuri Kanzaki (obra: Bleach)** · Combatente/Espadachim · Reiatsu (estágio 4, lâmina de gelo e kidō de contenção) · rank A. Disciplinada, direta e rigorosa com o dever; congela o chão num piscar se alguém desrespeitar o cemitério ou ameaçar os civis da escadaria.
 
 **Conflito.** Um grupo de mercenários chegou pra roubar uma espada de nome antigo do salão de relíquias e plantou bombas de pólvora na base da escadaria pra distrair os monges. Ajudar a segurar o mosteiro cobra ferida fria e dívida com os ladrões; aproveitar a confusão pra saquear o cais vira caçada de Reiatsu em mar aberto.
 

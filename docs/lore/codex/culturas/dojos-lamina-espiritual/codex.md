@@ -89,7 +89,7 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 | Kengo Shirai | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
 | Makoto Sano | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
 | Saki Murata | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
-| Rukia Kuchiki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
+| Sayuri Kanzaki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
 | Riku Narita | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
 | Renya Komatsu | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grand Line | O capitão mais jovem; dragão de gelo. |
 | Reika Mochizuki | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grand Line | A mais rápida; vive disfarçada de gato. |

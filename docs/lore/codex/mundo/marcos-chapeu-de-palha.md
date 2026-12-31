@@ -12,7 +12,7 @@
 
 ## CHAPEU-03 — O mordomo pirata
 `região: East Blue · coleção: STRAW_HAT_MILESTONES`
-**Resultado:** O plano de Kuro contra a vila falha; Bartolomeu Teles entra e o bando ganha o primeiro navio.
+**Resultado:** O plano de Osvaldo Pena contra a vila falha; Bartolomeu Teles entra e o bando ganha o primeiro navio.
 <!-- dados: {"_col":"STRAW_HAT_MILESTONES","_ord":2,"n":3,"title":"O mordomo pirata","region":"East Blue","outcome":"§Resultado"} -->
 
 ## CHAPEU-04 — O restaurante no mar

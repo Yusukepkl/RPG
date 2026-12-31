@@ -7,7 +7,7 @@
 - Um evento raro no **South Blue** movido por luto e engano de mercenários, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras do Refúgio e da cultura na região-base certa.
 - Nenhum evento repete Gerson Valadares no East Blue, usa marcos do Chapéu de Palha ou entrega segredos dos arcos 2 a 5.
-- O capitão entra por encontro no cais, boato de estalagem ou nota curta no jornal do oceano.
+- O capitão entra quando um refúgio pede abrigo, um caçador de despertos aparece no porto ou uma tempestade magnética prende o navio no atol.
 - Todo evento oferece três caminhos com risco e preço concretos, sem decidir pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda acolhimento nos refúgios, ação de caçadores de despertos, rotas seguras e manchetes.
 - Ranks respeitam o teto de cada mar: **E–C** no East Blue, **D–B** no South Blue, **B–A** na Ilha dos Homens-Peixe, **B–S** na Grand Line e **A–SSS** no Novo Mundo.
@@ -43,7 +43,7 @@
 ## Local 3 — Feira aberta no Refúgio
 **Escopo:** Local · **Região:** Grand Line — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Noturno** (rank A) e **Homem de Gelo** (rank B), com apoio de **Davi Cardoso** (`NPC-013`), montaram uma feira aberta de frutas e artesanato no cais para mostrar aos pescadores vizinhos que os jovens despertos não são monstros. Três agitadores pagos por caçadores (rank B) misturam pó de coceira e boatos de veneno nas barracas para causar pânico.
+**Envolvidos:** **Noturno** (rank A) e **Bruno Geada** (rank B), com apoio de **Davi Cardoso** (`NPC-013`), montaram uma feira aberta de frutas e artesanato no cais para mostrar aos pescadores vizinhos que os jovens despertos não são monstros. Três agitadores pagos por caçadores (rank B) misturam pó de coceira e boatos de veneno nas barracas para causar pânico.
 
 **Como chega ao capitão:** Encontro no píer enfeitado: esculturas de gelo refrescam sucos na praça enquanto um sujeito de capuz rasga um saco de farinha gritando que "a comida está contaminada".
 
@@ -90,8 +90,8 @@
 **Como chega ao capitão:** Encontro na rua de terra batida: um homem baixo, peludo e mal-humorado acende um charuto no balcão sem olhar para trás, enquanto seis mercenários engatilham bestas na calçada.
 
 **Três caminhos:**
-- **Avisar o líder dos mercenários que erraram de homem antes do primeiro tiro:** risco de o chefe irritado empurrar o capitão para fora da rua; preço em tensão curta (Logan não pede ajuda nem paga nada).
+- **Avisar o líder dos mercenários que erraram de homem antes do primeiro tiro:** risco de o chefe irritado empurrar o capitão para fora da rua; preço em tensão curta (Bento Arruda não pede ajuda nem paga nada).
 - **Tirar a dona da taverna e os copos caros de perto do balcão:** risco de esbarrar num mercenário nervoso na porta; preço em perder tempo de almoço, mas evitar que o lugar acabe em cinzas.
 - **Ficar quieto na mesa do fundo e assistir de longe:** risco de uma cadeira voar perto da cabeça; preço em sair sem ganho nenhum, só com boa história para contar no próximo cais.
 
-**Consequências:** Ajudar a corrigir o engano evita sangue e deixa o boato seco sobre "um velho de garras que bebeu de graça por respeito". Atrapalhar termina com seis bestas cortadas em tiras em segundos e manchete assustada no South Blue. Ignorar encerra tudo rápido: os mercenários fogem sem armas e Logan zarpa antes da noite.
+**Consequências:** Ajudar a corrigir o engano evita sangue e deixa o boato seco sobre "um velho de garras que bebeu de graça por respeito". Atrapalhar termina com seis bestas cortadas em tiras em segundos e manchete assustada no South Blue. Ignorar encerra tudo rápido: os mercenários fogem sem armas e Bento Arruda zarpa antes da noite.

@@ -3080,13 +3080,13 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 **Gente comum.**
 
-1. **Gastão Borba Gastão Borba / Pinguim (obra: DC)**, civil (dono de clube e chefe do crime). Quer abocanhar o último píer livre de contrabando sem chamar atenção do morcego. Segredo: negocia rotas paralelas com corretores da Grand Line usando caixas de peixe congelado.
+1. **Gastão Borba (obra: DC)**, civil (dono de clube e chefe do crime). Quer abocanhar o último píer livre de contrabando sem chamar atenção do morcego. Segredo: negocia rotas paralelas com corretores da Grand Line usando caixas de peixe congelado.
 2. **Eustáquio Rangel (obra: DC)**, civil (mordomo). Quer convencer o patrão a dormir pelo menos quatro horas seguidas e deixar as costelas fecharem. Segredo: compra fio cirúrgico e pólvora fina no porto usando nomes diferentes toda quinzena.
-3. **Marta**, garçonete do clube do cais. Quer pagar a passagem pra sair da ilha com a irmã mais nova. Segredo: ouviu o Pinguim marcar a entrega de um cofre roubado na doca 9 na próxima maré cheia.
+3. **Marta**, garçonete do clube do cais. Quer pagar a passagem pra sair da ilha com a irmã mais nova. Segredo: ouviu o Gastão Borba marcar a entrega de um cofre roubado na doca 9 na próxima maré cheia.
 
-**Com poder.** **Selina Noemi Veloso / Noemi Veloso (obra: DC)** · Vigia/Ladra · Arsenal do Vigilante (estágio 3, chicote, garras de escalada e infiltração) · rank B. Rouba só de quem pode sangrar e tem código próprio; nunca fecha acordo onde ela seja a isca.
+**Com poder.** **Noemi Veloso (obra: DC)** · Vigia/Ladra · Arsenal do Vigilante (estágio 3, chicote, garras de escalada e infiltração) · rank B. Rouba só de quem pode sangrar e tem código próprio; nunca fecha acordo onde ela seja a isca.
 
-**Conflito.** Um carregamento de remédios destinado ao bairro das docas foi desviado pro porão do clube do Pinguim pra ser revendido pelo triplo. Roubar de volta exige invadir um galpão cheio de capangas armados; delatar à polícia só faz a caixa sumir antes do amanhecer.
+**Conflito.** Um carregamento de remédios destinado ao bairro das docas foi desviado pro porão do clube do Gastão Borba pra ser revendido pelo triplo. Roubar de volta exige invadir um galpão cheio de capangas armados; delatar à polícia só faz a caixa sumir antes do amanhecer.
 
 **Boato no porto.** Ninguém rouba banco na Baía da Gárgula depois da meia-noite — dizem que uma sombra de capa quebra braço de capitão de cartel sem disparar um tiro e nunca sai da cidade pra resolver briga de pirata de fora.
 **História (lore nova):**
@@ -3113,7 +3113,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 **Gente comum.**
 
-1. **Sargento Raul**, arquivista da delegacia. Quer terminar o turno vivo sem precisar aceitar envelope de cartel. Segredo: copia os relatórios de roubo químico e entrega direto nas mãos de Jim Gordon no cais.
+1. **Sargento Raul**, arquivista da delegacia. Quer terminar o turno vivo sem precisar aceitar envelope de cartel. Segredo: copia os relatórios de roubo químico e entrega direto nas mãos de Gaspar Godinho no cais.
 2. **Vera**, operária de tinturaria. Quer fechar a fábrica velha antes que a água do poço mate mais criança no bairro. Segredo: viu homens pintados entrarem no depósito de cloro de madrugada e fingiu não ver pra proteger o filho.
 3. **Chico Lata**, sucateiro de tambor. Quer juntar prata pra comprar um barco limpo. Segredo: vendeu vinte tambores vazios sem perguntar por que o comprador não parava de rir.
 
@@ -3121,7 +3121,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 **Conflito.** Três barcaças de água potável foram minadas com cilindros de gás no meio do canal, e o sabotador exige que o chefe da guarda solte dois presos na praça antes de a maré virar. Desarmar no barco arrisca explosão e veneno; ceder abre precedente pra cidade inteira virar refém.
 
-**Boato no porto.** Uma ex-médica de marreta enorme passou pelo cais procurando o chefe do caos — e o único guarda honesto do porto, Jim Gordon, anda montando cerco sem avisar os próprios superiores.
+**Boato no porto.** Uma ex-médica de marreta enorme passou pelo cais procurando o chefe do caos — e o único guarda honesto do porto, Gaspar Godinho, anda montando cerco sem avisar os próprios superiores.
 **História (lore nova):**
 **Origem:** Surgiu como depósito de tinta, óleo e gás separado da Baía da Gárgula depois que dois incêndios assustaram os sobrados ricos.
 **Dois casos antigos:** Há duas gerações, um vazamento tingiu a água da enseada de cores oleosas por uma estação inteira. Tempos depois, acendedores de lampião e estivadores levantaram barricadas para impedir o fechamento dos postos de trabalho no lado leste.

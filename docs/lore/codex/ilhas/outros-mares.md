@@ -584,7 +584,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Laki**, batedora jovem. Quer convencer os guerreiros a não se matarem usando Dials proibidos antes da hora certa. Segredo: mantém contato secreto com um comerciante da Praia dos Anjos pra conseguir remédio pros feridos.
 3. **Velho Tambo**, guardião das crônicas. Quer que o sino ancestral volte a tocar antes de ele fechar os olhos. Segredo: sabe que o pacto original das ruínas falava de amizade com marinheiros de baixo, não de ódio cego.
 
-**Com poder.** **Wyper (obra: One Piece; chefe guerreiro do povo das ruínas)** · Combatente/Atirador · Haki (estágio 3, Armamento e leitura de combate) · Equipamento: Dial de Rejeição e bazuca de ar · rank A. Guerreiro implacável que aceita rasgar o próprio ombro no recuo do Dial de Rejeição se isso derrubar um inimigo mais forte; respeita apenas coragem provada cara a cara.
+**Com poder.** **Aruã (obra: One Piece; chefe guerreiro do povo das ruínas)** · Combatente/Atirador · Haki (estágio 3, Armamento e leitura de combate) · Equipamento: Dial de Rejeição e bazuca de ar · rank A. Guerreiro implacável que aceita rasgar o próprio ombro no recuo do Dial de Rejeição se isso derrubar um inimigo mais forte; respeita apenas coragem provada cara a cara.
 
 **Conflito.** Os guerreiros capturaram um batedor ferido da Praia dos Anjos achando que ele era espião do tirano do jardim, enquanto a floresta já solta faíscas de ataque. Mediar a soltura exige provar valor num desafio físico diante do chefe sob risco real de fratura; deixar os guerreiros executarem o prisioneiro garante aliança rápida contra o topo, mas acende guerra civil entre os dois povos do céu.
 
@@ -917,7 +917,7 @@ Códex: `ANT-04`, `EVT-003`
 
 **Com poder.** **Gorrão (obra: Berserk)** · — (apóstolo) · Energia Amaldiçoada (estágio 5, corpo de apóstolo: força titânica, regeneração brutal e forma bestial alada) · rank SS. Guerreiro imortal de sede de batalha pura que despreza covardes e massacres sem graça; respeita apenas quem levanta a arma contra ele sem recuar e costuma deixar fracos irem embora se não atrapalharem sua espera.
 
-**Conflito.** Um desmoronamento na galeria três bloqueou o carregamento de ferro consagrado da Cidadela e o barulho das explosões atraiu o olhar entediado do apóstolo no topo do penhasco. Resgatar os mineiros e tirar o minério exige trabalho rápido sob pressão e risco de precisar segurar um teste de força brutal contra Zodd; abandonar a galeria salva a tripulação inteira, mas deixa os defensores de GL-013 sem munição consagrada pro próximo turno.
+**Conflito.** Um desmoronamento na galeria três bloqueou o carregamento de ferro consagrado da Cidadela e o barulho das explosões atraiu o olhar entediado do apóstolo no topo do penhasco. Resgatar os mineiros e tirar o minério exige trabalho rápido sob pressão e risco de precisar segurar um teste de força brutal contra Tauro; abandonar a galeria salva a tripulação inteira, mas deixa os defensores de GL-013 sem munição consagrada pro próximo turno.
 
 **Boato no porto.** Ferreiros velhos dizem que, se você temperar uma lâmina aqui sem tremer enquanto o rugido do penhasco sacode as janelas, ela nunca quebra na hora H.
 **História (lore nova):**
@@ -941,7 +941,7 @@ Códex: `ORG-004`
 
 **Poder dominante.** Portos de Detetives & Cartéis Sombrios, no ramo do ocultismo (DC / Vertigo — contratos de mercenários, preparo tático extremo, sal consagrado e artefatos de contenção). É o ponto de informação cinzenta do setor, onde mapas de descida, segredos de entidades e contratos de resgate mudam de mão em silêncio.
 
-**Quem manda.** Não há governo oficial; quem dita o respeito na estalagem do farol é quem paga melhor ou sobrevive mais tempo — atualmente sob a sombra fria do Evandro Macedo, Slade Evandro Macedo.
+**Quem manda.** Não há governo oficial; quem dita o respeito na estalagem do farol é quem paga melhor ou sobrevive mais tempo — atualmente sob a sombra fria do Evandro Macedo, Evandro Macedo.
 
 **Gente comum.**
 
@@ -949,9 +949,9 @@ Códex: `ORG-004`
 2. **Cíntia da Cera**, fabricante de velas de barreira. Quer conseguir cera de abelha pura do Paraíso pra fazer pavios que não apaguem no vento frio. Segredo: descobriu um código escondido nas marcas deixadas por mercenários no pé do farol.
 3. **Renato**, garçom de olho fechado. Quer limpar as mesas sem ouvir o nome de quem vai morrer amanhã. Segredo: guarda uma chave de cofre deixada por um exorcista que desceu pela fenda e nunca voltou.
 
-**Com poder.** **Evandro Macedo / Slade Evandro Macedo (obra: DC)** · Combatente/Mercenário · Arsenal do Vigilante (estágio 4, soro de guerra aprimorado, lâmina tratada contra maldição e leitura estratégica letal) · rank S. Mercenário metódico que já estudou a fraqueza da tripulação antes mesmo de o navio terminar de atracar; cumpre contrato até o fim, mas aceita acordo se o custo de cumprir o antigo ficar mais alto que o lucro.
+**Com poder.** **Evandro Macedo (obra: DC)** · Combatente/Mercenário · Arsenal do Vigilante (estágio 4, soro de guerra aprimorado, lâmina tratada contra maldição e leitura estratégica letal) · rank S. Mercenário metódico que já estudou a fraqueza da tripulação antes mesmo de o navio terminar de atracar; cumpre contrato até o fim, mas aceita acordo se o custo de cumprir o antigo ficar mais alto que o lucro.
 
-**Conflito.** Slade foi contratado pra interceptar os arquivos do Dr. Augusto que mostram um ponto fraco na vigilância da Cidadela, bem quando a tripulação precisa daqueles mesmos registros pra planejar uma travessia segura. Enfrentar o mercenário numa emboscada preparada no farol arrisca ferimentos severos e perda de equipamento; oferecer uma troca de informação ou pagamento pesado evita o duelo letal, mas entrega alavanca perigosa na mão de um assassino profissional.
+**Conflito.** Evandro foi contratado pra interceptar os arquivos do Dr. Augusto que mostram um ponto fraco na vigilância da Cidadela, bem quando a tripulação precisa daqueles mesmos registros pra planejar uma travessia segura. Enfrentar o mercenário numa emboscada preparada no farol arrisca ferimentos severos e perda de equipamento; oferecer uma troca de informação ou pagamento pesado evita o duelo letal, mas entrega alavanca perigosa na mão de um assassino profissional.
 
 **Boato no porto.** No balcão do farol, dizem que lá embaixo da fenda existe um cais de obsidiana onde barqueiros aceitam dívida jurada no lugar de berries — e cobram com juros que passam de pai pra filho.
 **História (lore nova):**

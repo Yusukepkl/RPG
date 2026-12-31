@@ -3579,7 +3579,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** O chão da Arena de Ferro ainda exibe sulcos cruzados onde lâminas antigas rasgaram a chapa.
 **Discordância:** Os duelistas chamam a arena de prova suprema de honra; os barqueiros de suprimento dizem que é só barulho que atrapalha o frete.
 **Ditado local:** "Pétala cai leve, mas ferro aqui cobra pesado."
-**Subcultura:** Grandes Casas Kuchiki e Shihouin
+**Subcultura:** Grandes Casas Kanzaki e Shirasaka
 **Clima:** Sol suave filtrando pétalas sobre pátios fechados de pedra escura
 **Vizinhos e rotas:** Fortaleza estratégica do Novo Mundo ligada a Seireitei
 **Rivalidades:** Oficiais jovens contestam o peso excessivo da etiqueta nobre na arena

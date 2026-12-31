@@ -33,15 +33,15 @@
 | 02 | Ilha de Sal-Frio | East Blue | Corsários | Tenente Marisa Corrêa (C) | LOC-001 |
 | 03 | Baía dos Cascos Mortos | East Blue | Corsários | Juno Faísca (C) | LOC-012 |
 | 04 | Vila do Laranjal (Costa do Circo Vermelho) | East Blue | Corsários | Félix Palheta (C) |  |
-| 05 | Encosta de Syrup | East Blue | Corsários | Kuro (C) |  |
+| 05 | Encosta de Syrup | East Blue | Corsários | Osvaldo Pena (C) |  |
 | 06 | Ilhota do Casco de Tartaruga | East Blue | Ki | Ramiro Freitas (C) |  |
 | 07 | Porto do Sino Dourado | East Blue | Ki | Débora Balbino (C) |  |
-| 08 | Atol da Maré Rasa | East Blue | Despertos | Jubileu (D) |  |
+| 08 | Atol da Maré Rasa | East Blue | Despertos | Jussara Lima (D) |  |
 | 09 | Ilha das Lanternas Molhadas | East Blue | Lâmina Espiritual | Tatsuo Hori (C) |  |
 | 10 | Ilha da Balança Torta | East Blue | Caçadores | Rui Galvão (C) |  |
 | 11 | Porto de Cobre | West Blue | Detetives | Sombra do Cais (B) | LOC-002 |
 | 12 | Oásis de Marfim | West Blue | Alquimia | Mateus Lins (C) | LOC-011 |
-| 13 | Baía da Gárgula | West Blue | Detetives | Selina Noemi Veloso / Noemi Veloso (B) |  |
+| 13 | Baía da Gárgula | West Blue | Detetives | Noemi Veloso (B) |  |
 | 14 | Ilha do Gasômetro | West Blue | Detetives | Osório Barroso (B) |  |
 | 15 | Porto das Tiras de Papel | West Blue | Conventos | Rina Ozawa (C) |  |
 | 16 | Cais do Boneco de Pedra | West Blue | Conventos | Gorobei (C) |  |
@@ -76,7 +76,7 @@
 | 45 | Reino das Dunas de Areia Viva | Grand Line | Clãs de Selos | Nabil Darwish (S) |  |
 | 46 | Cidade das Águas e dos Estaleiros | Grand Line | Corsários | Breno Cavalcante (B) |  |
 | 47 | Torre do Truque e das Correntes | Grand Line | Caçadores | Estêvão Matos (A) |  |
-| 48 | Mosteiro da Geada de Verão | Grand Line | Lâmina Espiritual | Rukia Kuchiki (A) |  |
+| 48 | Mosteiro da Geada de Verão | Grand Line | Lâmina Espiritual | Sayuri Kanzaki (A) |  |
 | 49 | Encosta da Chama e do Veneno | Grand Line | Respiração | Gonçalo Lareira (S) |  |
 | 50 | Arquipélago dos Mangues de Resina | Grand Line | Corsários | Lúcio Alencar (S) |  |
 | 51 | Porto das Bolhas Duplas (Entrada do Reino) | Ilha dos Homens-Peixe e recifes abissais | Corsários | Damião Sarmento (A) |  |
@@ -93,7 +93,7 @@
 | 62 | Portal das Nuvens Altas (Estação do Mar Branco) | Ilhas do Céu | Corsários | Inspetor-Guarda Kiro Alado (B) |  |
 | 63 | Praia dos Anjos | Ilhas do Céu | Corsários | Capitão da Patrulha Branca McKinley (B) |  |
 | 64 | Jardim Superior da Terra Real | Ilhas do Céu | Corsários | Teobaldo Cordeiro (S) |  |
-| 65 | Vila dos Guerreiros das Ruínas de Ouro | Ilhas do Céu | Corsários | Wyper (A) |  |
+| 65 | Vila dos Guerreiros das Ruínas de Ouro | Ilhas do Céu | Corsários | Aruã (A) |  |
 | 66 | Torre do Vazio e do Templo Celeste | Ilhas do Céu | Ki | Zaren (SS) |  |
 | 67 | Ilha-Nuvem da Tormenta de Vento (Ateliê dos Dials) | Ilhas do Céu | Corsários | Mestre-Artífice Soren Vento-Seco (A) |  |
 | 68 | Mirante das Pedras Flutuantes | Ilhas do Céu | Ki | Mestre Hakuji do Ar Fino (A) |  |
@@ -115,7 +115,7 @@
 | 84 | Ilhota da Fornalha Solar (Bastião das Glicínias Negras) | Portal do Inferno | Respiração | Renato Remanso (S) |  |
 | 85 | Rocha do Sino de Cinza | Portal do Inferno | Lâmina Espiritual | Mestre Gen Shirasagi (S) |  |
 | 86 | Plataforma do Ferro Consagrado (Penhasco da Mina) | Portal do Inferno | Ferro Negro | Gorrão (SS) |  |
-| 87 | Ilha do Farol de Sal e Cera | Portal do Inferno | Detetives | Evandro Macedo / Slade Evandro Macedo (S) |  |
+| 87 | Ilha do Farol de Sal e Cera | Portal do Inferno | Detetives | Evandro Macedo (S) |  |
 | 88 | Recife da Troca Proibida | Portal do Inferno | Alquimia | Samir Haddad (S) |  |
 | 89 | Torre do Trevo Rachado (Posto de Anti-Magia) | Portal do Inferno | Grimórios | Cadu Rebite (S) |  |
 | 90 | Cais do Retorno Sem Nome (Rochedo da Descida Final) | Portal do Inferno | Ferro Negro | Comandante-Sentinela Álvaro "Mão-de-Bruma" Neves (SS) |  |
@@ -159,14 +159,14 @@ Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dial
 |---|---|
 | 01 | A Tenente Marisa saiu daqui (no códex ela é de Sal-Frio); entrou o Sargento Jairo Pimentel (D). Saiu a dica do Tobias Caldas. O boato do "Lavender" virou um navio de casco negro sem nome que a maré devolve. |
 | 02 | Marisa (`NPC-004`) passa a ser a pessoa com poder de Sal-Frio; o conflito puxa a Inspeção Extraordinária (`EVT-001`) e o boato cita Caio Valença comprando páginas. |
-| 04, 05 | Félix Palheta e Kuro ganharam nota do marco do Chapéu de Palha (2 e 3). |
+| 04, 05 | Félix Palheta e Osvaldo Pena ganharam nota do marco do Chapéu de Palha (2 e 3). |
 | 07 | O boato do Léo Castilho virou lenda de um torneio antigo. |
 | 10 | Saiu "Fantasma das Chamas". |
 | 11, 42, 43, 71 | Nomes de organização acertados pelo códex (`ORG-001`, `ORG-004`, `ORG-006`, `ORG-008`); a 71 ganhou `EVT-010`. |
 | 18, 77, 79 | Anacronismos: "boleto", "ônibus", "100%". |
 | 21 | Renzo (`sn-02`) saiu; entrou Shiro Takeda (C). O conflito liga a Gruta Koryo (`EVT-003`) e Kuroda (`ANT-04`); Kaori "já não luta". |
 | 24, 34, 36 | Boatos de Fornalha do Sul, Gonçalo Lareira e Hohenheim ficaram distantes ou no passado. |
-| 26 | "deserto" virou "desertor"; o boato de Zodd chega pela Fenda Rubra. |
+| 26 | "deserto" virou "desertor"; o boato de Tauro chega pela Fenda Rubra. |
 | 28 | Riven (`sn-01`) saiu; entrou a Mestra Akemi Sōda (B). |
 | 39 | Alec Draven (`sn-08`) saiu; entrou Lívia Arantes (C). O boato diz que Alec tirou daqui o nome do bando. |
 | 40 | Tessa Brasa ficou em estágio 2, rank C. |
@@ -176,9 +176,9 @@ Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dial
 | 52 | Kaelen Arraia virou Ostin Arraia (Kaelen era nome de trava antiga). |
 | 55 | Naiara (`sn-09`) saiu; entrou Iara Fundo-Claro (B, Especialista/Resgatista). As sereias ficaram no boato. |
 | 59 | Hélio Sato virou Hélio "Corvo-d'Água" Amaral. |
-| 62–69 | Céu: Haki/Mantra padronizado, Dials como equipamento, Wyper com o nome da obra. |
+| 62–69 | Céu: Haki/Mantra padronizado, Dials como equipamento, Aruã com o nome da obra. |
 | 70 | Raiden virou Vigia/Sentinela. |
-| 78, 83, 84, 86, 87, 89, 92, 95, 96, 98, 99, 100 | Afinidades corrigidas (Benedito Sino, Daisuke Taniguchi, Renato Remanso, Zodd, Slade, Cadu Rebite, Malcor, Malphas e outros). |
+| 78, 83, 84, 86, 87, 89, 92, 95, 96, 98, 99, 100 | Afinidades corrigidas (Benedito Sino, Daisuke Taniguchi, Renato Remanso, Tauro, Evandro, Cadu Rebite, Malcor, Malphas e outros). |
 | 80 | Saiu "extraterrestre" e "planetária"; o torneio é no East Blue. |
 | 81 | Íris foi para "Quem manda"; o lugar de gente comum ficou com Seu Joaquim. |
 | 83, 84 | "Novo Mundo" virou "Grand Line" (são ilhas do Portal). |
@@ -189,7 +189,7 @@ Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dial
 | 100 | O Campanário bate com `EVT-006`; saiu a menção a "Dia 1". |
 ## Gente nova para o banco de NPCs (Pacote N)
 
-- **Personagens das obras que o atlas usa e o catálogo ainda não tem:** Boodle, Kaya, Merry, Cebolinha, Tazuna, Inari, Erica, Pinako, Sig, Kotetsu, Shyarly, Pappag, Keimi, Amazon, Conis, Pagaya, McKinley, Aisa, Laki, Wyper, Sr. Popo, Jorel, Karin, Zebro e Haganezuka-filho. Entram em `personagens-das-obras.md` com a região da ilha deles.
+- **Personagens das obras que o atlas usa e o catálogo ainda não tem:** Boodle, Kaya, Merry, Cebolinha, Tazuna, Inari, Erica, Pinako, Sig, Kotetsu, Shyarly, Pappag, Keimi, Amazon, Conis, Pagaya, McKinley, Aisa, Laki, Aruã, Sr. Popo, Jorel, Karin, Zebro e Haganezuka-filho. Entram em `personagens-das-obras.md` com a região da ilha deles.
 - **Pessoas com poder originais:** 36 criadas para o atlas. Mais 300 civis com desejo e segredo, prontos para o banco de civis.
 - Das 100 pessoas com poder, 52 vêm das obras, 36 são originais e 12 já estão no códex.
 ## Pendências para a auditoria

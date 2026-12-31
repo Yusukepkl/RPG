@@ -13,13 +13,13 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Legado hoje:** Nasceu a desconfiança profunda entre cidadãos comuns e autoridade comprada.
 **Fonte:** dc.fandom.com/wiki/Gotham_City
 
-## DET-HIS-02 — A Aliança Silenciosa de Gordon e do Vigilante
+## DET-HIS-02 — A Aliança Silenciosa de Godinho e do Vigilante
 `cultura: Portos de Detetives (DC / Vertigo) · era: era-02 · coleção: DETETIVES_HISTORIA`
 **Era:** era-02
 **Resumo:** Após anos de crime aberto, um inspetor teimoso aceitou trocar pistas no telhado com uma figura mascarada.
 **Guerras e viradas:** Juntos desmontaram esquemas de propina e prenderam chefes antes intocáveis.
 **Quedas e cicatrizes:** A reação dos cartéis encheu os becos de sabotadores e mercenários.
-**Figuras marcantes:** Ricardo Montenegro, Jim Gordon e Eustáquio Rangel.
+**Figuras marcantes:** Ricardo Montenegro, Gaspar Godinho e Eustáquio Rangel.
 **Legado hoje:** Surgiu a cultura dos detetives independentes apoiados em preparo frio e cinto tático.
 **Fonte:** dc.fandom.com/wiki/Ricardo Montenegro_(Ricardo Montenegro_Wayne)
 
@@ -39,7 +39,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Discípulos de esgrima, acrobacia e arco levaram a mesma vigilância urbana para Blüdhaven e Star City.
 **Guerras e viradas:** O cerco a sindicatos de tráfico uniu detetives urbanos a arqueiros e investigadores independentes.
 **Quedas e cicatrizes:** A luta contra o cartel espalhou ferimentos sérios e rivalidades antigas.
-**Figuras marcantes:** Felipe Torres, Renata Borges, Mauro Mendes e Oliver Queen.
+**Figuras marcantes:** Felipe Torres, Renata Borges, Mauro Mendes e Sandro Vianna.
 **Legado hoje:** A família de vigilantes multiplicou rotas seguras para testemunhas e vítimas.
 **Fonte:** dc.fandom.com/wiki/Batfamily
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje as cidades de neblina seguem equilibradas por poucos guardas honestos, vigilantes atentos e acordos frágeis.
 **Guerras e viradas:** Ocultistas em Soho continuam avisando marujos contra contratos de sangue perto do Portal.
 **Quedas e cicatrizes:** Cartéis se refazem devagar sempre procurando um porto desatento.
-**Figuras marcantes:** Ricardo Montenegro, Jim Gordon, Batgirl, Asa Noturna, Sandro Vianna e Constantine.
+**Figuras marcantes:** Ricardo Montenegro, Gaspar Godinho, Batgirl, Asa Noturna, Sandro Vianna e Constantine.
 **Legado hoje:** Toda doca escura ainda guarda pista valiosa para quem olha duas vezes.
 **Fonte:** dc.fandom.com/wiki/DC_Comics

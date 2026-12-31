@@ -371,7 +371,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-yajirobe — Guto Salgueiro
-`original: sim · mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Base de Muriti (Pilar Alto) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Base de Muriti (Pilar Alto)
 **Facção:** Vigias do Telhado do Vento
@@ -385,7 +385,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-korin — Muriti
-`original: sim · mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS · raça: TKI-RAC-06`
+`original: sim · mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Base de Muriti (Pilar Alto) · coleção: KI_PERSONAGENS · raça: TKI-RAC-06`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Base de Muriti (Pilar Alto)
 **Facção:** Vigias do Telhado do Vento
