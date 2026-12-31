@@ -80,6 +80,11 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Prazo de cenas no arco 1, convites automáticos para o bando pequeno e a regra que punha o cartaz do capitão sempre acima.
 - Culpa que aparecia sem prova.
 
+**Pequenos updates**
+- O jogo no iPhone podia juntar um arquivo novo com outro antigo guardado no aparelho e quebrar a cena ("Can't find
+  variable: DEAL_RULES"). Agora cada arquivo do jogo publicado leva a versão do próprio conteúdo, a página não fica guardada, e
+  um teste abre o jogo montado no motor do Safari a cada PR.
+
 ---
 
 ## 0.13.0, 29 de dezembro de 2026
