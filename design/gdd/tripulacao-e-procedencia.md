@@ -36,7 +36,7 @@ A tensão com o capitão cai 1 por cena.
 Em formação (0): peso 1. Firme (4 treinos): 1,1. Afiado (10 treinos): 1,2.
 
 ## Convívio
-Em 45% das cenas, com duas pessoas livres, um momento a dois muda a relação e entra em "Vida entre eles".
+Em toda cena com duas pessoas livres, um momento a dois muda a relação e entra em "Vida entre eles".
 
 ## Procedência
 Compra e tesouro nascem confirmados. Saque, mar, achado e Mercado Negro nascem como boato, e o mercador paga 90%

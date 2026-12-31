@@ -47,6 +47,23 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Cara nova de jogo de celular: rodapé com Mapa, Bando, Aventura, Diário e Capitão; menu com som, busca, Códex e opções;
   cena com imagem no topo, narração em papel claro e escolhas em botões grandes; criação em quatro passos; Mapa com
   atalhos no lugar dos blocos empilhados; Bando em cartas; letras Lilita One e Nunito (PR 340).
+- Tripulante que cresce: cada um tem rank, caminho e estágio que sobem devagar por treino, luta e feito, com os mesmos muros do
+  capitão. O mais forte ensina quem sabe menos, uma escola de ilha abre um segundo caminho depois de semanas, e o Haki só acorda sob
+  pressão, um tipo de cada vez.
+- Fruta do Diabo achada na história, rara, com escolha na cena: alguém confia e come, perdendo o mar para sempre, ou ela é vendida ou jogada fora.
+- Gente forte pede prova ou favor antes de entrar no bando, e alguns recusam.
+- Vida a bordo: cada tripulante tem passado e sonho, contados aos poucos na fogueira. Ajudar o sonho aproxima; o do capitão, dito uma vez, combina com uns e
+  bate com outros.
+- Um momento entre dois tripulantes em toda cena, com falas por classe e romance em cinco etapas, só entre adultos. O capitão também pode viver um, se a história levar a isso: é sempre escolha do jogador.
+- Moral baixa cobra: briga, gente que foge no porto e motim, que se responde dividindo, falando ou enfrentando.
+- Quem perde a confiança ou quer outra coisa do mar avisa, se despede e vai; quem saiu em paz escreve e pode voltar.
+- Escala de vigia, cozinha e leme: mão certa ajuda, mão errada estraga. Cozinheiro, médico e carpinteiro contam no dia comum.
+- Navio que cresce: casco, velas e canhões em três níveis, com obra paga em dinheiro, carga e dias de porto. Navio maior só aparece em ocasião marcante.
+- Oito receitas de forja sob encomenda, com material de criatura. Arma que vence cinco lutas ganha nome, junta fama, atrai ladrão e pode quebrar.
+- Tratos que nascem na cena: carga, recado, busca e caça, com prazo. Quem não cumpre perde nome naquela ilha.
+- Comércio entre ilhas: porão com limite, cinco mercadorias baratas onde sobram e caras onde faltam.
+- Criaturas do bestiário para estudar ou caçar, com material e fama; as raras fogem.
+- Mesa de taverna: braço de ferro, cartas e aposta, que se ganham lendo quem está na frente.
 
 **Saiu**
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.

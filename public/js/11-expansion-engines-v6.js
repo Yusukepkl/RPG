@@ -529,6 +529,10 @@
           if (vr && vr.msg) voyageNotes.push(vr.msg);
         }
 
+        // O dia de quem está a bordo: aula, prova e mar (ADR 0023)
+        const crewDay = window.UVP_CREW_ENGINE.stepDay(v.worldSim.day, tx);
+        if (crewDay.length) voyageNotes.push.apply(voyageNotes, crewDay);
+
         // 5. Mundo vivo: facções, bandos rivais, assentos de título, motores sistêmicos
         if (typeof stepLivingWorldDay === 'function') {
           livingDays.push(stepLivingWorldDay(label, tx));
@@ -1197,7 +1201,7 @@
     const set = battleSetting(foeId);
     const f = fightWith(foeId) || { foeId, scene: 0, round: 0, order: null, deaf: [], said: {}, heals: 0, heart: 0, hurt: [], out: {}, lines: [] };
     const G = COMBAT_ROUND.guard;
-    const fresh = { ground: set.ground, goal: set.goal, habit: {}, guard: G.full, open: false, foeGuard: G.full, foeBreath: 100, breaks: 0, beat: 1, intent: 'golpe', call: 0, helped: false, read: 0, used: [], taken: 0 };
+    const fresh = { ground: set.ground, goal: set.goal, habit: {}, guard: G.full, open: false, foeGuard: G.full, foeBreath: 100, breaks: 0, beat: 1, intent: 'golpe', call: 0, helped: false, read: 0, used: [], taken: 0, fought: {} };
     Object.keys(fresh).forEach(k => { if (f[k] === undefined || f[k] === null) f[k] = fresh[k]; });
     f.scene = Number(state.meta.sceneNumber) || 0;
     f.round += 1;
@@ -1251,6 +1255,8 @@
     const foe = getActorVitals(fight.foeId);
     const morale = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 50;
     let healsLeft = C.healsPerFight - fight.heals;
+    const king = standingCrew(fight).some(m => hasHaki(m, 'conquistador')) ? CREW_GROWTH.haki.kingFear : 1;
+    const bodyAway = Boolean(prof && ['intangivel', 'maldito'].includes(prof.body));
     return standingCrew(fight).map(m => {
       const cls = memberClass(m);
       const sub = findCrewClass(cls.subclass);
@@ -1262,12 +1268,12 @@
       const plan = (act, why) => ({ m, act, why, defies: Boolean(deaf && fight.order), rank, part });
       const rolls = [rnd(), rnd(), rnd()];
       if ((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) < C.restBelow) return plan('hesitar', 'Não sobrou fôlego.');
-      const dread = crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order });
+      const dread = crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order }) * king;
       if (order === 'recuar') return plan('recuar', 'O capitão mandou.');
       if (rolls[0] * 100 < dread) return dread >= C.fear.runAt && rolls[1] * 100 < C.fear.runPct ? plan('fugir', 'O medo ganhou.') : plan('hesitar', 'Medo.');
       if (order === 'proteger') return plan('cobrir', 'O capitão mandou.');
       if (fleeing) return plan('recuar', 'O capitão está saindo.');
-      const reaches = !(prof && ['intangivel', 'maldito'].includes(prof.body));
+      const reaches = !bodyAway || (prof.body === 'intangivel' && hasHaki(m, 'armamento'));
       if (order === 'avancar' && part !== 'cura' && reaches) return plan('golpe', 'O capitão mandou.');
       const act = crewRoundChoice({ part, temperament: temper.id, captainPct: hpPct(me), healsLeft, reaches }, rolls[2]);
       if (act === 'tratar') healsLeft -= 1;
@@ -1277,9 +1283,9 @@
 
   /** O elemento de quem do bando bate, contra o do inimigo e no lugar da luta. */
   function crewElementMult(m, ctx) {
-    const path = npcPathOf(m);
-    const el = path ? elementOf(path.element) : null;
-    return el ? elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1) : 1;
+    // Quem tem mais de um elemento usa o que serve melhor.
+    const all = growthElements(m).map(el => elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1));
+    return all.length ? Math.max(...all) : 1;
   }
 
   /**
@@ -1301,10 +1307,11 @@
     const picked = pickOne(unsaid.length ? unsaid : lines, rnd);
     fight.lines = (fight.lines || []).filter(x => unsaid.length || !lines.includes(x)).concat(picked);
     const line = picked.replace('{foe}', fighterName(fight.foeId)).replace('{cap}', captainDisplayName());
+    if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) fight.fought[p.m.id] = (fight.fought[p.m.id] || 0) + 1;
     const rec = { memberId: p.m.id, who: p.m.name, act: p.act, line, why: p.why, defies: p.defies, damage: 0, healed: 0 };
     if (p.act === 'golpe') {
       const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
-        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult;
+        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult;
       rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
       ctx.room -= rec.damage;
       foe.hp -= rec.damage;
@@ -1322,7 +1329,8 @@
   /** O golpe do inimigo pegou num tripulante: ferida de dias, e quem se machuca feio sai da luta. */
   function woundMember(fight, m, foeRank, rnd) {
     const again = fight.hurt.includes(m.id);
-    const bad = again || rankIndex(foeRank) > rankIndex(arcsMemberRank(m));
+    // Quem sente o golpe chegando não leva a primeira pancada em cheio.
+    const bad = again || (rankIndex(foeRank) > rankIndex(arcsMemberRank(m)) && !hasHaki(m, 'observacao'));
     const wound = addInjury(m.name, bad ? 'Golpe feio na briga' : 'Corte de briga', { part: pickOne(['braço', 'costelas', 'perna'], rnd), severity: bad ? 'grave' : 'moderada', cause: 'COMBAT_CREW_HIT' });
     if (!again) fight.hurt.push(m.id);
     if (bad) fight.out[m.id] = 'caido';
@@ -1830,7 +1838,9 @@
       if (goal && out.ended) out.goalEnd = ['derrota', 'recuo'].includes(out.ended) ? loseGoal(goal, day) : winGoal(goal, foeId, foeRank, day);
       if (out.ended && out.ended !== 'derrota') out.mark = leaveMark(fight, rnd);
       stepDying(fight, out, tx);
+      if (out.ended) out.growth = crewAfterFight(fight, out, foeId, foeRank, tx);
       if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
+      if (out.ended) out.port = portAfterFight(foeId, out.ended, foeRank, out.fallen, tx);
 
       out.foe = getActorVitals(foeId);
       out.foeLost = Math.max(0, foeBefore - out.foe.hp);
@@ -2658,6 +2668,7 @@
     applyEventShock,
     destroyPort,
     ensureIslandRecord: (key) => islandEconRecord(key, true),
+    tradeGoods,
     buyInsuranceOrg001,
     runNavalInspection,
     inspectItemForCounterfeit
@@ -2816,6 +2827,13 @@
     repairQuote,
     collectMaterial,
     materialHere,
+    upgradeShip,
+    orderForge,
+    takeForgeOrder,
+    portView,
+    portOffers,
+    portAct,
+    beastLore,
     craftMulticulturalGauntletRecipe,
     evolveGauntlet1of1,
     getState: () => { const v = ensureState(); return v ? v.craft : null; }
@@ -2866,6 +2884,8 @@
     const v = ensureState();
     const name = SHIP_RULES.names[Math.floor(detRand('navio|' + (state.meta.campaignSeed || state.meta.captainName || '')) * SHIP_RULES.names.length)];
     state.meta.shipName = name;
+    // Barco novo com o nome de um antigo não herda a obra dele.
+    if (v.craft.ships) delete v.craft.ships[name];
     v.craft.wear.hull = hull;
     safeLedger('NAVIO', 'O bando tem navio: ' + name + ' (' + how + ', casco ' + hull + '%).');
     recordCauseSafe('SHIP_GAINED', name + ': ' + how, v.worldSim.day, [state.islandCode || ''], ['UVP_VOYAGE_ENGINE']);
@@ -3042,6 +3062,8 @@
         if (it.ok) got.push('no baú: ' + it.item.name + ', rank ' + it.item.tier);
       }
       if (K.finds === 'agua' && state.survivalState) { state.survivalState.water = 100; got.push('barris de água cheios'); }
+      const fruit = K.finds === 'peca' ? findFruit('ruina', here.code + '|' + part.id, tx) : null;
+      if (fruit) got.push('uma Fruta do Diabo: ' + fruit.name + ', rank ' + fruit.rank);
       let who = null;
       if (K.finds === 'gente') {
         const n = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'parte-' + here.code });
@@ -4863,6 +4885,7 @@
   function memberWeight(m) {
     const tuning = crewClassData().tuning;
     if (!m || m.alive === false || m.captured || /morto|falecid/i.test(String(m.status || ''))) return 0;
+    if (!m.isCaptain && atSchool(m)) return 0;
     const injuries = (typeof state !== 'undefined' && state && Array.isArray(state.injuries)) ? state.injuries : [];
     const who = m.isCaptain ? ['Capitão', String(m.name || '')] : [String(m.name || '')];
     const bad = injuries.some(inj => inj && who.includes(String(inj.target || '')) && (inj.severity === 'grave' || inj.permanent));
@@ -4948,6 +4971,7 @@
     });
     mods.injuryHealBonusPerDay = Math.floor(mods.injuryHealBonusPerDay);
     mods.clueBonus = Math.floor(mods.clueBonus);
+    applyShipParts(mods);
     return mods;
   }
 
@@ -4965,6 +4989,9 @@
     const rawCost = typeof cand.cost === 'number' ? cand.cost : (Number(String(cand.cost || '0').replace(/[^\d]/g, '')) || 0);
     const gate = rulesGateCheck('Recrutar ' + cand.name, { actionType: 'RECRUIT', actorId: cand.id, candidate: cand, berriesDelta: rawCost > 0 ? -rawCost : 0, strictCost: rawCost > 0 });
     if (gate && gate.allowed === false) return { ok: false, msg: gate.reason || 'Recrutamento bloqueado pelas regras.', blockedByRule: gate.blockedByRule || 'RULES_GATE' };
+    const joinAs = memberClass(cand);
+    const trial = canJoin(joinAs.classId, joinAs.subclass).ok ? trialGate(cand) : null;
+    if (trial) return trial;
     return runTx('Recrutamento (' + cand.name + ')', ['UVP_CREW_ENGINE', 'UVP_WORLD_SYNC'], (tx) => {
       const maxCrew = Number((state.captainCanon && state.captainCanon.maxCrewIncludingCaptain) || 12) - 1;
       if (state.crew.length >= maxCrew) return { ok: false, msg: 'Tripulação completa (12 contando o capitão).' };
@@ -4981,6 +5008,7 @@
       // Regra do bando: Classe/Subclasse única e no máximo 2 da mesma classe (capitão conta).
       const fit = canJoin(cls.classId, cls.subclass);
       if (!fit.ok) return { ok: false, msg: fit.reason, blockedByRule: fit.code };
+      closeTrial(candidateId);
       state.recruitCandidates.splice(idx, 1);
       if (rawCost > 0) state.meta.berries -= rawCost;
       const age = Number(rc.age || 20);
@@ -4992,6 +5020,7 @@
         joinedDay: (state.worldDay || 1), stamina: 100
       };
       state.crew.push(member);
+      growthSheet(member);
       if (typeof enforceLockedAges === 'function') enforceLockedAges();
       if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
       const label = crewClassText(member);
@@ -5050,7 +5079,7 @@
     const v = ensureState();
     const here = v ? String(v.voyage.currentLocId || '').toUpperCase() : '';
     const islandCode = (state.currentIsland && (state.currentIsland.code || state.currentIsland.locId)) || '';
-    return (state.recruitCandidates || []).filter(c => c && (!c.islandCode || String(c.islandCode).toUpperCase() === here || String(c.islandCode) === String(islandCode)));
+    return (state.recruitCandidates || []).filter(c => c && !candidateRefused(c.id) && (!c.islandCode || String(c.islandCode).toUpperCase() === here || String(c.islandCode) === String(islandCode)));
   }
 
   /** Resumo curto para a narração e para o prompt (só texto; não muda estado). */
@@ -5127,6 +5156,8 @@
       cl.training[key] = before.points + g.training;
       const after = trainingOf(key);
       got.push(after.level > before.level ? 'função sobe para ' + after.label : 'treino ' + after.points + (after.next ? '/' + after.next : ''));
+      const grown = trainMember(member, ctx.tx);
+      if (grown) { names.lesson = grown.lesson; got.push(...grown.told); }
       state.crewTrainings.unshift({ day: livingDay(), scene: ctx.scene, who: member.name, memberId: member.id, text: after.level > before.level ? 'Chegou ao nível ' + after.label + ' na função.' : 'Treinou por conta própria.', level: after.label, points: after.points });
       if (state.crewTrainings.length > CREW_ACT_TUNING.listKept) state.crewTrainings.length = CREW_ACT_TUNING.listKept;
     }
@@ -5197,13 +5228,17 @@
           morale: state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100, fatigue: state.crewMorale ? Number(state.crewMorale.fatigue) || 0 : 0,
           heat: region ? presenceIn(region).reduce((s, p) => s + p.heat, 0) : 0,
           tip: getScaledPrice(T.tipBerries), bet: getScaledPrice(T.betBerries),
-          hurt: Boolean(curableInjury()), trained: trainingOf(m.id).next === null, unknownPiece: Boolean(unknownPiece()),
+          hurt: Boolean(curableInjury()), trained: growthOf(m).lastTrainDay === livingDay(), tx, unknownPiece: Boolean(unknownPiece()),
           tension: crewRelationOf(capName, m.name).tension
         };
         const last = lastOf(m);
         const options = crewFreeActWeights({ classId: cls.classId, subClassId: sub ? sub.id : null, temperament, lastAct: last ? last.actId : null, atSea, stamina, taken: made.map(x => x.actId) }, ctx);
-        if (!options.length) continue;
-        const act = pickWeighted(options, rnd());
+        // Quem comeu a fruta não pesca, e todo mundo treina de vez em quando, seja qual for o ofício.
+        const dry = growthOf(m).fruit ? options.filter(x => x.act.id !== 'pescar') : options;
+        const drill = CREW_FREE_ACTS.find(a => a.id === 'treinar');
+        if (!ctx.trained && stamina > crewActStamina(drill) && !dry.some(x => x.act === drill) && !made.some(x => x.actId === drill.id)) dry.push({ act: drill, weight: 0.5 });
+        if (!dry.length) continue;
+        const act = pickWeighted(dry, rnd());
         const out = applyCrewAct(m, act, ctx, rnd());
         const spent = crewActStamina(act);
         m.stamina = Math.max(0, stamina - spent);
@@ -5214,7 +5249,8 @@
         const place = placeNow();
         const ways = act.action.filter(x => placeFits(x, place));
         const said = ways.length ? ways : act.action;
-        const rec = Object.assign(base, { actId: act.id, mark: act.mark, defies: act.defies, action: fill(said[Math.floor(rnd() * said.length)]), why: act.why, result: out.got.join('; ') || (act.id === 'reclamar' ? 'o bando inteiro ouviu' : 'nada ganho'), cost: cost.join(', ') });
+        const taught = out.names.lesson;
+        const rec = Object.assign(base, { actId: act.id, mark: act.mark, defies: act.defies, action: taught ? pickOne([`Pediu ajuda a ${taught.teacher.name} e passou a tarde repetindo o que ouviu.`, `Treinou com ${taught.teacher.name}, que corrigiu quase tudo.`, `Apanhou de ${taught.teacher.name} até entender o motivo.`], rnd) : fill(said[Math.floor(rnd() * said.length)]), why: act.why, result: out.got.join('; ') || (act.id === 'reclamar' ? 'o bando inteiro ouviu' : 'nada ganho'), cost: cost.join(', ') });
         made.push(rec);
         if (!Array.isArray(m.historyLog)) m.historyLog = [];
         m.historyLog.unshift({ day: rec.day, text: 'Por conta própria: ' + rec.action });
@@ -5223,30 +5259,9 @@
       }
       cl.acts.unshift(...made);
       if (cl.acts.length > T.actsKept) cl.acts.length = T.actsKept;
-      crewLifeMoment(scene);
+      crewLifeMoment(scene, tx);
       return { ok: true, acts: made };
     }).acts || [];
-  }
-
-  /** Convívio: de vez em quando duas pessoas livres dividem um momento, e a relação delas muda. */
-  function crewLifeMoment(scene) {
-    const T = CREW_ACT_TUNING;
-    const free = freeMembers();
-    const rnd = npcRng(livingSeed() + '|convivio|' + scene);
-    if (free.length < 2 || rnd() * 100 >= T.lifePct) return null;
-    const a = free[Math.floor(rnd() * free.length)];
-    const others = free.filter(m => m !== a);
-    const b = others[Math.floor(rnd() * others.length)];
-    const rel = crewRelationOf(a.name, b.name);
-    const morale = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100;
-    const place = placeNow();
-    const pool = CREW_LIFE_SCENES.map(s => Object.assign({}, s, { text: s.text.filter(x => placeFits(x, place)) })).filter(s => s.text.length && rel.affinity >= (s.minAffinity || 0) && morale <= (s.maxMorale || 100));
-    const pick = pool[Math.floor(rnd() * pool.length)];
-    const text = pick.text[Math.floor(rnd() * pick.text.length)].split('{a}').join(a.name).split('{b}').join(b.name);
-    touchCrewRelation(a.name, b.name, { affinity: pick.affinity, tension: pick.tension, note: text });
-    state.crewLifeEvents.unshift({ day: livingDay(), scene, pair: a.name + ' e ' + b.name, cat: pick.cat, text });
-    if (state.crewLifeEvents.length > T.listKept) state.crewLifeEvents.length = T.listKept;
-    return pick.cat;
   }
 
   /** O que a tripulação fez por conta própria numa cena. Só leitura. */
@@ -5261,8 +5276,1631 @@
     return Boolean(cl && cl.watchUntilScene && Number(state.meta && state.meta.sceneNumber) <= cl.watchUntilScene);
   }
 
+  // ---- Quem cresce: rank, caminho, estágio, fruta e Haki de cada tripulante (ADR 0023) ----
+  // Ficha em enginesV6.crewLife.growth[id]. Save antigo não tem a ficha: ela sai do registro da pessoa, sem perder nada.
+
+  /**
+   * Regras do crescimento do tripulante. Tudo anda devagar e passa pelo ritmo da campanha (paceRule).
+   * rankNeed: pontos para sair daquele rank; o último passo pede ainda um feito (vencer, ao lado do bando, alguém do próprio rank para cima).
+   * points/mastery: o que cada coisa rende. even = luta ganha contra alguém do mesmo rank; above = contra alguém acima; below = um rank abaixo.
+   */
+  const CREW_GROWTH = freezeDeep({
+    rankNeed: { E: 12, D: 30, C: 70, B: 150, A: 300, S: 600, SS: 1200 },
+    points: { train: 1, lesson: 2, below: 1, even: 3, above: 5, lost: 1 },
+    mastery: { train: 4, lesson: 7, below: 0, even: 3, above: 6, lost: 1 },
+    stagePct: 0.05, secondPct: 0.03, fruitPct: 0.05, armamentPct: 0.05, maxBonus: 1.25,
+    lessonStamina: 10, lessonAffinity: 1,
+    fruit: {
+      afterDays: 150, pct: { saque: 8, forte: 3, ruina: 3 }, strongRank: 'A',
+      weight: { E: 8, D: 8, C: 7, B: 6, A: 4, S: 2, SS: 1, SSS: 1 },
+      price: { E: 8000, D: 15000, C: 30000, B: 60000, A: 120000, S: 250000, SS: 500000, SSS: 900000 },
+      trust: { impulsivo: 35, curioso: 35, orgulhoso: 45, prudente: 70, reservado: 65 }, trustBase: 55,
+      deckMult: 0.85, overboardPct: 6, saleHeat: 8, envyTension: 5
+    },
+    school: { days: 21, retryDays: 10, minStage: 3 },
+    haki: { need: { observacao: 3, armamento: 4, conquistador: 6 }, restDays: 7, minRank: 'C', kingRank: 'A', kingFoe: 'S', kingFear: 0.6, minRounds: 3 },
+    trial: { minRank: 'C', refuseGap: 2, refusePct: 20, retryDays: 30, workDays: 3, supplies: 15 }
+  });
+  const HAKI_KINDS = freezeDeep({
+    observacao: { label: 'Observação', via: ['VIA-HAK-OBSERVACAO', 'VIA-HAK-DUAS-CORES'], effect: 'Quase nunca leva o golpe em cheio.' },
+    armamento: { label: 'Armamento', via: ['VIA-HAK-ARMAMENTO', 'VIA-HAK-DUAS-CORES'], effect: 'O golpe alcança até corpo que não se deixa tocar.' },
+    conquistador: { label: 'Haki do Rei', via: ['VIA-HAK-CONQUISTADOR'], effect: 'Com essa pessoa de pé, o resto do bando treme menos.' }
+  });
+  const CREW_FIGHT_WON = Object.freeze(['vitoria', 'rendicao', 'fuga_inimigo', 'objetivo']);
+
+  function crewMemberById(id) { return (state.crew || []).find(m => m && String(m.id) === String(id)) || null; }
+
+  /** A ficha de quem ainda não tem uma, tirada do registro da pessoa. Só leitura. */
+  function growthDefault(m) {
+    const rec = findKnownNpc(m.id) || {};
+    const rank = normalizeRankLabel(rec.rank) || 'D';
+    const affinityId = m.affinityId || rec.affinityId || null;
+    const path = affinityId ? npcPathOf(rec.affinityId ? rec : m) : null;
+    const mastery = {};
+    const stage = Number(rec.stage) || npcStageForRank(rank, Boolean(affinityId));
+    if (affinityId) mastery[affinityId] = POWER_STAGES[clamp(stage, 1, POWER_STAGES.length) - 1].xp;
+    const fruit = rec.akumaType ? { name: '', type: rec.akumaType, element: null, rank: null, day: null } : null;
+    if (fruit) mastery.akuma_no_mi = affinityId ? 0 : POWER_STAGES[clamp(stage, 1, POWER_STAGES.length) - 1].xp;
+    const haki = {};
+    Object.keys(HAKI_KINDS).forEach(k => { haki[k] = { marks: 0, lastDay: null, day: path && HAKI_KINDS[k].via.includes(path.id) ? Number(m.joinedDay) || 1 : null }; });
+    return { v: 1, rank, rankXp: 0, rankFeat: false, affinityId, path: path ? path.id : null, second: null, mastery, feats: {}, fruit, haki, school: null, lastTrainDay: null, lastFightDay: null };
+  }
+
+  /** Ficha de crescimento de um tripulante (a guardada ou a que ele teria). Só leitura. */
+  function growthOf(m) {
+    const cl = crewLifeState();
+    const kept = cl && cl.growth && cl.growth[String(m.id)];
+    return kept || growthDefault(m);
+  }
+
+  /** A ficha para escrever: guarda a de quem ainda não tinha. Só dentro de transação. */
+  function growthSheet(m) {
+    const cl = crewLifeState();
+    if (!cl.growth || typeof cl.growth !== 'object') cl.growth = {};
+    const key = String(m.id);
+    if (!cl.growth[key]) cl.growth[key] = growthDefault(m);
+    return cl.growth[key];
+  }
+
+  /** O dossiê da pessoa acompanha a ficha do bando. */
+  function mirrorGrowth(m, g) {
+    const rec = findKnownNpc(m.id);
+    if (!rec) return;
+    const main = g.affinityId || (g.fruit ? 'akuma_no_mi' : null);
+    const stage = main ? stageForXp(g.mastery[main]).stage : 0;
+    if (rec.rank === g.rank && Number(rec.stage || 0) === stage && (rec.akumaType || null) === (g.fruit ? g.fruit.type : null) && (rec.affinityId || null) === g.affinityId) return;
+    Object.assign(rec, { rank: g.rank, tier: g.rank, stage, affinityId: g.affinityId, akumaType: g.fruit ? g.fruit.type : null, promoted: true });
+  }
+
+  function growthSystems(g) { return [g.affinityId, g.second ? g.second.systemId : null, g.fruit ? 'akuma_no_mi' : null].filter((x, i, l) => x && l.indexOf(x) === i); }
+  function growthSystemName(g, id) { return id === 'akuma_no_mi' ? (g.fruit && g.fruit.name) || 'Fruta do Diabo' : (getSystem(id) || {}).label || id; }
+
+  /** O muro no topo do estágio: o que falta para passar (null quando não está nele). */
+  function growthWall(g, id) {
+    const next = powerData().stages[stageForXp(g.mastery[id]).stage];
+    if (!next || Number(g.mastery[id]) < next.xp - 1) return null;
+    return { stage: next.stage, minRank: POWER_GATES[next.stage].minRank, lessons: (g.feats[id] || {}).aulas || 0, need: gateLessons(next.stage) };
+  }
+
+  /** Domínio de um poder: anda até o muro, e o muro só abre com feito ou com dias de aula. @returns {number|null} estágio novo */
+  function growMastery(g, id, amount, opened) {
+    const before = stageForXp(g.mastery[id]).stage;
+    const wall = growthWall(g, id);
+    if (wall) {
+      if (!opened) return null;
+      g.mastery[id] = powerData().stages[wall.stage - 1].xp;
+      delete g.feats[id];
+      return wall.stage;
+    }
+    const next = powerData().stages[before];
+    const to = (Number(g.mastery[id]) || 0) + amount * paceRule().xpMult;
+    g.mastery[id] = next ? Math.min(to, next.xp - 1) : to;
+    return null;
+  }
+
+  /** O rank anda por pontos e, no fim, por um feito; o mar onde o bando está põe o teto. @returns {string|null} rank novo */
+  function growRank(g, points, feat) {
+    const need = CREW_GROWTH.rankNeed[g.rank];
+    if (!need) return null;
+    const full = g.rankXp >= need;
+    if (full && feat) g.rankFeat = true;
+    g.rankXp = Math.min(need, g.rankXp + points * paceRule().xpMult);
+    if (!full || !g.rankFeat) return null;
+    const next = RANK_TIERS[rankIndex(g.rank) + 1];
+    if (rankIndex(clampRankToRegion(next, hereRegion())) < rankIndex(next)) return null;
+    Object.assign(g, { rank: next, rankXp: 0, rankFeat: false });
+    return next;
+  }
+
+  /** Guarda e conta uma mudança grande de alguém do bando. */
+  function growthNews(m, kind, text, data, tx) {
+    const day = livingDay();
+    if (!Array.isArray(m.historyLog)) m.historyLog = [];
+    m.historyLog.unshift({ day, text });
+    if (m.historyLog.length > 20) m.historyLog.length = 20;
+    if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
+    state.playerCrewHistory.unshift({ day, who: m.name, event: 'Crescimento', detail: text });
+    safeLedger('TRIPULAÇÃO', m.name + ': ' + text);
+    if (tx) tx.queueEvent('CREW_MEMBER_GREW', Object.assign({ memberId: m.id, kind, day }, data), { sourceEngine: 'UVP_CREW_ENGINE' });
+  }
+
+  /** Quem pode ensinar esta pessoa agora, e o quê: um poder que os dois têm, ou a briga mesmo. Só leitura. */
+  function teacherFor(pupil) {
+    const g = growthOf(pupil);
+    const others = freeMembers().filter(m => m !== pupil && (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) > CREW_ACT_TUNING.restBelow);
+    const mine = growthSystems(g);
+    const held = mine.filter(id => growthWall(g, id));
+    for (const id of held.concat(mine.filter(x => !held.includes(x)))) {
+      const t = others.find(m => { const o = growthOf(m); return growthSystems(o).includes(id) && stageForXp(o.mastery[id]).stage > stageForXp(g.mastery[id]).stage; });
+      if (t) return { teacher: t, systemId: id, what: growthSystemName(g, id) };
+    }
+    const better = others.filter(m => rankIndex(growthOf(m).rank) > rankIndex(g.rank)).sort((a, b) => rankIndex(growthOf(b).rank) - rankIndex(growthOf(a).rank))[0];
+    return better ? { teacher: better, systemId: null, what: 'a briga de verdade' } : null;
+  }
+
+  /** Um dia de treino de um tripulante, sozinho ou com quem sabe mais. Um por dia. Só dentro de transação. */
+  function trainMember(m, tx) {
+    const g = growthSheet(m);
+    const day = livingDay();
+    if (g.lastTrainDay === day) return null;
+    const lesson = teacherFor(m);
+    const R = CREW_GROWTH;
+    const kind = lesson ? 'lesson' : 'train';
+    g.lastTrainDay = day;
+    const told = [];
+    const rankUp = growRank(g, R.points[kind], false);
+    if (rankUp) { told.push('rank ' + rankUp); growthNews(m, 'rank', 'Chegou ao rank ' + rankUp + '.', { rank: rankUp }, tx); }
+    const mine = growthSystems(g);
+    const id = lesson ? lesson.systemId : mine.find(x => !growthWall(g, x));
+    if (id) {
+      const wall = growthWall(g, id);
+      if (wall) g.feats[id] = { aulas: wall.lessons + 1 };
+      const up = growMastery(g, id, R.mastery[kind], Boolean(wall) && wall.lessons + 1 >= wall.need);
+      if (up) { told.push(growthSystemName(g, id) + ': ' + powerStageName(id, up)); growthNews(m, 'estagio', growthSystemName(g, id) + ' chegou ao estágio ' + powerStageName(id, up) + '.', { systemId: id, stage: up }, tx); }
+      else if (wall) told.push('aula ' + (wall.lessons + 1) + ' de ' + wall.need);
+    }
+    if (lesson) {
+      lesson.teacher.stamina = Math.max(0, (Number.isFinite(Number(lesson.teacher.stamina)) ? Number(lesson.teacher.stamina) : 100) - R.lessonStamina);
+      touchCrewRelation(lesson.teacher.name, m.name, { affinity: R.lessonAffinity, note: lesson.teacher.name + ' ensinou o que sabe a ' + m.name + '.' });
+      if (tx) tx.queueEvent('CREW_LESSON_GIVEN', { teacherId: lesson.teacher.id, pupilId: m.id, systemId: id || null, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    }
+    mirrorGrowth(m, g);
+    return { lesson, told, rankXp: Math.floor(g.rankXp), rankNeed: R.rankNeed[g.rank] || null, rank: g.rank };
+  }
+
+  /** Quem poderia aprender hoje com alguém do bando, na cena. Uma dupla por vez. Só leitura. */
+  function lessonPair() {
+    const day = livingDay();
+    const list = freeMembers().filter(m => growthOf(m).lastTrainDay !== day).map(m => ({ pupil: m, lesson: teacherFor(m) })).filter(x => x.lesson);
+    return list.length ? list[npcHash32(livingSeed() + '|aula|' + day) % list.length] : null;
+  }
+
+  /** O capitão pede: um ensina o outro. */
+  function askLesson(pupilId) {
+    const m = crewMemberById(pupilId);
+    if (!m || !freeMembers().includes(m)) return { ok: false, msg: 'Essa pessoa não pode treinar agora.' };
+    const blocked = playerGate('crew_lesson', { lastDay: growthOf(m).lastTrainDay });
+    if (blocked) return blocked;
+    const lesson = teacherFor(m);
+    if (!lesson) return { ok: false, msg: 'Ninguém a bordo sabe mais do que ' + m.name + '.' };
+    return runTx('Aula a bordo: ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const r = trainMember(m, tx);
+      const t = lesson.teacher.name;
+      return { ok: true, lines: [
+        `${t} manda ${m.name} repetir a mesma coisa até a sombra mudar de lado. No fim, a mão já não treme.`,
+        `${m.name} erra, ${t} mostra de novo. Ninguém levanta a voz, e isso é novidade.`,
+        `${t} ensina do jeito que aprendeu: apanhando devagar. ${m.name} reclama e volta no dia seguinte.`,
+        `"De novo", diz ${t}. ${m.name} já perdeu a conta de quantos "de novo" foram.`
+      ], note: `Aula: ${t} ensinou ${lesson.what} a ${m.name}${r.told.length ? ' (' + r.told.join('; ') + ')' : ''}. Rank ${r.rank}${r.rankNeed ? ', ' + r.rankXp + ' de ' + r.rankNeed : ''}.` };
+    });
+  }
+
+  // ---- Depois da luta ----
+
+  /** O quanto uma pessoa do bando bate com o que aprendeu. Quem está no estágio esperado do rank rende 1. */
+  function growthStrikeMult(m, ground) {
+    const R = CREW_GROWTH;
+    const g = growthOf(m);
+    const main = g.affinityId;
+    let x = main ? 1 + R.stagePct * (stageForXp(g.mastery[main]).stage - npcStageForRank(g.rank, true)) : 1;
+    if (g.second) x += R.secondPct * stageForXp(g.mastery[g.second.systemId]).stage;
+    if (g.fruit) x += R.fruitPct;
+    if (g.haki.armamento.day) x += R.armamentPct;
+    x = clamp(x, 0.9, R.maxBonus);
+    // Quem comeu a fruta luta com um olho na borda.
+    return g.fruit && ground === 'conves' ? x * R.fruit.deckMult : x;
+  }
+
+  /** Os elementos que a pessoa tem: do caminho, do segundo caminho e da fruta. */
+  function growthElements(m) {
+    const g = growthOf(m);
+    const ways = [g.path, g.second && g.second.path].map(id => (id ? powerPathById(id) : null)).filter(Boolean).map(p => elementOf(p.element));
+    return ways.concat(g.fruit ? g.fruit.element : null).filter((x, i, l) => x && l.indexOf(x) === i);
+  }
+
+  function hasHaki(m, kind) { return Boolean(growthOf(m).haki[kind].day); }
+
+  /** Pressão de verdade deixa marca, uma por luta e por tipo; depois de várias, em lutas longe uma da outra, o Haki acorda. */
+  function pressMember(m, g, fight, foeRank) {
+    const H = CREW_GROWTH.haki;
+    const day = livingDay();
+    const mine = rankIndex(g.rank);
+    const foe = rankIndex(foeRank);
+    if (mine < rankIndex(H.minRank) || foe <= mine) return null;
+    const strikes = (fight.fought && fight.fought[m.id]) || 0;
+    const captainLow = hpPct(getActorVitals('PLAYER')) < COMBAT_ROUND.lowPct;
+    const felt = {
+      observacao: fight.hurt.includes(m.id),
+      armamento: strikes >= H.minRounds && fight.round >= H.minRounds,
+      conquistador: mine >= rankIndex(H.kingRank) && foe >= rankIndex(H.kingFoe) && !fight.out[m.id] && (captainLow || Object.keys(fight.out).length > 0)
+    };
+    let woke = null;
+    Object.keys(HAKI_KINDS).forEach(k => {
+      const x = g.haki[k];
+      if (!felt[k] || x.day || (x.lastDay !== null && day - x.lastDay < H.restDays)) return;
+      x.marks += 1;
+      x.lastDay = day;
+      if (!woke && x.marks >= H.need[k]) { x.day = day; woke = k; }
+    });
+    return woke;
+  }
+
+  /** Fim de uma luta: quem lutou cresce, a pressão cobra, e o que estava com o inimigo às vezes muda tudo. */
+  function crewAfterFight(fight, out, foeId, foeRank, tx) {
+    const R = CREW_GROWTH;
+    const day = livingDay();
+    const won = CREW_FIGHT_WON.includes(out.ended);
+    const told = [];
+    if (out.ended === 'derrota') moodMove('morale', -ABOARD.mood.defeat);
+    if (won) {
+      if ((state.crew || []).some(m => rankIndex(growthOf(m).rank) <= rankIndex(foeRank))) moodMove('morale', ABOARD.mood.victory);
+      witnessTrial(foeRank);
+      const how = raidWith(foeId) ? 'saque' : rankIndex(foeRank) >= rankIndex(R.fruit.strongRank) ? 'forte' : null;
+      const f = how ? findFruit(how, foeId + '|' + day, tx) : null;
+      if (f) told.push({ lines: [`No fundo de um baú que ninguém lembrava, uma fruta de casca enrolada. Ninguém do bando estende a mão.`, `Entre as coisas de quem caiu tem uma fruta que não parece de árvore nenhuma. O silêncio dura.`], note: 'Achado: ' + f.name + ', ' + f.type + ', rank ' + f.rank + '.' });
+    }
+    (state.crew || []).filter(m => m && fight.fought && fight.fought[m.id] && m.alive !== false).forEach(m => {
+      const g = growthSheet(m);
+      const gap = rankIndex(foeRank) - rankIndex(g.rank);
+      if (won && gap >= 0) storySheet(m).wins += 1;
+      const kind = won ? (gap > 0 ? 'above' : gap === 0 ? 'even' : gap === -1 ? 'below' : null) : out.ended === 'derrota' && gap >= 0 ? 'lost' : null;
+      if (kind && g.lastFightDay !== day) {
+        g.lastFightDay = day;
+        const rank = growRank(g, R.points[kind], won && gap >= 0);
+        if (rank) {
+          growthNews(m, 'rank', 'Chegou ao rank ' + rank + '.', { rank }, tx);
+          told.push({ lines: [`${m.name} olha para as próprias mãos quando acaba. Não são as mãos de quem embarcou.`, `Alguém repara primeiro: ${m.name} já não luta como antes.`, `${m.name} nem percebeu. Quem estava atrás percebeu.`], note: m.name + ' chega ao rank ' + rank + '.' });
+        }
+        growthSystems(g).forEach(id => {
+          const wall = growthWall(g, id);
+          const up = growMastery(g, id, R.mastery[kind], Boolean(wall) && won && rankIndex(foeRank) >= rankIndex(wall.minRank));
+          if (!up) return;
+          growthNews(m, 'estagio', growthSystemName(g, id) + ' chegou ao estágio ' + powerStageName(id, up) + '.', { systemId: id, stage: up }, tx);
+          told.push({ lines: [`O que ${m.name} fez no fim da briga não tinha sido ensinado por ninguém.`, `${m.name} acerta, enfim, a coisa que vinha errando fazia semanas.`], note: m.name + ': ' + growthSystemName(g, id) + ', estágio ' + powerStageName(id, up) + '.' });
+        });
+      }
+      const woke = pressMember(m, g, fight, foeRank);
+      if (woke) {
+        growthNews(m, 'haki', 'Haki: ' + HAKI_KINDS[woke].label + '.', { haki: woke }, tx);
+        told.push({ lines: { observacao: [`${m.name} desvia antes de o golpe sair. Depois para no lugar, tentando entender como soube.`, `Por um instante ${m.name} ouve tudo: o passo, o fôlego, a intenção. Depois o barulho do mundo volta.`],
+          armamento: [`O punho de ${m.name} fica escuro como ferro molhado, e volta ao normal antes de alguém perguntar.`, `${m.name} acerta onde nada tinha acertado, e sente que acertou.`],
+          conquistador: [`${m.name} grita, e por um segundo ninguém na rua respira.`, `${m.name} olha em volta. Quem ainda estava de pé deu um passo para trás sem querer.`] }[woke], note: m.name + ' despertou o Haki: ' + HAKI_KINDS[woke].label + '.' });
+      }
+      mirrorGrowth(m, g);
+    });
+    return told;
+  }
+
+  // ---- Fruta do Diabo achada na história ----
+
+  /** As frutas que ainda não são de ninguém. */
+  function freeFruits(region) {
+    const cl = crewLifeState();
+    const ps = ensurePowerSheet();
+    const used = [ps && ps.fruit, ps && ps.pendingFruit].filter(Boolean).map(f => f.name)
+      .concat(Object.values(cl.growth || {}).map(g => g.fruit && g.fruit.name), cl.fruitsGone || []).filter(Boolean).map(x => String(x).toLowerCase());
+    return FRUITS_CATALOG.filter(f => !f.user && !/usu[aá]rio original|com usu[aá]rio/i.test(String(f.owner) + ' ' + String(f.status)) && !used.includes(String(f.name).toLowerCase())
+      && rankIndex(clampRankToRegion(normalizeRankLabel(f.tier) || 'A', region)) === rankIndex(normalizeRankLabel(f.tier) || 'A'));
+  }
+
+  /** Raro de verdade: só em ocasião da história, longe uma da outra, e nunca antes de o arco 1 acabar. Dentro de transação. */
+  function findFruit(how, salt, tx) {
+    const F = CREW_GROWTH.fruit;
+    const cl = crewLifeState();
+    const a = arc1State();
+    const day = livingDay();
+    if (cl.foundFruit || !a || a.status !== 'concluido' || (cl.lastFruitDay && day - cl.lastFruitDay < F.afterDays)) return null;
+    const rnd = npcRng(livingSeed() + '|fruta|' + how + '|' + salt);
+    if (rnd() * 100 >= F.pct[how]) return null;
+    const pool = freeFruits(hereRegion());
+    if (!pool.length) return null;
+    const weights = {};
+    pool.forEach((f, i) => { weights[i] = F.weight[normalizeRankLabel(f.tier) || 'A']; });
+    const pick = pool[Number(npcPickWeighted(rnd, weights))];
+    const f = parseFruit(pick.type + ' — ' + pick.name);
+    cl.foundFruit = { name: f.name, type: f.type, element: f.element, rank: f.rank, day, how, refused: [] };
+    cl.lastFruitDay = day;
+    safeLedger('TRIPULAÇÃO', 'Achada uma Fruta do Diabo: ' + f.name + '.');
+    if (tx) tx.queueEvent('CREW_FRUIT_FOUND', { fruit: f.name, rank: f.rank, how, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    return cl.foundFruit;
+  }
+
+  function trustInCaptain(m) {
+    const r = crewRelationOf(captainDisplayName(), m.name);
+    return r.affinity - r.tension;
+  }
+
+  /** Quem ainda pode comer a fruta achada: uma por pessoa, e quem disse não já respondeu. */
+  function fruitTakers() {
+    const f = (crewLifeState() || {}).foundFruit;
+    return f ? freeMembers().filter(m => !growthOf(m).fruit && !f.refused.includes(m.id)).sort((a, b) => trustInCaptain(b) - trustInCaptain(a)) : [];
+  }
+
+  /** A escolha da fruta: oferecer a alguém (que pode recusar), vender em porto sem lei ou jogar no mar. */
+  function decideFruit(choice, memberId) {
+    const F = CREW_GROWTH.fruit;
+    const f = (crewLifeState() || {}).foundFruit;
+    if (!f) return { ok: false, msg: 'Não há fruta nenhuma com o bando.' };
+    const blocked = playerGate('crew_fruit');
+    if (blocked) return blocked;
+    if (choice === 'vender' && !(state.currentIsland && state.currentIsland.blackMarket && !ensureState().voyage.active)) return { ok: false, msg: 'Aqui ninguém compra uma coisa dessas.' };
+    const m = choice === 'oferecer' ? fruitTakers().find(x => String(x.id) === String(memberId)) : null;
+    if (choice === 'oferecer' && !m) return { ok: false, msg: 'Essa pessoa não pode comer a fruta.' };
+    return runTx('Fruta achada: ' + choice, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      const cap = captainDisplayName();
+      const gone = () => { cl.fruitsGone = (cl.fruitsGone || []).concat(f.name); cl.foundFruit = null; };
+      if (choice === 'mar') {
+        gone();
+        if (tx) tx.queueEvent('CREW_FRUIT_LEFT', { fruit: f.name, how: 'mar', day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+        return { ok: true, lines: [`${cap} joga a fruta o mais longe que consegue. Ela boia um pouco, como se esperasse alguém mudar de ideia.`, `A fruta some na água escura. Alguém diz que foi o certo, e ninguém pergunta como sabe.`], note: f.name + ' foi para o fundo do mar.' };
+      }
+      if (choice === 'vender') {
+        const price = Math.round(getScaledPrice(F.price[f.rank] || F.price.A) / 100) * 100;
+        gone();
+        state.meta.berries = (Number(state.meta.berries) || 0) + price;
+        addRegionHeat('fac-hun', hereRegion(), F.saleHeat);
+        safeLedger('TRIPULAÇÃO', 'Fruta vendida: +' + formatBerries(price) + '.');
+        if (tx) tx.queueEvent('CREW_FRUIT_LEFT', { fruit: f.name, how: 'venda', day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+        return { ok: true, lines: [`O comprador não regateia, e isso é mau sinal. Quando ${cap} olha para trás, já tem gente contando a história.`, `A caixa troca de mão debaixo da mesa. Antes do fim do dia, metade do porto sabe quem vendeu.`], note: f.name + ' vendida por ' + formatBerries(price) + '. Os caçadores daqui ficaram sabendo.' };
+      }
+      const temper = crewTemperament(m);
+      if (trustInCaptain(m) < (F.trust[temper.id] || F.trustBase)) {
+        f.refused.push(m.id);
+        return { ok: true, lines: [`${m.name} olha a fruta, olha o mar e devolve. "Eu gosto de nadar."`, `"Isso não tem volta", diz ${m.name}, e empurra a fruta de volta com um dedo.`, `${m.name} pensa por muito tempo. A resposta é não.`], note: m.name + ' recusou a fruta.' };
+      }
+      const g = growthSheet(m);
+      g.fruit = { name: f.name, type: f.type, element: f.element, rank: f.rank, day: livingDay() };
+      g.mastery.akuma_no_mi = 0;
+      m.hasFruit = true;
+      cl.foundFruit = null;
+      mirrorGrowth(m, g);
+      growthNews(m, 'fruta', 'Comeu a ' + f.name + ' e nunca mais vai nadar.', { fruit: f.name }, tx);
+      // Quem também queria não esquece rápido.
+      (state.crew || []).filter(x => x !== m && ['orgulhoso', 'impulsivo'].includes(crewTemperament(x).id) && !growthOf(x).fruit && memberWeight(x) > 0).forEach(x => touchCrewRelation(m.name, x.name, { tension: F.envyTension, note: x.name + ' também queria a fruta.' }));
+      return { ok: true, lines: [`${m.name} come tudo, até o caroço, fazendo cara de quem mastiga sola de bota. Depois senta longe da borda, sem ninguém mandar.`, `A primeira mordida quase volta. ${m.name} termina assim mesmo, e a água lá embaixo parece mais funda.`], note: m.name + ' comeu a ' + f.name + ' (' + f.type + ', rank ' + f.rank + '). Não nada mais, e não há como desfazer.' };
+    });
+  }
+
+  // ---- Escola de afinidade: um segundo caminho numa ilha da cultura ----
+
+  /** A escola desta ilha: o poder que se aprende aqui e quem ensina. Haki não se ensina assim: ele só vem da pressão. */
+  function schoolHere() {
+    const isl = arcsHere();
+    const own = isl ? cultureIndexOf(isl) : -1;
+    const tradition = own >= 0 ? traditionOf(CULTURES[own]) : null;
+    if (!tradition || tradition.systemId === 'haki' || !POWER_PATH_RULES.learnable.includes(tradition.systemId)) return null;
+    const known = knownNpcs().filter(n => n && n.affinityId === tradition.systemId && n.islandCode === isl.code && npcLives(n) && !isCrewMember(n.id) && Number(n.stage) >= CREW_GROWTH.school.minStage)
+      .sort((a, b) => Number(b.relationScore || 0) - Number(a.relationScore || 0))[0] || null;
+    const relation = known ? Number(known.relationScore) || 0 : 0;
+    const bond = cultureBond(own);
+    const closed = ISLAND_WELCOME[islandPosture(islandReputationIn(state, isl)).posture].closed;
+    return { code: isl.code, systemId: tradition.systemId, label: getSystem(tradition.systemId).label, master: known ? { id: known.id, name: known.name } : null, bond, relation,
+      accepts: !closed && (relation >= POWER_MASTER_RULES.minRelation || (relation >= 0 && bond >= POWER_MASTER_RULES.minCultureBond)) };
+  }
+
+  /** Está em aula nesta ilha? Quem estuda fica fora do serviço de bordo. */
+  function atSchool(m) {
+    const cl = crewLifeState();
+    const g = cl && cl.growth && cl.growth[String(m.id)];
+    return Boolean(g && g.school && g.school.code === state.islandCode && !ensureState().voyage.active);
+  }
+
+  /** Quem do bando poderia começar a escola daqui hoje. */
+  function schoolPupil(school) {
+    const cl = crewLifeState();
+    const day = livingDay();
+    const no = (cl.schoolNo || {})[school.code];
+    if (no && day - no < CREW_GROWTH.school.retryDays) return null;
+    const list = freeMembers().filter(m => { const g = growthOf(m); return !g.second && !g.school && !growthSystems(g).includes(school.systemId); });
+    return list.length ? list[npcHash32(livingSeed() + '|escola|' + school.code + '|' + Math.floor(day / 7)) % list.length] : null;
+  }
+
+  /** Pedir a um mestre da ilha que aceite alguém do bando. */
+  function askSchool(memberId) {
+    const school = schoolHere();
+    const m = crewMemberById(memberId);
+    if (!school || !m || growthOf(m).second || growthOf(m).school || growthSystems(growthOf(m)).includes(school.systemId) || !freeMembers().includes(m)) return { ok: false, msg: 'Não há quem ensine isso a essa pessoa aqui.' };
+    const blocked = playerGate('crew_school');
+    if (blocked) return blocked;
+    const who = school.master ? school.master.name : 'Quem ensina';
+    return runTx('Escola: ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      if (!school.accepts) {
+        if (!cl.schoolNo) cl.schoolNo = {};
+        cl.schoolNo[school.code] = livingDay();
+        return { ok: true, lines: [`${who} ouve o pedido até o fim e fecha a porta sem bater.`, `"Vocês chegaram ontem", diz ${who === 'Quem ensina' ? 'quem ensina ali' : who}. "Volte quando eu souber o nome de vocês por um motivo bom."`, `${who} olha para ${m.name}, olha para a bandeira e balança a cabeça.`], note: 'Mestre recusou ' + m.name + ': falta amizade com quem ensina (' + school.relation + ' de ' + POWER_MASTER_RULES.minRelation + ') ou laço com a cultura (' + school.bond + ' de ' + POWER_MASTER_RULES.minCultureBond + ').' };
+      }
+      const g = growthSheet(m);
+      g.school = { code: school.code, systemId: school.systemId, days: 0, need: Math.ceil(CREW_GROWTH.school.days * paceRule().lessonMult), master: school.master ? school.master.name : '', from: livingDay() };
+      if (tx) tx.queueEvent('CREW_SCHOOL_STARTED', { memberId: m.id, systemId: school.systemId, code: school.code, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      return { ok: true, lines: [`${who} aceita com uma condição: ${m.name} varre o chão antes de fazer qualquer pergunta.`, `${m.name} recebe um balde, uma esteira e nenhuma explicação. É assim que começa.`], note: m.name + ' começou a aprender ' + school.label + ': ' + g.school.need + ' dias de aula, contados só nesta ilha. Fica fora do serviço enquanto isso.' };
+    });
+  }
+
+  /** Guarda uma novidade do bando para a próxima cena contar. Só dentro de transação. */
+  function crewTell(key, text) {
+    const cl = crewLifeState();
+    cl.tell = (cl.tell || []).concat({ key, day: livingDay(), text }).slice(-4);
+  }
+
+  /** Novidades do bando nos últimos dias, para a cena contar uma vez cada. Só leitura. */
+  function crewNews() { return ((crewLifeState() || {}).tell || []).filter(x => livingDay() - x.day <= 3).map(x => ({ key: x.key + '|' + x.day, text: x.text })); }
+
+  /** Mais um dia de aula; no último, o segundo caminho se abre. */
+  function stepSchool(m, g, tx) {
+    const s = g.school;
+    s.days += 1;
+    if (s.days < s.need) return;
+    const paths = powerPathsOf(s.systemId).filter(p => POWER_PATH_RULES.drawWeight[p.rarity]);
+    const weights = paths.reduce((o, p) => { o[p.id] = POWER_PATH_RULES.drawWeight[p.rarity]; return o; }, {});
+    const pathId = npcPickWeighted(npcRng(livingSeed() + '|segundo|' + m.id + '|' + s.systemId), weights);
+    g.mastery[s.systemId] = 0;
+    // Quem não tinha caminho nenhum ganha o primeiro; quem tinha, o segundo.
+    if (g.affinityId) g.second = { systemId: s.systemId, path: pathId, day: livingDay() };
+    else { g.affinityId = s.systemId; g.path = pathId; m.affinityId = s.systemId; }
+    g.school = null;
+    growthNews(m, 'caminho', 'Terminou os estudos e abriu um caminho novo: ' + powerPathById(pathId).name + '.', { systemId: s.systemId, pathId }, tx);
+    crewTell('escola|' + m.id, `${m.name} volta da última aula com o balde na mão e um jeito diferente de pisar.`);
+  }
+
+  // ---- Prova para entrar no bando ----
+
+  function trialOf(candidateId) {
+    const cl = crewLifeState();
+    return (cl && cl.trials && cl.trials[String(candidateId)]) || null;
+  }
+
+  /** Disse não e ainda não passou tempo bastante para perguntar de novo. */
+  function candidateRefused(candidateId) {
+    const t = trialOf(candidateId);
+    return Boolean(t && t.kind === 'recusa' && livingDay() < t.until);
+  }
+
+  /** O que falta para a prova (null = cumprida). */
+  function trialMissing(t) {
+    const T = CREW_GROWTH.trial;
+    if (t.kind === 'vitoria') return t.done ? null : 'vencer alguém de rank ' + t.rank + ' ou mais';
+    if (t.kind === 'trabalho') return t.days >= T.workDays ? null : 'ajudar na ilha por mais ' + (T.workDays - t.days) + ' dia(s)';
+    return (Number(state.meta.supplies) || 0) >= T.supplies + 5 ? null : 'levar mantimentos (' + T.supplies + '%)';
+  }
+
+  /** Gente forte não segue qualquer um: pede uma prova ou diz não. No arco 1 e em quem já é da história, vale o convite. */
+  function trialKind(cand) {
+    const T = CREW_GROWTH.trial;
+    const a = arc1State();
+    const rec = findKnownNpc(cand.id) || {};
+    const rank = normalizeRankLabel(cand.rank || rec.rank);
+    if (!rank || !a || a.status !== 'concluido' || cand.source === 'procedural-canon-free' || knownAllyLoreClass(cand.name)) return null;
+    // Quem veio sozinho atrás do cartaz, quando o bando ficou pequeno demais, já decidiu.
+    const arcs = arcsState();
+    if (arcs && arcs.arcs && arcs.arcs.arc5 && arcs.arcs.arc5.status === 'esperando' && !arcsCrewReady()) return null;
+    const cap = rankIndex(actorRankFromScores(getActorAxes('PLAYER').scores));
+    const gap = rankIndex(rank) - cap;
+    if (rankIndex(rank) < rankIndex(T.minRank) || gap < 0) return null;
+    const rnd = npcRng(livingSeed() + '|prova|' + cand.id + '|' + Math.floor(livingDay() / T.retryDays));
+    const sour = Number(rec.relationScore) < 0 || ISLAND_WELCOME[islandPosture(islandReputationIn(state, state.currentIsland)).posture].priceMult > 1.2;
+    if (gap >= T.refuseGap || sour || rnd() * 100 < T.refusePct) return { kind: 'recusa', why: gap >= T.refuseGap ? 'forte' : sour ? 'fama' : 'vida', until: livingDay() + T.retryDays };
+    const kind = pickOne(['vitoria', 'favor', 'trabalho'], rnd);
+    return { kind, day: livingDay(), days: 0, done: false, rank: RANK_TIERS[Math.max(0, rankIndex(rank) - 1)], code: state.islandCode };
+  }
+
+  const TRIAL_LINES = freezeDeep({
+    recusa: {
+      forte: ['{n} ri, mas sem maldade. "Volta quando souber por que eu ri."', '{n} mede o bando de cima a baixo e pede outra bebida. Para si.'],
+      fama: ['"Eu ouvi o que falam de vocês por aqui", diz {n}, e vira as costas.', '{n} não quer o nome perto do nome do bando. Não hoje.'],
+      vida: ['{n} tem uma casa, um cachorro e um motivo. Fica.', '"Bonito convite", diz {n}. "Mas eu não estou procurando ninguém."']
+    },
+    vitoria: ['"Palavra eu já ouvi muita", diz {n}. "Quero ver vocês de pé depois de uma briga que valha."', '{n} aceita conversar depois que o bando derrubar alguém que o cais respeite.'],
+    favor: ['{n} aponta para uma casa de janela quebrada. "Tem gente ali que não janta. Resolve isso e a gente fala."', '"Enche a despensa de quem me criou", diz {n}. "Depois eu subo em qualquer barco."'],
+    trabalho: ['"Fica uns dias. Carrega peso comigo", diz {n}. "Eu conheço gente pelo jeito de carregar peso."', '{n} não quer discurso, quer ajuda até a obra acabar.'],
+    falta: ['{n} balança a cabeça. Ainda falta o combinado.', '"A gente tinha um trato", lembra {n}.']
+  });
+
+  /** O convite a gente forte: na primeira vez ouve a prova; depois, só entra com ela cumprida. null = pode entrar. */
+  function trialGate(cand) {
+    const known = trialOf(cand.id);
+    const old = known && known.kind === 'recusa' && !candidateRefused(cand.id) ? null : known;
+    const t = old || trialKind(cand);
+    if (!t) return null;
+    const say = (list) => list.map(x => x.split('{n}').join(cand.name));
+    const missing = t.kind === 'recusa' ? null : trialMissing(t);
+    if (old && t.kind !== 'recusa' && !missing) return null;
+    if (!old) runTx('Prova de ' + cand.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      if (!cl.trials) cl.trials = {};
+      cl.trials[String(cand.id)] = t;
+      if (tx) tx.queueEvent('CREW_TRIAL_ASKED', { candidateId: cand.id, kind: t.kind, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      return { ok: true };
+    });
+    return { ok: false, trial: t.kind, lines: say(t.kind === 'recusa' ? TRIAL_LINES.recusa[t.why] : old ? TRIAL_LINES.falta : TRIAL_LINES[t.kind]),
+      msg: t.kind === 'recusa' ? cand.name + ' recusou o convite. Dá para perguntar de novo daqui a ' + (t.until - livingDay()) + ' dia(s).' : 'Para entrar, ' + cand.name + ' pede: ' + (missing || 'levar mantimentos (' + CREW_GROWTH.trial.supplies + '%)') + '.' };
+  }
+
+  /** Vitória que serve de prova para quem pediu uma. */
+  function witnessTrial(foeRank) {
+    Object.values(crewLifeState().trials || {}).forEach(t => { if (t.kind === 'vitoria' && rankIndex(foeRank) >= rankIndex(t.rank)) t.done = true; });
+  }
+
+  /** A prova acabou: o favor é pago na hora. */
+  function closeTrial(candidateId) {
+    const t = trialOf(candidateId);
+    if (!t) return;
+    if (t.kind === 'favor') state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - CREW_GROWTH.trial.supplies, 0, 100);
+    delete crewLifeState().trials[String(candidateId)];
+  }
+
+  // ---- Vida a bordo: sonho, passado, convívio, fogueira, moral, despedida e escala (ADR 0024) ----
+  // Estado em enginesV6.crewLife: stories[id], captain, romances[par], fire, mood, mutiny, leaving, left, shifts.
+  // Tudo opcional: save antigo abre sem nada disso, e a história de cada um nasce quando faz falta.
+
+  /**
+   * Regras da vida a bordo. "Confiança" é sempre afinidade menos tensão com o capitão.
+   * open: o que é preciso para a pessoa contar a parte seguinte (dias juntos no bando e afinidade).
+   * clash: sonho do capitão que bate de frente com o da pessoa; kin: o que puxa para o mesmo lado.
+   */
+  const ABOARD = freezeDeep({
+    open: [{ affinity: 54, days: 4 }, { affinity: 62, days: 20 }, { affinity: 72, days: 45 }],
+    talk: { affinity: 2, tension: -3, hours: 2, seats: 2, askAfter: 2 },
+    dream: { steps: 3, restDays: 20, affinity: 8, tension: -10, bond: 14, morale: 6, kin: 4, clash: 10 },
+    captain: { morale: 5, affinity: 2 },
+    romance: { pairPct: 30, minAge: 18, maxTension: 20, breakTension: 45, captain: { open: [1, 1, 2, 2, 3], clashFrom: 4, askAgain: 60, asks: 2, moreTime: 20, hours: 2, endTension: 15, endMorale: 2, leftMorale: 4 }, steps: [{ affinity: 62, days: 0 }, { affinity: 68, days: 12 }, { affinity: 75, days: 18 }, { affinity: 82, days: 25 }, { affinity: 90, days: 45 }] },
+    mood: { hungerAt: 5, hunger: 4, tiredAt: 90, tired: 2, fedAt: 30, calmTo: 66, easeDays: 3, portRest: 25, seaRest: 4, defeat: 6, victory: 2, sourAt: 35, sour: 2, warmAt: 65, warmTo: 80 },
+    brawl: { below: 45, restDays: 4, tension: 12, stamina: 30, morale: 2 },
+    desert: { below: 28, trust: 40, base: 2, pct: 0.5, supplies: 8, purse: 0.05 },
+    mutiny: { morale: 18, loyalty: 15, days: 4, trust: 45, deadline: 3, minCrew: 3, talkForce: 35, perBond: 10, share: 0.5, shareMorale: 45, winMorale: 10, loseBerries: 0.6, loseSupplies: 0.5, after: 30 },
+    leave: { minDays: 30, trust: 15, dreamDays: 40, dreamTrust: 60, everyDays: 10, wait: 3, stayTrust: 55, graceDays: 60, calmed: 15, morale: 5, coldMorale: 10, share: 0.03, supplies: 5 },
+    comeBack: { days: 60, dreamDays: 120, morale: 60, tension: -20 },
+    shift: { stamina: 6, troublePct: 12, luckPct: 8, spoil: 5, wear: 4, find: 3, rest: 2, halfDay: 0.5 },
+    craft: { cookTo: 75, cookSupplies: 15, everyDays: 2, patch: 1, sickAt: 75, sickPct: 4 }
+  });
+
+  /** Uma coleção do códex único, ou as poucas frases neutras daqui enquanto ele não tem a dela. */
+  function codexOr(name, fallback) {
+    const data = window.UVP_CODEX_DADOS && window.UVP_CODEX_DADOS.colecoes;
+    const list = data ? data[name] : null;
+    return Array.isArray(list) && list.length ? list : fallback;
+  }
+
+  /** O que alguém do bando pode querer do mar, e o que o jogo confere em cada passo (dreamMissing). */
+  const DREAM_KINDS = freezeDeep({
+    mapa: { label: 'Desenhar uma carta que ninguém tem', clash: 'lar', kin: 'livre', help: 'Levar {n} para desenhar esta costa', risk: 'O dia inteiro longe do navio', price: 'Um dia de caminhada', hours: 8 },
+    casa: { label: 'Mandar dinheiro para quem ficou', clash: 'justica', kin: 'fortuna', help: 'Ajudar {n} a mandar dinheiro para casa', risk: 'Dinheiro que não volta', price: 'Parte do cofre', hours: 2, berries: 40000 },
+    oficio: { label: 'Ser a melhor pessoa do mar no que faz', clash: null, kin: 'trono', help: 'Ver de perto o que {n} aprendeu', risk: 'Ouvir o que não presta também', price: 'Uma tarde de atenção', hours: 4 },
+    acerto: { label: 'Provar que não foge mais', clash: null, kin: 'justica', help: 'Conversar com {n} sobre a última luta', risk: 'Mexer no que dói', price: 'Uma conversa sem pressa', hours: 2 },
+    mesa: { label: 'Encher a mesa de quem não tem', clash: 'fortuna', kin: 'justica', help: 'Repartir a despensa com {n} neste porto', risk: 'O bando come menos', price: 'Mantimentos do porão', hours: 4, supplies: 20 },
+    mares: { label: 'Molhar os pés em todos os mares', clash: 'lar', kin: 'livre', help: 'Descer à água com {n} neste mar', risk: 'O serviço de hoje fica para amanhã', price: 'Uma tarde', hours: 4 },
+    terra: { label: 'Um pedaço de chão sossegado', clash: 'trono', kin: 'lar', help: 'Procurar terra com {n} nesta ilha', risk: 'Dinheiro parado em terra', price: 'Parte do cofre', hours: 6, berries: 60000 }
+  });
+
+  /** O que o capitão pode querer. steps: até onde a medida (captainMeasure) precisa chegar em cada passo. */
+  const CAPTAIN_DREAMS = freezeDeep({
+    livre: { label: 'Ir até onde o mapa acaba', say: '"Quero ver o fim do mapa"', steps: [3, 5, 8], unit: 'mares e regiões vistos' },
+    trono: { label: 'Ter o nome que ninguém ignora', say: '"Quero que saibam meu nome"', steps: [50000000, 300000000, 1000000000], unit: 'de recompensa' },
+    justica: { label: 'Fazer o Governo Mundial responder', say: '"Quero que o Governo responda"', steps: [20, 50, 80], unit: 'de ódio do Governo e da Marinha' },
+    lar: { label: 'Ter um porto que abra a porta', say: '"Quero um lugar para voltar"', steps: [1, 3, 6], unit: 'ilhas amigas' },
+    fortuna: { label: 'Nunca mais contar moeda', say: '"Quero ficar rico, e pronto"', steps: [2000000, 20000000, 200000000], unit: 'no cofre' }
+  });
+
+  /** Passados neutros: a primeira parte sai cedo, a segunda só para quem fica. {n} = a pessoa. */
+  const PASTS = freezeDeep([
+    { id: 'balsa', parts: ['{n} cresceu numa balsa que cruzava sempre o mesmo canal, ida e volta, até decorar cada pedra.', 'No último inverno a balsa virou, e {n} foi quem soltou a corda. Até hoje não sabe se soltou cedo demais.'] },
+    { id: 'loja', parts: ['{n} varria a loja de um tio que pesava tudo duas vezes, menos o salário.', 'Quando a loja pegou fogo, {n} viu quem foi. Nunca contou, e o tio foi preso no lugar da pessoa.'] },
+    { id: 'irma', parts: ['{n} tem uma irmã mais nova que escreve cartas compridas e erra o porto em todas.', 'As cartas pararam faz tempo. {n} ainda pergunta em todo correio, e finge que perguntou outra coisa.'] },
+    { id: 'uniforme', parts: ['{n} já usou uniforme. Diz que o tecido coçava e muda de assunto.', 'O uniforme saiu do corpo na noite em que mandaram fechar um porto com gente dentro. {n} abriu o portão e correu.'] },
+    { id: 'circo', parts: ['{n} viajou com uma trupe de feira e sabe cair de qualquer altura sem fazer barulho.', 'A trupe foi embora sem {n}, de madrugada, com a bagagem de todo mundo. {n} ainda guarda a chave da carroça.'] },
+    { id: 'pedreira', parts: ['{n} quebrou pedra dos oito aos quinze anos e ainda acorda antes do sol.', 'Teve um desabamento. {n} saiu porque um desconhecido empurrou, e nunca soube o nome dele.'] },
+    { id: 'professora', parts: ['{n} aprendeu a ler com uma velha que cobrava em peixe.', 'A velha deixou uma carta lacrada para {n}. Está no fundo do baú, fechada, e {n} sabe por quê.'] },
+    { id: 'promessa', parts: ['{n} prometeu voltar para casa em um ano. Isso já faz bem mais de um ano.', 'Voltou uma vez, de longe, e viu outra família na janela. Não bateu na porta.'] },
+    { id: 'naufragio', parts: ['{n} já embarcou antes, num navio de que ninguém aqui ouviu falar.', 'Daquele navio só {n} chegou à praia. O capitão era teimoso, e {n} viu a pedra antes dele e não gritou.'] },
+    { id: 'aposta', parts: ['{n} perdeu numa mesa de dados uma coisa que não era sua.', 'Era o barco do pai. {n} passa a mão no bolso toda vez que ouve dado rolar.'] },
+    { id: 'aprendiz', parts: ['{n} teve um mestre no ofício, e fala dele sempre no passado.', 'O mestre pediu que {n} ficasse. {n} saiu mesmo assim, e a notícia da morte chegou antes do primeiro salário.'] },
+    { id: 'estrada', parts: ['{n} não sabe em que ilha nasceu. Diz isso rindo, como quem conta vantagem.', 'Alguém deixou {n} num cais com um nome escrito num papel. O papel molhou. O nome, {n} acha que é esse.'] }
+  ]);
+
+  const CAPTAIN_PASTS = freezeDeep([
+    { id: 'cais', label: 'Contar do cais onde você cresceu', text: '{n} conta do cais, do frio e das caixas mais pesadas do que gente. Ninguém tinha perguntado antes.' },
+    { id: 'casa', label: 'Contar da casa que você deixou', text: '{n} fala da casa, da porta que rangia e de quem ficou do lado de dentro. O fogo estala no lugar da resposta.' },
+    { id: 'erro', label: 'Contar do erro que você não esquece', text: '{n} conta um erro antigo do começo ao fim, sem arrumar desculpa no meio. Alguém empurra a caneca na sua direção.' },
+    { id: 'nada', label: 'Dizer que não havia nada para contar', text: '"Era uma vida igual às outras", diz {n}. "Por isso eu saí." E essa também é uma resposta.' }
+  ]);
+
+  /** O que cada sonho diz na fogueira, em cada ajuda e no fim. */
+  const DREAM_LINES = freezeDeep({
+    mapa: { tell: '{n} desenha no chão com um graveto. "Tem costa que ninguém pôs no papel. Eu queria pôr uma, com o meu nome no canto."', step: ['{n} anda o dia todo com o papel na prancheta e volta com lama até o joelho e um sorriso que não esconde.', '{n} risca, apaga e risca de novo. A curva da praia, enfim, parece a curva da praia.'], done: '{n} abre a carta inteira na mesa. Falta uma beirada. "Essa eu deixo para o próximo", diz, e assina no canto.' },
+    casa: { tell: '"Tem gente contando comigo", diz {n}, olhando a brasa. "Eu só queria que um dia eles parassem de contar moeda."', step: ['{n} lacra o envelope duas vezes e pede para conferir o endereço. Depois pede de novo.', 'O barco do correio leva o pacote. {n} fica no cais até não dar mais para ver.'], done: 'A resposta chega numa folha dobrada em quatro. {n} lê, ri, enxuga o rosto e não mostra a ninguém.' },
+    oficio: { tell: '"Todo mundo aqui faz alguma coisa bem", diz {n}. "Eu quero fazer uma só, e que ninguém faça melhor."', step: ['{n} mostra devagar, explica o porquê e, pela primeira vez, não pede desculpa por saber.', 'Quem entende do ofício ia parar para olhar. {n} percebe, e faz de novo só para ver.'], done: 'Um velho do mesmo ofício assiste calado e, no fim, tira o chapéu para {n}. Nenhum dos dois sabe o que dizer.' },
+    acerto: { tell: '"Uma vez eu corri", diz {n}. "Não vou contar de quê. Só vou dizer que não corro mais."', step: ['{n} conta a luta de trás para a frente, até o momento em que as pernas quiseram ir embora e não foram.', '"Eu fiquei", diz {n}, como quem confere se é verdade.'], done: '{n} dorme a noite toda, sem a mão na faca. Ninguém comenta, mas todo mundo viu.' },
+    mesa: { tell: '"Fome tem cheiro", diz {n}. "Eu queria uma mesa comprida, na rua, e ninguém perguntando quem paga."', step: ['A fila dá a volta na esquina. {n} serve o último prato e só então lembra de comer.', 'Uma criança pede para repetir e olha em volta com medo. {n} enche o prato até a borda.'], done: 'Quando o bando chega, a mesa já está na rua, e desta vez foi a rua que pôs. {n} tem um lugar guardado.' },
+    mares: { tell: '"Dizem que a água muda de gosto", diz {n}. "Eu queria provar todas. É bobo. Eu sei que é bobo."', step: ['{n} entra na água até o joelho, prova, faz careta e anota alguma coisa numa tira de pano.', '{n} enche um vidrinho, arrolha e põe do lado dos outros.'], done: 'Os vidrinhos estão em fila no parapeito, cada um de um azul. {n} fica olhando a luz passar por eles.' },
+    terra: { tell: '"Eu não quero isso para sempre", diz {n}. "Um dia quero um chão que não balance, e uma porta minha."', step: ['{n} anda pelo terreno, mede com os passos e fica um tempo parado no lugar onde seria a janela.', 'O dono da terra guarda o sinal e aperta a mão de {n}. É a primeira vez que alguém o chama de vizinhança.'], done: 'A escritura tem três carimbos e o nome de {n}. Volta para o navio dobrada dentro da camisa.' }
+  });
+
+  function storyDefault(m, others) {
+    const pool = codexOr('CREW_PASTS', PASTS);
+    const kinds = Object.keys(DREAM_KINDS);
+    const at = npcHash32(livingSeed() + '|historia|' + m.id);
+    const used = others || [];
+    const spin = (list, start, taken) => { for (let i = 0; i < list.length; i++) { const x = list[(start + i) % list.length]; if (!taken.includes(x)) return x; } return list[start % list.length]; };
+    return { v: 1, past: spin(pool.map(p => p.id), at, used.map(s => s.past)), dream: spin(kinds, at >>> 5, used.map(s => s.dream)), open: 0, helped: 0, helpedDay: null, places: [], mark: null, wins: 0, winsUsed: 0, promised: null, bound: false };
+  }
+
+  /** A história de alguém do bando. Só leitura: quem não tem ficha recebe a de partida. */
+  function storyOf(m) {
+    const cl = crewLifeState();
+    const list = (cl && cl.stories) || {};
+    return list[String(m.id)] || storyDefault(m, Object.values(list));
+  }
+
+  /** A história para escrever. Só dentro de transação. */
+  function storySheet(m) {
+    const cl = crewLifeState();
+    if (!cl.stories) cl.stories = {};
+    const key = String(m.id);
+    if (!cl.stories[key]) cl.stories[key] = storyDefault(m, Object.values(cl.stories));
+    return cl.stories[key];
+  }
+
+  function captainStory() { return Object.assign({ dream: null, day: null, step: 0, past: null }, (crewLifeState() || {}).captain); }
+  function captainSheet() { const cl = crewLifeState(); cl.captain = captainStory(); return cl.captain; }
+  function daysAboard(m) { return Math.max(0, livingDay() - (Number(m.joinedDay) || 1)); }
+  function named(text, m) { return String(text).split('{n}').join(m.name); }
+  function moodMove(key, delta) { const mood = state.crewMorale; if (mood) mood[key] = clamp((Number(mood[key]) || 0) + delta, 0, 100); }
+
+  /** Pode contar a parte seguinte agora? 0 = passado, 1 = sonho, 2 = o que não conta a ninguém. */
+  function readyToOpen(m) {
+    const need = ABOARD.open[storyOf(m).open];
+    return Boolean(need && daysAboard(m) >= need.days && crewRelationOf(captainDisplayName(), m.name).affinity >= need.affinity);
+  }
+
+  /** O quanto a pessoa cresceu, num número só, para o sonho do ofício comparar. */
+  function growthScore(m) { const g = growthOf(m); return rankIndex(g.rank) * 100 + growthSystems(g).reduce((s, id) => s + stageForXp(g.mastery[id]).stage, 0); }
+
+  /** O que falta para ajudar o sonho de alguém hoje (null = dá para ajudar agora). */
+  function dreamMissing(m) {
+    const s = storyOf(m);
+    const D = ABOARD.dream;
+    const k = DREAM_KINDS[s.dream];
+    if (s.open < 2) return 'ainda não contou';
+    if (s.helped >= D.steps) return 'já se cumpriu';
+    const wait = s.helpedDay === null ? 0 : s.helpedDay + D.restDays - livingDay();
+    if (wait > 0) return 'dar tempo ao tempo';
+    if (['mapa', 'casa', 'mesa', 'terra'].includes(s.dream) && ensureState().voyage.active) return 'chegar a um porto';
+    if (['mapa', 'mesa', 'terra'].includes(s.dream) && s.places.includes(state.islandCode)) return 'chegar a outra ilha';
+    if (s.dream === 'mares' && s.places.includes(hereRegion())) return 'chegar a outro mar';
+    if (s.dream === 'terra' && islandReputationIn(state, state.currentIsland) < 15) return 'uma ilha que goste do bando';
+    if (k.berries && (Number(state.meta.berries) || 0) < getScaledPrice(k.berries)) return 'dinheiro no cofre';
+    if (k.supplies && (Number(state.meta.supplies) || 0) < k.supplies + 10) return 'mantimentos de sobra';
+    if (s.dream === 'oficio' && growthScore(m) <= (s.mark === null ? growthScore(m) : s.mark)) return 'subir de rank ou de estágio';
+    if (s.dream === 'acerto' && s.wins <= s.winsUsed) return 'vencer alguém à altura';
+    return null;
+  }
+
+  /** Quem do bando pode ter o sonho ajudado agora: quem espera há mais tempo primeiro. */
+  function dreamers() { return freeMembers().filter(m => !dreamMissing(m)).sort((a, b) => (storyOf(a).helpedDay || 0) - (storyOf(b).helpedDay || 0)); }
+
+  /** Ajudar o sonho de alguém: custa de verdade e aumenta a confiança. Na terceira vez ele se cumpre. */
+  function helpDream(memberId) {
+    const m = dreamers().find(x => String(x.id) === String(memberId));
+    if (!m) return { ok: false, msg: 'Hoje não dá para ajudar nisso.' };
+    const blocked = playerGate('crew_act');
+    if (blocked) return blocked;
+    return runTx('Sonho de ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const D = ABOARD.dream;
+      const s = storySheet(m);
+      const k = DREAM_KINDS[s.dream];
+      const paid = [];
+      if (k.berries) { const cost = getScaledPrice(k.berries); state.meta.berries -= cost; paid.push(formatBerries(cost)); }
+      if (k.supplies) { state.meta.supplies = clamp(Number(state.meta.supplies) - k.supplies, 0, 100); paid.push(k.supplies + '% dos mantimentos'); if (state.islandCode) noteIslandStanding(state.islandCode, 5, m.name + ' pôs mesa na rua para quem não tinha.'); }
+      s.places.push(s.dream === 'mares' ? hereRegion() : state.islandCode);
+      Object.assign(s, { helped: s.helped + 1, helpedDay: livingDay(), mark: growthScore(m), winsUsed: s.wins, promised: null });
+      const done = s.helped >= D.steps;
+      if (done) { s.bound = true; moodMove('morale', D.morale); }
+      touchCrewRelation(captainDisplayName(), m.name, { affinity: done ? D.bond : D.affinity, tension: D.tension, note: done ? 'O capitão ajudou até o fim, e ' + m.name + ' não esquece.' : 'O capitão ajudou no que ' + m.name + ' mais quer.' });
+      growthNews(m, 'sonho', done ? 'Cumpriu o que queria do mar: ' + k.label.toLowerCase() + '.' : 'Ficou mais perto do que quer: ' + k.label.toLowerCase() + '.', { dream: s.dream, step: s.helped }, tx);
+      const L = DREAM_LINES[s.dream];
+      return { ok: true, hours: k.hours, lines: (done ? [L.done] : L.step).map(x => named(x, m)), note: `Sonho de ${m.name}: ${s.helped} de ${D.steps}${paid.length ? ', custou ' + paid.join(' e ') : ''}. A confiança no capitão subiu.` };
+    });
+  }
+
+  // ---- O sonho e o passado do capitão ----
+
+  /** Até onde o capitão já chegou no que disse que queria. */
+  function captainMeasure(id) {
+    if (id === 'livre') return new Set((state.visitedIslands || []).map(x => { const i = atlasIsland(x.code || x.name); return i ? regionOfPlace(i) : null; }).filter(Boolean)).size;
+    if (id === 'trono') return arcsPosterValue('crew:capitao');
+    if (id === 'justica') { const rep = ensureLiving().playerRep || {}; return Math.max(0, -Math.min(Number(rep['fac-gov']) || 0, Number(rep['fac-mar']) || 0)); }
+    if (id === 'lar') return ALL_ISLANDS.filter(i => islandReputationIn(state, i) >= 40).length;
+    return Number(state.meta.berries) || 0;
+  }
+
+  /** O capitão diz ao fogo o que quer. Quem quer o contrário escuta também. */
+  function captainSpeaks(kind, id) {
+    const isDream = kind === 'sonho';
+    const pick = isDream ? CAPTAIN_DREAMS[id] : CAPTAIN_PASTS.find(p => p.id === id);
+    const now = captainStory();
+    if (!pick || (isDream ? now.dream : now.past)) return { ok: false, msg: 'Isso já foi dito.' };
+    const blocked = playerGate('crew_act');
+    if (blocked) return blocked;
+    return runTx('O capitão ao fogo: ' + kind, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      const D = ABOARD.dream;
+      const cap = captainDisplayName();
+      const mine = captainSheet();
+      cl.fire = Object.assign({}, cl.fire, { ask: null });
+      const heard = freeMembers();
+      const against = [];
+      if (isDream) Object.assign(mine, { dream: id, day: livingDay() }); else mine.past = id;
+      heard.forEach(m => {
+        const k = DREAM_KINDS[storyOf(m).dream];
+        const bad = isDream && k.clash === id;
+        if (bad) against.push(m.name);
+        touchCrewRelation(cap, m.name, bad ? { tension: D.clash, note: 'O que ' + m.name + ' quer não cabe no que o capitão quer.' } : { affinity: isDream && k.kin === id ? D.kin : ABOARD.captain.affinity });
+      });
+      if (tx) tx.queueEvent('CAPTAIN_SPOKE', { kind, id, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      safeLedger('TRIPULAÇÃO', isDream ? 'O capitão disse o que quer: ' + pick.label.toLowerCase() + '.' : 'O capitão contou de onde veio.');
+      const quiet = against.length ? ` ${against[0]} para de mexer na brasa.` : '';
+      return { ok: true, hours: 2, lines: isDream ? [`${pick.say}, diz ${cap}. Ninguém ri.${quiet}`, `${cap} demora, e fala: ${pick.say}. Dito em voz alta, fica maior.${quiet}`] : [pick.text.split('{n}').join(cap)],
+        note: isDream ? `Sonho do capitão: ${pick.label.toLowerCase()}.${against.length ? ' Bate com o de ' + against.join(' e ') + '.' : ''}` : 'O bando sabe um pouco mais do capitão.' };
+    });
+  }
+
+  /** O sonho do capitão anda com o que ele faz no mundo, não com um botão. Dentro de transação. */
+  function stepCaptainDream() {
+    const now = captainStory();
+    if (!now.dream || now.step >= 3 || captainMeasure(now.dream) < CAPTAIN_DREAMS[now.dream].steps[now.step]) return;
+    const mine = captainSheet();
+    mine.step += 1;
+    moodMove('morale', ABOARD.captain.morale);
+    const cap = captainDisplayName();
+    crewTell('sonho-capitao|' + mine.step, mine.step >= 3 ? `Alguém lembra o que ${cap} disse ao fogo, tempos atrás. Ninguém ri desta vez também, mas por outro motivo.` : `${cap} fica um tempo na proa sem dizer nada. O que falou ao fogo parece menos distante.`);
+    safeLedger('TRIPULAÇÃO', 'O sonho do capitão andou: ' + CAPTAIN_DREAMS[now.dream].label.toLowerCase() + ' (' + mine.step + ' de 3).');
+  }
+
+  // ---- Fogueira ----
+
+  /** A noite de hoje (a madrugada ainda é a noite de ontem); null quando é dia. */
+  function nightNow() {
+    const minute = UVP_CLOCK.getMinute();
+    return dayPartOf(minute).id === 'noite' ? livingDay() - (minute < 720 ? 1 : 0) : null;
+  }
+
+  /** Quem está com vontade de falar esta noite: primeiro quem já confia o bastante para contar mais. */
+  function firesideSeats() {
+    const night = nightNow();
+    const cl = crewLifeState();
+    if (night === null || !cl || (cl.fire && cl.fire.night === night)) return [];
+    const turn = (m) => npcHash32(livingSeed() + '|fogo|' + night + '|' + m.id);
+    return freeMembers().sort((a, b) => Number(readyToOpen(b)) - Number(readyToOpen(a)) || turn(a) - turn(b)).slice(0, ABOARD.talk.seats);
+  }
+
+  /** Sentar ao fogo com alguém: uma conversa por noite. */
+  function sitByFire(memberId) {
+    const m = firesideSeats().find(x => String(x.id) === String(memberId));
+    if (!m) return { ok: false, msg: 'Esta noite não há mais conversa.' };
+    const blocked = playerGate('crew_fire');
+    if (blocked) return blocked;
+    const opens = readyToOpen(m);
+    return runTx('Fogueira com ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      const T = ABOARD.talk;
+      cl.fire = { night: nightNow(), nights: ((cl.fire && cl.fire.nights) || 0) + 1, ask: null };
+      const s = storySheet(m);
+      touchCrewRelation(captainDisplayName(), m.name, { affinity: T.affinity, tension: T.tension });
+      if (!opens) return { ok: true, hours: T.hours, lines: [`${m.name} fala do serviço, do tempo e de nada. Fica até o fogo baixar, e isso já é alguma coisa.`, `${m.name} divide o que sobrou do jantar e não diz quase nada. Não é um silêncio ruim.`, `${m.name} começa a contar uma coisa, para no meio e ri. "Outro dia."`, `A conversa com ${m.name} dá voltas e não chega a lugar nenhum. Ninguém tinha pressa.`, `${m.name} mexe na brasa com um graveto. "Você também não dorme", diz, e é tudo.`], note: `${m.name} confia um pouco mais no capitão.` };
+      const past = codexOr('CREW_PASTS', PASTS).find(p => p.id === s.past) || PASTS[0];
+      const line = s.open === 0 ? past.parts[0] : s.open === 1 ? DREAM_LINES[s.dream].tell : past.parts[1];
+      s.open += 1;
+      if (s.open === 2) s.mark = growthScore(m);
+      const what = ['', 'de onde veio', 'o que quer do mar', 'o que não conta a ninguém'][s.open];
+      growthNews(m, 'historia', 'Contou ao capitão ' + what + '.', { open: s.open }, tx);
+      return { ok: true, hours: T.hours, lines: [named(line, m)], note: `${m.name} contou ${what}${s.open === 2 ? ': ' + DREAM_KINDS[s.dream].label.toLowerCase() : ''}.` };
+    });
+  }
+
+  /** O capitão resolve falar de si: a cena seguinte traz o que dizer. */
+  function captainWantsToTalk(kind) {
+    if (!firesideSeats().length || !['sonho', 'passado'].includes(kind)) return { ok: false, msg: 'Agora não é hora.' };
+    const blocked = playerGate('crew_fire');
+    if (blocked) return blocked;
+    return runTx('O capitão quer falar', ['UVP_CREW_ENGINE'], () => {
+      const cl = crewLifeState();
+      cl.fire = { night: nightNow(), nights: ((cl.fire && cl.fire.nights) || 0) + 1, ask: kind };
+      return { ok: true, hours: 0.5, lines: ['A conversa morre, e desta vez os olhos param em quem comanda.', 'Alguém pergunta, meio brincando: "E você?" O resto da roda para de mastigar.'], note: 'O bando espera a resposta do capitão.' };
+    });
+  }
+
+  // ---- Convívio em toda cena e romance por etapas ----
+
+  /** Momentos que só cabem em quem tem aquele ofício. {a} = quem tem o ofício, {b} = a outra pessoa. */
+  const CLASS_LIFE = freezeDeep({
+    combatente: ['{a} ensina {b} a cair. "Bater qualquer um bate", explica.', '{a} afia a lâmina de {b} sem pedir licença e devolve melhor do que estava.'],
+    artilheiro: ['{a} tira o cachimbo da boca de {b} e aponta para o barril. {b} entende.', '{a} conta a {b} quantos dedos já viu alguém perder. {b} guarda as mãos no bolso.'],
+    navegador: ['{a} mostra a {b} qual estrela não sai do lugar. {b} finge que já sabia.', '{a} pede a {b} que segure a ponta do mapa e esquece {b} ali por uma hora.'],
+    inventor: ['{a} pede um botão emprestado a {b}. O botão vira peça e não volta.', '{a} testa uma coisa nova em {b}, que só descobre depois que era teste.'],
+    carpinteiro: ['{a} conserta o banco de {b} e não diz nada. {b} senta e percebe.', '{a} dá a {b} um pedaço de lixa e um canto quieto. Era disso que {b} precisava.'],
+    cozinheiro: ['{a} separa o pedaço de que {b} gosta e jura que foi sorte.', '{a} expulsa {b} da panela com a colher. É a terceira vez hoje.'],
+    medico: ['{a} olha a língua de {b} contra a vontade de {b}. Está tudo bem, e isso irrita os dois.', '{a} troca um curativo de {b} e escuta mais do que pergunta.'],
+    timoneiro: ['{a} deixa {b} segurar o rumo por um instante e não tira os olhos das mãos de {b}.', '{a} e {b} discutem se vem vento. Vem, e {a} não comenta.'],
+    vigia: ['{a} sabe o que {b} fez ontem à noite. Não conta, só deixa claro que sabe.', '{a} aponta um ponto no horizonte, e {b} passa a tarde tentando ver.'],
+    musico: ['{a} faz uma rima com o nome de {b}. O bando inteiro aprende antes do jantar.', '{a} toca baixo, só para {b} pegar no sono.'],
+    especialista: ['{a} explica o próprio trabalho a {b} pela quarta vez. Desta vez {b} quase entende.', '{a} pede silêncio, e {b} respira alto de propósito.']
+  });
+
+  const MORE_LIFE = freezeDeep([
+    { cat: 'Conversa', affinity: 1, tension: 0, text: ['{a} e {b} concordam sobre o tempo, o que nunca acontece.', '{a} conta uma piada comprida. {b} ri antes do fim, por pena.', '{a} pergunta a {b} se tem medo de escuro. A resposta demora.'] },
+    { cat: 'Cuidado', affinity: 1, tension: -2, text: ['{a} deixa a última laranja perto de {b} e sai assobiando.', '{a} costura a manga de {b} com linha da cor errada. {b} usa assim mesmo.'] },
+    { cat: 'Rivalidade', affinity: 0, tension: 4, text: ['{a} e {b} querem o mesmo canto para dormir. Ninguém dorme bem.', '{a} corrige {b} na frente de todo mundo. {b} agradece com os dentes fechados.', '{a} e {b} disputam quem carrega mais peso. As costas dos dois perdem.'] }
+  ]);
+
+  const ROMANCE = freezeDeep([
+    { cat: 'Olhares', text: ['{a} olha para {b} um pouco mais do que precisava. {b} deixa a caneca cair.', '{a} esquece o que ia dizer quando {b} chega perto.'], solo: 'Olham um para o outro mais do que precisam' },
+    { cat: 'Companhia', text: ['{a} guarda lugar para {b} sem ninguém pedir. O lugar é sempre o mesmo.', '{a} e {b} trocam de turno para ficar no mesmo.'], solo: 'Procuram a companhia um do outro' },
+    { cat: 'Confissão', text: ['{a} diz a {b} o que o bando inteiro já sabia. {b} leva a noite para responder, e responde que sim.', '"Eu ia falar primeiro", diz {b}. {a} ri de alívio.'], solo: 'Já disseram o que sentem' },
+    { cat: 'Namoro', text: ['{a} e {b} dividem o mesmo cobertor e a mesma briga boba de manhã.', '{a} anda de mãos dadas com {b} e desafia quem quiser comentar.'], solo: 'Estão juntos' },
+    { cat: 'Compromisso', text: ['{a} e {b} trocam dois anéis de corda feitos à mão. Quem estava perto tirou o chapéu.', '{a} promete, {b} promete, e alguém funga alto demais lá atrás.'], solo: 'Prometeram ficar' }
+  ]);
+
+  // O capitão e alguém do bando: uma entrada por etapa. A coleção CAPTAIN_ROMANCE do códex, quando existir, entra no lugar.
+  const CAPTAIN_ROMANCE = freezeDeep([
+    { sign: 'Os olhos de {n} demoram em você', label: 'Sustentar o olhar de {n}',
+      yes: ['{c} não desvia os olhos. {n} também não, e a conversa em volta segue sem os dois.', '{n} sorri para o chão. {c} finge que não viu, e finge mal.'],
+      no: ['{c} fala do serviço de amanhã. {n} entende, faz que sim com a cabeça, e continua por perto do mesmo jeito.', '{c} trata {n} como sempre tratou. A noite segue leve, e ninguém deve nada a ninguém.'] },
+    { sign: '{n} guardou um lugar ao lado', label: 'Aceitar a companhia de {n}',
+      yes: ['{c} ocupa o lugar que {n} guardou. Falam pouco e demoram muito.', '{n} conta uma história que já contou. {c} pede de novo, só para ficar mais um pouco.'],
+      no: ['{c} agradece e fica onde está. {n} não pergunta por quê.', 'Hoje não, diz {c}. {n} dá de ombros e deixa o lugar guardado.'] },
+    { sign: '{n} quer dizer uma coisa e não acha por onde', label: 'Dizer a {n} o que sente',
+      yes: ['{c} diz de uma vez, antes que a coragem acabe. {n} fica em silêncio, e depois responde que também.', '"Eu ia falar primeiro", diz {n}, quando {c} termina.'],
+      no: ['{c} começa a frase e guarda o resto. {n} diz que espera.', 'Ainda não, pede {c}. {n} aperta a mão que tem perto e muda de assunto.'] },
+    { sign: '{n} já não se importa que o bando veja', label: 'Assumir diante do bando o que há com {n}',
+      yes: ['{c} pega a mão de {n} na frente de todo mundo. Alguém assobia, alguém manda calar.', '{n} encosta a cabeça no ombro de {c}. O bando inteiro arranja outra coisa para olhar.'],
+      no: ['{c} pede que fique entre os dois por enquanto. {n} pensa e aceita.', 'Mais adiante, diz {c}. {n} solta a mão devagar, sem mágoa.'] },
+    { sign: '{n} trançou dois anéis de corda', label: 'Prometer ficar com {n}',
+      yes: ['{c} estende a mão, e {n} acerta o anel de corda no dedo. Nenhum dos dois faz discurso.', '{n} promete com três palavras. {c} responde com as mesmas três.'],
+      no: ['{c} fecha a mão de {n} sobre os anéis e pede tempo. {n} guarda os dois no bolso.', 'Uma promessa dessas não se faz com pressa, diz {c}. {n} concorda, olhando longe.'] }
+  ]);
+  const CAPTAIN_ID = 'CAPTAIN';
+
+  /** O capitão como par possível: mesma forma de um tripulante para as contas do romance. */
+  function captainActor() { return { id: CAPTAIN_ID, name: captainDisplayName(), age: Number((state.captainCanon || {}).age || (state.meta || {}).captainAge) || 0 }; }
+  /** Quem é este lado do par, se ainda estiver vivo e a bordo. */
+  function romanceSide(id) { if (id === CAPTAIN_ID) return captainActor(); const m = crewMemberById(id); return m && m.alive !== false ? m : null; }
+
+  function romanceKey(a, b) { return [String(a.id), String(b.id)].sort().join('|'); }
+  function romanceOf(m) { const list = Object.entries((crewLifeState() || {}).romances || {}); const hit = list.find(([k, r]) => r.step > 0 && k.split('|').includes(String(m.id))); return hit ? { key: hit[0], step: hit[1].step, day: hit[1].day, partner: hit[0].split('|').find(id => id !== String(m.id)) } : null; }
+
+  /** A etapa seguinte entre duas pessoas, se ela couber hoje. Só entre gente adulta e sem outro par. */
+  function romanceStep(a, b) {
+    const R = ABOARD.romance;
+    const key = romanceKey(a, b);
+    const ra = romanceOf(a);
+    const rb = romanceOf(b);
+    if (Math.min(Number(a.age) || 0, Number(b.age) || 0) < R.minAge || (ra && ra.key !== key) || (rb && rb.key !== key)) return null;
+    if (npcHash32(livingSeed() + '|par|' + key) % 100 >= R.pairPct) return null;
+    const now = (crewLifeState().romances || {})[key] || { step: 0, day: livingDay() };
+    const need = R.steps[now.step];
+    const rel = crewRelationOf(a.name, b.name);
+    if (now.over || (now.wait || 0) > livingDay() || !need || rel.affinity < need.affinity || rel.tension > R.maxTension || livingDay() - now.day < Math.round(need.days * paceRule().lessonMult)) return null;
+    return { key, step: now.step + 1 };
+  }
+
+  /** A etapa que cabe hoje entre o capitão e alguém: além das contas de qualquer par, a história dos dois precisa ter andado. */
+  function captainRomanceStep(m) {
+    const C = ABOARD.romance.captain;
+    const next = romanceStep(captainActor(), m);
+    if (!next) return null;
+    const s = storyOf(m);
+    const clash = DREAM_KINDS[s.dream].clash;
+    if (s.open < C.open[next.step - 1] || (next.step >= C.clashFrom && clash !== null && clash === captainStory().dream)) return null;
+    return next;
+  }
+
+  /** Quem do bando deixa ver, esta noite, que sente alguma coisa pelo capitão. Um por vez; null quase sempre. */
+  function captainHeart() {
+    if (nightNow() === null || crewHeldByArc() || jailView()) return null;
+    const cap = captainDisplayName();
+    return freeMembers().filter(m => captainRomanceStep(m)).sort((a, b) => crewRelationOf(cap, b.name).affinity - crewRelationOf(cap, a.name).affinity)[0] || null;
+  }
+
+  /** O capitão responde. O romance só anda por aqui: sem um sim do jogador, nada muda. */
+  function answerHeart(choice, memberId) {
+    if (choice === 'fim') return endCaptainRomance(memberId);
+    const m = captainHeart();
+    if (!m || String(m.id) !== String(memberId) || !['sim', 'nao'].includes(choice)) return { ok: false, msg: 'Agora não é hora.' };
+    const blocked = playerGate('crew_fire');
+    if (blocked) return blocked;
+    const C = ABOARD.romance.captain;
+    const next = captainRomanceStep(m);
+    const words = codexOr('CAPTAIN_ROMANCE', CAPTAIN_ROMANCE)[next.step - 1] || CAPTAIN_ROMANCE[next.step - 1];
+    const say = (list) => list.map(t => named(t, m).split('{c}').join(captainDisplayName()));
+    return runTx('Resposta a ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      const day = livingDay();
+      if (!cl.romances) cl.romances = {};
+      if (choice === 'sim') {
+        cl.romances[next.key] = { step: next.step, day };
+        touchCrewRelation(captainDisplayName(), m.name, { affinity: 2, tension: -3 });
+        growthNews(m, 'romance', 'Com o capitão: ' + ROMANCE[next.step - 1].cat.toLowerCase() + '.', { step: next.step }, tx);
+        tx.queueEvent('CREW_ROMANCE_STEP', { pair: next.key, step: next.step, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+        return { ok: true, hours: C.hours, lines: say(words.yes), note: `${m.name} e o capitão: ${ROMANCE[next.step - 1].cat.toLowerCase()}.` };
+      }
+      const now = cl.romances[next.key] || { step: 0, day };
+      const first = now.step === 0;
+      const asks = (now.asks || 0) + (first ? 1 : 0);
+      cl.romances[next.key] = Object.assign({}, now, { wait: day + (first ? C.askAgain : C.moreTime), asks }, first && asks >= C.asks ? { over: true } : {});
+      return { ok: true, hours: 1, lines: say(words.no), note: first ? `${m.name} segue como amizade. Nada se perde.` : `${m.name} e o capitão ficam como estão.` };
+    });
+  }
+
+  /** O jogador termina o romance, na ficha da pessoa. Dói nela e o bando percebe. */
+  function endCaptainRomance(memberId) {
+    const mine = romanceOf(captainActor());
+    const m = crewMemberById(memberId);
+    if (!mine || !m || mine.partner !== String(m.id)) return { ok: false, msg: 'Não há o que terminar.' };
+    const blocked = playerGate('crew_act');
+    if (blocked) return blocked;
+    const C = ABOARD.romance.captain;
+    return runTx('Fim do romance com ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      closeRomance(mine.key, tx);
+      touchCrewRelation(captainDisplayName(), m.name, { tension: C.endTension, note: 'O romance com o capitão acabou.' });
+      moodMove('morale', -C.endMorale);
+      growthNews(m, 'romance', 'O romance com o capitão acabou.', { step: 0 }, tx);
+      return { ok: true, hours: 1, lines: [named('{n} escuta até o fim e pede para ficar um pouco sem companhia.', m)], note: `O romance com ${m.name} acabou.` };
+    });
+  }
+
+  /** Fecha um romance de vez. Dentro de transação. */
+  function closeRomance(key, tx) {
+    Object.assign(crewLifeState().romances[key], { step: 0, over: true, day: livingDay() });
+    if (tx) tx.queueEvent('CREW_ROMANCE_STEP', { pair: key, step: 0, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+  }
+
+  /** Convívio: em toda cena duas pessoas livres dividem um momento, e a relação delas muda. */
+  function crewLifeMoment(scene, tx) {
+    const free = freeMembers();
+    if (free.length < 2) return null;
+    const rnd = npcRng(livingSeed() + '|convivio|' + scene);
+    const cl = crewLifeState();
+    const last = state.crewLifeEvents[0];
+    const pairs = free.flatMap((a, i) => free.slice(i + 1).map(b => [a, b]));
+    const other = pairs.filter(([a, b]) => !last || last.pair !== a.name + ' e ' + b.name && last.pair !== b.name + ' e ' + a.name);
+    const [x, y] = pickOne(other.length ? other : pairs, rnd);
+    const [a, b] = rnd() < 0.5 ? [x, y] : [y, x];
+    const rel = crewRelationOf(a.name, b.name);
+    const mood = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100;
+    const place = placeNow();
+    const hour = Math.floor(UVP_CLOCK.getMinute() / 60);
+    const said = state.crewLifeEvents.slice(0, 14).map(e => e.k).filter(Boolean);
+    const heart = romanceStep(a, b);
+    const own = codexOr('CREW_LIFE_BY_CLASS', null);
+    const byClass = own ? own.filter(e => e.classId === memberClass(a).classId).flatMap(e => e.text) : CLASS_LIFE[memberClass(a).classId] || [];
+    const list = heart ? [Object.assign({ affinity: 2, tension: -3 }, ROMANCE[heart.step - 1])]
+      : CREW_LIFE_SCENES.concat(MORE_LIFE, byClass.length ? { cat: 'Ofício', affinity: 1, tension: -1, text: byClass } : []);
+    const pool = list.filter(s => rel.affinity >= (s.minAffinity || 0) && mood <= (s.maxMorale || 100))
+      .flatMap(s => s.text.filter(t => placeFits(t, place) && hourFits(t, hour) && !said.includes(npcHash32(t))).map(t => ({ s, t })));
+    if (!pool.length) return null;
+    const { s, t } = pickOne(pool, rnd);
+    const text = t.split('{a}').join(a.name).split('{b}').join(b.name);
+    if (heart) {
+      if (!cl.romances) cl.romances = {};
+      cl.romances[heart.key] = { step: heart.step, day: livingDay() };
+      if (tx) tx.queueEvent('CREW_ROMANCE_STEP', { pair: heart.key, step: heart.step, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    }
+    touchCrewRelation(a.name, b.name, { affinity: s.affinity, tension: s.tension, note: text });
+    state.crewLifeEvents.unshift({ day: livingDay(), scene, pair: a.name + ' e ' + b.name, cat: s.cat, text, k: npcHash32(t) });
+    if (state.crewLifeEvents.length > CREW_ACT_TUNING.listKept) state.crewLifeEvents.length = CREW_ACT_TUNING.listKept;
+    return s.cat;
+  }
+
+  /** O momento entre duas pessoas nesta cena, para a cena contar. Só leitura. */
+  function lifeOfScene(scene) { return (state.crewLifeEvents || []).find(e => e.scene === scene) || null; }
+
+  /** Brigou demais, acabou: o par se desfaz e o convés sente. Quem perdeu o par para a morte também fica livre. */
+  function stepRomances(tx) {
+    Object.entries(crewLifeState().romances || {}).forEach(([key, r]) => {
+      if (!r.step || r.over) return;
+      const ids = key.split('|');
+      const [a, b] = ids.map(romanceSide);
+      if (!a || !b) {
+        closeRomance(key, tx);
+        const lost = ids.includes(CAPTAIN_ID) ? crewMemberById(ids.find(id => id !== CAPTAIN_ID)) : null;
+        if (lost) crewTell('luto|' + key, `O lugar de ${lost.name} fica vazio ao lado de ${captainDisplayName()}. Ninguém senta ali.`);
+        return;
+      }
+      if (crewRelationOf(a.name, b.name).tension < ABOARD.romance.breakTension) return;
+      closeRomance(key, tx);
+      moodMove('morale', -2);
+      crewTell('fim|' + key, `${a.name} e ${b.name} já não se sentam perto. Ninguém pergunta.`);
+    });
+  }
+
+  // ---- Moral baixa: briga, deserção e motim ----
+
+  /** O arco 1 e as horas de crise não perdem gente por mau humor: a história já cobra o bastante. */
+  function crewMayBreak() { const a = arc1State(); return Boolean(a && a.status === 'concluido' && !crewHeldByArc() && !jailView()); }
+
+  /** Quem ainda ouve o capitão até o fim: o sonho cumprido não se esquece. */
+  function isBound(m) { return storyOf(m).bound; }
+
+  /** O ânimo de cada dia: barriga, cansaço e o próprio ânimo de ontem. */
+  function stepMood() {
+    const R = ABOARD.mood;
+    const mood = state.crewMorale;
+    if (!mood || !(state.crew || []).length) return;
+    const v = ensureState();
+    const food = Number(state.meta.supplies) || 0;
+    v.voyage.crewFatigue = clamp((Number(v.voyage.crewFatigue) || 0) - (v.voyage.active ? R.seaRest : R.portRest), 0, 100);
+    mood.fatigue = v.voyage.crewFatigue;
+    if (food <= R.hungerAt) { moodMove('morale', -R.hunger); moodMove('loyalty', -1); }
+    if (v.voyage.crewFatigue >= R.tiredAt) moodMove('morale', -R.tired);
+    if (food >= R.fedAt && v.voyage.crewFatigue < R.tiredAt && mood.morale < R.calmTo) moodMove('morale', 1);
+    // Barriga cheia e navio em paz desfazem, devagar, a birra com o capitão.
+    if (mood.morale >= R.calmTo && food >= R.fedAt && livingDay() % R.easeDays === 0) state.crew.forEach(m => { if (crewRelationOf(captainDisplayName(), m.name).tension > 0) touchCrewRelation(captainDisplayName(), m.name, { tension: -1 }); });
+    if (mood.morale < R.sourAt) moodMove('loyalty', -R.sour);
+    else if (mood.morale >= R.warmAt && mood.loyalty < R.warmTo) moodMove('loyalty', 1);
+  }
+
+  /** Com o ânimo no chão, a dupla que menos se entende acaba no braço. */
+  function stepBrawl(day, tx) {
+    const B = ABOARD.brawl;
+    const cl = crewLifeState();
+    const low = B.below - Number(state.crewMorale.morale);
+    if (low <= 0 || (cl.brawlDay && day - cl.brawlDay < B.restDays) || detRand('briga|' + day) * 100 >= low) return null;
+    const free = (state.crew || []).filter(m => memberWeight(m) > 0);
+    const pairs = free.flatMap((a, i) => free.slice(i + 1).map(b => ({ a, b, t: crewRelationOf(a.name, b.name).tension + npcHash32(day + a.id + b.id) % 5 }))).sort((p, q) => q.t - p.t);
+    if (!pairs.length) return null;
+    const { a, b } = pairs[0];
+    const loser = rankIndex(growthOf(a).rank) < rankIndex(growthOf(b).rank) ? a : b;
+    cl.brawlDay = day;
+    touchCrewRelation(a.name, b.name, { tension: B.tension, note: 'Foram ao braço no dia ' + day + '.' });
+    [a, b].forEach(m => { m.stamina = Math.max(0, (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) - B.stamina); });
+    addInjury(loser.name, 'Rosto inchado de briga', { part: 'rosto', severity: 'moderada', cause: 'CREW_BRAWL' });
+    moodMove('morale', -B.morale);
+    crewTell('briga|' + day, `${a.name} e ${b.name} foram ao braço por causa de um prato. Não era por causa do prato.`);
+    safeLedger('TRIPULAÇÃO', a.name + ' e ' + b.name + ' brigaram entre si.');
+    if (tx) tx.queueEvent('CREW_BRAWL', { a: a.id, b: b.id, loser: loser.id, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    return a.name + ' e ' + b.name + ' brigaram entre si.';
+  }
+
+  /** Alguém sai do bando. how: paz, frio, desercao ou motim. A ficha e a história ficam guardadas. Dentro de transação. */
+  function partWays(m, how, why, tx) {
+    const cl = crewLifeState();
+    const day = livingDay();
+    const role = crewClassText(m);
+    if (!Array.isArray(cl.left)) cl.left = [];
+    cl.left = cl.left.filter(x => x.id !== m.id).concat({ id: m.id, name: m.name, role, how, why, day, code: state.islandCode || null, place: state.meta.location || '', member: JSON.parse(JSON.stringify(m)), wrote: false }).slice(-20);
+    if (cl.leaving && cl.leaving.id === m.id) cl.leaving = null;
+    cl.leftDay = day;
+    Object.keys(cl.shifts || {}).forEach(k => { if (cl.shifts[k] === m.id) cl.shifts[k] = null; });
+    const g = growthSheet(m);
+    g.school = null;
+    storySheet(m);
+    const mate = romanceOf(m);
+    if (mate && mate.partner === CAPTAIN_ID) { closeRomance(mate.key, tx); moodMove('morale', -ABOARD.romance.captain.leftMorale); crewTell('partiu|' + mate.key, `${captainDisplayName()} dorme pouco depois que ${m.name} se foi. O bando finge que não reparou.`); }
+    else if (mate) { cl.romances[mate.key].step = 0; const other = crewMemberById(mate.partner); if (other) touchCrewRelation(captainDisplayName(), other.name, { tension: 10, note: 'Ficou no bando sem ' + m.name + '.' }); }
+    state.crew = state.crew.filter(x => x !== m);
+    const rec = findKnownNpc(m.id);
+    if (rec && state.islandCode) rec.islandCode = state.islandCode;
+    if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
+    const said = { paz: 'Saiu em paz', frio: 'Saiu sem se despedir', desercao: 'Fugiu do bando', motim: 'Saiu no motim' }[how];
+    state.playerCrewHistory.unshift({ day, who: m.name, event: 'Saída', detail: said + (state.meta.location ? ', em ' + state.meta.location : '') + '.' });
+    safeLedger('TRIPULAÇÃO', m.name + ': ' + said.toLowerCase() + '.');
+    recordCauseSafe('CREW_LEFT', said + ': ' + m.name, day, [String(m.id)], ['UVP_CREW_ENGINE']);
+    if (tx) tx.queueEvent('CREW_MEMBER_LEFT', { memberId: m.id, name: m.name, how, why, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+  }
+
+  function takeFromHold(berriesPct, supplies) {
+    const cash = Math.round((Number(state.meta.berries) || 0) * berriesPct);
+    state.meta.berries = Math.max(0, (Number(state.meta.berries) || 0) - cash);
+    state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - supplies, 0, 100);
+    return cash;
+  }
+
+  /** De madrugada, no porto, quem não acredita mais vai embora com o que cabe na bolsa. */
+  function stepDesertion(day, tx) {
+    const D = ABOARD.desert;
+    const low = D.below - Number(state.crewMorale.morale);
+    if (low <= 0 || ensureState().voyage.active || detRand('fuga|' + day) * 100 >= D.base + low * D.pct) return null;
+    const m = freeMembers().filter(x => !isBound(x) && trustInCaptain(x) < D.trust).sort((a, b) => trustInCaptain(a) - trustInCaptain(b))[0];
+    if (!m) return null;
+    const cash = takeFromHold(D.purse, D.supplies);
+    partWays(m, 'desercao', 'moral', tx);
+    crewTell('desercao|' + m.id, `De manhã, a rede de ${m.name} está dobrada e vazia. Falta comida na despensa e um punhado de moedas.`);
+    return m.name + ' fugiu do bando com ' + formatBerries(cash) + ' e parte da comida.';
+  }
+
+  /** Quem ficaria do lado de fora numa revolta. */
+  function mutineers() { return (state.crew || []).filter(m => memberWeight(m) > 0 && !isBound(m) && trustInCaptain(m) < ABOARD.mutiny.trust).sort((a, b) => trustInCaptain(a) - trustInCaptain(b)); }
+
+  /** Dias seguidos no fundo do poço viram motim, com prazo para o capitão responder. */
+  function stepMutiny(day, tx) {
+    const M = ABOARD.mutiny;
+    const cl = crewLifeState();
+    const mood = state.crewMorale;
+    if (cl.mutiny) {
+      cl.mutiny.ids = cl.mutiny.ids.filter(id => crewMemberById(id));
+      if (!cl.mutiny.ids.length) { cl.mutiny = null; return null; }
+      return day - cl.mutiny.day >= M.deadline ? loseMutiny(tx).note : null;
+    }
+    const bad = Number(mood.morale) < M.morale || Number(mood.loyalty) < M.loyalty;
+    cl.lowDays = bad ? (Number(cl.lowDays) || 0) + 1 : 0;
+    const side = mutineers();
+    if (cl.lowDays < M.days || (state.crew || []).length < M.minCrew || side.length < 2 || (cl.mutinyDay && day - cl.mutinyDay < M.after)) return null;
+    cl.lowDays = 0;
+    cl.mutinyDay = day;
+    cl.mutiny = { day, leaderId: side[0].id, ids: side.map(m => m.id) };
+    crewTell('motim|' + day, `${side[0].name} para na frente do capitão com ${side.length > 2 ? 'gente atrás' : side[1].name + ' ao lado'}. Ninguém trouxe a comida. Trouxeram as facas.`);
+    safeLedger('TRIPULAÇÃO', 'Motim: ' + side.map(m => m.name).join(', ') + ' contra o capitão.');
+    if (tx) tx.queueEvent('CREW_MUTINY', { stage: 'comeco', ids: cl.mutiny.ids, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    return 'Motim a bordo: ' + side.map(m => m.name).join(', ') + '.';
+  }
+
+  /** O motim que o capitão perde: levam o cofre, a comida e o respeito. */
+  function loseMutiny(tx) {
+    const M = ABOARD.mutiny;
+    const cl = crewLifeState();
+    const side = cl.mutiny.ids.map(crewMemberById).filter(Boolean);
+    const cash = takeFromHold(M.loseBerries, Math.round((Number(state.meta.supplies) || 0) * M.loseSupplies));
+    side.forEach(m => partWays(m, 'motim', 'motim', tx));
+    cl.mutiny = null;
+    addInjury('Capitão', 'Surra dos próprios homens', { part: 'costelas', severity: 'moderada', cause: 'CREW_MUTINY' });
+    if (state.crewMorale) Object.assign(state.crewMorale, { morale: Math.max(30, Number(state.crewMorale.morale) || 0), loyalty: Math.max(30, Number(state.crewMorale.loyalty) || 0) });
+    crewTell('motim-fim|' + livingDay(), `O cofre está aberto e quase vazio. ${side.map(m => m.name).join(', ').replace(/, ([^,]*)$/, ' e $1')} já não ${side.length > 1 ? 'estão' : 'está'} aqui, e o corpo do capitão lembra por quê.`);
+    if (tx) tx.queueEvent('CREW_MUTINY', { stage: 'perdido', ids: side.map(m => m.id), day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    return { ok: true, hours: 1, lines: [`É rápido e feio. Quando o capitão levanta, ${side[0].name} já está longe, com o cofre.`, `Ninguém bate para matar, e é isso que mais dói. Levam o que cabe, e vão.`], note: `Motim perdido: ${side.map(m => m.name).join(', ')} foram embora com ${formatBerries(cash)} e metade da comida.` };
+  }
+
+  /** O quanto os revoltados ainda escutam o capitão. Conta fechada, sem sorte. */
+  function mutinyEar() {
+    const side = crewLifeState().mutiny.ids.map(crewMemberById).filter(Boolean);
+    const bonds = (state.crew || []).filter(isBound).length * ABOARD.mutiny.perBond;
+    return Math.round(side.reduce((s, m) => s + trustInCaptain(m), 0) / side.length) + bonds;
+  }
+
+  function mutinyOdds() {
+    const ids = crewLifeState().mutiny.ids;
+    const power = (list) => list.reduce((s, m) => s + 1 + rankIndex(growthOf(m).rank), 0);
+    const loyal = (state.crew || []).filter(m => memberWeight(m) > 0 && !ids.includes(m.id));
+    return { mine: 2 * (1 + rankIndex(actorRankFromScores(getActorAxes('PLAYER').scores))) + power(loyal), theirs: power(ids.map(crewMemberById).filter(Boolean)) };
+  }
+
+  /** Responder ao motim: dividir o cofre, falar ou enfrentar. */
+  function answerMutiny(choice) {
+    const cl = crewLifeState();
+    if (!cl || !cl.mutiny) return { ok: false, msg: 'Não há motim nenhum.' };
+    const blocked = playerGate('crew_act');
+    if (blocked) return blocked;
+    return runTx('Motim: ' + choice, ['UVP_CREW_ENGINE'], (tx) => {
+      const M = ABOARD.mutiny;
+      const life = crewLifeState();
+      const side = life.mutiny.ids.map(crewMemberById).filter(Boolean);
+      const lead = crewMemberById(life.mutiny.leaderId) || side[0];
+      const cap = captainDisplayName();
+      const settle = (how) => { life.mutiny = null; if (tx) tx.queueEvent('CREW_MUTINY', { stage: how, ids: side.map(m => m.id), day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' }); };
+      const lift = (morale, loyalty) => Object.assign(state.crewMorale, { morale: Math.max(morale, Number(state.crewMorale.morale)), loyalty: Math.max(loyalty, Number(state.crewMorale.loyalty)) });
+      if (choice === 'dividir') {
+        if (!(Number(state.meta.berries) >= getScaledPrice(2000))) return { ok: false, msg: 'Não há o que dividir.' };
+        const cash = takeFromHold(M.share, 0);
+        side.forEach(m => touchCrewRelation(cap, m.name, { tension: -15, note: 'O capitão dividiu o cofre.' }));
+        lift(M.shareMorale, 35);
+        settle('dividido');
+        return { ok: true, hours: 1, lines: [`${cap} abre o cofre na frente de todo mundo e conta em voz alta. ${lead.name} é quem menos olha para o dinheiro.`, `Moeda por moeda, a raiva vai cabendo no bolso. ${lead.name} guarda a faca por último.`], note: `Motim desfeito: ${formatBerries(cash)} divididos com o bando.` };
+      }
+      if (choice === 'falar') {
+        if (mutinyEar() < M.talkForce) { const lost = loseMutiny(tx); return Object.assign(lost, { lines: [`${cap} fala. ${lead.name} deixa terminar, e balança a cabeça. "Era para ter dito isso antes." O resto é rápido e feio.`] }); }
+        side.forEach(m => touchCrewRelation(cap, m.name, { tension: -8, note: 'Ouviu o capitão quando ninguém mais ouvia.' }));
+        lift(35, 30);
+        settle('ouvido');
+        return { ok: true, hours: 2, lines: [`${cap} não levanta a voz. Diz onde errou, um erro de cada vez. ${lead.name} abaixa a faca no terceiro.`, `Demora. ${lead.name} grita, chora de raiva, senta. No fim alguém vai esquentar a comida.`], note: 'Motim desfeito na conversa. O bando ainda espera a comida e o descanso.' };
+      }
+      if (choice !== 'enfrentar') return { ok: false, msg: 'Isso não responde a um motim.' };
+      const odds = mutinyOdds();
+      if (odds.mine < odds.theirs) return loseMutiny(tx);
+      settle('vencido');
+      side.forEach(m => partWays(m, 'motim', 'motim', tx));
+      moodMove('morale', M.winMorale);
+      lift(30, 35);
+      return { ok: true, hours: 1, lines: [`${lead.name} cai primeiro, e a briga acaba ali. Ninguém comemora. Arrumam as trouxas em silêncio.`, `${cap} fica de pé. ${lead.name} também, mas do lado de fora. É assim que termina.`], note: `Motim vencido: ${side.map(m => m.name).join(', ')} foram embora sem nada.` };
+    });
+  }
+
+  // ---- Sair do bando e voltar ----
+
+  /** O motivo de verdade que alguém tem para ir embora hoje (null = fica). */
+  function leaveReason(m) {
+    const L = ABOARD.leave;
+    const s = storyOf(m);
+    const cap = captainStory();
+    if (isBound(m) || daysAboard(m) < L.minDays) return null;
+    if (s.promised !== null && livingDay() - s.promised < L.graceDays) return null;
+    if (trustInCaptain(m) < L.trust) return 'confianca';
+    if (cap.dream && DREAM_KINDS[s.dream].clash === cap.dream && livingDay() - cap.day >= L.dreamDays && trustInCaptain(m) < L.dreamTrust) return 'sonho';
+    return null;
+  }
+
+  /** Um dia de quem pensa em ir: primeiro avisa, espera uma resposta no porto e depois vai. */
+  function stepLeaving(day, tx) {
+    const L = ABOARD.leave;
+    const cl = crewLifeState();
+    if (cl.leaving) {
+      const m = crewMemberById(cl.leaving.id);
+      if (!m || !leaveReason(m)) { cl.leaving = null; return null; }
+      if (ensureState().voyage.active) return null;
+      cl.leaving.ports += 1;
+      if (cl.leaving.ports <= L.wait) return null;
+      moodMove('morale', -L.coldMorale);
+      partWays(m, 'frio', cl.leaving.why, tx);
+      crewTell('saiu|' + m.id, `${m.name} esperou uma resposta e não ouviu nenhuma. O lugar na mesa amanhece vazio.`);
+      return m.name + ' deixou o bando sem se despedir.';
+    }
+    if (cl.mutiny || (cl.leftDay && day - cl.leftDay < L.everyDays)) return null;
+    const m = (state.crew || []).filter(x => memberWeight(x) > 0 && leaveReason(x)).sort((a, b) => trustInCaptain(a) - trustInCaptain(b))[0];
+    if (!m) return null;
+    const why = leaveReason(m);
+    cl.leaving = { id: m.id, why, day, ports: 0 };
+    crewTell('quer-sair|' + m.id, why === 'sonho' ? `${m.name} procura o capitão a sós. "O que você quer não tem lugar para o que eu quero. No próximo porto a gente conversa."` : `${m.name} já arrumou a trouxa e não esconde. "No próximo porto a gente conversa", diz, sem olhar para o capitão.`);
+    return m.name + ' pensa em deixar o bando.';
+  }
+
+  /** O que o capitão responde a quem quer ir: pedir que fique, despedir-se bem ou virar as costas. */
+  function answerLeaving(choice) {
+    const cl = crewLifeState();
+    const m = cl && cl.leaving ? crewMemberById(cl.leaving.id) : null;
+    if (!m) return { ok: false, msg: 'Ninguém está de saída.' };
+    const blocked = playerGate('crew_act');
+    if (blocked) return blocked;
+    if (ensureState().voyage.active && choice !== 'pedir') return { ok: false, msg: 'Ninguém desce no meio do mar.' };
+    return runTx('Despedida de ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const L = ABOARD.leave;
+      const life = crewLifeState();
+      const why = life.leaving.why;
+      const cap = captainDisplayName();
+      if (choice === 'pedir') {
+        const s = storySheet(m);
+        // Fica quem o capitão conhece de verdade; e uma vez só, com uma promessa que tem prazo.
+        const stays = s.promised === null && (why === 'sonho' ? trustInCaptain(m) >= ABOARD.mutiny.talkForce : s.open >= 1);
+        if (!stays) return { ok: true, hours: 1, lines: [`${m.name} ouve até o fim. "Se fosse só hoje, eu ficava."`, `"Você nem sabe de onde eu vim", diz ${m.name}. Não é raiva, é só verdade.`], note: `${m.name} não mudou de ideia.` };
+        s.promised = livingDay();
+        life.leaving = null;
+        touchCrewRelation(cap, m.name, { tension: -L.calmed, note: 'O capitão pediu que ' + m.name + ' ficasse, e prometeu ouvir.' });
+        return { ok: true, hours: 1, lines: [`${m.name} desfaz a trouxa devagar, para dar tempo de o capitão mudar de ideia também.`, `"Então eu fico", diz ${m.name}. "Mas eu vou lembrar do que você disse."`], note: `${m.name} fica por enquanto. Espera do capitão mais do que palavra: ajudar no que quer, ou deixar de dar motivo.` };
+      }
+      if (choice === 'despedida') {
+        const cash = takeFromHold(L.share, L.supplies);
+        moodMove('morale', -L.morale);
+        touchCrewRelation(cap, m.name, { affinity: 5, tension: -L.calmed, note: 'Foram embora como amigos.' });
+        partWays(m, 'paz', why, tx);
+        return { ok: true, hours: 3, lines: codexOr('CREW_FAREWELLS', ['{n} abraça um por um e deixa o capitão por último. "Se passar por aqui, bate na porta."', '{n} desce com a trouxa no ombro, para no meio da prancha e volta só para apertar a mão de quem faltou.', 'O bando inteiro acompanha {n} até o fim do cais. Na volta, ninguém ocupa o lugar vazio.']).map(x => named(x, m)), note: `${m.name} deixou o bando em paz, com ${formatBerries(cash)} e comida para a estrada.` };
+      }
+      if (choice !== 'frio') return { ok: false, msg: 'Isso não é resposta.' };
+      moodMove('morale', -L.coldMorale);
+      partWays(m, 'frio', why, tx);
+      return { ok: true, hours: 0.5, lines: [`${cap} não se vira. ${m.name} espera um pouco, e depois não espera mais.`, `${m.name} desce pela prancha, e o bando finge arrumar corda.`], note: `${m.name} foi embora. O bando viu como foi.` };
+    });
+  }
+
+  /** Quem saiu em paz e já aceitaria voltar. here = só quem está nesta ilha. */
+  function wouldReturn(here) {
+    const B = ABOARD.comeBack;
+    const cl = crewLifeState();
+    return ((cl && cl.left) || []).filter(x => {
+      const rec = findKnownNpc(x.id);
+      const at = (rec && rec.islandCode) || x.code;
+      if (x.how !== 'paz' || npcIsDead(x.id) || livingDay() - x.day < (x.why === 'sonho' ? B.dreamDays : B.days)) return false;
+      if (x.why !== 'sonho' && Number(state.crewMorale && state.crewMorale.morale) < B.morale) return false;
+      return !here || (at === state.islandCode && !ensureState().voyage.active);
+    });
+  }
+
+  /** Chamar de volta alguém que saiu em paz. */
+  function callBack(memberId) {
+    const x = wouldReturn(true).find(e => String(e.id) === String(memberId));
+    if (!x) return { ok: false, msg: 'Essa pessoa não está aqui.' };
+    const blocked = playerGate('recruit_member');
+    if (blocked) return blocked;
+    const c = memberClass(x.member);
+    const fit = canJoin(c.classId, c.subclass);
+    if (!fit.ok) return { ok: false, msg: fit.reason, blockedByRule: fit.code };
+    const max = Number((state.captainCanon && state.captainCanon.maxCrewIncludingCaptain) || 12) - 1;
+    if ((state.crew || []).length >= max) return { ok: false, msg: 'Tripulação completa (12 contando o capitão).' };
+    return runTx('Volta de ' + x.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      const m = Object.assign({}, x.member, { stamina: 100, lastActivity: '', restedThisScene: false, joinedDay: livingDay(), captured: false });
+      cl.left = cl.left.filter(e => e.id !== x.id);
+      state.crew.push(m);
+      // O sonho que não cabia no do capitão ganhou um prazo novo, não um esquecimento.
+      storySheet(m).promised = livingDay();
+      touchCrewRelation(captainDisplayName(), m.name, { affinity: 4, tension: ABOARD.comeBack.tension, note: 'Voltou ao bando.' });
+      moodMove('morale', ABOARD.leave.morale);
+      growthNews(m, 'volta', 'Voltou ao bando.', {}, tx);
+      if (tx) tx.queueEvent('CREW_MEMBER_RETURNED', { memberId: m.id, name: m.name, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      return { ok: true, hours: 2, lines: [`${m.name} abre a porta, vê quem é e deixa aberta. "Me dá um minuto para achar as botas."`, `"Demoraram", diz ${m.name}, já com a trouxa pronta atrás da porta.`], note: `${m.name} voltou ao bando.` };
+    });
+  }
+
+  /** Uma carta chega quando quem saiu já pensa em voltar. */
+  function stepLetters() {
+    const cl = crewLifeState();
+    const x = wouldReturn(false).find(e => !e.wrote);
+    if (!x) return;
+    cl.left.find(e => e.id === x.id).wrote = true;
+    const rec = findKnownNpc(x.id);
+    const isl = atlasIsland((rec && rec.islandCode) || x.code);
+    crewTell('carta|' + x.id, `Chega uma carta de ${x.name}${isl ? ', de ' + isl.name : ''}. Fala do tempo, do vizinho e, na última linha, pergunta se ainda tem lugar na mesa.`);
+  }
+
+  // ---- Escala a bordo e ofícios fora da luta ----
+
+  const SHIFT_POSTS = freezeDeep({
+    vigia: { label: 'Vigia', fits: ['vigia', 'artilheiro', 'navegador'], hint: 'Quem enxerga longe avisa antes.' },
+    cozinha: { label: 'Cozinha', fits: ['cozinheiro', 'medico'], hint: 'Comida mal guardada estraga.' },
+    leme: { label: 'Leme', fits: ['timoneiro', 'navegador'], hint: 'Mão errada no leme perde o rumo.' }
+  });
+
+  function fitsPost(m, post) {
+    const c = memberClass(m);
+    const sub = c.subclass ? findCrewClass(c.subclass) : null;
+    return SHIFT_POSTS[post].fits.includes(c.classId) || Boolean(sub && SHIFT_POSTS[post].fits.includes(sub.id));
+  }
+
+  /** A escala de hoje. ok: o posto está em boas mãos; vazio não ajuda nem atrapalha. Só leitura. */
+  function shiftsNow() {
+    const set = (crewLifeState() || {}).shifts || {};
+    const count = {};
+    Object.values(set).filter(Boolean).forEach(id => { count[id] = (count[id] || 0) + 1; });
+    return Object.keys(SHIFT_POSTS).map(id => {
+      const m = set[id] ? crewMemberById(set[id]) : null;
+      const away = Boolean(m) && !memberWeight(m);
+      const why = !m ? '' : away ? 'não está em condições' : count[m.id] > 1 ? 'está em dois postos' : !fitsPost(m, id) ? 'não é do ofício' : '';
+      return { id, label: SHIFT_POSTS[id].label, hint: SHIFT_POSTS[id].hint, memberId: m ? m.id : null, name: m ? m.name : '', ok: Boolean(m) && !why, why };
+    });
+  }
+
+  /** O capitão põe alguém num posto (memberId vazio tira). */
+  function assignShift(post, memberId) {
+    if (!SHIFT_POSTS[post]) return { ok: false, msg: 'Esse posto não existe.' };
+    const m = memberId ? crewMemberById(memberId) : null;
+    if (memberId && !m) return { ok: false, msg: 'Tripulante não encontrado.' };
+    const blocked = playerGate('crew_shift');
+    if (blocked) return blocked;
+    return runTx('Escala: ' + post, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      cl.shifts = Object.assign({ vigia: null, cozinha: null, leme: null }, cl.shifts, { [post]: m ? m.id : null });
+      if (tx) tx.queueEvent('CREW_SHIFT_SET', { post, memberId: m ? m.id : null, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      const now = shiftsNow().find(x => x.id === post);
+      return { ok: true, note: !m ? now.label + ': ninguém escalado.' : `${now.label}: ${m.name}${now.why ? ', que ' + now.why : ''}.` };
+    });
+  }
+
+  /** O dia da escala no mar: mão certa ajuda um pouco, mão errada cobra. */
+  function stepShifts(day) {
+    const R = ABOARD.shift;
+    const v = ensureState();
+    const vg = v.voyage.active;
+    if (!vg || vg.passage) return [];
+    const notes = [];
+    shiftsNow().filter(p => p.memberId).forEach(p => {
+      const m = crewMemberById(p.memberId);
+      const roll = detRand('escala|' + p.id + '|' + day) * 100;
+      m.stamina = Math.max(0, (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) - R.stamina);
+      if (!p.ok && roll < R.troublePct) {
+        if (p.id === 'vigia') { applyWear('rigging', R.wear); crewTell('escala|vigia', `${m.name} estava na gávea e viu a pedra tarde. O pano pagou por isso.`); notes.push('Vigia errada: ' + R.wear + '% das velas.'); }
+        if (p.id === 'cozinha') { state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - R.spoil, 0, 100); crewTell('escala|cozinha', `${m.name} guardou o peixe perto do fogão. Metade foi para o mar, e o cheiro ficou.`); notes.push('Cozinha errada: ' + R.spoil + '% dos mantimentos estragaram.'); }
+        if (p.id === 'leme' && (Number(vg.driftDays) || 0) < NAV_RULES.driftMaxDays) { vg.driftDays = (Number(vg.driftDays) || 0) + 1; vg.daysRemaining += 1; crewTell('escala|leme', `${m.name} jurou que era por ali. Não era, e o navio passa um dia desfazendo o caminho.`); notes.push('Leme errado: um dia a mais de viagem.'); }
+      } else if (p.ok && roll < R.luckPct) {
+        if (p.id === 'vigia') { state.meta.supplies = clamp((Number(state.meta.supplies) || 0) + R.find, 0, 100); crewTell('escala|vigia', `${m.name} grita da gávea: barris boiando. Dois ainda estavam cheios.`); notes.push('Vigia certa: +' + R.find + '% de mantimentos.'); }
+        if (p.id === 'cozinha') { v.voyage.crewFatigue = clamp(v.voyage.crewFatigue - R.rest, 0, 100); crewTell('escala|cozinha', `O jantar de ${m.name} fez até quem estava de turno pedir para repetir.`); }
+        if (p.id === 'leme' && vg.daysRemaining > 1) { vg.daysRemaining = Number((vg.daysRemaining - R.halfDay).toFixed(2)); crewTell('escala|leme', `${m.name} sente a corrente antes de todo mundo e deixa o navio ir com ela.`); notes.push('Leme certo: meio dia a menos.'); }
+      }
+    });
+    return notes;
+  }
+
+  /** O que cozinheiro, médico e carpinteiro fazem num dia comum, além do que já rendem em viagem e na luta. */
+  function stepCrafts(day, tx) {
+    const C = ABOARD.craft;
+    const notes = [];
+    const has = (id) => (state.crew || []).concat(captainMember() || []).some(m => m && memberWeight(m) > 0 && (memberClass(m).classId === id || (findCrewClass(memberClass(m).subclass) || {}).id === id));
+    const mood = state.crewMorale;
+    if (day % C.everyDays === 0) {
+      if (mood && has('cozinheiro') && Number(state.meta.supplies) >= C.cookSupplies && mood.morale < C.cookTo) moodMove('morale', 1);
+      if (has('carpinteiro') && hasOwnShip() && !ensureState().voyage.active && Number(ensureState().craft.wear.hull) < 100) ensureState().craft.wear.hull = clamp(Number(ensureState().craft.wear.hull) + C.patch, 0, 100);
+    }
+    const tired = Number(ensureState().voyage.crewFatigue) >= C.sickAt;
+    if (tired && !has('medico') && detRand('febre|' + day) * 100 < C.sickPct) {
+      const m = (state.crew || []).filter(x => memberWeight(x) > 0)[npcHash32('febre' + day) % Math.max(1, (state.crew || []).filter(x => memberWeight(x) > 0).length)];
+      if (m) {
+        addInjury(m.name, 'Febre de cansaço', { part: 'corpo', severity: 'moderada', cause: 'CREW_FEVER' });
+        crewTell('febre|' + m.id, `${m.name} treme debaixo de dois cobertores. Ninguém aqui sabe se é grave, e esse é o problema.`);
+        notes.push(m.name + ' caiu de febre. Sem médico, demora.');
+      }
+    }
+    return notes;
+  }
+
+  /** Um dia da vida a bordo. Dentro da transação do relógio. */
+  function stepAboard(day, tx) {
+    if (!(state.crew || []).length) { stepLetters(); return []; }
+    state.crew.forEach(m => { if (m && m.alive !== false) storySheet(m); });
+    stepMood();
+    stepRomances(tx);
+    stepCaptainDream();
+    const notes = stepShifts(day).concat(stepCrafts(day, tx));
+    if (crewMayBreak()) notes.push(stepBrawl(day, tx), stepDesertion(day, tx), stepMutiny(day, tx), stepLeaving(day, tx));
+    stepLetters();
+    return notes.filter(Boolean);
+  }
+
+  /** As escolhas da vida a bordo para esta cena. first = vem na frente, porque some ou não tem volta. */
+  function aboardOffers() {
+    const cl = crewLifeState();
+    const cap = captainDisplayName();
+    const out = [];
+    const add = (key, id, act, extra, o) => out.push(Object.assign({ key, id, engineAction: Object.assign({ type: 'crew_act', act }, extra) }, o));
+    if (!cl) return out;
+    if (cl.mutiny) {
+      const lead = crewMemberById(cl.mutiny.leaderId) || crewMemberById(cl.mutiny.ids[0]);
+      const odds = mutinyOdds();
+      const base = { first: true, rest: 1, rumo: 'Motim' };
+      if (Number(state.meta.berries) >= getScaledPrice(2000)) add('motim', 'motim-dividir', 'motim', { choice: 'dividir' }, Object.assign({ label: 'Abrir o cofre e dividir com todos', prioridade: 'Acabar com isso hoje', risco: 'Eles podem se acostumar', preco: 'Metade do cofre', outcome: `${cap} manda trazer o cofre.` }, base));
+      add('motim', 'motim-falar', 'motim', { choice: 'falar' }, Object.assign({ label: `Pousar a arma e falar com ${lead.name}`, prioridade: 'Ouvir o que devia ter ouvido antes', risco: mutinyEar() >= ABOARD.mutiny.talkForce ? 'Ainda há quem escute' : 'Ninguém ali quer mais conversa', preco: 'O orgulho', outcome: `${cap} pousa a arma no chão.` }, base));
+      add('motim', 'motim-enfrentar', 'motim', { choice: 'enfrentar' }, Object.assign({ label: `Enfrentar ${lead.name} e quem estiver junto`, prioridade: 'Quem manda aqui', risco: odds.mine >= odds.theirs ? 'Ficar sem essa gente' : 'Eles são mais fortes hoje', preco: 'Gente do próprio bando', outcome: `${cap} não recua.` }, base));
+      return out;
+    }
+    const going = cl.leaving ? crewMemberById(cl.leaving.id) : null;
+    if (going) {
+      const sea = Boolean(ensureState().voyage.active);
+      const base = { first: true, rest: 1, rumo: 'Alguém quer ir embora' };
+      if (storyOf(going).promised === null) add('saida', 'saida-pedir', 'saida', { choice: 'pedir' }, Object.assign({ label: `Pedir a ${going.name} que fique`, prioridade: 'Não perder quem já é do bando', risco: 'Prometer e ter de cumprir', preco: 'Uma promessa', outcome: `${cap} vai atrás de ${going.name}.` }, base));
+      if (!sea) add('saida', 'saida-paz', 'saida', { choice: 'despedida' }, Object.assign({ label: `Despedir-se de ${going.name} como se deve`, prioridade: 'Deixar a porta aberta', risco: 'O bando fica menor', preco: 'Um pouco do cofre e da despensa', outcome: `${cap} leva ${going.name} até o fim do cais.` }, base));
+      if (!sea) add('saida', 'saida-frio', 'saida', { choice: 'frio' }, Object.assign({ label: `Deixar ${going.name} ir sem dizer nada`, prioridade: 'Seguir viagem', risco: 'O bando inteiro vai ver', preco: 'A volta dessa pessoa', outcome: `${cap} continua o que estava fazendo.` }, base));
+    }
+    const mine = captainStory();
+    const seats = firesideSeats();
+    const night = nightNow();
+    const ask = cl.fire && night !== null && cl.fire.night === night ? cl.fire.ask : null;
+    const place = ensureState().voyage.active ? 'no convés' : 'ao pé do fogo';
+    if (ask === 'sonho' && !mine.dream) Object.keys(CAPTAIN_DREAMS).forEach(id => add('capitao', 'sonho-' + id, 'capitao', { choice: 'sonho', dream: id }, { first: true, rest: 1, label: `Dizer: ${CAPTAIN_DREAMS[id].say}`, rumo: 'O que você quer do mar', prioridade: CAPTAIN_DREAMS[id].label, risco: 'Quem quer o contrário também escuta', preco: 'Dito, não se desdiz', outcome: `${cap} olha para o fogo e responde.` }));
+    else if (ask === 'passado' && !mine.past) CAPTAIN_PASTS.forEach(p => add('capitao', 'passado-' + p.id, 'capitao', { choice: 'passado', dream: p.id }, { first: true, rest: 1, label: p.label, rumo: 'De onde você veio', prioridade: 'Deixar que conheçam você', risco: 'Alguém pode lembrar disso depois', preco: 'Um pouco de silêncio', outcome: `${cap} começa a contar.` }));
+    else if (seats.length) {
+      seats.forEach((m, i) => add('fogueira', 'fogo-' + i, 'fogueira', { memberId: m.id }, { rest: 3, label: `Sentar com ${m.name} ${place}`, rumo: 'Conversa de noite', prioridade: readyToOpen(m) ? 'Parece que quer contar alguma coisa' : 'Conhecer quem anda com você', risco: 'Ouvir o que não esperava', preco: 'Parte do sono', outcome: `${cap} senta ao lado de ${m.name}.` }));
+      const nights = (cl.fire && cl.fire.nights) || 0;
+      const talk = nights >= ABOARD.talk.askAfter ? (!mine.past ? 'passado' : !mine.dream ? 'sonho' : null) : null;
+      if (talk) add('fogueira', 'fogo-capitao', 'falar', { choice: talk }, { rest: 3, label: talk === 'sonho' ? `Falar ${place} do que você quer deste mar` : `Falar ${place} de onde você veio`, rumo: 'Conversa de noite', prioridade: 'O bando nunca ouviu', risco: 'Dito, fica dito', preco: 'Parte do sono', outcome: `${cap} espera a conversa baixar.` });
+    }
+    const heart = captainHeart();
+    if (heart) {
+      const step = captainRomanceStep(heart).step;
+      const w = codexOr('CAPTAIN_ROMANCE', CAPTAIN_ROMANCE)[step - 1] || CAPTAIN_ROMANCE[step - 1];
+      const base = { rest: 8, signTitle: 'De noite', sign: named(w.sign, heart) + '.', rumo: 'Você e ' + heart.name, prioridade: named(w.sign, heart) };
+      add('romance', 'romance-sim', 'romance', { choice: 'sim', memberId: heart.id }, Object.assign({ label: named(w.label, heart), risco: 'Um dia pode doer', preco: 'Um pedaço da noite', outcome: `${cap} chega mais perto de ${heart.name}.` }, base));
+      add('romance', 'romance-nao', 'romance', { choice: 'nao', memberId: heart.id }, Object.assign({ label: step === 1 ? `Deixar claro a ${heart.name} que é só amizade` : `Pedir mais tempo a ${heart.name}`, risco: step === 1 ? 'Nenhum: a amizade fica' : 'Nenhum: quem gosta espera', preco: 'Uma conversa sincera', outcome: `${cap} responde a ${heart.name} com cuidado.` }, base));
+    }
+    const dreamer = dreamers()[0];
+    if (dreamer) {
+      const s = storyOf(dreamer);
+      const k = DREAM_KINDS[s.dream];
+      add('sonho', 'sonho', 'sonho', { memberId: dreamer.id }, { rest: 4, label: named(k.help, dreamer), rumo: 'O sonho de alguém do bando', prioridade: k.label, risco: k.risk, preco: k.price, outcome: `${cap} chama ${dreamer.name}: hoje é dia disso.` });
+    }
+    const back = wouldReturn(true)[0];
+    if (back) add('volta', 'volta', 'volta', { memberId: back.id }, { rest: 4, label: `Bater na porta de ${back.name}`, rumo: 'Gente que já foi do bando', prioridade: 'Tem um lugar vazio na mesa', risco: 'Ouvir um não', preco: 'Uma visita', outcome: `${cap} acha a casa de ${back.name}.` });
+    return out;
+  }
+
+  /** O que a tela mostra da história de alguém. Só o que já foi contado. */
+  function storyView(memberId) {
+    const m = crewMemberById(memberId);
+    if (!m) return null;
+    const s = storyOf(m);
+    const past = codexOr('CREW_PASTS', PASTS).find(p => p.id === s.past) || PASTS[0];
+    const love = romanceOf(m);
+    const mate = love ? (love.partner === CAPTAIN_ID ? { name: 'você' } : crewMemberById(love.partner)) : null;
+    return { open: s.open, past: s.open > 0 ? named(past.parts[0], m) : '', secret: s.open > 2 ? named(past.parts[1], m) : '',
+      dream: s.open > 1 ? { label: DREAM_KINDS[s.dream].label, helped: s.helped, steps: ABOARD.dream.steps, missing: dreamMissing(m), clash: DREAM_KINDS[s.dream].clash !== null && DREAM_KINDS[s.dream].clash === captainStory().dream } : null,
+      love: mate ? { name: mate.name, text: ROMANCE[love.step - 1].solo, captain: love.partner === CAPTAIN_ID } : null };
+  }
+
+  /** Vida a bordo para a tela: escala, ânimo, sonho do capitão e quem já saiu. */
+  function aboardView() {
+    const cl = crewLifeState() || {};
+    const cap = captainStory();
+    const past = CAPTAIN_PASTS.find(p => p.id === cap.past);
+    const love = romanceOf(captainActor());
+    const mate = love ? crewMemberById(love.partner) : null;
+    return { shifts: shiftsNow(), mood: Object.assign({}, state.crewMorale), mutiny: Boolean(cl.mutiny),
+      leaving: cl.leaving && crewMemberById(cl.leaving.id) ? crewMemberById(cl.leaving.id).name : '',
+      captain: { past: past ? past.text.split('{n}').join(captainDisplayName()) : '', dream: cap.dream ? { label: CAPTAIN_DREAMS[cap.dream].label, step: cap.step, now: captainMeasure(cap.dream), next: CAPTAIN_DREAMS[cap.dream].steps[cap.step] || null, unit: CAPTAIN_DREAMS[cap.dream].unit } : null, love: mate ? { name: mate.name, text: ROMANCE[love.step - 1].solo } : null },
+      left: (cl.left || []).slice().reverse().map(x => ({ name: x.name, role: x.role, how: x.how, day: x.day, place: x.place })) };
+  }
+
+  // ---- O dia do bando ----
+
+  /** Um dia de quem está a bordo: aula, prova de trabalho e o mar, que não perdoa quem comeu a fruta. */
+  function stepCrewDay(day, tx) {
+    const cl = crewLifeState();
+    if (!cl) return [];
+    const notes = [];
+    const v = ensureState();
+    const inPort = !v.voyage.active;
+    const storm = !inPort && weatherFrontAt(hereRegion(), day, livingSeed()).kind === 'tempestade';
+    (state.crew || []).forEach(m => {
+      if (!m || m.alive === false) return;
+      const g = growthSheet(m);
+      if (atSchool(m) && !m.captured) stepSchool(m, g, tx);
+      if (storm && g.fruit && memberWeight(m) > 0 && detRand('borda|' + m.id + '|' + day) * 100 < CREW_GROWTH.fruit.overboardPct) {
+        addInjury(m.name, 'Quase se afogou', { part: 'peito', severity: 'moderada', cause: 'FRUIT_OVERBOARD' });
+        m.stamina = Math.min(Number(m.stamina) || 0, 20);
+        notes.push(m.name + ' caiu no mar e voltou a bordo quase sem ar.');
+        crewTell('borda|' + m.id, `Uma onda leva ${m.name} da borda. Quem come daquela fruta afunda feito âncora, e é preciso pular atrás.`);
+        safeLedger('TRIPULAÇÃO', m.name + ' caiu na água na tempestade. A fruta afunda quem a comeu.');
+      }
+      mirrorGrowth(m, g);
+    });
+    Object.values(cl.trials || {}).forEach(t => { if (t.kind === 'trabalho' && inPort && t.code === state.islandCode) t.days += 1; });
+    return notes.concat(stepAboard(day, tx), stepPort(day, tx));
+  }
+
+  // ---- O que o bando põe na cena ----
+
+  /** Convites do bando para esta cena. A cena escolhe quais mostra; nada aqui muda estado. */
+  function sceneOffers() {
+    const out = aboardOffers();
+    if (out.some(o => o.key === 'motim' || o.key === 'capitao')) return out;
+    const cap = captainDisplayName();
+    const f = (crewLifeState() || {}).foundFruit;
+    if (f) {
+      fruitTakers().slice(0, 2).forEach((m, i) => out.push({ key: 'fruta', id: 'fruta-' + i, label: `Oferecer a fruta a ${m.name}`, rumo: 'Uma escolha sem volta', prioridade: `${f.name}: ninguém sabe o que ela faz até comer`, risco: 'Quem come nunca mais nada, e pode dizer não', preco: 'O mar, para sempre', outcome: `${cap} põe a fruta na frente de ${m.name} e não diz mais nada.`, engineAction: { type: 'crew_act', act: 'fruta', choice: 'oferecer', memberId: m.id } }));
+      if (state.currentIsland && state.currentIsland.blackMarket && !ensureState().voyage.active) out.push({ key: 'fruta', id: 'fruta-venda', label: 'Vender a fruta a quem não pergunta nada', rumo: 'Dinheiro', prioridade: 'Um cofre cheio', risco: 'Quem vende uma dessas vira assunto de caçador', preco: 'O nome do bando na boca errada', outcome: `${cap} procura a porta que só abre para esse tipo de mercadoria.`, engineAction: { type: 'crew_act', act: 'fruta', choice: 'vender' } });
+      out.push({ key: 'fruta', id: 'fruta-mar', label: 'Jogar a fruta no mar', rumo: 'Uma escolha sem volta', prioridade: 'Ninguém a bordo paga esse preço', risco: 'Não aparece outra tão cedo', preco: 'O que ela podia ter sido', outcome: `${cap} vai até a beira da água com a fruta na mão.`, engineAction: { type: 'crew_act', act: 'fruta', choice: 'mar' } });
+      return out;
+    }
+    const school = schoolHere();
+    const pupil = school ? schoolPupil(school) : null;
+    if (pupil) out.push({ key: 'escola', rest: 5, id: 'escola', label: `Pedir a quem ensina ${school.label} que aceite ${pupil.name}`, rumo: 'Aprender', prioridade: 'Um caminho novo para alguém do bando', risco: 'O mestre pode dizer não', preco: 'Semanas nesta ilha, com uma pessoa a menos no serviço', outcome: `${cap} leva ${pupil.name} até a porta de quem ensina.`, engineAction: { type: 'crew_act', act: 'escola', memberId: pupil.id } });
+    const pair = lessonPair();
+    if (pair) out.push({ key: 'aula', rest: 5, id: 'aula', label: `Pedir a ${pair.lesson.teacher.name} que treine ${pair.pupil.name}`, rumo: 'Treino a bordo', prioridade: 'Quem sabe mais puxa quem sabe menos', risco: 'Cansa os dois, e o resultado demora', preco: 'Um pedaço do dia', outcome: `${cap} chama os dois para um canto e explica a ideia.`, engineAction: { type: 'crew_act', act: 'aula', memberId: pair.pupil.id } });
+    return out;
+  }
+
+  /** Uma ação do bando pedida na cena. Devolve as frases possíveis (`lines`) e a nota; quem escolhe a frase é o narrador. */
+  function crewAct(ea) {
+    if (ea.act === 'aula') return askLesson(ea.memberId);
+    if (ea.act === 'fruta') return decideFruit(ea.choice, ea.memberId);
+    if (ea.act === 'escola') return askSchool(ea.memberId);
+    if (ea.act === 'fogueira') return sitByFire(ea.memberId);
+    if (ea.act === 'romance') return answerHeart(ea.choice, ea.memberId);
+    if (ea.act === 'falar') return captainWantsToTalk(ea.choice);
+    if (ea.act === 'capitao') return captainSpeaks(ea.choice, ea.dream);
+    if (ea.act === 'sonho') return helpDream(ea.memberId);
+    if (ea.act === 'motim') return answerMutiny(ea.choice);
+    if (ea.act === 'saida') return answerLeaving(ea.choice);
+    if (ea.act === 'volta') return callBack(ea.memberId);
+    return { ok: false, msg: 'O bando não sabe fazer isso.' };
+  }
+
+  /** A ficha de crescimento pronta para a tela. Só leitura. */
+  function growthView(memberId) {
+    const m = crewMemberById(memberId);
+    if (!m) return null;
+    const g = growthOf(m);
+    const need = CREW_GROWTH.rankNeed[g.rank] || null;
+    const line = (id, path) => {
+      const st = stageForXp(g.mastery[id]);
+      const next = powerData().stages[st.stage] || null;
+      return { id, name: growthSystemName(g, id), path: path ? powerPathById(path).name : '', stage: st.stage, stageName: powerStageName(id, st.stage), xp: Math.floor(g.mastery[id]), from: st.xp, next: next ? next.xp : null, wall: growthWall(g, id) };
+    };
+    return {
+      rank: g.rank, rankXp: Math.floor(g.rankXp), rankNeed: need, rankWall: Boolean(need && g.rankXp >= need && !g.rankFeat),
+      systems: growthSystems(g).map(id => line(id, id === g.affinityId ? g.path : g.second && id === g.second.systemId ? g.second.path : null)),
+      fruit: g.fruit ? Object.assign({}, g.fruit) : null,
+      haki: Object.keys(HAKI_KINDS).filter(k => g.haki[k].day).map(k => ({ id: k, label: HAKI_KINDS[k].label, effect: HAKI_KINDS[k].effect })),
+      school: g.school ? Object.assign({ label: getSystem(g.school.systemId).label, here: atSchool(m) }, g.school) : null,
+      teacher: freeMembers().includes(m) ? (teacherFor(m) || { teacher: { name: '' } }).teacher.name : ''
+    };
+  }
+
   window.UVP_CREW_ENGINE = Object.freeze({
-    version: '1.1.0',
+    version: '1.3.0',
     listClasses: () => crewClassData().classes.map(c => ({ id: c.id, label: c.label, duty: c.duty, subclasses: c.subclasses.slice(), affinities: c.affinities.slice(), effects: Object.assign({}, c.effects), captainOnly: Boolean(c.captainOnly) })),
     findClass: findCrewClass,
     classifyRole,
@@ -5278,6 +6916,16 @@
     openSlots: openClassSlotsFor,
     candidatesHere,
     describeForNarration,
+    stepDay: stepCrewDay,
+    sceneOffers,
+    news: crewNews,
+    act: crewAct,
+    growthOf: growthView,
+    storyOf: storyView,
+    aboard: aboardView,
+    assignShift,
+    lifeOfScene,
+    trialOf,
     runFreeWill,
     actsOfScene,
     trainingOf,
@@ -5399,8 +7047,9 @@
     if (dur / max < t.wornAt) { mult *= 0.5; condition = 'gasto'; }
     if (overStage) mult *= t.overStage.stepMult;
     const affMult = affinity ? 1 + t.affinityBonusPct : 1;
+    const fame = inst.title && item.slot === 'arma' ? weaponFame(inst).power : 0;
     return {
-      power: Math.round((item.power || 0) * affMult * mult),
+      power: Math.round(((item.power || 0) * affMult + fame) * mult),
       armor: Math.round((item.armor || 0) * affMult * mult),
       steps: Math.floor(((item.steps || 0) + (affinity && item.steps ? t.affinityBonusSteps : 0)) * mult),
       axis: item.axis,
@@ -5429,7 +7078,7 @@
       out.weaponPower += eff.power;
       out.armor += eff.armor;
       if (eff.overStage) out.overStage = true;
-      out.pieces.push({ slot, instId: inst.instId, itemId: inst.itemId, name: eff.item ? eff.item.name : inst.itemId, rank: inst.rank, axis: eff.axis, power: eff.power, armor: eff.armor, steps: eff.steps, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity, durability: inst.durability, maxDurability: inst.maxDurability });
+      out.pieces.push({ slot, instId: inst.instId, itemId: inst.itemId, name: eff.item ? pieceName(inst, eff.item) : inst.itemId, rank: inst.rank, axis: eff.axis, power: eff.power, armor: eff.armor, steps: eff.steps, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity, durability: inst.durability, maxDurability: inst.maxDurability });
     });
     return out;
   }
@@ -5560,7 +7209,8 @@
       inst.durability = Math.max(0, before - Math.max(1, Math.round(Number(amount) || 1)));
       if (before > 0 && inst.durability === 0) {
         const item = catalogItem(inst.itemId);
-        gearLog(g, (item ? item.name : inst.itemId) + ' quebrou em combate.');
+        gearLog(g, pieceName(inst, item) + ' quebrou em combate.');
+        if (inst.title) crewTell('quebrou|' + inst.instId, `A ${inst.title} partiu. ${captainDisplayName()} guarda os pedaços num pano, e ninguém faz piada.`);
         gearRegister(inst, 'Quebrou em combate.');
       }
       return { ok: true, instId: inst.instId, durability: inst.durability, maxDurability: inst.maxDurability };
@@ -5705,7 +7355,7 @@
     const missing = 1 - Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
     if (missing <= 0) return 0;
     const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-    return Math.max(t.minRepairCost, Math.round(item.price * t.repairCostRatio * missing * localPriceMult(currentLocId()) * (cm ? cm.repairCostMult : 1)));
+    return Math.max(t.minRepairCost, Math.round(item.price * t.repairCostRatio * missing * localPriceMult(currentLocId()) * (cm ? cm.repairCostMult : 1) * (inst.title && !(inst.durability > 0) ? NAMED_WEAPON.brokenCost : 1)));
   }
 
   /** Repara uma peça até a durabilidade máxima, pagando no porto atual. */
@@ -5723,6 +7373,8 @@
       if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para o reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
       const g = ensureGear();
       state.meta.berries -= cost;
+      // Arma com nome refeita dos pedaços volta com menos história.
+      if (inst.title && !(g.items[instId].durability > 0)) g.items[instId].fame = Math.floor(g.items[instId].fame * (1 - NAMED_WEAPON.fameLoss));
       g.items[instId].durability = g.items[instId].maxDurability;
       gearRegister(g.items[instId], 'Reparada no porto' + (state.islandCode && islandByCode(state.islandCode) ? ' de ' + islandByCode(state.islandCode).name : '') + '.');
       gearLog(g, item.name + ' reparado por ' + cost.toLocaleString('pt-BR') + ' B$.');
@@ -5813,17 +7465,18 @@
     return pool[Math.floor(detHash('saque-item|' + defenderId + '|' + salt) * pool.length)];
   }
 
-  /** Quem derrubou o capitão leva uma peça equipada. Ela fica com essa pessoa até o capitão vencê-la. */
-  function stealGear(foeId, roll, tx) {
+  /** Alguém leva uma peça equipada (a arma famosa vai primeiro). Ela fica com essa pessoa até o capitão vencê-la. */
+  function stealGear(foeId, roll, tx, how) {
     const g = ensureGear();
     const worn = Object.keys(g.equipped).filter(s => g.items[g.equipped[s]]).sort();
     if (!worn.length) return null;
-    const slot = worn[Math.floor(roll * worn.length)];
+    const arm = g.items[g.equipped.arma];
+    const slot = arm && arm.title && weaponFame(arm).power ? 'arma' : worn[Math.floor(roll * worn.length)];
     const inst = g.items[g.equipped[slot]];
     const item = catalogItem(inst.itemId);
     const key = String(foeId || '').toUpperCase();
-    const name = item ? item.name : 'uma peça';
-    gearRegister(inst, 'Levada por ' + gearLoserName(foeId) + ' depois de uma derrota.');
+    const name = pieceName(inst, item);
+    gearRegister(inst, 'Levada por ' + gearLoserName(foeId) + (how ? ' ' + how : ' depois de uma derrota') + '.');
     if (!g.stolen || typeof g.stolen !== 'object') g.stolen = {};
     g.stolen[key] = (g.stolen[key] || []).concat([inst]);
     delete g.items[inst.instId];
@@ -5844,8 +7497,8 @@
       const item = catalogItem(inst.itemId);
       g.items[inst.instId] = inst;
       gearRegister(inst, 'Retomada de ' + gearLoserName(foeId) + '.');
-      gearLog(g, (item ? item.name : 'Uma peça') + ' voltou para o baú.');
-      return { instId: inst.instId, itemId: inst.itemId, name: item ? item.name : 'uma peça', rank: inst.rank };
+      gearLog(g, pieceName(inst, item) + ' voltou para o baú.');
+      return { instId: inst.instId, itemId: inst.itemId, name: pieceName(inst, item), rank: inst.rank };
     });
     return Object.assign({}, back[0], { name: back.map(x => x.name).join(' e '), returned: true });
   }
@@ -5900,6 +7553,7 @@
       const eff = instanceEffect(inst);
       return Object.assign({}, inst, {
         item: eff.item,
+        fameLabel: inst.title ? weaponFame(inst).label : '',
         effect: { power: eff.power, armor: eff.armor, steps: eff.steps, axis: eff.axis, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity },
         equipped: equippedIds.includes(inst.instId)
       });
@@ -5919,6 +7573,868 @@
     const parts = gearNarrationList();
     if (!parts.length) return 'O capitão luta sem equipamento de destaque.';
     return 'Equipamento do capitão: ' + parts.join('; ') + '.';
+  }
+
+  // ---------------------------------------------------------------------------
+  // NAVIO, FORJA E MERCADO (ADR 0025): obra e troca de navio, encomenda na forja, arma com nome, tratos que
+  // nascem na cena, carga entre ilhas, criaturas do bestiário e jogos de taverna. Dados no módulo 02.
+  // Estado, todo opcional: craft.ships, craft.shipOffer, craft.shipOfferDay, craft.order, craft.beasts,
+  // econ.hold, econ.dealTaken, econ.tables, gear.thief e, na peça, deeds, title, fame.
+  // ---------------------------------------------------------------------------
+
+  function captainRankNow() { return actorRankFromScores(getActorAxes('PLAYER').scores); }
+  function moveAxis(key, delta) { const r = state.reputationAxes; if (r) r[key] = clamp((Number(r[key]) || 0) + delta, 0, 100); }
+  function arcOneOver() { const a = arc1State(); return Boolean(a && a.status === 'concluido'); }
+  /** Nada do porto acontece com o capitão preso ou com o arco 5 no auge. */
+  function quietDays() { return !jailView() && !crewHeldByArc(); }
+
+  // ---- Materiais e mercadoria do porão ----
+
+  function rawName(id) { const b = Object.values(BEAST_MATERIALS).find(m => m.id === id); return b ? b.name : (CRAFT_MATERIALS.items[id] || {}).name || id; }
+  function rawCount(id) { return Number(ensureState().craft.inventory[id]) || 0; }
+  function addRaw(id, qty) {
+    if (!state.shipInventory.some(it => it && it.id === id)) state.shipInventory.push({ id, item: rawName(id), qty: 0, note: 'Material de forja' });
+    ensureState().craft.inventory[id] = rawCount(id) + qty;
+  }
+
+  /** O navio de agora: porte, nível de cada parte e obra parada ou andando. null = sem navio próprio. Só leitura. */
+  function shipNow() {
+    if (!hasOwnShip()) return null;
+    const rec = (ensureState().craft.ships || {})[state.meta.shipName] || {};
+    const cls = SHIP_CRAFT.classes.find(c => c.id === rec.classId) || SHIP_CRAFT.classes[0];
+    return { name: state.meta.shipName, cls, parts: Object.assign({ casco: 0, velas: 0, canhoes: 0 }, rec.parts), work: rec.work || null };
+  }
+
+  function shipRecord() {
+    const c = ensureState().craft;
+    if (!c.ships) c.ships = {};
+    const s = shipNow();
+    if (!c.ships[s.name]) c.ships[s.name] = { classId: s.cls.id, parts: s.parts, work: null };
+    return c.ships[s.name];
+  }
+
+  /** O que o casco, as velas e os canhões mudam na viagem (entra em getCrewModifiers). */
+  function applyShipParts(mods) {
+    const s = shipNow();
+    if (s) Object.entries(SHIP_CRAFT.parts).forEach(([id, p]) => { if (s.parts[id]) mods[p.mod] = Number((mods[p.mod] * Math.pow(p.per, s.parts[id])).toFixed(3)); });
+  }
+
+  /** O porão: o que o bando comprou e os volumes de quem confiou uma entrega. Carga de navio perdido não conta. */
+  function holdView() {
+    const s = shipNow();
+    const h = ensureState().econ.hold;
+    const goods = s && h && h.ship === s.name ? h.goods : {};
+    const cargo = openDeals().filter(q => q.deal.kind === 'carga').reduce((n, q) => n + q.deal.units, 0);
+    const own = Object.values(goods).reduce((n, g) => n + g.n, 0);
+    const cap = s ? s.cls.hold : 0;
+    return { cap, cargo, own, free: Math.max(0, cap - cargo - own), goods };
+  }
+
+  function holdMove(key, n, paid) {
+    const e = ensureState().econ;
+    if (!e.hold || e.hold.ship !== state.meta.shipName) e.hold = { ship: state.meta.shipName, goods: {} };
+    const g = e.hold.goods[key] || { n: 0, paid: 0 };
+    const left = g.n + n;
+    if (left <= 0) { delete e.hold.goods[key]; return; }
+    e.hold.goods[key] = { n: left, paid: n > 0 ? Math.round((g.n * g.paid + n * paid) / left) : g.paid };
+  }
+
+  // ---- 15. Comércio entre ilhas ----
+
+  /** O quanto uma mercadoria é barata ou cara nesta ilha, pelo que ela costuma ter no porto. */
+  function tradeBias(key, eq) {
+    const T = TRADE_RULES;
+    return eq > 0 ? clamp(Math.pow(T.mean[key] / eq, T.power), T.minBias, T.maxBias) : 0;
+  }
+
+  /** Preço de um volume. extra: quanto o estoque sobe antes da conta (venda). */
+  function volumePrice(m, key, extra) {
+    const g = m.goods.find(x => x.key === key);
+    const scarcity = goodScarcityMult(g.stock + (extra || 0), g.eq);
+    return Math.max(1, Math.round(g.price / g.scarcity * scarcity * TRADE_RULES.pack * tradeBias(key, g.eq)));
+  }
+
+  function marinePort() { const i = state.currentIsland; return Boolean(i && (i.islandType === 'marinha' || i.islandType === 'qg_marinha')); }
+
+  /** O balcão de carga do porto de agora, com o preço de compra e de venda. null = sem porto ou sem navio. */
+  function tradeView() {
+    const m = inPort() && hasOwnShip() ? islandMarketView(state) : null;
+    if (!m || m.closed) return null;
+    const T = TRADE_RULES;
+    const hold = holdView();
+    const cut = T.sellRatio - (Number(m.tariffPct) || 0) / 100;
+    return { place: m.name, hold, lot: T.lot, goods: T.goods.map(key => {
+      const g = m.goods.find(x => x.key === key);
+      const bias = tradeBias(key, g.eq);
+      const have = hold.goods[key] || { n: 0, paid: 0 };
+      const banned = key === 'powder' && marinePort();
+      const buy = volumePrice(m, key);
+      return { key, item: g.item, stock: g.stock, n: have.n, paid: have.paid, buy, sell: Math.round(volumePrice(m, key, T.lot) * cut), banned,
+        canBuy: bias > 0 && !banned && g.stock >= T.lot && hold.free >= T.lot && Number(state.meta.berries) >= buy * T.lot,
+        canSell: bias > 0 && !banned && have.n >= T.lot && g.stock + T.lot <= g.eq * T.floodAt,
+        hint: banned ? 'A Marinha toma' : !bias ? 'Ninguém negocia' : bias <= T.cheap ? 'Sobra aqui' : bias >= T.dear ? 'Falta aqui' : '' };
+    }) };
+  }
+
+  /** Compra ('buy') ou vende ('sell') um lote. O estoque do porto muda, e o preço seguinte também. */
+  function tradeGoods(key, side) {
+    const blocked = playerGate('trade_goods');
+    if (blocked) return blocked;
+    const t = tradeView();
+    const g = t && t.goods.find(x => x.key === key);
+    if (!g) return { ok: false, msg: 'Este porto não negocia isso.' };
+    const n = TRADE_RULES.lot;
+    if (g.banned) return { ok: false, msg: 'Num porto da Marinha, pólvora de pirata não se compra nem se vende.' };
+    if (side === 'buy' && t.hold.free < n) return { ok: false, msg: 'O porão está cheio.' };
+    if (side === 'buy' && g.stock < n) return { ok: false, msg: 'O porto não tem o bastante para vender.' };
+    if (side === 'buy' && Number(state.meta.berries) < g.buy * n) return { ok: false, msg: 'Falta dinheiro: ' + formatBerries(g.buy * n) + '.' };
+    if (side !== 'buy' && g.n < n) return { ok: false, msg: 'O bando não tem isso para vender.' };
+    if (side !== 'buy' && !g.canSell) return { ok: false, msg: 'O porto já está cheio disso e não compra mais.' };
+    return runTx((side === 'buy' ? 'Compra' : 'Venda') + ' de carga', ['UVP_ECON_ENGINE'], (tx) => {
+      const rec = islandEconRecord(state.islandCode, true);
+      const total = (side === 'buy' ? g.buy : g.sell) * n;
+      const profit = side === 'buy' ? 0 : total - g.paid * n;
+      rec.stocks[key] = (Number(rec.stocks[key]) || 0) + (side === 'buy' ? -n : n);
+      state.meta.berries += side === 'buy' ? -total : total;
+      holdMove(key, side === 'buy' ? n : -n, g.buy);
+      safeLedger('PORTO', (side === 'buy' ? 'Comprou ' : 'Vendeu ') + n + ' volumes de ' + g.item.toLowerCase() + ' em ' + t.place + ': ' + (side === 'buy' ? '-' : '+') + formatBerries(total) + '.');
+      if (tx) tx.queueEvent('GOODS_TRADED', { side, good: key, units: n, total, code: state.islandCode }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, total, profit, note: side === 'buy' ? n + ' volumes no porão (-' + formatBerries(total) + ').' : '+' + formatBerries(total) + (profit >= 0 ? ', com ganho de ' : ', com perda de ') + formatBerries(Math.abs(profit)) + '.' };
+    });
+  }
+
+  /** O que uma obra pede: primeiro sai do porão, o resto o porto vende pelo preço de hoje. */
+  function goodsBill(goods) {
+    const m = islandMarketView(state);
+    const own = holdView().goods;
+    return Object.entries(goods).map(([key, need]) => {
+      const mine = Math.min(need, own[key] ? own[key].n : 0);
+      const g = m && !m.closed ? m.goods.find(x => x.key === key) : null;
+      const buy = need - mine;
+      return { key, item: g ? g.item : key, need, mine, buy, cost: g && buy ? volumePrice(m, key) * buy : 0, short: buy > 0 && (!g || !g.eq || g.stock < buy) };
+    });
+  }
+  function payGoods(bill) {
+    bill.forEach(b => {
+      if (b.mine) holdMove(b.key, -b.mine);
+      if (b.buy) islandEconRecord(state.islandCode, true).stocks[b.key] -= b.buy;
+    });
+  }
+
+  // ---- 12. Obra e troca de navio ----
+
+  /** O que falta para a próxima obra de uma parte do navio. why vazio = dá para fazer agora. Só leitura. */
+  function shipWorkQuote(partId) {
+    const s = shipNow();
+    const p = SHIP_CRAFT.parts[partId];
+    if (!s || !p) return null;
+    const level = s.parts[partId];
+    const next = SHIP_CRAFT.levels[level];
+    const base = { part: partId, label: p.label, effect: p.effect, level, max: s.cls.max };
+    if (!next || level >= s.cls.max) return Object.assign(base, { done: true, why: level >= SHIP_CRAFT.levels.length ? 'Não há o que melhorar.' : 'Navio deste porte não aguenta mais que isso.' });
+    const cm = getCrewModifiers();
+    const bill = goodsBill({ [p.good]: next.goods });
+    const work = Math.round(getScaledPrice(next.price) * cm.repairCostMult);
+    const cost = work + bill.reduce((n, b) => n + b.cost, 0);
+    const beast = next.beast ? BEAST_MATERIALS['Colossos do Mar'] : null;
+    const why = !inPort() ? 'Só em porto.' : s.work ? 'O navio já está em obra.' : bill.some(b => b.short) ? 'O porto não tem ' + bill.find(b => b.short).item.toLowerCase() + ' que chegue.'
+      : beast && rawCount(beast.id) < next.beast ? 'Falta ' + beast.name.toLowerCase() + '.' : Number(state.meta.berries) < cost ? 'Falta dinheiro.' : '';
+    return Object.assign(base, { done: false, cost, days: next.days, bill, beast: beast ? { name: beast.name, need: next.beast, have: rawCount(beast.id) } : null, why });
+  }
+
+  /** Paga a obra. Os dias só contam com o navio neste porto; quem zarpa antes deixa a obra esperando. */
+  function upgradeShip(partId) {
+    const blocked = playerGate('ship_upgrade');
+    if (blocked) return blocked;
+    const q = shipWorkQuote(partId);
+    if (!q) return { ok: false, msg: 'Essa parte não existe.' };
+    if (q.why) return { ok: false, msg: q.why };
+    return runTx('Obra no navio: ' + q.label, ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const rec = shipRecord();
+      state.meta.berries -= q.cost;
+      payGoods(q.bill);
+      if (q.beast) addRaw(BEAST_MATERIALS['Colossos do Mar'].id, -q.beast.need);
+      rec.work = { part: partId, left: q.days, code: state.islandCode };
+      safeLedger('NAVIO', state.meta.shipName + ' entrou em obra (' + q.label.toLowerCase() + '): -' + formatBerries(q.cost) + '.');
+      if (tx) tx.queueEvent('SHIP_WORK_STARTED', { part: partId, level: q.level + 1, cost: q.cost, days: q.days, code: state.islandCode }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, note: q.label + ' em obra: ' + q.days + ' dias neste porto (-' + formatBerries(q.cost) + ').' };
+    });
+  }
+
+  function stepShipWork(tx) {
+    const s = shipNow();
+    if (!s || !s.work || !inPort() || s.work.code !== state.islandCode) return null;
+    const rec = shipRecord();
+    rec.work.left -= 1;
+    if (rec.work.left > 0) return null;
+    const p = SHIP_CRAFT.parts[rec.work.part];
+    rec.parts[rec.work.part] += 1;
+    ensureState().craft.wear[p.wear] = 100;
+    const level = rec.parts[rec.work.part];
+    rec.work = null;
+    crewTell('obra|' + p.label, `O pessoal do estaleiro devolve o ${s.name} com cheiro de madeira nova. Quem conhecia o barco passa a mão e procura a diferença.`);
+    safeLedger('NAVIO', p.label + ' do ' + s.name + ' no nível ' + level + '.');
+    if (tx) tx.queueEvent('SHIP_UPGRADED', { part: p.wear, level, ship: s.name }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+    return p.label + ' do navio: nível ' + level + '.';
+  }
+
+  /** Põe um navio maior ao alcance do bando. Uma ocasião a cada muitos meses. */
+  function offerShip(kind, tx) {
+    const c = ensureState().craft;
+    const O = SHIP_CRAFT.occasion;
+    const s = shipNow();
+    const day = livingDay();
+    const next = s ? SHIP_CRAFT.classes[SHIP_CRAFT.classes.indexOf(s.cls) + 1] : null;
+    if (!next || !arcOneOver() || !quietDays() || c.shipOffer || day - (Number(c.shipOfferDay) || -999) < O.everyDays) return null;
+    const names = SHIP_CRAFT.names.filter(n => n !== s.name);
+    c.shipOfferDay = day;
+    c.shipOffer = { kind, classId: next.id, name: names[npcHash32('navio-novo|' + livingSeed() + '|' + day) % names.length], price: kind === 'presa' ? 0 : getScaledPrice(next.price),
+      code: ensureState().voyage.active ? null : state.islandCode, until: day + (kind === 'presa' ? O.prizeDays : O.yardDays) };
+    if (tx) tx.queueEvent('SHIP_OFFERED', { kind, classId: next.id, name: c.shipOffer.name, day }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+    return c.shipOffer;
+  }
+
+  /** A oferta de navio que vale agora. Só leitura. */
+  function shipOfferNow() {
+    const o = ensureState().craft.shipOffer;
+    return o && hasOwnShip() && livingDay() <= o.until && (!o.code || (inPort() && o.code === state.islandCode)) ? o : null;
+  }
+
+  /** Ficar com o navio novo ('ficar'), vender a presa ('vender') ou deixar passar ('largar'). Obra não vai de um casco para o outro. */
+  function answerShipOffer(choice) {
+    const o = shipOfferNow();
+    if (!o) return { ok: false, msg: 'Esse navio já foi embora.' };
+    const blocked = playerGate('ship_change');
+    if (blocked) return blocked;
+    const O = SHIP_CRAFT.occasion;
+    const cls = SHIP_CRAFT.classes.find(x => x.id === o.classId);
+    if (choice === 'ficar' && Number(state.meta.berries) < o.price) return { ok: false, msg: 'Falta dinheiro para o navio.' };
+    if (choice === 'vender' && o.kind !== 'presa') return { ok: false, msg: 'Esse navio não é do bando para vender.' };
+    return runTx('Navio novo: ' + choice, ['UVP_CRAFT_ENGINE', 'UVP_VOYAGE_ENGINE'], (tx) => {
+      const v = ensureState();
+      v.craft.shipOffer = null;
+      if (choice === 'vender') {
+        const berries = Math.round(getScaledPrice(cls.price) * O.sellRatio);
+        state.meta.berries += berries;
+        safeLedger('NAVIO', 'A presa ' + o.name + ' foi vendida: +' + formatBerries(berries) + '.');
+        return { ok: true, lines: [`O comprador nem sobe para olhar. Navio tomado se vende depressa, e barato.`, `${o.name} muda de dono pela segunda vez na mesma semana.`], note: 'Presa vendida: +' + formatBerries(berries) + '.' };
+      }
+      if (choice !== 'ficar') return { ok: true, hours: 1, lines: [`O bando olha para o ${o.name} mais uma vez e volta para o ${state.meta.shipName}.`, `Ninguém troca de casa por qualquer casa. O ${state.meta.shipName} fica.`], note: 'O bando ficou com o navio que tinha.' };
+      const old = state.meta.shipName;
+      const goods = holdView().goods;
+      const resale = Math.round(SHIP_RULES.boatPrice / 2);
+      state.meta.berries += resale - o.price;
+      delete (v.craft.ships || {})[old];
+      state.meta.shipName = o.name;
+      v.craft.ships = Object.assign({}, v.craft.ships, { [o.name]: { classId: o.classId, parts: { casco: 0, velas: 0, canhoes: 0 }, work: null } });
+      ['hull', 'rigging', 'weapons'].forEach(k => { v.craft.wear[k] = O.wear; });
+      if (voyageNav().coated) voyageNav().coated = false;
+      if (Object.keys(goods).length) v.econ.hold = { ship: o.name, goods };
+      openDeals().forEach(q => { if (q.deal.ship === old) q.deal.ship = o.name; });
+      moodMove('morale', -O.oldMorale);
+      safeLedger('NAVIO', 'O bando trocou o ' + old + ' pelo ' + o.name + ' (' + cls.label.toLowerCase() + ').');
+      recordCauseSafe('SHIP_REPLACED', old + ' deu lugar ao ' + o.name, livingDay(), ['PLAYER'], ['UVP_CRAFT_ENGINE']);
+      if (tx) tx.queueEvent('SHIP_REPLACED', { from: old, to: o.name, classId: o.classId, how: o.kind, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      return { ok: true, hours: 6, lines: [`Rede, panela e baú passam de um casco para o outro. No fim, alguém volta sozinho ao ${old} e demora um pouco.`, `O ${o.name} range diferente. Vai levar um tempo até o bando dormir com esse barulho.`],
+        note: `Navio novo: ${o.name}, ${cls.label.toLowerCase()}, porão para ${cls.hold} volumes, casco em ${O.wear}%. O ${old} foi vendido (+${formatBerries(resale)})${o.price ? ', e o estaleiro cobrou ' + formatBerries(o.price) : ''}. As obras do antigo não vieram junto.` };
+    });
+  }
+
+  // ---- 13. Forja sob encomenda e arma com nome ----
+
+  /** A peça do catálogo que uma receita rende: slot e rank da receita, de preferência no sistema do capitão. */
+  function recipePiece(r) {
+    const pool = ensureItemsCatalog().filter(i => !i.curated && i.slot === r.slot && i.tier === r.rank && i.kind !== 'Manopla');
+    const ps = ensurePowerSheet();
+    const mine = ps ? pool.filter(i => activeSystemIds(ps).includes(i.system)) : [];
+    const list = mine.length ? mine : pool;
+    return list[npcHash32('receita|' + r.id + '|' + livingSeed()) % list.length];
+  }
+
+  function forgeOrder() { return ensureState().craft.order || null; }
+
+  /** As receitas com o que falta para cada uma, e a encomenda em andamento. Só leitura. */
+  function forgeView() {
+    const range = locationRankRange(currentLocId());
+    const o = forgeOrder();
+    const isl = o ? islandByCode(o.code) : null;
+    return {
+      order: o ? { label: o.label, place: isl ? isl.name : '', ready: livingDay() >= o.readyDay, here: inPort() && o.code === state.islandCode, readyDay: o.readyDay, untilDay: o.readyDay + FORGE_ORDER.keepDays } : null,
+      recipes: FORGE_RECIPES.map(r => {
+        const bill = inPort() ? goodsBill(r.goods) : [];
+        const cost = getScaledPrice(r.price) + bill.reduce((n, b) => n + b.cost, 0);
+        const parts = Object.entries(r.parts).map(([id, need]) => ({ id, name: rawName(id), need, have: rawCount(id) }));
+        const lack = parts.find(p => p.have < p.need);
+        const why = !inPort() ? 'Só em porto.' : o ? 'O bando já tem uma encomenda.' : rankIndex(r.rank) > rankIndex(range.max) ? 'Nenhuma forja deste mar trabalha rank ' + r.rank + '.' : lack ? 'Falta ' + lack.name.toLowerCase() + '.'
+          : bill.some(b => b.short) ? 'O porto não tem ' + bill.find(b => b.short).item.toLowerCase() + ' que chegue.' : Number(state.meta.berries) < cost ? 'Falta dinheiro.' : '';
+        return { id: r.id, label: r.label, slot: r.slot, rank: r.rank, days: r.days, cost, parts, goods: Object.entries(r.goods).map(([key, n]) => ({ item: ECONOMY_GOODS.find(g => g.key === key).item, n })), piece: recipePiece(r).name, bill, why };
+      })
+    };
+  }
+
+  function orderForge(recipeId) {
+    const blocked = playerGate('forge_order');
+    if (blocked) return blocked;
+    const r = forgeView().recipes.find(x => x.id === recipeId);
+    if (!r) return { ok: false, msg: 'Receita desconhecida.' };
+    if (r.why) return { ok: false, msg: r.why };
+    return runTx('Encomenda: ' + r.label, ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      state.meta.berries -= r.cost;
+      payGoods(r.bill);
+      r.parts.forEach(p => addRaw(p.id, -p.need));
+      ensureState().craft.order = { recipeId: r.id, label: r.label, itemId: recipePiece(FORGE_RECIPES.find(x => x.id === r.id)).id, code: state.islandCode, readyDay: livingDay() + r.days };
+      safeLedger('FORJA', 'Encomenda: ' + r.label + ' (-' + formatBerries(r.cost) + ').');
+      if (tx) tx.queueEvent('FORGE_ORDERED', { recipeId: r.id, cost: r.cost, code: state.islandCode, readyDay: livingDay() + r.days }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, note: r.label + ' fica pronta em ' + r.days + ' dias, neste porto.' };
+    });
+  }
+
+  function takeForgeOrder() {
+    const blocked = playerGate('forge_order');
+    if (blocked) return blocked;
+    const o = forgeOrder();
+    if (!o || o.code !== state.islandCode) return { ok: false, msg: 'Não há encomenda do bando nesta forja.' };
+    if (livingDay() < o.readyDay) return { ok: false, msg: 'A peça ainda está no fogo. Fica pronta no dia ' + o.readyDay + '.' };
+    return runTx('Buscar encomenda', ['UVP_CRAFT_ENGINE', 'UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const isl = islandByCode(o.code);
+      const got = acquireItem(o.itemId, { source: 'forja em ' + isl.name });
+      if (!got.ok) return got;
+      gearRegister(ensureGear().items[got.instId], 'Feita sob encomenda (' + o.label.toLowerCase() + ') em ' + isl.name + '.');
+      ensureState().craft.order = null;
+      if (tx) tx.queueEvent('FORGE_DELIVERED', { recipeId: o.recipeId, instId: got.instId, itemId: o.itemId }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      return { ok: true, instId: got.instId, note: got.name + ' (rank ' + got.rank + ') está no baú.' };
+    });
+  }
+
+  /** O nome que se diz de uma peça: o que o capitão deu, ou o do catálogo. */
+  function pieceName(inst, item) { return inst && inst.title ? inst.title : item ? item.name : 'uma peça'; }
+  function weaponFame(inst) { return NAMED_WEAPON.tiers.filter(t => (Number(inst.fame) || 0) >= t.min).pop(); }
+  function weaponInHand() { const g = ensureGear(); return (g.equipped.arma && g.items[g.equipped.arma]) || null; }
+
+  /** Arma que já fez o bastante para ter nome e ainda não tem. Três nomes à escolha, sempre os mesmos para a mesma peça. */
+  function unnamedVeteran() {
+    const inst = weaponInHand();
+    if (!inst || inst.title || inst.plain || (Number(inst.deeds) || 0) < NAMED_WEAPON.deedsToName) return null;
+    const pool = codexOr('WEAPON_NAMES', NAMED_WEAPON.names).slice().sort((a, b) => npcHash32(inst.instId + livingSeed() + a) - npcHash32(inst.instId + livingSeed() + b));
+    return { inst, names: pool.slice(0, 3) };
+  }
+
+  function nameWeapon(name) {
+    const w = unnamedVeteran();
+    if (!w) return { ok: false, msg: 'Nenhuma arma do bando pede nome hoje.' };
+    const blocked = playerGate('name_weapon');
+    if (blocked) return blocked;
+    if (name && !w.names.includes(name)) return { ok: false, msg: 'Esse nome não pegou.' };
+    return runTx('Nome de arma', ['UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const inst = ensureGear().items[w.inst.instId];
+      const item = catalogItem(inst.itemId);
+      if (!name) { inst.plain = true; return { ok: true, hours: 1, lines: ['Ferro é ferro. O bando dá de ombros e volta ao serviço.', `${captainDisplayName()} guarda a arma sem dizer nada. Nem tudo precisa de nome.`], note: item.name + ' fica sem nome.' }; }
+      inst.title = name;
+      inst.fame = 0;
+      gearRegister(inst, 'Ganhou o nome de ' + name + '.');
+      safeLedger('FORJA', item.name + ' agora se chama ' + name + '.');
+      if (tx) tx.queueEvent('GEAR_NAMED', { instId: inst.instId, name, day: livingDay() }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, hours: 1, lines: [`"${name}", repete alguém, para ver como soa. Soa bem.`, `${captainDisplayName()} diz o nome em voz alta uma vez só. ${name}. O bando já fala como se sempre tivesse sido.`], note: item.name + ' agora se chama ' + name + '. Arma com nome cresce nos feitos, e quem rouba também escuta.' };
+    });
+  }
+
+  /** O que uma luta deixa: feito e fama para a arma, presa no mar e carga perdida com o navio. Dentro da transação da rodada. */
+  function portAfterFight(foeId, ended, foeRank, fallen, tx) {
+    const out = {};
+    if (ended === 'derrota') {
+      const big = fallen && fallen.big ? fallen.big.kind : null;
+      if (big === 'navio' || big === 'saque') loseHold(big === 'navio' ? 1 : 0.5, fighterName(foeId) + ' levou a carga', tx);
+      return out;
+    }
+    if (!['vitoria', 'rendicao', 'objetivo', 'fuga_inimigo'].includes(ended)) return out;
+    const inst = weaponInHand();
+    if (inst && Number(inst.durability) > 0) {
+      inst.deeds = (Number(inst.deeds) || 0) + 1;
+      if (inst.title) out.weapon = gainWeaponFame(inst, NAMED_WEAPON.famePerWin + NAMED_WEAPON.famePerRank * Math.max(0, rankIndex(foeRank) - rankIndex(captainRankNow())));
+    }
+    if (ended !== 'fuga_inimigo' && ensureState().voyage.active && rankIndex(foeRank) >= rankIndex(SHIP_CRAFT.occasion.minRank)) out.ship = offerShip('presa', tx);
+    return out;
+  }
+
+  function gainWeaponFame(inst, n) {
+    const before = weaponFame(inst);
+    inst.fame = (Number(inst.fame) || 0) + n;
+    const now = weaponFame(inst);
+    if (now === before) return null;
+    gearRegister(inst, 'Agora é ' + now.label + '.');
+    crewTell('arma|' + inst.instId, `Um estranho para na frente de ${captainDisplayName()} só para olhar a arma. "Então é essa a ${inst.title}."`);
+    safeLedger('FORJA', inst.title + ' agora é ' + now.label + '.');
+    return now;
+  }
+
+  /** Um ladrão procura arma famosa em porto. Vigia certa na escala corta a chance pela metade. */
+  function stepThief(day, tx) {
+    const R = NAMED_WEAPON.thief;
+    const g = ensureGear();
+    if (g.thief && day - g.thief.day > R.stayDays) g.thief = null;
+    const inst = weaponInHand();
+    if (!inst || !inst.title || inst.fame < R.minFame || g.thief || !inPort() || !quietDays() || !arcOneOver()) return null;
+    const watch = shiftsNow().find(p => p.id === 'vigia');
+    if (detRand('ladrao|' + day) * 100 >= R.pct * (watch && watch.ok ? 0.5 : 1)) return null;
+    const npc = hireFighter('ladrao-' + day, R.ranks, 'Ladrão de armas');
+    const took = npc ? stealGear(npc.id, 0, tx, 'numa noite de porto') : null;
+    if (!took) return null;
+    g.thief = { npcId: npc.id, name: took.name, day, code: state.islandCode };
+    crewTell('ladrao|' + day, `De manhã, o lugar da ${took.name} está vazio. Um menino viu ${npc.name} sair com um embrulho comprido, e jura que ainda não deixou a ilha.`);
+    return took.name + ' foi roubada por ' + npc.name + '.';
+  }
+  function thiefHere() { const t = ensureGear().thief; return t && inPort() && t.code === state.islandCode && !npcIsDead(t.npcId) && ((ensureGear().stolen || {})[String(t.npcId).toUpperCase()] || []).length ? t : null; }
+
+  function chaseThief() {
+    const t = thiefHere();
+    if (!t) return { ok: false, msg: 'Quem levou a arma já não está nesta ilha.' };
+    const blocked = playerGate('chase_thief');
+    if (blocked) return blocked;
+    return runTx('Atrás do ladrão', ['UVP_EQUIPMENT_ENGINE', 'UVP_LIVING_WORLD'], () => {
+      const npc = findKnownNpc(t.npcId);
+      ensureGear().thief = null;
+      return Object.assign(openChallenge(npc, 'ladrao'), { hours: 2, lines: [`${npc.name} dorme com o embrulho debaixo da cabeça. Acorda com a sombra de ${captainDisplayName()} no rosto.`, `${npc.name} tenta vender a peça quando ${captainDisplayName()} entra. O comprador sai pelos fundos.`], note: 'Frente a frente com ' + npc.name + ', que levou ' + t.name + '.' });
+    });
+  }
+
+  // ---- 14. Tratos que nascem na cena ----
+
+  function openDeals() { return (Array.isArray(state.quests) ? state.quests : []).filter(q => q && q.deal && q.status === 'ativa'); }
+
+  /** O trato que alguém desta ilha tem para o bando hoje. Sai da semente, da ilha e do dia. Só leitura. */
+  function dealHere() {
+    const R = DEAL_RULES;
+    const v = ensureState();
+    if (!inPort() || !hasOwnShip() || !quietDays() || openDeals().length >= R.maxOpen) return null;
+    const key = state.islandCode + '|' + Math.floor(livingDay() / R.everyDays);
+    if (v.econ.dealTaken === key) return null;
+    const rnd = npcRng('trato|' + livingSeed() + '|' + key);
+    if (rnd() * 100 >= R.pct) return null;
+    const isl = islandByCode(state.islandCode);
+    if (!isl || ISLAND_WELCOME[islandPosture(islandReputation(isl.code)).posture].closed) return null;
+    const who = rollProceduralNpc(npcRng('trato-quem|' + livingSeed() + '|' + key), { place: regionOfPlace(isl), forceKind: 'civil', ageGroup: 'adulto' });
+    const m = islandMarketView(state);
+    const wanted = TRADE_RULES.goods.filter(k => !(k === 'powder' && marinePort()) && tradeBias(k, m.goods.find(g => g.key === k).eq) >= TRADE_RULES.dear);
+    const beasts = beastsOf(isl.sea).filter(b => rankIndex(b.tier) < rankIndex(BEAST_RULES.rareFrom));
+    const roll = rnd();
+    let kind = roll < 0.35 ? 'carga' : roll < 0.6 ? 'recado' : roll < 0.8 ? 'busca' : 'caca';
+    const units = rnd() < 0.5 ? 5 : 10;
+    if (kind === 'busca' && !wanted.length) kind = 'recado';
+    if (kind === 'caca' && !beasts.length) kind = 'recado';
+    if (kind === 'carga' && holdView().free < units) kind = 'recado';
+    const base = { kind, key, who: who.name, fromCode: isl.code, units: 0, ship: state.meta.shipName };
+    if (kind === 'busca') {
+      const good = pickOne(wanted, rnd);
+      return Object.assign(base, { good, units, toCode: isl.code, toName: isl.name, dueDay: livingDay() + R.homeDays, pay: Math.round(volumePrice(m, good) * units * R.pay.margin), item: ECONOMY_GOODS.find(g => g.key === good).item.toLowerCase() });
+    }
+    if (kind === 'caca') {
+      const family = pickOne(beasts, rnd).family;
+      return Object.assign(base, { units: 1, raw: BEAST_MATERIALS[family].id, item: BEAST_MATERIALS[family].name.toLowerCase(), toCode: isl.code, toName: isl.name, dueDay: livingDay() + R.homeDays, pay: getScaledPrice(R.pay.beast) });
+    }
+    const near = suggestDestinations(6).filter(d => d.days <= R.maxTripDays);
+    if (!near.length) return null;
+    const to = pickOne(near, rnd);
+    return Object.assign(base, { units: kind === 'carga' ? units : 0, toCode: to.code, toName: to.name, dueDay: livingDay() + Math.ceil(to.days * 2) + R.slackDays,
+      pay: getScaledPrice(R.pay.base + R.pay.perDay * to.days + (kind === 'carga' ? R.pay.perVolume * units : 0)) });
+  }
+
+  const DEAL_TEXT = freezeDeep({
+    carga: { title: 'Levar a carga de {w} até {t}', next: 'Entregar os volumes em {t}.', label: 'Aceitar a carga de {w}', risk: 'Carga perdida é dívida de nome', signs: ['{w} senta num caixote e mede o porão do bando de longe. Precisa mandar isso para {t}, e o barco de sempre não veio.', '{w} tem caixas para {t} e nenhum navio. Pergunta sem jeito se pirata também faz frete.'] },
+    recado: { title: 'Levar um recado de {w} a {t}', next: 'Achar em {t} quem espera o recado.', label: 'Levar o recado de {w}', risk: 'Recado atrasado às vezes não serve mais', signs: ['{w} segura uma carta fechada e já perguntou a dois capitães se passam por {t}. Os dois disseram que não.', '{w} dobra um papel muitas vezes antes de falar. É para {t}, e não pode ir pelo correio.'] },
+    busca: { title: 'Conseguir {i} para {w}', next: 'Voltar a {t} com o que falta.', label: 'Prometer {i} a {w}', risk: 'Voltar de mão vazia', signs: ['Falta de tudo um pouco nestas prateleiras. {w} paga acima da tabela a quem trouxer {i} de fora.', '{w} mostra a prateleira vazia. Quem aparecer com {i} escolhe o assento na mesa.'] },
+    caca: { title: 'Trazer {i} para {w}', next: 'Voltar a {t} com o material.', label: 'Prometer {i} a {w}', risk: 'Quem tem isso para dar não dá de graça', signs: ['{w} guarda um desenho feio de um bicho e um saco de moedas. O que quer é {i}, e não pergunta como.', '{w} já pagou dois caçadores por {i}. Um voltou sem nada. Do outro, ninguém fala.'] }
+  });
+  function dealSay(text, d) { return text.split('{w}').join(d.who).split('{t}').join(d.toName).split('{i}').join(d.item || 'carga'); }
+
+  function takeDeal() {
+    const d = dealHere();
+    if (!d) return { ok: false, msg: 'Ninguém aqui tem trabalho para o bando hoje.' };
+    const blocked = playerGate('take_deal');
+    if (blocked) return blocked;
+    return runTx('Trato: ' + d.kind, ['UVP_PROCEDURAL_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const T = DEAL_TEXT[d.kind];
+      const { key, pay, ...deal } = d;
+      const made = window.UVP_PROCEDURAL_ENGINE.generateContract({ salt: 'trato|' + key, deal: Object.assign(deal, { title: dealSay(T.title, d), next: dealSay(T.next, d), pay }) });
+      if (!made.ok) return { ok: false, msg: made.reason };
+      ensureState().econ.dealTaken = key;
+      if (tx) tx.queueEvent('DEAL_TAKEN', { id: made.contract.id, kind: d.kind, toCode: d.toCode, dueDay: d.dueDay, pay }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, hours: 1, lines: [`${d.who} aperta a mão de ${captainDisplayName()} e segura um instante a mais do que precisava.`, `"Então está certo", diz ${d.who}, e parece que tirou um saco das costas.`],
+        note: made.contract.title + ': paga ' + formatBerries(pay) + ', até o dia ' + d.dueDay + (d.units && d.kind !== 'caca' ? ', ' + d.units + ' volumes' : '') + '.' };
+    });
+  }
+
+  /** O trato que dá para fechar aqui e agora. Só leitura. */
+  function dealToClose() {
+    if (!inPort()) return null;
+    const own = holdView().goods;
+    return openDeals().find(q => q.deal.toCode === state.islandCode && livingDay() <= q.deal.dueDay
+      && (q.deal.kind !== 'busca' || (own[q.deal.good] && own[q.deal.good].n >= q.deal.units)) && (q.deal.kind !== 'caca' || rawCount(q.deal.raw) >= q.deal.units)) || null;
+  }
+
+  function closeDeal() {
+    const q = dealToClose();
+    if (!q) return { ok: false, msg: 'Não há nada para entregar aqui.' };
+    const blocked = playerGate('close_deal');
+    if (blocked) return blocked;
+    return runTx('Entrega: ' + q.title, ['UVP_PROCEDURAL_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const quest = state.quests.find(x => x.id === q.id);
+      const d = quest.deal;
+      if (d.kind === 'busca') holdMove(d.good, -d.units);
+      if (d.kind === 'caca') addRaw(d.raw, -d.units);
+      Object.assign(quest, { status: 'concluída', progressPct: 100, nextStep: 'Feito.' });
+      state.meta.berries += quest.payoutBerries;
+      noteIslandStanding(d.fromCode, DEAL_RULES.done.standing, 'O bando cumpriu o que combinou com ' + d.who + '.', 'ajuda');
+      moveAxis('streetCred', DEAL_RULES.done.cred);
+      safeLedger('CONTRATO', quest.title + ': +' + formatBerries(quest.payoutBerries) + '.');
+      if (tx) tx.queueEvent('DEAL_CLOSED', { id: quest.id, how: 'entregue', pay: quest.payoutBerries }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, hours: 1, lines: [`Tudo é conferido duas vezes, porque pirata não costuma entregar inteiro. Desta vez está inteiro.`, `O pagamento sai de dentro de uma meia, contado em voz baixa. A palavra de ${captainDisplayName()} vale um pouco mais agora.`], note: quest.title + ': cumprido, +' + formatBerries(quest.payoutBerries) + '.' };
+    });
+  }
+
+  /** Prazo vencido e carga que se foi com o navio. */
+  function stepDeals(day, tx) {
+    const R = DEAL_RULES.late;
+    return openDeals().map(q => {
+      const lost = q.deal.kind === 'carga' && q.deal.ship !== state.meta.shipName;
+      if (!lost && day <= q.deal.dueDay) return null;
+      Object.assign(q, { status: lost ? 'falhada' : 'expirada', nextStep: lost ? 'A carga se perdeu com o navio.' : 'O prazo passou.' });
+      noteIslandStanding(q.deal.fromCode, R.standing, 'O bando não cumpriu o que combinou com ' + q.deal.who + '.', 'quebra');
+      moveAxis('infamy', R.infamy);
+      moveAxis('honor', -R.honor);
+      crewTell('trato|' + q.id, `Corre pelos portos que ${q.deal.who} confiou em ${captainDisplayName()} e se arrependeu.`);
+      safeLedger('CONTRATO', q.title + ': ' + (lost ? 'a carga se perdeu.' : 'o prazo passou.'));
+      if (tx) tx.queueEvent('DEAL_CLOSED', { id: q.id, how: lost ? 'perdida' : 'vencido', pay: 0 }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return q.title + ': não cumprido.';
+    });
+  }
+
+  function loseHold(ratio, why, tx) {
+    const h = ensureState().econ.hold;
+    if (!h) return 0;
+    let n = 0;
+    Object.keys(h.goods).forEach(k => {
+      const gone = Math.ceil(h.goods[k].n * ratio);
+      n += gone;
+      h.goods[k].n -= gone;
+      if (h.goods[k].n <= 0) delete h.goods[k];
+    });
+    if (!n) return 0;
+    safeLedger('PORTO', why + ': -' + n + ' volumes.');
+    if (tx) tx.queueEvent('HOLD_LOST', { units: n, why }, { sourceEngine: 'UVP_ECON_ENGINE' });
+    return n;
+  }
+
+  /** Tempestade molha a carga (casco reforçado segura), e porto da Marinha toma a pólvora. */
+  function stepHold(day, tx) {
+    const goods = holdView().goods;
+    if (!Object.keys(goods).length) return null;
+    const v = ensureState();
+    if (inPort()) {
+      if (!goods.powder || !marinePort()) return null;
+      const n = goods.powder.n;
+      holdMove('powder', -n);
+      moveAxis('infamy', 1);
+      crewTell('polvora|' + day, 'Os fiscais da Marinha sobem sem pedir licença e descem com a pólvora. Ninguém recebe recibo.');
+      safeLedger('PORTO', 'A Marinha tomou a pólvora do porão: -' + n + ' volumes.');
+      if (tx) tx.queueEvent('HOLD_LOST', { units: n, why: 'apreensão' }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      return 'A Marinha tomou a pólvora do porão.';
+    }
+    const front = weatherFrontAt(voyageRegionNow(v.voyage.active), day, livingSeed()).kind;
+    if (!['tempestade', 'ciclone'].includes(front) || shipNow().parts.casco >= 2) return null;
+    const key = TRADE_RULES.wet.find(k => goods[k]);
+    if (!key) return null;
+    const n = Math.min(goods[key].n, TRADE_RULES.stormLoss);
+    holdMove(key, -n);
+    if (tx) tx.queueEvent('HOLD_LOST', { units: n, why: 'tempestade' }, { sourceEngine: 'UVP_ECON_ENGINE' });
+    return 'A água entrou no porão: -' + n + ' volumes de carga.';
+  }
+
+  // ---- 16. Criaturas do bestiário ----
+
+  function beastsOf(sea) { return codexOr('BESTIARY_CATALOG_60', []).filter(b => b.sea === sea && BEAST_MATERIALS[b.family]); }
+  function beastRecord(id) { return Object.assign({ study: 0, day: 0, fled: 0, hunted: 0 }, (ensureState().craft.beasts || {})[id]); }
+
+  /** A criatura cujo rastro está por perto nestes dias, ou null. As mais fortes aparecem menos. Só leitura. */
+  function beastHere() {
+    const R = BEAST_RULES;
+    const v = ensureState();
+    if (!quietDays()) return null;
+    const vg = v.voyage.active;
+    if (vg && vg.passage) return null;
+    const day = livingDay();
+    const sea = vg ? voyageRegionNow(vg) : (islandByCode(state.islandCode) || {}).sea;
+    const rnd = npcRng('fera|' + livingSeed() + '|' + (vg ? 'mar|' + sea : state.islandCode) + '|' + Math.floor(day / R.everyDays));
+    if (rnd() * 100 >= (vg ? R.seaPct : R.landPct)) return null;
+    const list = beastsOf(sea).filter(b => (b.biome === 'oceano') === Boolean(vg));
+    if (!list.length) return null;
+    const total = list.reduce((n, b) => n + 8 - rankIndex(b.tier), 0);
+    let at = rnd() * total;
+    const b = list.find(x => (at -= 8 - rankIndex(x.tier)) < 0) || list[0];
+    const rec = beastRecord(b.id);
+    return rec.day === day || (rec.hunted && day - rec.hunted < R.restDays) ? null : { beast: b, rec, atSea: Boolean(vg) };
+  }
+
+  /** Força do bando contra uma criatura, com a conta aberta: capitão, bando, estudo e canhões. */
+  function huntOdds(b, rec, atSea) {
+    const R = BEAST_RULES;
+    const s = shipNow();
+    const crew = freeMembers().reduce((n, m) => n + 1 + rankIndex(growthOf(m).rank), 0) / 2;
+    const mine = 2 * (1 + rankIndex(captainRankNow())) + crew + (rec.study >= R.studySteps ? R.studied : rec.study) + (atSea && s ? s.parts.canhoes * R.perCannon : 0);
+    const need = R.need[b.tier];
+    return { mine, need, how: mine >= need ? 'vence' : mine >= need * R.closeAt ? 'escapa' : 'perde' };
+  }
+  function rareRuns(b, rec) { return rankIndex(b.tier) >= rankIndex(BEAST_RULES.rareFrom) && (rec.study < BEAST_RULES.studySteps || rec.fled < BEAST_RULES.rareFlees); }
+
+  function writeBeast(b, change) {
+    const c = ensureState().craft;
+    c.beasts = Object.assign({}, c.beasts, { [b.id]: Object.assign(beastRecord(b.id), { day: livingDay() }, change) });
+    const known = c.beasts[b.id];
+    let row = (state.bestiary = state.bestiary || []).find(x => x && (x.id === b.id || x.name === b.name));
+    if (!row) state.bestiary.push(row = { id: b.id, name: b.name, sea: b.sea, tier: b.tier, weakness: 'Desconhecida até confirmação' });
+    row.seen = true;
+    row.study = known.study;
+    if (known.hunted) row.hunted = known.hunted;
+    if (known.study >= BEAST_RULES.studySteps) row.weakness = b.weakness;
+  }
+  /** O que o bando já sabe de uma criatura, um pedaço por estudo. */
+  function beastLore(id) {
+    const b = codexOr('BESTIARY_CATALOG_60', []).find(x => x.id === id);
+    const rec = beastRecord(id);
+    return b ? { study: rec.study, steps: BEAST_RULES.studySteps, hunted: Boolean(rec.hunted), known: [b.rumorSummary, b.confirmedLore, 'Ponto fraco: ' + b.weakness].slice(0, rec.study) } : null;
+  }
+
+  function beastHits(b, atSea, target, tx) {
+    addInjury(target, 'Marcas de ' + b.name, { part: 'corpo', severity: 'moderada', cause: 'BEAST' });
+    if (atSea) applyWear('hull', BEAST_RULES.wear);
+    if (tx) tx.queueEvent('BEAST_STRUCK', { beastId: b.id, target, atSea, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+  }
+
+  /** Observar de perto, um dia de cada vez. */
+  function studyBeast() {
+    const here = beastHere();
+    if (!here) return { ok: false, msg: 'O rastro sumiu.' };
+    const blocked = playerGate('beast_study');
+    if (blocked) return blocked;
+    const R = BEAST_RULES;
+    return runTx('Estudo de criatura', ['UVP_CRAFT_ENGINE'], (tx) => {
+      const { beast: b, rec, atSea } = here;
+      const study = Math.min(R.studySteps, rec.study + 1);
+      const angry = rec.study > 0 && rankIndex(b.tier) - rankIndex(captainRankNow()) >= R.angryGap && detRand('fera-troco|' + b.id + '|' + livingDay()) * 100 < R.angryPct;
+      writeBeast(b, { study });
+      if (angry) beastHits(b, atSea, 'Capitão', tx);
+      if (study === R.studySteps && rec.study < study) moveAxis('fame', 1);
+      if (tx) tx.queueEvent('BEAST_STUDIED', { beastId: b.id, study, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      const cap = captainDisplayName();
+      return { ok: true, hours: 3, lines: angry ? [`${cap} chega perto demais. ${b.name} vira a cabeça, e o que vem depois é rápido.`, `O caderno cai antes de ${cap}. ${b.name} não gosta de ser olhada.`]
+        : [`${cap} passa horas sem se mexer. ${b.name} aparece, faz o que faz sempre e vai embora sem saber que foi vista.`, `Alguém desenha, alguém conta, ninguém fala. ${b.name} fica no papel um pouco mais do que ontem.`],
+      note: b.name + ': ' + beastLore(b.id).known[study - 1] + (angry ? ' Custou uma ferida ao capitão' + (atSea ? ' e um pedaço do casco' : '') + '.' : '') };
+    });
+  }
+
+  /** Caçar. A conta é aberta (huntOdds), sem sorteio; a rara some até o bando saber o que faz. */
+  function huntBeast() {
+    const here = beastHere();
+    if (!here) return { ok: false, msg: 'O rastro sumiu.' };
+    const blocked = playerGate('beast_hunt');
+    if (blocked) return blocked;
+    const R = BEAST_RULES;
+    return runTx('Caça a criatura', ['UVP_CRAFT_ENGINE', 'UVP_CREW_ENGINE'], (tx) => {
+      const { beast: b, rec, atSea } = here;
+      const cap = captainDisplayName();
+      const o = huntOdds(b, rec, atSea);
+      const how = rareRuns(b, rec) ? 'some' : o.how;
+      const done = (lines, note) => {
+        if (tx) tx.queueEvent('BEAST_HUNTED', { beastId: b.id, how, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+        return { ok: true, hours: 4, how, lines, note };
+      };
+      freeMembers().forEach(m => { m.stamina = Math.max(0, (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) - 15); });
+      if (how === 'some') {
+        writeBeast(b, { fled: rec.fled + 1 });
+        return done([`${b.name} percebe antes. Quando ${cap} chega, só tem o rastro, e o rastro já está frio.`, `Um vulto, um barulho, e mais nada. ${b.name} não é o tipo de coisa que se pega na primeira vez.`], b.name + ' fugiu. Criatura rara só se alcança depois de estudada e perseguida mais de uma vez.');
+      }
+      if (how === 'vence') {
+        const mat = BEAST_MATERIALS[b.family];
+        const n = R.yield[b.tier];
+        writeBeast(b, { hunted: livingDay() });
+        addRaw(mat.id, n);
+        moveAxis('fame', R.fame[b.tier]);
+        const w = weaponInHand();
+        if (w && Number(w.durability) > 0) { w.deeds = (Number(w.deeds) || 0) + 1; if (w.title) gainWeaponFame(w, R.fame[b.tier]); }
+        if (!atSea) noteIslandStanding(state.islandCode, 3, 'O bando derrubou ' + b.name + ' perto daqui.', 'ajuda');
+        safeLedger('CAÇA', b.name + ': +' + n + ' ' + mat.name.toLowerCase() + '.');
+        return done([`Leva o dia, e o dia cobra. No fim, ${b.name} não levanta, e ninguém comemora alto.`, `${cap} acerta onde tinha de acertar. ${b.name} cai, e o silêncio que vem depois é maior do que ela.`], b.name + ' caiu: +' + n + ' ' + mat.name.toLowerCase() + ', fama +' + R.fame[b.tier] + '.');
+      }
+      const hurt = freeMembers().sort((x, y) => npcHash32(b.id + livingDay() + x.id) - npcHash32(b.id + livingDay() + y.id))[0];
+      writeBeast(b, {});
+      if (hurt) beastHits(b, atSea, hurt.name, tx);
+      if (how === 'perde' || !hurt) beastHits(b, atSea, 'Capitão', tx);
+      if (how === 'perde') moodMove('morale', -5);
+      return done(how === 'perde' ? [`Não chega a ser uma luta. ${b.name} passa por cima do plano, do bando e de ${cap}, nessa ordem.`, `${cap} descobre o tamanho de ${b.name} do pior jeito. O bando volta carregando gente.`]
+        : [`${b.name} sangra, recua e some. O bando também sangra, e não some.`, `Foi por pouco para os dois lados. ${b.name} vai embora mancando, e alguém do bando também.`],
+      b.name + (how === 'perde' ? ' venceu' : ' escapou ferida') + '. Força do bando ' + Math.floor(o.mine) + ', a criatura pede ' + o.need + '.');
+    });
+  }
+
+  // ---- 17. Jogos de taverna ----
+
+  /** A mesa de hoje: jogo, adversário e o sinal que dá para ler. null = sem mesa. Só leitura. */
+  function tableHere() {
+    const G = TABLE_GAMES;
+    const v = ensureState();
+    if (!inPort() || !quietDays() || Math.floor(UVP_CLOCK.getMinute() / 60) < G.fromHour) return null;
+    const day = livingDay();
+    const t = v.econ.tables || {};
+    const stake = getScaledPrice(G.stake);
+    if (t.day === day || Number((t.closed || {})[state.islandCode]) > day || Number(state.meta.berries) < stake * 2) return null;
+    const isl = islandByCode(state.islandCode);
+    if (!isl || ISLAND_WELCOME[islandPosture(islandReputation(isl.code)).posture].closed) return null;
+    const seed = livingSeed() + '|' + state.islandCode + '|' + day;
+    const rnd = npcRng('mesa|' + seed);
+    if (Math.floor(rnd() * G.everyDays) !== 0) return null;
+    const range = regionRankRange(regionOfPlace(isl));
+    const cap = rankIndex(captainRankNow());
+    const top = RANK_TIERS[Math.max(rankIndex(range.min), Math.min(rankIndex(range.max), cap + 1))];
+    const foe = (salt) => rollProceduralNpc(npcRng('mesa|' + salt + '|' + seed), { place: regionOfPlace(isl), forceKind: 'combatente', rankMin: range.min, rankMax: top });
+    const a = foe('a');
+    const game = ['braco', 'cartas', 'aposta'][Math.floor(rnd() * 3)];
+    const base = { game, stake, a: a.name };
+    if (game === 'braco') {
+      const gap = rankIndex(a.rank) - cap;
+      return Object.assign(base, { gap, sign: gap > 0 ? `${a.name} já derrubou três no braço de ferro e não suou. O pulso de ${a.name} é da largura de uma garrafa.` : gap === 0 ? `${a.name} apoia o cotovelo na mesa e procura alguém do mesmo tamanho. Olha para ${captainDisplayName()}.` : `${a.name} bate o cotovelo na mesa e chama qualquer um, com mais voz do que braço.` });
+    }
+    if (game === 'cartas') {
+      const hand = ['fraca', 'media', 'forte'][Math.floor(rnd() * 3)];
+      return Object.assign(base, { hand, sign: `Sobra uma cadeira na mesa de cartas. ${pickOne(G.tells[hand], rnd).split('{n}').join(a.name)}` });
+    }
+    const b = foe('b');
+    const weak = rnd() < 0.5 ? 'a' : 'b';
+    return Object.assign(base, { b: b.name, weak, sign: `No fundo da taverna abriram uma roda: ${a.name} contra ${b.name}, e as moedas já correm. ${pickOne(G.flaws, rnd).split('{n}').join(weak === 'a' ? a.name : b.name)}.` });
+  }
+
+  /** Joga uma vez. choice: 'braco'; 'pagar' | 'subir' | 'largar'; 'a' | 'b'. O resultado sai do que estava à vista. */
+  function playTable(choice) {
+    const t = tableHere();
+    if (!t) return { ok: false, msg: 'A mesa já fechou.' };
+    const fits = { braco: ['braco'], cartas: ['pagar', 'subir', 'largar'], aposta: ['a', 'b'] }[t.game];
+    if (!fits.includes(choice)) return { ok: false, msg: 'Não é assim que se joga isso.' };
+    const blocked = playerGate('table_game');
+    if (blocked) return blocked;
+    const G = TABLE_GAMES;
+    return runTx('Jogo de taverna', ['UVP_ECON_ENGINE'], (tx) => {
+      const v = ensureState();
+      const cap = captainDisplayName();
+      const old = v.econ.tables || {};
+      const mult = t.game === 'braco' ? (t.gap < 0 || (t.gap === 0 && Number(v.combat.playerStamina) >= G.evenBreath) ? 1 : -1)
+        : t.game === 'cartas' ? G.cards[t.hand][choice] : (choice === t.weak ? -1 : G.bet.win);
+      const gain = Math.round(t.stake * mult);
+      const won = gain > 0;
+      const wins = Object.assign({}, old.wins, { [state.islandCode]: ((old.wins || {})[state.islandCode] || 0) + (won ? 1 : 0) });
+      const closed = Object.assign({}, old.closed);
+      const out = wins[state.islandCode] >= G.winsToClose;
+      if (out) { wins[state.islandCode] = 0; closed[state.islandCode] = livingDay() + G.closedDays; noteIslandStanding(state.islandCode, G.standing, 'O bando limpou a mesa de jogo daqui vezes demais.', 'jogo'); }
+      v.econ.tables = { day: livingDay(), wins, closed };
+      state.meta.berries = Math.max(0, Number(state.meta.berries) + gain);
+      if (t.game === 'braco') v.combat.playerStamina = clamp(Number(v.combat.playerStamina) - G.breath, 0, 100);
+      safeLedger('TAVERNA', 'Jogo contra ' + t.a + ': ' + (won ? '+' : '-') + formatBerries(Math.abs(gain)) + '.');
+      if (tx) tx.queueEvent('TABLE_PLAYED', { game: t.game, gain, code: state.islandCode, day: livingDay() }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      safeUpdateHeader();
+      const lines = t.game === 'braco' ? (won ? [`A mesa range, o braço de ${t.a} desce devagar e encosta. Ninguém esperava, muito menos ${t.a}.`, `${cap} segura, espera e vira. ${t.a} ri, paga e pede outra caneca.`] : [`O braço de ${cap} encosta na madeira antes de a aposta esfriar.`, `${t.a} nem tira o cachimbo da boca. A mesa inteira finge que não viu.`])
+        : t.game === 'cartas' ? (choice === 'largar' ? [`${cap} larga as cartas e a aposta. ${t.a} recolhe tudo sem mostrar o que tinha.`, `"Outro dia", diz ${cap}, e deixa a cadeira para o próximo.`] : won ? [`${t.a} vira as cartas com cara de quem já sabia. Não tinha nada.`, `${cap} puxa as moedas. ${t.a} olha para as próprias mãos, como se a culpa fosse delas.`] : [`${t.a} abre as cartas uma por uma, sem pressa. Era boa. Era muito boa.`, `A mão de ${cap} parecia melhor antes de ${t.a} mostrar a sua.`])
+          : won ? [`Acaba rápido. Quem estava machucado cai, e quem reparou nisso vai receber.`, `${cap} confere as moedas enquanto a roda ainda discute se foi golpe baixo.`] : [`Quem levou o dinheiro de ${cap} cai de lado e não levanta. Estava à vista desde o começo.`, `A roda grita, a aposta some, e ${cap} lembra tarde do que tinha visto.`];
+      return { ok: true, hours: 2, won, gain, lines, note: (won ? '+' : '-') + formatBerries(Math.abs(gain)) + ' na mesa.' + (out ? ' A casa pediu que o bando não volte à mesa por um bom tempo.' : '') };
+    });
+  }
+
+  // ---- O dia, a cena e as telas ----
+
+  /** Um dia de porto e de mar. Dentro da transação do relógio, chamado pelo dia do bando. */
+  function stepPort(day, tx) {
+    const c = ensureState().craft;
+    if (c.shipOffer && day > c.shipOffer.until) c.shipOffer = null;
+    if (c.order && day > c.order.readyDay + FORGE_ORDER.keepDays) {
+      safeLedger('FORJA', 'Ninguém buscou ' + c.order.label.toLowerCase() + ', e o ferreiro vendeu a peça.');
+      crewTell('encomenda|' + day, 'Chega um bilhete da forja: esperaram o que dava, e a encomenda foi vendida para pagar o carvão.');
+      c.order = null;
+    }
+    const notes = [stepShipWork(tx), stepHold(day, tx), stepThief(day, tx)].concat(stepDeals(day, tx));
+    if (inPort() && islandPosture(islandReputation(state.islandCode)).posture === 'Aliada' && detRand('estaleiro|' + day) * 100 < SHIP_CRAFT.occasion.yardPct) offerShip('estaleiro', tx);
+    return notes.filter(Boolean);
+  }
+
+  /** Convites do porto e do mar para esta cena: o que não espera, mais um assunto por vez. sign é o que se vê antes de escolher. Só leitura. */
+  function portOffers(scene) {
+    const cap = captainDisplayName();
+    const urgent = [];
+    const op = (key, id, act, choice, o) => Object.assign({ key, id: 'porto-' + id, rest: 4, outcome: `${cap} decide ir.`, engineAction: { type: 'port_act', act, choice } }, o);
+    const offer = shipOfferNow();
+    if (offer) {
+      const cls = SHIP_CRAFT.classes.find(x => x.id === offer.classId);
+      const yard = offer.kind === 'estaleiro';
+      const o = { first: true, rest: 1, rumo: 'Um navio maior', signTitle: 'Um navio sem dono', sign: yard ? `O mestre do estaleiro leva ${cap} até o fundo da doca. O ${offer.name} foi feito para alguém que não voltou, e a ilha prefere ver o casco com quem ajudou.` : `O ${offer.name} ficou à deriva, sem ninguém para dizer de quem é. É maior que o ${state.meta.shipName}, e todo mundo já reparou.` };
+      if (Number(state.meta.berries) >= offer.price) urgent.push(op('navio-novo', 'navio-ficar', 'navio', 'ficar', Object.assign({ label: `Passar o bando para o ${offer.name}`, prioridade: cls.label, risco: 'As obras do antigo ficam para trás', preco: yard ? 'Um cofre inteiro e uma despedida' : 'Uma despedida', outcome: `${cap} põe a mão no casco do ${offer.name}.` }, o)));
+      if (!yard) urgent.push(op('navio-novo', 'navio-vender', 'navio', 'vender', Object.assign({ label: `Vender o ${offer.name} a quem não pergunta`, prioridade: 'Dinheiro na mão', risco: 'Outro desses demora a aparecer', preco: 'O navio que podia ter sido', outcome: `${cap} manda procurar comprador.` }, o)));
+      urgent.push(op('navio-novo', 'navio-largar', 'navio', 'largar', Object.assign({ label: `Ficar com o ${state.meta.shipName}`, prioridade: 'Casa é casa', risco: 'Outro desses demora a aparecer', preco: 'Nada hoje', outcome: `${cap} balança a cabeça.` }, o)));
+    }
+    const close = dealToClose();
+    if (close) urgent.push(op('entrega', 'entrega', 'entrega', '', { first: true, rest: 1, label: `Entregar o que ${close.deal.who} espera`, rumo: 'Palavra dada', prioridade: 'O pagamento combinado', risco: 'Nenhum, se estiver tudo ali', preco: 'O que foi prometido', outcome: `${cap} procura quem combinou a entrega.` }));
+    const thief = thiefHere();
+    if (thief) urgent.push(op('ladrao', 'ladrao', 'ladrao', '', { first: true, rest: 1, label: `Ir atrás de quem levou a ${thief.name}`, rumo: 'O que é seu', prioridade: 'Antes que saia da ilha', risco: 'Quem rouba arma sabe usar', preco: 'Uma briga', outcome: `${cap} pergunta de porta em porta.` }));
+    const vet = unnamedVeteran();
+    if (vet) {
+      const o = { first: true, rest: 6, rumo: 'Uma arma com história', signTitle: 'O bando repara', sign: `A arma na mão de ${cap} já passou por briga demais para continuar sendo só uma arma. Alguém do bando pergunta se ela não vai ter nome.`, prioridade: 'O nome fica', preco: 'Virar assunto', risco: 'Arma com nome atrai mão leve' };
+      vet.names.forEach((n, i) => urgent.push(op('batismo', 'batismo-' + i, 'batismo', n, Object.assign({}, o, { label: `Chamar a arma de ${n}`, outcome: `${cap} olha para a lâmina, para o cabo e para o bando.` }))));
+      urgent.push(op('batismo', 'batismo-nao', 'batismo', '', Object.assign({}, o, { label: 'Deixar a arma sem nome', prioridade: 'Ferro é ferro', risco: 'Nenhum', outcome: `${cap} dá de ombros.` })));
+    }
+    const groups = [];
+    const deal = dealHere();
+    if (deal) {
+      const T = DEAL_TEXT[deal.kind];
+      groups.push([op('trato', 'trato', 'trato', '', { label: dealSay(T.label, deal), rumo: 'Trabalho', prioridade: 'Um pagamento honesto', risco: dealSay(T.risk, deal), preco: deal.kind === 'carga' ? 'Espaço no porão' : 'A palavra do bando', outcome: `${cap} ouve até o fim antes de responder.`, signTitle: 'Alguém com um pedido', sign: dealSay(T.signs[npcHash32(deal.key) % T.signs.length], deal) })]);
+    }
+    const seen = beastHere();
+    if (seen) {
+      const { beast: b, rec, atSea } = seen;
+      const odds = huntOdds(b, rec, atSea).how;
+      const o = { signTitle: 'Um rastro', sign: rec.study ? `${b.warningSigns} O bando já sabe o que isso quer dizer: ${b.name}.` : `${b.warningSigns} Alguém mais velho diz um nome baixo: ${b.name}.`, rumo: 'Uma criatura por perto' };
+      const list = [];
+      if (rec.study < BEAST_RULES.studySteps) list.push(op('fera', 'fera-estudar', 'fera', 'estudar', Object.assign({ label: `Observar ${b.name} de longe`, prioridade: 'Saber com o que se lida', risco: rec.study ? 'Chegar perto demais' : 'Voltar sem ver nada', preco: 'Umas horas em silêncio', outcome: `${cap} manda todo mundo falar baixo.` }, o)));
+      list.push(op('fera', 'fera-cacar', 'fera', 'cacar', Object.assign({ label: `Caçar ${b.name}`, prioridade: BEAST_MATERIALS[b.family].name + ' e fama', risco: odds === 'vence' ? 'Dá para encarar, com cuidado' : odds === 'escapa' ? 'Alguém vai voltar ferido' : 'É grande demais para este bando', preco: 'O fôlego de todo mundo', outcome: `${cap} divide o bando e segue o rastro.` }, o)));
+      groups.push(list);
+    }
+    const t = tableHere();
+    if (t) {
+      const o = { signTitle: 'Na taverna', sign: t.sign, rumo: 'Jogo', preco: 'A aposta da mesa' };
+      groups.push(t.game === 'braco' ? [op('mesa', 'braco', 'mesa', 'braco', Object.assign({ label: `Medir o braço com ${t.a}`, prioridade: 'Umas moedas e o respeito da mesa', risco: 'Perder na frente de todo mundo', outcome: `${cap} puxa a cadeira e apoia o cotovelo.` }, o))]
+        : t.game === 'cartas' ? [op('mesa', 'cartas-pagar', 'mesa', 'pagar', Object.assign({ label: `Pagar para ver as cartas de ${t.a}`, prioridade: 'Quem fala demais costuma esconder pouco', risco: 'Ser verdade', outcome: `${cap} empurra as moedas para o meio.` }, o)), op('mesa', 'cartas-subir', 'mesa', 'subir', Object.assign({ label: `Dobrar a aposta contra ${t.a}`, prioridade: 'Fazer o outro largar', risco: 'Perder o dobro', outcome: `${cap} dobra a aposta sem olhar as cartas.` }, o)), op('mesa', 'cartas-largar', 'mesa', 'largar', Object.assign({ label: 'Largar as cartas', prioridade: 'Perder pouco', risco: 'Nunca saber', outcome: `${cap} fecha as cartas na mesa.` }, o))]
+          : [op('mesa', 'aposta-a', 'mesa', 'a', Object.assign({ label: `Apostar em ${t.a}`, prioridade: 'Ler a luta antes dela', risco: 'Ter olhado para a pessoa errada', outcome: `${cap} põe as moedas na mão de quem recolhe.` }, o)), op('mesa', 'aposta-b', 'mesa', 'b', Object.assign({ label: `Apostar em ${t.b}`, prioridade: 'Ler a luta antes dela', risco: 'Ter olhado para a pessoa errada', outcome: `${cap} põe as moedas na mão de quem recolhe.` }, o))]);
+    }
+    return urgent.concat(groups.length ? groups[(Number(scene) || 0) % groups.length] : []);
+  }
+
+  /** Uma escolha do porto ou do mar pedida na cena. Devolve frases (`lines`), nota e, se virou luta, quem está na frente. */
+  function portAct(ea) {
+    if (ea.act === 'navio') return answerShipOffer(ea.choice);
+    if (ea.act === 'entrega') return closeDeal();
+    if (ea.act === 'ladrao') return chaseThief();
+    if (ea.act === 'batismo') return nameWeapon(ea.choice);
+    if (ea.act === 'trato') return takeDeal();
+    if (ea.act === 'fera') return ea.choice === 'estudar' ? studyBeast() : huntBeast();
+    if (ea.act === 'mesa') return playTable(ea.choice);
+    return { ok: false, msg: 'Isso não se resolve no porto.' };
+  }
+
+  /** Navio, forja e porão para a tela. Só leitura. */
+  function portView() {
+    const s = shipNow();
+    const isl = s && s.work ? islandByCode(s.work.code) : null;
+    return {
+      ship: s ? { name: s.name, label: s.cls.label, hold: s.cls.hold, work: s.work ? { label: SHIP_CRAFT.parts[s.work.part].label, left: s.work.left, place: isl ? isl.name : '', here: inPort() && s.work.code === state.islandCode } : null, parts: Object.keys(SHIP_CRAFT.parts).map(shipWorkQuote) } : null,
+      forge: forgeView(), trade: tradeView(), hold: holdView()
+    };
   }
 
   window.UVP_EQUIPMENT_ENGINE = Object.freeze({
@@ -10308,8 +12824,7 @@
     return (state.crew || []).filter(m => m && m.alive !== false && !m.captured && !/morto|falecid/i.test(String(m.status || '')) && !npcIsDead(m.id));
   }
   function arcsMemberRank(m) {
-    const n = findKnownNpc(m.id);
-    return (n && n.rank) || 'D';
+    return growthOf(m).rank;
   }
 
   /** Um fato real do bando que o conspirador pode torcer. Guarda os últimos de cada tipo. */

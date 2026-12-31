@@ -1956,7 +1956,7 @@ function renderMecanicas() {
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-amber-300">Bichos do mar</h3>
-        ${(state.bestiary || []).map(b => `<div class="p-2 rounded bg-slate-900 border border-slate-800 flex justify-between gap-2"><div class="min-w-0">${illustrationThumb('criatura', beastPicture(b))}<strong>${esc(b.name)}</strong><div class="text-[10px] text-slate-400">${esc(b.sea)} · Fraqueza: ${esc(b.weakness)}</div></div><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(b.tier)}">${b.tier}</span></div>`).join('')}
+        ${(state.bestiary || []).map(b => `<div class="p-2 rounded bg-slate-900 border border-slate-800 flex justify-between gap-2"><div class="min-w-0">${illustrationThumb('criatura', beastPicture(b))}<strong>${esc(b.name)}</strong><div class="text-[10px] text-slate-400">${esc(b.sea)} · Fraqueza: ${esc(b.weakness)}</div>${beastStudyHtml(b)}</div><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(b.tier)}">${b.tier}</span></div>`).join('')}
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-violet-300">Glossário do Mundo</h3>
@@ -1975,6 +1975,12 @@ function beastPicture(b) {
   const lore = window.UVP_LORE_ATLAS;
   const entry = lore && lore.bestiary.find(x => x.id === b.id || x.name === b.name);
   return { id: entry ? entry.id : b.id, name: b.name, look: entry ? lore.getPublicView(entry).summary : '', sea: b.sea };
+}
+
+/** O que o bando já aprendeu de uma criatura olhando de perto. */
+function beastStudyHtml(b) {
+  const x = b.study || b.hunted ? window.UVP_CRAFT_ENGINE.beastLore(b.id) : null;
+  return x ? `<div class="text-[11px] text-emerald-300">Estudo ${x.study} de ${x.steps}${x.hunted ? ' · caçada pelo bando' : ''}</div>${x.known.slice(0, 2).map(k => `<div class="text-[11px] text-slate-300">${esc(k)}</div>`).join('')}` : '';
 }
 
 /** Bandeira de um bando do mundo: o códex o conhece pelo código TR. */
@@ -2173,6 +2179,46 @@ function workshopDeskHtml() {
       </div>`;
 }
 
+/** Tripulação, parte Navio: obra no navio, encomenda na forja e carga do porão. O motor decide; aqui só se mostra. */
+function portDeskHtml() {
+  const v = window.UVP_CRAFT_ENGINE.portView();
+  const line = (html, cls = 'text-slate-300') => `<div class="text-[11px] ${cls}">${html}</div>`;
+  const box = (html) => `<div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-1.5">${html}</div>`;
+  const btn = (attr, label, off, cls = 'bg-sky-500/20 border-sky-400/40 text-sky-200') => `<button type="button" ${attr} ${off ? 'disabled' : ''} class="${DESK_BTN} ${off ? 'bg-slate-800 border-slate-700 text-slate-500 cursor-not-allowed opacity-50' : cls}">${label}</button>`;
+  const days = (n) => n + (n === 1 ? ' dia' : ' dias');
+  const partRow = (p) => box(`<div class="flex justify-between gap-2"><strong class="text-slate-100">${esc(p.label)}</strong><span class="tabular-nums text-amber-200">Nível ${p.level} de ${p.max}</span></div>${line(esc(p.effect), 'text-slate-400')}`
+    + (p.done ? line(esc(p.why), 'text-slate-400') : line(`${p.bill.map(b => `${b.need} volumes de ${esc(b.item.toLowerCase())}${b.mine ? ` (${b.mine} do porão)` : ''}`).join(', ')}${p.beast ? `, ${p.beast.need} de ${esc(p.beast.name.toLowerCase())} (tem ${p.beast.have})` : ''} · ${days(p.days)}`)
+      + btn(`data-ship-up="${p.part}"`, `Pôr em obra (${fmtBerries(p.cost)})`, p.why) + (p.why ? line(esc(p.why), 'text-amber-200') : '')));
+  const w = v.ship && v.ship.work;
+  const ship = !v.ship ? '' : `
+        <h4 class="font-bold text-slate-100">${esc(v.ship.name)} · ${esc(v.ship.label)}</h4>
+        ${w ? line(`Em obra: ${esc(w.label.toLowerCase())}. ${w.here ? 'Faltam ' + days(w.left) + ', com o navio parado aqui.' : 'A obra parou. Ela só anda em ' + esc(w.place) + '.'}`, 'text-amber-200') : ''}
+        <div class="grid sm:grid-cols-3 gap-2">${v.ship.parts.map(partRow).join('')}</div>
+        ${line('Um navio maior não se compra no balcão. Aparece numa presa grande, ou no estaleiro de uma ilha aliada.', 'text-slate-400')}`;
+  const o = v.forge.order;
+  const recipe = (r) => box(`<div class="flex justify-between gap-2"><strong class="text-slate-100">${esc(r.label)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(r.rank)}">${esc(r.rank)}</span></div>
+          ${line('Rende: ' + esc(r.piece), 'text-emerald-300')}
+          ${line(r.parts.map(p => `${esc(p.name)} ${p.have}/${p.need}`).concat(r.goods.map(g => `${g.n} volumes de ${esc(g.item.toLowerCase())}`)).join(' · ') + ' · ' + days(r.days))}
+          ${btn(`data-forge-order="${r.id}"`, `Encomendar (${fmtBerries(r.cost)})`, r.why, 'bg-emerald-500/20 border-emerald-400/40 text-emerald-200')}${r.why ? line(esc(r.why), 'text-amber-200') : ''}`);
+  const forge = `
+        <h4 class="font-bold text-slate-100">Forja sob encomenda</h4>
+        ${o ? box(line(`<strong>${esc(o.label)}</strong> em ${esc(o.place)}. ${o.ready ? 'Está pronta, e o ferreiro guarda até o dia ' + o.untilDay + '.' : 'Fica pronta no dia ' + o.readyDay + '.'}`) + btn('data-forge-take="1"', 'Buscar a peça', !(o.ready && o.here), 'bg-emerald-500/20 border-emerald-400/40 text-emerald-200')) : ''}
+        <details id="porto-receitas" class="rounded bg-slate-950/60 border border-slate-800 p-2"><summary class="cursor-pointer font-semibold text-amber-200 py-1">Receitas (${v.forge.recipes.length})</summary><div class="grid sm:grid-cols-2 gap-2 mt-2">${v.forge.recipes.map(recipe).join('')}</div></details>`;
+  const t = v.trade;
+  const h = v.hold;
+  const good = (g) => box(`<div class="flex justify-between gap-2"><strong class="text-slate-100">${esc(g.item)}</strong>${g.hint ? `<span class="${/Sobra/.test(g.hint) ? 'text-emerald-300' : 'text-amber-200'}">${esc(g.hint)}</span>` : ''}</div>
+          ${line(`Volume: compra ${fmtBerries(g.buy)}, vende ${fmtBerries(g.sell)}${g.n ? ` · no porão ${g.n}, pago a ${fmtBerries(g.paid)}` : ''}`, 'tabular-nums text-slate-300')}
+          <div class="flex flex-wrap gap-1.5">${btn(`data-trade="${g.key}" data-side="buy"`, `Comprar ${t.lot}`, !g.canBuy)}${btn(`data-trade="${g.key}" data-side="sell"`, `Vender ${t.lot}`, !g.canSell, 'bg-amber-500/20 border-amber-400/50 text-amber-200')}</div>`);
+  const hold = !v.ship ? '' : `
+        <h4 class="font-bold text-slate-100">Porão</h4>
+        ${line(`${h.own + h.cargo} de ${h.cap} volumes${h.cargo ? `, ${h.cargo} de gente que confiou a entrega` : ''}. Navio perdido leva a carga junto.`)}
+        ${t ? `<div class="grid sm:grid-cols-2 gap-2">${t.goods.map(good).join('')}</div>` : line('Carga se compra e se vende num porto que negocie com o bando.', 'text-slate-400') + Object.entries(h.goods).map(([key, g]) => line(`${esc(ECONOMY_GOODS.find(x => x.key === key).item)}: ${g.n} volumes`)).join('')}`;
+  return `
+      <div id="navio-porto" class="card p-4 space-y-3 text-xs border-amber-500/35">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Estaleiro, forja e porão</h3>${ship}${forge}${hold}
+      </div>`;
+}
+
 /** Tripulação, parte Vida entre eles: o que se passa no convés quando o dia acaba. */
 function nightDeckHtml() {
   return state.crewLife.length ? `
@@ -2222,6 +2268,10 @@ function wireDesks(root, redraw) {
   // Navegação e partes da ilha: o motor de viagem confere, cobra e grava.
   const doneIn = (r) => { showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err'); updateHeader(); redraw(); renderJogar(); };
   root.querySelectorAll('[data-nav-buy]').forEach(b => { b.onclick = () => doneIn(window.UVP_VOYAGE_ENGINE.buyNavGear(b.dataset.navBuy)); });
+  root.querySelectorAll('[data-ship-up]').forEach(b => { b.onclick = () => doneIn(window.UVP_CRAFT_ENGINE.upgradeShip(b.dataset.shipUp)); });
+  root.querySelectorAll('[data-forge-order]').forEach(b => { b.onclick = () => doneIn(window.UVP_CRAFT_ENGINE.orderForge(b.dataset.forgeOrder)); });
+  root.querySelectorAll('[data-forge-take]').forEach(b => { b.onclick = () => doneIn(window.UVP_CRAFT_ENGINE.takeForgeOrder()); });
+  root.querySelectorAll('[data-trade]').forEach(b => { b.onclick = () => doneIn(window.UVP_ECON_ENGINE.tradeGoods(b.dataset.trade, b.dataset.side)); });
   root.querySelectorAll('[data-part]').forEach(b => { b.onclick = () => doneIn(window.UVP_VOYAGE_ENGINE.explorePart(b.dataset.part)); });
 
   // Mercado negro: só com o bando nele e com dinheiro no caixa.
@@ -3383,6 +3433,72 @@ function renderCrewConditionHtml(member) {
           ${member.bond ? `<div class="text-[11px] text-slate-400">Moral: <strong class="text-emerald-300">${esc(member.bond)}</strong></div>` : ''}`;
 }
 
+/** Como esta pessoa cresce: rank, caminhos, fruta, Haki e escola. Só leitura; o capitão tem a ficha de poder dele. */
+function renderCrewGrowthHtml(member) {
+  const m = member.isCaptain ? null : (state.crew || []).find(c => c.name === member.name);
+  const g = m ? window.UVP_CREW_ENGINE.growthOf(m.id) : null;
+  if (!g) return '';
+  const row = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
+  const systems = g.systems.map(s => `<div class="space-y-1">
+          ${row(`<strong class="text-slate-100">${esc(s.name)}</strong>${s.path ? ' · ' + esc(s.path) : ''} · ${esc(s.stageName)}`)}
+          ${s.next ? renderProgressBarHtml('Domínio', s.xp - s.from, s.next - s.from, 'bg-sky-400') : row('Não há mais estágio acima deste.')}
+          ${s.wall ? row(`Sozinho não passa daqui: falta vencer alguém de rank ${s.wall.minRank} ou mais, ou ter aula com quem sabe mais (${s.wall.lessons} de ${s.wall.need} dias).`, 'text-amber-200') : ''}
+        </div>`).join('');
+  return `<div id="ficha-crescimento" class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2"><strong class="text-slate-100">Rank ${esc(g.rank)}</strong>${g.teacher ? `<span class="text-slate-400">Pode aprender com ${esc(g.teacher)}</span>` : ''}</div>
+        ${g.rankNeed ? renderProgressBarHtml('Para o próximo rank', g.rankXp, g.rankNeed, 'bg-amber-400') : row('Não há rank acima deste.')}
+        ${g.rankWall ? row('Falta um feito: vencer, ao lado do bando, alguém do mesmo rank ou mais forte.', 'text-amber-200') : ''}
+        ${systems || row('Ainda não segue nenhum caminho de poder.', 'text-slate-400')}
+        ${g.fruit ? row(`<strong class="text-rose-200">Fruta do Diabo:</strong> ${esc(g.fruit.name || g.fruit.type)}. Não nada, e não há como desfazer.`) : ''}
+        ${g.haki.map(h => row(`<strong class="text-violet-200">Haki, ${esc(h.label)}:</strong> ${esc(h.effect)}`)).join('')}
+        ${g.school ? row(`<strong class="text-emerald-200">Escola:</strong> ${esc(g.school.label)}, ${g.school.days} de ${g.school.need} dias de aula. ${g.school.here ? 'Fora do serviço até acabar.' : 'Parada: só anda na ilha de quem ensina.'}`) : ''}
+      </div>`;
+}
+
+/** A história de um tripulante: só o que ele já contou ao capitão. */
+function renderCrewStoryHtml(member) {
+  const m = member.isCaptain ? null : (state.crew || []).find(c => c.name === member.name);
+  const s = m ? window.UVP_CREW_ENGINE.storyOf(m.id) : null;
+  if (!s) return '';
+  const row = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
+  const d = s.dream;
+  return `<div id="ficha-historia" class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2 text-xs">
+        <strong class="text-slate-100">O que você sabe de ${esc(m.name)}</strong>
+        ${s.open ? row(esc(s.past)) : row('Ainda quase nada. De noite, quem senta perto escuta.', 'text-slate-400')}
+        ${s.secret ? row(esc(s.secret)) : ''}
+        ${d ? row(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(d.label)}`) + renderProgressBarHtml('Com a sua ajuda', d.helped, d.steps, 'bg-amber-400') : ''}
+        ${d && d.helped < d.steps ? row(d.missing ? `Para ajudar de novo, falta: ${esc(d.missing)}.` : 'Hoje dá para ajudar. A escolha aparece na cena.', 'text-slate-400') : ''}
+        ${d && d.clash ? row('O que essa pessoa quer não cabe no que você disse querer.', 'text-rose-200') : ''}
+        ${s.love ? row(`<strong class="text-violet-200">Com ${esc(s.love.name)}:</strong> ${esc(s.love.text)}`) : ''}
+        ${s.love && s.love.captain ? `<details class="space-y-2"><summary class="cursor-pointer text-slate-300 py-2">Terminar o romance</summary>${row(`${esc(m.name)} vai sentir, o bando vai notar, e não tem volta.`, 'text-slate-400')}<button type="button" class="uvp-btn-line w-full mt-2" data-end-love="${esc(m.id)}">Terminar com ${esc(m.name)}</button></details>` : ''}
+      </div>`;
+}
+
+/** Escala, ânimo, sonho do capitão e quem já saiu do bando. */
+function renderAboardHtml() {
+  const v = window.UVP_CREW_ENGINE.aboard();
+  const box = (id, title, body) => `<div id="${id}" class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-xs"><h3 class="font-bold text-amber-200">${title}</h3>${body}</div>`;
+  const line = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
+  const crew = state.crew || [];
+  const mood = v.mood;
+  const post = (p) => `<label class="block space-y-1"><span class="text-slate-100 font-semibold">${esc(p.label)}</span> <span class="text-slate-400">${esc(p.hint)}</span>
+          <select data-shift="${p.id}" class="uvp-input">
+            <option value="">Ninguém</option>
+            ${crew.map(m => `<option value="${esc(m.id)}" ${m.id === p.memberId ? 'selected' : ''}>${esc(m.name)} (${esc(window.UVP_CREW_ENGINE.crewClassText(m))})</option>`).join('')}
+          </select>
+          ${p.memberId ? line(p.ok ? 'Em boas mãos.' : esc(p.name + ' ' + p.why) + '. Vai dar problema no mar.', p.ok ? 'text-emerald-200' : 'text-rose-200') : ''}</label>`;
+  const c = v.captain;
+  const HOW = { paz: 'saiu em paz', frio: 'saiu sem despedida', desercao: 'fugiu de madrugada', motim: 'foi embora no motim' };
+  return `
+      ${crew.length ? box('vida-animo', 'Ânimo do bando', renderProgressBarHtml('Moral', Math.round(mood.morale), 100, mood.morale >= 60 ? 'bg-emerald-400' : mood.morale >= 35 ? 'bg-amber-400' : 'bg-rose-500')
+        + renderProgressBarHtml('Lealdade', Math.round(mood.loyalty), 100, mood.loyalty >= 60 ? 'bg-emerald-400' : mood.loyalty >= 35 ? 'bg-amber-400' : 'bg-rose-500')
+        + (v.mutiny ? line('Há facas na mesa. O motim espera uma resposta na cena.', 'text-rose-200') : mood.morale < 45 ? line('Com o ânimo assim, saem brigas. Mais baixo, gente vai embora.', 'text-rose-200') : '')
+        + (v.leaving ? line(`${esc(v.leaving)} quer deixar o bando. A conversa é no próximo porto.`, 'text-amber-200') : '')) : ''}
+      ${crew.length ? box('vida-escala', 'Escala a bordo', line('Vale no mar, no navio do bando. Posto vazio não ajuda nem atrapalha.', 'text-slate-400') + v.shifts.map(post).join('')) : ''}
+      ${c.dream || c.past || c.love ? box('vida-capitao', 'O que o bando sabe de você', (c.past ? line(esc(c.past)) : '') + (c.dream ? line(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(c.dream.label)}`) + line(c.dream.next ? `${Number(c.dream.now).toLocaleString('pt-BR')} de ${Number(c.dream.next).toLocaleString('pt-BR')} ${esc(c.dream.unit)}` : 'Chegou onde disse que chegaria.', 'text-slate-400') : '') + (c.love ? line(`<strong class="text-violet-200">Com ${esc(c.love.name)}:</strong> ${esc(c.love.text)}`) : '')) : ''}
+      ${v.left.length ? box('vida-saidas', 'Quem já foi do bando', v.left.map(x => line(`<strong class="text-slate-100">${esc(x.name)}</strong> · ${esc(x.role)} · ${HOW[x.how]} no dia ${x.day}${x.place ? ', em ' + esc(x.place) : ''}`)).join('')) : ''}`;
+}
+
 function renderCrewFullSheetHtml(member) {
   const voice = (typeof getVoiceForCharacter === 'function')
     ? getVoiceForCharacter(member.isCaptain ? 'Capitão' : member.name)
@@ -3413,6 +3529,8 @@ function renderCrewFullSheetHtml(member) {
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><div class="text-[9px] uppercase text-slate-400">Dublador pt-BR</div><strong class="text-sky-200">${voice ? esc(voice.name) : 'A definir'}</strong></div>
       </div>
       ${captainBodyHtml(member)}
+      ${renderCrewStoryHtml(member)}
+      ${renderCrewGrowthHtml(member)}
 
       ${(() => {
         const ownerKey = member.isCaptain ? 'Capitão' : member.name;
@@ -3622,6 +3740,11 @@ function gearEffectLabel(entry) {
   return parts.join(' · ');
 }
 
+/** Arma com nome: o que ela é e até onde a fama dela chegou. */
+function gearFameHtml(entry) {
+  return entry.title ? `<div class="text-[11px] font-normal text-amber-300">${esc(entry.item.name)} · ${esc(entry.fameLabel)}</div>` : '';
+}
+
 /**
  * Painel "Equipamento do Capitão": slots equipados, baú com ações (equipar, usar, reparar, forjar,
  * vender) e a loja do porto atual. Toda ação passa pelo UVP_EQUIPMENT_ENGINE (transação).
@@ -3659,7 +3782,7 @@ function renderCaptainGearHtml() {
     if (!entry) return `<div class="p-3 rounded-xl bg-slate-950 border border-dashed border-slate-700 text-xs text-slate-500"><div class="text-[10px] uppercase font-bold text-slate-400 mb-1">${L.slot[slot]}</div>Vazio</div>`;
     return `<div class="p-3 rounded-xl bg-slate-900 border border-amber-500/40 space-y-1.5 text-xs">
       <div class="flex items-center justify-between gap-2"><span class="text-[10px] uppercase font-bold text-slate-400">${L.slot[slot]}</span>${rankPill(entry.rank)}</div>
-      <div class="flex items-center gap-2">${illustrationButton('item', entry.item, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover')}<div class="font-bold text-slate-100 min-w-0">${esc(entry.item.name)}</div></div>
+      <div class="flex items-center gap-2">${illustrationButton('item', entry.item, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover')}<div class="font-bold text-slate-100 min-w-0">${esc(entry.title || entry.item.name)}${gearFameHtml(entry)}</div></div>
       <div class="text-[11px] text-emerald-300">${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition !== 'inteiro' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
@@ -3675,7 +3798,7 @@ function renderCaptainGearHtml() {
     const plan = isCons ? null : eq.forgePlan(entry.instId);
     const repair = isCons ? 0 : eq.repairCost(entry.instId);
     return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5 text-xs">
-      <div class="flex items-center gap-2">${illustrationButton('item', it, 'w-12 h-12 rounded-lg border border-slate-700 object-cover')}<span class="font-bold text-slate-100 min-w-0 flex-1">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
+      <div class="flex items-center gap-2">${illustrationButton('item', it, 'w-12 h-12 rounded-lg border border-slate-700 object-cover')}<span class="font-bold text-slate-100 min-w-0 flex-1">${esc(entry.title || it.name)}${gearFameHtml(entry)}</span>${rankPill(entry.rank)}</div>
       <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition === 'gasto' || entry.effect.condition === 'quebrado' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
@@ -3833,9 +3956,10 @@ function renderTripulacaoV2() {
       </div>
     `;
   } else if (tripSubTab === 'vida') {
-    const cats = ['Todos'].concat(CREW_LIFE_SCENES.map(x => x.cat));
+    const cats = ['Todos'].concat([...new Set(CREW_LIFE_SCENES.map(x => x.cat).concat((state.crewLifeEvents || []).map(e => e.cat)))]);
     const shownVida = (state.crewLifeEvents || []).filter(e => tripVidaCat === 'Todos' || e.cat === tripVidaCat);
     bodyHtml = `
+      ${renderAboardHtml()}
       <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-500/30 space-y-1 text-xs">
         <div class="font-bold text-amber-200 text-[11px]">Entre uma cena e outra</div>
         <div class="text-[11px] text-slate-300">Quem está sem tarefa convive: conversa, compete, cuida. Cada momento mexe na relação dos dois.</div>
@@ -3883,6 +4007,7 @@ function renderTripulacaoV2() {
         `).join('')}
       </div>
       ${workshopDeskHtml()}
+      ${portDeskHtml()}
       ${prisonersDeskHtml()}
     `;
   }
@@ -3908,6 +4033,16 @@ function renderTripulacaoV2() {
   `;
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
+  el.querySelectorAll('[data-shift]').forEach(sel => sel.addEventListener('change', () => {
+    const r = window.UVP_CREW_ENGINE.assignShift(sel.dataset.shift, sel.value);
+    showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
+    renderTripulacaoV2();
+  }));
+  el.querySelectorAll('[data-end-love]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_CREW_ENGINE.act({ act: 'romance', choice: 'fim', memberId: b.dataset.endLove });
+    showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
+    renderTripulacaoV2();
+  }));
   bindCaptainGearHandlers(el);
   wireDesks(el, renderTripulacaoV2);
   el.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));

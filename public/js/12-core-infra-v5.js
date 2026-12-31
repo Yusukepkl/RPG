@@ -186,6 +186,35 @@
     CREW_RECRUITED: ev('UVP_CREW_ENGINE', ['id', 'name', 'role', 'classId', 'subclass', 'cost'], ['UVP_VECTOR_MEMORY'], 'Alguém entrou para o bando.'),
     CREW_CLASS_CHANGED: ev('UVP_CREW_ENGINE', ['id', 'from', 'to'], [], 'Tripulante trocou de Classe/Subclasse.'),
     CREW_ACTED_ALONE: ev('UVP_CREW_ENGINE', ['memberId', 'actId', 'scene', 'defies'], [], 'Tripulante agiu por conta própria (custo e efeito reais).'),
+    CREW_MEMBER_GREW: ev('UVP_CREW_ENGINE', ['memberId', 'kind', 'day'], [], 'Um tripulante subiu de rank ou de estágio, ganhou um caminho, uma fruta ou um Haki.'),
+    CREW_ROMANCE_STEP: ev('UVP_CREW_ENGINE', ['pair', 'step', 'day'], [], 'Duas pessoas do bando mudaram de etapa no romance (0 = acabou).'),
+    CREW_BRAWL: ev('UVP_CREW_ENGINE', ['a', 'b', 'loser', 'day'], [], 'Dois do bando brigaram entre si.'),
+    CREW_MUTINY: ev('UVP_CREW_ENGINE', ['stage', 'ids', 'day'], [], 'Um motim começou ou terminou.'),
+    CREW_MEMBER_LEFT: ev('UVP_CREW_ENGINE', ['memberId', 'name', 'how', 'why', 'day'], [], 'Alguém saiu do bando.'),
+    CREW_MEMBER_RETURNED: ev('UVP_CREW_ENGINE', ['memberId', 'name', 'day'], [], 'Alguém que saiu em paz voltou ao bando.'),
+    CREW_SHIFT_SET: ev('UVP_CREW_ENGINE', ['post', 'memberId', 'day'], [], 'O capitão mudou a escala de bordo.'),
+    // Navio, forja, mercado, feras e taverna (ADR 0025).
+    SHIP_WORK_STARTED: ev('UVP_CRAFT_ENGINE', ['part', 'level', 'cost', 'days', 'code'], [], 'O navio entrou em obra.'),
+    SHIP_UPGRADED: ev('UVP_CRAFT_ENGINE', ['part', 'level', 'ship'], [], 'Uma parte do navio subiu de nível.'),
+    SHIP_OFFERED: ev('UVP_CRAFT_ENGINE', ['kind', 'classId', 'name', 'day'], [], 'Um navio maior ficou ao alcance do bando.'),
+    SHIP_REPLACED: ev('UVP_CRAFT_ENGINE', ['from', 'to', 'classId', 'how', 'day'], [], 'O bando trocou de navio.'),
+    FORGE_ORDERED: ev('UVP_CRAFT_ENGINE', ['recipeId', 'cost', 'code', 'readyDay'], [], 'Uma peça foi encomendada na forja.'),
+    FORGE_DELIVERED: ev('UVP_CRAFT_ENGINE', ['recipeId', 'instId', 'itemId'], [], 'A encomenda da forja foi buscada.'),
+    BEAST_STUDIED: ev('UVP_CRAFT_ENGINE', ['beastId', 'study', 'day'], [], 'O bando observou uma criatura.'),
+    BEAST_HUNTED: ev('UVP_CRAFT_ENGINE', ['beastId', 'how', 'day'], [], 'O bando caçou uma criatura.'),
+    BEAST_STRUCK: ev('UVP_CRAFT_ENGINE', ['beastId', 'target', 'atSea', 'day'], [], 'Uma criatura feriu alguém do bando.'),
+    GEAR_NAMED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'name', 'day'], [], 'Uma arma do capitão ganhou nome.'),
+    GOODS_TRADED: ev('UVP_ECON_ENGINE', ['side', 'good', 'units', 'total', 'code'], [], 'O bando comprou ou vendeu carga.'),
+    HOLD_LOST: ev('UVP_ECON_ENGINE', ['units', 'why'], [], 'Parte da carga do porão se perdeu.'),
+    TABLE_PLAYED: ev('UVP_ECON_ENGINE', ['game', 'gain', 'code', 'day'], [], 'O capitão jogou numa taverna.'),
+    DEAL_TAKEN: ev('UVP_PROCEDURAL_ENGINE', ['id', 'kind', 'toCode', 'dueDay', 'pay'], [], 'O bando aceitou um trato na cena.'),
+    DEAL_CLOSED: ev('UVP_PROCEDURAL_ENGINE', ['id', 'how', 'pay'], [], 'Um trato foi cumprido, vencido ou perdido.'),
+    CAPTAIN_SPOKE: ev('UVP_CREW_ENGINE', ['kind', 'id', 'day'], [], 'O capitão contou ao bando o sonho ou o passado.'),
+    CREW_LESSON_GIVEN: ev('UVP_CREW_ENGINE', ['teacherId', 'pupilId', 'systemId', 'day'], [], 'Um tripulante ensinou outro.'),
+    CREW_FRUIT_FOUND: ev('UVP_CREW_ENGINE', ['fruit', 'rank', 'how', 'day'], [], 'O bando achou uma Fruta do Diabo na história.'),
+    CREW_FRUIT_LEFT: ev('UVP_CREW_ENGINE', ['fruit', 'how', 'day'], [], 'O bando abriu mão de uma Fruta do Diabo.'),
+    CREW_SCHOOL_STARTED: ev('UVP_CREW_ENGINE', ['memberId', 'systemId', 'code', 'day'], [], 'Um mestre aceitou ensinar um tripulante.'),
+    CREW_TRIAL_ASKED: ev('UVP_CREW_ENGINE', ['candidateId', 'kind', 'day'], [], 'Alguém pediu uma prova para entrar no bando, ou recusou.'),
     CREW_ACTIVITY_DONE: ev('UVP_SYSTEMIC_ENGINES', ['memberId', 'activityId'], [], 'Tripulante fez uma atividade de bordo.'),
     COMBAT_TURN_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['turn', 'attackerId', 'defenderId', 'physicalDamageApplied', 'defenderHpAfter', 'defenderDefeated', 'sourceCancelled'], [], 'Um turno de combate foi resolvido.'),
     COMBAT_ROUND_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'act', 'round', 'ended'], [], 'Uma rodada de luta acabou: capitão, bando e inimigo agiram juntos.'),
@@ -3109,8 +3138,10 @@
       pw.seq += 1;
       const id = 'PROC-QST-' + ctx.islandCode + '-' + pw.seq;
       const targets = ['Escolta de carga selada', 'Rastreamento de contrabandistas', 'Resgate de mapa náutico', 'Mediação de dívida de doca', 'Coleta de minério costeiro'];
-      const title = pickPrng(rng, targets) + ' em ' + ctx.islandName;
-      const payout = Math.round((6000 + Math.floor(rng() * 14000)) * ctx.econMultiplier);
+      // Trato combinado na cena (o.deal) já vem com título, prazo e pagamento; o do quadro sai do sorteio.
+      const deal = o.deal || null;
+      const title = deal ? deal.title : pickPrng(rng, targets) + ' em ' + ctx.islandName;
+      const payout = deal ? deal.pay : Math.round((6000 + Math.floor(rng() * 14000)) * ctx.econMultiplier);
       const bg = window.UVP_BACKGROUND_ENGINE
         ? window.UVP_BACKGROUND_ENGINE.enrichEntity('island', {
           id,
@@ -3123,7 +3154,7 @@
       const contract = {
         id,
         title,
-        category: 'Contrato Procedural',
+        category: deal ? 'Trato' : 'Contrato Procedural',
         isMain: false,
         status: 'ativa',
         progressPct: 10,
@@ -3133,12 +3164,13 @@
         payoutBerries: payout,
         econMultiplier: ctx.econMultiplier,
         popInspiration: bg ? bg.popInspiration : '',
-        nextStep: bg ? bg.hook : 'Investigar o contratante no cais local.',
-        origin: 'Quadro de contratos de ' + ctx.islandName + ' (Dia ' + ctx.worldDay + ')',
-        impact: 'Rende ' + payout.toLocaleString('pt-BR') + ' B$ e altera reputação local.',
+        nextStep: deal ? deal.next : bg ? bg.hook : 'Investigar o contratante no cais local.',
+        origin: (deal ? deal.who + ', em ' : 'Quadro de contratos de ') + ctx.islandName + ' (Dia ' + ctx.worldDay + ')',
+        impact: 'Rende ' + payout.toLocaleString('pt-BR') + ' B$ e altera reputação local.' + (deal ? ' Prazo: dia ' + deal.dueDay + '.' : ''),
         generatedDay: ctx.worldDay,
         procedural: true
       };
+      if (deal) Object.assign(contract, { linkedNpc: deal.who, deal: { kind: deal.kind, who: deal.who, fromCode: deal.fromCode, toCode: deal.toCode, units: deal.units, good: deal.good || null, raw: deal.raw || null, ship: deal.ship, dueDay: deal.dueDay } });
 
       pw.contracts.unshift(contract);
       if (pw.contracts.length > 50) pw.contracts.length = 50;
