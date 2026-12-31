@@ -11,6 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { lfs: false }
+      - name: Montar o ramo pedido em ref.txt (padrão: main)
+        run: |
+          REF=$(cat ref.txt 2>/dev/null || echo main)
+          cp scripts/verificar-telas.mjs /tmp/verificar-telas.mjs
+          git fetch -q origin "$REF" && git checkout -q FETCH_HEAD -- public src scripts index.html vite.config.ts package.json docs/lore/codex updates 2>/dev/null || true
+          cp /tmp/verificar-telas.mjs scripts/verificar-telas.mjs
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - uses: oven-sh/setup-bun@v2
