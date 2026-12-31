@@ -29,9 +29,14 @@ t('SPT-02 save antigo troca o nome do sistema do capitão ao abrir', () => {
   assert.deepEqual(JSON.parse(JSON.stringify(save)), { captainCanon: { affinity: 'Energia Vital', notes: ['Aura', 'outra coisa'] }, crew: [{ affinity: 'Alento / Artes Furtivas' }, { affinity: 'Lâmina Espiritual' }] });
 });
 
+t('SPT-04 save sem ficha de poder, com a afinidade antiga, abre no sistema certo depois de traduzido', () => {
+  const out = run(`(() => { state.captainCanon = state.captainCanon || {}; delete state.captainCanon.powerSheet; state.captainCanon.affinity = 'Ki'; uvpTecnicasEmPortugues(state); const ps = UVP_POWER_ENGINE.getPowerSheet(); return [state.captainCanon.affinity, ps && ps.affinityId]; })()`);
+  assert.deepEqual(JSON.parse(JSON.stringify(out)), ['Energia Vital', 'ki']);
+});
+
 t('SPT-03 o script dos sistemas está em dia', () => {
   assert.match(execFileSync(process.execPath, ['scripts/codex/sistemas-em-portugues.mjs', '--check'], { encoding: 'utf8' }), /em dia/);
 });
 
-console.log(fails ? `SISTEMAS EM PORTUGUÊS: ${fails} falha(s)` : 'SISTEMAS EM PORTUGUÊS: 3/3 aprovados');
+console.log(fails ? `SISTEMAS EM PORTUGUÊS: ${fails} falha(s)` : 'SISTEMAS EM PORTUGUÊS: 4/4 aprovados');
 process.exit(fails ? 1 : 0);
