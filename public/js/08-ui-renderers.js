@@ -3657,7 +3657,7 @@ function crewVacancyCardsHtml() {
   const rest = Math.min(open.length, room) - shown.length;
   return shown.map(c => `
           <button type="button" data-vaga="${esc(c.id)}" aria-pressed="${crewVacancyPick === c.id}" class="uvp-crew-card uvp-crew-vacancy${crewVacancyPick === c.id ? ' is-on' : ''}">
-            <span class="uvp-crew-vacancy-face" aria-hidden="true"><i data-lucide="user-plus"></i></span>
+            <span class="uvp-crew-vacancy-face" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg></span>
             <div class="uvp-crew-name">${esc(c.label)}</div>
             <div class="uvp-crew-bond">vaga</div>
           </button>`).join('') + (rest > 0 ? `
@@ -4061,6 +4061,11 @@ function renderTripulacaoV2() {
     `;
   }
 
+  // Na tripulação, as outras partes (resumo, relações, treinos) ficam embaixo da grade, como na proposta.
+  const subChipsHtml = partNow.subs.length > 1 ? `<div class="uvp-chips" role="group" aria-label="${esc(partNow.label)}">
+        ${partNow.id === 'gente' ? subBtn('fichas', 'Fichas') + subBtn('recap', 'Resumo') + subBtn('relacoes', `Relações (${relEntries.length})`) + subBtn('treinos', `Treinos (${(state.crewTrainings || []).length})`) + subBtn('vida', `Vida a bordo (${(state.crewLifeEvents || []).length})`) : ''}
+        ${partNow.id === 'porao' ? subBtn('inventario', `Porão (${allInv.length})`) + subBtn('equipamento', `Baú do capitão (${window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().length : 0})`) : ''}
+      </div>` : '';
   el.innerHTML = `
     <div class="space-y-4">
       <div class="card uvp-crew-hero">
@@ -4082,11 +4087,9 @@ function renderTripulacaoV2() {
       <div class="uvp-segments" role="group" aria-label="Partes do bando">
         ${CREW_PARTS.map(p => `<button type="button" data-tsub="${p.subs[0]}" class="tsub-btn uvp-segment${p === partNow ? ' is-on' : ''}" aria-pressed="${p === partNow}">${p.label}</button>`).join('')}
       </div>
-      ${partNow.subs.length > 1 ? `<div class="uvp-chips" role="group" aria-label="${esc(partNow.label)}">
-        ${partNow.id === 'gente' ? subBtn('fichas', 'Fichas') + subBtn('recap', 'Resumo') + subBtn('relacoes', `Relações (${relEntries.length})`) + subBtn('treinos', `Treinos (${(state.crewTrainings || []).length})`) + subBtn('vida', `Vida a bordo (${(state.crewLifeEvents || []).length})`) : ''}
-        ${partNow.id === 'porao' ? subBtn('inventario', `Porão (${allInv.length})`) + subBtn('equipamento', `Baú do capitão (${window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().length : 0})`) : ''}
-      </div>` : ''}
+      ${tripSubTab === 'fichas' ? '' : subChipsHtml}
       <div class="space-y-3">${bodyHtml}</div>
+      ${tripSubTab === 'fichas' && subChipsHtml ? '<h3 class="uvp-map-note">Mais do bando</h3>' + subChipsHtml : ''}
     </div>
   `;
 
