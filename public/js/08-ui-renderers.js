@@ -3627,6 +3627,35 @@ function describeCrewEffect(key, val) {
   return map[key] ? map[key](val) : '';
 }
 
+/** Vaga tocada no Bando (só tela). */
+let crewVacancyPick = '';
+/** As funções sem ninguém, como cartas na grade do Bando (cara nova, 31/12): as seis primeiras e "+N outras vagas". */
+function crewVacancyCardsHtml() {
+  const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+  if (!ce) return '';
+  const active = new Set(ce.getCrewModifiers().activeClasses.map(a => a.id));
+  const open = ce.listClasses().filter(c => !c.captainOnly && !active.has(c.id));
+  const room = Math.max(0, 12 - ((state.crew || []).length + 1));
+  if (!open.length || !room) return '';
+  const shown = open.slice(0, Math.min(6, room));
+  const rest = Math.min(open.length, room) - shown.length;
+  return shown.map(c => `
+          <button type="button" data-vaga="${esc(c.id)}" aria-pressed="${crewVacancyPick === c.id}" class="uvp-crew-card uvp-crew-vacancy${crewVacancyPick === c.id ? ' is-on' : ''}">
+            <span class="uvp-crew-vacancy-face" aria-hidden="true"><i data-lucide="user-plus"></i></span>
+            <div class="uvp-crew-name">${esc(c.label)}</div>
+            <div class="uvp-crew-bond">vaga</div>
+          </button>`).join('') + (rest > 0 ? `
+          <div class="uvp-crew-card uvp-crew-vacancy uvp-crew-vacancy-more"><div class="uvp-crew-name">+${rest}</div><div class="uvp-crew-bond">outras vagas</div></div>` : '');
+}
+/** O que a vaga tocada dá ao bando, com os efeitos de verdade no motor. */
+function crewVacancyHintHtml() {
+  const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+  const c = ce && crewVacancyPick ? ce.findClass(crewVacancyPick) : null;
+  if (!c) return '';
+  const fx = Object.entries(c.effects || {}).map(([k, v]) => describeCrewEffect(k, v)).filter(Boolean);
+  return `<div id="trip-vacancy-hint" class="uvp-map-drawer" role="status"><strong class="uvp-map-isle">${esc(c.label)}</strong><p class="uvp-map-note">${esc(c.duty || '')}</p>${fx.length ? `<p class="text-sm font-bold" style="color: var(--cv-tide)">${fx.map(esc).join(' · ')}</p>` : ''}<p class="uvp-map-note">Ninguém entra por botão: a vaga se preenche com gente que o capitão conhece pela história.</p></div>`;
+}
+
 /** Painel "Funções a bordo": classes ativas, efeitos reais nos motores, funções vagas e pessoas já conhecidas. */
 function renderCrewClassesPanelHtml() {
   const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
@@ -3907,11 +3936,15 @@ function renderTripulacaoV2() {
             <div class="uvp-crew-bond">${esc(m.bond || 'Comanda o bando')}</div>
           </button>
         `).join('')}
+        ${tripSearchQ ? '' : crewVacancyCardsHtml()}
       </div>
+      ${crewVacancyHintHtml()}
       ${renderCrewMemorialHtml()}
-      <p class="uvp-hint">Gente nova entra pela história. Cabem 12 no bando, contando com você.</p>
+      <p class="uvp-hint">Gente nova entra pela história. Toque numa vaga para ver o que ela dá ao bando.</p>
+      <details class="uvp-fold"><summary><span class="text-sm font-bold">Funções a bordo e troca de função</span></summary><div class="space-y-3 pt-2">
       ${renderCrewClassesPanelHtml()}
       ${renderCrewClassFormHtml()}
+      </div></details>
     `;
   } else if (tripSubTab === 'recap') {
     bodyHtml = `
@@ -4021,6 +4054,15 @@ function renderTripulacaoV2() {
           <p class="uvp-crew-hero-sub">${esc(shipDisplayName())} · ${(state.crew || []).length + 1} de 12 a bordo</p>
         </div>
       </div>
+      ${String((state.meta && state.meta.crewName) || '').trim() ? '' : `
+      <details class="uvp-crew-naming">
+        <summary class="uvp-btn-line">Dar um nome</summary>
+        <div class="uvp-crew-naming-body">
+          <label for="crew-name-input" class="uvp-map-note">Como o mar vai chamar o bando</label>
+          <input id="crew-name-input" type="text" maxlength="40" class="uvp-input" placeholder="Ex.: Bando da Maré Alta">
+          <button type="button" id="btn-crew-name" class="uvp-btn-main">Pôr o nome</button>
+        </div>
+      </details>`}
       <div class="uvp-segments" role="group" aria-label="Partes do bando">
         ${CREW_PARTS.map(p => `<button type="button" data-tsub="${p.subs[0]}" class="tsub-btn uvp-segment${p === partNow ? ' is-on' : ''}" aria-pressed="${p === partNow}">${p.label}</button>`).join('')}
       </div>
@@ -4033,6 +4075,16 @@ function renderTripulacaoV2() {
   `;
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
+  el.querySelectorAll('[data-vaga]').forEach(b => b.addEventListener('click', () => { crewVacancyPick = crewVacancyPick === b.dataset.vaga ? '' : b.dataset.vaga; renderTripulacaoV2(); const h = document.getElementById('trip-vacancy-hint'); if (h && h.scrollIntoView) h.scrollIntoView({ block: 'nearest' }); }));
+  const crewNameBtn = el.querySelector('#btn-crew-name');
+  if (crewNameBtn) crewNameBtn.addEventListener('click', () => {
+    const v = String((el.querySelector('#crew-name-input') || {}).value || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+    if (!v) { showToast('Escreva o nome do bando.', 'err'); return; }
+    state.meta.crewName = v;
+    if (typeof saveState === 'function') saveState();
+    showToast('O bando agora se chama ' + v + '.', 'ok');
+    updateHeader(); renderTripulacaoV2();
+  });
   el.querySelectorAll('[data-shift]').forEach(sel => sel.addEventListener('change', () => {
     const r = window.UVP_CREW_ENGINE.assignShift(sel.dataset.shift, sel.value);
     showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');

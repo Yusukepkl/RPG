@@ -1579,6 +1579,14 @@ html body .uvp-crew-card.is-captain, html body .uvp-crew-card.is-on { border-col
 .uvp-crew-role { font-size: 0.75rem; font-weight: 800; color: var(--cv-sun); }
 .uvp-crew-bond { font-size: 0.75rem; font-weight: 700; color: var(--cv-muted); }
 #tab-tripulacao > .space-y-4 > * + * { margin-top: 0.875rem; }
+html body .uvp-crew-vacancy { background: transparent; border: 3px dashed var(--cv-line); box-shadow: none; justify-content: center; min-height: 9.5rem; }
+html body .uvp-crew-vacancy.is-on { border-style: solid; border-color: var(--cv-tide); }
+.uvp-crew-vacancy-face { width: 4.5rem; height: 4.5rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--cv-deep); color: var(--cv-muted); }
+.uvp-crew-vacancy-face svg { width: 1.75rem; height: 1.75rem; }
+.uvp-crew-vacancy-more .uvp-crew-name { font-family: var(--cv-font-game); font-size: 1.75rem; font-weight: 400; }
+.uvp-crew-naming > summary { list-style: none; cursor: pointer; width: max-content; }
+.uvp-crew-naming > summary::-webkit-details-marker { display: none; }
+.uvp-crew-naming-body { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.75rem; }
 
 /* Capitão: ficha no alto e cada poder com o próximo passo. */
 .uvp-captain-head { display: flex; align-items: center; gap: 0.875rem; }
