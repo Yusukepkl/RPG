@@ -44,7 +44,7 @@ export function paraPortugues(texto) {
   return t;
 }
 
-const PASTAS = ['public/js', 'docs/lore/codex', 'scripts', 'src'];
+const PASTAS = ['public/js', 'docs/lore/codex', 'scripts', 'src', 'updates/audits'];
 const FORA = [/^public\/js\/00-codex-dados\.js$/, /^public\/js\/codex\//, /^docs\/lore\/codex\/_renomes\//, /^scripts\/codex\/mares-em-portugues\.mjs$/];
 const EXT = /\.(js|mjs|ts|tsx|md|json|html)$/;
 
