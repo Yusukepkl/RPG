@@ -899,8 +899,6 @@
         ? 0
         : replyDamage || Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore * strikeMult));
 
-      // Weapon wear reflects real physical clash (inventor a bordo cuida das armas)
-      if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', Math.max(1, Math.round(2 * (crewMods ? crewMods.weaponWearMult : 1))));
       // Equipamento do capitão: a arma gasta a cada golpe dado; a defesa, a cada golpe que entra (mais no golpe pesado).
       const gearWear = {};
       const gt = gearTuning();
@@ -1078,7 +1076,7 @@
     const v = ensureState();
     arc1OnDefeat(foeId, Boolean(p.lethal), tx);
     // No duelo ninguém guarda mágoa nem revista bolso: a relação muda pelo jeito de lutar (settleFight).
-    const duel = isDuel(foeId);
+    const duel = oneOnOne(foeId);
     if (!p.yielded && !duel) applyDeedToRelation(foeId, 'derrota');
     const deed = deedFromDefeat(foeId, foeRank, p, tx);
     seatFromDefeat(foeId, tx);
@@ -1106,7 +1104,7 @@
     // Quem veio cobrar leva até onde a dívida vai, e a conta diminui.
     const debt = debtOfCollector(foeId);
     // Quem perde um duelo limpo perde o duelo: fica a ferida, e ninguém é roubado, preso ou esquecido.
-    const duel = isDuel(foeId);
+    const duel = oneOnOne(foeId);
     const lost = duel ? 0 : debt ? Math.min(purse, debt.amount) : Math.round(purse * D.berriesLossPct / 100);
     vit.hp = Math.max(1, Math.round(vit.maxHp * D.wakeHpPct / 100));
     vit.status = 'ativo';
@@ -1179,7 +1177,7 @@
     const chased = isPursuer(id);
     const caves = !v.voyage.active && window.UVP_VOYAGE_ENGINE.partsHere().some(p => p.kind === 'ruina' || p.kind === 'gruta');
     const ground = v.voyage.active ? 'conves' : boss || chased ? 'porto' : npcPickWeighted(rnd, { porto: 50, conves: hasOwnShip() ? 25 : 0, mata: 25, ruina: caves ? 25 : 0 });
-    if (boss || challengeWith(id) || !canFace(id)) return { ground, goal: null };
+    if (boss || challengeWith(id) || streetDuel(id) || !canFace(id)) return { ground, goal: null };
     const make = (kind, who) => ({ id: kind, step: 0, need: BATTLE_GOALS[kind].need, limit: BATTLE_GOALS[kind].limit, who: who ? { id: who.id, name: who.name } : null });
     if (chased) return { ground, goal: rnd() * 100 < BATTLE_GOALS.pursuitDoor && standingCrew(null).length ? make('porta') : null };
     const who = v.voyage.active ? null : bystanderFor(id, rnd);
@@ -1205,6 +1203,7 @@
     Object.keys(fresh).forEach(k => { if (f[k] === undefined || f[k] === null) f[k] = fresh[k]; });
     f.scene = Number(state.meta.sceneNumber) || 0;
     f.round += 1;
+    if (!f.sea && onOwnDeck()) f.sea = foeShip(foeId);
     ensureState().combat.fight = f;
     return f;
   }
@@ -1229,7 +1228,7 @@
 
   /** Quem do bando ainda está nesta luta. */
   function standingCrew(fight) {
-    if (fight && isDuel(fight.foeId)) return [];
+    if (fight && oneOnOne(fight.foeId)) return [];
     return arcsFreeCrew().filter(m => memberWeight(m) > 0 && !(fight && fight.out[m.id]));
   }
 
@@ -1253,7 +1252,7 @@
     const prof = defenderProfile(fight.foeId);
     const me = getActorVitals('PLAYER');
     const foe = getActorVitals(fight.foeId);
-    const morale = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 50;
+    const morale = (state.crewMorale ? Number(state.crewMorale.morale) || 0 : 50) - PROVISION_RULES.nerve * wantsAboard().length;
     let healsLeft = C.healsPerFight - fight.heals;
     const king = standingCrew(fight).some(m => hasHaki(m, 'conquistador')) ? CREW_GROWTH.haki.kingFear : 1;
     const bodyAway = Boolean(prof && ['intangivel', 'maldito'].includes(prof.body));
@@ -1337,7 +1336,7 @@
       foe.hp -= rec.damage;
     } else if (p.act === 'tratar') {
       const before = me.hp;
-      me.hp = clamp(before + Math.round(me.maxHp * C.healPct / 100 * memberWeight(p.m)), 0, me.maxHp);
+      me.hp = clamp(before + Math.round(me.maxHp * C.healPct / 100 * memberWeight(p.m) * (useMedicine() ? 1 : PROVISION_RULES.heal)), 0, me.maxHp);
       rec.healed = me.hp - before;
       fight.heals += 1;
     } else if (p.act === 'animar') fight.heart = Math.min(C.cheerMax, fight.heart + C.cheer);
@@ -1404,7 +1403,7 @@
     const mine = getActorAxes('PLAYER').scores;
     const theirs = getActorAxes(foeId).scores;
     return talkForce(kind, {
-      said: (fight && Number(fight.said[kind])) || 0, side: defenderSide(foeId).side, place: env.voz, foeHurt: 1 - hpPct(getActorVitals(foeId)) / 100, standing: isDuel(foeId) ? 0 : standingCrew(fight).length,
+      said: (fight && Number(fight.said[kind])) || 0, side: defenderSide(foeId).side, place: env.voz, foeHurt: 1 - hpPct(getActorVitals(foeId)) / 100, standing: oneOnOne(foeId) ? 0 : standingCrew(fight).length,
       wit: mine.EI + mine.IP - theirs.EI - theirs.IP, rankOver: rankIndex(actorRankFromScores(mine)) - rankIndex(actorRankFromScores(theirs))
     });
   }
@@ -1482,12 +1481,12 @@
     const env = fightMods(set.ground);
     const works = Object.fromEntries(Object.keys(COMBAT_ROUND.talk).map(k => [k, talkStrength(id, fight, k, env) >= COMBAT_ROUND.needs]));
     return { works, debt: Boolean(debtOfCollector(id)), dying: fight && fight.dying ? Object.assign({}, fight.dying) : null, ground: set.ground, goal: liveGoal(set.goal), canPursueGoal: canPursue(set.goal), props: BATTLE_GROUNDS[set.ground].props.filter(x => !used.includes(x.id)), canHeavy: canHeavy(env), skies: skiesNow(), breath: Number(ensureState().combat.playerStamina), captainOpen: Boolean(fight && fight.open), guard: fight && Number.isFinite(fight.guard) ? fight.guard : COMBAT_ROUND.guard.full, sight: foeSight(id, fight),
-      crew: isDuel(id) ? 0 : standingCrew(fight).length, someoneDown: Boolean(fight && fight.hurt.length), order: fight ? fight.order : null, boss: isPortBoss(id), foePct: hpPct(getActorVitals(id)), captainPct: hpPct(getActorVitals('PLAYER')), price, canPay: (Number(state.meta.berries) || 0) >= price, items, flight: flightPrice(id) };
+      crew: oneOnOne(id) ? 0 : standingCrew(fight).length, someoneDown: Boolean(fight && fight.hurt.length), order: fight ? fight.order : null, boss: isPortBoss(id), foePct: hpPct(getActorVitals(id)), captainPct: hpPct(getActorVitals('PLAYER')), price, canPay: (Number(state.meta.berries) || 0) >= price, items, flight: flightPrice(id) };
   }
 
   /** Como cada pessoa do bando está na luta, para o placar da cena. */
   function crewInFight(fight, acts) {
-    if (isDuel(fight.foeId)) return [];
+    if (oneOnOne(fight.foeId)) return [];
     return arcsFreeCrew().concat((state.crew || []).filter(m => m.captured && fight.out[m.id])).map(m => {
       const a = acts.find(x => x.memberId === m.id);
       const how = m.captured ? 'preso' : fight.out[m.id] || (fight.hurt.includes(m.id) ? 'ferido' : a && a.act === 'hesitar' ? 'medo' : a && a.act === 'recuar' ? 'longe' : 'luta');
@@ -1567,7 +1566,7 @@
     if (!isPortBoss(fight.foeId)) {
       // A Marinha recua, mas não entrega a arma.
       if (fight.nerve < N.leaveBelow) return side !== 'marinha' && hurt >= N.yieldHurt ? 'render' : 'fugir';
-      if (fight.nerve < N.callBelow && hurt >= N.callHurt && side !== 'civil' && !isDuel(fight.foeId) && !fight.call && !fight.helped) return 'chamar';
+      if (fight.nerve < N.callBelow && hurt >= N.callHurt && side !== 'civil' && !isDuel(fight.foeId) && !(oneOnOne(fight.foeId) && keepsWord(fight.foeId, side)) && !fight.call && !fight.helped) return 'chamar';
     }
     const turns = FOE_STYLES[foeHabits(fight.foeId).style].turns;
     const act = turns[fight.beat % turns.length];
@@ -1656,13 +1655,15 @@
     if (p.act === 'salvar' && !(fightWith(foeId) || {}).dying) return { ok: false, msg: 'Ninguém do bando corre esse risco agora.' };
     const prop = p.act === 'tentar' && p.prop ? BATTLE_GROUNDS[set.ground].props.find(x => x.id === p.prop) : null;
     if (p.act === 'tentar' && p.prop && (!prop || ((fightWith(foeId) || {}).used || []).includes(p.prop))) return { ok: false, msg: 'Isso não está mais ao alcance do capitão.' };
+    if (p.act === 'falar' && p.talk === 'canhoes' && (!onOwnDeck() || oneOnOne(foeId) || !SEA_AIMS[p.aim])) return { ok: false, msg: 'Não há canhão para comandar aqui.' };
+    if (p.act === 'falar' && p.talk === 'duelo' && duelAsk(foeId).why) return { ok: false, msg: duelAsk(foeId).why };
     return runTx('Rodada de luta', ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE'], (tx) => {
       const R = COMBAT_ROUND;
       const v = ensureState();
       getActorVitals('PLAYER');
       const foeBefore = getActorVitals(foeId).hp;
       // Duelo é até alguém cair, não até alguém morrer.
-      if (isDuel(foeId)) p.lethal = false;
+      if (oneOnOne(foeId)) p.lethal = false;
       const foe = getActorAxes(foeId);
       const foeRank = actorRankFromScores(foe.scores);
       const fight = openFight(foeId);
@@ -1671,6 +1672,7 @@
       const rnd = npcRng('rodada|' + livingSeed() + '|' + foeId + '|' + day + '|' + fight.scene + '|' + fight.round + '|' + v.combat.turnCount);
       const skies = skiesNow();
       const env = fightMods(fight.ground, skies);
+      const spent = wantsAboard().length ? PROVISION_RULES.strike : 1;
       const weak = fight.read >= R.watch.weak ? FOE_WEAK_POINTS[foeHabits(foeId).weak] : null;
       const goal = liveGoal(fight.goal);
       const fleeing = p.act === 'fugir';
@@ -1692,8 +1694,19 @@
       // Quem se planta na frente chama o golpe para si.
       let onlyCaptain = fleeing || guarding;
 
+      // O que a rodada tem para contar além dos golpes: a cena lê isto junto com o que mudou no bando.
+      const told = [];
+      const street = streetDuel(foeId);
+      // Chamar o bando ou correr no meio de um duelo quebra a palavra na hora, na frente de todo mundo.
+      if (street && !street.broken && (fleeing || (p.act === 'falar' && p.talk === 'ordem'))) {
+        street.broken = 'capitao';
+        told.push(duelTold('broke', foeId, 'Duelo quebrado pelo capitão.'));
+      }
+
       // O capitão fala antes de todos decidirem: a ordem vale já nesta rodada.
-      if (p.act === 'falar') {
+      if (p.act === 'falar' && p.talk === 'duelo') askDuel(fight, foeId, told);
+      else if (p.act === 'falar' && p.talk === 'canhoes') fight.sea.aim = p.aim;
+      else if (p.act === 'falar') {
         out.talk = p.talk === 'ordem' ? giveOrder(fight, p.order, rnd) : talkInFight(fight, p.talk, foeRank, env);
         if (out.talk.ok && p.talk === 'provocar') { onlyCaptain = true; replyMult = R.talk.provocar.replyMult; nextOpening = R.talk.provocar.opening; }
         if (out.talk.ok && p.talk === 'render') out.ended = 'rendicao';
@@ -1702,9 +1715,7 @@
       const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
       const turns = roundOrder(fight, p, plans, foe, foeRank, intent, weak);
       const duo = pairUp(fight, plans, rnd);
-      // O que a rodada tem para contar além dos golpes: a cena lê isto junto com o que mudou no bando.
-      const told = [];
-      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements };
+      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements };
 
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
       const hitFoeGuard = (kind) => {
@@ -1765,7 +1776,7 @@
         out.habit = { key, seen, mult: habitMult(seen) };
         const short = breathMult(v.combat.playerStamina);
         out.shortBreath = short < 1;
-        const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * (weak ? R.watch.weakMult : 1) * shut() * wall();
+        const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * spent * (weak ? R.watch.weakMult : 1) * shut() * wall();
         const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: env.elements[techElement(p.powerTechniqueId)] || 1, extraBreath: (p.heavy ? B.heavyExtra : 0) + env.breath, extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
@@ -1782,7 +1793,7 @@
         if (fight.out[plan.m.id]) return;
         const mate = duo && (duo.a === plan ? duo.b : duo.b === plan ? duo.a : null);
         const first = mate ? out.crew.find(x => x.memberId === mate.m.id && x.damage) : null;
-        crewCtx.mult = env.crew * shut() * wall() * (first ? R.crew.pair.mult : 1);
+        crewCtx.mult = env.crew * spent * shut() * wall() * (first ? R.crew.pair.mult : 1);
         const rec = crewActs(fight, plan, crewCtx, rnd);
         out.crew.push(rec);
         if (!rec.damage) return;
@@ -1806,7 +1817,11 @@
         fight.foeBreath = clamp(fight.foeBreath + (R.breath.foe[intent] || 0), 0, 100);
         if (intent === 'fugir') { out.ended = 'fuga_inimigo'; return; }
         if (intent === 'render') { out.ended = 'rendicao'; return; }
-        if (intent === 'chamar') { fight.call = R.nerve.callRounds; return; }
+        if (intent === 'chamar') {
+          fight.call = R.nerve.callRounds;
+          if (street && !street.broken) { street.broken = 'inimigo'; told.push(duelTold('betrayed', foeId, 'Duelo quebrado por ' + fighterName(foeId) + '. O bando já pode entrar.')); }
+          return;
+        }
         let block = 1;
         if (guarding) {
           fight.guard -= R.guard.onCaptain[intent];
@@ -1833,6 +1848,8 @@
       }
       out.order = turns.map(t => ({ who: t.who, kind: t.kind, act: t.act, speed: t.speed, first: t.first, acted: Boolean(t.acted) }));
 
+      // Com os dois navios lado a lado, os canhões também têm a vez deles.
+      if (fight.sea && !out.ended && !oneOnOne(foeId)) out.ended = seaExchange(fight, foeRank, fleeing, rnd, told, tx);
       // Fim da rodada: fôlego, guarda, objetivo, reforço e o que o inimigo prepara.
       v.combat.playerStamina = clamp(v.combat.playerStamina + (R.breath.act[p.act] || 0), 0, 100);
       if (fleeing && !out.ended) { out.ended = 'recuo'; out.flight = payFlight(foeId, tx, rnd); }
@@ -1869,6 +1886,8 @@
       stepDying(fight, out, tx);
       out.growth = told.concat(out.ended ? crewAfterFight(fight, out, foeId, foeRank, tx) : []);
       if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
+      if (out.ended) afterTheFall(fight, foeId, foeRank, out);
+      if (out.ended && streetDuel(foeId)) out.growth.push(settleStreetDuel(foeId, out.ended, tx));
       if (out.ended) out.port = portAfterFight(foeId, out.ended, foeRank, out.fallen, tx);
 
       out.foe = getActorVitals(foeId);
@@ -1888,6 +1907,368 @@
       if (tx) tx.queueEvent('COMBAT_ROUND_RESOLVED', { foeId, act: p.act, round: fight.round, ended: out.ended }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
       return out;
     });
+  }
+
+  // --- Duelo de rua: um contra um, aceito ou recusado (STREET_DUEL) ---
+
+  /** O duelo combinado com esta pessoa, honrado ou já quebrado. null = briga comum. */
+  function streetDuel(foeId) {
+    const d = ensureState().combat.duelo;
+    return d && d.npcId === String(foeId || '').toUpperCase() && livingDay() - d.day <= DUEL_RULES.openDays ? d : null;
+  }
+  /** Só os dois, com a regra ainda de pé: o do bando rival ou o de rua. */
+  function oneOnOne(foeId) { const d = streetDuel(foeId); return isDuel(foeId) || Boolean(d && !d.broken); }
+  /** Esta pessoa segura a palavra mesmo perdendo? É do jeito dela: a resposta é sempre a mesma. */
+  function keepsWord(foeId, side) { return npcRng('palavra|' + livingSeed() + '|' + String(foeId).toUpperCase())() * 100 >= (STREET_DUEL.betrayPct[side] || STREET_DUEL.betrayPct.outro); }
+
+  function duelLines(key, foeId) { return STREET_DUEL[key].map(x => x.split('{foe}').join(fighterName(foeId)).split('{cap}').join(captainDisplayName())); }
+  function duelTold(key, foeId, note) { return { lines: duelLines(key, foeId), note }; }
+
+  /**
+   * O convite para resolver só entre os dois, no meio da luta. Sem sorteio: quem está inteiro e em menor número aceita.
+   * @returns {{force: number, ok: boolean, why: string}} why = por que não dá para pedir agora
+   */
+  function duelAsk(foeId) {
+    const A = STREET_DUEL.ask;
+    const id = String(foeId || '').toUpperCase();
+    const fight = fightWith(id);
+    const side = defenderSide(id).side;
+    const standing = standingCrew(fight).length;
+    const gap = rankIndex(actorRankFromScores(getActorAxes(id).scores)) - rankIndex(captainRankNow());
+    const force = Math.max(0, Math.min(100, Math.round((A.bySide[side] || 0) + A.perRank * gap + A.perHurt * (1 - hpPct(getActorVitals(id)) / 100) + Math.min(A.maxCrew, A.perMember * standing))));
+    const why = !fight ? 'A luta ainda nem começou.' : challengeWith(id) || streetDuel(id) ? 'Isso já foi combinado uma vez.' : isPortBoss(id) || isPursuer(id) ? 'Quem veio fazer serviço não aceita conversa de honra.'
+      : liveGoal(fight.goal) || fight.helped || fight.call ? 'Tem gente demais nesta briga para isso.' : (fight.said || {}).duelo ? fighterName(id) + ' já respondeu.' : !standing ? 'Já são só os dois.' : '';
+    return { force, ok: force >= COMBAT_ROUND.needs, why };
+  }
+
+  function askDuel(fight, foeId, told) {
+    const { ok, force } = duelAsk(foeId);
+    fight.said.duelo = 1;
+    if (ok) ensureState().combat.duelo = { npcId: fight.foeId, day: livingDay(), by: 'capitao', broken: null };
+    told.push(duelTold(ok ? 'askYes' : 'askNo', foeId, (ok ? 'Duelo aceito: só os dois, até alguém cair.' : 'Duelo recusado') + (ok ? '' : ': força ' + force + ' de ' + COMBAT_ROUND.needs + ' pedidos.')));
+  }
+
+  /** Quem está nesta ilha e chama o capitão para um duelo hoje. Sai da semente, da ilha e do dia. Só leitura. */
+  function challengerHere() {
+    const R = STREET_DUEL;
+    const v = ensureState();
+    if (!inPort() || !arcOneOver() || !quietDays() || hpPct(getActorVitals('PLAYER')) < R.minHpPct) return null;
+    const key = state.islandCode + '|' + Math.floor(livingDay() / R.everyDays);
+    if (v.combat.dueloKey === key) return null;
+    const rnd = npcRng('desafio|' + livingSeed() + '|' + key);
+    if (rnd() * 100 >= R.pct) return null;
+    const mine = rankIndex(captainRankNow());
+    const near = (state.npcs || []).filter(n => n && n.islandCode === state.islandCode && n.kind === 'combatente' && n.status !== 'rumor' && Number(n.relationScore) < 0 && defenderSide(n.id).side !== 'civil'
+      && Math.abs(rankIndex(actorRankFromScores(getActorAxes(n.id).scores)) - mine) <= R.rankGap && !isPursuer(n.id) && canFace(n.id));
+    const npc = pickOne(near, rnd);
+    return npc ? { npc, key, sign: duelLines('signs', npc.id)[npcHash32(key) % R.signs.length] } : null;
+  }
+
+  /** A resposta do capitão ao desafio: 'aceitar' põe os dois frente a frente; 'recusar' também tem preço. */
+  function answerDuel(choice) {
+    const c = challengerHere();
+    if (!c) return { ok: false, msg: 'Ninguém espera o capitão para um duelo.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    return runTx('Duelo: ' + choice, ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE'], (tx) => {
+      const C = ensureState().combat;
+      C.dueloKey = c.key;
+      if (choice !== 'aceitar') {
+        const r = duelOutcome('recusou', c.npc.id, tx);
+        return { ok: true, hours: 1, lines: duelLines('no', c.npc.id), note: r.note };
+      }
+      C.duelo = { npcId: String(c.npc.id).toUpperCase(), day: livingDay(), by: 'inimigo', broken: null };
+      const vit = getActorVitals(c.npc.id);
+      return { ok: true, npc: c.npc, vitals: { hp: vit.hp, maxHp: vit.maxHp }, hours: 1, lines: duelLines('yes', c.npc.id), note: 'Duelo com ' + c.npc.name + ', rank ' + c.npc.rank + ': só os dois, até alguém cair. Chamar o bando ou correr quebra a palavra.' };
+    });
+  }
+
+  /** O que cada fim de duelo muda na fama, na ilha, em quem lutou e no bando. Dentro de transação. */
+  function duelOutcome(how, foeId, tx) {
+    const S = STREET_DUEL.settle[how];
+    const cap = captainDisplayName();
+    const name = fighterName(foeId);
+    const said = { ganhou: cap + ' venceu ' + name + ' num duelo limpo.', perdeu: cap + ' caiu de pé num duelo com ' + name + '.', quebrou: cap + ' quebrou a palavra num duelo com ' + name + '.', traido: name + ' quebrou a palavra num duelo com ' + cap + '.', recusou: cap + ' recusou o duelo de ' + name + '.' }[how];
+    ['honor', 'fame', 'infamy'].forEach(k => { if (S[k]) moveAxis(k, S[k]); });
+    if (S.standing && !ensureState().voyage.active) noteIslandStanding(state.islandCode, S.standing, said, 'duelo');
+    const rec = findKnownNpc(foeId);
+    if (S.relation) adjustNpcRelation(foeId, S.relation, said);
+    if (rec) npcHistory(rec, livingDay(), said);
+    const felt = crewFeels(S.likes, said);
+    safeLedger('DUELO', said);
+    recordCauseSafe('STREET_DUEL', said, livingDay(), ['PLAYER', String(foeId)], ['UVP_COMBAT_RESOLVER']);
+    if (tx) tx.queueEvent('STREET_DUEL_SETTLED', { npcId: String(foeId), how, day: livingDay() }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    return { how, note: said + (felt ? ' ' + felt : '') };
+  }
+
+  function settleStreetDuel(foeId, ended, tx) {
+    const d = streetDuel(foeId);
+    ensureState().combat.duelo = null;
+    const how = d.broken === 'capitao' || ended === 'acordo' ? 'quebrou' : d.broken ? 'traido' : CREW_FIGHT_WON.includes(ended) ? 'ganhou' : 'perdeu';
+    const lines = { ganhou: ['A roda se desfaz devagar. Vai ter gente contando isso direito, para variar.', 'Alguém começa a bater palma e para, sem saber se pode.'], perdeu: ['Ninguém encosta em {cap} no chão. Era esse o trato.', '{foe} estende a mão. Trato é trato, até para quem perdeu.'],
+      quebrou: ['Quem assistia vai embora sem olhar para {cap}. A palavra ficou no chão, junto com o sangue.', 'O bando não comenta. Isso é pior do que se comentasse.'], traido: ['Todo mundo viu quem chamou gente primeiro, e não foi {cap}.', 'Quem estava na roda balança a cabeça para {foe}, não para {cap}.'] }[how];
+    return { lines: lines.map(x => x.split('{foe}').join(fighterName(foeId)).split('{cap}').join(captainDisplayName())), note: duelOutcome(how, foeId, tx).note };
+  }
+
+  /**
+   * O que o bando acha de uma decisão do capitão, pelo temperamento de cada um: positivo aproxima, negativo pesa. Dentro de transação.
+   * @param {Object<string, number>} likes temperamento → gosto @returns {string} quem mais sentiu, para a nota ('' = ninguém)
+   */
+  function crewFeels(likes, note) {
+    const felt = arcsFreeCrew().map(m => ({ m, n: Number(likes[crewTemperament(m).id]) || 0 })).filter(x => x.n);
+    felt.forEach(({ m, n }) => touchCrewRelation(captainDisplayName(), m.name, { affinity: n > 0 ? 1 : 0, tension: -n, note }));
+    const names = (sign) => felt.filter(x => x.n * sign > 0).map(x => x.m.name).join(', ');
+    return [names(1) ? 'Aprovou: ' + names(1) + '.' : '', names(-1) ? 'Não gostou: ' + names(-1) + '.' : ''].filter(Boolean).join(' ');
+  }
+
+  // --- Depois da luta: quem caiu e o que o navio dele levava (FOE_FATE, SPOILS_RULES) ---
+
+  /** Guarda o que o capitão ainda precisa decidir. Quem venceu num duelo honrado não leva ninguém. Dentro de transação. */
+  function afterTheFall(fight, foeId, foeRank, out) {
+    const C = ensureState().combat;
+    const lead = out.ended === 'objetivo' && fight.goal && fight.goal.id === 'lider';
+    if (!(['vitoria', 'rendicao'].includes(out.ended) || lead) || !shipMaySink() || !quietDays()) return;
+    const day = livingDay();
+    const id = String(foeId).toUpperCase();
+    if (fight.sea) C.spoils = { npcId: id, rank: foeRank, day, pick: null, fought: Object.assign({}, fight.fought) };
+    const rec = findKnownNpc(id);
+    const known = npcBankById(id);
+    const story = (rec && rec.origin === 'Canônico') || (known && known.origin === 'Canônico') || isPortBoss(id) || isPursuer(id) || (state.rivalCrew && String(state.rivalCrew.captainNpcId).toUpperCase() === id);
+    if (!rec || rec.kind === 'civil' || npcIsDead(id) || story || oneOnOne(id)) return;
+    C.beaten = { npcId: id, rank: foeRank, side: defenderSide(id).side, day };
+  }
+
+  /** Quem caiu e ainda está ali, esperando. null = ninguém. */
+  function beatenNow() {
+    const b = ensureState().combat.beaten;
+    const npc = b && livingDay() - b.day <= FOE_FATE.days ? findKnownNpc(b.npcId) : null;
+    return npc && !npcIsDead(npc.id) ? Object.assign({ npc }, b) : null;
+  }
+
+  function fateLines(key, name) { return FOE_FATE.lines[key].map(x => x.split('{foe}').join(name).split('{cap}').join(captainDisplayName())); }
+
+  /** O que dá para fazer com quem caiu, aqui e agora. */
+  function fateChoices(b) {
+    const cls = memberClass(b.npc);
+    const reward = prisonerReward({ bounty: b.npc.bounty, rank: b.rank });
+    const port = inPort() && !portClosedIn(weatherHere().region);
+    const free = (state.prisonersList || []).length < FOE_FATE.maxHeld && hasOwnShip();
+    const joins = b.side !== 'marinha' && b.side !== 'cacador' && rankIndex(b.rank) <= rankIndex(captainRankNow()) && canJoin(cls.classId, cls.subclass).ok;
+    return ['soltar', free ? 'prender' : '', joins ? 'recrutar' : '', b.side !== 'marinha' && port && reward && presenceIn(weatherHere().region).some(p => p.id === 'fac-mar') ? 'entregar' : ''].filter(Boolean);
+  }
+
+  /** O capitão decide o que fazer com quem caiu. Cada saída muda o cartaz, a pessoa e o bando. */
+  function decideFate(choice) {
+    const b = beatenNow();
+    if (!b || !fateChoices(b).includes(choice)) return { ok: false, msg: 'Isso não dá mais para fazer.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    const F = FOE_FATE[choice];
+    const id = b.npcId;
+    const name = b.npc.name;
+    const said = captainDisplayName() + ' ' + F.said + ' ' + name + '.';
+    return runTx('Destino de quem caiu: ' + choice, ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE', 'UVP_LIVING_WORLD', 'UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'], (tx) => {
+      const C = ensureState().combat;
+      C.beaten = null;
+      // Quem foi poupado, preso ou vendido lembra: a decisão fica guardada com o dia.
+      C.fates = Object.assign({}, C.fates, { [id]: { how: choice, day: livingDay() } });
+      let extra = '';
+      const hold = () => {
+        state.prisonersList = [{ id: 'pr-' + id, npcId: id, name, role: b.npc.role || 'Prisioneiro', rank: b.rank, bounty: Number(b.npc.bounty) || 0, sea: weatherHere().region, capturedDay: livingDay(), reason: 'Caiu numa luta com o bando.', status: 'A bordo desde o dia ' + livingDay() + ' (-1 comida/dia)' }].concat(state.prisonersList || []);
+      };
+      if (choice === 'prender') {
+        hold();
+        if (b.side === 'marinha') { addRegionHeat('fac-mar', weatherHere().region, FOE_FATE.heat); extra = ' A Marinha procura mais por aqui.'; }
+      } else if (choice === 'entregar') {
+        hold();
+        const paid = deliverPrisoner('pr-' + id);
+        if (!paid || !paid.ok) return paid || { ok: false, msg: 'A Marinha não recebeu.' };
+        extra = ' Recompensa: ' + formatBerries(paid.reward) + '.';
+      } else if (choice === 'recrutar') {
+        extra = ' ' + offerSeat(b, tx);
+      }
+      ['honor', 'infamy', 'streetCred'].forEach(k => { if (F[k]) moveAxis(k, F[k]); });
+      adjustNpcRelation(id, F.relation, said);
+      const felt = crewFeels(F.likes, said);
+      safeLedger('DERROTADO', said);
+      recordCauseSafe('FOE_FATE', said, livingDay(), ['PLAYER', id], ['UVP_COMBAT_RESOLVER']);
+      if (tx) tx.queueEvent('FOE_FATE_DECIDED', { npcId: id, how: choice, day: livingDay() }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      return { ok: true, hours: choice === 'entregar' ? 2 : 1, lines: fateLines(choice, name), note: said + extra + (felt ? ' ' + felt : '') };
+    });
+  }
+
+  /** Quem caiu entra na lista de convites, com uma prova para cumprir antes (ADR 0024). Dentro de transação. @returns {string} nota */
+  function offerSeat(b, tx) {
+    const n = b.npc;
+    const cls = memberClass(n);
+    const kind = pickOne(['trabalho', 'vitoria'], npcRng('prova-derrotado|' + livingSeed() + '|' + b.npcId));
+    const voice = nextUniqueVoice({ name: n.name, role: n.role, age: n.age, gender: n.gender === 'f' ? 'F' : 'M', personality: '' });
+    if (Number(n.relationScore) < 0) { n.relationScore = 0; n.relation = npcRelationLabel(0); }
+    if (!Array.isArray(state.recruitCandidates)) state.recruitCandidates = [];
+    if (!state.recruitCandidates.some(c => c.id === n.id)) state.recruitCandidates.unshift({ id: n.id, name: n.name, role: (findCrewClass(cls.classId) || {}).label || n.role, age: n.age, lockedAge: n.age, gender: n.gender, combatant: true, orderLocked: false, fixedOrder: false, hasFruit: Boolean(n.akumaType),
+      classId: cls.classId, subclass: cls.subclass, affinityId: n.affinityId || null, rank: b.rank, voiceActor: voice.actor, timbre: voice.timbre, cost: 0, culture: n.culture || '', islandCode: '', islandName: '', source: 'derrotado', procedural: true, popInspiration: '', generatedDay: livingDay() });
+    const cl = crewLifeState();
+    if (!cl.trials) cl.trials = {};
+    cl.trials[String(n.id)] = { kind, day: livingDay(), days: 0, done: false, rank: RANK_TIERS[Math.max(0, rankIndex(b.rank) - 1)], code: state.islandCode };
+    if (tx) tx.queueEvent('CREW_TRIAL_ASKED', { candidateId: n.id, kind, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    return 'Antes de entrar, ' + n.name + ' quer uma prova. O convite fica em Bando.';
+  }
+
+  function spoilsNow() {
+    const s = ensureState().combat.spoils;
+    return s && hasOwnShip() && livingDay() - s.day <= SPOILS_RULES.days ? s : null;
+  }
+
+  /** O que dá para levar, já cortado pelo espaço do porão. */
+  function spoilsChoices(s) {
+    const S = SPOILS_RULES;
+    const room = holdView().free;
+    const units = S.units[s.rank];
+    const herbs = Math.min(room, Math.ceil(units * S.medicine));
+    const heavy = Math.min(room, units);
+    const purse = Math.round(getScaledPrice(RAID_RULES.berries[s.rank] || RAID_RULES.berries.S, weatherHere().region) / 100) * 100;
+    return [{ id: 'comida', goods: { medicine: herbs }, what: 'Comida e água para o bando' + (herbs ? ', e ' + herbs + ' de remédio' : ', e nenhum espaço para o remédio') },
+      heavy ? { id: 'carga', goods: { steel: Math.ceil(heavy / 2), powder: Math.floor(heavy / 2) }, what: heavy + (heavy < units ? ' de ' + units : '') + ' volumes no porão' } : null,
+      { id: 'cofre', berries: purse, goods: {}, what: formatBerries(purse) }].filter(Boolean);
+  }
+
+  function spoilsLines(key) { return SPOILS_RULES.lines[key].map(x => x.split('{ship}').join(state.meta.shipName).split('{cap}').join(captainDisplayName())); }
+
+  function pickSpoils(id) {
+    const s = spoilsNow();
+    const c = s && !s.pick ? spoilsChoices(s).find(x => x.id === id) : null;
+    if (!c) return { ok: false, msg: 'Esse saque já foi decidido.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    return runTx('Saque: ' + id, ['UVP_COMBAT_RESOLVER', 'UVP_ECON_ENGINE'], () => {
+      ensureState().combat.spoils.pick = { id, goods: c.goods, berries: c.berries || 0 };
+      return { ok: true, hours: 1, lines: spoilsLines(id), note: 'Do outro navio: ' + c.what + '. Falta dividir.' };
+    });
+  }
+
+  /** A divisão: o que fica com o navio e o que vai para o bolso de cada um, e o que o bando acha. */
+  function shareSpoils(how) {
+    const s = spoilsNow();
+    const R = SPOILS_RULES.share[how];
+    if (!s || !s.pick || !R) return { ok: false, msg: 'Não tem saque para dividir.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    return runTx('Divisão do saque: ' + how, ['UVP_COMBAT_RESOLVER', 'UVP_ECON_ENGINE', 'UVP_CREW_ENGINE'], (tx) => {
+      const got = [];
+      const { id, goods, berries } = s.pick;
+      const kept = (n) => Math.ceil(n * R.keep);
+      Object.keys(goods).forEach(k => { const n = Math.min(holdView().free, kept(goods[k])); if (n > 0) { holdMove(k, n, 0); got.push(n + ' de ' + ECONOMY_GOODS.find(g => g.key === k).item.toLowerCase()); } });
+      if (id === 'comida') {
+        state.meta.supplies = clamp((Number(state.meta.supplies) || 0) + kept(SPOILS_RULES.supplies), 0, 100);
+        const water = clamp((Number(state.survivalState.water) || 0) + kept(SPOILS_RULES.water), 0, 100);
+        state.survivalState.water = water;
+        const vg = ensureState().voyage.active;
+        if (vg && Number.isFinite(vg.waterLeft)) vg.waterLeft = water;
+        got.push('comida +' + kept(SPOILS_RULES.supplies) + '%', 'água +' + kept(SPOILS_RULES.water) + '%');
+      }
+      if (berries) { state.meta.berries = (Number(state.meta.berries) || 0) + kept(berries); got.push(formatBerries(kept(berries))); }
+      moodMove('morale', R.morale);
+      const note = 'O saque dividido no dia ' + livingDay() + '.';
+      let felt = crewFeels(R.likes, note);
+      if (R.fought) {
+        const top = Math.max(1, ...Object.values(s.fought).map(Number));
+        const front = (m) => Number(s.fought[m.id] || 0) >= top;
+        const cap = captainDisplayName();
+        arcsFreeCrew().forEach(m => touchCrewRelation(cap, m.name, { affinity: front(m) ? 1 : 0, tension: front(m) ? -R.fought : -R.idle, note }));
+        const names = (yes) => arcsFreeCrew().filter(m => front(m) === yes).map(m => m.name).join(', ');
+        felt = [names(true) ? 'Aprovou: ' + names(true) + '.' : '', names(false) ? 'Não gostou: ' + names(false) + '.' : ''].filter(Boolean).join(' ');
+      }
+      ensureState().combat.spoils = null;
+      safeLedger('SAQUE', 'Ficou com o navio: ' + (got.join(', ') || 'nada') + '.');
+      if (tx) tx.queueEvent('SPOILS_SHARED', { pick: id, share: how, day: livingDay() }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      return { ok: true, hours: 1, lines: spoilsLines(how), note: 'Ficou com o navio: ' + (got.join(', ') || 'nada') + '. ' + felt };
+    });
+  }
+
+  // --- Navio contra navio (SEA_FIGHT_RULES) ---
+
+  /** O que o capitão pode mandar os canhões acertarem, e a parte do outro navio que isso é. */
+  const SEA_AIMS = Object.freeze({ casco: 'hull', velas: 'sails', canhoes: 'guns' });
+
+  /** O bando está no próprio navio, em alto-mar? Carona e navio parado no porto não contam. */
+  function onOwnDeck() { const vg = ensureState().voyage.active; return Boolean(vg && !vg.passage && hasOwnShip()); }
+
+  function foeShip(foeId) {
+    const hull = SEA_FIGHT_RULES.foeHull[actorRankFromScores(getActorAxes(foeId).scores)];
+    return { hull, maxHull: hull, sails: 100, guns: 100, aim: null };
+  }
+
+  /** O navio do bando pode mesmo afundar? Nunca antes de o arco 1 acabar, nem na crise de um arco: ali a história tem o próprio custo. */
+  function shipMaySink() { const v = ensureState(); return arcOneOver() && !(v.arcs && v.arcs.phase); }
+
+  /** Dano de verdade numa parte do navio do bando, com o reforço do casco. Devolve o que saiu. Dentro de transação. */
+  function hitShip(part, n) {
+    const w = ensureState().craft.wear;
+    const before = Number(w[part]);
+    const guard = Math.pow(SHIP_CRAFT.parts.casco.per, shipNow().parts.casco);
+    w[part] = clamp(before - Math.max(1, Math.round(n * guard)), part === 'hull' && !shipMaySink() ? Math.min(before, SEA_FIGHT_RULES.keepHull) : 0, 100);
+    return before - w[part];
+  }
+
+  /** Velas rasgadas andam menos: 1 = inteiro. */
+  function sailSpeed() {
+    const R = SEA_FIGHT_RULES;
+    const w = Number(ensureState().craft.wear.rigging);
+    return w >= R.slowBelow ? 1 : Number((R.slowMin + (1 - R.slowMin) * Math.max(0, w) / R.slowBelow).toFixed(2));
+  }
+
+  /**
+   * A salva dos dois lados, depois que todo mundo agiu. Sem ninguém mandar, os canhões miram o casco; com o capitão neles, acertam o que
+   * ele escolheu, e melhor. @returns {string|null} como a luta acabou, se acabou
+   */
+  function seaExchange(fight, foeRank, fleeing, rnd, told, tx) {
+    const R = SEA_FIGHT_RULES;
+    const sea = fight.sea;
+    const wear = ensureState().craft.wear;
+    const ship = state.meta.shipName;
+    const swing = () => 1 - R.swing + 2 * R.swing * rnd();
+    const say = (key) => SEA_FIGHT_LINES[key].map(x => x.replace('{ship}', ship).replace('{foe}', fighterName(fight.foeId)));
+    const aim = sea.aim;
+    sea.aim = null;
+    if (!fleeing && Number(wear.weapons) > R.mute) {
+      const gunner = crewHas('artilheiro');
+      const shot = (R.ours.base + R.ours.perLevel * shipNow().parts.canhoes) * wear.weapons / 100 * (gunner ? R.ours.gunner : 1) * (aim ? R.aimMult : 1) * swing();
+      const part = SEA_AIMS[aim] || 'hull';
+      sea[part] = Math.max(0, Math.round(sea[part] - shot * (part === 'hull' ? 1 : R.partMult)));
+      wear.weapons = clamp(wear.weapons - R.ours.ownWear * getCrewModifiers().weaponWearMult, 0, 100);
+      if (aim || sea.hull <= 0) told.push({ lines: say(sea.hull <= 0 ? 'yield' : aim), note: 'Navio inimigo: casco ' + sea.hull + ' de ' + sea.maxHull + ', velas ' + sea.sails + '%, canhões ' + sea.guns + '%.' });
+      if (sea.hull <= 0) return 'rendicao';
+    }
+    // Quem corre leva a salva de despedida, a não ser que o outro navio já não tenha vela para seguir.
+    if (sea.guns <= R.mute || (fleeing && sea.sails <= R.tornAt)) return null;
+    const chase = fleeing ? 1 + Math.max(0, sea.sails - Number(wear.rigging)) / 100 : 1;
+    const part = npcPickWeighted(rnd, R.aim);
+    const lost = hitShip(part, R.foeShot[foeRank] * sea.guns / 100 * swing() * chase);
+    if (!lost) { if (part === 'hull') told.push({ lines: say('keel'), note: ship + ': casco por um fio.' }); return null; }
+    if (wear.hull > 0) { told.push({ lines: say(part), note: ship + ': casco ' + Math.round(wear.hull) + '%, velas ' + Math.round(wear.rigging) + '%, canhões ' + Math.round(wear.weapons) + '%.' }); return null; }
+    told.push({ lines: say('sunk'), note: sinkShip('afundou numa luta com ' + fighterName(fight.foeId), fight.foeId, tx) });
+    return 'derrota';
+  }
+
+  /** O navio vai para o fundo: obra, carga e parte do cofre vão junto, e o bando segue de carona. Dentro de transação. @returns {string} nota */
+  function sinkShip(how, foeId, tx) {
+    const v = ensureState();
+    const S = SEA_FIGHT_RULES.sink;
+    const name = state.meta.shipName;
+    const berries = Math.round((Number(state.meta.berries) || 0) * S.pursePct / 100);
+    const cargo = loseHold(1, 'Foi ao fundo com o ' + name, tx);
+    state.meta.berries -= berries;
+    if (v.craft.ships) delete v.craft.ships[name];
+    ['hull', 'rigging', 'weapons'].forEach(k => { v.craft.wear[k] = SEA_FIGHT_RULES.fresh; });
+    voyageNav().coated = false;
+    state.meta.shipName = '';
+    if (v.voyage.active) Object.assign(v.voyage.active, { passage: { work: true, price: 0 }, waterPerDay: 0, foodPerDay: 0, hail: null });
+    moodMove('morale', -S.morale);
+    crewTell('naufragio|' + livingDay(), 'Ninguém fala do ' + name + ' pelo nome. Dizem "o barco", e olham para a água.');
+    safeLedger('NAVIO', name + ' ' + how + '.');
+    recordCauseSafe('SHIP_LOST', name + ' ' + how, livingDay(), ['PLAYER', String(foeId || 'mar')], ['UVP_VOYAGE_ENGINE']);
+    if (tx) tx.queueEvent('SHIP_LOST', { name, foeId: foeId ? String(foeId) : null, how: 'afundado', atSea: true }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+    return name + ' afundou: -' + formatBerries(berries) + (cargo ? ', -' + cargo + ' volumes' : '') + '. O bando segue de carona, no trabalho.';
   }
 
   /**
@@ -1954,6 +2335,7 @@
     getActorVitals,
     resolveTurn,
     exchange,
+    duelAsk,
     roundChoices,
     battleSetting,
     canFace,
@@ -3176,6 +3558,126 @@
   }
 
   /** Perigo de uma rota em palavra, pelos riscos do plano e pelo tempo que já se vê. */
+  /** De quem é o mar de um caminho: a força com mais gente na região do meio. */
+  function seaOwner(path) { return presenceIn(path[Math.floor(path.length / 2)])[0] || null; }
+
+  /** O atalho pedido entre duas ilhas, se ele existir. É da carta, não do dia: o mesmo par de ilhas responde sempre igual. */
+  function shortcutBetween(from, to, path, id) {
+    const S = SEA_ROUTES[id];
+    if (!S || !S.label || (id === 'dono' && !seaOwner(path))) return null;
+    return npcHash32(['atalho', livingSeed(), id].concat([from.code, to.code].sort()).join('|')) % 100 < S.pct ? S : null;
+  }
+
+  /** Os atalhos perigosos até uma ilha, com os dias e o risco de cada um. Só leitura. @returns {Array<{id: string, label: string, hint: string, plan: object}>} */
+  function routesFor(toRef) {
+    const straight = planVoyage(null, toRef);
+    if (!straight.ok || straight.block || !hasOwnShip() || straight.days < SEA_ROUTES.minDays) return [];
+    return ['tempestade', 'recife', 'dono'].map(id => ({ id, label: SEA_ROUTES[id].label, hint: SEA_ROUTES[id].hint, plan: planVoyage(null, toRef, { route: id }) }))
+      .filter(r => r.plan.route === r.id && r.plan.days < straight.days);
+  }
+
+  /** Para quantos dias de mar dá o que está no barril e na despensa. */
+  function provisionDays(waterPerDay, foodPerDay) {
+    const s = state.survivalState || {};
+    return { water: Math.floor((Number(s.water) || 0) / waterPerDay), food: Math.floor((Number(state.meta.supplies) || 0) / foodPerDay) };
+  }
+
+  /** O que já acabou a bordo do próprio navio em alto-mar, em palavras. [] = não falta nada. */
+  function wantsAboard() {
+    const vg = ensureState().voyage.active;
+    if (!vg || vg.passage || !hasOwnShip()) return [];
+    const water = Math.min(Number((state.survivalState || {}).water) || 0, Number.isFinite(vg.waterLeft) ? vg.waterLeft : 100);
+    return [water <= PROVISION_RULES.dry ? 'Sem água' : '', (Number(state.meta.supplies) || 0) <= PROVISION_RULES.dry ? 'Sem comida' : ''].filter(Boolean);
+  }
+
+  /** Remédio no porão, usado em alto-mar: tira um e diz se tinha. Em terra ninguém fica sem curativo. Dentro de transação. */
+  function useMedicine() {
+    if (!onOwnDeck()) return true;
+    if (!holdView().goods.medicine) return false;
+    holdMove('medicine', -1);
+    return true;
+  }
+
+  /** O que o caminho escolhido e o casco cobram num dia de mar. Dentro de transação. @returns {string[]} incidentes */
+  function hardSeaDay(vg, region, cm, wearOf, tx) {
+    const v = ensureState();
+    const day = v.worldSim.day;
+    const S = SEA_ROUTES[vg.route];
+    const out = [];
+    // Quem foi barrado e não respondeu leva a resposta dos outros.
+    if (vg.hail && vg.hail.day < day) {
+      vg.hail = null;
+      out.push('O navio barrado não parou nem correu: uma salva pegou o casco (-' + hitShip('hull', SEA_FIGHT_RULES.hail.ignored) + '%)');
+    }
+    if (vg.route === 'tempestade') {
+      window.UVP_CRAFT_ENGINE.applyWear('hull', wearOf(S.hull));
+      window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(S.rigging));
+      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + S.fatigue, 0, 100);
+      out.push('Por dentro da tempestade (-' + wearOf(S.hull) + '% casco, -' + wearOf(S.rigging) + '% velame)');
+    }
+    if (vg.route === 'recife' && detRand('recife|' + vg.toLocId + '|' + day) * 100 < S.hitPct * (cm ? cm.weatherRiskMult : 1)) out.push('Um recife raspou o casco (-' + hitShip('hull', S.hit) + '%)');
+    if (vg.route === 'dono' && mayHail(vg) && detRand('dono|' + vg.toLocId + '|' + day) * 100 < S.hailPct) out.push(raiseHail(vg, 'dono', region));
+    const L = SEA_FIGHT_RULES.leak;
+    if (v.craft.wear.hull < L.below && !crewHas('carpinteiro')) {
+      const lost = hitShip('hull', L.perDay);
+      if (lost) out.push('O casco faz água (-' + lost + '%)');
+    }
+    if (v.craft.wear.hull <= 0) out.push(sinkShip('afundou em alto-mar', null, tx));
+    return out;
+  }
+
+  /** Barram o navio uma vez por viagem, e nunca no arco 1, na crise de um arco, com o bando preso ou com o capitão de cama, que não teria como responder. */
+  function mayHail(vg) {
+    const inBed = (state.injuries || []).some(i => i && i.target === 'Capitão' && i.cause !== 'COMBAT_MARK' && !i.permanent);
+    return !vg.passage && !vg.hailed && !inBed && shipMaySink() && quietDays();
+  }
+
+  /** Alguém corta a proa. O capitão responde na cena (hailNow, answerHail). Dentro de transação. @returns {string} incidente */
+  function raiseHail(vg, kind, region) {
+    vg.hailed = true;
+    const day = livingDay();
+    const ranks = RAID_RULES.guard[region] || RAID_RULES.guard.calmo;
+    const fac = kind === 'dono' ? seaOwner([region]) || { name: 'quem manda aqui' } : null;
+    const npc = hireFighter('cerco|' + livingSeed() + '|' + day, ranks, fac ? 'Patrulha, a serviço de ' + fac.name : 'Pirata de emboscada', { allowAtSea: true });
+    if (!npc) return '';
+    vg.hail = { kind, npcId: npc.id, day, toll: SEA_FIGHT_RULES.hail.toll[npc.rank] || SEA_FIGHT_RULES.hail.toll.D, fac: fac ? fac.name : '' };
+    return npc.name + ' barrou o navio';
+  }
+
+  /** Quem está barrando o navio agora. null = caminho livre. */
+  function hailNow() {
+    const vg = ensureState().voyage.active;
+    const npc = vg && vg.hail && !vg.passage ? findKnownNpc(vg.hail.npcId) : null;
+    return npc && canFace(npc.id) ? Object.assign({ npc }, vg.hail) : null;
+  }
+
+  function hailLines(key, h) { return SEA_HAIL_LINES[key].map(x => x.split('{foe}').join(h.npc.name).split('{ship}').join(state.meta.shipName).split('{cap}').join(captainDisplayName()).split('{fac}').join(h.fac)); }
+
+  /** Lutar, pagar ou fugir de quem barrou o navio. Fugir depende das velas, não da sorte. */
+  function answerHail(choice) {
+    const h = hailNow();
+    if (!h) return { ok: false, msg: 'Ninguém está no caminho do navio.' };
+    const R = SEA_FIGHT_RULES.hail;
+    if (choice === 'pagar' && Number(state.meta.berries) < h.toll) return { ok: false, msg: h.npc.name + ' quer ' + formatBerries(h.toll) + ', e a bolsa não tem.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    return runTx('Navio barrado: ' + choice, ['UVP_VOYAGE_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_CREW_ENGINE'], (tx) => {
+      const v = ensureState();
+      v.voyage.active.hail = null;
+      if (tx) tx.queueEvent('SHIP_HAILED', { kind: h.kind, how: choice, day: livingDay() }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      if (choice === 'lutar') return Object.assign(openChallenge(h.npc, 'cerco'), { hours: 1, lines: hailLines(h.kind, h).slice(0, 1).concat(captainDisplayName() + ' não paga e não corre. Do outro lado, ' + h.npc.name + ' suspira e manda abrir as portinholas.'), note: 'Combate no mar com ' + h.npc.name + ', rank ' + h.npc.rank + '. O navio também apanha.' });
+      if (choice === 'pagar') {
+        state.meta.berries -= h.toll;
+        const felt = crewFeels({ prudente: 1, orgulhoso: -2, impulsivo: -2 }, 'O capitão pagou para passar.');
+        return { ok: true, hours: 1, lines: hailLines('pagar', h), note: 'Passagem paga: ' + formatBerries(h.toll) + '. ' + felt };
+      }
+      const clean = Number(v.craft.wear.rigging) >= R.fleeRigging;
+      const lost = hitShip(clean ? 'rigging' : 'hull', clean ? R.fleeWear : R.volley);
+      if (v.craft.wear.hull <= 0) return { ok: true, hours: 2, lines: SEA_FIGHT_LINES.sunk.map(x => x.split('{ship}').join(state.meta.shipName)), note: sinkShip('afundou fugindo de ' + h.npc.name, h.npc.id, tx) };
+      return { ok: true, hours: 2, lines: hailLines(clean ? 'fugiu' : 'varado', h), note: clean ? 'Fuga limpa: velas -' + lost + '%.' : 'Com as velas abaixo de ' + R.fleeRigging + '%, a salva pegou: casco -' + lost + '%.' };
+    });
+  }
+
   function dangerWord(weatherPct, ambushPct, rough) {
     const n = weatherPct + ambushPct + (rough ? 15 : 0);
     return n < 35 ? 'Baixo' : n < 60 ? 'Médio' : n < 95 ? 'Alto' : 'Extremo';
@@ -3237,15 +3739,18 @@
     const baseDays = leg.days;
     // Bloqueio de facção numa região do caminho alonga a rota (seção 14.3, BLOQUEIO).
     const blockadeDays = blockadeExtraDays(leg.path, livingDay());
-    const route = opts && opts.route === 'contorno' ? 'contorno' : 'direta';
+    const own = hasOwnShip();
+    const cut = opts && own ? shortcutBetween(from, to, leg.path, opts.route) : null;
+    const route = opts && opts.route === 'contorno' ? 'contorno' : cut ? opts.route : 'direta';
     const detour = route === 'contorno';
-    const straight = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1)));
+    // Vela rasgada anda menos: a conta já sai do porto com ela.
+    const straight = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1) / (own ? sailSpeed() : 1)));
     const detourDays = detour ? Math.max(1, Math.round(straight * NAV_RULES.detourDaysPct / 100)) : 0;
-    const days = straight + detourDays + blockadeDays;
+    const days = (cut ? Math.max(minDays, Math.round(straight * (1 - cut.cut / 100))) : straight) + detourDays + blockadeDays;
     const gear = navGear();
     if (opts && opts.guide) gear.eternal.push(to.code);
-    const weatherRiskPct = Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1) * (detour ? NAV_RULES.detourWeatherMult : 1));
-    const ambushRiskPct = Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1));
+    const weatherRiskPct = Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1) * (detour ? NAV_RULES.detourWeatherMult : 1)) + (cut ? cut.weather : 0);
+    const ambushRiskPct = Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1)) + (cut ? cut.ambush : 0);
     const outlook = seaOutlook(leg.path, days, route);
     const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
@@ -3277,6 +3782,8 @@
       weatherRiskPct,
       ambushRiskPct,
       route,
+      owner: cut && route === 'dono' ? seaOwner(leg.path).name : null,
+      lasts: own ? provisionDays(waterNeeded / days, foodNeeded / days) : null,
       detourDays,
       outlook,
       danger: dangerWord(weatherRiskPct, ambushRiskPct, outlook.rough),
@@ -3351,6 +3858,7 @@
         weatherRiskPct: plan.weatherRiskPct,
         ambushRiskPct: plan.ambushRiskPct,
         route: plan.route,
+        sail0: sailSpeed(),
         driftDays: 0,
         insured: Boolean(withInsurance),
         incidents: [],
@@ -3371,8 +3879,10 @@
       const vg = v.voyage.active;
       const toName = vg.toName || vg.toLocId;
       // Água e comida têm um dono cada (survivalState.water e meta.supplies; UVP_SLICES).
-      if (state.survivalState) state.survivalState.water = clamp((state.survivalState.water || 100) - vg.waterPerDay, 0, 100);
-      if (state.meta) state.meta.supplies = clamp((Number(state.meta.supplies) || 100) - vg.foodPerDay, 0, 100);
+      // Barril vazio não enche sozinho: em alto-mar vale o que sobrou ontem (waterLeft), a não ser que chova.
+      const num = (x, d) => (Number.isFinite(Number(x)) && x !== null ? Number(x) : d);
+      if (state.survivalState) state.survivalState.water = clamp(Math.min(num(state.survivalState.water, 100), num(vg.waterLeft, 100)) - vg.waterPerDay, 0, 100);
+      if (state.meta) state.meta.supplies = clamp(num(state.meta.supplies, 100) - vg.foodPerDay, 0, 100);
       const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
       // Tempo do dia no trecho em que o navio está (frente da região; Navegador e Vigia aliviam).
       const region = voyageRegionNow(vg);
@@ -3399,9 +3909,13 @@
       // Emboscada: risco da rota mais o que a frente esconde (nevoeiro), com o Vigia de olho.
       const aRoll = Math.floor(detRand('va|' + vg.toLocId + '|' + v.worldSim.day) * 100);
       if (aRoll < Math.round(vg.ambushRiskPct + wx.ambushAdd)) {
-        incidents.push('Tentativa de emboscada' + (vg.passage ? '' : ' (-' + wearOf(3) + '% velame)'));
-        if (!vg.passage) window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
+        if (mayHail(vg) && detRand('cerco|' + vg.toLocId + '|' + v.worldSim.day) * 100 < SEA_FIGHT_RULES.hail.pct) incidents.push(raiseHail(vg, 'emboscada', region));
+        else {
+          incidents.push('Tentativa de emboscada' + (vg.passage ? '' : ' (-' + wearOf(3) + '% velame)'));
+          if (!vg.passage) window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
+        }
       }
+      if (!vg.passage) incidents.push(...hardSeaDay(vg, region, cm, wearOf, tx));
       // Tempestade e neblina tiram o navio do rumo: o Navegador e a agulha certa seguram a proa.
       const driftMax = Number(vg.driftDays) || 0;
       if (NAV_RULES.driftPct[wx.kind] && driftMax < NAV_RULES.driftMaxDays) {
@@ -3413,11 +3927,15 @@
           incidents.push('Fora do rumo (+1 dia)');
         }
       }
-      const incident = incidents.join(' · ');
+      if (wantsAboard().length) incidents.push(wantsAboard().join(' e '));
+      const incident = incidents.filter(Boolean).join(' · ');
       if (incident) vg.incidents.push({ day: v.worldSim.day, text: incident, weather: wx.kind, region });
 
       // O dia de mar anda o quanto o tempo deixa (calmaria e tempestade rendem meio dia).
-      vg.daysRemaining = Math.max(0, Number((vg.daysRemaining - wx.speed).toFixed(2)));
+      // Vela que rasgou depois da partida atrasa; a que já saiu rasgada entrou na conta dos dias.
+      const pace = vg.passage ? 1 : Math.min(1, sailSpeed() / (vg.sail0 || 1));
+      vg.daysRemaining = Math.max(0, Number((vg.daysRemaining - wx.speed * pace).toFixed(2)));
+      if (state.survivalState && !vg.passage) vg.waterLeft = state.survivalState.water;
       vg.lastSeaDay = { day: v.worldSim.day, region, weather: wx.kind, advanced: wx.speed };
       if (vg.daysRemaining < 0.05) vg.daysRemaining = 0;
       let msg = `Viagem para ${toName}: ${Math.ceil(vg.daysRemaining)}d restante(s) · ${wx.label}` + (incident ? ' · ' + incident : '');
@@ -3490,6 +4008,7 @@
     priority: 'P2',
     suggestDestinations,
     planVoyage,
+    routesFor,
     startVoyage,
     advanceVoyageDay,
     buyBoat,
@@ -6399,6 +6918,15 @@
     v.voyage.crewFatigue = clamp((Number(v.voyage.crewFatigue) || 0) - (v.voyage.active ? R.seaRest : R.portRest), 0, 100);
     mood.fatigue = v.voyage.crewFatigue;
     if (food <= R.hungerAt) { moodMove('morale', -R.hunger); moodMove('loyalty', -1); }
+    // Preso come da mesma comida.
+    const held = (state.prisonersList || []).filter(p => p && p.npcId).length;
+    if (held) state.meta.supplies = clamp(food - held * PROVISION_RULES.held, 0, 100);
+    const wants = wantsAboard();
+    if (wants.includes('Sem água')) { moodMove('morale', -PROVISION_RULES.morale); moodMove('loyalty', -PROVISION_RULES.loyalty); }
+    if (wants.length) arcsFreeCrew().forEach(m => { m.stamina = clamp((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) - PROVISION_RULES.stamina, 0, 100); });
+    // Ferido em alto-mar gasta remédio; sem remédio, o bando assiste.
+    const ill = onOwnDeck() && livingDay() % PROVISION_RULES.dose === 0 && (state.injuries || []).some(i => i && !i.permanent && (i.target === 'Capitão' || state.crew.some(m => m.name === i.target)));
+    if (ill && !useMedicine()) { moodMove('morale', -1); crewTell('sem-remedio', 'O curativo de hoje é o de ontem, virado do avesso. Acabou o remédio.'); }
     if (v.voyage.crewFatigue >= R.tiredAt) moodMove('morale', -R.tired);
     if (food >= R.fedAt && v.voyage.crewFatigue < R.tiredAt && mood.morale < R.calmTo) moodMove('morale', 1);
     // Barriga cheia e navio em paz desfazem, devagar, a birra com o capitão.
@@ -6767,11 +7295,11 @@
   function stepCrafts(day, tx) {
     const C = ABOARD.craft;
     const notes = [];
-    const has = (id) => (state.crew || []).concat(captainMember() || []).some(m => m && memberWeight(m) > 0 && (memberClass(m).classId === id || (findCrewClass(memberClass(m).subclass) || {}).id === id));
+    const has = crewHas;
     const mood = state.crewMorale;
     if (day % C.everyDays === 0) {
       if (mood && has('cozinheiro') && Number(state.meta.supplies) >= C.cookSupplies && mood.morale < C.cookTo) moodMove('morale', 1);
-      if (has('carpinteiro') && hasOwnShip() && !ensureState().voyage.active && Number(ensureState().craft.wear.hull) < 100) ensureState().craft.wear.hull = clamp(Number(ensureState().craft.wear.hull) + C.patch, 0, 100);
+      if (has('carpinteiro') && hasOwnShip()) patchShip();
     }
     const tired = Number(ensureState().voyage.crewFatigue) >= C.sickAt;
     if (tired && !has('medico') && detRand('febre|' + day) * 100 < C.sickPct) {
@@ -6783,6 +7311,20 @@
       }
     }
     return notes;
+  }
+
+  /** Alguém de pé a bordo, o capitão inclusive, tem este ofício? */
+  function crewHas(id) { return (state.crew || []).concat(captainMember() || []).some(m => m && memberWeight(m) > 0 && (memberClass(m).classId === id || (findCrewClass(memberClass(m).subclass) || {}).id === id)); }
+
+  /** O carpinteiro remenda a parte pior: em terra, até ficar inteira; no mar, com o que tem, só até dar para chegar. Dentro de transação. */
+  function patchShip() {
+    const P = SEA_FIGHT_RULES.patch;
+    const w = ensureState().craft.wear;
+    const sea = Boolean(ensureState().voyage.active);
+    if (sea && !onOwnDeck()) return;
+    const part = ['hull', 'rigging', 'weapons'].sort((a, b) => w[a] - w[b])[0];
+    const top = sea ? P.seaTo : 100;
+    if (w[part] < top) w[part] = Math.min(top, Number(w[part]) + (sea ? P.sea : P.port));
   }
 
   /** Um dia da vida a bordo. Dentro da transação do relógio. */
@@ -8472,6 +9014,45 @@
   }
 
   /** Convites do porto e do mar para esta cena: o que não espera, mais um assunto por vez. sign é o que se vê antes de escolher. Só leitura. */
+  /** O navio foi barrado: três saídas, e nenhuma de graça. */
+  function seaOffers(op, cap) {
+    const h = hailNow();
+    if (!h) return [];
+    const o = { first: true, rest: 1, rumo: 'Navio barrado', signTitle: 'Uma vela no caminho', sign: hailLines(h.kind, h)[npcHash32(h.npcId) % SEA_HAIL_LINES[h.kind].length] };
+    const list = [op('cerco', 'cerco-lutar', 'cerco', 'lutar', Object.assign({ label: `Abrir as portinholas e lutar com ${h.npc.name}`, prioridade: 'O que é do outro navio', risco: 'Navio também afunda', preco: 'Casco, velas e canhões', outcome: `${cap} manda virar de lado.` }, o))];
+    if (Number(state.meta.berries) >= h.toll) list.push(op('cerco', 'cerco-pagar', 'cerco', 'pagar', Object.assign({ label: `Pagar ${formatBerries(h.toll)} para passar`, prioridade: 'Ninguém se machuca', risco: 'Quem paga uma vez fica conhecido', preco: formatBerries(h.toll), outcome: `${cap} manda buscar a bolsa.` }, o)));
+    const fast = Number(ensureState().craft.wear.rigging) >= SEA_FIGHT_RULES.hail.fleeRigging;
+    list.push(op('cerco', 'cerco-fugir', 'cerco', 'fugir', Object.assign({ label: 'Soltar todas as velas e correr', prioridade: 'Chegar', risco: fast ? 'As velas dão conta' : 'Com essas velas, vai ter salva nas costas', preco: 'Um pouco do navio', outcome: `${cap} grita para soltar tudo.` }, o)));
+    return list;
+  }
+
+  /** O saque de um navio e quem caiu: escolhas de depois da luta. */
+  function foeOffers(op, cap) {
+    const list = [];
+    const s = spoilsNow();
+    if (s && !s.pick) {
+      const o = { first: true, rest: 1, rumo: 'Saque', signTitle: 'Porão aberto', sign: spoilsLines('ask')[npcHash32(s.npcId) % 2] };
+      const say = { comida: ['Levar comida, água e remédio', 'Encher a despensa'], carga: ['Levar o aço e a pólvora', 'O que se vende e o que se usa'], cofre: ['Levar o cofre', 'Dinheiro na mão'] };
+      spoilsChoices(s).forEach(c => list.push(op('saque', 'saque-' + c.id, 'saque', c.id, Object.assign({ label: say[c.id][0], prioridade: say[c.id][1], risco: 'O resto vai para o fundo', preco: c.what, outcome: `${cap} aponta, e o bando carrega.` }, o))));
+    } else if (s) {
+      const o = { first: true, rest: 1, rumo: 'Divisão', signTitle: 'A divisão', sign: spoilsLines('divide')[npcHash32(s.npcId) % 2] };
+      [['igual', 'Dividir em partes iguais', 'Um bando contente', 'Metade fica com cada um, não com o navio'], ['navio', 'Guardar tudo para o navio', 'Porão e cofre cheios', 'O bando trabalhou de graça'], ['lutou', 'Dar mais a quem mais lutou', 'Coragem que se paga', 'Quem ficou atrás não esquece']]
+        .forEach(([id, label, prioridade, risco]) => list.push(op('divisao', 'divisao-' + id, 'divisao', id, Object.assign({ label, prioridade, risco, preco: 'O que cada um acha do capitão', outcome: `${cap} chama todo mundo.` }, o))));
+    }
+    const b = beatenNow();
+    if (!b) return list;
+    const n = b.npc.name;
+    const o = { first: true, rest: 1, rumo: 'Quem caiu', signTitle: 'Depois da luta', sign: fateLines('ask', n)[npcHash32(b.npcId) % 2] };
+    const say = {
+      soltar: { label: `Soltar ${n}`, prioridade: 'Um inimigo a menos, talvez', risco: 'Voltar a ver essa pessoa', preco: 'Parte do bando acha fraqueza' },
+      prender: { label: `Prender ${n} no porão`, prioridade: 'Decidir com calma', risco: b.side === 'marinha' ? 'A Marinha vem buscar os seus' : 'Preso procura saída', preco: 'Uma boca a mais' },
+      recrutar: { label: `Chamar ${n} para o bando`, prioridade: 'Quem luta assim faz falta', risco: 'Dormir perto de quem bateu em todo mundo', preco: 'Uma prova antes de embarcar' },
+      entregar: { label: `Entregar ${n} à Marinha`, prioridade: 'A recompensa do cartaz', risco: 'Outros piratas vão saber', preco: 'O que o bando acha disso' }
+    };
+    fateChoices(b).forEach(id => list.push(op('derrotado', 'derrotado-' + id, 'derrotado', id, Object.assign({ outcome: `${cap} decide.` }, say[id], o))));
+    return list;
+  }
+
   function portOffers(scene) {
     const cap = captainDisplayName();
     const urgent = [];
@@ -8485,6 +9066,7 @@
       if (!yard) urgent.push(op('navio-novo', 'navio-vender', 'navio', 'vender', Object.assign({ label: `Vender o ${offer.name} a quem não pergunta`, prioridade: 'Dinheiro na mão', risco: 'Outro desses demora a aparecer', preco: 'O navio que podia ter sido', outcome: `${cap} manda procurar comprador.` }, o)));
       urgent.push(op('navio-novo', 'navio-largar', 'navio', 'largar', Object.assign({ label: `Ficar com o ${state.meta.shipName}`, prioridade: 'Casa é casa', risco: 'Outro desses demora a aparecer', preco: 'Nada hoje', outcome: `${cap} balança a cabeça.` }, o)));
     }
+    urgent.push(...seaOffers(op, cap), ...foeOffers(op, cap));
     const close = dealToClose();
     if (close) urgent.push(op('entrega', 'entrega', 'entrega', '', { first: true, rest: 1, label: `Entregar o que ${close.deal.who} espera`, rumo: 'Palavra dada', prioridade: 'O pagamento combinado', risco: 'Nenhum, se estiver tudo ali', preco: 'O que foi prometido', outcome: `${cap} procura quem combinou a entrega.` }));
     const thief = thiefHere();
@@ -8494,6 +9076,12 @@
       const o = { first: true, rest: 6, rumo: 'Uma arma com história', signTitle: 'O bando repara', sign: `A arma na mão de ${cap} já passou por briga demais para continuar sendo só uma arma. Alguém do bando pergunta se ela não vai ter nome.`, prioridade: 'O nome fica', preco: 'Virar assunto', risco: 'Arma com nome atrai mão leve' };
       vet.names.forEach((n, i) => urgent.push(op('batismo', 'batismo-' + i, 'batismo', n, Object.assign({}, o, { label: `Chamar a arma de ${n}`, outcome: `${cap} olha para a lâmina, para o cabo e para o bando.` }))));
       urgent.push(op('batismo', 'batismo-nao', 'batismo', '', Object.assign({}, o, { label: 'Deixar a arma sem nome', prioridade: 'Ferro é ferro', risco: 'Nenhum', outcome: `${cap} dá de ombros.` })));
+    }
+    const duel = challengerHere();
+    if (duel) {
+      const o = { rest: 3, rumo: 'Duelo', signTitle: 'Um desafio', sign: duel.sign };
+      urgent.push(op('duelo', 'duelo-aceitar', 'duelo', 'aceitar', Object.assign({ label: `Aceitar o duelo com ${duel.npc.name}`, prioridade: 'Só os dois, e a palavra de cada um', risco: 'O bando fica de fora, aconteça o que acontecer', preco: 'Chamar ajuda ou correr mancha o nome', outcome: `${cap} aceita.` }, o)));
+      urgent.push(op('duelo', 'duelo-recusar', 'duelo', 'recusar', Object.assign({ label: `Recusar o duelo com ${duel.npc.name}`, prioridade: 'Ninguém se machuca hoje', risco: 'Vão falar, e parte do bando também', preco: 'Um pouco do nome', outcome: `${cap} balança a cabeça.` }, o)));
     }
     const groups = [];
     const deal = dealHere();
@@ -8527,6 +9115,11 @@
     if (ea.act === 'entrega') return closeDeal();
     if (ea.act === 'ladrao') return chaseThief();
     if (ea.act === 'batismo') return nameWeapon(ea.choice);
+    if (ea.act === 'duelo') return answerDuel(ea.choice);
+    if (ea.act === 'cerco') return answerHail(ea.choice);
+    if (ea.act === 'derrotado') return decideFate(ea.choice);
+    if (ea.act === 'saque') return pickSpoils(ea.choice);
+    if (ea.act === 'divisao') return shareSpoils(ea.choice);
     if (ea.act === 'trato') return takeDeal();
     if (ea.act === 'fera') return ea.choice === 'estudar' ? studyBeast() : huntBeast();
     if (ea.act === 'mesa') return playTable(ea.choice);

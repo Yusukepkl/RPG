@@ -297,6 +297,41 @@ function fightDetailsHtml(f) {
   return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${foeElement}${order}${place}`;
 }
 
+/** Os dois navios lado a lado e o que o capitão pode mandar além do próprio golpe: um duelo, ou os canhões. */
+function fightOrdersHtml(f, live) {
+  if (!live) return '';
+  const E = window.UVP_COMBAT_RESOLVER;
+  const sea = live.sea;
+  const wear = state.enginesV6.craft.wear;
+  const btn = (cmd, label) => `<button type="button" data-fight-order="${cmd}" class="${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">${label}</button>`;
+  const parts = (hull, sails, guns) => `casco <strong class="${hull < 30 ? 'text-rose-200' : 'text-slate-100'}">${Math.round(hull)}%</strong>, velas <strong class="${sails < 30 ? 'text-rose-200' : 'text-slate-100'}">${Math.round(sails)}%</strong>, canhões <strong class="${guns < 30 ? 'text-rose-200' : 'text-slate-100'}">${Math.round(guns)}%</strong>`;
+  const ask = E.duelAsk(live.foeId);
+  const seaHtml = sea ? `<div id="cena-luta-navios" class="text-xs text-slate-300 space-y-1.5">
+      <p>${esc(state.meta.shipName)}: ${parts(wear.hull, wear.rigging, wear.weapons)}.</p>
+      <p>Navio de ${esc(f.enemy)}: ${parts(sea.hull / sea.maxHull * 100, sea.sails, sea.guns)}.</p>
+      <p>Gastar a vez do capitão nos canhões. Mirar em:</p>
+      <div class="flex flex-wrap gap-1.5">${btn('casco', 'Casco')}${btn('velas', 'Velas')}${btn('canhoes', 'Canhões')}</div>
+    </div>` : '';
+  const duel = ask.why ? '' : `<div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-300">${btn('duelo', 'Propor um duelo')}<span id="cena-luta-duelo">Força ${ask.force} de ${COMBAT_ROUND.needs}: ${ask.ok ? 'vai aceitar' : 'vai recusar'}.</span></div>`;
+  return seaHtml + duel;
+}
+
+/** O capitão manda nos canhões ou propõe o duelo: é a vez dele na rodada, como qualquer outra escolha. */
+function sendFightOrder(cmd) {
+  const live = state.enginesV6.combat.fight;
+  const shown = state.currentScene;
+  if (!live || !shown) return;
+  const cap = state.meta.captainName || 'O capitão';
+  const foe = (shown.combatState && shown.combatState.enemy) || 'o inimigo';
+  const num = state.meta.sceneNumber;
+  const duel = cmd === 'duelo';
+  const where = { casco: 'no casco', velas: 'nas velas', canhoes: 'nos canhões' }[cmd];
+  playAndShowScene(duel ? 'Propor um duelo a ' + foe : 'Mandar os canhões ' + where, duel ? cap + ' levanta a mão e pede espaço.' : cap + ' corre até a bateria e aponta com o braço.', {
+    engineAction: { type: 'combat_talk', talk: duel ? 'duelo' : 'canhoes', aim: duel ? undefined : cmd, defenderId: live.foeId, defenderName: foe },
+    expectedSceneNumber: num, idempotencyKey: 'ui-fight-' + num + '-' + cmd
+  });
+}
+
 /** Placar da luta: a vida dos dois lados, o que a última troca tirou de cada um e o que pesa na próxima (fightDetailsHtml). */
 function fightCardHtml(f) {
   const bar = (name, hp, max, lost, color) => {
@@ -316,6 +351,7 @@ function fightCardHtml(f) {
     ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
     ${dying ? `<div id="cena-luta-risco" class="text-xs font-bold text-rose-200">${esc(dying.name)} pode morrer aqui. ${dying.left > 1 ? `Dá tempo de tirar dali: ${dying.left} rodadas.` : 'É agora ou nunca.'}</div>` : ''}
     ${fightDetailsHtml(f)}
+    ${fightOrdersHtml(f, live)}
   </div>`;
 }
 
@@ -879,6 +915,7 @@ function renderJogar() {
       }
     });
   });
+  el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
   document.getElementById('btn-submit-free-move').onclick = () => {
     const input = document.getElementById('free-move-input');
     const move = window.UVP_NARRATIVE_ENGINE.readFreeMove(input.value);
@@ -4295,6 +4332,21 @@ function atlasRegionCardHtml(region) {
     </div>`;
 }
 
+/** Atalhos perigosos e o que o porão aguenta até a ilha: escolhidos antes de zarpar (UVP_VOYAGE_ENGINE.routesFor). */
+function seaRisksHtml(isl, chosen) {
+  const list = window.UVP_VOYAGE_ENGINE.routesFor(isl.code);
+  const days = (n) => n + (n === 1 ? ' dia' : ' dias');
+  const short = !chosen.lasts ? '' : [['água', chosen.lasts.water], ['comida', chosen.lasts.food]].filter(([, n]) => n < chosen.days).map(([what, n]) => `${what} para ${days(n)}`).join(' e ');
+  const row = ({ id, label, hint, plan }) => {
+    const on = chosen.route === id;
+    return `<button type="button" data-route="${on ? 'direta' : id}" aria-pressed="${on}" class="w-full text-left px-3 py-2 rounded border ${on ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-slate-950 border-slate-700 text-slate-300'}">
+          <span class="block font-semibold">${esc(label)}</span>
+          <span class="block text-[11px]">${days(plan.days)} · perigo ${esc(plan.danger.toLowerCase())}${plan.owner ? ' · ' + esc(plan.owner) : ''}. ${esc(hint)}</span>
+        </button>`;
+  };
+  return `${list.length ? `<div id="map-shortcuts" class="space-y-1.5"><p class="text-slate-400">Atalhos perigosos</p>${list.map(row).join('')}</div>` : ''}${short ? `<p id="map-provisions" class="text-rose-200">A viagem leva ${days(chosen.days)}, e a bordo tem ${short}.</p>` : ''}`;
+}
+
 /** Rota até a ilha escolhida: direta ou contorno, dias, perigo, tempo no caminho e o que impede. */
 function atlasRouteHtml(isl) {
   const E = window.UVP_VOYAGE_ENGINE;
@@ -4311,9 +4363,9 @@ function atlasRouteHtml(isl) {
       </div>`;
   }
   const around = hasOwnShip(state) ? E.planVoyage(null, isl.code, { route: 'contorno' }) : null;
-  const chosen = around && around.ok && atlasSvgState.route === 'contorno' ? around : straight;
+  const chosen = around && around.ok && atlasSvgState.route === 'contorno' ? around : E.planVoyage(null, isl.code, { route: atlasSvgState.route });
   const option = (p, id, label) => {
-    const on = chosen === p;
+    const on = chosen.route === p.route;
     return `<button type="button" data-route="${id}" aria-pressed="${on}" class="text-left px-3 py-2 rounded border ${on ? 'bg-amber-500/20 border-amber-400 text-amber-100' : 'bg-slate-950 border-slate-700 text-slate-300'}">
           <span class="block font-semibold">${label}</span>
           <span class="block text-[11px] tabular-nums">${p.days} ${p.days === 1 ? 'dia' : 'dias'} · perigo ${esc(p.danger.toLowerCase())}</span>
@@ -4323,6 +4375,7 @@ function atlasRouteHtml(isl) {
   return `
       <div class="grid grid-cols-2 gap-2">${option(straight, 'direta', hasOwnShip(state) ? 'Rota direta' : 'De passagem')}${around && around.ok ? option(around, 'contorno', 'Contornar o mau tempo') : ''}</div>
       <p class="text-slate-300"><strong class="text-slate-400">No caminho:</strong> ${seen.map(d => `<span class="tabular-nums">dia ${d.day}</span> <span class="${d.bad || d.slow ? 'text-rose-300' : ''}">${esc(d.label)}</span>`).join(', ')}${chosen.outlook.lateDays ? `. Deve atrasar ${chosen.outlook.lateDays} ${chosen.outlook.lateDays === 1 ? 'dia' : 'dias'}` : ''}.</p>
+      ${seaRisksHtml(isl, chosen)}
       ${hasOwnShip(state)
     ? `<button type="button" id="map-sail" class="w-full ${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">Zarpar para ${esc(isl.name)}</button>`
     : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na aba Jogar.</p>'}`;
