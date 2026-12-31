@@ -289,10 +289,12 @@ export function gerar({ darCodigos = false } = {}) {
   const contagem = Object.fromEntries(Object.entries(d.colecoes).map(([k, v]) => [k, v.length]));
   const aviso = '// Gerado por scripts/codex/gerar-codex-json.mjs a partir de docs/lore/codex. Não edite à mão: edite o códex e rode npm run codex.\n';
   // JSON.parse de um texto: o Safari lê bem mais rápido do que o mesmo dado escrito como objeto.
-  const js = aviso + `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(JSON.parse(${JSON.stringify(base)}), { versao: 4, hash: '${hash}' }));\n`;
+  // O texto vai entre aspas simples: assim as aspas duplas do JSON não precisam de barra, e a primeira tela fica bem menor.
+  const comoTexto = (json) => `'${json.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
+  const js = aviso + `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(JSON.parse(${comoTexto(base)}), { versao: 4, hash: '${hash}' }));\n`;
   const jsTextos = aviso + `window.UVP_CODEX_TEXTOS = Object.freeze(${leitura});\n`;
   const pasta = { 'textos.js': jsTextos };
-  for (const [nome, p] of Object.entries(pacotes)) pasta[nome + '.js'] = aviso + `window.${PACOTES[nome].janela} = JSON.parse(${JSON.stringify(JSON.stringify({ hash, ...p }))});\n`;
+  for (const [nome, p] of Object.entries(pacotes)) pasta[nome + '.js'] = aviso + `window.${PACOTES[nome].janela} = JSON.parse(${comoTexto(JSON.stringify({ hash, ...p }))});\n`;
   const relatorio = {
     pessoas: pessoas.relatorio, faccoes: faccoes.relatorio.faccoes, tripulacoes: faccoes.relatorio.tripulacoes,
     marcos: eventos.relatorio.marcos, eventos: eventos.relatorio.eventos, misterios: misterios.relatorio,
