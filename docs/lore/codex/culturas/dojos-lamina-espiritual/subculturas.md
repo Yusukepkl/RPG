@@ -73,8 +73,8 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Conflitos:** Desconfiança mútua entre grupos pequenos e receio de serem vigiados pelas divisões.
 **Fonte:** bleach.fandom.com/wiki/Fullbringer
 
-## DOJ-SUB-casa-kuchiki-shihouin — Grandes Casas Kuchiki e Shihouin
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Grandes Casas Kuchiki e Shihouin · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
+## DOJ-SUB-casa-kuchiki-shihouin — Grandes Casas Kanzaki e Shirasaka
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Grandes Casas Kanzaki e Shirasaka · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Conselhos de linhagem nobre que dividem protocolo, arquivos e segurança dos portões altos.
 **Costumes:** Servir chá na temperatura exata, preservar árvores de cerejeira e nunca quebrar o lacre de pergaminho sem testemunha.
 **Crenças:** Dever hereditário de servir de exemplo firme mesmo quando a própria emoção pesa no peito.

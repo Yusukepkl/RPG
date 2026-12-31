@@ -53,7 +53,7 @@ Rank: — · Região: West Blue · Papel: Dono de clube noturno e de metade dos 
 - "Trazer bota suja e briga pro meu salão sai caro. Rapazes, mostrem ao visitante o lado mais fundo do cais."
 <!-- dados: {"_col":"NPC_BANK","_ord":152,"id":"CAN-OSWALD-COBBLEPOT-PINGUIM","name":"Gastão Borba","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"chefe do crime","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue","crime"]} -->
 
-## CAN-JIM-GORDON — Jim Gordon
+## CAN-JIM-GORDON — Gaspar Godinho
 `obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
 **Aparência:** Humano de meia-idade e ombros cansados, pele clara avermelhada de garoa, barba curta grisalha, óculos de aro fino de ferro, chapéu de feltro escuro encharcado e capa impermeável cinza sobre farda simples sem medalhas.
 **Raça:** Humano dos Portos
@@ -65,7 +65,7 @@ Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
 **Trato:** Desconhecido: cauteloso até ver fatos. Aliado: divide pistas com discrição. Inimigo: não recua mesmo sozinho.
 - "Se tem prova de contrabando no armazém quatro, deixa na minha mesa. Boato sem papel não segura ninguém preso."
 - "Metade do cais está comprada, mas eu ainda tenho crachá. Abaixa essa arma antes que piore."
-<!-- dados: {"_col":"NPC_BANK","_ord":153,"id":"CAN-JIM-GORDON","name":"Jim Gordon","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"O único guarda honesto do porto.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":153,"id":"CAN-JIM-GORDON","name":"Gaspar Godinho","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"O único guarda honesto do porto.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-HARLEY-QUINN — Gina Varga
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
@@ -205,7 +205,7 @@ ID: a definir; 68 anos; Acendedor de lampiões; Ilha do Gasômetro (West Blue); 
 **Segredo/Laço:** Sabe quais telhados têm vigílias à noite, mas nunca olha para cima; avô de Mário Reis.
 **Costume:** Leva apito de latão no colete e cheira a válvula antes de riscar fósforo.
 **Pedido/Sem ajuda:** Pavios e chaves de registro; dois quarteirões ficam no escuro e viram ponto de assalto.
-**Marco 2 (Noite das risadas no Gasômetro):** Lidera a troca das válvulas com apoio de Gordon.
+**Marco 2 (Noite das risadas no Gasômetro):** Lidera a troca das válvulas com apoio de Godinho.
 - "Rua escura no West Blue tem dono rápido, capitão. Deixa eu acender esse poste primeiro."
 - "Se sentir cheiro doce perto do cano de gás, corre sem acender cigarro."
 **Papel:** Acendedor de lampiões; quer manter a avenida clara até aposentar.
@@ -334,7 +334,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Voz:** Fala rápida e seca que arruma mapa, maré e mentira em fila sem perder o humor ácido.
 **Gesto:** Desdobra um mapa de bolso tirado do cano da bota e risca um porto com a ponta da unha.
 **Objetivo:** Segurar os parceiros vivos e um quarteirão na frente de qualquer tocaia dos cartéis.
-**Laços:** Jim Gordon (pai) e Ricardo Montenegro (que divide plano com ela).
+**Laços:** Gaspar Godinho (pai) e Ricardo Montenegro (que divide plano com ela).
 **Aparência:** Mulher baixa de pele parda clara e queixo fino, trança preta comprida presa com elástico de pano, colete de brim verde-oliva com bolsos de lupa e mapa dobrado no cano da bota.
 **Raça:** Humano dos Portos
 **Fonte:** criação do jogo
@@ -418,7 +418,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Voz:** Troca discurso sério de promotor por risada seca e deixa a sorte escolher quem sai preso.
 **Gesto:** Roda um dado de chumbo gasto entre o indicador e o polegar antes de responder sim ou não.
 **Objetivo:** Mostrar pro cais inteiro que lei sem aposta dura não segura barco nenhum.
-**Laços:** Jim Gordon e Ricardo Montenegro (velhos amigos de outro tempo).
+**Laços:** Gaspar Godinho e Ricardo Montenegro (velhos amigos de outro tempo).
 **Aparência:** Homem encorpado de pele morena avermelhada, cabelo grisalho curto com falha numa sobrancelha, queixo quadrado, terno marrom-escuro bem cortado com lenço dourado no bolso e dado de chumbo gasto na mão.
 **Raça:** Humano dos Portos
 **Fonte:** criação do jogo
@@ -530,7 +530,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Voz:** Resmungo desconfiado de tipógrafo sem sono que enxerga maracutaia até no peso do pão vendido no cais.
 **Gesto:** Puxa o lenço xadrez até a ponta do queixo e bate com o nó do dedo numa pilha de recibos amarelados.
 **Objetivo:** Publicar o nome de cada juiz e comerciante comprado da Ilha dos Tribunais antes que o dinheiro feche a boca da próxima testemunha.
-**Laços:** Jim Gordon e escreventes teimosos da Guarda Honesta do Porto.
+**Laços:** Gaspar Godinho e escreventes teimosos da Guarda Honesta do Porto.
 **Aparência:** Homem baixo e encorpado de pele amarelada, cabelos grisalhos em corte reto, nariz torto de briga antiga, avental comprido de tipógrafo sobre camisa de flanela listrada azul e cinza, lenço xadrez no pescoço e bolsa transversal de couro marrom cheia de recibos.
 **Raça:** Humano dos Portos
 **Fonte:** criação do jogo

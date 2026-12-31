@@ -29,7 +29,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Oficinas financiadas por governos temerosos ergueram autômatos blindados caçadores de traço genético.
 **Guerras e viradas:** Patrulhas invadiram portos mistos obrigando dezenas de civis a descer para os túneis Morlock.
 **Quedas e cicatrizes:** Bairros inteiros foram queimados deixando cicatrizes em inocentes sem dom nenhum.
-**Figuras marcantes:** Ciclope, Tempestade, Bento Arruda e líderes Morlock.
+**Figuras marcantes:** Arnaldo Bastos, Tempestade, Bento Arruda e líderes Morlock.
 **Legado hoje:** O medo dessas máquinas de ferro segue aceso em cada vigília costeira.
 **Fonte:** x-men.fandom.com/wiki/Sentinels
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje escolas, túneis Morlock, Madripoor e o norte frio mantêm redes silenciosas de passagem segura.
 **Guerras e viradas:** Jovens continuam despertando sem aviso em vilas comuns pedindo escolta discreta até portos calmos.
 **Quedas e cicatrizes:** Nenhuma frota controla todas as correntes que ligam os atóis.
-**Figuras marcantes:** Tempestade, Logan, Catarina Prado, Teodoro Pimenta e Estela Peixoto.
+**Figuras marcantes:** Tempestade, Bento Arruda, Catarina Prado, Teodoro Pimenta e Estela Peixoto.
 **Legado hoje:** Cada capitão que aporta escolhe entre entregar nomes, lucrar ou apenas abrir passagem.
 **Fonte:** x-men.fandom.com/wiki/X-Men

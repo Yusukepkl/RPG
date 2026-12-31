@@ -3096,7 +3096,7 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Félix Palheta man
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **East Blue** · faixa E–C · tradição: Corsários dos Mares Indomáveis (One Piece)  
-Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansão. Depois, o plano falha, Kuro some, o garoto mentiroso parte num bando e Kaya ganha a caravela de proa de carneiro pra dar.  
+Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pela mansão. Depois, o plano falha, Osvaldo Pena some, o garoto mentiroso parte num bando e Kaya ganha a caravela de proa de carneiro pra dar.  
 
 **Aparência.** Duas ladeiras estreitas de pedra branca são a única subida da praia até uma vila quieta de cercas baixas e uma mansão cercada de grade no topo. O vento cheira a capim seco e chá de hortelã, e os pescadores falam baixo pra não acordar quem dorme depois do almoço.
 
@@ -3110,7 +3110,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 2. **Merry**, administrador da mansão. Quer manter os bens da família inteiros até a moça completar maioridade. Segredo: descobriu um rascunho de testamento com a assinatura tremida demais e trancou a cópia na gaveta.
 3. **Cebolinha**, garoto vigia da praça (9 anos). Quer virar capitão de verdade junto com o mentiroso da vila. Segredo: viu um homem de óculos deslizando a arma na praia norte quando todo mundo achava que ele tava na cozinha.
 
-**Com poder.** **Kuro (obra: One Piece)** · Combatente/Lutador · Nenhuma (técnica física pura de velocidade e lâminas) · rank C. Vive disfarçado de mordomo educado; odeia barulho, plano malfeito e qualquer forasteiro que faça perguntas demais na ladeira.
+**Com poder.** **Osvaldo Pena (obra: One Piece)** · Combatente/Lutador · Nenhuma (técnica física pura de velocidade e lâminas) · rank C. Vive disfarçado de mordomo educado; odeia barulho, plano malfeito e qualquer forasteiro que faça perguntas demais na ladeira.
 
 **Conflito.** Barcos desconhecidos rondam a costa norte à noite esperando um sinal da mansão pra invadir a vila de madrugada. Avisar a vila de cara ninguém acredita sem prova; vigiar a ladeira à noite coloca a tripulação cara a cara com lâminas no escuro.
 
@@ -3209,7 +3209,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 2. **Samuel**, carpinteiro de canoa. Quer construir uma casa de pedra pro filho que ainda não sabe controlar a temperatura das mãos. Segredo: fez um acordo com um contrabandista pra trocar madeira boa por documentos falsos.
 3. **Beto**, pescador de rede. Quer casar com a filha do ferreiro da ilha vizinha. Segredo: falou demais numa taverna bêbado e deixou escapar que o atol esconde gente "estranha".
 
-**Com poder.** **Jubileu (obra: X-Men / Marvel)** · Combatente/Lutador · Fator Mutante (estágio 1, faíscas explosivas) · rank D. Garota de rua que chegou de carona num mercante; solta clarões que cegam e queimam de perto, mas ainda perde o controle quando fica encurralada.
+**Com poder.** **Jussara Lima (obra: X-Men / Marvel)** · Combatente/Lutador · Fator Mutante (estágio 1, faíscas explosivas) · rank D. Garota de rua que chegou de carona num mercante; solta clarões que cegam e queimam de perto, mas ainda perde o controle quando fica encurralada.
 
 **Conflito.** Dois olheiros pagos de fora desembarcaram fingindo ser compradores de peixe e estão oferecendo recompensa em prata pra quem entregar qualquer jovem com marca de gene desperto. Expulsar na força pode trazer navio de caçadores depois; esconder os jovens exige tirar gente da ilha ainda esta noite.
 

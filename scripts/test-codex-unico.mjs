@@ -121,8 +121,8 @@ await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de c
   const ilha = g(`UVP_CODEX_UNICO.obter('EB-001')`);
   assert.equal(ilha.colecao, 'ALL_ISLANDS');
   assert.equal(ilha.dados.code, 'EB-001');
-  assert.match(g(`UVP_CODEX_UNICO.loreDe('EB-001')`), /Atlas \(lore nova\)/);
-  assert.match(g(`UVP_CODEX_UNICO.loreDe('CAN-SANJI')`), /Voz \(lore nova\)/);
+  assert.ok(g(`UVP_CODEX_UNICO.loreDe('EB-001')`).length > 40 && !/lore nova|One Piece/.test(g(`UVP_CODEX_UNICO.loreDe('EB-001')`)), 'lore da ilha sem marca de autor');
+  assert.match(g(`UVP_CODEX_UNICO.loreDe('CAN-SANJI')`), /\*\*Voz:\*\*/);
   assert.equal(g(`UVP_CODEX_UNICO.loreDe('EB-351')`).includes('secretHook'), false, 'loreDe não traz mestre');
 });
 

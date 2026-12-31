@@ -11,7 +11,7 @@
 
 ## fruta-uo-uo-no-mi-modelo-seiryu — Fruta do Peixe, Modelo Seiryu
 `original: sim · tipo: Zoan Mítica · tier: SSS · preço: 4600000000 · coleção: FRUITS_CATALOG`
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":10,"name":"Fruta do Peixe, Modelo Seiryu","type":"Zoan Mítica","tier":"SSS","origin":"Canônica","owner":"Kaido (usuário original)","status":"Com usuário","bmPrice":4600000000,"rarity":"Quase única"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":10,"name":"Fruta do Peixe, Modelo Seiryu","type":"Zoan Mítica","tier":"SSS","origin":"Canônica","owner":"Daiki Takemura (usuário original)","status":"Com usuário","bmPrice":4600000000,"rarity":"Quase única"} -->
 
 ## fruta-tatsu-tatsu-no-mi-modelo-quimera-abissal — Fruta do Dragão, Modelo Quimera Abissal
 `original: sim · tipo: Zoan Mítica · tier: SSS · preço: 4900000000 · coleção: FRUITS_CATALOG`

@@ -55,7 +55,7 @@ jornada (seções 2.1.1 e 4).
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
 | Félix Palheta | Capitão/Carismático | Akuma Paramecia (est. 2) | C | East Blue | Palhaço pirata barulhento que domina vilas costeiras. |
-| Kuro | Combatente/Lutador | — | C | East Blue | Ex-pirata escondido como mordomo, planejando um golpe. |
+| Osvaldo Pena | Combatente/Lutador | — | C | East Blue | Ex-pirata escondido como mordomo, planejando um golpe. |
 | Baltazar Ferro | Capitão/Brutamontes | — | C | East Blue | Frota grande, coragem pequena; arma até os dentes. |
 | Ramiro Salema | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue. |
 | Berenice Lacerda | Combatente/Espadachim | Haki (est. 1) | C | Grand Line (entrada) | Sargento que caça espadas famosas das mãos erradas. |
@@ -166,7 +166,7 @@ Soul Society: o "outro lado" é um mistério religioso, não um lugar visitável
 | Kengo Shirai | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
 | Makoto Sano | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
 | Saki Murata | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
-| Rukia Kuchiki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
+| Sayuri Kanzaki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
 | Riku Narita | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
 | Renya Komatsu | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grand Line | O capitão mais jovem; dragão de gelo. |
 | Reika Mochizuki | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grand Line | A mais rápida; vive disfarçada de gato. |
@@ -282,16 +282,16 @@ Atóis onde o gene desperta. Um dom por personagem, como na obra.
 
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
-| Jubileu | Combatente/Lutador | Fator Mutante (est. 1, fogos) | D | East Blue | Garota de rua que solta faíscas coloridas. |
+| Jussara Lima | Combatente/Lutador | Fator Mutante (est. 1, fogos) | D | East Blue | Garota de rua que solta faíscas coloridas. |
 | Catarina Prado | Vigia/Infiltrador | Fator Mutante (est. 3, atravessar) | B | Grand Line | Atravessa paredes e cascos de navio. |
-| Homem de Gelo (Bobby Drake) | Combatente/Duelista | Fator Mutante (est. 3, gelo) | B | Grand Line | Brincalhão que congela pontes sobre o mar. |
+| Bruno Geada | Combatente/Duelista | Fator Mutante (est. 3, gelo) | B | Grand Line | Brincalhão que congela pontes sobre o mar. |
 | Arnaldo Bastos | Capitão/Atirador | Fator Mutante (est. 4, rajada óptica) | A | Grand Line | Líder de campo; nunca tira o visor. |
-| Vampira (Rogue) | Combatente/Lutador | Fator Mutante (est. 4, absorver) | A | Grand Line | Absorve poder e memória pelo toque; vive de luvas. |
+| Rosana Vidal | Combatente/Lutador | Fator Mutante (est. 4, absorver) | A | Grand Line | Absorve poder e memória pelo toque; vive de luvas. |
 | Benito Salgado | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grand Line | Acrobata azul de fé profunda; some num estalo. |
 | Olegário Bicalho | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grand Line | Gigante gentil de pele metálica. |
 | Caetano Duarte | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
 | Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grand Line | Muda de rosto; espiã de causas próprias. |
-| Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
+| Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Bento Arruda. |
 | Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
 | Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grand Line | Sobrevivente velho de garras e memória quebrada. |
 | Verônica Paes | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
@@ -307,7 +307,7 @@ crime e, nos becos, ocultismo de pacto.
 |---|---|---|---|---|---|
 | Eustáquio Rangel | Civil (mordomo) | — | — | West Blue | Mordomo que sabe costurar ferida e guardar segredo. |
 | Gastão Borba | Civil (chefe do crime) | — | — | West Blue | Dono de clube e de metade dos contrabandos do porto. |
-| Jim Gordon | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
+| Gaspar Godinho | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
 | Gina Varga | Combatente/Brutamontes | Arsenal (est. 2) | C | West Blue | Ex-médica que virou caos com marreta. |
 | Osório Barroso | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
 | Noemi Veloso | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |
@@ -367,7 +367,7 @@ dos mangues (marco 19).
 |---|---|---|---|---|
 | 1 | O garoto de borracha zarpa | East Blue | Luffy sai da vila natal e liberta Tobias Caldas de uma base da Marinha corrupta. | Luffy, Tobias Caldas, capitão da base |
 | 2 | A cidade do palhaço | East Blue | Félix Palheta é derrotado; Nami acompanha o bando por interesse. | Félix Palheta, Nami |
-| 3 | O mordomo pirata | East Blue | O plano de Kuro contra a vila falha; Bartolomeu Teles entra e o bando ganha o primeiro navio. | Kuro, Bartolomeu Teles |
+| 3 | O mordomo pirata | East Blue | O plano de Osvaldo Pena contra a vila falha; Bartolomeu Teles entra e o bando ganha o primeiro navio. | Osvaldo Pena, Bartolomeu Teles |
 | 4 | O restaurante no mar | East Blue | Baltazar Ferro cai; Mihawk vence Tobias Caldas sem matá-lo; Gael Resende entra. | Baltazar Ferro, Gael Resende, Tobias Caldas (ferido) |
 | 5 | A ilha libertada | East Blue | Ramiro Salema cai e a ilha da Nami fica livre; ela entra de vez. | Ramiro Salema, Nami, primeira recompensa do Luffy |
 | 6 | A cidade da execução | Grand Line (entrada) | Luffy escapa de Álvaro Trindade e da execução; o bando entra na Grand Line. | Álvaro Trindade passa a caçar o bando |

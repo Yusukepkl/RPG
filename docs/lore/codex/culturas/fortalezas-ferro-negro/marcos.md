@@ -50,10 +50,10 @@
 
 ## Marco 5 — A muralha da Fenda Rubra
 **Região:** Portal do Inferno (Cidadela da Fenda Rubra `LOC-007` e Plataforma do Ferro Consagrado) · **Faixa de rank:** S–SS · **Envolvidos:** **Íris Monteiro** (`NPC-012`, A, Ordem dos Guardiões da Cinza `ORG-004`), **Gorrão** (SS, subindo pelo Portal), **Roque Valente** (S) e espadachins dos **Dojôs da Lâmina Espiritual**.
-**Antes no mundo:** Marco 4 concluído; Zodd lidera uma investida de apóstolos pela boca de GL-013 para testar as defesas da superfície.
+**Antes no mundo:** Marco 4 concluído; Tauro lidera uma investida de apóstolos pela boca de GL-013 para testar as defesas da superfície.
 **Sinais antes:** *Boato:* as correntes do guincho de GL-013 balançaram sem ninguém puxar. *Manchete:* "FERA IMORTAL ATACA GUARNIÇÃO DO PORTAL DO INFERNO". *No porto:* barris de sal consagrado e espadas pesadas saem de todas as forjas rumo ao setor.
-**Sem o capitão:** Zodd rompe o portão externo num duelo brutal contra Roque Valente; Íris e os Dojôs seguram o anel interno até Zodd recuar satisfeito com o sangue trocado, deixando a Cidadela em reconstrução.
-**Outros 2 desfechos:** (1) A guarnição contém Zodd na própria plataforma, reforçando a fama da Ordem; (2) dois apóstolos menores escapam para o North Blue, criando caçada regional.
+**Sem o capitão:** Tauro rompe o portão externo num duelo brutal contra Roque Valente; Íris e os Dojôs seguram o anel interno até Tauro recuar satisfeito com o sangue trocado, deixando a Cidadela em reconstrução.
+**Outros 2 desfechos:** (1) A guarnição contém Tauro na própria plataforma, reforçando a fama da Ordem; (2) dois apóstolos menores escapam para o North Blue, criando caçada regional.
 **Entradas e preços:** *Ajudar:* segurar o anel interno com sal e aço consagrado, pagando ferida de vários dias. *Atrapalhar:* cortar os cabos do guincho para isolar o posto, deixando aliados presos embaixo. *Lucrar:* vender ferro e remédios no posto em emergência, ganhando fama dura. *Assistir:* acompanhar de longe fora de GL-013.
 **O que muda depois:** A Ordem dos Guardiões da Cinza amplia recrutamento; a rota de GL-013 exige revista de armas consagradas.
 

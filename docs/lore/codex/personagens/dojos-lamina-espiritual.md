@@ -68,7 +68,7 @@ Rank: B · Região: Grand Line · Papel: Fecha feridas desfazendo o estrago ante
 - "Não sou boa de briga não, mas não saio da frente enquanto esse marinheiro ainda tiver febre."
 <!-- dados: {"_col":"NPC_BANK","_ord":66,"id":"CAN-ORIHIME-INOUE","name":"Saki Murata","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","medico"]} -->
 
-## CAN-RUKIA-KUCHIKI — Rukia Kuchiki
+## CAN-RUKIA-KUCHIKI — Sayuri Kanzaki
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-01`
 **Papel:** Espadachim de lâmina de gelo, nobre por adoção.
 **Aparência:** Humana baixa e esguia de pele clara, postura reta, cabelo preto liso na altura do queixo preso de lado com fita simples cor de estanho velho e olhos escuros firmes. Veste quimono cinza-azulado de mangas largas amarradas por cordão fino nos punhos, faixa pálida na cintura e sandálias limpas de palha trançada.
@@ -81,7 +81,7 @@ Rank: A · Região: Grand Line · Papel: Espadachim de lâmina de gelo, nobre po
 **Trato:** Desconhecido: avalia disciplina. Aliado: direta e leal. Inimigo: congela o avanço sem hesitar.
 - "Desenhei o mapa do canal neste papel para facilitar. Não ouse rir dos traços, está perfeitamente claro!"
 - "O frio desta lâmina não escolhe patente. Abaixe a arma antes que o convés inteiro congele."
-<!-- dados: {"_col":"NPC_BANK","_ord":67,"id":"CAN-RUKIA-KUCHIKI","name":"Rukia Kuchiki","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":67,"id":"CAN-RUKIA-KUCHIKI","name":"Sayuri Kanzaki","aliases":[],"gender":"f","origin":"Canônico","universe":"Bleach","culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-RENJI-ABARAI — Riku Narita
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: DOJ-RAC-01`
@@ -379,7 +379,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Voz:** Fala mansa, firme e sem pressa; elogia o pé firme no convés antes de cobrar o corte certo.
 **Gesto:** Bate devagar com dois dedos no osso do ombro esquerdo, solta o ar devagar pelo nariz e ajusta os óculos de latão.
 **Objetivo:** Ensinar oficiais novatos a segurar o fôlego e o remo no temporal sem deixar um pulmão gasto travar o serviço.
-**Laços:** Kotaro Maeda (velho parceiro de cais e copo), Rukia Kuchiki.
+**Laços:** Kotaro Maeda (velho parceiro de cais e copo), Sayuri Kanzaki.
 **Aparência:** Homem corpulento de ombros largos e pele queimada de sal, cabelo preto curto com faixas grisalhas preso sob tira de linho azul-marinho, óculos redondos de latão, casaco de algodão cinza-chumbo bem fechado e corda grossa de cânhamo no cinto.
 **Raça:** Humano dos Dojôs
 **Fonte:** criação do jogo

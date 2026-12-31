@@ -6,7 +6,7 @@
 - Dois eventos que mexem com rotas, preços e patrulhas de regiões inteiras (**North Blue** e **Grand Line**).
 - Um evento raro no **East Blue** com passagem curta de figura do Novo Mundo por motivo próprio, sem resgate grátis.
 - Envolve a **Ordem dos Selos Ocultos**, desertores de contrato, a **Rede do Lacre** e agentes ligados a renegados do Novo Mundo.
-- O capitão entra por encontro no cais, boato de estalagem ou nota curta no jornal do oceano.
+- O capitão entra por um selo achado na carga, um desertor que pede escolta ou um aviso pregado no canal pela Ordem dos Selos Ocultos.
 - Todo evento oferece três caminhos com risco e preço concretos, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar deixa rastro real: taxas de porto, segurança de rotas, manchetes e reação das facções.
 - Nenhum evento repete a aparição de Tetsuo Kagawa no East Blue nem usa marcos do Chapéu de Palha ou segredos de arcos futuros.
