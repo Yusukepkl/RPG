@@ -55,7 +55,7 @@
   const _cache = {
     npcsLen: -1, npcById: {}, facLen: -1, facById: {}, trpLen: -1, trpById: {},
     marLen: -1, marById: {}, evLen: -1, evById: {}, mysLen: -1, mysById: {},
-    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}, sagLen: -1, sagById: {}, bndLen: -1, bndById: {}
+    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}, sagLen: -1, sagById: {}, bndLen: -1, bndById: {}, crtLen: -1, crtById: {}
   };
 
   function indexOf(colName, lenKey, mapKey) {
@@ -992,6 +992,47 @@
     return key ? c.lines[key] || null : null;
   }
 
+  // ---------------------------------------------------------------------------
+  // 11. CARTAS DO NARRADOR (CODEX_CARTAS_NARRADOR, pacote 'lore') -> pedido do narrador por IA (0.23.0)
+  // Até 8 cartas de até 220 letras, só texto público. Só leitura.
+  // ---------------------------------------------------------------------------
+
+  const MAX_CARTAS = 8;
+
+  /**
+   * Cartas do códex para a cena, na ordem: ilha, pessoas da cena, facções, cultura, mar. No máximo 8.
+   * @param {{ilha?: string, faccoes?: string[], pessoas?: string[], cultura?: string, mar?: string}} cena
+   *   ilha: código (EB-008); faccoes e pessoas: ids do códex (faccoes aceita também o nome); cultura: nome ou slug; mar: nome.
+   */
+  function narratorCardsFor(cena) {
+    const c = cena || {};
+    const { list, map } = indexOf('CODEX_CARTAS_NARRADOR', 'crtLen', 'crtById');
+    const out = [];
+    const seen = new Set();
+    const push = (card) => {
+      if (!card || seen.has(card.id) || out.length >= MAX_CARTAS) return;
+      seen.add(card.id);
+      out.push({ id: card.id, kind: card.kind, ref: card.ref, text: card.text });
+    };
+    const porId = (kind, ref) => map[('CARTA-' + kind + '-' + String(ref || '').trim()).toUpperCase()] || null;
+    const lista = (v) => (Array.isArray(v) ? v : (v ? [v] : []));
+    if (c.ilha) push(porId('ilha', c.ilha));
+    lista(c.pessoas).forEach(id => push(porId('pessoa', id)));
+    lista(c.faccoes).forEach(f => {
+      const card = porId('faccao', f) || (function () {
+        const fac = indexOf('CODEX_FACCOES', 'facLen', 'facById').list.find(x => x && norm(x.name) === norm(f));
+        return fac ? porId('faccao', fac.id) : null;
+      })();
+      push(card);
+    });
+    if (c.cultura) {
+      const alvo = norm(c.cultura);
+      push(list.find(x => x && x.kind === 'cultura' && (norm(x.ref) === alvo || (x.name && alvo.startsWith(norm(x.name))))));
+    }
+    if (c.mar) push(list.find(x => x && x.kind === 'mar' && norm(x.ref) === norm(c.mar)));
+    return out;
+  }
+
   function stats() {
     return {
       npcs: colecao('CODEX_NPCS').length,
@@ -1005,7 +1046,8 @@
       techniques: colecao('CODEX_TECNICAS').length,
       specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length,
       sagaTemplates: colecao('CODEX_MOLDES_SAGA').length,
-      crewLore: colecao('CODEX_BANDO').length
+      crewLore: colecao('CODEX_BANDO').length,
+      narratorCards: colecao('CODEX_CARTAS_NARRADOR').length
     };
   }
 
@@ -1061,6 +1103,8 @@
     // Bando: sonhos, passados e falas por classe
     crewDreamLines,
     crewBackstories,
-    crewClassLines
+    crewClassLines,
+    // Cartas do narrador
+    narratorCardsFor
   });
 })();
