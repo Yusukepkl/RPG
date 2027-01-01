@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Árvore de talentos e passivas (ADR 0031; pedido do Jhon de 01/01). AT-01 a AT-09 rodam na VM isolada. AT_ONLY=ID[,ID] roda só alguns.
+// Árvore de talentos e passivas (ADR 0038; pedido do Jhon de 01/01). AT-01 a AT-09 rodam na VM isolada. AT_ONLY=ID[,ID] roda só alguns.
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';

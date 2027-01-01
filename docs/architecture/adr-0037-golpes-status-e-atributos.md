@@ -1,4 +1,4 @@
-# ADR-0030: Golpes, status e atributos na luta (árvore de talentos, parte 1)
+# ADR-0037: Golpes, status e atributos na luta (árvore de talentos, parte 1)
 
 - **Status:** Accepted (2027-01-01)
 - **Contexto:** pedido do Jhon de 01/01: a luta no jeito de Pokémon, Dragon Quest, Honkai e Baldur's Gate, sem perder as rodadas simultâneas, a ação

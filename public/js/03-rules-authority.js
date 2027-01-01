@@ -9,58 +9,113 @@ function ensureTimeControl() {
   if (typeof state.timeControl.manualOnly !== 'boolean') state.timeControl.manualOnly = false;
   return state.timeControl;
 }
+/**
+ * Passa por todo mundo que tem idade no jogo. Quem trava e quem faz aniversariar usam a mesma lista.
+ * @param {(key: string, obj: object, field: string, name: string) => void} visit
+ */
+function walkAges(visit) {
+  const cap = String((state.meta && state.meta.captainName) || 'Capitão');
+  const see = (key, obj, field, name) => {
+    if (!obj || obj[field] === undefined || obj[field] === null || obj[field] === '') return;
+    visit(key, obj, field, String(name || obj.name || key));
+  };
+  const list = (arr, prefix) => { if (Array.isArray(arr)) arr.forEach((x, i) => { if (x) see(prefix + (x.id || x.name || i), x, 'age'); }); };
+  see('captain:age', state.captain, 'age', cap);
+  see('meta:captainAge', state.meta, 'captainAge', cap);
+  if (state.captainCanon) {
+    see('captainCanon:age', state.captainCanon, 'age', cap);
+    if (Array.isArray(state.captainCanon.recruitOrder)) state.captainCanon.recruitOrder.forEach((rc, i) => { if (rc) see('canonRecruit:' + (rc.name || i), rc, 'age'); });
+    list(state.captainCanon.optionalCanonAllies, 'canonOptionalAlly:');
+  }
+  list(state.crew, 'crew:');
+  list(state.crewLife, 'crewLife:');
+  list(state.npcs, 'npc:');
+  list(state.recruitCandidates, 'recruitCandidate:');
+  if (state.proceduralWorld && typeof state.proceduralWorld === 'object') list(state.proceduralWorld.crewCandidates, 'procCrew:');
+  list(state.otherCrews, 'otherCrew:');
+  (Array.isArray(state.otherCrews) ? state.otherCrews : []).forEach((oc, i) => { if (oc) list(oc.membersList, 'otherCrewM:' + (oc.id || i) + ':'); });
+  list(state.supernovaCrews, 'supernovaCrew:');
+  (Array.isArray(state.supernovaCrews) ? state.supernovaCrews : []).forEach((sc, i) => { if (sc) list(sc.supernovas, 'supernova:' + (sc.id || i) + ':'); });
+  const edb = window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db;
+  if (edb) { list(edb.chars, 'exp:'); list(edb.npcs, 'exp:'); }
+}
 function enforceLockedAges() {
   const tc = ensureTimeControl();
-  if (!tc.agesLocked) return { locked: false, restored: 0, tracked: Object.keys(tc.ageSnapshot).length };
   const snap = tc.ageSnapshot;
+  if (!tc.agesLocked) {
+    // Só o salto pedido pelo jogador (openTimeSkip) abre as idades. Qualquer outra abertura fecha aqui.
+    if (tc.skip) return { locked: false, restored: 0, tracked: Object.keys(snap).length };
+    tc.agesLocked = true;
+  }
   let restored = 0;
-  const lockOne = (key, obj, field) => {
-    if (!obj || obj[field] === undefined || obj[field] === null || obj[field] === '') return;
+  walkAges((key, obj, field) => {
     if (snap[key] === undefined) { snap[key] = obj[field]; return; }
     if (obj[field] !== snap[key]) { obj[field] = snap[key]; restored++; }
-  };
-  if (state.captain) lockOne('captain:age', state.captain, 'age');
-  if (state.meta) lockOne('meta:captainAge', state.meta, 'captainAge');
-  if (state.captainCanon) {
-    lockOne('captainCanon:age', state.captainCanon, 'age');
-    if (Array.isArray(state.captainCanon.recruitOrder)) {
-      state.captainCanon.recruitOrder.forEach((rc, i) => lockOne('canonRecruit:' + (rc.name || i), rc, 'age'));
-    }
-    if (Array.isArray(state.captainCanon.optionalCanonAllies)) {
-      state.captainCanon.optionalCanonAllies.forEach((ally, i) => lockOne('canonOptionalAlly:' + (ally.id || ally.name || i), ally, 'age'));
-    }
-  }
-  if (Array.isArray(state.crew)) state.crew.forEach((c, i) => lockOne('crew:' + (c.id || c.name || i), c, 'age'));
-  if (Array.isArray(state.crewLife)) state.crewLife.forEach((c, i) => lockOne('crewLife:' + (c.id || c.name || i), c, 'age'));
-  if (Array.isArray(state.npcs)) state.npcs.forEach((n, i) => lockOne('npc:' + (n.id || n.name || i), n, 'age'));
-  if (Array.isArray(state.recruitCandidates)) {
-    state.recruitCandidates.forEach((rc, i) => lockOne('recruitCandidate:' + (rc.id || rc.name || i), rc, 'age'));
-  }
-  if (state.proceduralWorld && typeof state.proceduralWorld === 'object') {
-    if (Array.isArray(state.proceduralWorld.crewCandidates)) {
-      state.proceduralWorld.crewCandidates.forEach((pc, i) => lockOne('procCrew:' + (pc.id || pc.name || i), pc, 'age'));
-    }
-  }
-  if (Array.isArray(state.otherCrews)) {
-    state.otherCrews.forEach((oc, i) => {
-      lockOne('otherCrew:' + (oc.id || oc.name || i), oc, 'age');
-      if (Array.isArray(oc.membersList)) oc.membersList.forEach((m, mi) => lockOne('otherCrewM:' + (oc.id || i) + ':' + (m.id || m.name || mi), m, 'age'));
-    });
-  }
-  if (Array.isArray(state.supernovaCrews)) {
-    state.supernovaCrews.forEach((sc, si) => {
-      lockOne('supernovaCrew:' + (sc.id || sc.name || si), sc, 'age');
-      if (Array.isArray(sc.supernovas)) {
-        sc.supernovas.forEach((sn, ni) => lockOne('supernova:' + (sc.id || si) + ':' + (sn.id || sn.name || ni), sn, 'age'));
-      }
-    });
-  }
-  if (window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db) {
-    const edb = window.UVP_EXPANSAO_COLOSSAL.db;
-    (edb.chars || []).forEach(c => lockOne('exp:' + c.id, c, 'age'));
-    (edb.npcs || []).forEach(n => lockOne('exp:' + n.id, n, 'age'));
-  }
+  });
   return { locked: true, restored, tracked: Object.keys(snap).length };
+}
+
+/** A ordem que abre o salto: marcada como pedido do jogador e com uma das durações oferecidas. */
+function timeSkipChoice(order) {
+  if (!order || order.playerTimeOrder !== true) return null;
+  return TIME_SKIP.choices.find(c => c.id === order.choice) || null;
+}
+
+/**
+ * Abre as idades para o salto escolhido. Só dentro de transação (se o salto falhar, volta tudo) e só com a ordem do jogador.
+ * @param {{playerTimeOrder: boolean, choice: string}} order
+ * @returns {{ok: boolean, code?: string, msg?: string}}
+ */
+function openTimeSkip(order) {
+  const pick = timeSkipChoice(order);
+  const tc = ensureTimeControl();
+  if (!pick) return { ok: false, code: 'EXCL-FORCED-TIMESKIP', msg: 'Salto de tempo só por escolha do jogador.' };
+  if (tc.skip || !window.UVP_TRANSACTION_ENGINE.isInTransaction()) return { ok: false, code: 'EXCL-AGE-PROGRESSION', msg: 'As idades só andam dentro do salto escolhido.' };
+  enforceLockedAges();
+  tc.skip = { choice: pick.id, playerOrder: true };
+  tc.agesLocked = false;
+  return { ok: true };
+}
+
+/** O número da idade mais `years`; texto sem número fica como está. */
+function agePlus(age, years) {
+  if (typeof age === 'number') return Number.isFinite(age) ? age + years : age;
+  return /^\s*\d+(\s*anos?)?\s*$/.test(String(age)) ? String(age).replace(/\d+/, n => String(Number(n) + years)) : age;
+}
+
+/**
+ * Fecha o salto: quem fez aniversário ganha um ano, e as idades travam de novo. Contam só os dias de salto, somados na
+ * campanha (skipDays), e cada pessoa tem o próprio dia, tirado do nome: a mesma pessoa em duas listas envelhece igual.
+ * @param {number} days dias que passaram no salto
+ * @returns {{years: Object<string, number>}} chave de walkAges → anos que a pessoa fez
+ */
+function closeTimeSkip(days) {
+  const tc = ensureTimeControl();
+  const out = {};
+  if (!tc.skip) { enforceLockedAges(); return { years: out }; }
+  const before = Math.max(0, Number(tc.skipDays) || 0);
+  const after = before + Math.max(0, Math.floor(Number(days) || 0));
+  const turned = (name) => {
+    const own = npcHash32('aniversario|' + String(name).trim().toLowerCase()) % TIME_SKIP.yearDays;
+    return Math.floor((after + own) / TIME_SKIP.yearDays) - Math.floor((before + own) / TIME_SKIP.yearDays);
+  };
+  const gone = (o) => o.alive === false || o.dead === true || /morto|falecid/i.test(String(o.status || '')) || Boolean(o.id && window.UVP_WORLD_SYNC.isActorDead(String(o.id).toUpperCase()));
+  const snap = tc.ageSnapshot;
+  walkAges((key, obj, field, name) => {
+    // Quem apareceu no meio do salto já chega com a idade certa; a ficha do códex é livro fechado e não muda.
+    if (snap[key] === undefined || Object.isFrozen(obj)) return;
+    const years = gone(obj) ? 0 : turned(name);
+    if (!years) return;
+    snap[key] = agePlus(snap[key], years);
+    obj[field] = snap[key];
+    if (obj.lockedAge !== undefined) obj.lockedAge = snap[key];
+    out[key] = years;
+  });
+  tc.skipDays = after;
+  delete tc.skip;
+  tc.agesLocked = true;
+  enforceLockedAges();
+  return { years: out };
 }
 function authorizeTimeAdvance(reason = 'Avanço manual') {
   const tc = ensureTimeControl();
@@ -1375,7 +1430,12 @@ function run10SceneAuditBattery(reason = 'manual') {
     if (/\b1522\b|calend[aá]rio mar[ií]timo|\bcm\b\s*\d+/i.test(raw)) {
       violations.push({ code: 'EXCL-CM-DATES', msg: 'Era Única sem calendário numérico: proibido introduzir ano 1522 ou CM.' });
     }
-    if (/time[\s-]*skip|salto\s+de\s+\d+\s+(anos?|meses?)|pular\s+\d+\s+dias/i.test(raw) && !meta.playerTimeOrder) {
+    // A marca do pedido só vale com a duração que o jogo acabou de oferecer na cena (UVP_ARCS.timeSkipReady).
+    const skipAct = meta.engineAction && meta.engineAction.type === 'time_skip' ? meta.engineAction.choice : null;
+    // Pensar no assunto e deixar para depois não pulam nada.
+    const ordered = skipAct === 'pensar' || skipAct === 'depois' || (Boolean(timeSkipChoice({ playerTimeOrder: meta.playerTimeOrder === true, choice: skipAct })) && window.UVP_ARCS.timeSkipReady());
+    const longStay = /\b(passar|passo|pular|pulo|ficar|fico|treinar|treino|esperar|espero|avançar|avanço|sumir)\b[^.]{0,40}?\b(\d+|um|uns|alguns|dois|duas|três|tres|quatro|cinco|seis|sete|oito|nove|dez|vários|muitos)\s+(m[eê]s|meses|anos?)\b/i;
+    if (!ordered && (/time[\s-]*skip|salto\s+de\s+\d+\s+(anos?|meses?)|pular\s+\d+\s+dias/i.test(raw) || longStay.test(label) || skipAct)) {
       violations.push({ code: 'LOCK-NO-TIMESKIP', msg: 'Trava noTimeSkipWithoutOrder: salto temporal não solicitado pelo capitão foi bloqueado.' });
     }
 

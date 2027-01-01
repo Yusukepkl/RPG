@@ -1,4 +1,4 @@
-# ADR-0031: Árvore de talentos e passivas (árvore de talentos, parte 2)
+# ADR-0038: Árvore de talentos e passivas (árvore de talentos, parte 2)
 
 - **Status:** Accepted (2027-01-01)
 - **Contexto:** pedido do Jhon de 01/01: árvore de talentos por fruta ou estilo, classe, subclasse e raça, com passivas, e ver os talentos de cada
