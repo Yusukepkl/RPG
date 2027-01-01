@@ -2228,6 +2228,11 @@ function islandPartsDeskHtml() {
       </div>`;
 }
 
+/** O que já está pronto e o que falta, em etiquetas. @param {{label: string, ok: boolean}[]} needs */
+function needChips(needs) {
+  return needs.map(n => `<li class="px-2 py-1 rounded border text-[11px] ${n.ok ? 'border-emerald-400/40 text-emerald-200' : 'border-rose-400/40 text-rose-200'}">${n.ok ? '✓' : 'Falta:'} ${esc(n.label)}</li>`).join('');
+}
+
 /** Local: o que o navio tem para se guiar e o que o porto vende. */
 function navigationDeskHtml() {
   const E = window.UVP_VOYAGE_ENGINE;
@@ -2252,6 +2257,11 @@ function navigationDeskHtml() {
           ${tile('Casco', gear.coated ? 'Revestido' : 'Sem revestimento', gear.coated)}
         </div>
         ${eternal.length ? `<div class="text-[11px] text-slate-300"><strong class="text-slate-400">Poses Eternas:</strong> ${esc(eternal.join(', '))}</div>` : ''}
+        ${gear.gate ? `
+        <div id="local-porta" class="space-y-1">
+          <div class="text-[11px] font-bold text-slate-300">Para entrar na Grande Linha</div>
+          <ul class="flex flex-wrap gap-1.5">${needChips(gear.gate)}</ul>
+        </div>` : ''}
         ${shop.length ? `<div class="space-y-1.5">${shop.map(row).join('')}</div>` : '<div class="text-[11px] text-slate-400">Este porto não tem instrumento que falte ao navio.</div>'}
       </div>`;
 }
@@ -4446,7 +4456,7 @@ function atlasRegionCardHtml(region) {
       </div>
       <p class="text-slate-300">${esc(r.rule)}</p>
       <p class="${r.weather.bad ? 'text-rose-300' : 'text-slate-300'}"><strong>Hoje:</strong> ${esc(r.weather.label)}${r.weather.effects.length ? ', ' + esc(r.weather.effects.join(' e ')) : ''}.</p>
-      ${r.needs.length ? `<ul class="flex flex-wrap gap-1.5">${r.needs.map(n => `<li class="px-2 py-1 rounded border text-[11px] ${n.ok ? 'border-emerald-400/40 text-emerald-200' : 'border-rose-400/40 text-rose-200'}">${n.ok ? '✓' : 'Falta:'} ${esc(n.label)}</li>`).join('')}</ul>` : ''}
+      ${r.needs.length ? `<ul class="flex flex-wrap gap-1.5">${needChips(r.needs)}</ul>` : ''}
     </div>`;
 }
 

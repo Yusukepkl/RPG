@@ -752,7 +752,12 @@ const NAV_RULES = Object.freeze({
   diveToPos: 90,
   /** Casco mínimo para aguentar a corrente que sobe até as Ilhas do Céu. */
   skyHullMin: 70,
-  prices: Object.freeze({ logPose: 25000, logPoseNovoMundo: 60000, revestimento: 40000, poseEterna: 30000, gravarPose: 8000 }),
+  /**
+   * A porta da Grande Linha: o que o bando precisa na primeira vez que sai dos quatro mares.
+   * people conta o capitão; marks são ilhas dos quatro mares que lembram de algo que o bando fez.
+   */
+  gate: Object.freeze({ people: 4, hullMin: 80, marks: 3 }),
+  prices: Object.freeze({ logPose: 18000, logPoseNovoMundo: 60000, revestimento: 40000, poseEterna: 30000, gravarPose: 8000 }),
   /** Quantas Poses Eternas prontas um porto da Grande Linha ou do Novo Mundo tem para vender. */
   eternalPerPort: 2,
   /** Tempestade e neblina tiram o navio do rumo (chance por dia, %). Cada desvio custa um dia. */
@@ -777,6 +782,25 @@ const REGION_SEA_RULES = Object.freeze({
   'Inferno': 'Entra-se e sai-se pelo Portal do Inferno, e por nenhum outro lugar.'
 });
 
+/** Os quatro mares de onde se parte; fora deles tudo fica depois da porta da Grande Linha. */
+const HOME_SEAS = Object.freeze(['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul']);
+
+/**
+ * O que a porta da Grande Linha pede e o que o bando já tem (função pura).
+ * @param {{navigator: boolean, people: number, hull: number, needle: boolean, marks: number}} have
+ * @returns {{id: string, label: string, hint: string, ok: boolean}[]}
+ */
+function grandLineGate(have) {
+  const G = NAV_RULES.gate;
+  return [
+    { id: 'navegador', label: 'Navegador a bordo', hint: 'Um navegador que leia a corrente.', ok: Boolean(have.navigator) },
+    { id: 'gente', label: have.people + ' de ' + G.people + ' pessoas no bando', hint: 'Gente para tocar o navio: ' + G.people + ' com o capitão.', ok: have.people >= G.people },
+    { id: 'casco', label: 'Casco em ' + Math.round(have.hull) + '% (pede ' + G.hullMin + '%)', hint: 'Casco em ' + G.hullMin + '%.', ok: have.hull >= G.hullMin },
+    { id: 'agulha', label: NAV_RULES.needleBySea['Grande Linha'], hint: 'Um Ponteiro de Rota, à venda nos portos.', ok: Boolean(have.needle) },
+    { id: 'nome', label: Math.min(have.marks, G.marks) + ' de ' + G.marks + ' ilhas lembram do bando', hint: 'Nome feito em ' + G.marks + ' ilhas dos quatro mares.', ok: have.marks >= G.marks }
+  ];
+}
+
 /** A agulha que o bando tem serve neste mar? Nos Blues a bússola comum basta. */
 function needleWorksIn(logPose, sea) {
   const need = NAV_RULES.needleBySea[sea];
@@ -792,7 +816,8 @@ function needleWorksIn(logPose, sea) {
  * - Grande Linha e Novo Mundo pedem agulha: Ponteiro de Rota segue de ilha em ilha, Agulha Eterna vai direto.
  * @param {{ok:boolean, path:string[], from?:object, to?:object}} leg trecho de voyageLegBetween
  * @param {boolean} ownShip o capitão tem navio próprio
- * @param {{logPose?:string, eternal?:string[], coated?:boolean, hull?:number}} [gear] equipamento de navegação
+ * - A primeira saída dos quatro mares pede bando pronto (gear.gate, de grandLineGate); sem gear.gate não há porta.
+ * @param {{logPose?:string, eternal?:string[], coated?:boolean, hull?:number, gate?:{hint:string, ok:boolean}[]|null}} [gear] equipamento de navegação
  * @returns {null|{code:string, msg:string, need?:string}} null = pode zarpar
  */
 function voyageBlockFor(leg, ownShip, gear) {
@@ -812,6 +837,10 @@ function voyageBlockFor(leg, ownShip, gear) {
   }
   if (!ownShip && leg.path.length > 1) {
     return { code: 'NO_SHIP', need: 'navio', msg: 'Nenhum barco de passagem sai de um mar para outro. Para cruzar daqui até ' + to + ', o capitão precisa de navio próprio.' };
+  }
+  if (ownShip && g.gate && HOME_SEAS.includes(from) && leg.path.some(r => !HOME_SEAS.includes(r))) {
+    const lacks = g.gate.filter(n => !n.ok);
+    if (lacks.length) return { code: 'GRAND_LINE_GATE', need: lacks[0].id, msg: 'A corrente da Montanha Reversa parte navio que não está pronto. Ainda falta ao bando: ' + lacks.map(n => n.hint.replace(/\.$/, '').replace(/^./, c => c.toLowerCase())).join('; ') + '.' };
   }
   const sky = 'Ilhas do Céu';
   if ((from === sky || to === sky) && (a.sea !== b.sea)) {

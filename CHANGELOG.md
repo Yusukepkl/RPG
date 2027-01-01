@@ -29,6 +29,7 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Porta da Grande Linha: a primeira entrada pede navegador, quatro pessoas a bordo, casco firme, Ponteiro de Rota e três ilhas que lembrem do bando. A lista do que falta fica na aba "A ilha" e no mapa (ADR 0034).
 - Árvore de talentos, parte 1, golpes, status e atributos na luta: menu com todos os golpes aprendidos, por galho, com fôlego, acerto,
   elemento e efeito; queimado, sangrando, envenenado, congelado, atordoado, encharcado e cego; força, defesa, velocidade e foco que sobem e descem;
   barra de golpe especial; e o elemento fraco que quebra a guarda. As rodadas simultâneas, a ação livre, a conversa e a fuga seguem iguais.
