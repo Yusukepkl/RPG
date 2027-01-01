@@ -2768,8 +2768,9 @@
    * O mundo apresenta alguém capaz que pode entrar no bando. A pessoa é um NPC de verdade
    * (fica em state.npcs pelo UVP_NPC_ENGINE) e só é oferecida numa função que ainda cabe no bando
    * (Classe/Subclasse única, até 2 por classe, capitão incluído). Entrar no bando é outra cena.
-   * @param {{salt?: string, classId?: string, free?: boolean, persist?: boolean, preferMina?: boolean}} [opts]
-   *   classId: a cena pede essa classe (ex.: o arco 1 precisa de um Navegador); free: não cobra para embarcar
+   * @param {{salt?: string, classId?: string, free?: boolean, persist?: boolean, preferMina?: boolean, rare?: boolean}} [opts]
+   *   classId: a cena pede essa classe (ex.: o arco 1 precisa de um Navegador); free: não cobra para embarcar;
+   *   rare: gente rara (sem dizer nada, o sorteio de CREW_MEET.rare decide)
    * @returns {{ok: boolean, candidate?: object, reason?: string}}
    */
   function generateCrewCandidate(opts) {
@@ -2794,14 +2795,16 @@
 
     const executeGen = (tx) => {
       if (!Array.isArray(state.recruitCandidates)) state.recruitCandidates = [];
-      const pendingIds = new Set(state.recruitCandidates.map(c => c.classId + '/' + (c.subclass || '')));
+      // Só quem espera aqui ocupa uma função: gente deixada noutra ilha não impede ninguém de aparecer.
+      const pendingIds = new Set(state.recruitCandidates.filter(c => !c.islandCode || c.islandCode === ctx.islandCode).map(c => c.classId + '/' + (c.subclass || '')));
       let candidate = null;
 
       // Mina Forja-Fina (original do jogo) às vezes cruza o caminho, se a função dela couber.
       const minaKnown = (state.crew || []).some(m => /mina\s+forja/i.test(String(m.name || '')))
         || state.recruitCandidates.some(c => /mina\s+forja/i.test(String(c.name || '')));
       const minaFits = !minaKnown && (!crewEng || crewEng.canJoin('inventor', 'Alquimista').ok);
-      const offerMina = !o.classId && minaFits && (o.preferMina === true || (o.preferMina !== false && rng() < 0.28));
+      const offerMina = !o.classId && minaFits && (o.preferMina === true || (o.preferMina !== false && o.rare !== true && rng() * 100 < CREW_MEET.minaPct));
+      const rare = !offerMina && o.rare !== false && (o.rare === true || crewEng.rollRare(rng));
 
       let npc = null;
       if (offerMina) {
@@ -2816,19 +2819,19 @@
         npc = met.npc;
         npc.origin = 'Original';
       } else {
-        // Classe pedida, ou a mais útil: classe que falta a bordo pesa 3, classe repetível pesa 1.
+        // Classe pedida, ou a mais útil: a que falta a bordo pesa mais, e a de quem cuida do bando mais ainda.
         if (!slot) {
           const have = new Set((crewEng ? crewEng.crewRoster() : []).map(r => r.classId));
           const pool = slots.filter(x => x.subclasses.some(sub => !pendingIds.has(x.classId + '/' + sub)));
           const usable = pool.length ? pool : slots;
-          const weights = usable.map(x => (have.has(x.classId) ? 1 : 3));
+          const weights = usable.map(x => (have.has(x.classId) ? 1 : CREW_MEET.need[x.classId] || CREW_MEET.needBase));
           let r = rng() * weights.reduce((a, b) => a + b, 0);
           slot = usable[usable.length - 1];
           for (let i = 0; i < usable.length; i++) { r -= weights[i]; if (r < 0) { slot = usable[i]; break; } }
         }
         const subs = slot.subclasses.filter(sub => !pendingIds.has(slot.classId + '/' + sub));
         const gen = generateLocalNpc({
-          forceKind: 'combatente', classId: slot.classId, subclassPool: subs.length ? subs : slot.subclasses,
+          forceKind: 'combatente', gifted: rare, classId: slot.classId, subclassPool: subs.length ? subs : slot.subclasses,
           salt: 'cand-' + (o.salt || pw.seq), allowAtSea: true, subPlaceId: o.subPlaceId, subPlaceName: o.subPlaceName
         });
         if (!gen || !gen.ok) return { ok: false, reason: (gen && gen.reason) || 'Ninguém apareceu.' };
@@ -2863,6 +2866,7 @@
         subclass: npc.subclass,
         affinityId: npc.affinityId,
         rank: npc.rank,
+        rare,
         voiceActor: voice.actor,
         timbre: voice.timbre,
         cost: rawCost,
@@ -2878,6 +2882,7 @@
         generatedDay: ctx.worldDay
       };
 
+      crewEng.noteMeeting(rare);
       pw.seq += 1;
       // A mesma pessoa reencontrada não vira um segundo candidato.
       pw.crewCandidates = pw.crewCandidates.filter(c => !c || c.id !== candidate.id);
@@ -2976,7 +2981,7 @@
         ? register(bankPick, at)
         : register(rollProceduralNpc(rng, {
           place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession, professionPool: professionPoolHere(ctx, o),
-          classId: o.classId, subclass: o.subclass, subclassPool: o.subclassPool, rankMin: o.rankMin, rankMax: o.rankMax, avoidName: state.meta.captainName
+          classId: o.classId, subclass: o.subclass, subclassPool: o.subclassPool, rankMin: o.rankMin, rankMax: o.rankMax, gifted: o.gifted === true, avoidName: state.meta.captainName
         }),
           Object.assign({ id: 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq }, at));
       if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Falha ao registrar o NPC.' };

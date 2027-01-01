@@ -306,13 +306,14 @@ t('RF-23 arco 1 anda pelo calendário: cenas não trazem a rival, nem gente pedi
   assert.deepEqual([r.met0, r.cand0, r.boss, r.fight, r.waited, r.met, r.cand1], [false, 0, true, true, 2, true, 0], JSON.stringify(r));
 });
 
-t('RF-24 quem se oferece viu o capitão agir, e só uma vez; quem procura acha a classe que falta', () => {
+t('RF-24 quem se oferece viu o capitão agir, espera uns dias, e só uma vez; quem procura acaba achando', () => {
   const r = run(boot({ crew: '[]' }), `${ARC1}
-    ticks(6); const before = who('combatente'); const ask0 = UVP_ARC1.companionWanted(); UVP_ARC1.dealWithAntagonist('povo'); const n = ticks(3); const after = who('combatente');
+    const all = () => state.recruitCandidates.length; ticks(6); const before = all(); const ask0 = UVP_ARC1.companionWanted(); UVP_ARC1.dealWithAntagonist('povo'); const soon = ticks(3).length && all(); H.days(CREW_MEET.firstDays); const n = ticks(3); const after = all();
     T.tx(() => { state.recruitCandidates = []; }); const more = ticks(8); const ask1 = UVP_ARC1.companionWanted(); const name = a1().antagonist.name;
-    const s = advanceScene('Procurar alguém para o bando', 'Rui Maré anda pelas docas.', { silentRender: true, engineAction: { type: 'seek_companion' } });
-    return { before, ask0, after, said: n.some(x => x.includes('viu o que o capitão fez com ' + name)), again: more.length, ask1, found: who('combatente') };`);
-  assert.deepEqual(r, { before: 0, ask0: { classId: 'combatente', free: false }, after: 1, said: true, again: 0, ask1: { classId: 'combatente', free: true }, found: 1 });
+    T.tx(() => { state.enginesV6.crewLife.meet = { lastDay: null, since: 0, misses: CREW_MEET.seek.maxMisses, seeks: {} }; });
+    advanceScene('Procurar alguém para o bando', 'Rui Maré anda pelas docas.', { silentRender: true, engineAction: { type: 'seek_companion' } });
+    return { before, ask0, soon: Number(soon) || 0, after, said: n.some(x => x.includes('viu o que o capitão fez com ' + name)), again: more.length, ask1, found: all() };`);
+  assert.deepEqual(r, { before: 0, ask0: { classId: null, free: false }, soon: 0, after: 1, said: true, again: 0, ask1: { classId: null, free: true }, found: 1 });
 });
 
 t('RF-25 o antagonista só vai atrás de quem mexeu com ele; esquecido, a rival fica com o cofre', () => {

@@ -3716,13 +3716,16 @@ function crewVacancyCardsHtml() {
   const open = ce.listClasses().filter(c => !c.captainOnly && !active.has(c.id));
   const room = Math.max(0, 12 - ((state.crew || []).length + 1));
   if (!open.length || !room) return '';
+  // A função de quem morreu ou saiu vem na frente das outras.
+  const lost = ce.lostRole();
+  if (lost) open.sort((a, b) => Number(b.id === lost.classId) - Number(a.id === lost.classId));
   const shown = open.slice(0, Math.min(6, room));
   const rest = Math.min(open.length, room) - shown.length;
   return shown.map(c => `
           <button type="button" data-vaga="${esc(c.id)}" aria-pressed="${crewVacancyPick === c.id}" class="uvp-crew-card uvp-crew-vacancy${crewVacancyPick === c.id ? ' is-on' : ''}">
             <span class="uvp-crew-vacancy-face" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg></span>
             <div class="uvp-crew-name">${esc(c.label)}</div>
-            <div class="uvp-crew-bond">vaga</div>
+            <div class="uvp-crew-bond">${lost && lost.classId === c.id ? 'era de ' + esc(lost.name) : 'vaga'}</div>
           </button>`).join('') + (rest > 0 ? `
           <div class="uvp-crew-card uvp-crew-vacancy uvp-crew-vacancy-more"><div class="uvp-crew-name">+${rest}</div><div class="uvp-crew-bond">outras vagas</div></div>` : '');
 }
@@ -3731,8 +3734,9 @@ function crewVacancyHintHtml() {
   const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
   const c = ce && crewVacancyPick ? ce.findClass(crewVacancyPick) : null;
   if (!c) return '';
+  const lost = ce.lostRole();
   const fx = Object.entries(c.effects || {}).map(([k, v]) => describeCrewEffect(k, v)).filter(Boolean);
-  return `<div id="trip-vacancy-hint" class="uvp-map-drawer" role="status"><strong class="uvp-map-isle">${esc(c.label)}</strong><p class="uvp-map-note">${esc(c.duty || '')}</p>${fx.length ? `<p class="text-sm font-bold" style="color: var(--cv-tide)">${fx.map(esc).join(' · ')}</p>` : ''}<p class="uvp-map-note">Ninguém entra por botão: a vaga se preenche com gente que o capitão conhece pela história.</p></div>`;
+  return `<div id="trip-vacancy-hint" class="uvp-map-drawer" role="status"><strong class="uvp-map-isle">${esc(c.label)}</strong><p class="uvp-map-note">${esc(c.duty || '')}</p>${lost && lost.classId === c.id ? `<p class="uvp-map-note">Era o lugar de ${esc(lost.name)}. Alguém do ofício aparece com o tempo, e procurar em terra apressa.</p>` : ''}${fx.length ? `<p class="text-sm font-bold" style="color: var(--cv-tide)">${fx.map(esc).join(' · ')}</p>` : ''}<p class="uvp-map-note">Ninguém entra por botão: a vaga se preenche com gente que o capitão conhece pela história.</p></div>`;
 }
 
 /** Painel "Funções a bordo": classes ativas, efeitos reais nos motores, funções vagas e pessoas já conhecidas. */
@@ -3767,7 +3771,7 @@ function renderCrewClassesPanelHtml() {
           </div>`).join('')}
       </div>
       ${met.length ? `<div class="pt-1 border-t border-slate-800 space-y-1"><div class="text-[10px] uppercase font-bold text-amber-300">Gente que o capitão conheceu (${met.length})</div>
-        ${met.slice(0, 6).map(c => `<div class="text-slate-300">• <strong>${esc(c.name)}</strong> · ${esc(ce.crewClassText(c))} · ${esc(c.islandName || 'no caminho')} <span class="text-slate-500">— o convite acontece numa cena, onde a pessoa está.</span></div>`).join('')}</div>` : ''}
+        ${met.slice(0, 6).map(c => `<div class="text-slate-300">• <strong>${esc(c.name)}</strong> · ${c.rare ? 'gente rara · ' : ''}${esc(ce.crewClassText(c))} · ${esc(c.islandName || 'no caminho')}${Number(c.cost) > 0 ? ' · pede ' + esc(formatBerries(c.cost)) : ''} <span class="text-slate-500">— o convite acontece numa cena, onde a pessoa está.</span></div>`).join('')}</div>` : ''}
     </div>`;
 }
 
@@ -4041,7 +4045,7 @@ function renderTripulacaoV2() {
             ${illustrationImg('pessoa', m, 'uvp-crew-face')}
             <div class="uvp-crew-name">${esc(m.name)}</div>
             <div class="uvp-crew-role">${esc(m.role)} · ${m.age}a</div>
-            <div class="uvp-crew-bond">${esc(m.bond || 'Comanda o bando')}</div>
+            <div class="uvp-crew-bond">${m.rare ? '<strong class="text-amber-200">Raro</strong> · ' : ''}${esc(m.bond || 'Comanda o bando')}</div>
           </button>
         `).join('')}
         ${tripSearchQ ? '' : crewVacancyCardsHtml()}
