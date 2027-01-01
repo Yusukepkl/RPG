@@ -1470,6 +1470,14 @@ html body .card.uvp-paper { background: var(--cv-paper); color: var(--cv-ink); b
 .uvp-paper-text { display: flex; flex-direction: column; gap: 0.875rem; }
 html body .uvp-paper .uvp-narration, html body .uvp-paper .uvp-line { color: var(--cv-ink); font-size: 1.0625rem; line-height: 1.65; margin: 0; }
 .uvp-speech { padding-left: 0.75rem; border-left: 3px solid var(--cv-sun-edge); }
+/* Modo leitura (0.23.0): letra maior e mais ar na narração; o botão fica no canto do papel. */
+.uvp-reading-bar { display: flex; justify-content: flex-end; margin: -0.25rem -0.25rem 0.5rem 0; }
+.uvp-reading-toggle { min-height: 2.75rem; padding: 0 0.875rem; border-radius: 999px; border: 2px solid rgba(15, 110, 140, 0.45); background: transparent; color: #0F6E8C; font-family: var(--cv-font-ui); font-weight: 900; font-size: 0.875rem; }
+.uvp-reading-toggle[aria-pressed="true"] { background: #0F6E8C; border-color: #0F6E8C; color: #fff; }
+html body.uvp-reading .uvp-paper .uvp-narration, html body.uvp-reading .uvp-paper .uvp-line { font-size: 1.3125rem; line-height: 1.8; }
+html body.uvp-reading .uvp-paper .uvp-premise { font-size: 1.125rem; line-height: 1.7; }
+html body.uvp-reading .uvp-paper-text { gap: 1.125rem; }
+html body.uvp-reading .uvp-speech-who { font-size: 0.9375rem; }
 .uvp-speech-who { font-family: var(--cv-font-ui); font-weight: 900; font-size: 0.8125rem; color: #9A5B00; margin-bottom: 0.125rem; }
 .uvp-readmore > summary { list-style: none; cursor: pointer; font-weight: 900; color: #0F6E8C; font-size: 0.9375rem; min-height: 2.75rem; display: flex; align-items: center; }
 .uvp-readmore > summary::-webkit-details-marker { display: none; }
