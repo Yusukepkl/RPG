@@ -21,7 +21,7 @@ async function t(name, fn) {
   catch (e) { console.log('FAIL:', name, '\n  ->', e && e.stack ? e.stack.split('\n').slice(0, 6).join('\n') : e); process.exitCode = 1; }
 }
 
-await t('LME-01 marcos (63) e eventos (192) de expansão das culturas + Runeterra estão carregados com condições', () => {
+await t('LME-01 marcos (63) e eventos (233) de expansão das culturas + Runeterra + costumes estão carregados com condições', () => {
   const res = run(`
     const st = UVP_LORE_MOTOR.stats();
     const ebEv = UVP_CULTURE_ENGINE.codexEvents({ sea: 'Mar do Leste', rank: 'E', fame: 0 });
@@ -31,7 +31,7 @@ await t('LME-01 marcos (63) e eventos (192) de expansão das culturas + Runeterr
     return { st, ebEv: ebEv.length, nmLow: nmLow.length, nmHigh: nmHigh.length, runM: runM.length };
   `);
   assert.equal(res.st.milestones, 63);
-  assert.equal(res.st.events, 192);
+  assert.equal(res.st.events, 233);
   assert.ok(res.ebEv > 0, 'Mar do Leste tem eventos para rank E e fama 0');
   assert.equal(res.nmLow, 0, 'Novo Mundo exige rank/fama compatível (progressão lenta)');
   assert.ok(res.nmHigh > 0, 'Novo Mundo libera eventos com rank S e fama 60');

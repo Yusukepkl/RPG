@@ -84,3 +84,4 @@
 **Economia:** Cristais Hextec, aço de petricita, runas, pesca de monstros marinhos e escolta naval.
 **Conflito:** A disputa entre reinos vizinhos e a pressão crescente da Névoa Negra e da Fenda do Vazio.
 **Onde vive:** Águas de Sentina (Mar do Leste), Demacia/Piltover/Zaun (Mar do Oeste), Freljord (Mar do Norte), Ixtal e costa sul de Shurima (Mar do Sul), Ionia/Noxus/Shurima/Bandópolis/Ilhas das Sombras (Grande Linha), Targon (Ilhas do Céu), Recife dos Marai (Ilha dos Homens-Peixe), Camavor e Cratera da Areia Roxa (Novo Mundo).
+<!-- dados: {"_col":"ISLAND_TRADITIONS","_ord":12,"culture":"Runeterra","systemId":"mana","weights":{"Mar do Leste":6,"Mar do Oeste":10,"Mar do Norte":8,"Mar do Sul":6,"Grande Linha":12,"Ilha dos Homens-Peixe":4,"Ilhas do Céu":8,"Novo Mundo":10},"flavor":"§flavor","authority":"§Autoridade","economy":"§Economia","conflict":"§Conflito"} -->

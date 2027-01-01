@@ -1,6 +1,6 @@
 # Catálogo de Itens e Equipamentos de Runeterra
 
-Todos os itens clássicos de League of Legends, equipamentos colecionáveis de Legends of Runeterra e armas especiais/Darkin.
+Armas, engenhocas Hextec e Quimtec, aço de petricita, relíquias de Runeterra e armas Darkin.
 
 - Sem números de preço, dano ou bônus na prosa.
 - Sem comentário de dados do jogo nas entradas novas.
@@ -726,7 +726,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-coroa-do-rei-demoniaco — Coroa de Aposta-Alta
-`original: sim · mar: Mar do Oeste · sistema: mana · rank: B · tipo: Vigor, Armadura, Ataque, Cadência, Arcano, MagicResist, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Mar do Oeste · sistema: mana · rank: B · tipo: Vigor, Armadura, Ataque, Cadência, Arcano, Resistência mágica, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Fossos de aposta de Noxus e porões de torneio clandestino do Mar do Oeste.
 **Aparência:** Arquinho baixo de bronze escurecido encravado de sete moedas tortas furadas a prego que esquentam conforme a sequência de vitórias.
 **História:** Inventada por juiz de rinha para premiar quem não cai nem pede trégua; na primeira escorregada, a própria ferragem cobra o juro.
@@ -846,7 +846,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-crueldade — Luva de Castigo-Seco
-`original: sim · mar: Mar do Oeste · sistema: mana · rank: B · tipo: Armadura, Arcano, MagicResist · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Mar do Oeste · sistema: mana · rank: B · tipo: Armadura, Arcano, Resistência mágica · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Oficinas de aposta em Noxus e mirantes altos de Monte Targon.
 **Aparência:** Braçadeira larga de bronze velho cheia de rebites rombudos com uma pequena luneta opaca cravada no dorso da mão.
 **História:** Famosa nos campeonatos de trapiche por dar castigo seco em quem perde o passo e fica parado olhando para o chão.
@@ -1036,7 +1036,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-esmagadores-acorrentados — Botas de Cais-Firme
-`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: C · tipo: Resistência mágica, Botas, Firmeza, MagicResist · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: C · tipo: Resistência mágica, Botas, Firmeza · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Sapatarias de tropa perto do Bastião, em Noxus.
 **Aparência:** Botas baixas de couro de foca grosso com biqueira achatada de chumbo e argola presa no peito do pé para travar em tábua.
 **História:** Saíram da birra de sargentos fartos de ver homem travado por feitiço no meio da vala; pisa fundo no cascalho e não recua.
@@ -1376,7 +1376,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-jaksho-o-inconstante — Couraça de Muda-Casca
-`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: A · tipo: Vigor, Resistência mágica, Armadura, MagicResist · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: A · tipo: Vigor, Resistência mágica, Armadura · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Montada com conchas duras de tartarugas marinhas raras pescadas em fossas do sul e vendida fechada em leilão militar.
 **Aparência:** Armadura peitoral feita de lâminas cinza-esverdeadas de concha espessa e couro de peixe-couraçado, sobrepostas como telhas que rangem e se apertam ao menor choque.
 **História:** Mestre armoreiro notou que a carapaça do bicho endurecia depois de apanhar de arpão duas ou três vezes. Vestida no corpo certo, parece aprender o jeito da briga em vez de rachar de primeira.
@@ -1696,7 +1696,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-medalhao-dos-solari-de-ferro — Disco de Meio-Dia
-`original: sim · mar: Ilhas do Céu · sistema: mana · rank: C · tipo: Vigor, Resistência mágica, Armadura, Aura, Ativável, MagicResist, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Ilhas do Céu · sistema: mana · rank: C · tipo: Vigor, Resistência mágica, Armadura, Aura, Ativável, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Fundido em oficinas nos altos ensolarados do Monte Targon, usando bronze lavado de rio e ferro cinza.
 **Aparência:** Disco chato de peito em bronze claro e ferro escovado, sulcos em forma de relógio solar ao redor de uma lente grossa transparente.
 **História:** Gente que marcha por encosta gelada aprende a respeitar peça que nunca esfria contra a camisa. Batendo a mão na lente no aperto, o metal estende um clarão redondo que segura pancada para todo mundo ao redor.
@@ -1726,7 +1726,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-mascara-abissal — Elmo de Carranca
-`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: B · tipo: Vigor, Resistência mágica, Aceleração, MagicResist · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: B · tipo: Vigor, Resistência mágica, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Fundida em forjas fechadas de fronteira com bronze arrancado de escavações antigas no fundo de cânions salgados.
 **Aparência:** Elmo-máscara de bronze escurecido com carranca de boca aberta, chifres grossos voltados para baixo e fendas curtas nos olhos por onde vaza ar morno.
 **História:** Nascida para capitães que entravam de cara em covas cheias de bicho estranho e bruxaria, a peça transforma proximidade em pressão física. Quem encosta demais sente a cabeça pesar e o encanto falhar no meio da frase.
@@ -1956,7 +1956,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Fonte:** criação do jogo
 
 ## RUN-ITM-resplendor-vazio — Peitoral de Fumarola
-`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: B · tipo: Vigor, Resistência mágica, Recuperação, Aura, MagicResist, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
+`original: sim · mar: Grande Linha · sistema: ferro_negro · rank: B · tipo: Vigor, Resistência mágica, Recuperação, Aura, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Fundida em fornos clandestinos que misturam ferro de quilha com escória roxa retirada de fumarolas secas.
 **Aparência:** Peitoral grosso de chapa preta e vidro vulcânico arroxeado, riscado por veios quentes que cheiram a enxofre seco.
 **História:** Pensada para segurar o calor arisco de uma fenda vulcânica dentro de chapa militar, a peça cozinha qualquer um que encoste demais. Companheiro esperto evita marchar ombro a ombro com quem veste isso.

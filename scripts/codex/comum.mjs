@@ -11,7 +11,8 @@ export const CULTURAS = [
   ['fortalezas-ferro-negro', /fortalezas|ferro negro|berserk/i, 'Fortalezas do Ferro Negro'],
   ['oficinas-da-troca', /oficinas|fullmetal|alquimia/i, 'Oficinas da Troca'],
   ['atois-dos-despertos', /at[óo]is|x-men|marvel/i, 'Atóis dos Despertos'],
-  ['portos-de-detetives', /portos de detetives|dc \/|vertigo/i, 'Portos de Detetives']
+  ['portos-de-detetives', /portos de detetives|dc \/|vertigo/i, 'Portos de Detetives'],
+  ['runeterra', /runeterra|terras do portal|league of legends/i, 'Runeterra']
 ];
 export function culturaSlug(txt) {
   if (!txt) return '';

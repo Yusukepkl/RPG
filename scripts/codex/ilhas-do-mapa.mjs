@@ -96,7 +96,7 @@ function lerIlha(t, tradicoes) {
   const autoridade = linha(t.texto, 'Autoridade') || frases(linha(t.texto, 'Quem manda'))[0] || '';
   const historia = frases(linha(t.texto, 'História'));
   const aparencia = linha(t.texto, 'Aparência');
-  const trad = tradicoes.find(x => x.culture === culture) || {};
+  const trad = tradicoes.find(x => x.culture === culture || culturaSlug(x.culture) === cult) || {};
   const fundo = doAtlas ? aparencia : deRuneterra ? [aparencia, historia.slice(0, -1).join(' ')].filter(Boolean).join(' ') : historia.join(' ');
   const boato = doAtlas ? linha(t.texto, 'Boato no porto') : deRuneterra ? historia[historia.length - 1] : zona ? frases(linha(t.texto, 'Criaturas e eventos')).slice(-1)[0] : linha(t.texto, 'Rivalidades');
   const [islandType, stance] = zona ? ['hostil', 'hostil'] : tipoDe(autoridade, regiao, t.id);
