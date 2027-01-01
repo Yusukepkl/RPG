@@ -52,7 +52,7 @@ const TEXTO_DE_ILHA = ['economy', 'currentConflict', 'background', 'rumorHook'];
 export const PACOTES = {
   mundo: {
     janela: 'UVP_CODEX_MUNDO',
-    campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'] },
+    campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'], FRUITS_CATALOG: ['background', 'description', 'traits', 'historyLog'] },
     listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS', 'CODEX_MOLDES_SAGA', 'CODEX_BANDO']
   },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },

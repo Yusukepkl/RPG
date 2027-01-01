@@ -2681,6 +2681,100 @@ const COMBAT_ROUND = Object.freeze({
   flee: Object.freeze({ pursePct: 15, minPurse: 100, fameLossPct: 5, islandWeight: -6 })
 });
 
+/**
+ * Golpes, status e atributos (ADR 0030; pedido do Jhon de 01/01: luta no jeito de Pokémon, Dragon Quest e Honkai, com as rodadas
+ * de sempre). Nada aqui sorteia o que o capitão tenta: o acerto é uma força contra MOVE_RULES.needs, como a conversa e a ação livre.
+ * Abaixo da marca, o golpe só roça: grazeMult da força e nenhum efeito.
+ * - perSpeed: quanto do acerto cai por ponto de velocidade (HT) que o alvo tem a mais; perFocus: por degrau de foco; blind: quem está cego.
+ * - weakBreak: o golpe de um elemento que fere mais o alvo gasta a guarda dele esta vez a mais (o ponto fraco que quebra a guarda).
+ * - gauge: a barra do golpe especial. Enche com a parte da vida do inimigo que o capitão tira (perDealtPct) e com a que ele perde
+ *   (perTakenPct); acertar o elemento fraco soma weakHit. Cheia, libera o Golpe Especial (mult), que passa pela guarda.
+ * - stages: degraus de atributo na luta, de min a max. forca e defesa: fração por degrau; velocidade e foco: pontos por degrau.
+ * - foeFxPct: chance, por jeito de bater, de o golpe do inimigo com elemento deixar o status do elemento (o inimigo pode ser sorteado).
+ * - weapons: o que a peça da mão precisa ter no nome para liberar os golpes de lâmina e de disparo.
+ */
+const MOVE_RULES = Object.freeze({
+  needs: 50, perSpeed: 0.4, perFocus: 10, blind: -35, grazeMult: 0.5, weakBreak: 1.5,
+  techAcc: 90, reinforceFatigue: 4,
+  gauge: Object.freeze({ max: 100, perDealtPct: 1.5, perTakenPct: 1, weakHit: 10, mult: 2.2 }),
+  stages: Object.freeze({ min: -2, max: 2, forca: 0.15, defesa: 0.15, velocidade: 10, foco: 10 }),
+  foeFxPct: Object.freeze({ golpe: 0, forte: 25 }),
+  weapons: Object.freeze({
+    lamina: /espada|sabre|faca|adaga|katana|l[aâ]mina|machad|cutelo|foice|lan[cç]a|alabarda|punhal|florete|tridente/i,
+    disparo: /pistola|mosquete|rifle|arcabuz|espingarda|besta|\barco\b|rev[oó]lver|garrucha|bacamarte/i
+  })
+});
+
+/** Nome de cada atributo que sobe ou desce na luta. */
+const STAT_LABELS = Object.freeze({ forca: 'Força', defesa: 'Defesa', velocidade: 'Velocidade', foco: 'Foco' });
+
+/**
+ * Status da luta. rounds: quantas rodadas dura (chefe fica com metade, no mínimo 1). dotPct: parte da vida máxima que sai no começo
+ * de cada rodada (grow: a mais por rodada que passa); nunca derruba, deixa em 1. skip: perde a vez; depois de passar, rest rodadas sem
+ * poder pegar de novo. hit: força dos golpes de quem está assim (o cego também erra mais, pelo acerto). elem: quanto entra de cada elemento em quem está assim. blind: cego.
+ * immune: quem é deste elemento não pega. from: o elemento do inimigo que deixa este status.
+ */
+const STATUS_EFFECTS = Object.freeze({
+  queimado: Object.freeze({ label: 'Queimado', rounds: 3, dotPct: 4, hit: 0.9, immune: 'fogo', from: 'fogo' }),
+  sangrando: Object.freeze({ label: 'Sangrando', rounds: 3, dotPct: 5 }),
+  envenenado: Object.freeze({ label: 'Envenenado', rounds: 4, dotPct: 2, grow: 1 }),
+  congelado: Object.freeze({ label: 'Congelado', rounds: 1, skip: true, rest: 2, immune: 'gelo', from: 'gelo' }),
+  atordoado: Object.freeze({ label: 'Atordoado', rounds: 1, skip: true, rest: 2, from: 'raio' }),
+  encharcado: Object.freeze({ label: 'Encharcado', rounds: 3, elem: Object.freeze({ raio: 1.3, fogo: 0.8 }), immune: 'agua', from: 'agua' }),
+  cego: Object.freeze({ label: 'Cego', rounds: 2, hit: 0.7, blind: true, from: 'sombra' })
+});
+
+/**
+ * Golpes que qualquer um aprende na rua (galho corpo) e com a arma na mão (galho arma). O especial vem da barra.
+ * power: força do golpe (0 = não bate: só status ou reforço). cost: fôlego a mais. acc: acerto de base. heavy: é o golpe forte de
+ * sempre (COMBAT_ROUND.breath). status: o que deixa no alvo, se entrar inteiro. stat: degrau que muda ({who: 'eu' | 'alvo'}).
+ * foeBreath: fôlego que tira do alvo. selfHurtPct: parte da vida do capitão que o golpe cobra. special: só com a barra cheia.
+ * line: a frase do golpe na cena ({cap} e {foe}).
+ */
+const BASE_MOVES = Object.freeze([
+  Object.freeze({ id: 'GLP-01', name: 'Golpe Direto', branch: 'corpo', kind: 'ataque', power: 1, cost: 0, acc: 95, line: '{cap} solta um direto no meio de {foe}.' }),
+  Object.freeze({ id: 'GLP-02', name: 'Golpe Pesado', branch: 'corpo', kind: 'ataque', power: 1, cost: 0, acc: 70, heavy: true, line: '{cap} põe o peso do corpo inteiro no braço.' }),
+  Object.freeze({ id: 'GLP-03', name: 'Rasteira', branch: 'corpo', kind: 'ataque', power: 0.6, cost: 4, acc: 85, stat: Object.freeze({ who: 'alvo', id: 'velocidade', step: -1 }), line: '{cap} varre o pé de {foe} por baixo.' }),
+  Object.freeze({ id: 'GLP-04', name: 'Soco no Estômago', branch: 'corpo', kind: 'ataque', power: 0.8, cost: 6, acc: 80, foeBreath: 12, line: '{cap} afunda o punho na barriga de {foe}, e o ar sai todo.' }),
+  Object.freeze({ id: 'GLP-05', name: 'Cabeçada', branch: 'corpo', kind: 'ataque', power: 1.1, cost: 8, acc: 60, status: 'atordoado', selfHurtPct: 3, line: '{cap} agarra {foe} pela gola e bate com a testa.' }),
+  Object.freeze({ id: 'GLP-06', name: 'Poeira nos Olhos', branch: 'corpo', kind: 'status', power: 0, cost: 4, acc: 75, status: 'cego', line: '{cap} joga um punhado de poeira na cara de {foe}.' }),
+  Object.freeze({ id: 'GLP-07', name: 'Grito de Guerra', branch: 'corpo', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: Object.freeze({ who: 'eu', id: 'forca', step: 1 }), line: '{cap} solta um grito que faz {foe} dar meio passo para trás.' }),
+  Object.freeze({ id: 'GLP-08', name: 'Postura Firme', branch: 'corpo', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: Object.freeze({ who: 'eu', id: 'defesa', step: 1 }), line: '{cap} planta os pés e fecha a guarda, sem pressa.' }),
+  Object.freeze({ id: 'GLP-09', name: 'Corte Fundo', branch: 'arma', weapon: 'lamina', kind: 'ataque', power: 0.9, cost: 6, acc: 80, status: 'sangrando', line: '{cap} abre um corte comprido no braço de {foe}.' }),
+  Object.freeze({ id: 'GLP-10', name: 'Tiro na Perna', branch: 'arma', weapon: 'disparo', kind: 'ataque', power: 0.7, cost: 6, acc: 85, stat: Object.freeze({ who: 'alvo', id: 'velocidade', step: -1 }), line: '{cap} mira baixo e acerta a coxa de {foe}.' }),
+  Object.freeze({ id: 'GLP-ESP', name: 'Golpe Especial', branch: 'especial', kind: 'ataque', power: 1, cost: 0, acc: 100, special: true, line: '{cap} junta tudo o que guardou na luta num golpe só.' })
+]);
+
+/** Quanto um degrau de atributo vale: multiplicador para força e defesa, pontos para velocidade e foco. Conta pura. */
+function stageValue(stat, step) {
+  const S = MOVE_RULES.stages;
+  const n = Math.max(S.min, Math.min(S.max, Math.round(Number(step) || 0)));
+  return stat === 'forca' || stat === 'defesa' ? 1 + S[stat] * n : S[stat] * n;
+}
+
+/**
+ * A força de acerto de um golpe. Conta pura, sem sorteio.
+ * @param {{acc: number, mySpeed: number, foeSpeed: number, focus: number, blind: boolean}} f
+ * @returns {{force: number, ok: boolean}}
+ */
+function moveForce(f) {
+  const M = MOVE_RULES;
+  const force = Math.max(0, Math.min(100, Math.round(Number(f.acc) - M.perSpeed * Math.max(0, (Number(f.foeSpeed) || 0) - (Number(f.mySpeed) || 0)) + stageValue('foco', f.focus) + (f.blind ? M.blind : 0))));
+  return { force, ok: force >= M.needs };
+}
+
+/** Pega este status quem é deste elemento? Chefe fica com metade do tempo. @returns {number} rodadas (0 = não pega) */
+function statusRounds(statusId, element, boss) {
+  const S = STATUS_EFFECTS[statusId];
+  if (!S || (S.immune && S.immune === element)) return 0;
+  return boss ? Math.max(1, Math.floor(S.rounds / 2)) : S.rounds;
+}
+
+/** O status que o golpe de um elemento deixa (STATUS_EFFECTS.from). @returns {string|null} */
+function statusFromElement(element) {
+  return Object.keys(STATUS_EFFECTS).find(id => STATUS_EFFECTS[id].from && STATUS_EFFECTS[id].from === element) || null;
+}
+
 /** O que um tripulante sabe fazer numa briga, pela classe e pela subclasse. */
 function crewRoundPart(classId, subClassId) {
   const front = [classId, subClassId].some(id => CREW_CLASSES.some(c => c.id === id && c.combatant));
