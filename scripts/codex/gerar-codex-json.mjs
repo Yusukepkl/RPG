@@ -38,6 +38,7 @@ import { montarCriaturas } from './criaturas-regras.mjs';
 import { montarRegrasEspeciais } from './especiais-regras.mjs';
 import { montarMoldesDeSaga } from './sagas-regras.mjs';
 import { montarBando } from './bando-regras.mjs';
+import { montarCartasDoNarrador } from './narrador-regras.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -56,7 +57,7 @@ export const PACOTES = {
     listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS', 'CODEX_MOLDES_SAGA', 'CODEX_BANDO']
   },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
-  lore: { janela: 'UVP_CODEX_LORE', lore: true },
+  lore: { janela: 'UVP_CODEX_LORE', lore: true, listas: ['CODEX_CARTAS_NARRADOR'] },
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
 };
 /** Coleções que ficam inteiras na abertura, mas em colunas: o nome de cada campo entra uma vez só, e a primeira tela fica mais leve. */
@@ -286,9 +287,11 @@ export function gerar({ darCodigos = false } = {}) {
   d.colecoes.CODEX_MOLDES_SAGA = sagas.moldes;
   const bando = montarBando(d);
   d.colecoes.CODEX_BANDO = bando.bando;
+  const cartas = montarCartasDoNarrador(d);
+  d.colecoes.CODEX_CARTAS_NARRADOR = cartas.cartas;
   d.problemas.push(
     ...racas.problemas, ...pessoas.problemas, ...faccoes.problemas, ...eventos.problemas, ...misterios.problemas,
-    ...itens.problemas, ...criaturas.problemas, ...tecnicasCodex.problemas, ...especiais.problemas, ...sagas.problemas, ...bando.problemas,
+    ...itens.problemas, ...criaturas.problemas, ...tecnicasCodex.problemas, ...especiais.problemas, ...sagas.problemas, ...bando.problemas, ...cartas.problemas,
     ...porElementos(d.colecoes)
   );
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
