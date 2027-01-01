@@ -70,8 +70,7 @@ await t('DR-02 a saga guarda o capítulo dela ao fechar: feitos, perdas, dívida
     ${HELPERS}
     const s = untilOpen(1);
     H.go(s.code);
-    const mold = SAGA_MOLDS.find(m => m.id === s.moldId) || UVP_ARCS.status().saga && SAGA_MOLDS[0];
-    const kind = (SAGA_MOLDS.find(m => m.id === s.moldId) || { help: ['salvamento'] }).help[0];
+    const kind = UVP_ARCS.sagaMold(s.moldId).help[0];
     const d = UVP_LIVING_WORLD.recordDeed({ kind, code: s.code, key: 'dr-02' });
     if (!d || d.ok === false) throw new Error('ato: ' + JSON.stringify(d));
     const day = state.worldDay;
