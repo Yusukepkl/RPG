@@ -1616,7 +1616,7 @@ Códex: `MYS-001`, `EVT-006`
 **Aparência:** Funil claro de nuvens rodando sem pressa em cima de um círculo de lajes lisas de tanto atrito.
 **Fonte:** criação do jogo
 
-## RUN-MON-anfitriao-das-escamas-de-nevoa — Arco do Peixe-Bruma
+## RUN-MON-anfitriao-das-escamas-de-nevoa — Pórtico do Peixe-Bruma
 `original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
 **Autoridade:** Cronistas de idade e guardas do abrigo cuidam das placas talhadas e separam briga de viajante teimoso.
 **Economia:** Roda de conversa perto do fogareiro, cópia de relato de maré, troca de carta de vento e resina seca.

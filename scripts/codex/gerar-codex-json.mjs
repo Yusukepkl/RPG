@@ -219,10 +219,19 @@ export function lerCodex() {
  * Lista de fichas em colunas: { campo: [valor de cada ficha] }, sem repetir o nome dos campos em cada ficha.
  * Ficha sem o campo leva null; campo de `vazios` leva '' no lugar da coluna (o texto vem no pacote).
  */
+// Coluna com até 64 valores diferentes vai como {v: valores, i: uma letra por ficha}: a primeira tela fica bem menor.
+// Quem abre é abrirColunas (01), com as mesmas letras.
+const LETRAS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+function poucosValores(valores) {
+  const v = [...new Set(valores.map(x => JSON.stringify(x)))];
+  if (v.length > LETRAS.length) return valores;
+  const d = { v: v.map(x => JSON.parse(x)), i: valores.map(x => LETRAS[v.indexOf(JSON.stringify(x))]).join('') };
+  return JSON.stringify(d).length < JSON.stringify(valores).length ? d : valores;
+}
 function emColunas(col, lista, vazios) {
   const campos = [...new Set(lista.flatMap(o => Object.keys(o)))];
   if (lista.some(o => Object.values(o).includes(null))) throw new Error(`${col}: campo com null não cabe em colunas`);
-  return Object.fromEntries(campos.map(c => [c, vazios.includes(c) ? '' : lista.map(o => (c in o ? o[c] : null))]));
+  return Object.fromEntries(campos.map(c => [c, vazios.includes(c) ? '' : poucosValores(lista.map(o => (c in o ? o[c] : null)))]));
 }
 
 /** Separa a abertura dos pacotes. Quem junta de volta é UVP_PACOTES (01), sem perder nem mudar nada. */
