@@ -270,6 +270,12 @@ function sailByScene(toCode, route) {
   playAndShowScene(`Zarpar para ${plan.toName}`, '', { engineAction: { type: 'set_sail', toCode: plan.toCode, route } });
   jumpToTab('jogar');
 }
+/** O que se faz andando pela ilha vira cena da Aventura: gasta horas e o mundo anda junto. */
+function walkByScene(label, outcome, engineAction) {
+  if (sceneHoldsCaptain()) return;
+  playAndShowScene(label, outcome, { engineAction });
+  jumpToTab('jogar');
+}
 /** Um dia de mar pedido no mapa: a mesma escolha da Aventura, sem sair da carta. @returns {boolean} o dia passou */
 function seaDayByScene() {
   if (sceneHoldsCaptain()) return false;
@@ -439,6 +445,32 @@ function choiceLook(o) {
   const risk = String(o.risco || '');
   const tone = /alt|grave|mort|letal|perig|muito/i.test(risk) ? 'coral' : /baix|nenhum|sem risco|pouco|mínim/i.test(risk) ? 'tide' : 'sun';
   return { icon: look.icon, tone };
+}
+
+/** Botão de uma escolha: o mesmo cartão na Aventura e na aba A ilha. */
+function choiceHtml(o, cls) {
+  const look = choiceLook(o);
+  return `
+            <button type="button" data-opt="${esc(o.id)}" class="${cls} uvp-choice uvp-tone-${look.tone}">
+              <span class="uvp-choice-icon"><i data-lucide="${look.icon}" aria-hidden="true"></i></span>
+              <span class="uvp-choice-text">
+                <div class="uvp-choice-label">${esc(o.label)}</div>
+                <div class="uvp-choice-meta"><span>Risco:</span> ${esc(o.risco)} · <span>Preço:</span> ${esc(o.preco)}</div>
+              </span>
+            </button>`;
+}
+
+/** Joga uma escolha da cena aberta, venha o toque de onde vier. */
+function playOption(id, btn) {
+  const curNum = state.meta.sceneNumber;
+  const opt = ((state.currentScene && state.currentScene.options) || []).find(x => x.id === id);
+  if (!opt) return;
+  const play = () => playAndShowScene(opt.label, opt.outcome, Object.assign({}, opt, { expectedSceneNumber: curNum, idempotencyKey: 'ui-scene-' + curNum + '-' + String(opt.id || 'opt') }));
+  if (!opt.playerTimeOrder || !btn) { play(); return; }
+  // Meses de mundo levam uns segundos no celular: a tela avisa antes de começar.
+  document.querySelectorAll('#tab-jogar .opt-btn').forEach(b => { b.disabled = true; });
+  btn.querySelector('.uvp-choice-label').textContent = 'O tempo passa...';
+  setTimeout(() => { play(); if (state.meta.sceneNumber === curNum) renderAll(); }, 60);
 }
 
 /** O bloco "Mais desta cena" da Aventura fica aberto se o jogador abriu (só tela). */
@@ -806,17 +838,7 @@ function renderJogar() {
   }
   const shownOptions = fight && fight.active ? s.options.filter(o => !o.fold) : s.options.slice(0, OPTIONS_AT_ONCE);
   const moreOptions = s.options.filter(o => !shownOptions.includes(o));
-  const optionHtml = (o) => {
-    const look = choiceLook(o);
-    return `
-            <button type="button" data-opt="${esc(o.id)}" class="opt-btn uvp-choice uvp-tone-${look.tone}">
-              <span class="uvp-choice-icon"><i data-lucide="${look.icon}" aria-hidden="true"></i></span>
-              <span class="uvp-choice-text">
-                <div class="uvp-choice-label">${esc(o.label)}</div>
-                <div class="uvp-choice-meta"><span>Risco:</span> ${esc(o.risco)} · <span>Preço:</span> ${esc(o.preco)}</div>
-              </span>
-            </button>`;
-  };
+  const optionHtml = (o) => choiceHtml(o, 'opt-btn');
   const premiseInNarration = !!s.premise && s.paragraphs.some(p => String(p.text || '').includes(s.premise));
   // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
   // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
@@ -982,22 +1004,7 @@ function renderJogar() {
   if (btnQueueV) btnQueueV.onclick = () => { const n = playSceneAudioQueue(); showToast(`Lendo ${n} falas, uma voz para cada pessoa.`, 'ok'); };
   document.getElementById('btn-voice-stop').onclick = () => { stopVoice(); stopSceneAudioQueue(); };
   el.querySelectorAll('.opt-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const curNum = (state && state.meta) ? state.meta.sceneNumber : 0;
-      const opt = state.currentScene && Array.isArray(state.currentScene.options)
-        ? state.currentScene.options.find(x => x.id === btn.dataset.opt)
-        : null;
-      if (!opt) return;
-      const play = () => playAndShowScene(opt.label, opt.outcome, Object.assign({}, opt, {
-        expectedSceneNumber: curNum,
-        idempotencyKey: 'ui-scene-' + curNum + '-' + String(opt.id || 'opt')
-      }));
-      if (!opt.playerTimeOrder) { play(); return; }
-      // Meses de mundo levam uns segundos no celular: a tela avisa antes de começar.
-      el.querySelectorAll('.opt-btn').forEach(b => { b.disabled = true; });
-      btn.querySelector('.uvp-choice-label').textContent = 'O tempo passa...';
-      setTimeout(() => { play(); if (state.meta.sceneNumber === curNum) renderAll(); }, 60);
-    });
+    btn.addEventListener('click', () => playOption(btn.dataset.opt, btn));
   });
   el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
   document.getElementById('btn-submit-free-move').onclick = () => {
@@ -2395,7 +2402,10 @@ function wireDesks(root, redraw) {
   root.querySelectorAll('[data-forge-order]').forEach(b => { b.onclick = () => doneIn(window.UVP_CRAFT_ENGINE.orderForge(b.dataset.forgeOrder)); });
   root.querySelectorAll('[data-forge-take]').forEach(b => { b.onclick = () => doneIn(window.UVP_CRAFT_ENGINE.takeForgeOrder()); });
   root.querySelectorAll('[data-trade]').forEach(b => { b.onclick = () => doneIn(window.UVP_ECON_ENGINE.tradeGoods(b.dataset.trade, b.dataset.side)); });
-  root.querySelectorAll('[data-part]').forEach(b => { b.onclick = () => doneIn(window.UVP_VOYAGE_ENGINE.explorePart(b.dataset.part)); });
+  root.querySelectorAll('[data-part]').forEach(b => { b.onclick = () => {
+    const part = window.UVP_VOYAGE_ENGINE.partsHere().find(p => p.id === b.dataset.part);
+    if (part) walkByScene(`Procurar ${part.name}`, `${captainDisplayName()} divide a comida, deixa o cais para trás e procura ${part.name}.`, { type: 'explore_part', partId: part.id });
+  }; });
 
   // Mercado negro: só com o bando nele e com dinheiro no caixa.
   root.querySelectorAll('.bm-buy-btn').forEach(b => b.addEventListener('click', () => {
@@ -3206,163 +3216,114 @@ function wireMundoAtlasEvents(el) {
 // LOCAIS DISTINTOS POR ILHA — DESCOBERTA PROGRESSIVA & BACKGROUND INDIVIDUAL
 // ============================================================================
 
+/** Aba A ilha: o que dá para fazer aqui, os lugares, a gente e os serviços do porto. O que gasta tempo vira cena. */
 function renderLocalV2() {
   const el = document.getElementById('tab-local');
   if (!el) return;
-  const rawIsl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Ilha Inicial', sea: 'Mar do Leste', culture: 'Mar do Leste' };
-  const m = enrichIslandMetadata(rawIsl);
+  const m = enrichIslandMetadata(state.currentIsland || ALL_ISLANDS[0]);
   const sc = state.currentScene;
-  const discInfo = islandPlacesView(m);
-  const subPlaces = discInfo.visitedPlaces;
-  if (activeSubPlaceIdx >= subPlaces.length) activeSubPlaceIdx = 0;
-  const activeSub = subPlaces[activeSubPlaceIdx] || discInfo.all[0];
-  const pres = (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function')
-    ? window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({
-        island: m,
-        subPlaceId: activeSub && activeSub.id ? String(activeSub.id) : null,
-        subPlaceName: activeSub && activeSub.name ? String(activeSub.name) : null,
-        subPlaces: discInfo.all,
-        includeRumors: true
-      })
-    : null;
-  const isAtSea = pres ? pres.context.isAtSea : (state.meta.mode === 'sea');
-  const crewHere = pres ? pres.crewHere : (state.crew || []).filter(c => c && c.alive !== false);
-  const prisonersHere = pres ? pres.prisonersAboard : [];
-  const npcsInSub = pres ? pres.presentInSubPlace : [];
-  const npcsElsewhere = pres ? pres.presentElsewhereOnIsland : [];
-  const seaEncounters = pres ? pres.seaEncounters : [];
-  const seaRumors = pres ? pres.seaRumors : [];
-  // Rotina da ilha (Pacote V): quem conhecemos e está fora agora (mar, campos, casa) e o movimento de cada lugar.
-  const awayNow = pres && Array.isArray(pres.awayNow) ? pres.awayNow : [];
-  const bustle = pres && pres.bustle ? pres.bustle : {};
-  const bustleCls = { vazio: 'bg-slate-800 text-slate-400', calmo: 'bg-sky-500/15 text-sky-200', movimentado: 'bg-amber-500/20 text-amber-200', cheio: 'bg-rose-500/20 text-rose-200' };
-  const opts = (sc && Array.isArray(sc.options)) ? sc.options : [];
-  // Relógio do lugar: o passo de facção que está para acontecer aqui; sem nenhum, a tensão da ilha.
-  const step = isAtSea ? null : window.UVP_LIVING_WORLD.imminentAt(m.code)[0] || null;
-  const live = window.UVP_MEGA_UPGRADE.getIslandLiveState(m.name);
-  const clock = step
-    ? { label: 'Relógio: ' + step.name, val: step.clock, max: step.maxClock, text: step.name + ' está para ' + (FACTION_STEP_SCENE_TEXT[step.tipo] || 'mexer na ilha') + '. Dá para ajudar, atrapalhar ou lucrar na aba Jogar.' }
-    : { label: 'Tensão da ilha', val: Math.round(Number(live && live.tension) || 0), max: 100, text: isAtSea ? 'No mar, o prazo que corre é o da viagem.' : 'Ninguém está para agir nesta ilha agora.' };
-  const clockPct = clock.max ? 100 * clock.val / clock.max : 0;
-  const scNo = Number(state.meta.sceneNumber) || 1;
-  const sceneActs = window.UVP_CREW_ENGINE.actsOfScene(scNo);
-  const capName = state.meta.captainName || 'Capitão';
+  const places = islandPlacesView(m);
+  const seen = places.visitedPlaces;
+  if (activeSubPlaceIdx >= seen.length) activeSubPlaceIdx = 0;
+  const activeSub = seen[activeSubPlaceIdx] || places.all[0];
+  const pres = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ island: m, subPlaceId: String(activeSub.id), subPlaceName: activeSub.name, subPlaces: places.all, includeRumors: true });
+  const isAtSea = pres.context.isAtSea;
+  const away = Array.isArray(pres.awayNow) ? pres.awayNow : [];
+  const bustle = pres.bustle || {};
+  const held = Boolean(sc && sc.closeUp);
+  const cap = captainDisplayName();
 
-  const crewCard = (c) => {
-    const act = sceneActs.find(a => a.who === c.name);
-    const hurt = (state.injuries || []).some(i => i && i.target === c.name);
-    const st = Number.isFinite(Number(c.stamina)) ? Math.round(Number(c.stamina)) : 100;
-    const mood = act ? act.action : hurt ? 'Ferido.' : st < CREW_ACT_TUNING.restBelow ? 'Sem forças.' : 'De pé e à disposição.';
-    return `<button type="button" data-open-crew="${esc(c.name)}" class="text-left flex items-start gap-2 p-2 rounded-lg bg-slate-900 border ${act && act.defies ? 'border-rose-400/50' : 'border-slate-800'} text-xs">${illustrationImg('pessoa', c, 'w-12 h-12 rounded-md border border-amber-400/35 object-cover shrink-0')}<span class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 block">${esc(c.role || 'Tripulante')} · Estamina ${st}% · ${esc(crewBondLabel(crewRelationOf(capName, c.name)))}</span><span class="text-[11px] text-slate-300 block">${esc(mood)}</span></span></button>`;
-  };
-  // Quem o capitão conhece abre o dossiê; o resto é gente de passagem.
-  const knownOf = (n) => (state.npcs || []).find(k => k && k.status !== 'rumor' && (k.id === n.id || k.name === n.name)) || null;
-  const renderPresenceCard = (n, badgeText) => {
-    const k = knownOf(n);
-    const rel = k ? ' · ' + (k.relation || 'neutro') : '';
+  // Relógio do lugar: o passo de facção que está para acontecer aqui.
+  const step = isAtSea ? null : window.UVP_LIVING_WORLD.imminentAt(m.code)[0] || null;
+  const clock = step ? `${step.name} está para ${FACTION_STEP_SCENE_TEXT[step.tipo] || 'mexer na ilha'}. Ainda dá para se meter.` : '';
+
+  const options = (sc && sc.options) || [];
+  const doHtml = held
+    ? '<p class="text-sm text-slate-300">A Aventura está no meio de algo que não espera.</p><button type="button" id="loc-go-jogar" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Voltar para a Aventura</button>'
+    : options.length ? `<div class="uvp-choices">${options.slice(0, OPTIONS_AT_ONCE).map(o => choiceHtml(o, 'loc-opt-play')).join('')}</div>` : '<p class="text-sm text-slate-300">Nada pede decisão agora.</p>';
+
+  const placeRow = (p) => {
+    const ix = seen.findIndex(x => x.id === p.id);
+    const open = ix >= 0 && ix === activeSubPlaceIdx;
+    const mood = bustle[String(p.id)];
+    const hours = ix >= 0 ? PLACE_VISIT.hours.again : PLACE_VISIT.hours.first;
+    const title = ix >= 0 ? p.name : upFirst(PLACE_KINDS[PLACE_ROLE_IDS[places.all.indexOf(places.all.find(x => x.id === p.id)) % PLACE_ROLE_IDS.length]]);
     return `
-    <${k ? `button type="button" data-open-npc="${esc(k.name)}"` : 'div'} class="text-left flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs">
-      ${illustrationImg('pessoa', n, 'w-12 h-12 rounded-md border border-slate-700 object-cover shrink-0')}
-      <div class="min-w-0 flex-1">
-        <strong class="block truncate text-slate-100">${esc(n.name)}</strong>
-        <span class="text-[10px] text-slate-400 truncate block">${esc(n.role || 'Morador')}${badgeText ? ' · ' + esc(badgeText) : ''}${esc(rel)}</span>
-      </div>
-    </${k ? 'button' : 'div'}>
-  `;
+          <li class="p-2.5 rounded-lg bg-slate-900 border ${open ? 'border-amber-400' : 'border-slate-800'} space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              ${ix >= 0 ? `<button type="button" data-subp="${ix}" aria-expanded="${open}" class="loc-subp-btn min-w-0 flex-1 text-left">` : '<div class="min-w-0 flex-1">'}
+                <strong class="block text-sm text-slate-100">${esc(title)}</strong>
+                <span class="text-xs text-slate-400">${ix >= 0 ? esc([p.role, mood ? 'agora ' + mood : ''].filter(Boolean).join(' · ')) : 'O bando ainda não passou por lá'}</span>
+              ${ix >= 0 ? '</button>' : '</div>'}
+              ${held ? '' : `<button type="button" data-visit="${esc(p.id)}" ${open ? 'id="loc-btn-explore-proc"' : ''} class="shrink-0 ${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">${ix >= 0 ? 'Ir' : 'Procurar'} (${hours} h)</button>`}
+            </div>
+            ${open ? `
+            <p class="text-xs text-slate-300 leading-relaxed">${esc(p.background || p.desc)}</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="flex flex-wrap gap-1" role="group" aria-label="Etiqueta de ${esc(p.name)}">
+                ${Object.entries(window.UVP_LOCAL.placeTags).map(([id, label]) => {
+    const on = window.UVP_LOCAL.getPlaceTag(p.id) === id;
+    return `<button type="button" data-ptag="${id}" aria-pressed="${on}" class="loc-tag-btn px-2.5 py-1.5 rounded-lg border text-xs ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
+  }).join('')}
+              </div>
+              <button type="button" id="loc-speak-bg" class="${DESK_BTN} bg-sky-900/50 border-sky-400/40 text-sky-200">Ouvir</button>
+              <input id="loc-place-note" value="${esc((state.placeNotes && state.placeNotes[p.id]) || '')}" aria-label="Anotação sobre este lugar" placeholder="Sua anotação sobre este lugar" class="flex-1 min-w-[160px] px-2 py-1.5 rounded bg-slate-950 border border-slate-700 text-slate-100 text-xs">
+            </div>` : ''}
+          </li>`;
   };
+
+  // Quem o capitão conhece abre o dossiê; o resto é gente de passagem.
+  const personCard = (n, where) => {
+    const k = (state.npcs || []).find(x => x && x.status !== 'rumor' && (x.id === n.id || x.name === n.name)) || null;
+    const tag = k ? `button type="button" data-open-npc="${esc(k.name)}"` : 'div';
+    return `
+    <${tag} class="w-full text-left flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs">
+      ${illustrationImg('pessoa', n, 'w-12 h-12 rounded-md border border-slate-700 object-cover shrink-0')}
+      <span class="min-w-0 flex-1"><strong class="block truncate text-sm text-slate-100">${esc(n.name)}</strong><span class="block text-xs text-slate-400">${esc([n.role || 'Morador', where, k ? k.relation || 'neutro' : ''].filter(Boolean).join(' · '))}</span></span>
+    </${k ? 'button' : 'div'}>`;
+  };
+  const people = (key, title, list, empty) => `
+          <div class="space-y-1.5" data-presence-section="${key}">
+            <div class="text-xs text-slate-400 font-semibold">${title}</div>
+            ${list.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${list.join('')}</div>` : `<div class="text-xs text-slate-400">${empty}</div>`}
+          </div>`;
 
   el.innerHTML = `
     <div class="space-y-4">
-      <div class="card p-4 space-y-2 border-amber-500/40">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="text-[11px] uppercase tracking-wider text-amber-300 font-bold">Próximo passo daqui</div>
-          <span id="loc-presence-mode-badge" class="pill text-[10px] ${isAtSea ? 'bg-sky-500/20 text-sky-200 border-sky-400/40' : 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'}">${isAtSea ? ('Em mar aberto · ' + esc(m.sea)) : ('Atracado · ' + esc(m.name))}</span>
-        </div>
-        <div class="text-xs text-slate-300 leading-relaxed">${sc ? esc(sc.premise) : (isAtSea ? `Navegando em mar aberto no <strong>${esc(m.sea)}</strong>. Moradores de portos anteriores não estão a bordo.` : `Em <strong>${esc(m.name)}</strong> (${esc(activeSub.name)}), o próximo passo depende do rumo da narração em Jogar.`)}</div>
-        <div class="flex flex-wrap gap-2 pt-1">
-          <button id="loc-go-jogar" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Decidir na Aventura</button>
-          <button id="loc-go-mundo" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs">Mundo e rota →</button>
-          <button id="loc-go-codex" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs">Buscar no Códex →</button>
-        </div>
+      <div class="card p-4 space-y-2" data-no-fold="1">
+        <span id="loc-presence-mode-badge" class="pill text-xs ${isAtSea ? 'bg-sky-500/20 text-sky-200 border-sky-400/40' : 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'}">${isAtSea ? 'Em mar aberto' : 'Atracado'} · ${esc(m.sea)}</span>
+        <h2 class="uvp-page-title">${isAtSea ? 'No mar' : esc(m.name)}</h2>
+        ${isAtSea ? '<p class="text-sm text-slate-300">A ilha ficou para trás. O que há para fazer agora é a bordo.</p>' : `
+        <p class="text-sm text-slate-300">${esc(m.currentConflict || m.dailyLife || '')}</p>
+        <div class="flex flex-wrap gap-1.5 text-xs">
+          <span class="pill bg-slate-800 text-slate-200">Perigo ${m.danger} de 5</span>
+          <span class="pill bg-slate-800 text-slate-200">Ilha: ${esc(m.posture)}</span>
+          <span class="pill bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
+        </div>`}
+        <p class="text-xs text-amber-200" data-local-clock="${step ? 'passo' : 'calmo'}">${esc(clock)}</p>
       </div>
 
-      <div class="grid lg:grid-cols-2 gap-4">
-        <div id="loc-presence-panel" class="card p-4 space-y-3">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            ${isAtSea ? '' : illustrationThumb('cena', { name: activeSub.name, look: [activeSub.name, activeSub.desc || activeSub.description].filter(Boolean).join('. '), sea: m.sea })}
-            <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Pessoas aqui</h3>
-            <div class="flex flex-wrap items-center gap-2 min-w-0">
-              <span class="text-[10px] text-slate-400">${isAtSea ? 'Navio em mar aberto' : esc(activeSub.name)}</span>
-              <button type="button" id="loc-btn-explore-proc" class="px-2 py-0.5 rounded bg-violet-500/20 border border-violet-400/45 text-violet-200 text-[10px] font-semibold hover:bg-violet-500/30">${isAtSea ? 'Sondar o horizonte' : 'Explorar este ponto'}</button>
-            </div>
-          </div>
+      <div id="local-fazer" class="card p-4 space-y-3" data-no-fold="1">
+        <h3 class="text-sm font-bold text-amber-200">O que dá para fazer agora</h3>
+        ${doHtml}
+      </div>
 
-          <div class="space-y-1.5">
-            <div class="text-[10px] uppercase text-slate-400 font-semibold">Tripulação a bordo (${crewHere.length}/12)</div>
-            ${crewHere.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${crewHere.map(crewCard).join('')}</div>` : '<div class="text-xs text-slate-400">O bando começa vazio e recruta conforme a história.</div>'}
-            ${prisonersHere.length ? `<div class="text-[10px] text-rose-300 pt-1">Prisioneiros a bordo (${prisonersHere.length}): ${prisonersHere.map(p => esc(p.name)).join(', ')}</div>` : ''}
-          </div>
+      ${isAtSea ? '' : `
+      <div id="local-lugares" class="card p-4 space-y-3" data-no-fold="1">
+        <h3 class="text-sm font-bold text-amber-200">Lugares da ilha (${seen.length} de ${places.all.length})</h3>
+        <ul class="space-y-2">${places.all.map(placeRow).join('')}</ul>
+      </div>`}
 
-          ${isAtSea ? `
-            <div class="space-y-1.5" data-presence-section="sea-encounters">
-              <div class="text-[10px] uppercase text-sky-300 font-semibold">Encontros navais no alcance (${seaEncounters.length})</div>
-              ${seaEncounters.length
-                ? `<div class="grid sm:grid-cols-2 gap-1.5">${seaEncounters.map(e => renderPresenceCard(e, e.status || 'em mar aberto')).join('')}</div>`
-                : '<div class="text-xs text-slate-400">Nenhum outro navio ou contato físico no alcance imediato. Moradores das ilhas ficam nos seus portos.</div>'}
-            </div>
-          ` : `
-            <div class="space-y-1.5" data-presence-section="subplace">
-              <div class="text-[10px] uppercase text-emerald-300 font-semibold">Presentes agora neste ponto — ${esc(activeSub.name)} (${npcsInSub.length})</div>
-              ${npcsInSub.length
-                ? `<div class="grid sm:grid-cols-2 gap-1.5">${npcsInSub.map(n => renderPresenceCard(n, n.status || 'em campo')).join('')}</div>`
-                : '<div class="text-xs text-slate-400">Ninguém conhecido neste ponto agora.</div>'}
-            </div>
-            <div class="space-y-1.5" data-presence-section="away-now">
-              <div class="text-[10px] uppercase text-slate-400 font-semibold">Conhecidos fora agora (${awayNow.length})</div>
-              ${awayNow.length
-                ? `<div class="flex flex-wrap gap-1">${awayNow.map(a => `<span class="pill bg-slate-900 border border-slate-800 text-slate-300 text-[10px]">${esc(a.name)} · ${esc(a.where)}</span>`).join('')}</div>`
-                : '<div class="text-[11px] text-slate-500">Ninguém conhecido saiu da ilha nesta hora.</div>'}
-            </div>
-            <div class="space-y-1.5" data-presence-section="island-other">
-              <div class="text-[10px] uppercase text-slate-400 font-semibold">Presentes em outros pontos de ${esc(m.name)} (${npcsElsewhere.length})</div>
-              ${npcsElsewhere.length
-                ? `<div class="grid sm:grid-cols-2 gap-1.5">${npcsElsewhere.map(n => renderPresenceCard(n, n.subPlaceName || 'outro setor')).join('')}</div>`
-                : '<div class="text-xs text-slate-500">Ninguém conhecido no resto da ilha.</div>'}
-            </div>
-          `}
-
-          <div class="space-y-1.5 pt-2 border-t border-slate-800/80" data-presence-section="sea-rumors">
-            <div class="text-[10px] uppercase text-violet-300 font-semibold">Rumores e viajantes no mar — não estão aqui (${seaRumors.length})</div>
-            ${seaRumors.length
-              ? `<div class="space-y-1 max-h-28 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Rumores no mar">${seaRumors.slice(0, 6).map(r => `<div class="p-1.5 rounded bg-slate-950/90 border border-slate-800/80 text-[11px] flex items-center justify-between gap-2"><span class="text-slate-300 truncate"><strong>${esc(r.name)}</strong> · ${esc(r.role)}</span><span class="text-[10px] text-violet-300 shrink-0">${esc(r.where)}</span></div>`).join('')}</div>`
-              : '<div class="text-[11px] text-slate-500">Nenhum rumor distante circulando neste momento.</div>'}
-          </div>
-        </div>
-
-        <div class="card p-4 space-y-3 text-xs">
-          <div>
-            <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Perigo e prazos daqui</h3>
-            <p class="text-slate-300 mt-1">Perigo <strong>${m.danger}/5</strong> em <strong>${esc(m.name)}</strong> · Escala econômica: <strong>${(typeof getSeaEconomyMultiplier === 'function' ? getSeaEconomyMultiplier(m.sea) : 1).toFixed(2)}x</strong>.</p>
-          </div>
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-            <div class="font-bold text-amber-200">Quem manda aqui</div>
-            <div class="text-[11px] text-slate-300"><strong>No lugar:</strong> ${esc(activeSub.name)} · <strong>Governo:</strong> ${esc(m.gov)}</div>
-            <div class="text-[11px] text-slate-400"><strong>Quem lucra:</strong> ${esc(m.whoProfits)}</div>
-          </div>
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-            <div class="font-bold text-sky-200">Postura com a tripulação</div>
-            <div class="flex flex-wrap gap-1">
-              <span class="pill py-0 px-1.5 text-[10px] bg-slate-800 text-slate-200">Ilha: ${esc(m.posture)}</span>
-              <span class="pill py-0 px-1.5 text-[10px] bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
-            </div>
-          </div>
-          ${renderIslandHistoryHtml(m)}
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-            <div class="font-bold text-violet-200">Problema atual e relógio do lugar</div>
-            <div class="text-[11px] text-slate-300" data-local-clock="${step ? 'passo' : 'tensao'}">${esc(clock.text)}</div>
-            ${renderProgressBarHtml(clock.label, clock.val, clock.max, clockPct >= 75 ? 'bg-rose-500' : 'bg-amber-400')}
-          </div>
-        </div>
+      <div id="loc-presence-panel" class="card p-4 space-y-3" data-no-fold="1">
+        <h3 class="text-sm font-bold text-amber-200">${isAtSea ? 'Quem está por perto' : 'Gente que você conhece aqui'}</h3>
+        ${isAtSea ? people('sea-encounters', 'Ao alcance da vista', pres.seaEncounters.map(e => personCard(e, e.status || 'em mar aberto')), 'Nenhum outro navio à vista.') : `
+        ${people('subplace', 'Em ' + esc(activeSub.name), pres.presentInSubPlace.map(n => personCard(n, '')), 'Ninguém conhecido neste lugar agora.')}
+        ${people('island-other', 'No resto da ilha', pres.presentElsewhereOnIsland.map(n => personCard(n, n.subPlaceName || 'outro canto')), 'Ninguém conhecido no resto da ilha.')}
+        ${away.length ? people('away-now', 'Fora agora', away.map(a => `<div class="text-xs text-slate-300">${esc(a.name)} · ${esc(a.where)}</div>`), '') : ''}`}
+        <details class="uvp-fold" data-presence-section="sea-rumors">
+          <summary><span class="text-sm font-bold text-violet-200">Ouviu falar, mas não estão aqui (${pres.seaRumors.length})</span></summary>
+          <div class="space-y-1.5 pt-2 text-xs">${pres.seaRumors.slice(0, 6).map(r => `<div class="p-2 rounded bg-slate-950/90 border border-slate-800/80 text-slate-300"><strong>${esc(r.name)}</strong> · ${esc(r.role)}</div>`).join('') || '<div class="text-slate-400">Nenhum nome novo correndo por aqui.</div>'}</div>
+        </details>
       </div>
 
       <div class="grid lg:grid-cols-2 gap-4">
@@ -3371,48 +3332,6 @@ function renderLocalV2() {
         ${navigationDeskHtml()}
         ${marineDeskHtml()}
         ${blackMarketDeskHtml()}
-      </div>
-
-      <div class="card p-4 space-y-3 text-xs">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Ações possíveis daqui</h3>
-        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar na Aventura</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na Aventura assim que a história iniciar.</div>'}
-      </div>
-
-      <div class="card p-4 space-y-3 text-xs">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-200">Outros lugares visitados desta ilha (${subPlaces.length}/${discInfo.all.length})</h3>
-          ${discInfo.hiddenCount > 0
-            ? `<button id="loc-explore-next" class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[11px] font-semibold">+ Visitar próximo lugar (${discInfo.hiddenCount} oculto${discInfo.hiddenCount > 1 ? 's' : ''})</button>`
-            : `<span class="pill bg-emerald-900/50 text-emerald-200 text-[10px]">Todos os lugares visitados</span>`}
-        </div>
-        <p class="text-[11px] text-slate-400">Cada ilha possui locais próprios. Novos pontos vão sendo adicionados aqui à medida que você os visita, cada um com a sua história.</p>
-        <div class="flex flex-wrap gap-1.5">
-          ${subPlaces.map((pl, idx) => `<button data-subp="${idx}" class="loc-subp-btn px-2.5 py-1.5 rounded-lg border text-xs ${idx === activeSubPlaceIdx ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(pl.name)}${bustle[String(pl.id)] ? ` <span class="pill !py-0 !px-1 !text-[9px] ml-1 ${bustleCls[bustle[String(pl.id)]] || ''}" data-bustle="${esc(bustle[String(pl.id)])}">${esc(bustle[String(pl.id)])}</span>` : ''}</button>`).join('')}
-        </div>
-        <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 space-y-1.5">
-          <div class="flex flex-wrap items-center justify-between gap-1.5">
-            <div class="font-bold text-slate-100">${esc(activeSub.name)}</div>
-            <div class="flex flex-wrap gap-1 text-[10px]">
-              <span class="pill bg-slate-800 text-amber-200">${esc(activeSub.role || 'Local')}</span>
-              <span class="pill ${activeSub.danger === 'Alto' ? 'bg-rose-900/60 text-rose-200' : activeSub.danger === 'Médio' ? 'bg-amber-900/60 text-amber-200' : 'bg-emerald-900/60 text-emerald-200'}">Perigo: ${esc(activeSub.danger || 'Baixo')}</span>
-            </div>
-          </div>
-          <div class="w-full h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full bg-sky-400" style="width:${Math.round((subPlaces.length / Math.max(1, discInfo.all.length)) * 100)}%"></div></div>
-          <div class="text-[11px] text-slate-300 leading-relaxed"><strong>O lugar:</strong> ${esc(activeSub.background || activeSub.desc || m.dailyLife)}</div>
-          ${activeSub.popInspiration ? `<div class="text-[10px] text-violet-300"><strong>Tradição:</strong> ${esc(activeSub.popInspiration)} · <strong class="text-sky-300">O que se comenta:</strong> ${esc(activeSub.bgHook || '')}</div>` : ''}
-          <div class="text-[10px] text-amber-200/85"><strong>Agora:</strong> ${esc(composeSensoryOpening(m, state.weather || 'Céu aberto', parseInt(state.sceneTimeHour, 10)))}</div>
-          <div class="text-[10px] text-slate-400"><strong>Descoberto:</strong> Dia ${activeSub.visitedDay || state.worldDay || 1} (${esc(activeSub.source || 'Chegada')}) · <strong>Visitas:</strong> ${activeSub.visits || 1} · <strong>Atmosfera:</strong> ${esc(activeSub.atmosphere || m.culture || 'Costeira')}</div>
-          <div class="flex flex-wrap items-center gap-2 pt-1">
-            <div class="flex flex-wrap gap-1" role="group" aria-label="Etiqueta de ${esc(activeSub.name)}">
-              ${Object.entries(window.UVP_LOCAL.placeTags).map(([id, label]) => {
-                const on = window.UVP_LOCAL.getPlaceTag(activeSub.id) === id;
-                return `<button data-ptag="${id}" aria-pressed="${on}" class="loc-tag-btn px-2 py-0.5 rounded border text-[10px] ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
-              }).join('')}
-            </div>
-            <button id="loc-speak-bg" class="px-2 py-0.5 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[10px]">🔊 Ouvir</button>
-            <input id="loc-place-note" value="${esc((state.placeNotes && state.placeNotes[activeSub.id]) || '')}" aria-label="Anotação pessoal sobre este lugar" placeholder="Anotação pessoal sobre este lugar..." class="flex-1 min-w-[160px] px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-100 text-[10px]">
-          </div>
-        </div>
       </div>
 
       ${(() => {
@@ -3447,61 +3366,47 @@ function renderLocalV2() {
         `;
       })()}
 
-      <div class="card p-4 space-y-2 text-xs">
-        <h3 class="font-display text-base font-bold text-amber-200">${esc(m.name)} no Códex</h3>
-        ${renderIslandDeepBackgroundHtml(m, { history: false })}
-      </div>
+      <details id="local-mais" class="uvp-fold card p-4">
+        <summary><span class="text-sm font-bold text-amber-200">Mais sobre ${isAtSea ? 'este mar' : 'a ilha'}</span></summary>
+        <div id="local-mais-corpo" class="space-y-4 pt-3">
+          ${renderIslandHistoryHtml(m)}
+          ${renderIslandDeepBackgroundHtml(m, { history: false })}
+        </div>
+      </details>
     </div>
   `;
 
   wireDesks(el, renderLocalV2);
+  el.querySelectorAll('.loc-opt-play').forEach(b => b.addEventListener('click', () => { playOption(b.dataset.opt); jumpToTab('jogar'); }));
+  el.querySelectorAll('[data-visit]').forEach(b => b.addEventListener('click', () => {
+    const p = places.all.find(x => x.id === b.dataset.visit);
+    const known = seen.some(x => x.id === p.id);
+    walkByScene(known ? `Ir até ${p.name}` : `Procurar ${p.name}`, known ? `${cap} volta a ${p.name}.` : `${cap} pergunta o caminho duas vezes e chega a ${p.name}.`, { type: 'visit_place', placeId: p.id });
+    activeSubPlaceIdx = Math.max(0, islandPlacesView(m).visitedPlaces.findIndex(x => x.id === p.id));
+  }));
   el.querySelectorAll('.loc-subp-btn').forEach(b => b.addEventListener('click', () => {
     activeSubPlaceIdx = Number(b.dataset.subp || 0);
     renderLocalV2();
   }));
   el.querySelectorAll('.loc-tag-btn').forEach(b => b.addEventListener('click', () => {
     const tag = b.dataset.ptag;
-    window.UVP_LOCAL.setPlaceTag(discInfo.code, activeSub.id, window.UVP_LOCAL.getPlaceTag(activeSub.id) === tag ? null : tag);
+    window.UVP_LOCAL.setPlaceTag(places.code, activeSub.id, window.UVP_LOCAL.getPlaceTag(activeSub.id) === tag ? null : tag);
     renderLocalV2();
   }));
-  el.querySelectorAll('[data-open-crew]').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.openCrew; tripSubTab = 'fichas'; jumpToTab('tripulacao'); }));
   el.querySelectorAll('[data-open-npc]').forEach(b => b.addEventListener('click', () => { dossieFilter.q = b.dataset.openNpc; dossieFilter.kind = 'Todos'; dossiePage = 1; jumpToTab('dossie'); }));
-  const expBtn = el.querySelector('#loc-explore-next');
-  const spkBtn = el.querySelector('#loc-speak-bg');
-  if (spkBtn) spkBtn.onclick = () => { const ok = speakPlaceBackground(activeSub); if (typeof showToast === 'function') showToast(ok ? 'Lendo em voz alta.' : 'Este aparelho não tem voz para ler.', ok ? 'ok' : 'info'); };
-  const noteIn = el.querySelector('#loc-place-note');
-  if (noteIn) noteIn.addEventListener('change', e => { savePlacePersonalNote(activeSub.id, e.target.value); if (typeof showToast === 'function') showToast('Anotação do local salva!', 'ok'); });
-  if (expBtn) expBtn.onclick = () => {
-    const unlocked = visitNextPlaceOnIsland(m);
-    if (unlocked) {
-      activeSubPlaceIdx = islandPlacesView(m).visitedPlaces.length - 1;
-      if (typeof showToast === 'function') showToast(`Novo local descoberto: ${unlocked.name}!`, 'ok');
-      renderLocalV2();
-    }
-  };
-  const procExploreBtn = el.querySelector('#loc-btn-explore-proc');
-  if (procExploreBtn) procExploreBtn.onclick = () => {
-    const pe = window.UVP_PROCEDURAL_ENGINE;
-    if (!pe) return;
-    if (isAtSea) {
-      const r = pe.generateEncounter({ subPlaceId: activeSub.id, subPlaceName: activeSub.name });
-      if (typeof showToast === 'function') showToast(r.ok && r.encounter ? `Encontro naval avistado: ${r.encounter.title}` : (r.reason || 'Horizonte calmo.'), r.ok ? 'ok' : 'info');
-    } else {
-      const r = pe.generateLocalNpc({ subPlaceId: activeSub.id, subPlaceName: activeSub.name });
-      if (typeof showToast === 'function') showToast(r.ok && r.npc ? `Presença local encontrada: ${r.npc.name} (${r.npc.role})` : (r.reason || 'Sem novas presenças.'), r.ok ? 'ok' : 'info');
-    }
-    renderLocalV2();
-  };
-  const goJ = el.querySelector('#loc-go-jogar'); if (goJ) goJ.onclick = () => jumpToTab('jogar');
-  const goM = el.querySelector('#loc-go-mundo'); if (goM) goM.onclick = () => jumpToTab('mundo');
-  const goC = el.querySelector('#loc-go-codex'); if (goC) goC.onclick = () => jumpToTab('codex');
-  el.querySelectorAll('.loc-opt-jump').forEach(b => b.addEventListener('click', () => jumpToTab('jogar')));
-  if (typeof window !== 'undefined') {
-    const lEl = document.getElementById('tab-local');
-    if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.injectLocalLiveStateCard === 'function') window.UVP_MEGA_UPGRADE.injectLocalLiveStateCard(lEl);
-    if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderLocalV6Panel === 'function') window.UVP_ENGINES_V6.renderLocalV6Panel(lEl);
-    if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedLocal === 'function') window.UVP_CODEX_HUB.renderUnifiedLocal(lEl);
+  const speak = el.querySelector('#loc-speak-bg');
+  if (speak) speak.onclick = () => { const ok = speakPlaceBackground(activeSub); showToast(ok ? 'Lendo em voz alta.' : 'Este aparelho não tem voz para ler.', ok ? 'ok' : 'info'); };
+  const note = el.querySelector('#loc-place-note');
+  if (note) note.addEventListener('change', e => { savePlacePersonalNote(activeSub.id, e.target.value); showToast('Anotação guardada.', 'ok'); });
+  const back = el.querySelector('#loc-go-jogar');
+  if (back) back.onclick = () => jumpToTab('jogar');
+  const more = el.querySelector('#local-mais-corpo');
+  if (more) {
+    window.UVP_MEGA_UPGRADE.injectLocalLiveStateCard(more);
+    window.UVP_ENGINES_V6.renderLocalV6Panel(more);
+    window.UVP_CODEX_HUB.renderUnifiedLocal(more);
   }
+  if (window.lucide) window.lucide.createIcons();
 }
 
 function renderRelDotsHtml(score) {
@@ -4732,7 +4637,7 @@ function renderAtlasInteractiveSvgMap(container) {
 /** Partes das abas longas que o jogador abriu; valem até fechar o jogo. A chave é a aba e o título da parte. */
 const _openFolds = new Set();
 /** Abas longas demais para o celular: cada parte vira um bloco que abre com um toque, e só estas já vêm abertas. */
-const FOLDED_TABS = Object.freeze({ mundo: 2, local: 2, banco: 1, dossie: 1, mecanicas: 1, poderes: 1, mesa: 1 });
+const FOLDED_TABS = Object.freeze({ mundo: 2, local: 0, banco: 1, dossie: 1, mecanicas: 1, poderes: 1, mesa: 1 });
 
 /**
  * Fecha as partes de uma aba longa, deixando o título à vista. Mexe só na tela, sem redesenhar o conteúdo.

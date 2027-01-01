@@ -29,6 +29,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Aba "A ilha" refeita: as escolhas da cena jogam dali; andar até um lugar gasta horas e vira cena, com uma pessoa nova na primeira ida e uma
+  novidade da própria ilha por dia; o beco pode levar dinheiro, e capitão procurado é notado onde mora a autoridade; com luta aberta a aba só leva de
+  volta à Aventura. O gesto do bando rival também não troca mais de assunto no meio do dia.
 - Conserto do mundo: o mistério da ilha anda pista por pista e chega a uma resposta; os eventos do códex enfim acontecem, na ilha da cultura deles;
   a escolha de um evento vale enquanto está na tela; evento do mundo termina; notícia e boato são do mar em que se navega; zarpar pelo mapa abre a
   cena do mar, sem escolha de porto sobrando; e a peça avisa quando está gasta, por um fio ou quebrada, com botão de reparo também na que está em uso.
