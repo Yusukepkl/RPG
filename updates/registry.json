@@ -10,12 +10,12 @@
       "size": 93105
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "195a373495886045b131cd5fd31333f9a6cea0e475d53f07fe010f44c6fcae4f",
-      "size": 174885
+      "sha256": "5ea57002d19f545be3c3742d773b0f01d7721d987f9796b2c876e560afbeeab6",
+      "size": 175016
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "2ce441dede58bcff534884f3d0ef685d17c40b50879145076719bd826f22a96f",
-      "size": 493024
+      "sha256": "82168c3a4097457f4bcdeb624ae958112508600b1f593ae6ab5542055f20a034",
+      "size": 494366
     },
     "public/js/03-rules-authority.js": {
       "sha256": "8f87b48042235a972bb0e0648249600843ac61e561ae068f963170ce08e2a6f4",
@@ -34,12 +34,12 @@
       "size": 87684
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "12899149a5daf81ea9086e087b36eeba85a6d7420dcb82696153a9f7f65e1bc2",
-      "size": 301746
+      "sha256": "4818de5cd21fbfff6f5160fd9a72ad63db3256a7a6d05bfa82b1f7d1799fff2f",
+      "size": 303500
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "675c775935638d1e9bf7d9bfa878a9a17a00429bb4166d318154d497e9baed99",
-      "size": 363132
+      "sha256": "aa454675a11bda9b78a15424b7748934775548de32c0ed43566fcff308b9a85c",
+      "size": 363760
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "ed8fde59b24821619a50abe00595753442491a0d74f8d2eeef1faf13be5c846f",
@@ -50,12 +50,12 @@
       "size": 8283
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "b6b24ffc931b92731c8df3280e23844e5a32c84b5856c195d71c38b6ce3c7900",
-      "size": 1026616
+      "sha256": "704a148f8b172ec57498f3ea1720efdd8b4216151310fc0e801e0a7461a3ceb5",
+      "size": 1032714
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "368d11732cdfb6576e779e21399ae194c4b2d410335157a575ec8703dbcccaf7",
-      "size": 221346
+      "sha256": "8448d3fba8ae3c1eb5e96d87bb47184bea7868f1184b489283b4925067855fd4",
+      "size": 221892
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "870e3041617375b808e5582cc40b06a4e042f396ac9b926ba977bd6d350755f1",
