@@ -540,6 +540,9 @@
         if (typeof stepLivingWorldDay === 'function') {
           livingDays.push(stepLivingWorldDay(label, tx));
         }
+
+        // 6. Uma vez por mês, o save arruma o que só cresce (SAVE_TRIM_RULES)
+        if (v.worldSim.day % SAVE_TRIM_RULES.everyDays === 0) trimSave(v.worldSim.day);
       }
 
       // Dias inteiros passados direto (viagem, descanso longo) também devolvem o corpo do capitão;
@@ -15734,6 +15737,53 @@
       calmUntil: s ? null : S.nextDay,
       past: S.history.slice(0, 5).map(h => ({ n: h.n, label: (sagaMold(h.moldId) || {}).label || '', place: h.name, ending: h.ending }))
     };
+  }
+
+  // ---- Save enxuto (0.22.0) ----
+  // Uma vez por mês de história: ilha onde o bando nunca pisou guarda só as notícias mais novas do último ano,
+  // e a pessoa vista uma vez só, há muito tempo e sem laço com o bando, guarda só as linhas e metas mais novas.
+  // Nome, ficha e tudo que o bando vê de perto ficam. Dentro do passo do dia (advanceDays), sem transação própria.
+
+  /** Quem não pode ficar quieto: está no bando, deve ou cobra, prometeu, é a figura da saga ou já tem laço. */
+  function npcTied(n, ties) {
+    if (!n || !n.procedural || n.origin !== 'Procedural') return true;
+    if (ties.ids.has(String(n.id)) || ties.names.has(String(n.name))) return true;
+    if (Math.abs(Number(n.relationScore) || 0) >= SAVE_TRIM_RULES.npcTieScore) return true;
+    return (Number(n.timesMet) || 0) > 1;
+  }
+  function trimSave(day) {
+    const out = { islands: 0, npcs: 0 };
+    const L = ensureLiving();
+    if (L && L.islandLog) {
+      const near = new Set(Object.keys(state.discoveredPlacesByIsland || {}).concat(state.islandCode ? [state.islandCode] : []));
+      Object.keys(L.islandLog).forEach(code => {
+        const list = L.islandLog[code];
+        if (!Array.isArray(list) || near.has(code) || list.some(e => e && e.by === 'bando')) return;
+        const keep = list.filter(e => e && day - (Number(e.day) || 0) <= SAVE_TRIM_RULES.farIslandDays).slice(0, SAVE_TRIM_RULES.farIslandLog);
+        if (keep.length === list.length) return;
+        if (keep.length) L.islandLog[code] = keep; else delete L.islandLog[code];
+        out.islands += 1;
+      });
+    }
+    const npcs = Array.isArray(state.npcs) ? state.npcs : [];
+    if (npcs.length) {
+      const ids = new Set((state.crew || []).map(m => String(m.id)));
+      (Array.isArray(state.promises) ? state.promises : []).forEach(p => { if (p && !p.done) ids.add(String(p.npcId)); });
+      (Array.isArray(state.debts) ? state.debts : []).forEach(d => { if (d && Number(d.amount) > 0) ids.add(String(d.lenderId)); });
+      const names = new Set();
+      const a = arcsState();
+      if (a && a.sagas && a.sagas.current) names.add(String(a.sagas.current.figure));
+      (state.quests || []).forEach(q => { if (q && q.status !== 'concluída' && q.linkedNpc) names.add(String(q.linkedNpc)); });
+      const ties = { ids, names };
+      npcs.forEach(n => {
+        if (npcTied(n, ties) || day - (Number(n.lastSeenDay) || day) < SAVE_TRIM_RULES.npcQuietDays) return;
+        let cut = false;
+        if (Array.isArray(n.historyLog) && n.historyLog.length > SAVE_TRIM_RULES.npcQuietHistory) { n.historyLog.length = SAVE_TRIM_RULES.npcQuietHistory; cut = true; }
+        if (Array.isArray(n.goalHistory) && n.goalHistory.length > SAVE_TRIM_RULES.npcQuietGoals) { n.goalHistory.length = SAVE_TRIM_RULES.npcQuietGoals; cut = true; }
+        if (cut) out.npcs += 1;
+      });
+    }
+    return out;
   }
 
   // ---- Salto de tempo escolhido (0.22.0) ----

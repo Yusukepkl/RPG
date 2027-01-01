@@ -1782,6 +1782,7 @@ function pro50BountyResponseTier(totalBounty) {
 function pro50LogOffscreenClash(summary) {
   if (!Array.isArray(state.offscreenClashes)) state.offscreenClashes = [];
   state.offscreenClashes.unshift({ summary, day: state.worldDay || 1 });
+  if (state.offscreenClashes.length > SAVE_TRIM_RULES.clashesKept) state.offscreenClashes.length = SAVE_TRIM_RULES.clashesKept;
   return true;
 }
 
@@ -7025,6 +7026,31 @@ const WORST_GENERATION_CANON = freezeDeep([
  * Relógio lento (pedido do Jhon): uma campanha longa é de uns dois anos de história. O meio das três faixas
  * soma 36 a 37 dias por saga, e 20 sagas dão perto de 730 dias. Antes davam uns 450.
  */
+/**
+ * Save enxuto (0.22.0): uma vez por mês de história o jogo arruma o que só cresce. Nada que o jogador vê
+ * de perto some: só encurta o que ficou longe e quieto. Numa campanha de vinte sagas o save crescia uns 27 KB
+ * por saga; o teste de 20 sagas (test-save-enxuto) segura o teto.
+ */
+const SAVE_TRIM_RULES = freezeDeep({
+  /** De quantos em quantos dias o jogo arruma o save. */
+  everyDays: 30,
+  /**
+   * Ilha onde o bando nunca pisou guarda só as linhas mais novas do histórico, e só as do último ano (a de perto
+   * guarda ISLAND_LOG_RULES.kept): notícia velha de ilha distante ninguém mais conta.
+   */
+  farIslandLog: 3,
+  farIslandDays: 365,
+  /** Pessoa da ilha vista uma vez só, sem laço com o bando, fica quieta depois destes dias sem ser vista. */
+  npcQuietDays: 120,
+  /** O que uma pessoa quieta guarda da vida dela: as linhas e as metas mais novas (nome, ficha e nota ficam). */
+  npcQuietHistory: 3,
+  npcQuietGoals: 1,
+  /** Relação que já é laço (para o bem ou para o mal): a pessoa não fica quieta. */
+  npcTieScore: 5,
+  /** Brigas longe da vista do bando que o save guarda. */
+  clashesKept: 40
+});
+
 const SAGA_TUNING = freezeDeep({
   /** Calma entre duas sagas (melhoria 31): descanso, notícias e o próximo gancho. */
   calmDays: [14, 20],
