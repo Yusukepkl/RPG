@@ -475,9 +475,13 @@ function playOption(id, btn) {
 
 /** O bloco "Mais desta cena" da Aventura fica aberto se o jogador abriu (só tela). */
 let playMoreOpen = false;
+/** Resumo ao abrir (0.22.0): aparece uma vez por abertura do jogo, na primeira cena de uma campanha que já andou. */
+let openingRecapShown = false;
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
+    // Campanha nova: nada a resumir nesta abertura.
+    openingRecapShown = true;
     const CC = window.UVP_CHARACTER_CREATION;
     const rules = CC.rules();
     if (!uvpCreationDraft.draw) uvpCreationDraft.draw = CC.drawFruitOptions();
@@ -855,7 +859,16 @@ function renderJogar() {
   const placeLine = [`Cena ${s.id}`, sceneIsland ? sceneIsland.name : 'em alto-mar'].join(' · ');
   // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
   // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
-  el.innerHTML = `${s.arcMoment ? arcCard : ''}
+  const recap = !openingRecapShown && Number(state.meta.sceneNumber) > 1 && window.UVP_ARCS && typeof window.UVP_ARCS.recap === 'function' ? window.UVP_ARCS.recap() : null;
+  // Uma vez só: na próxima cena ele some, tocando em Seguir ou não.
+  if (state.started) openingRecapShown = true;
+  const recapHtml = recap && recap.paragraphs.length ? `
+    <section id="resumo-ao-abrir" class="card uvp-paper space-y-2" aria-labelledby="resumo-titulo">
+      <h2 id="resumo-titulo" class="font-display text-base font-bold text-amber-200">${esc(recap.title)}</h2>
+      ${recap.paragraphs.map(p => `<p class="uvp-narration">${esc(p)}</p>`).join('')}
+      <button id="resumo-seguir" type="button" class="uvp-btn-line">Seguir</button>
+    </section>` : '';
+  el.innerHTML = `${s.arcMoment ? arcCard : ''}${recapHtml}
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
       ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
       <div class="uvp-hero-shade" aria-hidden="true"></div>
@@ -1026,6 +1039,8 @@ function renderJogar() {
   const timeHost = document.getElementById('jogar-tempo');
   const playMore = document.getElementById('jogar-mais');
   if (playMore) playMore.addEventListener('toggle', () => { playMoreOpen = playMore.open; });
+  const recapGo = document.getElementById('resumo-seguir');
+  if (recapGo) recapGo.onclick = () => { const box = document.getElementById('resumo-ao-abrir'); if (box && box.remove) box.remove(); };
   renderJogarExperienceOverlay(playMore ? playMore.querySelector(':scope > div') : support);
   if (typeof window !== 'undefined' && state.started) {
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
@@ -1132,6 +1147,25 @@ function renderMissoes() {
         <input id="ms-search" type="text" value="${esc(missoesFilter.q)}" aria-label="Filtrar por missão, ilha, pessoa ou item" placeholder="Filtrar por missão, ilha, pessoa ou item..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[220px]">
       </div>
     </div>
+
+    ${(() => {
+      const chapters = window.UVP_ARCS && typeof window.UVP_ARCS.diary === 'function' ? window.UVP_ARCS.diary() : [];
+      if (!chapters.length) return '';
+      const when = (c) => c.to === null ? `desde o dia ${c.from}` : `dias ${c.from} a ${c.to}`;
+      return `
+    <section id="diario-capitao" class="card p-4 space-y-2" aria-labelledby="diario-capitao-titulo">
+      <h3 id="diario-capitao-titulo" class="font-display text-base font-bold text-amber-200">Diário do capitão</h3>
+      <p class="text-[11px] text-slate-400">Cada capítulo da viagem: o que o bando fez, quem perdeu, o que passou a dever e as promessas.</p>
+      ${chapters.map((c, i) => `
+      <details class="uvp-fold uvp-chapter" data-chapter="${esc(c.id)}"${i === 0 ? ' open' : ''}>
+        <summary><span><strong class="text-sm text-slate-100">${esc(c.title)}</strong><span class="block text-[11px] text-slate-400">${esc([c.place, when(c)].filter(Boolean).join(' · '))}</span></span></summary>
+        <div class="space-y-1 pt-2 text-[12px] text-slate-200">
+          ${c.ending ? `<p class="text-amber-100">${esc(c.ending)}</p>` : ''}
+          ${c.lines.map(l => `<p>${esc(l)}</p>`).join('')}
+        </div>
+      </details>`).join('')}
+    </section>`;
+    })()}
 
     <div class="grid lg:grid-cols-3 gap-4 text-xs">
       <!-- Coluna 1 & 2: Missões da História -->

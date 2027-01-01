@@ -7025,6 +7025,31 @@ const WORST_GENERATION_CANON = freezeDeep([
  * Relógio lento (pedido do Jhon): uma campanha longa é de uns dois anos de história. O meio das três faixas
  * soma 36 a 37 dias por saga, e 20 sagas dão perto de 730 dias. Antes davam uns 450.
  */
+/**
+ * Diário do capitão e resumo ao abrir (0.22.0, melhorias 7 e 34). Cada capítulo (o começo, os arcos e cada
+ * saga) guarda o que o bando fez, quem perdeu, o que passou a dever e as promessas. O resumo ao abrir conta
+ * em até quatro parágrafos onde a história parou, para quem volta depois de dias sem jogar.
+ */
+const DIARY_RULES = freezeDeep({
+  /** Capítulos mostrados no diário (o mais novo primeiro). */
+  chapters: 12,
+  /** Tipos de feito mostrados por capítulo, os mais frequentes. */
+  deedsShown: 3,
+  /** Parágrafos do resumo ao abrir. */
+  recapParagraphs: 4,
+  /** Prazo (em dias) que entra no resumo como "falta pouco". */
+  dueSoonDays: 10,
+  /** Como cada ato do mundo aparece no diário. */
+  deedLabels: {
+    'vitoria-marinha': 'venceu a Marinha', 'afundar-navio-marinha': 'afundou navio da Marinha', 'base-atacada': 'atacou uma base',
+    'saque-mercante': 'saqueou mercantes', 'fuga-prisao': 'fugiu da prisão', 'salvamento': 'salvou gente', 'libertar-ilha': 'libertou uma ilha',
+    'ataque-civis': 'atacou civis', 'briga': 'brigou em porto', 'entregar-procurado': 'entregou um procurado', 'contrato-cacador': 'cumpriu contrato de caçador',
+    'delatar-lacre': 'delatou o mercado negro', 'mercado-negro': 'fez negócio no mercado negro', 'feito-tripulante': 'alguém do bando se destacou',
+    'resgate-preso': 'resgatou um preso', 'ato-contra-governo': 'enfrentou o Governo', 'aceitar-pacto': 'aceitou o pacto do Governo',
+    'recusar-pacto': 'recusou o pacto do Governo', 'romper-pacto': 'rompeu o pacto', 'avisar-procurado': 'avisou um procurado', 'arco1-fim': 'deixou a ilha do começo'
+  }
+});
+
 const SAGA_TUNING = freezeDeep({
   /** Calma entre duas sagas (melhoria 31): descanso, notícias e o próximo gancho. */
   calmDays: [14, 20],

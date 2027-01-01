@@ -15696,7 +15696,7 @@
     arcsLog(a, day, 'Termina a saga ' + s.n + ': ' + text);
     if (w.acted) arcsJournal(day, text);
     a.notes.push(text);
-    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending });
+    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending, ch: chapterPack(chapterOf(s.startedDay, day)) });
     if (S.history.length > SAGA_TUNING.historyKept) S.history.length = SAGA_TUNING.historyKept;
     S.current = null;
     S.nextDay = day + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|' + s.n);
@@ -15734,6 +15734,139 @@
       calmUntil: s ? null : S.nextDay,
       past: S.history.slice(0, 5).map(h => ({ n: h.n, label: (sagaMold(h.moldId) || {}).label || '', place: h.name, ending: h.ending }))
     };
+  }
+
+  // ---- Diário do capitão e resumo ao abrir (0.22.0, melhorias 7 e 34) ----
+  // Cada capítulo (o começo, os arcos 2 a 5 e cada saga) junta o que o bando fez, quem perdeu, o que passou
+  // a dever e as promessas, pelos registros que o mundo já guarda com o dia. A saga guarda o dela ao fechar
+  // (os atos do mundo vivo só guardam os 80 mais novos); o resto é lido na hora. Tudo só leitura.
+
+  /** O que aconteceu entre dois dias, pelos registros do mundo. */
+  function chapterOf(from, to) {
+    const inside = (d) => Number.isFinite(Number(d)) && Number(d) >= from && Number(d) <= to;
+    const L = ensureLiving() || {};
+    const cl = crewLifeState() || {};
+    const deeds = {};
+    (L.deeds || []).forEach(d => { if (d && inside(d.day) && DIARY_RULES.deedLabels[d.kind]) deeds[d.kind] = (deeds[d.kind] || 0) + 1; });
+    const lost = (L.fallen || []).filter(f => f && inside(f.day)).map(f => [f.name, 'morreu'])
+      .concat((cl.left || []).filter(x => x && inside(x.day)).map(x => [x.name, 'saiu']));
+    const words = Array.isArray(state.promises) ? state.promises : [];
+    return {
+      deeds: Object.keys(deeds).map(k => [k, deeds[k]]).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0])).slice(0, DIARY_RULES.deedsShown),
+      lost,
+      debts: (Array.isArray(state.debts) ? state.debts : []).filter(d => d && inside(d.day)).length,
+      words: [words.filter(p => p && inside(p.madeDay)).length, words.filter(p => p && p.status === 'cumprida' && inside(p.keptDay)).length, words.filter(p => p && p.status === 'quebrada' && inside(p.dueDay)).length]
+    };
+  }
+  /** Versão curta para o save: só o que o diário mostra. */
+  function chapterPack(c) {
+    const out = {};
+    if (c.deeds.length) out.f = c.deeds;
+    if (c.lost.length) out.p = c.lost;
+    if (c.debts) out.d = c.debts;
+    if (c.words.some(Boolean)) out.w = c.words;
+    return out;
+  }
+  function chapterUnpack(ch) {
+    const c = ch || {};
+    return { deeds: Array.isArray(c.f) ? c.f : [], lost: Array.isArray(c.p) ? c.p : [], debts: Number(c.d) || 0, words: Array.isArray(c.w) ? c.w : [0, 0, 0] };
+  }
+  /** As linhas de um capítulo, em frases curtas. */
+  function chapterLines(c) {
+    const lines = [];
+    if (c.deeds.length) lines.push('Feitos: ' + c.deeds.map(([k, n]) => DIARY_RULES.deedLabels[k] + (n > 1 ? ' (' + n + ' vezes)' : '')).join('; ') + '.');
+    if (c.lost.length) lines.push('Perdas: ' + c.lost.map(([name, how]) => name + (how === 'morreu' ? ' morreu' : ' deixou o bando')).join('; ') + '.');
+    if (c.debts) lines.push(c.debts === 1 ? 'Uma dívida nova.' : c.debts + ' dívidas novas.');
+    const [made, kept, broken] = c.words;
+    const w = [made ? (made === 1 ? 'uma palavra dada' : made + ' palavras dadas') : '', kept ? (kept === 1 ? 'uma cumprida' : kept + ' cumpridas') : '', broken ? (broken === 1 ? 'uma quebrada' : broken + ' quebradas') : ''].filter(Boolean);
+    if (w.length) lines.push('Promessas: ' + w.join(', ') + '.');
+    if (!lines.length) lines.push('Nada que o diário precise guardar.');
+    return lines;
+  }
+
+  /** Diário do capitão: capítulos do mais novo ao mais velho. */
+  function captainDiary() {
+    const a = arcsState();
+    const today = livingDay();
+    const out = [];
+    const S = a && a.sagas && typeof a.sagas === 'object' ? a.sagas : null;
+    if (S && S.current) {
+      const s = S.current;
+      const mold = sagaMold(s.moldId) || {};
+      out.push({ id: 'saga-' + s.n, title: 'Saga ' + s.n + ': ' + (mold.label || ''), place: s.name, from: s.startedDay, to: null, open: true, ending: '', lines: chapterLines(chapterOf(s.startedDay, today)) });
+    }
+    if (S) {
+      (S.history || []).forEach((h, i) => {
+        const mold = sagaMold(h.moldId) || {};
+        const c = h.ch ? chapterUnpack(h.ch) : chapterOf(h.startedDay, h.endDay);
+        if (!S.current && i === 0 && today > h.endDay) {
+          const calm = chapterOf(h.endDay + 1, today);
+          const lines = chapterLines(calm);
+          if (lines[0] !== chapterLines(chapterUnpack({}))[0]) out.push({ id: 'calma-' + h.n, title: 'Depois da saga ' + h.n, place: '', from: h.endDay + 1, to: null, open: true, ending: '', lines });
+        }
+        out.push({ id: 'saga-' + h.n, title: 'Saga ' + h.n + ': ' + (mold.label || ''), place: h.name, from: h.startedDay, to: h.endDay, open: false,
+          ending: mold[h.ending] ? sagaText(mold[h.ending], { name: h.name, figure: h.figure, papel: (mold.figure || {}).papel }) : '', lines: chapterLines(c) });
+      });
+    }
+    if (a && a.arcs) {
+      const arcs = ARC_DEFS.filter(d => a.arcs[d.id] && Number.isFinite(Number(a.arcs[d.id].startedDay))).slice().reverse();
+      arcs.forEach(d => {
+        const r = a.arcs[d.id];
+        const done = r.status === 'concluido';
+        const to = done && Number.isFinite(Number(r.completedDay)) ? Number(r.completedDay) : null;
+        out.push({ id: d.id, title: d.name, place: '', from: Number(r.startedDay), to, open: !done, ending: done ? d.summary : '', lines: chapterLines(chapterOf(Number(r.startedDay), to === null ? today : to)) });
+      });
+      const first = arcs.length ? Number(a.arcs[arcs[arcs.length - 1].id].startedDay) : null;
+      out.push({ id: 'arc1', title: 'O começo', place: '', from: 1, to: first === null ? null : first - 1, open: first === null, ending: '', lines: chapterLines(chapterOf(1, first === null ? today : first - 1)) });
+    }
+    return out.slice(0, DIARY_RULES.chapters);
+  }
+
+  /**
+   * Resumo ao abrir (melhoria 34): onde a história parou, em até quatro parágrafos curtos, sem número de
+   * sistema. Só leitura; a tela mostra uma vez por abertura do jogo.
+   */
+  function openingRecap() {
+    const a = arcsState();
+    if (!state.started) return null;
+    const today = livingDay();
+    const paras = [];
+    const v = ensureState();
+    const here = arcsHere();
+    const cap = captainDisplayName();
+    const trip = v && v.voyage && v.voyage.active ? v.voyage.active : null;
+    const toName = trip ? (trip.toName || (atlasIsland(trip.toCode) || {}).name || '') : '';
+    paras.push('Dia ' + today + '. ' + (here ? 'O bando de ' + cap + ' está em ' + here.name + '.' : 'O bando de ' + cap + ' está no mar' + (toName ? ', a caminho de ' + toName + '.' : '.')));
+    const S = a && a.sagas && typeof a.sagas === 'object' && sagaOn(a) ? a.sagas : null;
+    if (S && S.current) {
+      const s = S.current;
+      const mold = sagaMold(s.moldId) || {};
+      paras.push('Saga ' + s.n + ', ' + (mold.label || '') + ': ' + sagaText(s.phase === 'crise' ? mold.crisis : mold.hook, s));
+    } else if (S && S.history && S.history[0]) {
+      const h = S.history[0];
+      const mold = sagaMold(h.moldId) || {};
+      paras.push('A última saga, em ' + h.name + ', acabou assim: ' + (mold[h.ending] ? sagaText(mold[h.ending], { name: h.name, figure: h.figure, papel: (mold.figure || {}).papel }) : 'sem notícia certa.') + ' Agora é tempo de calma.');
+    } else if (a && a.current) {
+      const def = arcDef(a.current);
+      if (def) paras.push(def.name + ': ' + (arcsNarratorLine() || def.summary));
+    } else {
+      const last = (state.sceneArchive || [])[0];
+      if (last && (last.outcome || last.premise)) paras.push('Da última vez: ' + String(last.outcome || last.premise));
+    }
+    const diary = captainDiary();
+    const now = diary.find(c => c.open) || diary[0];
+    if (now && now.lines[0] && !/^Nada que/.test(now.lines[0])) paras.push(now.lines.slice(0, 2).join(' '));
+    const soon = today + DIARY_RULES.dueSoonDays;
+    const due = [];
+    (Array.isArray(state.promises) ? state.promises : []).filter(p => p && !p.done && Number(p.dueDay) <= soon).slice(0, 2)
+      .forEach(p => due.push('cumprir a palavra com ' + p.npc + ' até o dia ' + p.dueDay));
+    openDebts().filter(d => Number(d.dueDay) <= soon).slice(0, 2).forEach(d => due.push('pagar ' + d.lender + ' até o dia ' + d.dueDay));
+    const hurt = (state.crew || []).filter(m => (state.injuries || []).some(i => i && i.target === m.name && !i.permanent && Number(i.daysRemaining) > 0)).length;
+    if (hurt) due.push(hurt === 1 ? 'cuidar de um ferido do bando' : 'cuidar de ' + hurt + ' feridos do bando');
+    const mv = mourningView();
+    if (mv.waiting) due.push('enterrar ' + mv.waiting.name);
+    if (due.length) paras.push('Falta ' + due.join('; ') + '.');
+    return { title: 'Até aqui', paragraphs: paras.slice(0, DIARY_RULES.recapParagraphs) };
   }
 
   // ---- Salto de tempo escolhido (0.22.0) ----
@@ -16070,7 +16203,9 @@
     rescue: arcsRescue,
     seekTruth: arcsSeekTruth,
     timeSkip,
-    timeSkipReady
+    timeSkipReady,
+    diary: captainDiary,
+    recap: openingRecap
   });
 
   // ---------------------------------------------------------------------------
