@@ -36,7 +36,10 @@ function semente(txt) {
 }
 const frases = (txt) => String(txt || '').trim().match(/[^.!?]+[.!?]+["”»]?|[^.!?]+$/g)?.map(s => s.trim()) || [];
 
-export function ehIlhaDoMapa(id) { return /^atlas-/.test(id) || /^[A-Z]+-ILH-/.test(id); }
+// Lugares que também são parada no mar: monumentos e o cerco do Vazio de Runeterra, e as zonas perigosas das culturas.
+export function ehIlhaDoMapa(id) { return /^atlas-/.test(id) || /^[A-Z]+-(ILH|ZNP)-/.test(id) || /^RUN-(MON|VZ)-/.test(id); }
+/** Lugar cujo "mar" no códex é o nome de uma região por dentro de um mar: vai para o mar onde a lore o põe. */
+const MAR_DO_LUGAR = { 'Cratera da Areia Roxa': 'Grande Linha', 'O Vazio': 'Grande Linha' };
 
 /** Lê "**Rótulo:** texto" (culturas) ou "**Rótulo.** texto" (Atlas). */
 function linha(texto, rotulo) {
@@ -77,8 +80,9 @@ function lerIlha(t, tradicoes) {
     const campo = (k) => ((t.cab || '').match(new RegExp(k + ': ([^·`]+)')) || [])[1]?.trim() || '';
     mar = campo('mar'); faixa = campo('tier'); culturaTxt = campo('cultura'); sub = sub || campo('subcultura');
   }
-  const regiao = regiaoDe(mar);
+  const regiao = regiaoDe(MAR_DO_LUGAR[mar] || mar);
   if (!regiao) return { erro: 'mar desconhecido: ' + mar };
+  const zona = /-ZNP-/.test(t.id);
   const deRuneterra = culturaTxt === RUNETERRA;
   const cult = deRuneterra ? PARENTE[sub] || PARENTE[(t.cab.match(/subcultura: ([^·`]+)/) || [])[1]?.trim()] : culturaSlug(culturaTxt) || (/converg/i.test(culturaTxt) ? 'conventos-de-barreiras' : '');
   if (!cult) return { erro: 'cultura desconhecida: ' + culturaTxt + ' / ' + sub };
@@ -87,16 +91,16 @@ function lerIlha(t, tradicoes) {
   let sea = regiao;
   if (regiao === 'Ilhas do Céu') sea = RANKS.indexOf(tier) >= RANKS.indexOf('S') ? 'Novo Mundo' : 'Grande Linha';
   if (regiao === 'Portal do Inferno') sea = 'Grande Linha';
-  const conflito = linha(t.texto, 'Conflito atual') || frases(linha(t.texto, 'Conflito'))[0] || '';
+  const conflito = linha(t.texto, 'Conflito atual') || frases(linha(t.texto, 'Conflito'))[0] || (zona ? frases(linha(t.texto, 'Perigo ambiental'))[0] || '' : '');
   const autoridade = linha(t.texto, 'Autoridade') || frases(linha(t.texto, 'Quem manda'))[0] || '';
   const historia = frases(linha(t.texto, 'História'));
   const aparencia = linha(t.texto, 'Aparência');
   const trad = tradicoes.find(x => x.culture === culture) || {};
   const fundo = doAtlas ? aparencia : deRuneterra ? [aparencia, historia.slice(0, -1).join(' ')].filter(Boolean).join(' ') : historia.join(' ');
-  const boato = doAtlas ? linha(t.texto, 'Boato no porto') : deRuneterra ? historia[historia.length - 1] : linha(t.texto, 'Rivalidades');
-  const [islandType, stance] = tipoDe(autoridade, regiao, t.id);
+  const boato = doAtlas ? linha(t.texto, 'Boato no porto') : deRuneterra ? historia[historia.length - 1] : zona ? frases(linha(t.texto, 'Criaturas e eventos')).slice(-1)[0] : linha(t.texto, 'Rivalidades');
+  const [islandType, stance] = zona ? ['hostil', 'hostil'] : tipoDe(autoridade, regiao, t.id);
   const out = {
-    ref: t.id, name: t.nome, sea, culture, danger: PERIGO[tier], tier, region: regiao, specialZone: ZONA[regiao] || 'Superfície', rumorOnly: false,
+    ref: t.id, name: zona && /\(([^)]+)\)\s*$/.test(t.nome) ? t.nome.match(/\(([^)]+)\)\s*$/)[1] : t.nome, sea, culture, danger: PERIGO[tier], tier, region: regiao, specialZone: ZONA[regiao] || 'Superfície', rumorOnly: false,
     islandType, stance, authority: autoridade, economy: linha(t.texto, 'Economia') || trad.economy || '', currentConflict: conflito, background: fundo, rumorHook: boato || ''
   };
   if (sub && !doAtlas) out.sub = sub;

@@ -77,7 +77,7 @@ t('MAP-04 Ilha dos Homens-Peixe, Portal GL-013 e Inferno existem como lugares', 
     inf: ALL_ISLANDS.find(i => i.code === 'IF-001'),
     names: new Set(ALL_ISLANDS.map(i => i.name)).size
   })`);
-  assert.equal(r.total, 2482); // 2202 das cotas + 11 ilhas de marco (LOC) no fim do mar + 269 do Atlas e das culturas (ATLAS_NOVAS)
+  assert.equal(r.total, 2608); // 2202 das cotas + 11 ilhas de marco (LOC) no fim do mar + 395 do Atlas, das culturas, das zonas perigosas e dos monumentos de Runeterra (ATLAS_NOVAS)
   assert.equal(r.total, r.expected);
   assert.equal(r.names, r.total, 'nomes únicos');
   assert.equal(r.hp.name, 'Ilha dos Homens-Peixe');
@@ -200,7 +200,14 @@ t('MAP-11 as ilhas do Atlas, das culturas e de Runeterra entram pelo ID do códe
   assert.equal(by('atlas-porto-das-bolhas-duplas-entrada-do-reino').region, 'Ilha dos Homens-Peixe');
   assert.equal(by('atlas-praia-dos-anjos').region, 'Ilhas do Céu');
   assert.equal(by('atlas-nucleo-do-abismo-vermelho-o-campanario-submerso').region, 'Inferno');
-  assert.equal(new Set(run(sb, 'ALL_ISLANDS.map(i => i.code)')).size, 2482, 'códigos únicos');
+  assert.equal(new Set(run(sb, 'ALL_ISLANDS.map(i => i.code)')).size, 2608, 'códigos únicos');
+  // Zonas perigosas das culturas e monumentos e cerco do Vazio de Runeterra também são parada no mar (01/01).
+  assert.equal(by('COR-ZNP-triangulo-florian').name, 'Mar da Névoa Muda', 'zona usa o nome em português');
+  assert.equal(by('COR-ZNP-triangulo-florian').islandType, 'hostil');
+  assert.equal(by('RUN-VZ-001').sea, 'Grande Linha', 'o cerco do Vazio fica na Grande Linha');
+  assert.equal(by('RUN-MON-docas-da-matanca').sea, 'Mar do Leste');
+  assert.equal(novas.filter(i => /-ZNP-/.test(i.ref)).length, 36, 'três zonas perigosas por cultura');
+  assert.equal(novas.filter(i => /^RUN-(MON|VZ)-/.test(i.ref)).length, 90, 'monumentos e cerco do Vazio');
 });
 
 t('MAP-12 as faixas do gerador do códex são as de REGION_DIFFICULTY', () => {
