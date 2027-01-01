@@ -775,7 +775,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   // Procedural
   procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
   procedural_event: { label: 'Provocar um encontro ou achado' },
-  explore_part: { label: 'Explorar um lugar da ilha', port: true, island: true }
+  explore_part: { label: 'Explorar um lugar da ilha', port: true, island: true },
+  visit_place: { label: 'Andar pela ilha', port: true, island: true }
 }).map(([id, rule]) => [id, Object.freeze(rule)])));
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
@@ -787,7 +788,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   train_power: 'train_power', master_lesson: 'master_lesson', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
-  crew_act: 'crew_act', port_act: 'port_act', explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
+  crew_act: 'crew_act', port_act: 'port_act', explore_part: 'explore_part', visit_place: 'visit_place', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   time_skip: 'time_skip', arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -1337,7 +1338,7 @@ const PLACE_TEMPLATES_BY_ROLE = [
     bgFn: (m, nm) => `Com mesas marcadas por facas e lampiões baixos, ${nm} é onde a tripulação descobre o que não sai nos cartazes oficiais de ${m.name}. Pescadores velhos, desertores e viajantes trocam histórias pela metade — metade verdade, metade exagero de bar.` },
   { role: 'Autoridade & Lei', names: ['Quartel da Guarda Local', 'Casa do Magistrado', 'Fortim da Baía', 'Posto de Vigilância', 'Torre da Bandeira', 'Câmara do Conselho'], danger: 'Médio',
     bgFn: (m, nm) => `Sede prática da autoridade em ${m.name} (${m.authority}), ${nm} vigia documentos, taxas portuárias e navios suspeitos. Muros reforçados e guardas disciplinados fazem do lugar um ponto perigoso para quem carrega recompensa alta ou contrabando.` },
-  { role: 'Ofício & Estaleiro', names: ['Estaleiro das Quilha Fortes', 'Oficina de Velame', 'Forja da Maré Quente', 'Pátio dos Carpinteiros', 'Casa dos Ferreiros', 'Barracão da Resina'], danger: 'Baixo',
+  { role: 'Ofício & Estaleiro', names: ['Estaleiro das Quilhas Fortes', 'Oficina de Velame', 'Forja da Maré Quente', 'Pátio dos Carpinteiros', 'Casa dos Ferreiros', 'Barracão da Resina'], danger: 'Baixo',
     bgFn: (m, nm) => `O som constante de martelos e serragem define ${nm}, coração artesanal de ${m.name}. Mestres locais consertam cascos, velas e ferragens usando madeira e ligas típicas da ilha, mas costumam recusar serviço a quem não inspira confiança.` },
   { role: 'Mistério & História Antiga', names: ['Ruínas da Vigia Antiga', 'Santuário da Pedra Úmida', 'Capela Submersa', 'Memorial dos Náufragos', 'Arco das Runas Gasto', 'Torre Silenciosa'], danger: 'Médio',
     bgFn: (m, nm) => `Pouco visitado por turistas apressados, ${nm} preserva vestígios antigos da história de ${m.name}. Moradores evitam o local à noite por causa de correntes de ar frias, inscrições apagadas e relatos de figuras observando a costa.` },
@@ -1354,6 +1355,8 @@ function _hashPlaceSeed(str) {
 
 /** Papel de cada modelo de lugar (mesma ordem de PLACE_TEMPLATES_BY_ROLE): é o que a rotina dos NPCs usa. */
 const PLACE_ROLE_IDS = Object.freeze(['porto', 'comercio', 'taverna', 'autoridade', 'oficio', 'misterio', 'beco']);
+/** Como se pede o caminho de um lugar que ainda não se conhece. */
+const PLACE_KINDS = Object.freeze({ porto: 'o cais', comercio: 'o mercado', taverna: 'uma taverna', autoridade: 'quem manda aqui', oficio: 'uma oficina', misterio: 'um lugar antigo', beco: 'os becos' });
 
 /**
  * Esqueleto dos lugares de uma ilha (id, nome, papel, perigo), sem texto de fundo. Função pura pela
@@ -1371,8 +1374,7 @@ function islandPlaceSkeleton(m) {
     const k = i % PLACE_TEMPLATES_BY_ROLE.length;
     const tpl = PLACE_TEMPLATES_BY_ROLE[k];
     const baseName = tpl.names[next() % tpl.names.length];
-    const suffix = i === 0 ? '' : ` de ${String(m.name || key).split(' ')[0]}`;
-    out.push({ id: `${key}-P${i + 1}`, name: `${baseName}${suffix}`, role: tpl.role, roleId: PLACE_ROLE_IDS[k], danger: tpl.danger, index: i });
+    out.push({ id: `${key}-P${i + 1}`, name: baseName, role: tpl.role, roleId: PLACE_ROLE_IDS[k], danger: tpl.danger, index: i });
   }
   return out;
 }
@@ -1431,20 +1433,17 @@ function recordIslandArrival(m) {
   }
 }
 
-function visitNextPlaceOnIsland(m) {
+/** Andar pela ilha: horas na primeira ida (é preciso achar o lugar) e nas outras, e o que o beco pode levar. */
+const PLACE_VISIT = freezeDeep({ hours: { first: 2, again: 1 }, heatSeen: 3, heatStanding: -2, theft: { pct: 25, share: 0.05, max: 3000 } });
+
+/** Marca a ida a um lugar da ilha e devolve o registro dele (visits conta as idas). */
+function recordPlaceVisit(m, placeId) {
   recordIslandArrival(m);
-  const info = islandPlacesView(m);
-  const next = info.all.find(p => !info.visitedPlaces.some(v => v.id === p.id));
-  if (!next) return null;
-  state.discoveredPlacesByIsland[info.code].push({
-    placeId: next.id,
-    visitedDay: state.worldDay || 1,
-    visits: 1,
-    source: 'Exploração em ilha'
-  });
-  if (typeof addLedger === 'function') addLedger('LUGAR', `Novo lugar visitado em ${m.name}: ${next.name} (${next.role}).`);
-  if (typeof saveState === 'function') saveState();
-  return next;
+  const list = state.discoveredPlacesByIsland[m.code || m.name || 'ISL'];
+  let rec = list.find(d => d.placeId === placeId);
+  if (rec) rec.visits = (Number(rec.visits) || 1) + 1;
+  else { rec = { placeId, visitedDay: state.worldDay || 1, visits: 1, source: 'Andando pela ilha' }; list.push(rec); }
+  return rec;
 }
 
 /**

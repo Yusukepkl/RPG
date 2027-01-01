@@ -148,7 +148,7 @@ await t('UI-06 campanha apagada por engano volta em até sete dias', () => {
 await t('UI-07 progresso do mar e da ilha contam o que foi revelado e visitado', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    H.start('progresso'); const isl = state.currentIsland; visitNextPlaceOnIsland(isl);
+    H.start('progresso'); const isl = state.currentIsland; recordPlaceVisit(isl, islandPlacesView(isl).all[1].id);
     const d = islandPlacesView(isl);
     const b = UVP_NARRATOR_V3.buildNarratorBriefV3();
     return { sea: UVP_ATLAS.calcSeaProgress(ALL_ISLANDS, new Set([isl.code]))[isl.sea], loc: UVP_LOCAL.calcIslandDiscovery(d.all, d.visitedPlaces), brief: b && JSON.stringify(b).includes('"revealed":1') };

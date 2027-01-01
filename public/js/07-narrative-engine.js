@@ -3209,6 +3209,37 @@ function followMystery(ea, scene) {
   return { prose: `${say(['E está lá.', 'A resposta é menor do que a história, e mais estranha.', 'Ninguém fala por um tempo.'])} ${end.truth}`, note: `Mistério resolvido: "${end.question}" A ilha vai lembrar disso.`, hours: 6 };
 }
 
+/** A chegada a cada tipo de lugar da ilha (PLACE_ROLE_IDS). */
+const PLACE_ARRIVALS = Object.freeze({
+  porto: ['O cais trabalha sem olhar para quem chega. Corda, grito, peixe.', 'Um barco descarrega sal, outro espera a vez. Ninguém tem pressa de ser educado.', 'Entre uma carga e outra, sobra gente encostada nos barris com tempo para falar.'],
+  comercio: ['As bancas ficam tão juntas que o preço de uma é ouvido na outra.', 'Uma balança range, duas mulheres discutem um troco, e um cachorro dorme no meio de tudo.', 'Quem vende grita o preço. Quem compra finge que já ia embora.'],
+  taverna: ['A conversa baixa um pouco quando a porta abre, depois volta ao tamanho de antes.', 'O chão gruda na bota, e a melhor mesa já tem dono desde cedo.', 'Alguém canta mal no fundo, e ninguém manda parar.'],
+  autoridade: ['Na entrada, alguém anota quem passa e não levanta os olhos do papel.', 'O corredor é limpo demais para uma ilha de porto. Os passos fazem eco.', 'Há uma fila na porta, e a fila anda conforme o sobrenome.'],
+  oficio: ['O martelo não para para receber visita.', 'Cheira a breu quente e serragem, e o chão é um tapete de lascas.', 'Três aprendizes carregam uma tábua. Um quarto só dá opinião.'],
+  misterio: ['O barulho da vila some antes da última curva.', 'A pedra está gasta onde muita mão encostou, e ninguém sabe dizer por quê.', 'Há vela queimada no chão, e a cera ainda está mole.'],
+  beco: ['A rua estreita, e as janelas daqui fecham quando alguém passa.', 'Um assobio curto corre na frente do capitão, de esquina em esquina.', 'Ninguém pergunta o nome de ninguém. É a única gentileza do lugar.']
+});
+
+/** Ofício de alguém no meio da frase: só o nome do ofício, sem a explicação da ficha, no gênero da pessoa. */
+function jobInProse(npc) {
+  const job = classWordFor(String(npc.role || 'gente do lugar').split(/[;,(]/)[0].split('/').pop(), npc.gender).replace(/[.\s]+$/, '');
+  return job.charAt(0).toLowerCase() + job.slice(1);
+}
+
+/** O que o lugar contou (news de UVP_VOYAGE_ENGINE.visitPlace), em prosa. `voice` diz quem fala. */
+function placeNewsProse(r, voice, say) {
+  const n = r.news;
+  if (!n) return say(['Nada mudou desde a última vez.', 'O lugar já disse o que tinha para dizer hoje.', 'São as mesmas caras e a mesma conversa.']);
+  const talk = (text) => (text ? ` ${voice} "${text}"` : '');
+  if (n.kind === 'tempo') return n.text ? `${voice} "Amanhã vem ${n.text.charAt(0).toLowerCase() + n.text.slice(1)}. Meu joelho não erra."` : 'Ninguém no cais arrisca dizer como amanhece.';
+  if (n.kind === 'preco') return ({ caro: 'Está tudo caro, e quem vende já decorou a desculpa.', barato: 'Os preços estão baixos, e isso deixa todo mundo desconfiado.', comum: 'Os preços são os de sempre.' })[n.level] + talk(n.text);
+  if (n.kind === 'boato') return n.text ? `${voice} "${n.text}"` : 'Hoje a mesa só fala do tempo.';
+  if (n.kind === 'poder') return (n.text ? n.text + ' ' : '') + (n.seen ? 'Um guarda compara o rosto do capitão com um papel e demora demais. É hora de sair andando, sem correr.' : '');
+  if (n.kind === 'oficio') return n.hull === null ? `${voice} "Sem navio? Então vieram só olhar. Olhar é de graça."` : n.hull >= 90 ? `${voice} "Aquele casco no cais é seu? Está inteiro. Alguém a bordo tem cuidado."` : n.hull >= 50 ? `${voice} "Vi seu casco do cais. Aguenta mais uma viagem. Duas, eu não prometo."` : `${voice} "Com aquele casco eu não atravessava nem o porto."`;
+  if (n.kind === 'historia') return n.text + (n.item ? ` Debaixo de uma lona podre aparece coisa boa: ${midSentence(n.item.name.replace(/\s*\([^)]*\)/g, ''))}.` : '');
+  return (n.lost ? 'Um esbarrão, um pedido de desculpa, e a bolsa fica mais leve. Quando o capitão se vira, a rua já está vazia.' : 'Alguém mede o capitão da cabeça aos pés e decide que não vale a pena.') + talk(n.text);
+}
+
 /** Ações de cena com gente do mundo (UVP_NPC_ENGINE). Todas devolvem {ok, prose, note, msg}. */
 const WORLD_SCENE_ACTIONS = {
   arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
@@ -3301,6 +3332,21 @@ const WORLD_SCENE_ACTIONS = {
   },
   buy_boat: () => window.UVP_VOYAGE_ENGINE.buyBoat(),
   buy_nav_gear: (ea) => window.UVP_VOYAGE_ENGINE.buyNavGear(ea.gearId),
+  visit_place: (ea, scene) => {
+    const r = window.UVP_VOYAGE_ENGINE.visitPlace(ea.placeId);
+    if (!r.ok) return r;
+    const say = (list) => window.UVP_NARRATIVE_ENGINE.freshLine(list, scene, { always: true });
+    const who = r.who;
+    const voice = who ? say([`${who.name}, ${jobInProse(who)}, fala sem parar o que faz:`, `Quem puxa conversa é ${who.name}, ${jobInProse(who)}:`, `${who.name} se apresenta primeiro, ${jobInProse(who)}, e só depois diz:`])
+      : say(['Uma voz conhecida dali responde antes da pergunta:', 'Alguém encostado na parede resolve falar:', 'Uma pessoa mais velha chama de lado:']);
+    const n = r.news || {};
+    const spoke = n.text && !['poder', 'historia'].includes(n.kind) || n.kind === 'oficio';
+    return {
+      ok: true, hours: r.hours,
+      prose: [say(PLACE_ARRIVALS[r.role]), placeNewsProse(r, voice, say), who && !spoke ? `Ali o bando conhece ${who.name}, ${jobInProse(who)}.` : ''].filter(Boolean).join(' '),
+      note: [`${r.place}: ${r.hours} h.`, who ? `Conheceu ${who.name}, ${jobInProse(who)}.` : '', n.lost ? `Roubo: -${formatBerries(n.lost)}.` : '', n.item ? `No baú: ${n.item.name}, rank ${n.item.tier}.` : '', n.seen ? 'A ilha reparou no bando procurado.' : ''].filter(Boolean).join(' ')
+    };
+  },
   explore_part: (ea) => window.UVP_VOYAGE_ENGINE.explorePart(ea.partId, { inScene: true }),
   set_sail: (ea) => {
     const r = window.UVP_VOYAGE_ENGINE.startVoyage(null, ea.toCode, false, { route: ea.route });

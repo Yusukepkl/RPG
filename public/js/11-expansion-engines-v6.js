@@ -4314,6 +4314,62 @@
     });
   }
 
+  /**
+   * O capitão vai a um lugar da ilha: gasta horas, conhece uma pessoa na primeira vez e, uma vez por dia, tira dali o que aquele
+   * tipo de lugar tem (tempo, preço, boato, quem manda, oficina, história antiga, beco). Devolve fatos; a prosa é de 07.
+   */
+  function visitPlace(placeId) {
+    const blocked = playerGate('visit_place');
+    if (blocked) return blocked;
+    const here = atlasIsland(state.islandCode);
+    const places = here ? islandPlacesView(here).all : [];
+    const ix = places.findIndex(p => p.id === placeId);
+    if (ix < 0) return { ok: false, code: 'NO_PLACE', msg: 'Esta ilha não tem esse lugar.' };
+    const place = places[ix];
+    const role = PLACE_ROLE_IDS[ix % PLACE_ROLE_IDS.length];
+    const day = livingDay();
+    return runTx('Andar pela ilha: ' + place.name, ['UVP_VOYAGE_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_LIVING_WORLD'], () => {
+      const old = (state.discoveredPlacesByIsland[here.code] || []).find(d => d.placeId === placeId);
+      const rec = recordPlaceVisit(here, placeId);
+      const salt = here.code + '|' + placeId;
+      let who = null;
+      if (!rec.metDay) {
+        const n = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ subPlaceId: placeId, subPlaceName: place.name, salt: 'lugar-' + placeId });
+        if (n.ok) { rec.metDay = day; who = { id: n.npc.id, name: n.npc.name, role: n.npc.role, gender: n.npc.gender }; }
+      }
+      const out = { ok: true, place: place.name, role, first: !old, who, hours: old ? PLACE_VISIT.hours.again : PLACE_VISIT.hours.first, news: null };
+      if (rec.toldDay === day) return out;
+      rec.toldDay = day;
+      if (role === 'porto') {
+        const next = window.UVP_LIVING_WORLD.forecastHere().days[1];
+        out.news = { kind: 'tempo', text: next ? next.label : '' };
+      } else if (role === 'comercio') {
+        const mult = Number(window.UVP_ECON_ENGINE.getIslandEconomy(ensureState().voyage.currentLocId).effectiveMult) || 1;
+        out.news = { kind: 'preco', level: mult > 1.1 ? 'caro' : mult < 0.95 ? 'barato' : 'comum', text: here.currentConflict || '' };
+      } else if (role === 'taverna') {
+        const heard = window.UVP_LIVING_WORLD.rumorsHere()[0];
+        out.news = { kind: 'boato', text: rec.visits % 2 && here.rumorHook ? here.rumorHook : heard ? heard.spreadVersion : here.rumorHook || '' };
+      } else if (role === 'autoridade') {
+        const seen = (Number(state.marineHeat && state.marineHeat.level) || 0) >= PLACE_VISIT.heatSeen;
+        if (seen) noteIslandStanding(here.code, PLACE_VISIT.heatStanding, 'O bando procurado foi visto em ' + place.name + '.');
+        out.news = { kind: 'poder', seen, text: here.authority || '' };
+      } else if (role === 'oficio') {
+        out.news = { kind: 'oficio', hull: hasOwnShip(state) ? Math.round(Number(state.meta.hull) || 0) : null, text: '' };
+      } else if (role === 'misterio') {
+        const s = window.UVP_PROCEDURAL_ENGINE.scoutIsland({ salt: salt + '|' + day });
+        out.news = { kind: 'historia', text: s.ok ? s.hook.text : '', item: s.ok && s.item ? { name: s.item.name, tier: s.item.tier } : null };
+      } else {
+        const T = PLACE_VISIT.theft;
+        const cash = Number(state.meta.berries) || 0;
+        const lost = npcRng(livingSeed() + '|beco|' + salt + '|' + day)() * 100 < T.pct ? Math.min(T.max, Math.round(cash * T.share / 100) * 100) : 0;
+        if (lost) { state.meta.berries = cash - lost; safeLedger('ROUBO', 'Mão leve em ' + place.name + ': -' + formatBerries(lost) + '.'); }
+        const heard = window.UVP_LIVING_WORLD.rumorsHere()[0];
+        out.news = { kind: 'beco', lost, text: heard ? heard.spreadVersion : '' };
+      }
+      return out;
+    });
+  }
+
   // ---- Rota: tempo no caminho, perigo e próxima parada ----
 
   /**
@@ -4832,6 +4888,7 @@
     seaReport,
     partsHere,
     explorePart,
+    visitPlace,
     getState: () => { const v = ensureState(); return v ? v.voyage : null; }
   });
 
@@ -11663,9 +11720,11 @@
     if (rc && rc.met) {
       if (antagonistAlive && rc.estado !== 'inimiga' && !rc.pactDone) rivalAct = 'cumprirPacto';
       else {
-        const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : [canDuelRival() ? 'honrarDuelo' : 'disputarLimpo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
+        const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : ['honrarDuelo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
         // Um gesto por dia: antes trocava a cada cena, e a opção do rival mudava de assunto toda hora.
         rivalAct = cycle[Math.abs(Number(arc1Day()) || 0) % cycle.length];
+        // No dia do duelo, capitão ferido não recebe outro convite no lugar: senão a opção troca de assunto quando a vida sobe.
+        if (rivalAct === 'honrarDuelo' && !canDuelRival()) rivalAct = null;
       }
     }
     const want = arc1CompanionWanted();
