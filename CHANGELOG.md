@@ -29,6 +29,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Conserto do mundo: o mistério da ilha anda pista por pista e chega a uma resposta; os eventos do códex enfim acontecem, na ilha da cultura deles;
+  a escolha de um evento vale enquanto está na tela; evento do mundo termina; notícia e boato são do mar em que se navega; zarpar pelo mapa abre a
+  cena do mar, sem escolha de porto sobrando; e a peça avisa quando está gasta, por um fio ou quebrada, com botão de reparo também na que está em uso.
 - Relógio lento e salto de tempo escolhido (0.22.0, parte tempo): vinte sagas passam em perto de dois anos de história; no fim de uma saga, com o
   bando inteiro em porto e tudo calmo, o capitão pode escolher passar um, dois ou três meses treinando numa ilha; nesse tempo o mundo anda, o
   bando treina, as feridas saram e as pessoas fazem aniversário; a primeira cena da volta conta o que mudou. Fora desse salto, ninguém envelhece.

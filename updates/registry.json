@@ -6,16 +6,16 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "f39f8a7294eb163995d76d37accabe32bd82392d34f70b453a9ace4862fd4ce5",
-      "size": 92995
+      "sha256": "778d9c366a0180f01cacfc87066201a2f34efe691ee72177e1224a9ea0b81c42",
+      "size": 93105
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "195a373495886045b131cd5fd31333f9a6cea0e475d53f07fe010f44c6fcae4f",
       "size": 174885
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "8379d6d2c57e3cfb0e6e5d0058966fbae606fbb93441acd2d6a0d2f422696348",
-      "size": 489859
+      "sha256": "11d16d00a1005c1920f034e125fb2b304005d7ca23700ebdd913a7bffa33ed9a",
+      "size": 490944
     },
     "public/js/03-rules-authority.js": {
       "sha256": "8f87b48042235a972bb0e0648249600843ac61e561ae068f963170ce08e2a6f4",
@@ -34,12 +34,12 @@
       "size": 87684
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "bbd6f1ec81062f6e536d686da5808f7b9dae0ddf72976311c35bb1e821dd14ee",
-      "size": 293072
+      "sha256": "6a02e37d0fe4eb0d169c3f3b4af733b500b261b33ce06827e36052d4bb462cfa",
+      "size": 296591
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "44221c94b9fbb7dfdb5575774017be027be746f07280b30c3202e7184f2e9be1",
-      "size": 369118
+      "sha256": "c2b85db972e8cb23854edfe230628f81b6eeff280c0193b10dc805ed5d782a01",
+      "size": 371034
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "ed8fde59b24821619a50abe00595753442491a0d74f8d2eeef1faf13be5c846f",
@@ -50,8 +50,8 @@
       "size": 8283
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "acc3fc59df459aaece02262403b1410a64af9552ba52d368f639721da8a80b85",
-      "size": 1009578
+      "sha256": "9451f30b081917cc43b44662bfcb61587e6b9bc1a0942f55ddac2366c5699319",
+      "size": 1014195
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "368d11732cdfb6576e779e21399ae194c4b2d410335157a575ec8703dbcccaf7",

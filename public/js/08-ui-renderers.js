@@ -251,6 +251,35 @@ function playAndShowScene(label, outcome, meta) {
   if (title) title.focus({ preventScroll: true });
 }
 
+/** O que está aberto na Aventura (luta, cela) vem antes de qualquer viagem pedida no mapa. */
+function sceneHoldsCaptain() {
+  if (!state.currentScene || !state.currentScene.closeUp) return false;
+  showToast('Resolva primeiro o que está acontecendo na Aventura.', 'err');
+  return true;
+}
+/**
+ * Zarpar pelo mapa é uma cena como as outras: a do porto fecha, e a do mar abre na Aventura.
+ * @param {string} toCode @param {string} [route]
+ */
+function sailByScene(toCode, route) {
+  if (sceneHoldsCaptain()) return;
+  const E = window.UVP_VOYAGE_ENGINE;
+  const plan = E.planVoyage(null, toCode, { route });
+  const no = E.getState().active ? 'O bando já está no mar.' : !plan.ok ? plan.msg : plan.block ? plan.block.msg : '';
+  if (no) return showToast(no, 'err');
+  playAndShowScene(`Zarpar para ${plan.toName}`, '', { engineAction: { type: 'set_sail', toCode: plan.toCode, route } });
+  jumpToTab('jogar');
+}
+/** Um dia de mar pedido no mapa: a mesma escolha da Aventura, sem sair da carta. @returns {boolean} o dia passou */
+function seaDayByScene() {
+  if (sceneHoldsCaptain()) return false;
+  const before = state.worldDay;
+  const o = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'voyage_day');
+  advanceScene(o ? o.label : 'Seguir viagem', o ? o.outcome : '', o || { engineAction: { type: 'voyage_day' } });
+  showToast((state.currentScene.mechanicalNotes || [])[0] || `Dia ${state.worldDay} no mar.`, 'ok');
+  return state.worldDay !== before;
+}
+
 /** Escolhas à vista de uma vez; o resto abre em "Mais escolhas". Na luta quem decide é a própria escolha (fold). */
 const OPTIONS_AT_ONCE = 5;
 
@@ -760,8 +789,13 @@ function renderJogar() {
   const whenAndWhere = [`Cena ${s.id}`, `dia ${state.worldDay}`, `${dayPartOf(UVP_CLOCK.getMinute()).label.toLowerCase()}, ${state.sceneTimeHour || '06:00'}`, sceneIsland ? sceneIsland.name : 'em alto-mar'].join(' · ');
   // Quem não tem navio não tem casco nem porão para vigiar.
   const statusChips = [['Caixa', fmtBerries(state.meta.berries)]]
-    .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : [])
-    ;
+    .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : []);
+  // Peça do capitão que está para quebrar, com quanto falta: à vista antes da próxima briga.
+  const gear = window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().filter(e => e.equipped) : [];
+  gear.forEach(e => {
+    const wear = gearWearLabel(e.durability, e.maxDurability);
+    if (wear) statusChips.push([e.title || e.item.name, `${wear}, ${e.durability} de ${e.maxDurability}`]);
+  });
   const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
   const fight = s.combatState && (s.combatState.round || s.combatState.active) ? s.combatState : null;
   // Fora da luta, o que ela deixou no corpo continua à vista: fôlego curto e feridas do capitão.
@@ -3932,6 +3966,7 @@ function renderCaptainGearHtml() {
       ${durBar(entry)}
       ${gearDetails(entry)}
       <button type="button" data-gear-act="unequip" data-gear-id="${slot}" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">Tirar</button>
+      ${eq.repairCost(entry.instId) > 0 ? `<button type="button" data-gear-act="repair" data-gear-id="${esc(entry.instId)}" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">Reparar (${eq.repairCost(entry.instId).toLocaleString('pt-BR')} B$)</button>` : ''}
     </div>`;
   };
   const actBtn = (act, id, label, title) => `<button type="button" data-gear-act="${act}" data-gear-id="${esc(id)}" title="${esc(title || label)}" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">${esc(label)}</button>`;
@@ -4680,14 +4715,11 @@ function renderAtlasInteractiveSvgMap(container) {
   const refresh = () => { updateHeader(); renderMundo(); renderJogar(); };
   const sail = card.querySelector('#map-sail');
   if (sail) sail.onclick = () => {
-    const r = E.startVoyage(null, selected.code, false, { route: atlasSvgState.route });
-    showToast(r.ok ? 'O bando zarpou para ' + r.voyage.toName + '.' : r.msg, r.ok ? 'ok' : 'err');
-    if (r.ok) refresh();
+    sailByScene(selected.code, atlasSvgState.route);
   };
   const seaDay = card.querySelector('#map-sea-day');
   if (seaDay) seaDay.onclick = () => {
-    const r = window.UVP_WORLD_SIM.advanceDays(1, 'Dia de viagem');
-    showToast(r.ok ? (r.voyageNotes && r.voyageNotes[0]) || 'Dia ' + r.day + ' no mar.' : r.msg, r.ok ? 'ok' : 'err');
+    if (!seaDayByScene()) return;
     if (!E.getState().active) { atlasSvgState.region = null; atlasSvgState.selectedCode = null; }
     refresh();
   };

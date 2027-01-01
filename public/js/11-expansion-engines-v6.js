@@ -509,6 +509,9 @@
           if (es.status === 'pendente' && v.worldSim.day >= es.triggerDay) {
             const r = triggerEvent(evId, {});
             if (r.ok) eventsTriggered.push(r);
+          } else if (es.status === 'ativo' && v.worldSim.day - es.firedDay >= WORLD_EVENT_DAYS) {
+            es.status = 'concluido';
+            es.resolutionNote = 'Acabou no dia ' + v.worldSim.day + '.';
           }
         });
 
@@ -3215,6 +3218,7 @@
       if (ms.discoveredClues.some(c => c.text === clean)) {
         return { ok: false, msg: 'Pista já registrada em ' + mysId + '.' };
       }
+      if (ms.status === 'Confirmado') return { ok: false, msg: 'Este mistério já tem resposta.' };
       ms.discoveredClues.push({ text: clean, source: String(source || 'Investigação'), day: v.worldSim.day });
       // Especialista a bordo (arqueólogo, detetive...) tira uma pista a mais da mesma investigação.
       const cmClue = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers().clueBonus : 0;
@@ -3229,6 +3233,39 @@
       if (tx) tx.queueEvent('CLUE_COLLECTED', { mysId, cluesCount: ms.discoveredClues.length }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });
       else safeSave();
       return { ok: true, cluesCount: ms.discoveredClues.length };
+    });
+  }
+
+  /**
+   * O que falta no mistério da ilha: a próxima pista do códex ou, com todas na mão, ir ver a resposta.
+   * @returns {{clue: string|null, step: number, need: number}|null} null quando não há mais nada a fazer
+   */
+  function nextStep(mysId) {
+    const v = ensureState();
+    const view = v && window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.publicMysteryView(mysId, v.mysteries, livingSeed(), islandsOfRegion) : null;
+    if (!view || view.status === 'Confirmado') return null;
+    const clue = window.UVP_LORE_MOTOR.nextPublicClue(view.id, v.mysteries);
+    return { clue, step: Math.min(view.discoveredClues.length, view.cluesTotal), need: view.cluesTotal };
+  }
+
+  /** Com todas as pistas, o bando vai ver com os próprios olhos: o mistério da ilha ganha resposta e some da fila. */
+  function solveMystery(mysId, source) {
+    const step = nextStep(mysId);
+    if (!step) return { ok: false, msg: 'Não há mais o que descobrir aí.' };
+    if (step.clue) return { ok: false, msg: 'Ainda falta ouvir mais gente.' };
+    const blocked = playerGate('confirm_mystery');
+    if (blocked) return blocked;
+    return runTx('Mistério resolvido (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
+      const v = ensureState();
+      const ms = v.mysteries[mysId];
+      const m = window.UVP_LORE_MOTOR.mysteryById(mysId);
+      ms.crossReferenced = true;
+      ms.status = 'Confirmado';
+      noteIslandStanding(state.islandCode, 4, 'O bando descobriu: ' + m.question);
+      safeLedger('MISTERIO-V6', 'Mistério resolvido: ' + m.question + ' (' + (source || 'o bando foi ver') + ').');
+      recordCauseSafe('MYSTERY_CONFIRMED', 'Mistério resolvido: ' + m.question, v.worldSim.day, [mysId], ['UVP_MYSTERY_ENGINE']);
+      if (tx) tx.queueEvent('MYSTERY_CONFIRMED', { mysId, day: v.worldSim.day }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });
+      return { ok: true, question: m.question, truth: m.authorTruth };
     });
   }
 
@@ -3292,6 +3329,8 @@
     listPublicMysteries,
     islandMysteries,
     drawIslandClue,
+    nextStep,
+    solveMystery,
     collectClue,
     crossReference,
     openMystery,
@@ -4947,13 +4986,10 @@
     if (bStart) bStart.onclick = () => {
       const sel = host.querySelector('#v6-voy-dest');
       if (!sel || !sel.value) return;
-      const r = startVoyage(null, sel.value, false);
-      safeToast(r.ok ? ('Viagem iniciada para ' + r.voyage.toName + ' (' + r.voyage.daysRemaining + 'd).') : r.msg, r.ok ? 'ok' : 'err');
-      renderLocalV6Panel(container);
+      sailByScene(sel.value);
     };
     if (bStep) bStep.onclick = () => {
-      const r = advanceDays(1, 'Dia de viagem');
-      safeToast((r.voyageNotes && r.voyageNotes[0]) || ('Dia ' + r.day), 'ok');
+      seaDayByScene();
       renderLocalV6Panel(container);
     };
   }
@@ -8712,13 +8748,16 @@
       const inst = g.items[g.equipped[slot]];
       const before = inst.durability;
       inst.durability = Math.max(0, before - Math.max(1, Math.round(Number(amount) || 1)));
+      // Aviso em três degraus, cada um uma vez: gasta, por um fio e quebrada.
+      const now = gearWearLabel(inst.durability, inst.maxDurability);
+      const warn = now !== gearWearLabel(before, inst.maxDurability) ? now : '';
       if (before > 0 && inst.durability === 0) {
         const item = catalogItem(inst.itemId);
         gearLog(g, pieceName(inst, item) + ' quebrou em combate.');
         if (inst.title) crewTell('quebrou|' + inst.instId, `A ${inst.title} partiu. ${captainDisplayName()} guarda os pedaços num pano, e ninguém faz piada.`);
         gearRegister(inst, 'Quebrou em combate.');
       }
-      return { ok: true, instId: inst.instId, durability: inst.durability, maxDurability: inst.maxDurability };
+      return { ok: true, instId: inst.instId, name: pieceName(inst, catalogItem(inst.itemId)), slot, warn, durability: inst.durability, maxDurability: inst.maxDurability };
     }, { persist: false });
   }
 
@@ -10734,10 +10773,10 @@
   const inPort = () => { const v = ensureState(); return Boolean(state.islandCode) && !(v.voyage && v.voyage.active); };
 
   /** Aparição rara em curso na ilha do capitão, com o texto da cena. Só leitura. */
-  function rareEventHere() {
+  function rareEventHere(acting) {
     const w = ensureNpcWorld();
     const act = w && w.rareActive;
-    if (!act || act.code !== state.islandCode || !inPort() || state.meta.sceneNumber > act.untilScene) return null;
+    if (!act || act.code !== state.islandCode || !inPort() || state.meta.sceneNumber - (acting ? 1 : 0) > act.untilScene) return null;
     const ev = RARE_APPEARANCE_EVENTS.find(e => e.id === act.eventId);
     return ev ? { id: ev.id, title: ev.title, figures: ev.figures, relic: ev.relic || null, untilScene: act.untilScene, ...RARE_APPEARANCE_SCENES[ev.id] } : null;
   }
@@ -10774,7 +10813,8 @@
   function actOnRare() {
     const blocked = playerGate('rare_meet');
     if (blocked) return blocked;
-    const ev = rareEventHere();
+    // O número da cena já andou quando a escolha vale: ela foi oferecida na cena anterior.
+    const ev = rareEventHere(true);
     if (!ev) return { ok: false, msg: 'Quem estava de passagem já foi embora.' };
     return runTx('Aparição rara: ' + ev.title, ['UVP_NPC_ENGINE', 'UVP_EQUIPMENT_ENGINE'], () => {
       const isl = atlasIsland(state.islandCode);
@@ -13650,6 +13690,13 @@
    * leva a verdade escondida dos boatos, números de estado nem gente morta.
    * @returns {{lines: string[], text: string}}
    */
+  /** Boatos que já chegaram a esta ilha ou a este mar, do mais novo para o mais velho. */
+  function rumorsHere() {
+    const day = livingDay();
+    const region = weatherHere().region;
+    return (state.rumors || []).filter(r => r && r.spreadVersion && (r.deliveryDay === undefined || r.deliveryDay <= day) && (r.islandCode ? r.islandCode === state.islandCode : !r.region || r.region === region));
+  }
+
   function narratorSummary() {
     ensureLivingWorld();
     const L = ensureLiving();
@@ -13686,7 +13733,7 @@
     if (bl) lines.push('Há bloqueio em ' + region + ' (' + (sheetOf(bl.fac) ? sheetOf(bl.fac).nome : 'uma facção') + ').');
     const alone = window.UVP_CREW_ENGINE.actsOfScene(Number(state.meta.sceneNumber) || 1).filter(a => a.actId !== 'descansar')[0];
     if (alone) lines.push('Por conta própria, ' + alone.who + ': ' + alone.action);
-    const heard = (state.rumors || []).filter(r => r && r.spreadVersion && (r.deliveryDay === undefined || r.deliveryDay <= day) && (r.islandCode ? r.islandCode === code : r.region === region)).slice(0, 2).map(r => r.spreadVersion);
+    const heard = rumorsHere().slice(0, 2).map(r => r.spreadVersion);
     heard.forEach(h => lines.push('Boato no cais: ' + h));
     return { lines: lines.slice(0, NARRATOR_LINES_MAX).map(summaryLine), text: lines.slice(0, NARRATOR_LINES_MAX).map(summaryLine).join('\n') };
   }
@@ -14305,6 +14352,7 @@
   window.UVP_LIVING_WORLD = Object.freeze({
     version: '1.3.0',
     weatherHere,
+    rumorsHere,
     forecastHere,
     portClosedIn,
     ensure: ensureLivingWorld,
@@ -16309,13 +16357,20 @@
   // ---- Eventos de porto e festas ----
 
   /** O que está acontecendo no porto, com as escolhas que o bando pode pagar. Só leitura. */
-  function cultureEventHere() {
+  function cultureEventHere(acting) {
     const C = culturesState();
     const on = C.event;
-    if (!on || !inPort() || on.code !== state.islandCode || state.meta.sceneNumber > on.untilScene) return null;
+    if (!on || !inPort() || on.code !== state.islandCode || state.meta.sceneNumber - (acting ? 1 : 0) > on.untilScene) return null;
+    const region = hereRegion();
+    const extra = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.eventById(on.id) : null;
+    if (extra) {
+      const say = (text) => window.UVP_LORE_MOTOR.formatTemplate(text, extra.figures, islandByCode(on.code).name);
+      const choices = ['a', 'b', 'c'].filter(k => extra.choices[k] && canPayCulture(extra.choices[k][1], region))
+        .map(k => ({ choice: k, label: say(extra.choices[k][0]), risco: CODEX_EVENT_RULES.risk[extra.tipo] || 'Ninguém sabe como isso acaba', preco: culturePriceText(extra.choices[k][1], region) }));
+      return { id: extra.id, title: extra.title, culture: codexCultureIndex(extra), scope: extra.tipo === 'festa' ? 'festa' : 'local', sign: say(extra.sinal), options: choices };
+    }
     const e = CULTURE_EVENTS.find(x => x.id === on.id);
     if (!e) return null;
-    const region = hereRegion();
     const vars = cultureVars(e.figures, on.code);
     const options = ['a', 'b', 'c'].filter(k => e.t[k] && canPayCulture(e.t[k][2], region)).map(k => ({ choice: k, label: cultureText(e.t[k][0], vars), risco: cultureText(e.t[k][1], vars), preco: culturePriceText(e.t[k][2], region) }));
     return { id: e.id, title: e.title, culture: e.culture, scope: e.scope, sign: cultureText(e.t.sinal, vars), options };
@@ -16343,8 +16398,9 @@
     if (!pick) {
       const rnd = npcRng('cultura-evento|' + livingSeed() + '|' + sceneNumber);
       if (rnd() * 100 >= E.sceneChancePct) return null;
-      const pool = there.filter(e => e.scope !== 'festa' && C.seen[e.id] === undefined && (e.scope !== 'local' || e.culture === own));
-      const id = pool.length ? npcPickWeighted(rnd, Object.fromEntries(pool.map(e => [e.id, E.weight[e.scope]]))) : null;
+      const pool = there.filter(e => e.scope !== 'festa' && C.seen[e.id] === undefined && (e.scope !== 'local' || e.culture === own))
+        .concat(window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.eventsFor(C, codexPlayerContext()).filter(e => codexEventFits(e, isl) && C.seen[e.id] === undefined) : []);
+      const id = pool.length ? npcPickWeighted(rnd, Object.fromEntries(pool.map(e => [e.id, E.weight[e.scope] || CODEX_EVENT_RULES.weight]))) : null;
       pick = pool.find(e => e.id === id) || null;
     }
     if (!pick) return null;
@@ -16358,9 +16414,10 @@
   function actOnCultureEvent(choice) {
     const blocked = playerGate('culture_event');
     if (blocked) return blocked;
-    const here = cultureEventHere();
+    const here = cultureEventHere(true);
     if (!here || !here.options.some(o => o.choice === choice)) return { ok: false, msg: 'A chance passou.' };
     const e = CULTURE_EVENTS.find(x => x.id === here.id);
+    if (!e) return actOnCodexEvent(here.id, choice);
     const [, , cost, after, delta, fx] = e.t[choice];
     const region = hereRegion();
     const code = state.islandCode;
@@ -16427,8 +16484,8 @@
   function codexPlayerContext(opts) {
     const o = opts || {};
     const isl = atlasIsland(o.islandCode || state.islandCode);
-    const rank = o.rank !== undefined ? o.rank : ((state.character && state.character.rank) || (state.meta && state.meta.rank) || 'E');
-    const fame = o.fame !== undefined ? o.fame : (Number(state.meta && state.meta.reputation) || 0);
+    const rank = o.rank !== undefined ? o.rank : actorRankFromScores(getActorAxes('PLAYER').scores);
+    const fame = o.fame !== undefined ? o.fame : rankIndex(rank) * CODEX_EVENT_RULES.famePerRank + Math.max(0, islandReputationIn(state, state.currentIsland));
     return Object.assign({
       sea: o.sea || hereRegion(),
       islandCode: o.islandCode || state.islandCode || null,
@@ -16440,18 +16497,23 @@
     }, o);
   }
 
+  /** Posição em CULTURES da cultura de um evento do códex (-1 quando é de fora das 12). */
+  function codexCultureIndex(ev) { return CULTURES.indexOf(ev.culture); }
+  /** Evento do códex é da cultura da ilha; o de Runeterra, das ilhas que vieram de lá (ref RUN-). */
+  function codexEventFits(ev, isl) { return /^RUN-/.test(ev.id) ? /^RUN-/.test(isl.ref || '') : codexCultureIndex(ev) === cultureIndexOf(isl); }
+
   function actOnCodexEvent(eventId, choice) {
     const blocked = playerGate('culture_event');
     if (blocked) return blocked;
     if (!window.UVP_LORE_MOTOR) return { ok: false, msg: 'Eventos do códex indisponíveis.' };
     const ev = window.UVP_LORE_MOTOR.eventById(eventId);
     if (!ev || !ev.choices || !ev.choices[choice]) return { ok: false, msg: 'Escolha inválida para este evento.' };
-    const [, cost, after, _delta, fx] = ev.choices[choice];
+    const [, cost, after, delta, fx] = ev.choices[choice];
     const region = hereRegion();
     if (!canPayCulture(cost, region)) return { ok: false, msg: 'O bando não consegue arcar com o custo desta escolha.' };
     const isl = atlasIsland(state.islandCode);
     const islandName = isl ? isl.name : region;
-    return runTx('Evento do códex: ' + ev.title, CULTURE_ENGINES, () => {
+    return runTx('Evento do códex: ' + ev.title, CULTURE_ENGINES, (tx) => {
       const C = culturesState();
       if (!C.codexEventsSeen || typeof C.codexEventsSeen !== 'object') C.codexEventsSeen = {};
       const place = ev.title + ', em ' + islandName;
@@ -16461,6 +16523,15 @@
         applyEventShock(state.islandCode, 'paz', 3, place);
       }
       C.codexEventsSeen[ev.id] = livingDay();
+      if (isl) {
+        const met = meetCultureFigures(ev.figures || [], Math.sign(delta), ev.title);
+        if (met.length) notes.push('Conheceu ' + met.join(' e ') + '.');
+        if (delta) noteIslandStanding(isl.code, delta * 2, (delta > 0 ? 'O bando ajudou em ' : 'O bando deu as costas em ') + ev.title + '.');
+      }
+      const culture = codexCultureIndex(ev);
+      const bond = delta && culture >= 0 ? changeCultureBond(culture, delta, place, tx) : null;
+      if (bond) notes.push(bond);
+      C.event = null;
       recordCauseSafe('CODEX_CULTURE_EVENT', place + ' (escolha ' + choice + ')', livingDay(), [ev.id, state.islandCode].filter(Boolean), ['UVP_CULTURE_ENGINE']);
       return {
         ok: true,
