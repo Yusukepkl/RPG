@@ -30,6 +30,15 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 
 **Entrou**
 - Porta da Grande Linha: a primeira entrada pede navegador, quatro pessoas a bordo, casco firme, Ponteiro de Rota e três ilhas que lembrem do bando. A lista do que falta fica na aba "A ilha" e no mapa (ADR 0034).
+- Árvore de talentos, parte 5, golpe da raça: um golpe do corpo para cada uma das 84 raças, aberto desde a criação, e o galho Raça na árvore
+  (fôlego, força do golpe do corpo e vida); a passiva da raça e o golpe aparecem na criação e na ficha.
+- Árvore de talentos, parte 4, golpes de classe e subclasse: 30 golpes que abrem com talentos (Capitão, as quatro subclasses e as dez classes do
+  bando); o capitão usa no menu, e o bando usa os dele sozinho na luta; a ficha de cada tripulante mostra os golpes da classe e da fruta.
+- Árvore de talentos, parte 3, golpes das frutas: cinco golpes para cada uma das 376 frutas, um por estágio de domínio, com o elemento da fruta na
+  tabela de fraquezas; galho Fruta do Diabo no menu da luta, bloco Golpes na aba Capitão e golpes da fruta na ficha do tripulante.
+- Árvore de talentos, parte 2, talentos e passivas: pontos que vêm de subir de estágio, aprender com mestre, lição de chefão e vitória difícil;
+  galhos de poder, classe e subclasse na aba Capitão, com a subclasse de Capitão escolhida pela árvore; o bando escolhe os talentos da classe sozinho,
+  e a ficha de cada tripulante mostra os dele.
 - Árvore de talentos, parte 1, golpes, status e atributos na luta: menu com todos os golpes aprendidos, por galho, com fôlego, acerto,
   elemento e efeito; queimado, sangrando, envenenado, congelado, atordoado, encharcado e cego; força, defesa, velocidade e foco que sobem e descem;
   barra de golpe especial; e o elemento fraco que quebra a guarda. As rodadas simultâneas, a ação livre, a conversa e a fuga seguem iguais.
@@ -125,6 +134,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Cartas do narrador (0.23.0): 4.700 cartas de até 220 letras, uma para cada ilha, facção, cultura e mar e para cada pessoa de rank C ou acima, só com o que o jogador pode saber. Vão no pacote lore (CODEX_CARTAS_NARRADOR), e UVP_LORE_MOTOR.narratorCardsFor devolve até 8 para a cena, na ordem ilha, pessoas, facções, cultura e mar. O narrador por IA segue desligado; quando ligar, leva essas cartas no pedido.
 - Ilhas que estavam fora do mapa (pedido do Jhon em 01/01): 126 lugares do códex que tinham quem manda, do que vivem e o que se teme, mas não tinham lugar no mar, entram no mapa e no atlas. São as 36 zonas perigosas das culturas (três por cultura, hostis, com o nome em português), 81 monumentos de Runeterra e 9 lugares do cerco do Vazio, na Grande Linha. O mapa passa de 2.482 para 2.608 ilhas. Para caber, a primeira tela ficou 330 KB mais leve: coluna do códex com poucos valores (mar, cultura, região, tipo da ilha) vai como índice de uma letra.
 - Diário do capitão e resumo ao abrir (0.22.0, melhorias 7 e 34): a aba Diário ganha um capítulo para o começo, cada arco e cada saga, com os feitos, as perdas, as dívidas novas e as promessas; a saga guarda o dela ao fechar. Na primeira cena depois de abrir o jogo, o cartão "Até aqui" conta em até quatro parágrafos onde o bando está, a saga ou o arco de agora e o que falta fazer com prazo perto.
+- Sagas do códex no jogo (0.22.0): os 30 moldes de saga do códex, que o jogo deixava de fora, viram as sagas. A saga vem do mar onde o bando está, as etapas do meio chegam como notícia, o custo de ganhar e o de perder viram os fins com o bando, e o que fica vira o fim sem ele. No desfecho, as facções ligadas ao molde esfriam ou esquentam pelo que aconteceu, e quando o bando agiu ele guarda um pedaço do mistério ligado ao molde. Sem o bando, outro bando do códex daquele mar fica com a saga, e isso sai no jornal.
+- Save enxuto (0.22.0): uma vez por mês de história o jogo arruma o que só cresce. Ilha onde o bando nunca pisou guarda só as notícias mais novas do último ano, e gente vista uma vez só, há muito tempo e sem laço com o bando, guarda só o começo da vida dela. Numa campanha de vinte sagas o save crescia uns 27 KB por saga e agora cresce uns 12 KB. Teste novo de 20 sagas seguidas (test-save-enxuto).
+- Modo leitura (0.23.0, melhoria 41): um botão no canto da narração liga a letra maior, abre a cena inteira (sem o "Ler a cena inteira") e lê cada cena nova em voz alta, uma vez, com a voz do narrador. A escolha fica guardada no aparelho. Ligar é o toque que o iPhone pede para soltar a voz, então a cena de agora já começa a ser lida.
 
 ---
 
