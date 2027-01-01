@@ -141,7 +141,7 @@ t('SAG-04 o desfecho sai do que o bando fez na ilha: ajudou, piorou, ou o mundo 
     const S = runSagas(4, (s) => {
       const what = plano[s.n];
       if (!what) return;
-      const mold = SAGA_MOLDS.find(m => m.id === s.moldId);
+      const mold = UVP_ARCS.sagaMold(s.moldId);
       H.go(s.code);
       const r = UVP_LIVING_WORLD.recordDeed({ kind: mold[what][0], code: s.code, key: 'saga-' + s.n });
       if (!r || r.ok === false) throw new Error('ato: ' + JSON.stringify(r));
