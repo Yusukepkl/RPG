@@ -101,11 +101,11 @@
 ## ATO-ITM-03 — Espada Rúnica de Maré
 `tipo: arma · rank: S · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
 **Origem:** Ilha Muir (Laboratório)
-**Artesão:** Magia (Lívia Bicalho)
+**Artesão:** Lívia Bicalho
 **Efeito:** Lâmina curva forjada para cortar barreiras mágicas simples e proteger travessias.
 **Custo e limite:** Cobra concentração emocional firme e não fere matéria sem motivo.
 **Falsificação:** Cópia de ferro polido não mantém runa acesa no fio.
-**Quem quer:** Magia (Lívia Bicalho).
+**Quem quer:** Lívia Bicalho.
 **Descrição curta:** Espada longa reta de guarda clara simples com pequenos sulcos riscados perto da base.
 **Fonte:** x-men.fandom.com/wiki/Soulsword
 

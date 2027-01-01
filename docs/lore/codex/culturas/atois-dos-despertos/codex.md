@@ -94,7 +94,7 @@ Veteranos da Grande Linha e líderes despertos do Novo Mundo:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grande Linha | Muda de rosto; espiã de causas próprias. |
+| Celeste Queiroz | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grande Linha | Muda de rosto; espiã de causas próprias. |
 | Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grande Linha | Caçador selvagem, rival de Bento Arruda. |
 | Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grande Linha | Comanda ventos e raios; respeitada por marinheiros. |
 | Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grande Linha | Sobrevivente velho de garras e memória quebrada. |

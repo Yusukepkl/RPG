@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Consome Vigor Genético em ritmo brando e só funciona onde o ar circula livre; em caverna fechada, porão abafado ou túnel de pedra a chamada nem pega. Vento contrário de frente vence a brisa curta sem esforço e seca a garganta de quem puxa a corrente.
 **Contramedida:** Basta rizar ou arrear a vela pra cortar o apoio do sopro e deixar o barco sem embalo extra. Em perseguição de bote, remar oblíquo ao eixo da rajada tira o benefício de graça.
 **Assinatura em cena:** Um sopro fresco gira limpo sobre a popa, estala o tecido úmido e levanta fiapos de cabelo sem avisar a biruta do cais. Os dedos do mutante gelam na ponta mesmo sob sol quente, como se a própria pele obedecesse ao tempo.
-**Quem usa:** Tempestade
+**Quem usa:** Iara Fontes
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-06 — Cortina de Neblina Salgada
@@ -54,7 +54,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Cobra desgaste moderado do Vigor Genético e esfria os pulsos até começarem a tremer quando o clima tá seco demais. Rajadas contrárias fortes rasgam a cortina depressa e espalham farrapos úmidos que denunciam quem se mexeu lá dentro.
 **Contramedida:** Um golpe de leme rumo a barlavento deixa o nevoeiro pra trás, enquanto quem briga no meio da bruma confia no faro aguçado e no estalo das botas na tábua molhada. Tiros baixos de metralha na direção do último grito também forçam o bando a sair da cobertura.
 **Assinatura em cena:** Paredes brancas e grossas fecham o campo de vista em batidas rápidas, pingando salmoura fria nos cordames e nas lanternas. Quem fica perto ouve a respiração curta de quem chamou o banco, entrecortada por um arrepio involuntário nas costas.
-**Quem usa:** Tempestade
+**Quem usa:** Iara Fontes
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-07 — Arco de Relâmpago Preciso
@@ -63,7 +63,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Pede céu descoberto e alguns segundos de carga em que o usuário quase não sai do lugar, gastando Vigor Genético pesado e esturricando os pelos dos braços. Debaixo de teto maciço, gruta baixa ou chuva dispersa sem nuvem firme, o feixe não se forma direito.
 **Contramedida:** Sair de perto de ferragens expostas e apoiar os pés em borracha grossa, lona seca ou madeira bem enxuta desvia o estrago pro lado. Também dá pra interromper a carga antes do estouro mandando flecha ou tiro raso contra a postura parada.
 **Assinatura em cena:** As nuvens se juntam depressa e fecham escuras sobre o convés enquanto o cabelo de quem tá no tombadilho arrepia de vez pro alto. Um gosto áspero de ozônio toma o nariz meio instante antes do estalo branco partir a madeira.
-**Quem usa:** Tempestade
+**Quem usa:** Iara Fontes
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-08 — Olho do Furacão Controlado
@@ -72,7 +72,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** O esforço leva o Vigor Genético ao fundo do poço, aperta os pulmões até faltar ar e deixa a usuária arrasada e trêmula por dias depois que o vento cai. Sustentar a calmaria no miolo exige atenção absoluta: perder o compasso deixa a parede girar solta sobre o próprio barco.
 **Contramedida:** Entrar no miolo silencioso exige atravessar o anel por baixo d'água ou num casco pesadamente lastrado pra quebrar o foco de perto. Dentro do olho calmo, qualquer golpe direto que corte a respiração da condutora desaba o furacão sobre a água.
 **Assinatura em cena:** O mar ao redor vira uma muralha cinza de espuma girando sem parar, mas bem no centro o vento apaga num silêncio nítido que chega a zumbir no ouvido. A pupila da mutante embranquece e o maxilar estremece com o tranco do ar subindo direto da garganta.
-**Quem usa:** Tempestade no auge
+**Quem usa:** Iara Fontes no auge
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-09 — Desvio Curto de Adaga
@@ -198,7 +198,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Manter outra forma o tempo inteiro exige Vigor Genético constante e força as juntas e a garganta se a postura alheia for muito diferente da própria. Não copia habilidades estranhas, cicatrizes internas desconhecidas nem engana quem tem o faro apurado.
 **Contramedida:** Pedir senha conhecida só pelos dois, perguntar detalhe de viagem antiga ou soltar um bicho de faro bom desmonta o disfarce depressa. Qualquer pancada inesperada que derrube a calma também faz o rosto piscar de volta pro original.
 **Assinatura em cena:** A pele ondula em escamas rápidas que trocam de cor e textura, esticando ossos num estalo baixo até encaixar o porte alheio. Um olhar atento percebe o pequeno tremor nas pálpebras logo após a troca, quando o corpo tenta obedecer à memória da outra face.
-**Quem usa:** Mística
+**Quem usa:** Celeste Queiroz
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-23 — Salto de Enxofre Curto
@@ -207,7 +207,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Cada pulo cobra uma fatia firme de Vigor Genético, revira o estômago e deixa a vista pesada quando emendado sem parada, sobretudo em travessias mais compridas. Pular no escuro fechado ou pro outro lado de parede cega arrisca o corpo parar dentro de obstáculo firme.
 **Contramedida:** Vigiar as vergas altas, apoiar escudos contra as costas na parede e fechar o vão de pouso com caixotes ou barris tira as melhores brechas de chegada. Quebrar a visão com neblina ou fumaça também impede o salto seguro.
 **Assinatura em cena:** Um estalo oco rasga o ar e o vulto some em fumaça azul rala, deixando pra trás um bafo curto e nítido de enxofre quente. No lugar onde a pessoa desponta, os joelhos cedem meio dedo e o peito arfa com o enjoo que o corpo nem sempre segura.
-**Quem usa:** Noturno
+**Quem usa:** Benito Salgado
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-24 — Portal de Runa Costeira
@@ -216,7 +216,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Exige preparo anterior nos pontos de partida e chegada e cobra uma dose pesada do Vigor Genético, deixando os dedos dormentes e o suor escorrendo frio pela testa. O corte no ar dura só alguns fôlegos e fecha com violência se o esforço falhar, podendo prender quem vacilar no meio da borda.
 **Contramedida:** Riscar, molhar ou quebrar o disco rúnico antes da abertura corta o vínculo e deixa a usuária parada sem saída. Pressionar a abertura com disparos rápidos também empurra quem tenta cruzar pro lado de fora antes que o anel se feche.
 **Assinatura em cena:** Um aro dourado vibra ao lado do mastro e rasga a brisa com estalo de corda arrebentando, cheirando a cinza quente e metal torrado. O pulso da mutante lateja visível no pescoço, porque abrir o caminho puxa força direto da carne.
-**Quem usa:** Magia (Lívia Bicalho)
+**Quem usa:** Lívia Bicalho
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-025 — Estalo de Atenção na Nuca

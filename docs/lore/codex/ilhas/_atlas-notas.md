@@ -33,7 +33,7 @@
 | 02 | Ilha de Sal-Frio | Mar do Leste | Corsários | Tenente Marisa Corrêa (C) | LOC-001 |
 | 03 | Baía dos Cascos Mortos | Mar do Leste | Corsários | Juno Faísca (C) | LOC-012 |
 | 04 | Vila do Laranjal (Costa do Circo Vermelho) | Mar do Leste | Corsários | Félix Palheta (C) |  |
-| 05 | Encosta de Syrup | Mar do Leste | Corsários | Osvaldo Pena (C) |  |
+| 05 | Encosta do Melaço | Mar do Leste | Corsários | Osvaldo Pena (C) |  |
 | 06 | Ilhota do Casco de Tartaruga | Mar do Leste | Energia Vital | Ramiro Freitas (C) |  |
 | 07 | Porto do Sino Dourado | Mar do Leste | Energia Vital | Débora Balbino (C) |  |
 | 08 | Atol da Maré Rasa | Mar do Leste | Despertos | Jussara Lima (D) |  |

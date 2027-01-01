@@ -307,7 +307,7 @@
 **História:** Sempre que reaparece, ninguém escreve o nome no caderno de carga: só se sabe que dois portos grandes precisaram reconstruir os molhes depois da última disputa pela fruta. A última trilha sumiu em águas de temporal.
 **Descrição (2):** Coco branco-acinzentado atravessado por trincas estreitas que parecem vidro rachado prestes a soltar. Zune baixinho quando pousado perto de caneca d'água.
 **traits:** Usar em cima do próprio barco racha a quilha de casa tão fácil quanto a do inimigo. Cobra preço enorme nos ombros e vira alvo imediato de frota inteira que sentir o tremor.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":267,"name":"Coco do Chão Aberto","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Barba Negra / Barba Branca","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":267,"name":"Coco do Chão Aberto","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hélio Barroso / Anselmo Alvarenga","price":600000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-fuwa-fuwa-no-mi-flutuacao — Fruta da Flutuação
 `original: sim · tipo: Paramecia · tier: A · preço: 600000000 · coleção: FRUITS_CATALOG`
@@ -467,7 +467,7 @@
 **História:** Uma taverneira conta que a viu parada num pires de cobre enquanto as xícaras tremiam sozinhas na estante. Ninguém quis tocar nela até um cobrador bêbado arrebatar o prato e sair rindo pro cais.
 **Descrição (2):** Fruta farta e macia, de casca cor de damasco atravessada por voltas claras que parecem fumaça presa sob vidro fosco. Cheira a mel quente e vela recém-apagada.
 **traits:** Atrai curiosos e delatores em qualquer porto movimentado; convém guardar sem placa nem testemunha.
-<!-- dados: {"_col":"FRUITS_CATALOG","_ord":287,"name":"Sapoti de Sopro Curto","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hortênsia Viana (Big Mom)","price":695000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
+<!-- dados: {"_col":"FRUITS_CATALOG","_ord":287,"name":"Sapoti de Sopro Curto","type":"Paramecia","rarity":"Rara","tier":"A","origin":"Canônica (One Piece)","user":"Hortênsia Viana","price":695000000,"desc":"§Descrição","background":"§História","description":"§Descrição (2)","traits":"§traits","historyLog":[{"day":1,"text":"Item catalogado no mundo (Paramecia)."}],"entityKind":"item"} -->
 
 ## fruta-mochi-mochi-no-mi-mochi — Biribá de Massa Elástica
 `original: sim · tipo: Paramecia · tier: A · preço: 700000000 · coleção: FRUITS_CATALOG`

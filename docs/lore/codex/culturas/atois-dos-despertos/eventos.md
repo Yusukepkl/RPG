@@ -43,12 +43,12 @@
 ## Local 3 — Feira aberta no Refúgio
 **Escopo:** Local · **Região:** Grande Linha — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Noturno** (rank A) e **Bruno Geada** (rank B), com apoio de **Davi Cardoso** (`NPC-013`), montaram uma feira aberta de frutas e artesanato no cais para mostrar aos pescadores vizinhos que os jovens despertos não são monstros. Três agitadores pagos por caçadores (rank B) misturam pó de coceira e boatos de veneno nas barracas para causar pânico.
+**Envolvidos:** **Benito Salgado** (rank A) e **Bruno Geada** (rank B), com apoio de **Davi Cardoso** (`NPC-013`), montaram uma feira aberta de frutas e artesanato no cais para mostrar aos pescadores vizinhos que os jovens despertos não são monstros. Três agitadores pagos por caçadores (rank B) misturam pó de coceira e boatos de veneno nas barracas para causar pânico.
 
 **Como chega ao capitão:** Encontro no píer enfeitado: esculturas de gelo refrescam sucos na praça enquanto um sujeito de capuz rasga um saco de farinha gritando que "a comida está contaminada".
 
 **Três caminhos:**
-- **Cercar os três agitadores com Noturno antes que a multidão corra:** risco de confusão generalizada e golpe sujo com faca no meio das barracas; preço em roupa rasgada e atenção dos caçadores.
+- **Cercar os três agitadores com Benito Salgado antes que a multidão corra:** risco de confusão generalizada e golpe sujo com faca no meio das barracas; preço em roupa rasgada e atenção dos caçadores.
 - **Provar a comida na frente dos pescadores e acalmar a praça na conversa:** risco de o pó de coceira irritar a garganta por horas; preço em desconforto físico, mas salva a feira sem briga.
 - **Aproveitar o corre-corre para comprar suprimentos a preço de liquidação:** risco de perder toda boa vontade do Refúgio; preço em portas fechadas em Raiz-Dura nas próximas visitas.
 
@@ -57,16 +57,16 @@
 ## Regional 1 — Neblina sobre os barcos de abrigo
 **Escopo:** Regional · **Região:** Grande Linha — Paraíso (rotas entre atóis e portos neutros) · **Faixa de rank:** B–S.
 
-**Envolvidos:** Caçadores de despertos (rank B–A) cercaram três barcos pequenos que levavam jovens do **Refúgio dos Despertos** (`fac-x`) para longe de uma ilha sob batida. **Tempestade** (rank S) ergueu neblina fechada e ventos fortes para segurar o cerco e pede navios neutros que dispersem os passageiros em portos diferentes.
+**Envolvidos:** Caçadores de despertos (rank B–A) cercaram três barcos pequenos que levavam jovens do **Refúgio dos Despertos** (`fac-x`) para longe de uma ilha sob batida. **Iara Fontes** (rank S) ergueu neblina fechada e ventos fortes para segurar o cerco e pede navios neutros que dispersem os passageiros em portos diferentes.
 
 **Como chega ao capitão:** Nota no jornal sobre "barcos sem registro barrados na neblina"; ao cruzar o canal, relâmpagos secos desenham um corredor claro no meio do nevoeiro.
 
 **Três caminhos:**
 - **Embarcar parte dos jovens e furar o cerco pelo corredor de vento:** risco de perseguição naval dos caçadores e tiros no casco; preço em reparos de vela e nome marcado em listas de recompensa.
-- **Atrair os barcos dos caçadores para outro rumo com sinalizador falso:** risco de encarar abordagem direta longe da neblina de Tempestade; preço em munição gasta e desgaste da tripulação.
+- **Atrair os barcos dos caçadores para outro rumo com sinalizador falso:** risco de encarar abordagem direta longe da neblina de Iara Fontes; preço em munição gasta e desgaste da tripulação.
 - **Negociar silêncio com os caçadores para passar sem revista:** risco de virar informante forçado nas próximas ilhas; preço em peso moral e hostilidade aberta de todo Refúgio.
 
-**Consequências:** Ajudar salva os refugiados, enfraquece a rede dos caçadores na rota e garante aliados no Refúgio. Atrapalhar entrega jovens ao mercado clandestino e gera manchete dura. Ignorar faz Tempestade romper o cerco sozinha com tempestade severa que trava o canal por dois dias.
+**Consequências:** Ajudar salva os refugiados, enfraquece a rede dos caçadores na rota e garante aliados no Refúgio. Atrapalhar entrega jovens ao mercado clandestino e gera manchete dura. Ignorar faz Iara Fontes romper o cerco sozinha com tempestade severa que trava o canal por dois dias.
 
 ## Regional 2 — A maré de ferro no atol
 **Escopo:** Regional · **Região:** Novo Mundo (Atol do Ferro Vivo) · **Faixa de rank:** A–SSS.

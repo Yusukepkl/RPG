@@ -134,7 +134,7 @@ O bando é **neutro** com o capitão e cumpre os próprios marcos pelo relógio 
 | Mateus Fagundes | Capitão/Lutador | Zoan (borracha, est. 1) + Haki latente | D | Mar do Leste (vila de moinhos) |
 | Tobias Caldas | Combatente/Espadachim | — (três espadas) | C | Mar do Leste (base da Marinha, preso) |
 | Nami | Navegador/Meteorologista | — | D | Mar do Leste (ilha sob Ramiro Salema) |
-| Bartolomeu Teles | Combatente/Atirador | — | E | Mar do Leste (vila de Syrup) |
+| Bartolomeu Teles | Combatente/Atirador | — | E | Mar do Leste (vila do Melaço) |
 | Gael Resende | Cozinheiro/Combatente | — | C | Mar do Leste (restaurante flutuante) |
 | Guto Esteves | Médico/Boticário | Zoan (est. 1) | D | Grande Linha (ilha de inverno) |
 | Amália Silveira | Especialista/Arqueóloga | Paramecia (est. 3) | B | Grande Linha (sob Severino Maltez) |

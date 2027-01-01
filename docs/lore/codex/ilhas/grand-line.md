@@ -3468,7 +3468,7 @@ Códex: `ORG-006`, `NPC-013`, `ANT-03`, `LOC-008`, `EVT-007`
 
 **Conflito.** A caçadora de recompensas Renata "Agulha" Mendes (ANT-03) localizou o canal de entrada e bloqueou a saída sul com um navio rápido exigindo três jovens despertos em troca de não denunciar as coordenadas à Marinha. Romper o cerco coloca o bando contra aura de Aura letal; entregar alguém quebra qualquer pacto e marca o navio como traidor nos atóis.
 
-**Boato no porto.** Falam com respeito de uma navegadora desperta chamada Tempestade que dobra furacão com as mãos — e de um velho mal-humorado de garras que aparece onde caçador passa do limite e some antes do amanhecer.
+**Boato no porto.** Falam com respeito de uma navegadora desperta chamada Iara Fontes que dobra furacão com as mãos — e de um velho mal-humorado de garras que aparece onde caçador passa do limite e some antes do amanhecer.
 **História (lore nova):**
 **Origem:** Formou-se sob troncos gigantes de raízes retorcidas onde famílias de jovens despertos ergueram casas escondidas das rotas navais.
 **Dois casos antigos:** No tempo dos avós, uma professora montou a primeira sala de leitura num barco virado para alfabetizar recém-chegados. Uma geração depois, barcos de caçadores tentaram queimar o cais, mas a madeira densa de raiz segurou o fogo até a maré apagar tudo.

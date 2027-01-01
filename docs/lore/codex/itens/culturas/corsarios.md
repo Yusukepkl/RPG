@@ -288,7 +288,7 @@
 `tipo: ferramenta · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
 **Tipo:** ferramenta
 **Sistema:** haki
-**Origem:** Encosta de Syrup
+**Origem:** Encosta do Melaço
 **Quem usa:** Vigias de cesto e navegadores.
 **Feito por:** Ópticos costeiros
 **Efeito:** Alcança sinais de bandeira e formações de nuvem bem antes da costa aparecer.

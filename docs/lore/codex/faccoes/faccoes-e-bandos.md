@@ -469,16 +469,16 @@ Marinha só entra onde eles deixam.
 | Imperador | Rank | Território | Como trata quem passa |
 |---|---|---|---|
 | Rafael Monteiro e Piratas do Ruivo | SSS | Setor norte | Evita guerra. Passa quem não faz bagunça no território. |
-| Barba Branca | SSS | Setor central | Ilhas sob a bandeira dele são protegidas. Mexer com uma é mexer com a família. |
-| Big Mom | SSS | Arquipélago doce | Cobra tributo em doce. Quem não paga perde a ilha. |
+| Anselmo Alvarenga | SSS | Setor central | Ilhas sob a bandeira dele são protegidas. Mexer com uma é mexer com a família. |
+| Hortênsia Viana | SSS | Arquipélago doce | Cobra tributo em doce. Quem não paga perde a ilha. |
 | Daiki Takemura e Piratas das Feras | SSS | Setor do ferro | Quer guerra. Recruta os fortes, esmaga os outros. |
 
 - **Regra:** o jogador sente os Imperadores pela **bandeira**. Ilha sob uma
   bandeira tem as regras daquele Imperador; tocar nela vira problema com a frota
   inteira.
-- Os marcos do Chapéu de Palha mudam este quadro: a guerra do marco 18 tira Barba
-  Branca do mapa e abre uma disputa pelo território dele; o marco 23 põe o bando
-  na lista negra de Big Mom; o marco 24 tira Daiki Takemura e põe Luffy no lugar.
+- Os marcos do Chapéu de Palha mudam este quadro: a guerra do marco 18 tira Anselmo
+  Alvarenga do mapa e abre uma disputa pelo território dele; o marco 23 põe o bando
+  na lista negra de Hortênsia Viana; o marco 24 tira Daiki Takemura e põe Mateus Fagundes no lugar.
 - Os comandantes dos Imperadores (como Marco, médico e comandante de Barba
   Branca) são os rostos que aparecem; o Imperador quase nunca.
 - `state.yonkou` já tem os quatro assentos. A proposta é ligá-los à agenda
@@ -641,11 +641,11 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
 ### 9.11 Atóis dos Despertos: Refúgio contra Irmandade
 
 - **Refúgio dos Despertos (`fac-x`).** Fundado por Afonso Medeiros (SS) para
-  ensinar jovens despertos a viver com o dom. Rostos: Arnaldo Bastos, Rosana, Noturno,
-  Olegário Bicalho, Tempestade, Catarina Prado, Bruno Geada, Jussara Lima (Mar do Leste). `ORG-006` Rede
+  ensinar jovens despertos a viver com o dom. Rostos: Arnaldo Bastos, Rosana, Benito Salgado,
+  Olegário Bicalho, Iara Fontes, Catarina Prado, Bruno Geada, Jussara Lima (Mar do Leste). `ORG-006` Rede
   do Abrigo Verde (NPC-013 Davi Cardoso, LOC-008) é um refúgio irmão.
 - **Irmandade dos Despertos.** Salomão Peixoto (SSS) acha que despertos devem estar acima
-  dos outros. Mística (A) espiona, Gerson Valadares (A) caça.
+  dos outros. Celeste Queiroz (A) espiona, Gerson Valadares (A) caça.
 - **Caçadores de despertos.** Contratados pelo Governo e por nobres (ANT-03). O
   Governo paga por desperto vivo; ninguém sabe para quê. É um segredo de códex.
 - **Agenda do Refúgio:** tirar crianças despertas das ilhas antes dos caçadores.
@@ -990,11 +990,11 @@ dias ou vai para a ilha vizinha, como já diz a regra do arco 5 com o marco 15.
 | 13 | Ilha judicial cai; Governo declara guerra ao bando; unidade da Polícia Secreta do Governo derrotada. |
 | 14 | Assento 6 dos Corsários vago. |
 | 17 | Presos perigosos soltos: mercado negro e piratas ganham força; Marinha em alerta. |
-| 18 | Barba Branca morre; território dele em disputa; o QG da Marinha muda para o Novo Mundo; Marinha recruta em massa. |
+| 18 | Anselmo Alvarenga morre; território dele em disputa; o QG da Marinha muda para o Novo Mundo; Marinha recruta em massa. |
 | 20 | Radicais homens-peixe derrotados; o Reino dos Homens-Peixe se aproxima da superfície. |
 | 22 | Doflamingo cai; assento 3 vago; o corretor do mercado negro do Novo Mundo some e o mercado se reorganiza. |
-| 23 | Big Mom hostil ao bando do Luffy. |
-| 24 | Daiki Takemura cai; Luffy vira Imperador. |
+| 23 | Hortênsia Viana hostil ao bando de Mateus Fagundes. |
+| 24 | Daiki Takemura cai; Mateus Fagundes vira Imperador. |
 
 ### 14.8 Arco 5: a reação das facções (C6)
 
@@ -1070,7 +1070,7 @@ região-base, papel):
 | Senhor do navio fantasma (Gecko Moria) | Corsário; marco 14 | Grande Linha |
 | Akainu, Aokiji, Kizaru | Almirantes em `state.admirals` | QG da Marinha |
 | Sengoku | Almirante de Frota | QG da Marinha |
-| Barba Branca, Big Mom, Daiki Takemura | Imperadores em `state.yonkou` | Novo Mundo |
+| Anselmo Alvarenga, Hortênsia Viana, Daiki Takemura | Imperadores em `state.yonkou` | Novo Mundo |
 | Tiago Neves | Irmão do Luffy; marcos 17 e 18 | Grande Linha |
 | Monkey D. Dragon | Líder revolucionário (só rumor) | Escondido |
 | Agentes da ilha judicial (Rob Lucci e outros) | Polícia Secreta do Governo; marco 13 | Grande Linha |
