@@ -1287,7 +1287,7 @@
       const plan = (act, why) => ({ m, act, why, defies: Boolean(deaf && fight.order), rank, part });
       const rolls = [rnd(), rnd(), rnd()];
       if ((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) < C.restBelow) return plan('hesitar', 'Não sobrou fôlego.');
-      const dread = crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order, trust }) * king;
+      const dread = Math.max(0, crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order, trust }) * king - (talentFx().crewFear || 0) - (crewTalentFx(m).fear || 0));
       if (order === 'recuar') return plan('recuar', 'O capitão mandou.');
       if (rolls[0] * 100 < dread) return dread >= C.fear.runAt && rolls[1] * 100 < C.fear.runPct ? plan('fugir', 'O medo ganhou.') : plan('hesitar', 'Medo.');
       if (order === 'proteger') return plan('cobrir', 'O capitão mandou.');
@@ -1363,13 +1363,14 @@
       cost += el.cost;
       const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
         * rankClashMult(p.rank, ctx.foeRank) * el.mult * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
-        * memberGear(p.m.id).strikeMult; // arma e acessório que o tripulante leva do baú
+        * memberGear(p.m.id).strikeMult // arma e acessório que o tripulante leva do baú
+        * (crewTalentFx(p.m).strike || 1);
       rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
       ctx.room -= rec.damage;
       foe.hp -= rec.damage;
     } else if (p.act === 'tratar') {
       const before = me.hp;
-      me.hp = clamp(before + Math.round(me.maxHp * C.healPct / 100 * memberWeight(p.m) * (useMedicine() ? 1 : PROVISION_RULES.heal)), 0, me.maxHp);
+      me.hp = clamp(before + Math.round(me.maxHp * C.healPct / 100 * memberWeight(p.m) * (useMedicine() ? 1 : PROVISION_RULES.heal) * (crewTalentFx(p.m).heal || 1)), 0, me.maxHp);
       rec.healed = me.hp - before;
       fight.heals += 1;
     } else if (p.act === 'animar') fight.heart = Math.min(C.cheerMax, fight.heart + C.cheer);
@@ -1438,7 +1439,7 @@
     if (kind === 'negociar' && debtOfCollector(foeId)) return 100;
     const mine = getActorAxes('PLAYER').scores;
     const theirs = getActorAxes(foeId).scores;
-    return talkForce(kind, {
+    return (talentFx().talk || 0) + talkForce(kind, {
       said: (fight && Number(fight.said[kind])) || 0, side: defenderSide(foeId).side, place: env.voz, foeHurt: 1 - hpPct(getActorVitals(foeId)) / 100, standing: oneOnOne(foeId) ? 0 : standingCrew(fight).length,
       wit: mine.EI + mine.IP - theirs.EI - theirs.IP, rankOver: rankIndex(actorRankFromScores(mine)) - rankIndex(actorRankFromScores(theirs))
     });
@@ -1583,9 +1584,9 @@
     const stance = p.act === 'falar' || p.act === 'guarda' || (p.act === 'tentar' && p.tryKind === 'esquiva') || (p.act === 'objetivo' && fight.goal.id === 'porta');
     const capAct = p.act === 'golpe' ? (p.powerTechniqueId ? 'tecnica' : p.heavy ? 'forte' : 'golpe') : p.act;
     const legs = getInjuryPenalty('Capitão', 'velocidade').multiplier;
-    const turns = [{ kind: 'capitao', who: captainDisplayName(), act: capAct, first: stance, speed: roundSpeed({ base: getActorAxes('PLAYER').scores.HT, act: capAct, legs, breath: v.combat.playerStamina, extra: fight.st ? stageValue('velocidade', fight.st.cap.velocidade) : 0 }) }];
+    const turns = [{ kind: 'capitao', who: captainDisplayName(), act: capAct, first: stance, speed: roundSpeed({ base: getActorAxes('PLAYER').scores.HT, act: capAct, legs, breath: v.combat.playerStamina, extra: (fight.st ? stageValue('velocidade', fight.st.cap.velocidade) : 0) + (talentFx().speed || 0) }) }];
     plans.forEach(plan => {
-      const extra = (plan.part === 'frente' ? S.front : 0) + (S.temperament[crewTemperament(plan.m).id] || 0);
+      const extra = (plan.part === 'frente' ? S.front : 0) + (S.temperament[crewTemperament(plan.m).id] || 0) + (crewTalentFx(plan.m).speed || 0);
       turns.push({ kind: 'bando', who: plan.m.name, act: plan.act, plan, first: plan.act === 'cobrir', speed: roundSpeed({ base: S.byRank[plan.rank] || S.byRank.D, act: plan.act, legs: fight.hurt.includes(plan.m.id) ? 0.8 : 1, breath: Number.isFinite(Number(plan.m.stamina)) ? Number(plan.m.stamina) : 100, extra }) });
     });
     turns.push({ kind: 'inimigo', who: fighterName(fight.foeId), act: intent, first: false, speed: roundSpeed({ base: foe.scores.HT, act: intent, breath: fight.foeBreath, extra: (weak ? weak.speed || 0 : 0) + ((chiefMode(fight) || {}).speed || 0) + (fight.st ? stageValue('velocidade', fight.st.foe.velocidade) : 0) }) });
@@ -1710,8 +1711,9 @@
   function putFx(fight, side, id, element, boss) {
     const now = fight.fx[side][id];
     if (STATUS_EFFECTS[id].skip && now && (now.left > 0 || now.rest > 0)) return 0;
-    const rounds = statusRounds(id, element, boss);
-    if (!rounds) return 0;
+    const base = statusRounds(id, element, boss);
+    if (!base) return 0;
+    const rounds = side === 'cap' ? Math.max(1, base - (talentFx().fxShort || 0)) : base;
     // new: pegou nesta rodada; só começa a contar (e a doer) na próxima.
     fight.fx[side] = Object.assign({}, fight.fx[side], { [id]: { left: rounds, age: 0, rest: 0, new: true } });
     return rounds;
@@ -1756,7 +1758,7 @@
   function aimOf(move, foeId, fight) {
     const mine = getActorAxes('PLAYER').scores.HT + stageValue('velocidade', fight.st.cap.velocidade);
     const his = getActorAxes(foeId).scores.HT + stageValue('velocidade', fight.st.foe.velocidade);
-    return moveForce({ acc: move.acc, mySpeed: mine, foeSpeed: his, focus: fight.st.cap.foco, blind: Boolean(fxOn(fight, 'cap', 'cego')) });
+    return moveForce({ acc: move.acc + (talentFx().acc || 0), mySpeed: mine, foeSpeed: his, focus: fight.st.cap.foco, blind: Boolean(fxOn(fight, 'cap', 'cego')) });
   }
 
   /** Como cada ponta está: status, degraus e a barra, para a cena e para o placar. */
@@ -1784,7 +1786,7 @@
     const row = (m, extra) => {
       const aim = aimOf(m, id, fight);
       const edge = extra.element && foeEl ? elementEdge(extra.element, foeEl) : 1;
-      const cost = (m.heavy ? COMBAT_ROUND.breath.heavyExtra : 0) + (m.cost || 0) + 12;
+      const cost = Math.max(0, (m.heavy ? COMBAT_ROUND.breath.heavyExtra : 0) + (m.cost || 0) + 12 - (talentFx().breath || 0));
       const why = m.special && fight.gauge < MOVE_RULES.gauge.max ? 'Barra ainda não encheu' : m.heavy && !heavyOk ? 'Falta fôlego' : breath < cost ? 'Falta fôlego' : extra.why || '';
       return Object.assign({ id: m.id, name: m.name, kind: m.kind, cost, acc: m.power || m.status ? aim.force : null, grazes: Boolean((m.power || m.status) && !aim.ok),
         status: m.status ? STATUS_EFFECTS[m.status].label : null, stat: m.stat ? (m.stat.who === 'eu' ? '+' : '−') + STAT_LABELS[m.stat.id] : null,
@@ -1805,6 +1807,94 @@
       { id: 'especial', label: 'Especial', moves: esp }
     ].filter(g => g.moves.length);
     return { groups, view: fxView(fight) };
+  }
+
+  // --- Árvore de talentos (ADR 0031) ---
+
+  /** Talentos guardados do capitão; save antigo não tem nada e começa vazio. Só leitura. */
+  function talentState() {
+    const T = ensureState().combat.talentos;
+    return T && typeof T === 'object' ? { nos: Array.isArray(T.nos) ? T.nos : [], vitorias: Number(T.vitorias) || 0 } : { nos: [], vitorias: 0 };
+  }
+
+  /** Os pontos que o capitão já ganhou, contados do que o save guarda (TALENT_RULES.points). */
+  function talentEarned() {
+    const P = TALENT_RULES.points;
+    const ps = state.captainCanon && state.captainCanon.powerSheet;
+    const stage = ps && ps.mastery ? activeSystemIds(ps).reduce((n, id) => n + Math.max(0, stageForXp(ps.mastery[id]).stage - 1), 0) : 0;
+    const master = ps && Array.isArray(ps.learnedExtra) ? ps.learnedExtra.length : 0;
+    const lesson = Object.keys(ensureState().combat.licoes || {}).length;
+    const bigWin = talentState().vitorias;
+    return { stage, master, lesson, bigWin, total: stage * P.stage + master * P.master + lesson * P.lesson + bigWin * P.bigWin };
+  }
+
+  function captainTalents() { return talentState().nos.filter(id => TALENT_TREE.some(t => t.id === id)); }
+
+  /** A subclasse de Capitão que o capitão escolheu pela árvore (null = nenhuma ainda). */
+  function captainSub() {
+    const have = captainTalents();
+    const t = TALENT_TREE.find(x => x.sub && have.includes(x.id));
+    return t ? t.sub : null;
+  }
+
+  /** O que os talentos do capitão mudam agora. */
+  function talentFx() { return talentFxOf(captainTalents()); }
+
+  /** Por que o capitão não pode pegar este talento agora ('' = pode). */
+  function talentWhy(t, have, left) {
+    if (have.includes(t.id)) return 'Já aprendido';
+    if (t.cls && t.cls !== 'capitao') return 'É de outra classe';
+    const sub = captainSub();
+    if (t.sub && sub && sub !== t.sub) return 'A subclasse do capitão é ' + sub;
+    if (t.needs.some(n => !have.includes(n))) return 'Antes: ' + t.needs.filter(n => !have.includes(n)).map(n => TALENT_TREE.find(x => x.id === n).name).join(', ');
+    if (left < t.cost) return 'Faltam pontos';
+    return '';
+  }
+
+  /** A árvore do capitão para a tela: pontos, de onde vieram e cada talento com o que falta. Só leitura. */
+  function talentView() {
+    const have = captainTalents();
+    const earned = talentEarned();
+    const spent = have.reduce((n, id) => n + TALENT_TREE.find(t => t.id === id).cost, 0);
+    const left = Math.max(0, earned.total - spent);
+    const branches = TALENT_BRANCHES.map(b => ({ id: b.id, label: b.label, nodes: TALENT_TREE.filter(t => t.branch === b.id && (!t.cls || t.cls === 'capitao'))
+      .map(t => ({ id: t.id, name: t.name, text: t.text, cost: t.cost, sub: t.sub || null, got: have.includes(t.id), why: talentWhy(t, have, left) })) })).filter(b => b.nodes.length);
+    return { earned, spent, left, sub: captainSub(), branches, fx: talentFx() };
+  }
+
+  /** O capitão aprende um talento com os pontos que tem. Nada se desfaz. */
+  function learnTalent(id) {
+    const t = TALENT_TREE.find(x => x.id === String(id || '').toUpperCase());
+    if (!t) return { ok: false, msg: 'Talento desconhecido.' };
+    const view = talentView();
+    const why = talentWhy(t, captainTalents(), view.left);
+    if (why) return { ok: false, msg: why };
+    return runTx('Talento aprendido', ['UVP_COMBAT_RESOLVER'], (tx) => {
+      const now = talentState();
+      ensureState().combat.talentos = { nos: now.nos.concat(t.id), vitorias: now.vitorias };
+      if (tx) tx.queueEvent('TALENT_LEARNED', { id: t.id, branch: t.branch }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      return { ok: true, id: t.id, name: t.name, left: view.left - t.cost };
+    });
+  }
+
+  /** Pontos do tripulante: rank acima de E e estágio acima do primeiro (TALENT_RULES.crew). */
+  function crewTalentPoints(m) {
+    const g = growthOf(m);
+    const stages = growthSystems(g).reduce((n, id) => n + Math.max(0, stageForXp(g.mastery[id]).stage - 1), 0);
+    return Math.max(0, rankIndex(g.rank)) * TALENT_RULES.crew.perRank + stages * TALENT_RULES.crew.perStage;
+  }
+
+  /** Talentos que o tripulante já escolheu, pela classe dele. */
+  function crewTalentIds(m) { return crewTalentPicks(memberClass(m).classId, crewTalentPoints(m)); }
+  function crewTalentFx(m) { return talentFxOf(crewTalentIds(m)); }
+
+  /** A árvore de um tripulante para a ficha: o que ele já escolheu e o que vem depois. Só leitura. */
+  function crewTalentView(memberId) {
+    const m = crewMemberById(memberId);
+    if (!m) return null;
+    const cls = memberClass(m).classId;
+    const have = crewTalentIds(m);
+    return { points: crewTalentPoints(m), nodes: TALENT_TREE.filter(t => t.branch === 'classe' && t.cls === cls).map(t => ({ id: t.id, name: t.name, text: t.text, got: have.includes(t.id) })) };
   }
 
   /** A frase de um status que dói no começo da rodada ({who}). */
@@ -1886,6 +1976,7 @@
       const foe = getActorAxes(foeId);
       const foeRank = actorRankFromScores(foe.scores);
       const fight = fightFx(openFight(foeId));
+      const TF = talentFx();
       const vitals = v.combat.actorVitals;
       const day = v.worldSim.day;
       const rnd = npcRng('rodada|' + livingSeed() + '|' + foeId + '|' + day + '|' + fight.scene + '|' + fight.round + '|' + v.combat.turnCount);
@@ -2010,7 +2101,7 @@
           if (!out.item.ok) return out.item;
         } else if (p.act === 'observar') {
           const mine = getActorAxes('PLAYER').scores;
-          fight.read += (R.watch.base + lessonGain('leitura', 'watch') + (mine.EI >= foe.scores.EI ? R.watch.sharp : 0)) * (env.slowWatch ? 0.5 : 1);
+          fight.read += (R.watch.base + lessonGain('leitura', 'watch') + (TF.watch || 0) + (mine.EI >= foe.scores.EI ? R.watch.sharp : 0)) * (env.slowWatch ? 0.5 : 1);
           out.watched = { slow: env.slowWatch };
         } else if (p.act === 'salvar') {
           out.saved = { name: fight.dying.name, by: 'capitao' };
@@ -2024,7 +2115,7 @@
         if (mv && !mv.power) {
           // Golpe que não bate: só status ou reforço, pelo fôlego dele.
           const aim = mv.kind === 'reforco' ? { force: 100, ok: true } : aimOf(mv, foeId, fight);
-          v.combat.playerStamina = clamp(v.combat.playerStamina - mv.cost, 0, 100);
+          v.combat.playerStamina = clamp(v.combat.playerStamina - Math.max(0, mv.cost - (TF.breath || 0)), 0, 100);
           v.combat.playerFatigue = clamp(v.combat.playerFatigue + MOVE_RULES.reinforceFatigue, 0, 100);
           noteHabit(fight, 'golpe:' + mv.id);
           out.move = moveOutcome(mv, aim, fight, foeId, boss, foeElId, told);
@@ -2042,7 +2133,7 @@
         // O especial passa pela guarda (ADR 0030).
         const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * spent * (weak ? R.watch.weakMult : 1) * (mv && mv.special ? 1 : shut()) * wall() * K.mine * mode.taken * (1 + CHIEF_RULES.train.strike * chiefPrep(foeId).train) * fxMult;
         const techEl = techElement(p.powerTechniqueId);
-        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: (env.elements[techEl] || 1) * fxElem(fight, 'foe', techEl), extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath + (mv ? mv.cost : 0), extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
+        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: (env.elements[techEl] || 1) * fxElem(fight, 'foe', techEl) * (techEl ? TF.elem || 1 : 1), extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath + (mv ? mv.cost : 0) - (TF.breath || 0), extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
         out.element = elementNote(p.powerTechniqueId, foeId, env, hit.result);
@@ -2050,7 +2141,7 @@
         const G = MOVE_RULES.gauge;
         const weakHit = Boolean(out.element && out.element.edge > 1);
         breakMult = weakHit ? MOVE_RULES.weakBreak : 1;
-        fight.gauge = Math.min(G.max, (mv && mv.special ? 0 : fight.gauge) + (Number(hit.result.totalDamage) || 0) / Math.max(1, vitals[foeId].maxHp) * 100 * G.perDealtPct + (weakHit ? G.weakHit : 0));
+        fight.gauge = Math.min(G.max, (mv && mv.special ? 0 : fight.gauge) + ((Number(hit.result.totalDamage) || 0) / Math.max(1, vitals[foeId].maxHp) * 100 * G.perDealtPct + (weakHit ? G.weakHit : 0)) * (TF.gauge || 1));
         if (mv || p.powerTechniqueId) out.move = mv ? moveOutcome(mv, aim, fight, foeId, boss, foeElId, told) : { id: p.powerTechniqueId, force: aim.force, ok: aim.ok };
         if (!mv && p.powerTechniqueId && !aim.ok) told.push({ lines: [fighterName(foeId) + ' sai de lado, e a técnica só pega de raspão.'], note: 'Técnica: acerto ' + aim.force + ' de ' + MOVE_RULES.needs + ' (só roçou).' });
         if (mv && mv.selfHurtPct) { const me = vitals.PLAYER; me.hp = Math.max(1, me.hp - Math.max(1, Math.round(me.maxHp * mv.selfHurtPct / 100))); }
@@ -2067,7 +2158,7 @@
         if (fight.out[plan.m.id]) return;
         const mate = duo && (duo.a === plan ? duo.b : duo.b === plan ? duo.a : null);
         const first = mate ? out.crew.find(x => x.memberId === mate.m.id && x.damage) : null;
-        crewCtx.mult = env.crew * spent * shut() * wall() * mode.taken * (first ? R.crew.pair.mult : 1);
+        crewCtx.mult = env.crew * spent * shut() * wall() * mode.taken * (first ? R.crew.pair.mult : 1) * (TF.crewStrike || 1);
         const rec = crewActs(fight, plan, crewCtx, rnd);
         out.crew.push(rec);
         if (!rec.damage) return;
@@ -2111,7 +2202,7 @@
         let block = 1;
         if (clash && clash.how === 'lose') { fight.guard += K.guard; if (fight.guard <= 0) out.broke.captain = true; }
         if (guarding) {
-          fight.guard -= R.guard.onCaptain[intent] * (lessonGain('guarda', 'guardCost') || 1);
+          fight.guard -= R.guard.onCaptain[intent] * (lessonGain('guarda', 'guardCost') || 1) * (TF.guard || 1);
           out.broke.captain = fight.guard <= 0;
           block = out.broke.captain || wasOpen ? R.guard.brokenMult : R.guard.blockMult;
         }
@@ -2126,7 +2217,7 @@
         if (out.reply && foeEl) out.foeElement = { id: foeEl, mult: foeElementMult(foeEl, env) };
         const taken = out.reply ? Number(out.reply.totalDamage) || 0 : 0;
         if (taken > 0) {
-          fight.gauge = Math.min(MOVE_RULES.gauge.max, fight.gauge + taken / Math.max(1, vitals.PLAYER.maxHp) * 100 * MOVE_RULES.gauge.perTakenPct);
+          fight.gauge = Math.min(MOVE_RULES.gauge.max, fight.gauge + taken / Math.max(1, vitals.PLAYER.maxHp) * 100 * MOVE_RULES.gauge.perTakenPct * (TF.gauge || 1));
           // O golpe com elemento do inimigo pode deixar o status do elemento (o inimigo é sorteado; o capitão, nunca).
           const fx = statusFromElement(foeEl);
           if (fx && fxRnd() * 100 < (MOVE_RULES.foeFxPct[intent] || 0) && putFx(fight, 'cap', fx, elementOf(state.captainCanon && state.captainCanon.element), false)) {
@@ -2187,6 +2278,12 @@
       // Quem ficou de pé com a rua livre também cumpriu o que tinha ido fazer.
       if (goal && out.ended) out.goalEnd = ['derrota', 'recuo'].includes(out.ended) ? loseGoal(goal, day) : winGoal(goal, foeId, foeRank, day);
       if (out.ended && out.ended !== 'derrota') out.mark = leaveMark(fight, rnd);
+      // Vencer alguém do rank do capitão ou acima vale um ponto de talento (ADR 0031).
+      if (['vitoria', 'rendicao'].includes(out.ended) && rankIndex(foeRank) >= rankIndex(actorRankFromScores(getActorAxes('PLAYER').scores))) {
+        const now = talentState();
+        v.combat.talentos = { nos: now.nos, vitorias: now.vitorias + 1 };
+        out.talentPoint = true;
+      }
       stepDying(fight, out, tx);
       if (out.ended && chief) settleChief(fight, foeId, out.ended, told, tx);
       out.growth = told.concat(out.ended ? crewAfterFight(fight, out, foeId, foeRank, tx) : []);
@@ -3346,6 +3443,9 @@
     chiefView,
     roundChoices,
     moveMenu,
+    talentView,
+    learnTalent,
+    crewTalentView,
     battleSetting,
     canFace,
     isBeaten,

@@ -2775,6 +2775,111 @@ function statusFromElement(element) {
   return Object.keys(STATUS_EFFECTS).find(id => STATUS_EFFECTS[id].from && STATUS_EFFECTS[id].from === element) || null;
 }
 
+/**
+ * Árvore de talentos (ADR 0031; pedido do Jhon de 01/01). Ninguém nasce com talento: os pontos vêm devagar, do que o capitão faz.
+ * points: de onde vem cada ponto, contado do que o save já guarda: estágio de poder que subiu (além do primeiro), técnica aprendida
+ *   com mestre, lição de chefão terminada e vitória contra alguém do rank do capitão ou acima (bigWin, a única que o save passa a contar).
+ * crew: o tripulante ganha um ponto por rank acima de E e por estágio acima do primeiro, e escolhe sozinho, na ordem do galho da classe.
+ */
+const TALENT_RULES = Object.freeze({
+  points: Object.freeze({ stage: 1, master: 1, lesson: 1, bigWin: 1 }),
+  crew: Object.freeze({ perRank: 1, perStage: 1 })
+});
+
+/** Os galhos, na ordem da tela. */
+const TALENT_BRANCHES = Object.freeze([
+  Object.freeze({ id: 'poder', label: 'Poder' }),
+  Object.freeze({ id: 'classe', label: 'Classe' }),
+  Object.freeze({ id: 'subclasse', label: 'Subclasse' }),
+  Object.freeze({ id: 'raca', label: 'Raça' })
+]);
+
+/**
+ * O que um talento muda, sempre ligado. Do capitão: breath (fôlego a menos por golpe), acc (acerto a mais), gauge (barra do especial,
+ * multiplica), elem (golpe com elemento, multiplica), guard (gasto da guarda, multiplica), fxShort (rodadas a menos de status nele), speed
+ * (velocidade), watch (leitura a mais ao observar), talk (força a mais na conversa), crewStrike (golpe do bando, multiplica), crewFear
+ * (medo a menos no bando). Do tripulante: strike (golpe dele, multiplica), fear (medo a menos), speed, heal (cura dele, multiplica).
+ * FX_MULT diz quais se multiplicam; o resto soma.
+ */
+const TALENT_FX_MULT = Object.freeze(['gauge', 'elem', 'guard', 'crewStrike', 'strike', 'heal']);
+
+/**
+ * Os talentos. needs: talentos que vêm antes no mesmo galho. cost: pontos. cls/sub: de qual classe ou subclasse é (o capitão escolhe uma
+ * subclasse de Capitão pelo primeiro talento dela, e as outras fecham). text: o que o jogador lê.
+ */
+const TALENT_TREE = Object.freeze([
+  // Poder: vale para qualquer fruta ou estilo.
+  { id: 'TAL-POD-01', branch: 'poder', name: 'Fôlego Treinado', cost: 1, needs: [], fx: { breath: 2 }, text: 'Cada golpe gasta 2 de fôlego a menos.' },
+  { id: 'TAL-POD-02', branch: 'poder', name: 'Mira Calma', cost: 1, needs: ['TAL-POD-01'], fx: { acc: 6 }, text: '+6 de acerto em todo golpe.' },
+  { id: 'TAL-POD-03', branch: 'poder', name: 'Carga Rápida', cost: 1, needs: ['TAL-POD-01'], fx: { gauge: 1.2 }, text: 'A barra do especial enche 20% mais rápido.' },
+  { id: 'TAL-POD-04', branch: 'poder', name: 'Elemento Afiado', cost: 2, needs: ['TAL-POD-02'], fx: { elem: 1.1 }, text: 'Golpe com elemento entra 10% mais forte.' },
+  { id: 'TAL-POD-05', branch: 'poder', name: 'Segundo Fôlego', cost: 2, needs: ['TAL-POD-03'], fx: { breath: 3 }, text: 'Mais 3 de fôlego poupados em cada golpe.' },
+  // Classe do capitão.
+  { id: 'TAL-CAP-01', branch: 'classe', cls: 'capitao', name: 'Voz de Comando', cost: 1, needs: [], fx: { crewStrike: 1.1 }, text: 'O bando bate 10% mais forte.' },
+  { id: 'TAL-CAP-02', branch: 'classe', cls: 'capitao', name: 'Cabeça Fria', cost: 1, needs: ['TAL-CAP-01'], fx: { fxShort: 1 }, text: 'Status no capitão dura uma rodada a menos.' },
+  { id: 'TAL-CAP-03', branch: 'classe', cls: 'capitao', name: 'Guarda de Veterano', cost: 1, needs: ['TAL-CAP-01'], fx: { guard: 0.85 }, text: 'A guarda cansa 15% menos.' },
+  { id: 'TAL-CAP-04', branch: 'classe', cls: 'capitao', name: 'Bandeira Erguida', cost: 2, needs: ['TAL-CAP-02'], fx: { crewFear: 10 }, text: 'O bando sente menos medo.' },
+  // Subclasses de Capitão: o capitão fica com uma.
+  { id: 'TAL-EST-01', branch: 'subclasse', cls: 'capitao', sub: 'Estrategista', name: 'Ler a Briga', cost: 1, needs: [], fx: { watch: 1 }, text: 'Observar rende uma leitura a mais.' },
+  { id: 'TAL-EST-02', branch: 'subclasse', cls: 'capitao', sub: 'Estrategista', name: 'Um Passo à Frente', cost: 1, needs: ['TAL-EST-01'], fx: { speed: 6 }, text: '+6 de velocidade na ordem da rodada.' },
+  { id: 'TAL-DIP-01', branch: 'subclasse', cls: 'capitao', sub: 'Diplomata', name: 'Palavra Pesada', cost: 1, needs: [], fx: { talk: 8 }, text: 'Conversa na luta com 8 de força a mais.' },
+  { id: 'TAL-DIP-02', branch: 'subclasse', cls: 'capitao', sub: 'Diplomata', name: 'Sangue Frio', cost: 1, needs: ['TAL-DIP-01'], fx: { fxShort: 1 }, text: 'Status no capitão dura uma rodada a menos.' },
+  { id: 'TAL-CAR-01', branch: 'subclasse', cls: 'capitao', sub: 'Carismático', name: 'Presença', cost: 1, needs: [], fx: { crewFear: 8 }, text: 'O bando sente menos medo.' },
+  { id: 'TAL-CAR-02', branch: 'subclasse', cls: 'capitao', sub: 'Carismático', name: 'Inspirar', cost: 1, needs: ['TAL-CAR-01'], fx: { crewStrike: 1.08 }, text: 'O bando bate 8% mais forte.' },
+  { id: 'TAL-DUE-01', branch: 'subclasse', cls: 'capitao', sub: 'Duelista', name: 'Olho no Olho', cost: 1, needs: [], fx: { acc: 6 }, text: '+6 de acerto em todo golpe.' },
+  { id: 'TAL-DUE-02', branch: 'subclasse', cls: 'capitao', sub: 'Duelista', name: 'Passo Leve', cost: 1, needs: ['TAL-DUE-01'], fx: { speed: 8 }, text: '+8 de velocidade na ordem da rodada.' },
+  // Classes do bando: cada um escolhe sozinho, nesta ordem.
+  { id: 'TAL-CMB-01', branch: 'classe', cls: 'combatente', name: 'Braço Firme', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-CMB-02', branch: 'classe', cls: 'combatente', name: 'Sem Recuar', cost: 1, needs: ['TAL-CMB-01'], fx: { fear: 10 }, text: 'Sente menos medo.' },
+  { id: 'TAL-CMB-03', branch: 'classe', cls: 'combatente', name: 'Golpe Certo', cost: 1, needs: ['TAL-CMB-02'], fx: { strike: 1.1 }, text: 'Bate mais 10% mais forte.' },
+  { id: 'TAL-ART-01', branch: 'classe', cls: 'artilheiro', name: 'Pólvora Seca', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-ART-02', branch: 'classe', cls: 'artilheiro', name: 'Mão Rápida', cost: 1, needs: ['TAL-ART-01'], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-ART-03', branch: 'classe', cls: 'artilheiro', name: 'Fogo de Cobertura', cost: 1, needs: ['TAL-ART-02'], fx: { strike: 1.1 }, text: 'Bate mais 10% mais forte.' },
+  { id: 'TAL-NAV-01', branch: 'classe', cls: 'navegador', name: 'Olho no Vento', cost: 1, needs: [], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-NAV-02', branch: 'classe', cls: 'navegador', name: 'Pé Firme', cost: 1, needs: ['TAL-NAV-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-NAV-03', branch: 'classe', cls: 'navegador', name: 'Leitura do Mar', cost: 1, needs: ['TAL-NAV-02'], fx: { speed: 6 }, text: 'Age ainda mais cedo.' },
+  { id: 'TAL-INV-01', branch: 'classe', cls: 'inventor', name: 'Engenhoca de Bolso', cost: 1, needs: [], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' },
+  { id: 'TAL-INV-02', branch: 'classe', cls: 'inventor', name: 'Cabeça no Lugar', cost: 1, needs: ['TAL-INV-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-INV-03', branch: 'classe', cls: 'inventor', name: 'Peça Sobressalente', cost: 1, needs: ['TAL-INV-02'], fx: { strike: 1.08 }, text: 'Bate mais 8% mais forte.' },
+  { id: 'TAL-CRP-01', branch: 'classe', cls: 'carpinteiro', name: 'Braço de Martelo', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-CRP-02', branch: 'classe', cls: 'carpinteiro', name: 'Couro Duro', cost: 1, needs: ['TAL-CRP-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-CRP-03', branch: 'classe', cls: 'carpinteiro', name: 'Marreta', cost: 1, needs: ['TAL-CRP-02'], fx: { strike: 1.1 }, text: 'Bate mais 10% mais forte.' },
+  { id: 'TAL-COZ-01', branch: 'classe', cls: 'cozinheiro', name: 'Faca de Cozinha', cost: 1, needs: [], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' },
+  { id: 'TAL-COZ-02', branch: 'classe', cls: 'cozinheiro', name: 'Pé no Chão', cost: 1, needs: ['TAL-COZ-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-COZ-03', branch: 'classe', cls: 'cozinheiro', name: 'Mão Pesada', cost: 1, needs: ['TAL-COZ-02'], fx: { strike: 1.08 }, text: 'Bate mais 8% mais forte.' },
+  { id: 'TAL-MED-01', branch: 'classe', cls: 'medico', name: 'Mão Leve', cost: 1, needs: [], fx: { heal: 1.25 }, text: 'Cura 25% mais.' },
+  { id: 'TAL-MED-02', branch: 'classe', cls: 'medico', name: 'Calma no Sangue', cost: 1, needs: ['TAL-MED-01'], fx: { fear: 10 }, text: 'Sente menos medo.' },
+  { id: 'TAL-MED-03', branch: 'classe', cls: 'medico', name: 'Ponto Firme', cost: 1, needs: ['TAL-MED-02'], fx: { heal: 1.2 }, text: 'Cura mais 20%.' },
+  { id: 'TAL-TIM-01', branch: 'classe', cls: 'timoneiro', name: 'Reflexo de Leme', cost: 1, needs: [], fx: { speed: 8 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-TIM-02', branch: 'classe', cls: 'timoneiro', name: 'Sem Enjoo', cost: 1, needs: ['TAL-TIM-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-TIM-03', branch: 'classe', cls: 'timoneiro', name: 'Abordagem', cost: 1, needs: ['TAL-TIM-02'], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-VIG-01', branch: 'classe', cls: 'vigia', name: 'Olho Aberto', cost: 1, needs: [], fx: { speed: 8 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-VIG-02', branch: 'classe', cls: 'vigia', name: 'Sombra no Canto', cost: 1, needs: ['TAL-VIG-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-VIG-03', branch: 'classe', cls: 'vigia', name: 'Golpe Certeiro', cost: 1, needs: ['TAL-VIG-02'], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-MUS-01', branch: 'classe', cls: 'musico', name: 'Canto Forte', cost: 1, needs: [], fx: { fear: 10 }, text: 'Sente menos medo.' },
+  { id: 'TAL-MUS-02', branch: 'classe', cls: 'musico', name: 'Ritmo', cost: 1, needs: ['TAL-MUS-01'], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-MUS-03', branch: 'classe', cls: 'musico', name: 'Refrão de Briga', cost: 1, needs: ['TAL-MUS-02'], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' }
+].map(t => Object.freeze(Object.assign({}, t, { needs: Object.freeze(t.needs), fx: Object.freeze(t.fx) }))));
+
+/** Soma os efeitos de uma lista de talentos (TALENT_FX_MULT multiplica; o resto soma). Conta pura. */
+function talentFxOf(ids) {
+  const out = {};
+  (ids || []).map(id => TALENT_TREE.find(t => t.id === id)).filter(Boolean).forEach(t => Object.keys(t.fx).forEach(k => {
+    out[k] = TALENT_FX_MULT.includes(k) ? (out[k] || 1) * t.fx[k] : (out[k] || 0) + t.fx[k];
+  }));
+  return out;
+}
+
+/** O que o tripulante escolhe sozinho com os pontos que tem: os talentos da classe dele, na ordem. Conta pura. */
+function crewTalentPicks(classId, points) {
+  let left = Math.max(0, Math.floor(Number(points) || 0));
+  const got = [];
+  TALENT_TREE.filter(t => t.branch === 'classe' && t.cls === classId).forEach(t => {
+    if (left >= t.cost && t.needs.every(n => got.includes(n))) { got.push(t.id); left -= t.cost; }
+  });
+  return got;
+}
+
 /** O que um tripulante sabe fazer numa briga, pela classe e pela subclasse. */
 function crewRoundPart(classId, subClassId) {
   const front = [classId, subClassId].some(id => CREW_CLASSES.some(c => c.id === id && c.combatant));

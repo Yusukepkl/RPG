@@ -29,6 +29,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Árvore de talentos, parte 2, talentos e passivas: pontos que vêm de subir de estágio, aprender com mestre, lição de chefão e vitória difícil;
+  galhos de poder, classe e subclasse na aba Capitão, com a subclasse de Capitão escolhida pela árvore; o bando escolhe os talentos da classe sozinho,
+  e a ficha de cada tripulante mostra os dele.
 - Árvore de talentos, parte 1, golpes, status e atributos na luta: menu com todos os golpes aprendidos, por galho, com fôlego, acerto,
   elemento e efeito; queimado, sangrando, envenenado, congelado, atordoado, encharcado e cego; força, defesa, velocidade e foco que sobem e descem;
   barra de golpe especial; e o elemento fraco que quebra a guarda. As rodadas simultâneas, a ação livre, a conversa e a fuga seguem iguais.
