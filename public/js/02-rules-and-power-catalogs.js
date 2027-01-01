@@ -725,6 +725,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   recruit_member: { label: 'Chamar para o bando', outside: true },
   give_word: { label: 'Dar ou cumprir a palavra', port: true },
   talk: { label: 'Conversar', outside: true },
+  island_trouble: { label: 'Mexer no problema da ilha', outside: true },
   mentor_civil: { label: 'Treinar um amigo', port: true },
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
@@ -787,7 +788,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   arc_rival_act: 'rival_act', rival_duel: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', master_lesson: 'master_lesson', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
-  talk: 'talk', give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
+  talk: 'talk', island_trouble: 'island_trouble', give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
   crew_act: 'crew_act', port_act: 'port_act', explore_part: 'explore_part', visit_place: 'visit_place', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
@@ -5267,7 +5268,7 @@ const ARC1_RULES = Object.freeze({
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     crew_act: 3, port_act: 3, train_power: 4, master_lesson: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
-    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, talk: 0.5, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, talk: 0.5, island_trouble: 4, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -6730,6 +6731,185 @@ const TALK_GOALS = freezeDeep({
   cuidar_familia: ['Tem gente me esperando em casa, e é por isso que eu aguento este porto.', 'Lá em casa são cinco bocas e um teto com goteira. Hoje eu conserto a goteira.'],
   proteger_porto: ['Neste turno ninguém é roubado. Ontem foi. Hoje, não.', 'Eu conto os barcos que entram e as caras que descem. A sua eu já contei.']
 });
+
+/* =========================================================
+   O PROBLEMA DE CADA ILHA (ADR 0036)
+   Cada ilha do atlas já tem o seu problema escrito (currentConflict). Aqui ele vira uma história curta:
+   o capitão pergunta, acha uma pista, escolhe um de três caminhos, e a ilha muda. Ou não pergunta, e ela muda sem ele.
+   ========================================================= */
+const TROUBLE_RULES = freezeDeep({
+  /** Pontos para resolver. Caminho que combina com a pista vale mais; gente do ofício a bordo ajuda. */
+  need: 3, right: 2, wrong: 1, craft: 1,
+  /** Dias até a ilha se virar sozinha, contados da chegada do bando: o mínimo e quanto pode variar. */
+  days: [12, 10],
+  /** De cada cem problemas deixados para lá, quantos pioram. O resto se ajeita sem o bando. */
+  worsePct: 55,
+  solved: { standing: 8, fame: 1, supplies: 6 }, half: { standing: 2 },
+  profit: { standing: -8, morale: -2, berries: 7000, hours: 3 },
+  ask: { hours: 2 },
+  /** Ilhas guardadas (as fechadas mais antigas saem primeiro). */
+  kept: 60
+});
+
+/**
+ * Tipos de problema, lidos do texto da ilha por troubleKindOf; o último pega o que não combina com nenhum.
+ * ask = a pergunta que abre; ways = três caminhos, cada um certo para a sua pista; gain = o lucro que se pode tirar;
+ * done, worse e alone = como a ilha fica se o bando resolve, se piora, se ela se vira sozinha.
+ * {cap} = o capitão, {ilha} = o lugar, {foe} = quem aparece no caminho.
+ */
+const ISLAND_TROUBLES = freezeDeep([
+  { id: 'doenca', title: 'Doença', match: /\bfebre|epidemi|\bdoenca|\bdoentes?\b|\badoec|\btosse|agua envenen|envenena a agua|desmaiar|contagi|sem cura|\ba cura\b/,
+    ask: ['Perguntar quem adoeceu primeiro', 'Entrar na casa dos doentes e ouvir'],
+    ways: [
+      { clue: 'Quem bebe do poço de cima tá de pé. Quem bebe do de baixo tá de cama.', label: 'Fechar o poço e buscar água limpa com os moradores', cls: ['medico', 'cozinheiro'], hours: 6, supplies: 3, aim: 'Cortar a doença na água',
+        ok: ['O poço amanhece com uma tábua pregada em cima e uma fila de baldes do outro lado da rua.', '{cap} carrega balde até perder a conta. De tarde, a primeira criança pede comida.'] },
+      { clue: 'Os doentes trabalharam todos no mesmo armazém, na mesma semana.', label: 'Tirar a carga do armazém e queimar longe do vento', cls: ['artilheiro', 'inventor', 'medico'], hours: 5, aim: 'Acabar com o que adoece',
+        ok: ['A fumaça sobe preta e vai para o mar. O dono da carga reclama até ver quem tá olhando.', 'Com pano molhado no rosto, {cap} leva caixa por caixa para a praia. Ninguém fica para ver queimar.'] },
+      { clue: 'O remédio existe. Tá trancado, esperando o preço subir.', label: 'Cobrar o remédio de quem está guardando', cls: ['combatente', 'especialista'], hours: 2, foe: 'Guarda do remédio', aim: 'Pôr o remédio na mão de quem precisa',
+        ok: ['A porta abre com um empurrão. Lá dentro tem frasco para três ilhas.', 'Com {foe} no chão, a chave aparece depressa. Os frascos saem dali em cesto de pão.'] }
+    ],
+    gain: { label: 'Vender remédio de bordo pelo triplo', text: 'Pagam sem pechinchar, e isso é o pior. Uma mulher conta as moedas duas vezes e fica com metade da dose.' },
+    done: 'A doença recuou, e as janelas voltaram a abrir.', worse: 'A doença passou para a rua de cima, e já tem casa com tábua na porta.', alone: 'A doença foi embora do jeito que veio, e levou alguns.' },
+
+  { id: 'fera', title: 'O que ronda a ilha', match: /\bdemoni|criatura|monstr|\bferas?\b|maldic|\bbesta\b|serpente|tubar[ao]|tubaroes|fantasm|\bhollow|\btitas?\b|espirit|assombr|aparic|\balmas\b|afogados|sombras|\bgriful|abomina|predador|\blobos?\b|\burso|\bdragao|kaiju|youkai|zumbi|cadaver|devora|akuma|\bcaca(?:r|ndo) (?:gente|moradores|peregrinos)/,
+    ask: ['Perguntar quem viu de perto', 'Ver o último lugar onde apareceu'],
+    ways: [
+      { clue: 'Só aparece onde tem comida guardada. Não caça gente: caça despensa.', label: 'Deixar comida longe das casas e mudar o caminho dela', cls: ['cozinheiro', 'vigia'], hours: 6, supplies: 5, aim: 'Levar o perigo para longe',
+        ok: ['Três noites de comida na ponta das pedras. Na quarta, ninguém ouve nada na vila.', '{cap} arrasta o cesto até onde a luz não chega e volta sem olhar para trás. Funciona.'] },
+      { clue: 'O rastro sai sempre do mesmo buraco, e volta para ele antes do sol.', label: 'Fechar a passagem por onde aquilo entra', cls: ['carpinteiro', 'inventor', 'artilheiro'], hours: 7, aim: 'Trancar a porta certa',
+        ok: ['Pedra, tronco e corrente. Do outro lado, alguma coisa bate a noite inteira e depois desiste.', 'A última pedra entra quando o sol encosta na água. O silêncio que vem depois é novo.'] },
+      { clue: 'Tem pegada de bota ao lado do rastro. Alguém anda junto.', label: 'Pegar quem está guiando o perigo até a vila', cls: ['combatente', 'vigia'], hours: 3, foe: 'Quem soltava o perigo na vila', aim: 'Parar quem lucra com o medo',
+        ok: ['No bolso de {foe} tinha a lista de quem ia pagar por proteção. Sem ninguém para guiar, aquilo não volta.', 'Quando {foe} cai, o resto debanda. O que rondava a vila vira as costas e vai embora.'] }
+    ],
+    gain: { label: 'Vender amuleto falso a quem está com medo', text: 'É corda com nó e um dente de peixe. Compram cinco antes do almoço, e um pai pergunta se serve para criança.' },
+    done: 'Ninguém mais tranca a porta antes de escurecer.', worse: 'Agora aquilo aparece de dia, e duas famílias já foram embora.', alone: 'Uns caçadores de fora resolveram, e cobraram caro.' },
+
+  { id: 'sumico', title: 'O que sumiu', match: /\bsumi(?:u|ram|sse|co)|\bsomem?\b|\broub|desaparec|\bfurt|levou (?:o|a|os|as|um|uma)\b|levando|sequestr|extravi|\bsaque|\bladr(?:ao|oes)|ninguem acha|nunca cheg|nao voltou|nao voltaram|esvazi/,
+    ask: ['Perguntar quem estava lá por último', 'Refazer o caminho do que sumiu'],
+    ways: [
+      { clue: 'Não tem porta forçada. Quem fez isso tinha a chave.', label: 'Conversar com quem tem a chave, um por um', cls: ['especialista', 'musico', 'cozinheiro'], hours: 4, aim: 'Fazer alguém falar',
+        ok: ['O quarto a sentar chora antes da pergunta. Era dívida, era medo, e era verdade.', '{cap} não acusa ninguém. Só fica em silêncio até alguém não aguentar mais.'] },
+      { clue: 'Tem marca fresca no chão, indo para onde ninguém mora.', label: 'Seguir o rastro até o fim, sem lanterna', cls: ['vigia', 'navegador'], hours: 5, aim: 'Achar o esconderijo',
+        ok: ['O rastro acaba num barracão que não tá em mapa nenhum. Lá dentro tá o que faltava.', '{cap} pisa onde já pisaram e chega sem fazer barulho. A ilha inteira procurava do lado errado.'] },
+      { clue: 'Um barco pediu para sair fora de hora, e pagou para não perguntarem por quê.', label: 'Barrar o barco antes de ele sair', cls: ['combatente', 'timoneiro', 'artilheiro'], hours: 2, foe: 'Dono do barco apressado', aim: 'Não deixar sair da ilha',
+        ok: ['{foe} cai em cima da própria lona, e a lona entrega o resto.', 'A amarra não chegou a sair do cais. No porão tava tudo, até o que ninguém tinha contado.'] }
+    ],
+    gain: { label: 'Cobrar adiantado para procurar, e não procurar', text: 'Pagam metade na hora, com nota e aperto de mão. {cap} dá duas voltas no quarteirão e volta com cara de quem tentou.' },
+    done: 'O que faltava voltou, e quem levou teve de olhar na cara dos outros.', worse: 'Sumiu de novo, e agora vizinho desconfia de vizinho.', alone: 'Acharam sem ajuda. Ninguém conta onde estava.' },
+
+  { id: 'estrago', title: 'O estrago', match: /\brach(?:ou|ar|aram|ad)|desab|desmoron|encalh|incendi|\bqueim(?:ou|aram|ad)|quebrou|quebrad|destrui|destroc|\btempestades?|entup|emperr|\bruiu|\bruir|inund|tremor|\bafund|vendava|ressaca|mare (?:subiu|brava)|erup|vulcao|\blava\b|soterr|deslizam|naufrag|arrebent|arranc(?:ou|aram) (?:o|a|os|as|meio)/,
+    ask: ['Perguntar por que ninguém conserta', 'Olhar o estrago de perto com quem mora ali'],
+    ways: [
+      { clue: 'Madeira tem, ferramenta tem. Falta gente que levante peso.', label: 'Pôr o bando para trabalhar na obra', cls: ['carpinteiro', 'timoneiro', 'combatente'], hours: 8, supplies: 2, aim: 'Braço onde falta braço',
+        ok: ['No fim do dia a viga tá no lugar e ninguém consegue fechar a mão.', '{cap} passa a tarde debaixo de uma tábua mais pesada que a conversa. Ela fica onde tem de ficar.'] },
+      { clue: 'O conserto de sempre não aguenta. Já refizeram igual três vezes.', label: 'Desenhar um conserto diferente e mostrar como se faz', cls: ['inventor', 'carpinteiro', 'navegador'], hours: 6, aim: 'Não refazer o mesmo erro',
+        ok: ['Riscam no chão, apagam, riscam de novo. O mestre da ilha olha, resmunga e manda fazer assim.', 'Um calço onde ninguém punha calço. De noite o mar bate, e dessa vez nada cede.'] },
+      { clue: 'Tem corte de serra onde devia ter só quebrado. Alguém ajudou o azar.', label: 'Vigiar de noite e pegar quem serra', cls: ['vigia', 'combatente'], hours: 5, foe: 'Quem serrava de noite', aim: 'Parar quem estraga',
+        ok: ['{foe} ainda tava com a serra na mão. Ganhava por dia de atraso.', 'Derrubam {foe} no meio do serviço. De manhã a serra aparece pendurada na praça.'] }
+    ],
+    gain: { label: 'Vender pelo dobro a madeira que o mar trouxe', text: 'A madeira era da ilha até ontem. Hoje tem preço, e quem perdeu o telhado paga.' },
+    done: 'O conserto aguentou a primeira noite feia, e o resto ganhou pressa.', worse: 'O que estava rachado caiu, e levou mais um pedaço junto.', alone: 'Consertaram do jeito que deu. Ficou torto, mas ficou.' },
+
+  { id: 'cobranca', title: 'Quem cobra', match: /pedagi|\btax[ao]|impostos?\b|\bcobr(?:a|am|ar|ando|aram|ou|anca|adores)\b|multa|tarifa|propina|suborn|tribut|dizimo|extor|protecao|agiot|\bdividas?\b|endivid|resgate|fianca|corrupt/,
+    ask: ['Perguntar a quem o dinheiro chega', 'Acompanhar uma cobrança de longe'],
+    ways: [
+      { clue: 'São poucos. Parecem muitos porque todo mundo paga separado.', label: 'Juntar quem paga para ninguém pagar hoje', cls: ['musico', 'cozinheiro', 'especialista'], hours: 5, aim: 'Ninguém sozinho na porta',
+        ok: ['Quando a cobrança chega, tem quarenta pessoas na mesma porta. Ninguém diz nada, e chega.', '{cap} bate de casa em casa. Na última, já vem gente atrás batendo junto.'] },
+      { clue: 'O papel da cobrança tá errado. Quem assina não manda nada.', label: 'Ler o papel em voz alta na frente de todos', cls: ['navegador', 'especialista', 'inventor'], hours: 3, aim: 'Tirar a autoridade de quem não tem',
+        ok: ['Três erros na primeira linha. Na segunda, alguém já tá rindo, e riso não paga conta.', '{cap} lê devagar, até a parte do nome. Ninguém conhece o nome. O papel vira embrulho de peixe.'] },
+      { clue: 'Todo mundo tem medo de um só. O resto obedece porque também tem.', label: 'Esperar a cobrança e responder a ela', cls: ['combatente', 'artilheiro'], hours: 2, foe: 'Quem fazia a cobrança', aim: 'Acabar com o medo',
+        ok: ['{foe} cai, e o saco de moedas abre no chão. Ninguém corre para pegar: cada um pega o seu.', 'Com {foe} sentado na poeira, os outros descobrem que têm coisa para fazer em casa.'] }
+    ],
+    gain: { label: 'Oferecer o bando para cobrar também', text: 'O trabalho é ficar de braço cruzado atrás de quem cobra. Um velho paga olhando para {cap}, não para eles.' },
+    done: 'Hoje ninguém passou recolhendo, e o pão baixou.', worse: 'A cobrança dobrou, e quem não pagou amanheceu sem porta.', alone: 'Quem cobrava brigou pela divisão e foi embora. Ninguém sentiu falta.' },
+
+  { id: 'falta', title: 'O que falta', match: /\bfalt(?:a|ou|am|aram)\b|escass|\bacab(?:ou|aram|ando)\b|encarec|apodrec|\bprecos?\b|\bcaros?\b|\bseca\b|\bsec(?:ou|aram)\b|\bfome\b|estoque|desabastec|racion|inflacion|inflacao|custos?\b|vazi[ao]s?\b|\bpraga|caruncho|(?:sem|nao chega) (?:pao|agua|comida|sal|carga|madeira|corda|ferro|lenha|oleo)|fila de espera|atras(?:o|ando|ados|ou)\b/,
+    ask: ['Perguntar o que acabou primeiro', 'Olhar a prateleira vazia e fazer a conta'],
+    ways: [
+      { clue: 'O armazém do fundo tem cadeado novo e rato gordo.', label: 'Abrir o armazém de quem está segurando a carga', cls: ['combatente', 'especialista'], hours: 2, foe: 'Vigia do armazém', aim: 'Soltar o que está preso',
+        ok: ['O cadeado era novo, a dobradiça não. Tinha saco até o teto.', 'Com {foe} fora do caminho, a porta abre e o cheiro de comida guardada conta o resto.'] },
+      { clue: 'A carga existe, só que parou no meio do caminho. Ninguém quer buscar.', label: 'Ir buscar a carga parada', cls: ['navegador', 'timoneiro', 'vigia'], hours: 8, aim: 'Trazer o que ficou no caminho',
+        ok: ['A carroça volta rangendo, e na entrada da vila já tem gente para empurrar.', '{cap} volta com a noite nas costas e o peso de dez viagens. Ninguém pergunta o preço antes de ajudar.'] },
+      { clue: 'Dava para todos, se não fosse cada um guardar por medo.', label: 'Repartir o que o bando tem e montar uma fila só', cls: ['cozinheiro', 'medico', 'musico'], hours: 4, supplies: 8, aim: 'Acabar com o medo de faltar',
+        ok: ['Uma panela só, na praça. Depois da terceira concha, alguém volta de casa com um saco escondido.', '{cap} põe a comida do bando na mesa primeiro. Aí aparece a dos outros.'] }
+    ],
+    gain: { label: 'Comprar o pouco que resta e revender amanhã', text: 'De manhã custa dez, de noite custa trinta. Quem vendeu de manhã tá na fila de noite.' },
+    done: 'A prateleira não tá cheia, mas ninguém mais esconde pão.', worse: 'Agora falta até o que sobrava, e a fila começa de madrugada.', alone: 'Um barco atrasado chegou e salvou a semana.' },
+
+  { id: 'briga', title: 'Os dois lados', match: /gangue|faccao|faccoes|rivais|rivalidad|\bbrig(?:a|as|am|ando)\b|disput|\bguerra|duelo|motim|revolt|\bcombates?\b|conflito|\bfaca\b|tensao|tensoes|\bacus(?:a|am|ou|ando)|acusac|\bambos|discut|dividid|vinganc|rebel|confront|escaram|cartel|carteis|dois (?:lados|bandos|clas|mestres)|trocas? de tiros|trocam tiros|torneio|emboscada|a cidade alta|plebe/,
+    ask: ['Ouvir um lado, atravessar a rua e ouvir o outro', 'Perguntar quem começou, e ver quem desvia o olho'],
+    ways: [
+      { clue: 'Os dois contam a mesma ofensa, e nenhum dos dois estava lá.', label: 'Achar quem contou a mentira primeiro', cls: ['vigia', 'especialista', 'musico'], hours: 5, aim: 'Desfazer o começo da briga',
+        ok: ['A história passou por sete bocas. Na sétima, a pessoa fica vermelha e pede água.', '{cap} volta com um nome e diz na frente dos dois. O silêncio é de vergonha, e vergonha serve.'] },
+      { clue: 'No fundo é por uma coisa pequena: a mesma porta, a mesma hora, o mesmo poço.', label: 'Sentar os dois lados na mesma mesa', cls: ['cozinheiro', 'musico', 'medico'], hours: 5, supplies: 3, aim: 'Um acordo que caiba no papel',
+        ok: ['Ninguém come até a segunda hora. Na terceira, já discutem quem fica com a manhã e quem fica com a tarde.', '{cap} tira as armas da mesa e põe pão. Demora, mas pão demora menos que enterro.'] },
+      { clue: 'Os dois já tinham parado uma vez. Alguém foi lá e recomeçou.', label: 'Tirar do meio quem vive de atiçar', cls: ['combatente', 'artilheiro'], hours: 2, foe: 'Quem atiçava a briga', aim: 'Apagar o pavio',
+        ok: ['Caído, {foe} olha para os dois lados, e nenhum dos dois ajuda a levantar.', 'Sem {foe} gritando no meio, dá para ouvir que os dois querem a mesma coisa.'] }
+    ],
+    gain: { label: 'Vender arma para os dois lados', text: 'O mesmo caixote, dois fregueses, dois preços. Os dois agradecem, e isso não cai bem no estômago.' },
+    done: 'Os dois lados ainda não se gostam, mas já dividem a rua.', worse: 'Teve sangue na praça, e agora ninguém sabe mais pelo que era.', alone: 'Cansaram. Um lado se mudou para a outra ponta da ilha.' },
+
+  { id: 'captura', title: 'Quem veio buscar gente', match: /cacador(?:es)? de (?:gente|despert|cabec|elite|recompensa|pessoas|mutant|maldic|reliquia)|captur|recrut|arrancam?\b|arrastando|com (?:correntes?|redes?|listas?|mandados)|mandados?|\bdespert[oa]s?|escond(?:e|em) (?:os|as|seus|suas|quem)|entregar (?:qualquer|quem|os|as|o)|desembarcaram|\bdons?\b|\btalentos?\b|leva(?:m)? a forca/,
+    ask: ['Perguntar quem eles procuram', 'Contar quantos são e onde dormem'],
+    ways: [
+      { clue: 'A lista tem só três nomes, e ninguém foi avisado.', label: 'Tirar da vila quem está na lista, de noite', cls: ['navegador', 'timoneiro', 'vigia'], hours: 5, supplies: 2, aim: 'Ninguém para levar',
+        ok: ['De manhã batem em três portas, e as três dão em cama arrumada.', 'Vai um por vez, com o sapato na mão. {cap} fica por último e apaga a pegada.'] },
+      { clue: 'Eles não conhecem a ilha. Andam para onde alguém aponta.', label: 'Espalhar uma pista falsa até a outra ponta da ilha', cls: ['musico', 'especialista', 'cozinheiro'], hours: 4, aim: 'Mandar o perigo para o lado errado',
+        ok: ['Cinco pessoas contam a mesma mentira com palavras diferentes. Eles saem correndo atrás dela.', 'Uma criança jura que viu, chora e tudo. Depois pede a maçã que {cap} prometeu.'] },
+      { clue: 'Os outros só vieram pelo pagamento. Quem paga tá aqui.', label: 'Ir direto em quem está pagando', cls: ['combatente', 'artilheiro'], hours: 2, foe: 'Quem pagava pela captura', aim: 'Acabar com o pagamento',
+        ok: ['Sem {foe} não tem pagamento, e sem pagamento ninguém fica para a janta.', 'As correntes ficam no cais, ao lado de {foe}. Alguém joga todas na água.'] }
+    ],
+    gain: { label: 'Vender um nome da lista', text: 'É só um nome, dito baixo. Eles agradecem com educação, e a porta azul da rua de baixo não abre mais.' },
+    done: 'Quem estava escondido voltou a abrir a janela.', worse: 'Levaram dois na maré da manhã. Agora ninguém diz o próprio nome.', alone: 'Foram embora com as mãos vazias e a conta da taverna aberta.' },
+
+  { id: 'ordem', title: 'A ordem de cima', match: /marinha|governo|\boficia(?:l|is)\b|patrulh|\bguardas?\b|guarni|fardas|soldad|proib|\bfech(?:ou|ada|ado|aram|am|ando)\b|tranc|bloque|recrut|intimid|amea[cn]|\bordens?\b|decret|tiran|nobres?\b|fidalgo|\brei\b|rainha|conselho|comandante|sargento|almirante|interdit|\brecus|expuls|revist|confisc|retid|prend|\bpres[oa]s?\b|\bimp(?:os|oe)\b|mercenari|capanga|exige|exigem|exigindo|arrastando|a forca/,
+    ask: ['Perguntar quem deu a ordem, e quando', 'Ver quem a ordem protege'],
+    ways: [
+      { clue: 'Quem deu a ordem nem tá mais na ilha. Continuam cumprindo por costume.', label: 'Levar a pergunta até a porta de quem manda', cls: ['especialista', 'navegador'], hours: 4, aim: 'Fazer alguém assinar ou desistir',
+        ok: ['De porta em porta, ninguém assume. Na última, a ordem já é só um papel sem dono.', '{cap} pede para ver a assinatura. Procuram até de noite, e de manhã o aviso não tá mais no muro.'] },
+      { clue: 'É medo, não é maldade. Alguma coisa aconteceu antes, e ninguém quer de novo.', label: 'Ficar de vigia com eles e provar que dá para afrouxar', cls: ['vigia', 'timoneiro', 'combatente'], hours: 8, aim: 'Trocar medo por confiança',
+        ok: ['Uma noite inteira no portão, e nada acontece. De manhã é o próprio guarda quem levanta a tranca.', '{cap} divide o turno e o café. Lá pelas quatro, alguém conta o que aconteceu da outra vez.'] },
+      { clue: 'A ordem acaba onde acaba a sombra de uma pessoa só.', label: 'Encarar quem faz a ordem valer', cls: ['combatente', 'artilheiro'], hours: 2, foe: 'Quem fazia a ordem valer', aim: 'Tirar a força da ordem',
+        ok: ['Com {foe} no chão, a ordem perde a voz. Alguém abre uma janela só para testar.', 'Ninguém bate palma quando {foe} cai. Mas uma porta abre, depois outra.'] }
+    ],
+    gain: { label: 'Vender passagem por cima da ordem', text: 'Passa quem paga, e quem paga passa de cabeça baixa. Os que ficam olham bem para o rosto de {cap}.' },
+    done: 'A ordem ainda tá escrita, mas ninguém mais para na linha.', worse: 'A ordem ganhou mais três linhas e uma corrente no portão.', alone: 'A ordem caiu sozinha quando trocaram o turno.' },
+
+  { id: 'segredo', title: 'O que ninguém explica', match: null,
+    ask: ['Perguntar o que ninguém está dizendo', 'Pagar um café para quem fala pouco'],
+    ways: [
+      { clue: 'Todo mundo repete a mesma frase, palavra por palavra. Isso se ensina.', label: 'Achar de onde saiu essa história', cls: ['especialista', 'musico', 'navegador'], hours: 4, aim: 'Chegar em quem contou primeiro',
+        ok: ['A história anda para trás de boca em boca, até uma porta que não queria abrir.', '{cap} pergunta a uma criança. Criança não decorou a parte de mentir.'] },
+      { clue: 'Uma pessoa viu, e desde então não sai de casa.', label: 'Sentar na porta de quem viu e esperar', cls: ['medico', 'cozinheiro', 'musico'], hours: 6, supplies: 2, aim: 'Ganhar a confiança de quem sabe',
+        ok: ['Na segunda xícara a porta abre um dedo. Na terceira, abre inteira.', '{cap} fala de qualquer outra coisa por duas horas. Aí, do nada, a pessoa conta.'] },
+      { clue: 'Tem um lugar que desviam sem perceber. Até o cachorro desvia.', label: 'Ir ao lugar de onde todos desviam', cls: ['vigia', 'inventor', 'carpinteiro'], hours: 5, aim: 'Ver em vez de ouvir',
+        ok: ['Não era o que diziam. Era pior de explicar e mais fácil de resolver.', '{cap} vai, olha, mexe no que tinha de mexer e volta com barro até o joelho. O cachorro passa a ir junto.'] }
+    ],
+    gain: { label: 'Cobrar para contar uma explicação inventada', text: 'Era para ser mentira pequena. De tarde já tem gente fazendo plano em cima dela.' },
+    done: 'Agora todo mundo sabe o que era, e o lugar parece menor e melhor.', worse: 'O que ninguém explicava aconteceu de novo, maior.', alone: 'O assunto morreu. Ninguém explicou, e pararam de perguntar.' }
+]);
+
+/** Linhas que servem a qualquer problema. {quem} = quem do bando ajudou. */
+const TROUBLE_LINES = freezeDeep({
+  ask: ['{cap} para no meio da rua e presta atenção.', '{cap} compra uma fruta que não queria, só para puxar assunto.', '{cap} senta na beira do poço e espera alguém falar primeiro.'],
+  go: ['{cap} chama quem está perto e vai.', '{cap} dobra a manga e não faz discurso.', '{cap} vai na frente, sem olhar quem vem atrás.', '{cap} aponta o lugar, e o bando já está andando.'],
+  count: ['{cap} olha em volta e faz a conta.', '{cap} espera a rua esvaziar.'],
+  lead: ['{cap} pergunta, e a resposta vem baixa:', 'Demora, mas alguém fala:', 'Uma pessoa olha para os lados antes de responder:'],
+  weak: ['Ajuda, mas não era isso que apertava.', 'Melhora um canto da história. O resto continua igual.', 'Agradecem, e mesmo assim ninguém relaxa.', 'É trabalho bem feito no lugar errado.'],
+  craft: ['{quem} faz a parte que ninguém mais ali sabia fazer.', 'Sem {quem}, ia levar o dobro.', '{quem} olha uma vez e já sabe por onde começar.'],
+  foe: ['{foe} não queria conversa.', '{foe} estava esperando alguém vir.', 'No caminho, {foe} larga o que fazia e vem.'],
+  thanks: ['Ninguém faz discurso. Aparece um saco de comida no cais, sem bilhete.', 'Não tem festa. Tem um aceno de cabeça de gente que ontem virava o rosto.', 'Pagam com o que têm, e o que têm é comida.'],
+  half: ['Não ficou resolvido. Ficou menor, e já é alguma coisa.', 'O bando fez o que sabia. O resto vai ter de ser da ilha.']
+});
+
+/** Tipo do problema escrito numa ilha: o que mais aparece no texto; empate fica com o primeiro da lista. @param {string} text currentConflict */
+function troubleKindOf(text) {
+  const plain = String(text || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  if (!plain) return null;
+  const score = ISLAND_TROUBLES.map(k => (k.match ? new Set(plain.match(new RegExp(k.match.source, 'g')) || []).size : 0));
+  const best = Math.max(...score);
+  return best ? ISLAND_TROUBLES[score.indexOf(best)] : ISLAND_TROUBLES[ISLAND_TROUBLES.length - 1];
+}
 
 const NPC_GOAL_TUNING = freezeDeep({
   /** Dias sem meta depois que uma termina (a pessoa respira antes da próxima). */

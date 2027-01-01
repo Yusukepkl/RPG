@@ -465,7 +465,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   /** Depois destas ações a cena já é sobre outra pessoa: ninguém mais puxa conversa. */
   /** Rumos que servem em qualquer porto. Vão para o fim da lista quando há coisa do lugar para decidir. */
   const COMMON_CHOICES = ['Olhos no porto', 'Marinharia & Sobrevivência', 'Preparo & Sobrevivência', 'Exploração & Lendas', 'Aliança & Presença', 'Encontro'];
-  const TALK_WAITS = ['crew_act', 'recruit', 'culture_act', 'culture_event', 'rare_meet', 'straw_hat', 'crew_funeral', 'set_sail'];
+  const TALK_WAITS = ['crew_act', 'recruit', 'culture_act', 'culture_event', 'rare_meet', 'straw_hat', 'crew_funeral', 'set_sail', 'island_trouble'];
   const TALK_TONES = {
     nada: ['pergunta', 'Ouvir a resposta'], laco: ['pergunta', 'Ganhar a confiança'], pista: ['pergunta', 'Ouvir o que não se conta'], nome: ['pergunta', 'Saber de alguém'],
     ajuda: ['ajuda', 'Ajudar com as próprias mãos'], mao: ['ajuda', 'Ajudar no que essa pessoa quer'], atrito: ['atrito', 'Bater de frente'],
@@ -1875,6 +1875,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (cultMark) cultSay('O assunto da ilha', 'cultura-marco|' + cultMark.key, cultMark.sign);
     if (cultEvent) cultSay(cultEvent.scope === 'festa' ? 'Festa no porto' : 'No porto', 'cultura-evento|' + cultEvent.id, cultEvent.sign);
 
+    // O problema desta ilha: dito uma vez, com as palavras dela; as escolhas vêm logo abaixo das do arco.
+    const trouble = people && !bedridden ? window.UVP_LIVING_WORLD.troubleView() : null;
+    if (trouble && trouble.status === 'aberto' && !talk) cultSay('O assunto da ilha', 'problema|' + loc, trouble.text);
+
     const pactHere = people && window.UVP_POWER_ENGINE ? window.UVP_POWER_ENGINE.pactOffer(sceneNumber) : null;
     if (pactHere) paragraphs.push({ speaker: 'Narrador', emotion: 'Uma oferta', text: pactHere.offer });
 
@@ -2157,6 +2161,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (people) options.push(...buildNavOptions({ cap, loc, sceneNumber }));
     if (people) options.push(...buildPeopleOptions({ rare, seat: bedridden ? null : window.UVP_LIVING_WORLD.seatHere(), hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
     options.push(...buildCultureOptions({ mark: cultMark, event: cultEvent, ahead: cultAhead }, { cap, loc, sceneNumber }));
+
+    // O problema da ilha: enquanto ninguém perguntou, aparece de vez em quando; depois da pista, fica à mão.
+    if (trouble && trouble.status === 'aberto' && (trouble.clue || (!talk && fresh([{ key: 'opcao-problema', text: 'problema' }], { rest: 2 })))) {
+      options.unshift(...window.UVP_LIVING_WORLD.troubleOffers().map(o => Object.assign({}, o, { id: `opt-${sceneNumber}-problema-${o.id}` })));
+    }
 
     // As escolhas do arco vêm na frente porque são as que somem se o capitão deixar para lá; nenhuma é obrigatória.
     if (arcOptions.length) options.unshift(...arcOptions);
@@ -3400,6 +3409,10 @@ const WORLD_SCENE_ACTIONS = {
     const t = window.UVP_NPC_ENGINE.openTalk(scene, { ids: [ea.npcId], mystery: ea.mystery, asked: true });
     return t ? { ok: true } : { ok: false, msg: 'Essa pessoa já foi embora.' };
   },
+  island_trouble: (ea) => {
+    const r = window.UVP_LIVING_WORLD.troubleAct(ea.choice);
+    return r.ok && r.npc ? Object.assign({}, r, { combatState: faceOff(r.npc, r.vitals) }) : r;
+  },
   warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
   second_path: (ea) => {
     const r = window.UVP_POWER_ENGINE.chooseSecondPath(ea.pathId);
@@ -3748,6 +3761,11 @@ function advanceScene(label, outcome, meta = {}) {
     }
     // Gente de passagem: começa ou encerra uma aparição rara.
     if (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) window.UVP_NPC_ENGINE.sceneTick(nextScene);
+    // O problema da ilha: começa a contar quando o bando pisa nela, e a briga vencida por causa dele muda a ilha.
+    if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD) {
+      const changed = window.UVP_LIVING_WORLD.troubleSceneTick(actionCombatState && actionCombatState.active ? actionCombatState.defenderId : null);
+      if (changed) resolvedOutcome += ' ' + changed;
+    }
     // As culturas: evento de porto ou festa que começa ou termina.
     if (typeof window !== 'undefined' && window.UVP_CULTURE_ENGINE) window.UVP_CULTURE_ENGINE.sceneTick(nextScene);
     // O cartaz traz gente: caçador ou Marinha alcança o capitão, se a cena não foi já uma luta.
