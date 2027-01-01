@@ -475,6 +475,8 @@ function playOption(id, btn) {
 
 /** O bloco "Mais desta cena" da Aventura fica aberto se o jogador abriu (só tela). */
 let playMoreOpen = false;
+/** Modo leitura: a última cena lida em voz alta, para não ler de novo quando a tela só se redesenha. */
+let readingSpokenScene = null;
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
@@ -848,7 +850,9 @@ function renderJogar() {
     : `<div class="uvp-speech"><div class="uvp-speech-who">${esc(p.speaker)}</div><p class="uvp-line">${esc(p.text)}</p></div>`;
   let shownChars = 0;
   const cut = s.paragraphs.findIndex((p, i) => { shownChars += String(p.text || '').length; return i >= 1 && shownChars > 520; });
-  const longScene = cut > 0 && cut < s.paragraphs.length - 1;
+  const reading = Boolean(window.UVP_A11Y && window.UVP_A11Y.readingModeOn && window.UVP_A11Y.readingModeOn());
+  // No modo leitura a cena vem inteira: quem lê com letra grande não precisa caçar o "Ler a cena inteira".
+  const longScene = !reading && cut > 0 && cut < s.paragraphs.length - 1;
   const firstParas = longScene ? s.paragraphs.slice(0, cut + 1) : s.paragraphs;
   const restParas = longScene ? s.paragraphs.slice(cut + 1) : [];
   const dayLine = [`Dia ${state.worldDay}`, `${dayPartOf(UVP_CLOCK.getMinute()).label.toLowerCase()}, ${state.sceneTimeHour || '06:00'}`].join(' · ');
@@ -880,6 +884,9 @@ function renderJogar() {
     <div class="uvp-play-grid">
         <div id="cena-narracao" class="card uvp-paper">
           <h2 class="sr-only">Narração</h2>
+          <div class="uvp-reading-bar">
+            <button type="button" id="btn-modo-leitura" class="uvp-reading-toggle" aria-pressed="${reading ? 'true' : 'false'}">${reading ? 'Modo leitura ligado' : 'Modo leitura'}</button>
+          </div>
           ${fight ? `<div class="uvp-fight">${fightCardHtml(fight)}</div>` : ''}
           ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
           <div class="uvp-paper-text">
@@ -1026,6 +1033,20 @@ function renderJogar() {
   const timeHost = document.getElementById('jogar-tempo');
   const playMore = document.getElementById('jogar-mais');
   if (playMore) playMore.addEventListener('toggle', () => { playMoreOpen = playMore.open; });
+  const readBtn = document.getElementById('btn-modo-leitura');
+  if (readBtn) readBtn.onclick = () => {
+    const on = window.UVP_A11Y.setReadingMode(!window.UVP_A11Y.readingModeOn());
+    // Ligar é o toque que o iPhone pede para soltar a voz: a cena de agora já começa a ser lida.
+    readingSpokenScene = on ? null : readingSpokenScene;
+    if (!on && typeof stopSceneAudioQueue === 'function') stopSceneAudioQueue();
+    if (typeof showToast === 'function') showToast(on ? 'Modo leitura: letra maior e a cena lida em voz alta.' : 'Modo leitura desligado.', 'info');
+    renderJogar();
+  };
+  // Modo leitura: cada cena nova é lida uma vez, com a voz do narrador.
+  if (reading && readingSpokenScene !== s.id && typeof playSceneAudioQueue === 'function') {
+    readingSpokenScene = s.id;
+    try { playSceneAudioQueue(); } catch (err) { /* sem voz no aparelho: a leitura segue só com a letra maior */ }
+  }
   renderJogarExperienceOverlay(playMore ? playMore.querySelector(':scope > div') : support);
   if (typeof window !== 'undefined' && state.started) {
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
