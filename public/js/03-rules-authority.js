@@ -858,7 +858,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   /** Valor de cada preferência em quem nunca escolheu. O som fica em UVP_AUDIO.DEFAULTS (módulo 06). */
   const DEFAULT_PREFS = Object.freeze({
     fontScale: 'M', theme: 'obsidian', readingWidth: '72ch', density: 'default',
-    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', gmMode: false
+    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', gmMode: false, readingMode: false
   });
   const LEGACY_KEYS = Object.freeze([
     'uvp_fav_quotes_v1', 'uvp_scene_bookmarks_v1', 'uvp_scene_scroll_v1', 'uvp_atlas_markers_v1', 'uvp_fog_rumors_v1',
@@ -915,7 +915,9 @@ function run10SceneAuditBattery(reason = 'manual') {
     econ(v) { bodyClass('uvp-econ-mode', v); return Boolean(v); },
     handedness(v) { const s = v === 'left' ? 'left' : 'right'; bodyClass('uvp-left-handed', s === 'left'); return s; },
     fontScale(v) { return mobProSetFontSize(v); },
-    gmMode(v) { return setGmMode(v); }
+    gmMode(v) { return setGmMode(v); },
+    /** Modo leitura (0.23.0, melhoria 41): letra maior na narração, a cena inteira aberta e a narração em voz a cada cena nova. */
+    readingMode(v) { bodyClass('uvp-reading', v); return Boolean(v); }
   });
 
   /** Pinta uma preferência, guarda no aparelho e devolve o valor aceito. */
@@ -962,8 +964,10 @@ function run10SceneAuditBattery(reason = 'manual') {
     });
   }
 
+  const setReadingMode = (on) => setPref('readingMode', on, 'Modo leitura');
+  const readingModeOn = () => Boolean(loadPrefs().readingMode);
   window.UVP_A11Y = Object.freeze({
-    announce, setTheme, setReadingWidth, setDyslexiaFont, setColorblind, setEconMode, setMasterMode, stepFontScale
+    announce, setTheme, setReadingWidth, setDyslexiaFont, setColorblind, setEconMode, setMasterMode, stepFontScale, setReadingMode, readingModeOn
   });
   window.UVP_DESIGN = Object.freeze({ setDensity: (mode) => setPref('density', mode, 'Densidade') });
 
