@@ -10717,7 +10717,7 @@
       if (g && g.ok && g.candidate) {
         a.offered = Object.assign({}, a.offered, { [want.classId]: arc1Day() });
         notes.push(want.classId === 'combatente'
-          ? g.candidate.name + ' viu o que o capitão fez com ' + a.antagonist.name + '. Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.'
+          ? g.candidate.name + (a.antagonist && !arc1AntagonistHere(a) ? ' viu o que o capitão fez com ' + a.antagonist.name + '.' : ' ouviu falar do bando novo no cais.') + ' Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.'
           : g.candidate.name + ' risca correntes num pedaço de lona, acerta a hora da chuva antes de qualquer pescador e quer saber quem é o bando de que o porto fala.');
       }
     }
@@ -10740,7 +10740,8 @@
       if (antagonistAlive && rc.estado !== 'inimiga' && !rc.pactDone) rivalAct = 'cumprirPacto';
       else {
         const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : [canDuelRival() ? 'honrarDuelo' : 'disputarLimpo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
-        rivalAct = cycle[Math.abs(Number(sceneNumber) || 0) % cycle.length];
+        // Um gesto por dia: antes trocava a cada cena, e a opção do rival mudava de assunto toda hora.
+        rivalAct = cycle[Math.abs(Number(arc1Day()) || 0) % cycle.length];
       }
     }
     const want = arc1CompanionWanted();
