@@ -327,10 +327,10 @@ t('CU-18: todo evento abre, mostra sinal limpo e responde a cada escolha', () =>
 t('CU-19: no passo de cena os eventos aparecem com folga, na ilha certa, e nenhum se repete', () => {
   const r = run(boot(), `
     H.start('CU-19', { crew: [] }); H.quiet(); const own = islandsOfRegion('Mar do Oeste').find(i => cultureIndexOf(i) === 11 && !H.CE.schedule().some(m => m.code === i.code)); H.go(own.code); const seen = [];
-    for (let n = 10; n < 150; n++) { state.meta.sceneNumber = n; const id = H.CE.sceneTick(n); if (id) { const e = CULTURE_EVENTS.find(x => x.id === id); seen.push([n, id, e.scope, e.culture, e.regions.includes('Mar do Oeste')]); } }
+    for (let n = 10; n < 150; n++) { state.meta.sceneNumber = n; const id = H.CE.sceneTick(n); if (id) { const c = UVP_LORE_MOTOR.eventById(id); const e = CULTURE_EVENTS.find(x => x.id === id) || { scope: 'codex', culture: CULTURES.indexOf(c.culture), regions: [c.sea] }; seen.push([n, id, e.scope, e.culture, e.regions.includes('Mar do Oeste')]); } }
     return seen;`);
   assert.ok(r.length >= 5, 'poucos eventos: ' + r.length);
-  r.forEach(([, id, scope, c, region]) => { assert.equal(region, true, id); if (scope === 'local' || scope === 'festa') assert.equal(c, 11); });
+  r.forEach(([, id, scope, c, region]) => { assert.equal(region, true, id); if (scope === 'local' || scope === 'festa' || scope === 'codex') assert.equal(c, 11, id); });
   const once = r.filter(x => x[2] !== 'festa').map(x => x[1]);
   assert.equal(new Set(once).size, once.length);
   r.slice(1).forEach((x, i) => assert.ok(x[0] - r[i][0] >= 4));

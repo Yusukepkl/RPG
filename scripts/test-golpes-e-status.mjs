@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Golpes, status e atributos (ADR 0030; pedido do Jhon de 01/01: luta no jeito de Pokémon, Dragon Quest e Honkai, nas rodadas de sempre).
+// Golpes, status e atributos (ADR 0037; pedido do Jhon de 01/01: luta no jeito de Pokémon, Dragon Quest e Honkai, nas rodadas de sempre).
 // GS-01 a GS-12 rodam na VM isolada. GS_ONLY=ID[,ID] roda só os testes com esses prefixos.
 import fs from 'node:fs';
 import path from 'node:path';

@@ -32,6 +32,15 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Árvore de talentos, parte 1, golpes, status e atributos na luta: menu com todos os golpes aprendidos, por galho, com fôlego, acerto,
   elemento e efeito; queimado, sangrando, envenenado, congelado, atordoado, encharcado e cego; força, defesa, velocidade e foco que sobem e descem;
   barra de golpe especial; e o elemento fraco que quebra a guarda. As rodadas simultâneas, a ação livre, a conversa e a fuga seguem iguais.
+- Aba "A ilha" refeita: as escolhas da cena jogam dali; andar até um lugar gasta horas e vira cena, com uma pessoa nova na primeira ida e uma
+  novidade da própria ilha por dia; o beco pode levar dinheiro, e capitão procurado é notado onde mora a autoridade; com luta aberta a aba só leva de
+  volta à Aventura. O gesto do bando rival também não troca mais de assunto no meio do dia.
+- Conserto do mundo: o mistério da ilha anda pista por pista e chega a uma resposta; os eventos do códex enfim acontecem, na ilha da cultura deles;
+  a escolha de um evento vale enquanto está na tela; evento do mundo termina; notícia e boato são do mar em que se navega; zarpar pelo mapa abre a
+  cena do mar, sem escolha de porto sobrando; e a peça avisa quando está gasta, por um fio ou quebrada, com botão de reparo também na que está em uso.
+- Relógio lento e salto de tempo escolhido (0.22.0, parte tempo): vinte sagas passam em perto de dois anos de história; no fim de uma saga, com o
+  bando inteiro em porto e tudo calmo, o capitão pode escolher passar um, dois ou três meses treinando numa ilha; nesse tempo o mundo anda, o
+  bando treina, as feridas saram e as pessoas fazem aniversário; a primeira cena da volta conta o que mudou. Fora desse salto, ninguém envelhece.
 - Luta no mundo e no mar, parte C (0.21.0), testemunhas, rival que volta e regras especiais: quem olha a luta muda o tamanho do cartaz, conta o bem e o
   mal, pode chamar a Marinha e às vezes guarda o rosto do capitão; quem perdeu pode voltar dias depois, mais forte e lembrando do que o capitão fez, e dá para
   encarar, conversar ou evitar; chefão que derrubou o capitão também pode voltar; e Petricita, Kairouseki, Gelo Verdadeiro, armas Darkin, Forja Solar e

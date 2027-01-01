@@ -18,12 +18,12 @@ export const INTENTIONAL_EXCLUSIONS = Object.freeze([
   },
   {
     id: 'EXCL-FORCED-TIMESKIP',
-    description: 'Time skips forçados e prazos fixos de Semana/Mês nos eventos',
+    description: 'Time skips forçados e prazos fixos de Semana/Mês nos eventos (o salto escolhido pelo jogador na cena não passa por pacote)',
     patterns: [/\bSemana\s+\d+/i, /\bMês\s+\d+/i, /forcedTimeSkip\s*:\s*true/i]
   },
   {
     id: 'EXCL-AGE-PROGRESSION',
-    description: 'Envelhecimento automático de personagens (agesLocked: true obrigatório)',
+    description: 'Envelhecimento automático de personagens (agesLocked: true obrigatório fora do salto escolhido pelo jogador)',
     patterns: [/agesLocked\s*:\s*false/i, /ageProgression\s*:\s*true/i]
   },
   {

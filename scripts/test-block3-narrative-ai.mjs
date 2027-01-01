@@ -30,7 +30,8 @@ const MODULE_ORDER = [
   'public/js/09-hubs-and-architecture.js',
   'public/js/12-core-infra-v5.js',
   'public/js/11-expansion-engines-v6.js',
-  'public/js/13-unified-ui-and-aliases.js'
+  'public/js/13-unified-ui-and-aliases.js',
+  'public/js/15-lore-no-motor.js'
 ];
 
 function makeEl(tag = 'div', id = '') {
@@ -271,13 +272,15 @@ await test('3. Opções tipadas da cena executam motores reais (combate, pista d
   assert.ok(s.currentScene.combatState.enemy === 'NPC-002');
 
   // 3b) Coleta de pista real via UVP_MYSTERY_ENGINE
-  const mysBefore = sb.window.UVP_MYSTERY_ENGINE.getPublicMysteryView('MYS-001').discoveredClues.length;
-  const rClue = sb.advanceScene('Investigar pistas de MYS-001', 'Pista levantada no cais', {
+  const mys = sb.window.UVP_MYSTERY_ENGINE.islandMysteries()[0];
+  assert.ok(mys, 'A ilha tem um mistério do códex');
+  const mysBefore = mys.discoveredClues.length;
+  const rClue = sb.advanceScene('Investigar pistas', 'Pista levantada no cais', {
     silentRender: true,
-    engineAction: { type: 'clue', mysteryId: 'MYS-001', title: 'Mistério 1' }
+    engineAction: { type: 'clue', mysteryId: mys.id, title: mys.title }
   });
   assert.equal(rClue.ok, true);
-  const mysAfter = sb.window.UVP_MYSTERY_ENGINE.getPublicMysteryView('MYS-001').discoveredClues.length;
+  const mysAfter = sb.window.UVP_MYSTERY_ENGINE.getPublicMysteryView(mys.id).discoveredClues.length;
   assert.equal(mysAfter, mysBefore + 1, 'Pista real deve ser registrada no UVP_MYSTERY_ENGINE');
 
   // 3c) Memória social real via UVP_SOCIAL_MEMORY

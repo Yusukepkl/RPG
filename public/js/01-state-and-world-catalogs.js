@@ -2457,6 +2457,8 @@ function migrateStateSchema(target) {
   if (!Array.isArray(target.delayedConsequences)) target.delayedConsequences = [];
   if (!target.timeControl || typeof target.timeControl !== 'object') target.timeControl = {};
   target.timeControl.agesLocked = true;
+  // A abertura das idades só existe dentro da transação do salto: se um save trouxer a marca, ela não vale.
+  delete target.timeControl.skip;
   if (fromV < 2 || !Array.isArray(target.sceneArchive)) {
     if (!Array.isArray(target.sceneArchive)) target.sceneArchive = [];
     if (!Array.isArray(target.vectorIndex)) target.vectorIndex = [];

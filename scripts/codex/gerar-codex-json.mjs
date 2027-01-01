@@ -53,13 +53,15 @@ const TEXTO_DE_ILHA = ['economy', 'currentConflict', 'background', 'rumorHook'];
 export const PACOTES = {
   mundo: {
     janela: 'UVP_CODEX_MUNDO',
-    campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'], FRUITS_CATALOG: ['background', 'description', 'traits', 'historyLog'] },
+    campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'], CULTURE_EVENTS: ['t'], FRUITS_CATALOG: ['background', 'description', 'traits', 'historyLog'] },
     listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS', 'CODEX_MOLDES_SAGA', 'CODEX_BANDO']
   },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
   lore: { janela: 'UVP_CODEX_LORE', lore: true, listas: ['CODEX_CARTAS_NARRADOR'] },
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
 };
+/** Coleções que ficam inteiras na abertura, mas em colunas: o nome de cada campo entra uma vez só, e a primeira tela fica mais leve. */
+const EM_COLUNAS = ['JUJUTSU_CATALOG', 'BESTIARY_CATALOG_60', 'CULTURE_EVENTS', 'UNIVERSAL_POWERS_4', 'CULTURE_MILESTONES', 'RELIC_CHRONICLES_40'];
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 // O jornal e os cartazes são a especificação do motor (modelos com {bando}, formato dos dados): o jogador lê as notícias, não a receita.
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/, /^mundo\/doze-universos/, /^ilhas\/mapa-e-ilhas/, /^sagas\//, /^bando\//];
@@ -252,6 +254,10 @@ export function separar({ colecoes, lore }) {
       abertura.colecoes[col] = [];
     }
     if (regra.lore) { p.lore = lore; abertura.lore = {}; }
+  }
+  for (const col of EM_COLUNAS) {
+    abertura.colunas[col] = emColunas(col, colecoes[col], []);
+    delete abertura.colecoes[col];
   }
   return { abertura, pacotes };
 }
