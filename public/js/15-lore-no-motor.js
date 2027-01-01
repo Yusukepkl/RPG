@@ -908,10 +908,7 @@
     };
   }
 
-  // ---------------------------------------------------------------------------
-  // 9. MOLDES DE SAGA (CODEX_MOLDES_SAGA, pacote 'mundo') -> diretor da campanha sem fim (0.22.0)
-  // Só leitura: não escolhe saga nem mexe no save. Quem escolhe é o diretor, pelo estado do mundo.
-  // ---------------------------------------------------------------------------
+  // 9. Moldes de saga (CODEX_MOLDES_SAGA, pacote mundo), para o diretor da 0.22.0. Só leitura.
 
   function copiaMolde(m) {
     return m ? Object.assign({}, m, { stages: (m.stages || []).slice(), links: (m.links || []).slice() }) : null;
@@ -924,12 +921,7 @@
     return copiaMolde(map[key] || null);
   }
 
-  /**
-   * Moldes de saga, com filtro opcional.
-   * @param {{cultura?: string, mar?: string, gatilho?: string, geral?: boolean}} [filtro]
-   *   cultura: nome ou começo do nome da cultura ("Corsários"), ou "geral"; mar: nome do mar; gatilho: fama,
-   *   dívida, rival, facção, mistério, ferida ou mar; geral: true junta os moldes gerais aos da cultura pedida.
-   */
+  /** filtro: {cultura, mar, gatilho, geral}; geral: true junta os moldes gerais aos da cultura. */
   function sagaTemplates(filtro) {
     const f = filtro || {};
     const { list } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
@@ -948,10 +940,7 @@
     }).map(copiaMolde);
   }
 
-  // ---------------------------------------------------------------------------
-  // 10. BANDO (CODEX_BANDO, pacote 'mundo'): falas dos sonhos, passados por cultura e falas por classe.
-  // Só leitura, para o motor do bando (Vida a bordo, módulo 11) ler depois. {n} é o nome de quem fala.
-  // ---------------------------------------------------------------------------
+  // 10. Bando (CODEX_BANDO, pacote mundo): sonhos, passados e falas por classe. {n} = quem fala. Só leitura.
 
   const MOMENTOS_DE_CLASSE = Object.freeze({
     chegada: 'chegada ao porto', antesLuta: 'antes da luta', depoisLuta: 'depois da luta', ferido: 'ferido',
@@ -963,10 +952,7 @@
     return indexOf('CODEX_BANDO', 'bndLen', 'bndById').list.filter(x => x && x.kind === kind);
   }
 
-  /**
-   * Falas de um sonho: fogueira (6), ajuda (4) e os três fins. cultura fica para quando o códex tiver falas próprias
-   * de uma cultura; hoje as falas servem a todas.
-   */
+  /** Falas de um sonho (fogueira, ajuda, fins). Hoje as falas servem a toda cultura. */
   function crewDreamLines(dreamId, cultura) {
     const id = norm(dreamId);
     const s = bandoDe('sonho').find(x => norm(x.dream) === id);
@@ -974,7 +960,7 @@
     return { dream: s.dream, of: s.of, label: s.label, culture: cultura || null, fire: s.fire.slice(), help: s.help.slice(), end: Object.assign({}, s.end) };
   }
 
-  /** Passados de uma cultura (nome ou começo do nome), ou todos. Cada um: três partes e um custo. */
+  /** Passados de uma cultura, ou todos: três partes e um custo. */
   function crewBackstories(cultura) {
     const c = norm(cultura);
     return bandoDe('passado')
@@ -982,7 +968,7 @@
       .map(p => ({ id: p.id, culture: p.culture, label: p.label, parts: p.parts.slice(), cost: p.cost }));
   }
 
-  /** Falas de uma classe. Com momento (chave ou nome, ex.: 'antesLuta' ou 'antes da luta'), a fala dele; sem, todas. */
+  /** Falas de uma classe; com momento (chave ou nome), só a dele. */
   function crewClassLines(classId, momento) {
     const c = bandoDe('classe').find(x => norm(x.classId) === norm(classId));
     if (!c) return null;
@@ -992,18 +978,11 @@
     return key ? c.lines[key] || null : null;
   }
 
-  // ---------------------------------------------------------------------------
-  // 11. CARTAS DO NARRADOR (CODEX_CARTAS_NARRADOR, pacote 'lore') -> pedido do narrador por IA (0.23.0)
-  // Até 8 cartas de até 220 letras, só texto público. Só leitura.
-  // ---------------------------------------------------------------------------
+  // 11. Cartas do narrador (CODEX_CARTAS_NARRADOR, pacote lore), para o pedido da 0.23.0. Só leitura.
 
   const MAX_CARTAS = 8;
 
-  /**
-   * Cartas do códex para a cena, na ordem: ilha, pessoas da cena, facções, cultura, mar. No máximo 8.
-   * @param {{ilha?: string, faccoes?: string[], pessoas?: string[], cultura?: string, mar?: string}} cena
-   *   ilha: código (EB-008); faccoes e pessoas: ids do códex (faccoes aceita também o nome); cultura: nome ou slug; mar: nome.
-   */
+  /** Até 8 cartas, na ordem ilha, pessoas, facções (id ou nome), cultura (nome ou slug), mar. */
   function narratorCardsFor(cena) {
     const c = cena || {};
     const { list, map } = indexOf('CODEX_CARTAS_NARRADOR', 'crtLen', 'crtById');
