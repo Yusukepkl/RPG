@@ -8395,7 +8395,7 @@
     if (wants.length) arcsFreeCrew().forEach(m => { m.stamina = clamp((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) - PROVISION_RULES.stamina, 0, 100); });
     // Ferido em alto-mar gasta remédio; sem remédio, o bando assiste.
     const ill = onOwnDeck() && livingDay() % PROVISION_RULES.dose === 0 && (state.injuries || []).some(i => i && !i.permanent && (i.target === 'Capitão' || state.crew.some(m => m.name === i.target)));
-    if (ill && !useMedicine()) { moodMove('morale', -1); crewTell('sem-remedio', 'O curativo de hoje é o de ontem, virado do avesso. Acabou o remédio.'); }
+    if (ill && !useMedicine()) { moodMove('morale', -1); if (!(crewLifeState().tell || []).some(t => t.key === 'sem-remedio' && livingDay() - t.day < 12)) crewTell('sem-remedio', ['O curativo de hoje é o de ontem, virado do avesso. Acabou o remédio.', 'A caixa de remédio abre vazia, e mesmo assim alguém passa a mão no fundo.', 'Fervem a mesma atadura outra vez. Remédio, só em terra.'][npcHash32('remedio|' + livingDay()) % 3]); }
     if (v.voyage.crewFatigue >= R.tiredAt) moodMove('morale', -R.tired);
     if (food >= R.fedAt && v.voyage.crewFatigue < R.tiredAt && mood.morale < R.calmTo) moodMove('morale', 1);
     // Barriga cheia e navio em paz desfazem, devagar, a birra com o capitão.
@@ -10686,7 +10686,8 @@
         : t.game === 'cartas' ? [op('mesa', 'cartas-pagar', 'mesa', 'pagar', Object.assign({ label: `Pagar para ver as cartas de ${t.a}`, prioridade: 'Quem fala demais costuma esconder pouco', risco: 'Ser verdade', outcome: `${cap} empurra as moedas para o meio.` }, o)), op('mesa', 'cartas-subir', 'mesa', 'subir', Object.assign({ label: `Dobrar a aposta contra ${t.a}`, prioridade: 'Fazer o outro largar', risco: 'Perder o dobro', outcome: `${cap} dobra a aposta sem olhar as cartas.` }, o)), op('mesa', 'cartas-largar', 'mesa', 'largar', Object.assign({ label: 'Largar as cartas', prioridade: 'Perder pouco', risco: 'Nunca saber', outcome: `${cap} fecha as cartas na mesa.` }, o))]
           : [op('mesa', 'aposta-a', 'mesa', 'a', Object.assign({ label: `Apostar em ${t.a}`, prioridade: 'Ler a luta antes dela', risco: 'Ter olhado para a pessoa errada', outcome: `${cap} põe as moedas na mão de quem recolhe.` }, o)), op('mesa', 'aposta-b', 'mesa', 'b', Object.assign({ label: `Apostar em ${t.b}`, prioridade: 'Ler a luta antes dela', risco: 'Ter olhado para a pessoa errada', outcome: `${cap} põe as moedas na mão de quem recolhe.` }, o))]);
     }
-    return urgent.concat(groups.length ? groups[(Number(scene) || 0) % groups.length] : []);
+    // `press`: não espera; ninguém puxa conversa por cima disto.
+    return urgent.map(o => Object.assign(o, { press: true })).concat(groups.length ? groups[(Number(scene) || 0) % groups.length] : []);
   }
 
   /** Uma escolha do porto ou do mar pedida na cena. Devolve frases (`lines`), nota e, se virou luta, quem está na frente. */
@@ -11398,6 +11399,178 @@
     return rumorBy(rec.id, rec.name);
   }
 
+  // ---- Conversa de verdade (ADR 0035). Regras e falas: TALK_RULES, TALK_LINES e TALK_GOALS (02). ----
+  // enginesV6.npcWorld.talk = { id, crew, topic, x, mystery, scene, open, used, warm, say, answer }; talkSeen guarda a cena de cada
+  // assunto e de cada pessoa. Os dois são opcionais: save antigo começa sem conversa.
+
+  function talkPerson(id, crew) {
+    return crew ? (state.crew || []).find(m => m && String(m.id) === String(id)) || null : findKnownNpc(id);
+  }
+
+  /** Jeito de responder: 0 bom humor, 1 poucas palavras, 2 quem faz conta. Mágoa fecha a boca; amizade abre. */
+  function talkVoice(p) {
+    const score = Number(p.relationScore) || 0;
+    if (score < 0) return 1;
+    if (score >= 2) return 0;
+    return TALK_RULES.sharp.includes(npcProfessionIdOf(p)) ? 2 : npcHash32('jeito|' + p.id) % 3;
+  }
+
+  /** Assuntos que esta pessoa tem agora, do mais urgente ao mais solto, cada um com o dado vivo que entra na fala. */
+  function talkTopics(p, crew, scene, mystery) {
+    const first = [], rest = [];
+    const add = (list, id, x) => { if (x) list.push({ id, x: String(x) }); };
+    if (crew) {
+      const trip = ensureState().voyage.active;
+      const short = trip && Number(trip.water) < 30 ? 'A água tá no fundo do barril.' : Number(state.meta.supplies) < 30 ? 'A comida tá no fim.'
+        : hasOwnShip(state) && Number(state.meta.hull) < 50 ? 'O casco tá bebendo água pela emenda.' : '';
+      add(first, 'aperto', short);
+      if ((state.injuries || []).some(i => i && /^capit/i.test(String(i.target || '')))) add(first, 'ferida', '-');
+      if (trip) add(rest, 'rumo', trip.toName || (islandByCode(trip.toLocId) || {}).name);
+      add(rest, 'noite', dayPartOf(UVP_CLOCK.getMinute()).id === 'noite' ? '-' : '');
+    } else if (p.ageGroup === 'crianca') add(rest, 'crianca', '-');
+    else if ((Number(p.relationScore) || 0) <= -2) add(first, 'magoa', '-');
+    else {
+      const isl = state.currentIsland || {};
+      const deed = (ensureLiving().islandLog[state.islandCode] || []).find(e => e.by === 'bando' && livingDay() - e.day <= 30);
+      const bounty = playerTotalBounty();
+      const step = mystery && window.UVP_MYSTERY_ENGINE.nextStep(mystery.id);
+      add(first, 'bando', deed && deed.text);
+      if ((Number(p.relationScore) || 0) >= 2) add(first, 'amizade', '-');
+      add(rest, 'problema', isl.currentConflict);
+      add(rest, 'misterio', step && step.clue && String(mystery.title).replace(/[.]+$/, ''));
+      add(rest, 'cartaz', bounty > 0 && bounty.toLocaleString('pt-BR') + ' B$');
+      const goal = p.goal && TALK_GOALS[p.goal.id];
+      add(rest, 'meta', goal && goal[npcHash32(p.id + '|' + p.goal.startDay) % goal.length]);
+      add(rest, 'chegada', String(isl.background || '').split(/(?<=[.!?]) (?=[A-ZÀ-Ú])/).pop());
+      add(rest, 'boato', isl.rumorHook);
+    }
+    const order = t => npcHash32(livingSeed() + '|' + scene + '|' + t.id);
+    return first.concat(rest.sort((a, b) => order(a) - order(b)));
+  }
+
+  /** O primeiro assunto descansado desta pessoa, ou null. O que é da ilha (x) conta uma vez só. */
+  function freshTopic(p, crew, scene, mystery) {
+    const seen = ensureNpcWorld().talkSeen || {};
+    const rested = (key, rest) => !(key in seen) || scene - seen[key] >= rest;
+    return talkTopics(p, crew, scene, mystery).find(t => rested('t|' + t.id, TALK_RULES.topicRest) && (t.x === '-' || t.id === 'aperto' || t.id === 'rumo' || !(talkKey(t) in seen))) || null;
+  }
+  const talkKey = t => 'x|' + npcHash32(t.id + t.x).toString(36);
+
+  /**
+   * Alguém puxa conversa com o capitão. Chamada pela cena; a mesma cena devolve a mesma conversa.
+   * @param {number} scene
+   * @param {{ids?: string[], crewId?: string, mystery?: {id: string, title: string}|null, asked?: boolean}} who `ids`: gente presente, em ordem;
+   *   `asked`: foi o capitão quem chamou, então não espera o intervalo.
+   * @returns {object|null} a conversa (talkView) ou null
+   */
+  function openTalk(scene, who) {
+    const w = ensureNpcWorld();
+    if (!w || !npcDataReady()) return null;
+    if (w.talk && w.talk.scene === scene) return talkView(scene);
+    if (!who.asked && scene - (w.talk ? w.talk.scene : 0) < TALK_RULES.gap) return null;
+    const seen = w.talkSeen || {};
+    const ready = (id) => who.asked || !(('p|' + id) in seen) || scene - seen['p|' + id] >= TALK_RULES.personRest;
+    const list = (who.ids || []).map(id => ({ id, crew: false })).concat(who.crewId ? [{ id: who.crewId, crew: true }] : []);
+    for (const c of list) {
+      const p = talkPerson(c.id, c.crew);
+      if (!p || !ready(p.id) || (!c.crew && !npcLives(p))) continue;
+      const t = freshTopic(p, c.crew, scene, who.mystery);
+      if (!t) continue;
+      runTx('Conversa com ' + p.name, ['UVP_NPC_ENGINE'], () => {
+        w.talk = { id: p.id, crew: c.crew, topic: t.id, x: t.x, asked: Boolean(who.asked), mystery: t.id === 'misterio' ? who.mystery.id : null, scene, open: true, used: [], warm: false, say: '', answer: '' };
+        Object.assign(seen, { ['p|' + p.id]: scene, ['t|' + t.id]: scene, [talkKey(t)]: scene });
+        w.talkSeen = Object.fromEntries(Object.entries(seen).sort((a, b) => b[1] - a[1]).slice(0, TALK_RULES.seenKept));
+        return { ok: true };
+      });
+      return talkView(scene);
+    }
+    return null;
+  }
+
+  /** Troca os lugares vazios de uma fala pelo que é verdade agora. */
+  function talkFill(text, t, p) {
+    const isl = state.currentIsland || {};
+    const rules = String(isl.authority || '');
+    const rep = islandReputation(state.islandCode);
+    const fama = rep >= 10 ? 'gostaram' : rep <= -10 ? 'ninguém perdoou' : 'ainda tão decidindo';
+    const g = p.goal && NPC_GOALS[p.goal.id] ? (Number(p.goal.progress) || 0) / NPC_GOALS[p.goal.id].steps : 0;
+    const map = {
+      x: t.x, cap: captainDisplayName(), ilha: isl.name || 'aqui', fama, Fama: fama.charAt(0).toUpperCase() + fama.slice(1),
+      manda: /[.!]$/.test(rules) ? rules : /marinha/i.test(rules) ? 'Quem manda é a Marinha, e a Marinha não explica.' : 'Manda quem grita mais alto.',
+      falta: g >= 0.66 ? 'Falta pouco.' : g >= 0.33 ? 'Tô na metade.' : 'Mal comecei.'
+    };
+    return text.replace(/\{(\w+)\}/g, (all, k) => (k in map ? map[k] : all));
+  }
+
+  /** A conversa desta cena, pronta para contar: só leitura. */
+  function talkView(scene) {
+    const w = ensureNpcWorld();
+    const t = w && w.talk;
+    const p = t && t.scene === scene ? talkPerson(t.id, t.crew) : null;
+    if (!p || !TALK_LINES[t.topic]) return null;
+    const def = TALK_LINES[t.topic];
+    return {
+      id: p.id, name: p.name, crew: t.crew, topic: t.topic, asked: Boolean(t.asked), open: t.open, say: t.say, answer: t.answer,
+      lines: t.used.length ? [] : def.open.map(l => talkFill(l, t, p)),
+      replies: t.open ? def.re.filter(r => !t.used.includes(r.id)).map(r => ({ id: r.id, fx: r.fx, say: r.say, cost: TALK_RULES.effects[r.fx] })) : []
+    };
+  }
+
+  /** O capitão responde. A pessoa reage do jeito dela, e o que muda é pequeno e de verdade. */
+  function replyTalk(scene, replyId, say) {
+    const w = ensureNpcWorld();
+    const t = w && w.talk;
+    const p = t && t.open ? talkPerson(t.id, t.crew) : null;
+    const re = p && TALK_LINES[t.topic] && TALK_LINES[t.topic].re.find(r => r.id === replyId && !t.used.includes(r.id));
+    if (!re) return { ok: false, msg: 'A conversa já acabou.' };
+    const blocked = playerGate('talk');
+    if (blocked) return blocked;
+    const fx = TALK_RULES.effects[re.fx];
+    return runTx('Resposta a ' + p.name, ['UVP_NPC_ENGINE'], () => {
+      const notes = [];
+      let extra = '';
+      const line = re.say.includes(say) ? say : re.say[0];
+      if (fx.supplies) state.meta.supplies = Math.max(0, Number(state.meta.supplies) - fx.supplies);
+      if (fx.favor) logSocialEvent({ kind: 'favor', actorId: p.id, locationId: state.islandCode, witnessed: true, weight: fx.favor, note: 'Ajudou ' + p.name + ' com o problema da ilha.' });
+      else if (fx.relation && !(fx.relation > 0 && t.warm)) adjustNpcRelation(p.id, fx.relation, 'Conversa no dia ' + livingDay() + ': "' + line + '"');
+      if (fx.relation > 0) t.warm = true;
+      if (fx.relation) notes.push('Relação com ' + p.name + ': ' + p.relation + '.');
+      if (fx.goal && p.goal && NPC_GOALS[p.goal.id]) {
+        p.goal.progress = Math.min(NPC_GOALS[p.goal.id].steps - 1, (Number(p.goal.progress) || 0) + fx.goal);
+        notes.push(p.name + ' ficou mais perto do que quer: ' + NPC_GOALS[p.goal.id].label.toLowerCase() + '.');
+      }
+      if (fx.clue) {
+        const step = window.UVP_MYSTERY_ENGINE.nextStep(t.mystery);
+        const r = step && step.clue ? window.UVP_CAUSALITY_ENGINE.executeSecretDiscovery({ mysId: t.mystery, clueText: step.clue, source: p.name }) : null;
+        extra = r && r.ok ? ' ' + step.clue : ' Mas você já sabe mais do que eu.';
+        if (r && r.ok) notes.push('Pista ' + Math.min(step.need, step.step + 1) + ' de ' + step.need + ' sobre "' + t.x + '".');
+      }
+      if (fx.rumor) {
+        const r = rumorFrom(p.id);
+        extra = r.ok ? ' Procura por ' + r.npc.name + '.' : ' ...Não, esse já foi embora. Esquece.';
+        if (r.ok) notes.push('Boato novo no dossiê: ' + r.npc.name + '.');
+      }
+      if (fx.morale && state.crewMorale) {
+        state.crewMorale.morale = clamp(Number(state.crewMorale.morale) + fx.morale, 0, 100);
+        notes.push(fx.morale > 0 ? 'O bando respira melhor.' : 'O clima a bordo piora um pouco.');
+      }
+      if (fx.affinity) touchCrewRelation(captainDisplayName(), p.name, fx.affinity > 0 ? { affinity: fx.affinity, note: 'Conversou com o capitão.' } : { tension: -fx.affinity, note: 'Ouviu uma resposta atravessada do capitão.' });
+      t.used.push(re.id);
+      t.scene = scene;
+      t.say = line;
+      t.answer = talkFill(re.a[t.crew ? npcHash32('jeito|' + p.id) % 3 : fx.ends ? Math.max(1, talkVoice(p)) : talkVoice(p)], t, p) + extra;
+      t.open = !fx.ends && t.used.length < TALK_RULES.turns;
+      return { ok: true, hours: fx.hours || undefined, note: notes.join(' ') };
+    });
+  }
+
+  /** Quem ali tem assunto para o capitão puxar: a pessoa, ou null. Só leitura. */
+  function talkReady(ids, scene, mystery) {
+    const w = ensureNpcWorld();
+    if (!w || !npcDataReady()) return null;
+    return (ids || []).map(id => findKnownNpc(id)).find(p => p && npcLives(p) && freshTopic(p, false, scene, mystery)) || null;
+  }
+
   /** Uma rodada paga na taverna: alguém de lá fala de um nome da região. */
   function tavernRound() {
     return rumorBy('taverna|' + (state.islandCode || ''), 'Uma mesa de taverna');
@@ -11745,6 +11918,10 @@
     recordRareAppearance,
     applyDeedToRelation,
     rumorFrom,
+    openTalk,
+    talkView,
+    replyTalk,
+    talkReady,
     tavernRound,
     evacuate: evacuateKnown,
     sceneTick: peopleSceneTick,
@@ -17003,7 +17180,7 @@
     v.director.sceneCountSynced = Number(sceneNumber || v.director.sceneCountSynced + 1);
     const rec = recordBeat(beat, delta);
     // Log minor local awareness on significant social choice (somente com NPC vivo e sem duplicar engineAction.social)
-    const alreadyLoggedSocial = Boolean(meta && meta.engineAction && meta.engineAction.type === 'social');
+    const alreadyLoggedSocial = Boolean(meta && meta.engineAction && ['social', 'talk'].includes(meta.engineAction.type));
     if (beat === 'politica' && !alreadyLoggedSocial) {
       const deadMap = (typeof state !== 'undefined' && state && state.txInfra && state.txInfra.deadActors) || {};
       // Só vale para quem está na ilha: um favor não chega a quem não o viu.

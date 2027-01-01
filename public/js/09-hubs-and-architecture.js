@@ -306,7 +306,7 @@
     // A ilha pelo que se vê (guia do narrador): sem "tensão x/100" nem porcentagem de estrago.
     // Clima e ferimentos já estão na abertura da cena; aqui entra só o humor da ilha.
     // Na crise e na fuga dos arcos a cena já é toda sobre a ilha; no mar, a ilha ficou para trás.
-    const onIsland = !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive);
+    const onIsland = ambientRoom(s) && !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive);
     const say = list => window.UVP_NARRATIVE_ENGINE.freshLine(list, s.id);
     const envBits = !onIsland ? [] : [
       brief.tension >= 60 ? say([
@@ -322,11 +322,7 @@
         : brief.destructionLevel > 0 ? say(['Ainda tem tábua nova remendando parede velha pela rua do porto.', 'Um pedreiro assobia em cima do que sobrou de um muro.', 'Tem cal fresca numa parede só, e todo mundo sabe por quê.']) : ''
     ].filter(Boolean);
     if (envBits.length) {
-      s.paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'A ilha',
-        text: envBits.join(' ')
-      });
+      addAmbient(s, 'A ilha', envBits.join(' '));
     }
     // Record physical witness in captainKnowledge
     const sig = hashText('scene|' + (s.id || 0) + '|' + brief.islandName);
@@ -351,7 +347,7 @@
     // Só quem ainda não apareceu na cena; o mesmo nome duas vezes vira repetição.
     const alreadyNamed = s.paragraphs.map(p => String(p && p.text || '')).join(' ');
     const others = brief.localNpcs.filter(nm => nm && !alreadyNamed.includes(nm) && !(s.combatState && s.combatState.enemy === nm)).slice(0, 2);
-    if (others.length && !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive)) {
+    if (others.length && ambientRoom(s) && !s.arcMoment && !s.closeUp && !(s.liveContext && s.liveContext.voyageActive)) {
       const who = others.join(' e ');
       const many = others.length > 1;
       const seen = window.UVP_NARRATIVE_ENGINE.freshLine([
@@ -359,7 +355,7 @@
         { key: 'na-ilha-2', text: `Na taverna, ${many ? 'as cadeiras' : 'a cadeira'} de ${who} ainda ${many ? 'tão quentes' : 'tá quente'}.` },
         { key: 'na-ilha-3', text: `${who} ${many ? 'compraram' : 'comprou'} corda e fósforo hoje, e não ${many ? 'disseram' : 'disse'} para quê.` }
       ], s.id);
-      if (seen) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Na ilha', text: seen });
+      if (seen) addAmbient(s, 'Na ilha', seen);
     }
     // Overdue promises echo
     if (brief.overduePromises.length && !s.arcMoment && !s.closeUp) {
@@ -961,10 +957,10 @@
     const atSea = Boolean(s.liveContext && s.liveContext.voyageActive);
     const N = window.UVP_NARRATIVE_ENGINE;
     // Notícia do mar não é obrigação de toda cena, e nenhuma volta antes de o porto ter tempo de esquecer.
-    if (!s.arcMoment && !s.closeUp && N.freshLine([{ key: 'ritmo-mundo', text: 'mundo' }], s.id, { rest: 4 })) {
+    if (ambientRoom(s) && !s.arcMoment && !s.closeUp && N.freshLine([{ key: 'ritmo-mundo', text: 'mundo' }], s.id, { rest: 4 })) {
       const news = N.freshLine(notes.filter(n => placeFits(n.text, { atSea, ship: hasOwnShip() })), s.id, { rest: 30 })
         || (atSea ? '' : N.mysteryTalk(turn(b.openMysteries)[0], s.id));
-      if (news) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: news });
+      if (news) addAmbient(s, 'Notícia do mar', news);
     }
     s._v3Enriched = true;
     return s;

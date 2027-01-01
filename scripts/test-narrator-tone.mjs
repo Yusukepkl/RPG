@@ -66,10 +66,11 @@ t('NT-02: fala de tripulante pela classe, sem "Iniciativa própria" e sem númer
   const r = bootGameInIsolatedVm(html);
   const out = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
     const classes = ['combatente', 'artilheiro', 'navegador', 'inventor', 'carpinteiro', 'cozinheiro', 'medico', 'timoneiro', 'vigia', 'musico', 'especialista'];
+    // A voz do ofício entra em cena sim, cena não, e espera quando alguém puxa conversa (ADR 0035).
     return classes.map((classId, i) => {
       const cls = CREW_CLASSES.find(c => c.id === classId);
       const side = { id: 'side-' + i, name: 'Tripulante ' + i, role: cls.label + '/' + cls.subclasses[0], classId, subclass: cls.subclasses[0] };
-      const sc = window.UVP_NARRATIVE_ENGINE.generateScene({ sceneNumber: i + 1, worldDay: 1, label: 'Olhar o porto', outcome: 'O bando desce.', state, cap: 'Rui', sideCrew: side, snap: {} });
+      const sc = window.UVP_NARRATIVE_ENGINE.generateScene({ sceneNumber: 2 * i + 2, worldDay: 1, label: 'Olhar o porto', outcome: 'O bando desce.', state, cap: 'Rui', sideCrew: side, snap: {} });
       return sc.paragraphs.find(p => p.speaker.startsWith(side.name));
     });
   })()`, r.sandbox)));

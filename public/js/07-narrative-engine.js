@@ -362,6 +362,13 @@ function sceneIllustrationCast(scene) {
   return [...people, ...things].slice(0, 6);
 }
 
+/** Ainda cabe um parágrafo de ambiente nesta cena? (generateScene diz quantos sobraram; cena sem a conta aceita.) */
+function ambientRoom(scene) { return scene.ambientLeft === undefined || scene.ambientLeft > 0; }
+function addAmbient(scene, emotion, text) {
+  scene.paragraphs.push({ speaker: 'Narrador', emotion, text });
+  if (scene.ambientLeft !== undefined) scene.ambientLeft -= 1;
+}
+
 function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   return `
     <div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-950/90 border border-slate-800/90">
@@ -414,8 +421,88 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     investigate: ["Ouvido aberto e boca fechada.", "Alguém aqui sabe mais do que diz.", "Devagar. O cais fala sozinho se a gente deixar.", "Paga a bebida e espera. Quem quer contar, conta.", "Repara em quem parou de falar quando a gente entrou.", "Uma pergunta por vez. E a mais importante por último."],
     nautical: ["Amarra tudo antes da próxima maré.", "Olho no casco e no céu.", "Vento bom não espera ninguém.", "Nó duplo. O mar testa o simples.", "Quem não tá remando, tá bombeando.", "Se ranger de novo, me chama. Mesmo dormindo.", "Come antes de cansar. Depois é tarde.", "Céu desse jeito não promete nada."],
     diplomatic: ["Eu falo primeiro. Vocês olham as mãos deles.", "Palavra dada vale aqui. Vamos ver a deles.", "Escuta antes de responder.", "Ninguém senta de costas pra porta.", "Se sorrirem demais, a conta vem depois.", "Oferece pouco e olha pra cara deles."],
-    bold: ["Solta as amarras.", "Bora ver o que tem do outro lado.", "Se fosse fácil, já tinha alguém lá.", "Um passo de cada vez, mas pra frente.", "Alguém tem que ir primeiro.", "Dá pra voltar depois. Agora, não."]
+    bold: ["Solta as amarras.", "Bora ver o que tem do outro lado.", "Se fosse fácil, já tinha alguém lá.", "Um passo de cada vez, mas pra frente.", "Alguém tem que ir primeiro.", "Dá pra voltar depois. Agora, não.", "Se alguém perguntar, a gente sempre esteve aqui.", "Gostei deste lugar. Isso costuma dar problema.", "Primeiro a gente olha. Depois a gente se mete.", "Anda. O dia não vai esperar a gente decidir."]
   };
+
+  /** O que o capitão diz depende do que ele acabou de fazer; sem fala própria, vale o tom da cena (CAP_VOICES). */
+  const CAP_BY_ACTION = {
+    talk: ["Esse lugar é de alguém?", "Você parece que conhece isto aqui.", "Tem um minuto? Eu não mordo.", "Dia comprido?"],
+    rest_respiro: ["Hoje ninguém é herói. Hoje a gente dorme.", "Botas fora. O problema de amanhã não sabe onde a gente tá.", "Quem acordar primeiro faz o café.", "Troca esse pano antes que eu veja.", "Senta. Isso também é ordem."],
+    voyage_day: ["Mantém a proa. O resto é paciência.", "Mais um risco no mastro.", "Se o vento ajudar, a gente agradece. Se não ajudar, rema.", "Alguém conta uma história. Nova, de preferência.", "Água primeiro para quem tá no leme."],
+    set_sail: ["Solta a corda. Já ficamos tempo demais.", "Quem esqueceu alguma coisa, esqueceu.", "Olha bem para esse cais. Talvez demore.", "Vela em cima. Agora é com o mar."],
+    clue: ["Duas pessoas contaram a mesma mentira. Quem ensinou?", "Isso não combina com o que disseram ontem.", "Guarda esse nome. Ele vai voltar.", "Ninguém esconde o que não tem valor."],
+    seek_companion: ["Não quero o mais forte. Quero quem fica.", "Repara em quem ajuda sem olhar em volta.", "Pergunta pelo ofício. O resto a gente descobre no mar."],
+    recruit: ["Não prometo ouro. Prometo que ninguém fica para trás.", "Pensa bem. Depois do cais não tem ponte.", "A comida é ruim, e a companhia melhora."],
+    provisions: ["Conta os barris de novo, na frente do vendedor.", "Limão também. Ninguém gosta, todo mundo precisa.", "Se a farinha mexer sozinha, devolve."],
+    train_power: ["De novo.", "Errei de um jeito diferente. Já é alguma coisa.", "Dói no lugar certo. Mais uma."],
+    visit_place: ["Vamos pela rua que ninguém recomenda.", "Devagar. Quero ver como vivem aqui.", "Se a gente se perder, pelo menos conhece a ilha."],
+    explore_part: ["Lanterna baixa. Ninguém anda na frente de ninguém.", "Marca o caminho de volta antes de ir.", "Se fizer barulho e não for a gente, para."]
+  };
+  ['repair_ship', 'buy_nav_gear', 'buy_boat'].forEach(k => { CAP_BY_ACTION[k] = ["Pechincha com educação. A gente ainda precisa deste porto.", "Quanto custa de verdade?", "Pago o justo. O susto eu não pago.", "Testa antes. O mar não aceita troca."]; });
+
+  /** O bando reage ao que acabou de acontecer ou ao que aperta agora (reactionOf). */
+  const CREW_REACTIONS = {
+    vitoria: ["Ganhar cansa quase igual a perder. Mas a janta é melhor.", "Viu a cara deles? Eu vou contar isso errado por anos.", "Acabou? Ótimo. Alguém pisou no meu pé e eu quero saber quem foi.", "Recolhe o que é nosso e vamos, antes que apareça o irmão mais velho."],
+    derrota: ["A gente tá de pé. Hoje isso conta como vitória.", "Da próxima vez eu puxo você antes. Não me faz carregar de novo.", "Não fala nada. Come.", "Eu vi por onde ele abriu a guarda. Vi tarde, mas vi."],
+    fome: ["Ou a gente compra comida, ou eu começo a olhar torto para as botas.", "Contei os biscoitos. Não gostei do número.", "Hoje a sopa é mais ideia do que sopa."],
+    casco: ["Esse rangido não tava aí ontem.", "Tem água onde não devia ter. Pouca, por enquanto.", "Mais uma onda daquelas e a gente conhece o fundo."],
+    clima: ["Tem gente comendo de costas uma para a outra. Você devia ver isso.", "Ninguém reclama mais. É isso que me preocupa.", "O pessoal tá quieto do jeito errado."],
+    clue: ["Se for armadilha, pelo menos é uma armadilha interessante.", "Quem contou isso olhou para a porta duas vezes.", "Eu não gosto quando a história encaixa fácil demais."],
+    rest_respiro: ["Dormi de verdade. Tinha esquecido como era.", "Quem roncou ontem devia pagar imposto.", "Se for para acordar cedo, que seja pelo cheiro de comida."],
+    recruit: ["Mais uma boca. Tomara que traga duas mãos.", "Eu também cheguei sem saber onde guardar a mochila.", "Gostei. Não fala que eu gostei."],
+    set_sail: ["Deixei uma dívida pequena naquele porto. Bem pequena.", "Terra é boa, mas não sai do lugar.", "Sempre dá um aperto na hora de soltar a corda. Depois passa."],
+    train_power: ["Você faz isso parecer fácil, e depois cai sentado.", "Avisa antes, na próxima. Eu tava com a sopa na mão.", "Tá melhor que na semana passada. Não muito. Melhor."]
+  };
+
+  /** Gestos de quem conversa. {cap} = o capitão, {n} = a outra pessoa. */
+  const TALK_GESTURES = {
+    abre: ['{n} para o que está fazendo e chama com o queixo.', '{n} chega perto sem pressa, olha em volta e só então fala.', '{n} deixa {cap} passar, pensa melhor e vem atrás.', 'Alguém puxa a manga de {cap}. É {n}.', '{n} fala primeiro, como quem já vinha ensaiando.'],
+    pergunta: ['{cap} se encosta no que tem por perto e não tem pressa.', '{cap} baixa a voz para caber só entre os dois.', '{cap} afasta uma caixa do caminho e olha nos olhos de {n}.', '{cap} espera um carregador passar antes de falar.', '{cap} puxa um caixote e senta.'],
+    ajuda: ['{cap} já está dobrando a manga quando responde.', '{cap} larga a mochila no chão. A tarde muda de dono.', '{cap} pega a ponta mais pesada sem perguntar qual era.'],
+    atrito: ['{cap} responde sem parar de andar.', '{cap} nem se vira direito.', 'A resposta sai mais dura do que a pergunta pedia.', '{cap} ri pelo nariz.'],
+    bordo: ['{cap} abre espaço no banco, e {n} senta.', '{cap} passa a caneca antes de responder.', 'O barco range uma vez, e {cap} espera ele terminar.', '{cap} olha para {n} e guarda a carta no bolso.']
+  };
+  /** Depois destas ações a cena já é sobre outra pessoa: ninguém mais puxa conversa. */
+  /** Rumos que servem em qualquer porto. Vão para o fim da lista quando há coisa do lugar para decidir. */
+  const COMMON_CHOICES = ['Olhos no porto', 'Marinharia & Sobrevivência', 'Preparo & Sobrevivência', 'Exploração & Lendas', 'Aliança & Presença', 'Encontro'];
+  const TALK_WAITS = ['crew_act', 'recruit', 'culture_act', 'culture_event', 'rare_meet', 'straw_hat', 'crew_funeral', 'set_sail'];
+  const TALK_TONES = {
+    nada: ['pergunta', 'Ouvir a resposta'], laco: ['pergunta', 'Ganhar a confiança'], pista: ['pergunta', 'Ouvir o que não se conta'], nome: ['pergunta', 'Saber de alguém'],
+    ajuda: ['ajuda', 'Ajudar com as próprias mãos'], mao: ['ajuda', 'Ajudar no que essa pessoa quer'], atrito: ['atrito', 'Bater de frente'],
+    animo: ['bordo', 'Cuidar do bando'], escuta: ['bordo', 'Ouvir o bando'], azeda: ['atrito', 'Cortar o assunto']
+  };
+
+  /** Nome e ofício de quem fala. */
+  function talkSpeaker(talk) {
+    const m = talk.crew ? state.crew.find(x => String(x.id) === String(talk.id)) : null;
+    const who = m ? window.UVP_CREW_ENGINE.crewClassText(m) || m.role : sanitizeNarrativeOutput(window.UVP_NPC_ENGINE.presenceLabel(talk.id));
+    return who ? `${talk.name} (${who})` : talk.name;
+  }
+
+  /** As respostas do capitão, com as palavras dele no botão. */
+  function buildTalkOptions(talk, { cap, sceneNumber, fresh }) {
+    return talk.replies.map(re => {
+      const say = fresh(re.say, { always: true });
+      const [gesture, aim] = TALK_TONES[re.fx];
+      const c = re.cost;
+      return {
+        id: `opt-${sceneNumber}-fala-${re.id}`, label: `"${say}"`, rumo: `Conversa com ${talk.name}`, prioridade: aim,
+        risco: c.ends ? `${talk.name} não esquece, e a conversa acaba aí` : c.hours ? 'Trabalho de verdade, na frente de todo mundo' : 'Nenhum além do que for dito',
+        preco: c.hours ? `${c.hours} horas de trabalho${c.supplies ? ` e ${c.supplies}% dos suprimentos` : ''}` : 'Meia hora',
+        outcome: fresh(TALK_GESTURES[gesture].map(text => ({ key: text, text: text.replace(/\{cap\}/g, cap).replace(/\{n\}/g, talk.name) })), { always: true }),
+        engineAction: { type: 'talk', reply: re.id, say }
+      };
+    });
+  }
+
+  /** A situação a que o bando reage nesta cena: a briga que acabou, o que aperta, ou o que o capitão fez. */
+  function reactionOf(fight, actionType, ship) {
+    if (fight) return fight.result === 'vitoria' ? 'vitoria' : fight.result === 'derrota' ? 'derrota' : '';
+    if (Number(state.meta.supplies) < 30) return 'fome';
+    if (ship && Number(state.meta.hull) < 50) return 'casco';
+    if (state.crewMorale && state.crewMorale.morale < 35) return 'clima';
+    return CREW_REACTIONS[actionType] ? actionType : '';
+  }
 
   /**
    * Voz de cada função a bordo (guia do narrador, seção 6.1): assunto que puxa, jeito de abrir e
@@ -1507,7 +1594,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return partLabel ? `${partLabel} em ${where}` : where;
   }
 
-  function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap, fight }) {
+  function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap, fight, actionType }) {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
     const weather = state.meta.weather || 'Brisa salgada, névoa baixa';
@@ -1533,7 +1620,6 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const arcBoss = state.enginesV6.arc1 && state.enginesV6.arc1.antagonist;
     const foes = [arcBoss && !arcBoss.resolved && arcBoss.npcId, state.rivalCrew && state.rivalCrew.captainNpcId].filter(Boolean).map(id => String(id).toUpperCase());
     const favorable = liveNpcs.filter(n => !foes.includes(String(n.id).toUpperCase()));
-    const altNpc = favorable.length ? favorable[(sceneNumber + 1) % favorable.length] : null;
     // Um mistério por vez: o que já tem pista segue na frente; sem pista, a ilha escolhe sempre o mesmo.
     // (Antes trocava a cada cena, e a opção "Investigar" mudava de assunto toda hora.)
     const activeMystery = (() => {
@@ -1567,6 +1653,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const calm = !moment && !fightOn && !jail;
     const mourn = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.mourningView() : { waiting: null, mourning: null };
 
+    // Conversa: a que o capitão abriu ou respondeu nesta cena, ou a que alguém puxa agora (ADR 0035).
+    const turnOf = (list) => list.map((_, i) => list[(i + sceneNumber) % list.length]);
+    const talkIds = voyageActive ? [] : turnOf(favorable).map(n => n.id);
+    const bandOffers = calm && !bedridden && window.UVP_CREW_ENGINE && window.UVP_CRAFT_ENGINE ? window.UVP_CREW_ENGINE.sceneOffers(sceneNumber).concat(window.UVP_CRAFT_ENGINE.portOffers(sceneNumber)) : [];
+    const talk = !calm || !window.UVP_NPC_ENGINE ? null : window.UVP_NPC_ENGINE.talkView(sceneNumber)
+      || (fight || mourn.waiting || (arcsBeats && (arcsBeats.skipReport || arcsBeats.skipChoices || arcsBeats.skipOffer)) || bandOffers.some(o => o.press || o.first) || TALK_WAITS.includes(actionType) ? null : window.UVP_NPC_ENGINE.openTalk(sceneNumber, { ids: talkIds, crewId: sideCrew ? sideCrew.id : '', mystery: activeMystery }));
+
     const lbl = (label || '').toLowerCase();
     let tone = 'bold';
     if (lbl.includes('combate') || lbl.includes('soco') || lbl.includes('lâmina') || lbl.includes('espadachim') || lbl.includes('briga') || lbl.includes('armadilha') || lbl.includes('confronto')) {
@@ -1582,7 +1675,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
 
     const ending = fight && !fightOn ? FIGHT_END_VOICES[fight.result] : jail ? JAIL_VOICES : null;
-    const capLines = ending || CAP_VOICES[fightOn ? 'combat' : tone] || CAP_VOICES.bold;
+    const capLines = ending || (fightOn ? null : CAP_BY_ACTION[actionType]) || CAP_VOICES[fightOn ? 'combat' : fight || tone !== 'combat' ? tone : 'bold'] || CAP_VOICES.bold;
 
     // Imagem, movimento e pressão (guia, seção 3). Sem nós, hPa, porcentagem nem "Dia N".
     const pickOf = (arr) => arr[Math.abs(Number(sceneNumber) || 0) % arr.length];
@@ -1624,11 +1717,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const rough = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
       const skyLine = () => fresh(rough ? [{ key: 'virando-1', text: `Tempo virando sobre ${loc}.` }, { key: 'virando-2', text: `Em ${loc}, já tem gente pregando tábua na janela.` }]
         : [{ key: 'ceu-1', text: `${weather} sobre ${loc}.` }, { key: 'ceu-2', text: `${weather}, e ${loc} segue no próprio passo.` }, { key: 'ceu-3', text: `${weather}. No cais de ${loc}, a carga não para de chegar.` }], { always: !moved });
-      const scenery = turnLine || hazardLine || (!moved ? skyLine() : sceneNumber % 3 === 0 ? skyLine() : sceneNumber % 3 === 1 ? fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao) : '');
+      const scenery = talk && talk.say ? '' : turnLine || hazardLine || (!moved ? skyLine() : sceneNumber % 3 === 0 ? skyLine() : sceneNumber % 3 === 1 ? fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao) : '');
       openingText = moved ? [moved, scenery].filter(Boolean).join(' ') : [scenery, fresh(REGION_LINES[region])].filter(Boolean).join(' ');
     }
 
-    const capSpeech = moment ? pickOf(moment.captain) : fresh(capLines, { always: true });
+    const capSpeech = talk && talk.say ? talk.say : moment ? pickOf(moment.captain) : fresh(capLines, { always: true });
     const paragraphs = [
       {
         speaker: 'Narrador',
@@ -1641,6 +1734,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         text: `"${capSpeech}"`
       }
     ];
+
+    if (talk && talk.answer) paragraphs.push({ speaker: talkSpeaker(talk), emotion: talk.open ? 'Responde' : 'Encerra a conversa', text: `"${talk.answer}"` });
+    // Ambiente: no máximo dois parágrafos por cena, e nenhum no meio de uma conversa. Antes eram até sete, sem ligação entre si.
+    let extras = 0;
+    const room = () => !talk && extras < 2;
+    const ambient = (p) => { extras += 1; paragraphs.push(p); };
 
     // A última rodada fecha com a cena de como tudo acabou e do que ficou. A IA não troca este parágrafo.
     if (fight && !fightOn && fight.closing) paragraphs.push({ speaker: 'Narrador', emotion: 'Cena final', text: fight.closing });
@@ -1655,33 +1754,65 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       if (grief) paragraphs.push({ speaker: 'Narrador', emotion: 'Luto', text: grief });
     }
 
-    if (sideCrew && calm) {
-      // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
-      const sideClass = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.memberClass(sideCrew) : null;
+    // Alguém do bando fala: primeiro do que acabou de acontecer; se sobrar espaço, no fim, com a voz do ofício.
+    // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
+    const crewSays = (lines, rest, data) => {
+      // Sem fala descansada, a pessoa fica calada: melhor que repetir a de ontem.
+      const line = fresh(lines, { rest });
+      const role = window.UVP_CREW_ENGINE.crewClassText(sideCrew) || sideCrew.role;
+      if (line) ambient({ speaker: `${sideCrew.name} (${role})`, emotion: (data && data.emotion) || 'A bordo', text: `"${line}"` });
+      return Boolean(line);
+    };
+    const reacted = Boolean(sideCrew && calm && room() && crewSays(CREW_REACTIONS[reactionOf(fight, actionType, hasOwnShip(state))], 30, null));
+
+    // Consequência física real de ferimentos permanentes ativos (UVP_DIRECTOR_ENGINE.respectInjuries)
+    // O corpo lembra de vez em quando; a mesma ferida não abre toda cena.
+    if (activeInjuries.length > 0 && !fightOn && room() && fresh([{ key: 'ritmo-corpo', text: 'corpo' }], { rest: 5 })) {
+      ambient({
+        speaker: 'Narrador',
+        emotion: 'O corpo cobra',
+        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\(.*$/, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
+      });
+    }
+
+    if (activeDC && calm && room()) {
+      const dcTitle = sanitizeNarrativeOutput(activeDC.title);
+      const dcLine = fresh([
+        { key: 'mal-resolvida-1', text: `${dcTitle} ainda tá no ar. No cais, duas conversas param quando o bando passa.` },
+        { key: 'mal-resolvida-2', text: `Ninguém fala em voz alta, mas é de ${dcTitle} que estão falando.` },
+        { key: 'mal-resolvida-4', text: `${dcTitle}. Ninguém disse em voz alta, mas foi nisso que todo mundo pensou.` },
+        { key: 'mal-resolvida-3', text: `${dcTitle}: alguém escreveu isso a carvão no muro, e alguém tentou apagar.` }
+      ]);
+      if (dcLine) ambient({ speaker: 'Narrador', emotion: 'Coisa mal resolvida', text: dcLine });
+    }
+
+    if (calm && !skipReport && room()) {
+      // Cada manchete e cada boato chegam uma vez; o que o porto já leu não volta como novidade.
+      // E notícia não vem em toda cena: o correio também dorme.
+      const newsDay = Boolean(fresh([{ key: 'ritmo-noticia', text: 'noticia' }], { rest: 3 }));
+      const headline = !newsDay ? '' : fresh(((liveCtx && liveCtx.headlines) || []).slice(0, 4).map(h => sanitizeNarrativeOutput(h)), { once: true, inOrder: true });
+      const rumor = headline || !newsDay ? '' : fresh(window.UVP_LIVING_WORLD.rumorsHere().slice(0, 4).map(x => sanitizeNarrativeOutput(x && x.spreadVersion)), { once: true, inOrder: true });
+      if (headline) {
+        const lead = fresh(['A gazeta chega molhada no barco do correio:', 'A gaivota do jornal larga o rolo no meio da rua:', 'Alguém lê a gazeta em voz alta para quem não sabe ler:', 'Na porta da taverna, a primeira página já tá pregada:', 'O pássaro do correio pousa, larga o rolo e cobra na hora:', 'A gazeta é de anteontem, mas é a que tem:'], { always: true });
+        const aside = activeMystery && !voyageActive ? mysteryTalk(activeMystery.title, sceneNumber) : '';
+        ambient({ speaker: 'Narrador', emotion: 'Notícia do mar', text: `${lead} ${quoted(headline)}${aside ? ' ' + aside : ''}` });
+      } else if (rumor) {
+        const tail = fresh(['Quem conta já não lembra quem contou primeiro.', 'Na mesa do lado, a mesma história já tem outro final.', 'Metade do balcão acredita. A outra metade pagou para ouvir.']);
+        ambient({ speaker: 'Narrador', emotion: 'Boato', text: `${fresh(voyageActive ? ['De borda a borda, um pesqueiro grita o que ouviu:', 'Um barco que cruza a rota troca peixe por conversa:', 'Na garrafa que alguém pescou tinha um bilhete:'] : ['Entre os barris da orla, corre um boato:', 'A lavadeira conta para quem passa:', 'No balcão, uma história anda de copo em copo:', 'Um carregador jura que é verdade:'], { always: true })} ${quoted(rumor)}${tail ? ' ' + tail : ''}` });
+      }
+    }
+
+    if (sideCrew && calm && !reacted && sceneNumber % 2 === 0 && room()) {
+      const sideClass = window.UVP_CREW_ENGINE.memberClass(sideCrew);
       // A subclasse decide primeiro (Combatente/Atirador fala como atirador), depois a classe e a função escrita.
       const pData = (sideClass && sideClass.subclass && Object.values(CREW_PERSONAS).find(pp => pp.match.test(sideClass.subclass)))
         || (sideClass && Object.values(CREW_PERSONAS).find(pp => pp.classes.includes(sideClass.classId)))
         || Object.values(CREW_PERSONAS).find(pp => pp.match.test(String(sideCrew.role || '')));
-      const sideLabel = (window.UVP_CREW_ENGINE && window.UVP_CREW_ENGINE.crewClassText(sideCrew)) || sideCrew.role;
-      if (pData) {
-        // Sem fala descansada, a pessoa fica calada: melhor que repetir a de ontem.
-        const line = fresh(pData.dialogues, { rest: 14 });
-        if (line) paragraphs.push({
-          speaker: `${sideCrew.name} (${sideLabel})`,
-          emotion: pData.emotion || 'A bordo',
-          text: `"${line}"`
-        });
-      } else {
-        paragraphs.push({
-          speaker: `${sideCrew.name} (${sideLabel})`,
-          emotion: 'A bordo',
-          text: '"Fiquei com a vigia. Ninguém lá fora espera a gente descansar."'
-        });
-      }
+      if (pData) crewSays(pData.dialogues, 14, pData);
     }
 
     // Presença viva real de agentes do UVP_NPC_BRAIN (mortos são estritamente excluídos)
-    if (!voyageActive && leadNpc && calm) {
+    if (!voyageActive && leadNpc && calm && room()) {
       const repLine = () => fresh(REPUTATION_LINES[{ Proibida: 'proibida', Aliada: 'aliada' }[islandPosture(islandRep).posture] || (islandRep <= -10 ? 'ruim' : islandRep >= 10 ? 'boa' : 'neutra')]);
       const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
       const rec = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.findKnown(leadNpc.id) : null;
@@ -1696,52 +1827,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const seen = doing && introduce ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
       // Como a ilha recebe o bando volta de tempos em tempos, mesmo sem gente nova no cais.
       const welcome = seen ? repLine() : fresh([{ key: 'ritmo-recepcao', text: 'recepcao' }], { rest: 6 }) ? repLine() : '';
-      if (seen || welcome) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, welcome].filter(Boolean).join(' ') });
+      if (seen || welcome) ambient({ speaker: 'Narrador', emotion: 'No cais', text: [seen, welcome].filter(Boolean).join(' ') });
     }
 
     // O porto repara no corpo do capitão (raça), de vez em quando. As falas moram no códex de regras (RACES[].lines).
-    if (!voyageActive && calm) {
+    if (!voyageActive && calm && room()) {
       const notices = captainRace().lines.filter(l => !l.at || l.at.includes(region)).map(l => ({ key: 'raca|' + l.text, text: l.text.replace(/\{cap\}/g, cap) }));
       if (notices.length && fresh([{ key: 'ritmo-raca', text: 'raca' }], { rest: 7 })) {
         const notice = fresh(notices, { rest: 20 });
-        if (notice) paragraphs.push({ speaker: 'Narrador', emotion: 'Quem olha', text: notice });
-      }
-    }
-
-    // Consequência física real de ferimentos permanentes ativos (UVP_DIRECTOR_ENGINE.respectInjuries)
-    // O corpo lembra de vez em quando; a mesma ferida não abre toda cena.
-    if (activeInjuries.length > 0 && !fightOn && fresh([{ key: 'ritmo-corpo', text: 'corpo' }], { rest: 5 })) {
-      paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'O corpo cobra',
-        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\(.*$/, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
-      });
-    }
-
-    if (activeDC && calm) {
-      const dcTitle = sanitizeNarrativeOutput(activeDC.title);
-      const dcLine = fresh([
-        { key: 'mal-resolvida-1', text: `${dcTitle} ainda tá no ar. No cais, duas conversas param quando o bando passa.` },
-        { key: 'mal-resolvida-2', text: `Ninguém fala em voz alta, mas é de ${dcTitle} que estão falando.` },
-        { key: 'mal-resolvida-4', text: `${dcTitle}. Ninguém disse em voz alta, mas foi nisso que todo mundo pensou.` },
-        { key: 'mal-resolvida-3', text: `${dcTitle}: alguém escreveu isso a carvão no muro, e alguém tentou apagar.` }
-      ]);
-      if (dcLine) paragraphs.push({ speaker: 'Narrador', emotion: 'Coisa mal resolvida', text: dcLine });
-    }
-
-    if (calm && !skipReport) {
-      // Cada manchete e cada boato chegam uma vez; o que o porto já leu não volta como novidade.
-      // E notícia não vem em toda cena: o correio também dorme.
-      const newsDay = Boolean(fresh([{ key: 'ritmo-noticia', text: 'noticia' }], { rest: 3 }));
-      const headline = !newsDay ? '' : fresh(((liveCtx && liveCtx.headlines) || []).slice(0, 4).map(h => sanitizeNarrativeOutput(h)), { once: true, inOrder: true });
-      const rumor = headline || !newsDay ? '' : fresh(window.UVP_LIVING_WORLD.rumorsHere().slice(0, 4).map(x => sanitizeNarrativeOutput(x && x.spreadVersion)), { once: true, inOrder: true });
-      if (headline) {
-        const lead = fresh(['A gazeta chega molhada no barco do correio:', 'A gaivota do jornal larga o rolo no meio da rua:', 'Alguém lê a gazeta em voz alta para quem não sabe ler:', 'Na porta da taverna, a primeira página já tá pregada:', 'O pássaro do correio pousa, larga o rolo e cobra na hora:', 'A gazeta é de anteontem, mas é a que tem:'], { always: true });
-        const aside = activeMystery && !voyageActive ? mysteryTalk(activeMystery.title, sceneNumber) : '';
-        paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: `${lead} ${quoted(headline)}${aside ? ' ' + aside : ''}` });
-      } else if (rumor) {
-        const tail = fresh(['Quem conta já não lembra quem contou primeiro.', 'Na mesa do lado, a mesma história já tem outro final.', 'Metade do balcão acredita. A outra metade pagou para ouvir.']);
-        paragraphs.push({ speaker: 'Narrador', emotion: 'Boato', text: `${fresh(voyageActive ? ['De borda a borda, um pesqueiro grita o que ouviu:', 'Um barco que cruza a rota troca peixe por conversa:', 'Na garrafa que alguém pescou tinha um bilhete:'] : ['Entre os barris da orla, corre um boato:', 'A lavadeira conta para quem passa:', 'No balcão, uma história anda de copo em copo:', 'Um carregador jura que é verdade:'], { always: true })} ${quoted(rumor)}${tail ? ' ' + tail : ''}` });
+        if (notice) ambient({ speaker: 'Narrador', emotion: 'Quem olha', text: notice });
       }
     }
 
@@ -1750,7 +1844,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const told = fresh(window.UVP_CREW_ENGINE.news(), { once: true, inOrder: true });
       if (told) paragraphs.push({ speaker: 'Narrador', emotion: 'O bando', text: told });
       const shared = window.UVP_CREW_ENGINE.lifeOfScene(sceneNumber);
-      if (shared) paragraphs.push({ speaker: 'Narrador', emotion: 'Vida entre eles', text: shared.text });
+      if (shared && room()) ambient({ speaker: 'Narrador', emotion: 'Vida entre eles', text: shared.text });
     }
 
     // Gente de passagem e o bando do chapéu de palha: um sinal na prosa e o convite nas opções.
@@ -1940,25 +2034,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
 
     // Opção D: Diplomacia / Memória Social conectada a NPC vivo presente (ou aliança portuária)
-    if (!voyageActive && altNpc) {
+    const chat = voyageActive || talk || !window.UVP_NPC_ENGINE ? null : window.UVP_NPC_ENGINE.talkReady(talkIds, sceneNumber + 1, activeMystery);
+    if (chat && fresh([{ key: 'opcao-conversa', text: 'conversa' }], { rest: 3 })) {
       options.push({
         id: `opt-${sceneNumber}-d`,
-        label: `Oferecer um favor a ${altNpc.name} e ouvir o que se conta por aqui`,
-        rumo: 'Diplomacia & Memória Social',
-        prioridade: `Reputação local (${localRep >= 0 ? '+' : ''}${localRep})`,
-        risco: 'Compromisso testemunhado que pode gerar cobrança futura',
-        preco: 'Palavra empenhada perante testemunhas do cais',
-        outcome: `${cap} conversa de igual pra igual com ${altNpc.name}, e meia dúzia de testemunhas no cais guarda cada palavra.`,
-        suppliesDelta: -1,
-        engineAction: {
-          type: 'social',
-          kind: 'favor',
-          actorId: altNpc.id,
-          actorName: altNpc.name,
-          locationId: liveCtx ? liveCtx.currentLocId : 'LOC-001'
-        }
+        label: fresh([['Puxar conversa com ', ''], ['Sentar perto de ', ' e perguntar da vida'], ['Parar para ouvir ', '']].map(([a, b]) => ({ key: a, text: a + chat.name + b })), { always: true }),
+        rumo: 'Conversa',
+        prioridade: 'Saber o que essa pessoa tem a dizer',
+        risco: 'O que se pergunta também conta alguma coisa',
+        preco: 'Meia hora',
+        outcome: fresh(TALK_GESTURES.pergunta.map(text => ({ key: text, text: text.replace(/\{cap\}/g, cap).replace(/\{n\}/g, chat.name) })), { always: true }),
+        engineAction: { type: 'talk', npcId: chat.id, mystery: activeMystery ? { id: activeMystery.id, title: activeMystery.title } : null }
       });
-    } else if (!voyageActive && part.id !== 'noite' && sceneNumber % 2 === 0) {
+    } else if (!chat && !talk && !voyageActive && part.id !== 'noite' && fresh([{ key: 'opcao-contenda', text: 'contenda' }], { rest: 6 })) {
       options.push({
         id: `opt-${sceneNumber}-d`,
         label: 'Intervir na contenda dos armazéns portuários e conquistar o respeito dos estivadores',
@@ -2047,10 +2135,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const invites = [];
       const urgent = [];
       const signed = new Set();
-      crewEngine.sceneOffers(sceneNumber).concat(window.UVP_CRAFT_ENGINE.portOffers(sceneNumber)).forEach(o => {
+      bandOffers.forEach(o => {
         if (!(o.key in shown)) shown[o.key] = Boolean(o.first) || Boolean(fresh([{ key: 'opcao-bando|' + o.key, text: o.key }], { rest: o.rest || 2 }));
         if (!shown[o.key]) return;
-        const { key, rest, id, first, sign, signTitle, ...option } = o;
+        const { key, rest, id, first, press, sign, signTitle, ...option } = o;
         // O que se vê antes de escolher vem na prosa, uma vez por assunto.
         if (sign && !signed.has(sign)) {
           signed.add(sign);
@@ -2078,11 +2166,22 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (arcMoment && arcsOptions.length) options.length = 0;
     options.push(...arcsOptions);
 
-    // O convite para passar um tempo some em poucos dias: vem na frente. Com a conversa aberta, a cena é só ela.
+    // O que só existe aqui e agora vem primeiro; o que dá para fazer em qualquer porto fica para o fim da lista.
+    if (!voyageActive && calm) {
+      const common = (o) => COMMON_CHOICES.includes(o.rumo) && !(o.rumo === 'Marinharia & Sobrevivência' && ownShip && hull < 60);
+      options.splice(0, options.length, ...options.filter(o => !common(o)), ...options.filter(common));
+    }
+
+    // O convite para passar um tempo some em poucos dias: vem na frente. Com a conversa do salto aberta, a cena é só ela.
     if (calm && arcsBeats) {
       if (arcsBeats.skipChoices) options.length = 0;
       options.unshift(...buildTimeSkipOptions(arcsBeats, { cap, sceneNumber }));
     }
+
+    // Quem falou espera resposta: as falas do capitão abrem a lista.
+    if (talk) options.unshift(...buildTalkOptions(talk, { cap, sceneNumber, fresh }));
+    if (talk && talk.lines.length && !talk.asked) paragraphs.push({ speaker: 'Narrador', emotion: 'Alguém chama', text: fresh(TALK_GESTURES.abre.map(text => ({ key: text, text: text.replace(/\{cap\}/g, cap).replace(/\{n\}/g, talk.name) })), { always: true }) });
+    if (talk && talk.lines.length) paragraphs.push({ speaker: talkSpeaker(talk), emotion: 'Puxa conversa', text: `"${fresh(talk.lines, { always: true })}"` });
 
     if (calm && mourn.waiting) options.unshift({
       id: `opt-${sceneNumber}-funeral`,
@@ -2126,7 +2225,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // O título diz o que o capitão acabou de fazer, e onde. Antes era um de cinco começos sorteados
     // ("Maré Agitada em", "Passos Firmes em"...) que não tinham nada a ver com a cena.
     const doneTitle = sceneTitleFromChoice(label, loc, (DAY_PARTS[part.id] || {}).label);
-    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : skipReport ? skipReport.title : doneTitle;
+    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : talk ? `Conversa com ${talk.name}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : skipReport ? skipReport.title : doneTitle;
 
     return {
       id: sceneNumber,
@@ -2134,7 +2233,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       chapter: state.meta.chapter || 1,
       arcPoint: (state.arc && state.arc.activePoint) || 1,
       premise: sanitizeNarrativeOutput(outcome),
+      spoken: talk && talk.say ? `O capitão disse: "${talk.say}" ${talk.name} respondeu: "${talk.answer}"` : '',
       paragraphs,
+      ambientLeft: talk ? 0 : Math.max(0, 2 - extras),
       autonomousActions,
       crewAction: moment ? '' : crewActs.map(a => a.who + ': ' + a.action).join(' '),
       options,
@@ -2226,7 +2327,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const apply = () => {
       const ps = Array.isArray(scene.paragraphs) ? scene.paragraphs : (scene.paragraphs = []);
       if (prose.atmosphericParagraph && ps.length > 0) ps[0] = { speaker: 'Narrador', emotion: 'Prosa Literária Enriquecida', text: prose.atmosphericParagraph };
-      if (prose.captainLine && ps.length > 1) ps[1] = { speaker: ps[1].speaker || captainName, emotion: 'Firme e determinado', text: `"${prose.captainLine}"` };
+      // Na conversa, a fala é a que o jogador escolheu: a IA não a troca.
+      if (prose.captainLine && ps.length > 1 && !scene.spoken) ps[1] = { speaker: ps[1].speaker || captainName, emotion: 'Firme e determinado', text: `"${prose.captainLine}"` };
       // Cena inteira (0.23.0): os parágrafos do narrador entram no lugar do primeiro, um depois do outro.
       if (Array.isArray(prose.sceneParagraphs) && prose.sceneParagraphs.length > 1 && ps.length > 0) {
         const extra = prose.sceneParagraphs.slice(1).map(t => ({ speaker: 'Narrador', emotion: 'Cena do Narrador', text: t }));
@@ -2306,7 +2408,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       sceneNumber: target.id || liveCtx.sceneNumber,
       weather: liveCtx.weather,
       actionLabel: sanitizeNarrativeOutput((opts && opts.actionLabel) || target.title || ''),
-      actionOutcome: sanitizeNarrativeOutput((opts && opts.actionOutcome) || target.premise || ''),
+      actionOutcome: sanitizeNarrativeOutput([(opts && opts.actionOutcome) || target.premise, target.spoken].filter(Boolean).join(' ')),
       directorBeat: liveCtx.director ? liveCtx.director.beat : 'exploracao',
       liveNpcNames: liveCtx.liveNpcs.map(n => n.name).slice(0, 4),
       // Quem está na cena, pelo ofício ou jeito de lutar e pela tradição (sem rank nem números).
@@ -3293,6 +3395,11 @@ const WORLD_SCENE_ACTIONS = {
   culture_event: (ea) => window.UVP_CULTURE_ENGINE.actOnEvent(ea.choice),
   mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
   give_word: (ea) => window.UVP_NPC_ENGINE.giveWord(ea.choice),
+  talk: (ea, scene) => {
+    if (ea.reply) return window.UVP_NPC_ENGINE.replyTalk(scene, ea.reply, ea.say);
+    const t = window.UVP_NPC_ENGINE.openTalk(scene, { ids: [ea.npcId], mystery: ea.mystery, asked: true });
+    return t ? { ok: true } : { ok: false, msg: 'Essa pessoa já foi embora.' };
+  },
   warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
   second_path: (ea) => {
     const r = window.UVP_POWER_ENGINE.chooseSecondPath(ea.pathId);
@@ -3724,6 +3831,7 @@ function advanceScene(label, outcome, meta = {}) {
         cap,
         sideCrew,
         snap,
+        actionType: eaType,
         fight: actionCombatState
       });
       if (state.currentScene) state.currentScene.mechanicalNotes = mechNotes.slice(0, 12);
@@ -3806,14 +3914,14 @@ function advanceScene(label, outcome, meta = {}) {
       if (state.currentScene) window.UVP_NARRATOR_V3.enrichScene();
       if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.revealByContext === 'function') {
         window.UVP_LORE_ATLAS.revealByContext({ discoverEra: (nextScene % 5 === 0), advanceMystery: true, source: 'Cena ' + nextScene });
-        if (state.currentScene && !state.currentScene._loreEcoAdded && !state.currentScene.arcMoment && !state.currentScene.closeUp && !(state.currentScene.liveContext && state.currentScene.liveContext.voyageActive) && state.currentIsland && typeof window.UVP_LORE_ATLAS.getIslandLore === 'function') {
+        if (state.currentScene && !state.currentScene._loreEcoAdded && ambientRoom(state.currentScene) && !state.currentScene.arcMoment && !state.currentScene.closeUp && !(state.currentScene.liveContext && state.currentScene.liveContext.voyageActive) && state.currentIsland && typeof window.UVP_LORE_ATLAS.getIslandLore === 'function') {
           const il = window.UVP_LORE_ATLAS.getIslandLore(state.currentIsland);
           if (il && il.localBeast && typeof window.UVP_LORE_ATLAS.getPublicView === 'function') {
             const bpv = window.UVP_LORE_ATLAS.getPublicView(il.localBeast);
             // A história do bicho da ilha é contada uma vez por visita longa, não em toda cena.
             const teller = window.UVP_NARRATIVE_ENGINE;
             const tale = teller.freshLine([{ key: 'bicho|' + il.localBeast.id + '|' + bpv.summary, text: teller.sanitizeNarrativeOutput(`Os velhos de ${il.name} ainda falam de ${bpv.title}. ${bpv.summary}`) }], nextScene, { once: true });
-            if (tale) state.currentScene.paragraphs.push({ speaker: 'Narrador', emotion: 'Conversa de velho', text: tale });
+            if (tale) addAmbient(state.currentScene, 'Conversa de velho', tale);
             state.currentScene._loreEcoAdded = true;
           }
         }
