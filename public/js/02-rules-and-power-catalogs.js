@@ -5272,7 +5272,7 @@ const ARC1_RULES = Object.freeze({
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
   hook: Object.freeze({
     destination: 'Montanha Reversa',
-    objective: 'Levar o bando até a Montanha Reversa, a porta da Grande Linha.',
+    objective: 'Juntar gente, firmar o navio e fazer nome nestes mares antes de tentar a Montanha Reversa.',
     rumor: 'Dizem que quem chega à Montanha Reversa com o mar a favor sobe a corrente até a Grande Linha.'
   })
 });
@@ -7106,7 +7106,7 @@ function arcPathOf(tally) {
 /** Os arcos do diretor (seção 8.2). `fixed` só no arco 5: os outros nunca travam nem forçam. */
 const ARC_DEFS = freezeDeep([
   { id: 'arc2', codexId: 'ARC-002', name: 'Bandeira própria', fixed: false, regions: ['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul'], seeds: ['S2-a', 'S2-b'],
-    question: 'Este grupo é um bando de verdade?', objective: 'Levar o bando até a Grande Linha com a própria bandeira.',
+    question: 'Este grupo é um bando de verdade?', objective: 'Fazer nome em três ilhas e levar o bando até a Grande Linha com a própria bandeira.',
     summary: 'O bando navega pelos Blues com bandeira própria e gente nova a bordo.' },
   { id: 'arc3', codexId: 'ARC-003', name: 'O mar que mata', fixed: false, regions: ['Grande Linha', 'Ilhas do Céu'], seeds: ['S3-a', 'S3-b'],
     question: 'O bando sobrevive onde o mar e o clima matam?', objective: 'Atravessar a primeira metade da Grande Linha com o navio inteiro.',

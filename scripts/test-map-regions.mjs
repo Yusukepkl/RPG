@@ -343,7 +343,9 @@ t('MAP-20 o relatório de cada região traz a regra, a faixa, o tempo de hoje e 
   })()`);
   assert.equal(r.ok, true);
   assert.deepEqual(r.here, ['Mar do Leste']);
-  assert.deepEqual(r.hp, [{ label: 'Navio próprio', ok: true }, { label: 'Revestimento do casco', ok: false }]);
+  // Dos quatro mares, a porta da Grande Linha vem antes de tudo o que fica depois dela (ADR 0034).
+  assert.deepEqual(r.hp.filter(n => ['Navio próprio', 'Revestimento do casco'].includes(n.label)), [{ label: 'Navio próprio', ok: true }, { label: 'Revestimento do casco', ok: false }]);
+  assert.ok(r.hp.some(n => /ilhas lembram do bando/.test(n.label)) && r.hp.length === 7, JSON.stringify(r.hp));
   assert.deepEqual(r.noShip, [{ label: 'Navio próprio', ok: false }]);
 });
 

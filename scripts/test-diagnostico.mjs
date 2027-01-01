@@ -227,14 +227,15 @@ await t('NAV-01 capitão novo não tem navio: viaja de passagem no próprio mar,
   assert.deepEqual([r.ok, r.passage, r.hullLost, r.here], [true, true, 0, true]);
 });
 
-await t('NAV-02 comprar o barco cobra o preço e abre os outros mares; o Inferno continua só pelo portal', () => {
+await t('NAV-02 comprar o barco cobra o preço e abre os outros três mares; a Grande Linha pede bando pronto, e o Inferno continua só pelo portal', () => {
   const sb = boot('mar');
   const r = run(sb, `(() => { state.meta.berries = SHIP_RULES.boatPrice + 90000; const V = UVP_VOYAGE_ENGINE; T.act({ type: 'buy_boat' }, 'Comprar um barco');
-    const plan = V.planVoyage(null, 'GL-010'); const hell = V.startVoyage(null, ALL_ISLANDS.find(i => i.sea === 'Inferno').code);
-    return { own: hasOwnShip(), left: state.meta.berries, block: plan.block, hell: hell.code }; })()`);
+    const plan = V.planVoyage(null, 'WB-351'); const gl = V.planVoyage(null, 'GL-010'); const hell = V.startVoyage(null, ALL_ISLANDS.find(i => i.sea === 'Inferno').code);
+    return { own: hasOwnShip(), left: state.meta.berries, block: plan.block, gl: gl.block.code, hell: hell.code }; })()`);
   assert.equal(r.own, true);
   assert.ok(r.left <= 90000);
   assert.equal(r.block, null);
+  assert.equal(r.gl, 'GRAND_LINE_GATE');
   assert.equal(r.hell, 'HELL_GATE');
 });
 

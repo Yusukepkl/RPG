@@ -29,6 +29,7 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Porta da Grande Linha: a primeira entrada pede navegador, quatro pessoas a bordo, casco firme, Ponteiro de Rota e três ilhas que lembrem do bando. A lista do que falta fica na aba "A ilha" e no mapa (ADR 0034).
 - Árvore de talentos, parte 5, golpe da raça: um golpe do corpo para cada uma das 84 raças, aberto desde a criação, e o galho Raça na árvore
   (fôlego, força do golpe do corpo e vida); a passiva da raça e o golpe aparecem na criação e na ficha.
 - Árvore de talentos, parte 4, golpes de classe e subclasse: 30 golpes que abrem com talentos (Capitão, as quatro subclasses e as dez classes do

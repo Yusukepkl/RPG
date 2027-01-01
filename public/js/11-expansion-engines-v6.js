@@ -4649,7 +4649,25 @@
   function navGear() {
     const v = ensureState();
     const nav = v.voyage.nav || { eternal: [], coated: false };
-    return { logPose: String(state.logPose || 'Nenhum'), eternal: nav.eternal.slice(), coated: Boolean(nav.coated), hull: Number(v.craft.wear.hull) || 0 };
+    return { logPose: String(state.logPose || 'Nenhum'), eternal: nav.eternal.slice(), coated: Boolean(nav.coated), hull: Number(v.craft.wear.hull) || 0, gate: gateReport() };
+  }
+
+  /**
+   * A porta da Grande Linha vista daqui (só leitura): cada condição de NAV_RULES.gate e se o bando a cumpre.
+   * @returns {{id: string, label: string, hint: string, ok: boolean}[]|null} null = o bando já passou dos quatro mares
+   */
+  function gateReport() {
+    const beyond = (ref) => { const i = atlasIsland(ref); return Boolean(i) && !HOME_SEAS.includes(regionOfPlace(i)); };
+    if (beyond(state.islandCode) || (state.visitedIslands || []).some(x => x && beyond(x.code || x))) return null;
+    const aboard = (state.crew || []).filter(m => m && m.alive !== false && !m.captured);
+    const marks = Object.keys(ensureLiving().marks).filter(code => !beyond(code)).length;
+    return grandLineGate({
+      navigator: crewHas('navegador'),
+      people: aboard.length + 1,
+      hull: Number(ensureState().craft.wear.hull) || 0,
+      needle: needleWorksIn(state.logPose, 'Grande Linha'),
+      marks
+    });
   }
 
   /** Save antigo que já estava na Grande Linha, no fundo ou no Novo Mundo chegou lá com o equipamento certo. */
@@ -4890,9 +4908,11 @@
     const need = (label, ok) => needs.push({ label, ok: Boolean(ok) });
     if (!inside) need('Navio próprio', own);
     if (own && (region === 'Ilha dos Homens-Peixe' || region === 'Novo Mundo') && !inside) need('Revestimento do casco', gear.coated || (region === 'Novo Mundo' && from === 'Ilhas do Céu' && here.sea === region));
-    if (own && NAV_RULES.needleBySea[region]) need(NAV_RULES.needleBySea[region], needleWorksIn(gear.logPose, region));
+    const gate = own && HOME_SEAS.includes(from) && !HOME_SEAS.includes(region) ? gear.gate : null;
+    if (gate) gate.forEach(n => need(n.label, n.ok));
+    if (own && NAV_RULES.needleBySea[region] && !(gate && region === 'Grande Linha')) need(NAV_RULES.needleBySea[region], needleWorksIn(gear.logPose, region));
     if (own && region === 'Ilhas do Céu' && !inside) need('Casco em ' + NAV_RULES.skyHullMin + '% ou mais', gear.hull >= NAV_RULES.skyHullMin);
-    if (own && region === 'Portal do Inferno' && !inside) need('Ponteiro de Rota', needleWorksIn(gear.logPose, 'Grande Linha'));
+    if (own && region === 'Portal do Inferno' && !inside && !gate) need('Ponteiro de Rota', needleWorksIn(gear.logPose, 'Grande Linha'));
     if (region === 'Inferno' && !inside) need('Estar no Portal do Inferno', from === 'Portal do Inferno');
     const w = weatherIn(region);
     const effects = [];
@@ -5366,6 +5386,7 @@
     grantOldSaveShip,
     grantOldSaveNeedle,
     navGear,
+    gateReport,
     navShop,
     buyNavGear,
     nextStopToward,
@@ -12467,7 +12488,7 @@
   // recrutada, pausas, notoriedade dos bandos, marcos do Chapéu de Palha e registro de movimentos).
 
   const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves', 'grudges', 'fallen'];
-  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600', 'islandLog'];
+  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600', 'islandLog', 'marks'];
   const MOVE_LOG_MAX = 120;
   const _islandByCode = new Map();
 
@@ -12487,6 +12508,7 @@
     if (!v.living || typeof v.living !== 'object') v.living = { version: 1 };
     const L = v.living;
     const oldLog = !L.islandLog;
+    const oldMarks = !L.marks;
     LIVING_LISTS.forEach(k => { if (!Array.isArray(L[k])) L[k] = []; });
     LIVING_MAPS.forEach(k => { if (!L[k] || typeof L[k] !== 'object' || Array.isArray(L[k])) L[k] = {}; });
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
@@ -12496,8 +12518,13 @@
     if (!L.pursuit || typeof L.pursuit !== 'object') L.pursuit = { lastDay: 0, count: 0, facId: null, npcId: null };
     ensurePressSlice(L);
     if (oldLog) backfillIslandLog(L);
+    // Save de antes da porta da Grande Linha: o nome feito sai do que já estava escrito.
+    if (oldMarks) L.deeds.forEach(d => { if (d && d.code && d.knownDay) markIsland(L, d.code, d.knownDay); });
     return L;
   }
+
+  /** A ilha passa a lembrar do bando por algo que ele fez (NAV_RULES.gate.marks). Vale a primeira vez. */
+  function markIsland(L, code, day) { if (code && !L.marks[code]) L.marks[code] = day || 1; }
 
   /** Linha no histórico de uma ilha. Mesma linha no mesmo dia não repete. */
   function writeIslandNote(L, code, entry) {
@@ -12527,6 +12554,7 @@
   function noteIslandStanding(code, weight, text, ref) {
     if (!code) return;
     logSocialEvent({ kind: weight > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: code, witnessed: true, weight, note: text });
+    if (weight > 0) markIsland(ensureLiving(), code, livingDay());
     writeIslandNote(ensureLiving(), code, { day: livingDay(), text, ref: ref || 'ajuda', by: 'bando' });
   }
 
@@ -13750,6 +13778,7 @@
       state.rumors.unshift({ day, source: 'Cais de ' + deed.island, trueVersion: told, spreadVersion: pro50DistortRumor(told, 1), state: 'fresco', region: deed.region, deliveryDay: day, deedId: deed.id });
       if (state.rumors.length > 30) state.rumors.length = 30;
       deed.witnesses = npcWitnessDeed(deed, def, day);
+      if (deed.code) markIsland(L, deed.code, day);
       if (deed.code) writeIslandNote(L, deed.code, { day, text: deed.verdade, ref: deed.kind, by: 'bando' });
     }
     Object.keys(def.rep).forEach(fac => {
@@ -14004,6 +14033,7 @@
         text = 'O bando lucrou com a confusão enquanto ' + name + ' tentava ' + what + '.';
         if (facId) rep = changePlayerRep(facId, def.rep, 'lucrou com a confusão');
       }
+      markIsland(ensureLiving(), code, day);
       writeIslandNote(ensureLiving(), code, { day, text, ref: choice === 'ajudar' ? tipo : null, by: 'bando' });
       if (tx) tx.queueEvent('FACTION_STEP_INTERVENED', { actor: actorId, choice, tipo, code, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
       return { ok: true, choice, actor: actorId, name, tipo, text, profit, rep };
@@ -16108,7 +16138,14 @@
     // Serviço aceito manda na rota: o convite aponta para a entrega.
     if (a.contract && a.contract.status === 'aceito' && a.contract.toCode !== here.code) return islandByCode(a.contract.toCode) || null;
     const list = islandsOfRegion('Grande Linha').filter(i => !i.rumorOnly && i.code !== here.code);
-    if (a.current === 'arc2') return list[0] || null;
+    if (a.current === 'arc2') {
+      // Enquanto a porta da Grande Linha não abre, a história aponta para uma ilha daqui que ainda não conhece o bando.
+      const gate = gateReport();
+      if (!gate || gate.every(n => n.ok)) return list[0] || null;
+      const marks = ensureLiving().marks;
+      const next = suggestDestinations().find(d => !d.visited && !marks[d.code] && HOME_SEAS.includes(d.region));
+      return next ? islandByCode(next.code) : null;
+    }
     if (a.current === 'arc4' && a.stage) return islandByCode(a.stage.code);
     if (a.current === 'arc3' || a.current === 'arc4') {
       const from = regionOfPlace(here) === 'Grande Linha' ? islandPosition(here.code) : 0;
