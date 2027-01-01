@@ -39,6 +39,8 @@ function boot() {
   return r.sandbox;
 }
 const sb = boot();
+/** JSON com os campos de cada objeto em ordem alfabética. */
+const canon = (v) => JSON.stringify(v, (k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map(n => [n, x[n]])) : x));
 const g = (e) => JSON.parse(JSON.stringify(vm.runInContext(e, sb)) ?? 'null');
 
 await t('CU-01 o arquivo do jogo está em dia com docs/lore/codex e tem todas as coleções', () => {
@@ -55,7 +57,8 @@ await t('CU-02 cada catálogo de lore do jogo é exatamente o que está no códe
   for (const c of COLECOES) {
     let l = g(c.expr);
     if (!Array.isArray(l)) l = Object.entries(l).map(([k, v]) => ({ _k: k, _v: v }));
-    if (JSON.stringify(l) !== JSON.stringify(D.colecoes[c.nomeColecao])) dif.push(c.nomeColecao);
+    // A ordem dos campos dentro de uma ficha não conta: coleção que vem em colunas volta com os campos na ordem das colunas.
+    if (canon(l) !== canon(D.colecoes[c.nomeColecao])) dif.push(c.nomeColecao);
   }
   assert.deepEqual(dif, []);
 });
