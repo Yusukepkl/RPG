@@ -120,15 +120,28 @@ try {
     assert.equal(await page.eval(`JSON.stringify([state.meta.name, state.worldDay, state.currentScene, state.currentIsland, state.historyLog])`), before);
   });
 
-  await t('LEVE-07 toque dado antes de o mundo chegar espera e vale uma vez só; sem rede, avisa e tenta de novo', async () => {
-    await block(['mundo']); await page.openGame(); await settle();
+  await t('LEVE-07 um toque durante a carga do mundo espera e acontece uma vez quando ele chega', async () => {
+    await page.eval(`sessionStorage.setItem('__holdMundoOnce', '1')`);
+    await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => {
+      const append = HTMLHeadElement.prototype.appendChild;
+      HTMLHeadElement.prototype.appendChild = function(node) {
+        if (node instanceof HTMLScriptElement && node.src.includes('/js/codex/mundo.js') && sessionStorage.getItem('__holdMundoOnce') === '1') {
+          sessionStorage.removeItem('__holdMundoOnce');
+          window.__pendingMundoScript = node;
+          window.__appendPendingMundo = append;
+          return node;
+        }
+        return append.call(this, node);
+      };
+    })()` });
+    await page.openGame(); await settle();
     await page.eval(`(window.__tocou = 0, window.__alvo = document.createElement('button'), __alvo.textContent = 'x', __alvo.addEventListener('click', () => __tocou++), document.body.appendChild(__alvo), 1)`);
-    await page.eval(`(__alvo.click(), 1)`);
-    await until(`/não chegou/.test(document.body.innerText)`, 'aviso de que o mundo não chegou');
+    await page.eval(`(__alvo.click(), __alvo.click(), 1)`);
+    await until(`/Abrindo o mundo/.test(document.body.innerText)`, 'aviso de carga do mundo');
     assert.equal(await page.eval('__tocou'), 0);
     await block([]);
-    await page.eval(`(__alvo.click(), __alvo.click(), 1)`);
-    await until('__tocou > 0', 'o toque guardado');
+    await page.eval(`window.__appendPendingMundo.call(document.head, window.__pendingMundoScript)`);
+    await until(`UVP_PACOTES.pronto('mundo') && __tocou === 1`, 'o único toque guardado após a carga');
     await settle();
     assert.equal(await page.eval('__tocou'), 1);
     await page.eval(`(__alvo.click(), 1)`);
@@ -157,6 +170,45 @@ try {
     await block([]);
     await page.eval(`(document.querySelector('#tab-poderes [data-tab-retry]').click(), 1)`);
     await until(`document.querySelector('#tab-poderes [data-pwr-tab]')`, 'Poderes depois de tentar de novo');
+  });
+
+  await t('LEVE-11 falha do mundo libera controles utilitários e cliques dentro de modais abertos', async () => {
+    await block(['mundo']); await page.openGame(); await settle();
+    await until(`/não chegou/.test(document.body.innerText)`, 'aviso não bloqueante do mundo indisponível');
+    const clicks = await page.eval(`(() => {
+      const results = {};
+      const click = selector => {
+        const el = document.querySelector(selector);
+        if (!el) throw new Error('controle ausente: ' + selector);
+        let reached = false;
+        el.addEventListener('click', () => { reached = true; }, { once: true });
+        const event = new MouseEvent('click', { bubbles: true, cancelable: true });
+        const accepted = el.dispatchEvent(event);
+        return { reached, accepted, prevented: event.defaultPrevented };
+      };
+      const gameControl = document.createElement('button');
+      gameControl.id = 'test-failed-world-game-control';
+      document.body.appendChild(gameControl);
+      results.gameControl = click('#test-failed-world-game-control');
+      results.options = click('#btn-options');
+      results.modalContent = (() => {
+        const control = document.createElement('button');
+        control.id = 'test-open-modal-control';
+        document.getElementById('modal-body').appendChild(control);
+        return click('#test-open-modal-control');
+      })();
+      results.modalClose = click('#modal-close');
+      results.audit = click('#btn-audit-top');
+      if (!document.getElementById('modal-overlay').classList.contains('hidden')) click('#modal-close');
+      results.quickFinder = click('#btn-top-qf');
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+      results.sound = click('.uvp-sound-btn');
+      results.importFile = click('#import-json-file');
+      return results;
+    })()`);
+    for (const [name, result] of Object.entries(clicks)) {
+      assert.deepEqual(result, { reached: true, accepted: true, prevented: false }, `${name} deve receber o clique`);
+    }
   });
 
   await t('LEVE-10 nenhuma exceção na página em todo o percurso', () => assert.deepEqual(page.exceptions, []));

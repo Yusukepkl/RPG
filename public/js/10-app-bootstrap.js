@@ -118,17 +118,23 @@
     const askForPackages = () => {
       const asked = neededPackages();
       return Promise.all(asked.map(p => P.pedir(p))).then(res => {
-        asked.forEach((p, i) => { if (res[i]) failed.delete(p); else if (p !== 'mundo') failed.add(p); });
+        asked.forEach((p, i) => { if (res[i]) failed.delete(p); else failed.add(p); });
         const tapped = held;
         held = null;
-        if (!tapped) return;
-        if (!P.pronto('mundo')) showToast('O resto do mundo não chegou. Veja a conexão e toque de novo.', 'err');
-        else if (tapped.isConnected) tapped.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+        if (!P.pronto('mundo')) {
+          showToast('O resto do mundo não chegou. Veja a conexão e toque de novo.', 'err');
+          return;
+        }
+        if (tapped && tapped.isConnected) tapped.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
       });
     };
     document.addEventListener('click', (ev) => {
-      if (P.pronto(...neededPackages())) return;
       const at = ev.target instanceof Element ? ev.target : null;
+      if (!at) return;
+      if (at.closest('#btn-options, #modal-close, #btn-audit-top, #btn-top-qf, .uvp-sound-btn, #import-json-file')) return;
+      const dialog = at.closest('[role="dialog"][aria-modal="true"]');
+      if (dialog && !dialog.classList.contains('hidden') && getComputedStyle(dialog).display !== 'none') return;
+      if (P.pronto(...neededPackages())) return;
       if (!at || at.closest('input, select, textarea, label, summary')) return;
       if (!mustWait().length) { askForPackages(); return; }
       ev.preventDefault();

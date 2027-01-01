@@ -32,8 +32,8 @@ const ESPECIAIS_BASE = [
     sourceArq: 'culturas/runeterra/codex.md',
     pattern: /\*\*Petricita[^*]*\*\*([^\n]+)/i,
     failurePattern: /\*\*Petricita saturada:\*\*([^\n]+)/i,
-    suppressesBearerSystems: ['akuma_no_mi', 'mana'],
-    dampensTargetSystems: ['mana', 'akuma_no_mi'],
+    suppressesBearerSystems: ['mana'],
+    dampensTargetSystems: ['mana'],
     dampenMult: 0.45,
     blocksPhysical: false,
     saturationLimit: 4,
@@ -164,7 +164,7 @@ const ESPECIAIS_BASE = [
 // Parâmetros mecânicos das regras próprias de cada uma das 12 culturas (extraídos de poder-em-cena.md -> Quando falha).
 const MECANICA_CULTURA = {
   corsarios: { overexertFatigue: 6, suppressesInSeaWater: true, energyZeroPenalty: 'desmaio_haki' },
-  'clas-de-selos': { overexertFatigue: 8, energyZeroPenalty: 'colapso_chakra', sealNullifies: true },
+  'clas-de-selos': { overexertFatigue: 8, energyZeroPenalty: 'colapso_chakra', sealNullifies: ['chakra', 'energia_amaldicoada'] },
   'conventos-de-barreiras': { overexertFatigue: 6, brokenVowLockDays: 7, cursedBacklash: true },
   'reinos-de-grimorios': { overexertFatigue: 6, energyZeroPenalty: 'grimorio_fechado', antiMagicNullifies: ['mana'] },
   'dojos-lamina-espiritual': { overexertFatigue: 5, pressureLeakMoralePenalty: 2, spiritPressure: true },
