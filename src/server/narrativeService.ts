@@ -249,7 +249,9 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     '6. loreDoCodex traz trechos do códex do mundo ligados à cena: trate como verdade do mundo, use só o que couber na cena e não cite códigos, ranks nem preços.',
     '7. cartasDaHistoria, resumoDaSaga e lembrancas contam o que já aconteceu: não contradiga, não repita igual e não invente passado novo para o capitão.',
     '8. escolhasAnteriores são decisões que o capitão já tomou: quando couber, deixe uma pessoa ou o mundo lembrar delas, sem mudar o que veio delas.',
+    '9. Fala entre aspas em resultadoMecanico já foi dita na cena: não repita, não mude e não responda por ninguém; descreva o gesto, a pausa e o lugar em volta dela.',
     ...(ctx.mode === 'cena' ? [
+      'DIÁLOGO: gente fala. Sem fala em resultadoMecanico, ponha pelo menos uma fala curta entre aspas de alguém de pessoasNaCena ou da tripulacao, sobre o que está acontecendo ali; nunca uma fala do capitão fora de captainLine.',
       'MODO CENA INTEIRA: escreva a cena toda, como um mestre de mesa, em sceneParagraphs (2 a 5 parágrafos de até 4 frases).',
       'O resultadoMecanico é lei: o motor já decidiu o que deu certo, o que custou e quem ganhou; você só conta como foi, sem mudar nada.',
       'Não decida pelo capitão, não ofereça escolhas e não termine a cena com pergunta: as escolhas vêm do jogo.',

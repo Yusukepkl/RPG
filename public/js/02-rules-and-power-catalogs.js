@@ -724,6 +724,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   use_consumable: { label: 'Usar consumível' },
   recruit_member: { label: 'Chamar para o bando', outside: true },
   give_word: { label: 'Dar ou cumprir a palavra', port: true },
+  talk: { label: 'Conversar', outside: true },
   mentor_civil: { label: 'Treinar um amigo', port: true },
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
@@ -786,7 +787,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   arc_rival_act: 'rival_act', rival_duel: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', master_lesson: 'master_lesson', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
-  give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
+  talk: 'talk', give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
   crew_act: 'crew_act', port_act: 'port_act', explore_part: 'explore_part', visit_place: 'visit_place', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
@@ -5266,7 +5267,7 @@ const ARC1_RULES = Object.freeze({
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     crew_act: 3, port_act: 3, train_power: 4, master_lesson: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
-    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, talk: 0.5, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -6611,6 +6612,123 @@ const NPC_GOALS = freezeDeep({
     who: { routines: ['guarda', 'autoridade'] } },
   missao: { label: 'Seguir a própria meta', steps: 6, pct: 25, setbackPct: 8, maxSetbacks: 99, maxDays: 999, public: false, win: 'memoria', lose: 'desiste',
     who: { bank: true } }
+});
+
+/**
+ * Conversa de verdade (ADR 0035): alguém presente puxa um assunto do que está acontecendo ali, o capitão
+ * responde com as próprias palavras e a pessoa reage conforme o jeito dela. Só regra; o estado mora em
+ * enginesV6.npcWorld.talk (UVP_NPC_ENGINE).
+ */
+const TALK_RULES = freezeDeep({
+  /** Cenas entre o fim de uma conversa e a próxima que alguém puxa. */
+  gap: 3,
+  /** Respostas do capitão numa conversa; atrito encerra antes. */
+  turns: 2,
+  /** Cenas até o mesmo assunto voltar (com outra pessoa) e até a mesma pessoa puxar outro. */
+  topicRest: 18, personRest: 8,
+  /** Assuntos guardados para não voltar na mesma ilha. */
+  seenKept: 60,
+  /** O que cada resposta muda de verdade. `hours` e `supplies` são custos. */
+  effects: {
+    nada: {}, laco: { relation: 1 }, atrito: { relation: -1, ends: true },
+    ajuda: { relation: 1, hours: 3, supplies: 2, favor: 6 },
+    mao: { relation: 1, hours: 2, goal: 1 },
+    pista: { clue: true }, nome: { rumor: true },
+    animo: { morale: 2, affinity: 2 }, azeda: { morale: -2, affinity: -2, ends: true }, escuta: { affinity: 1 }
+  },
+  /** Ofícios que fazem conta antes de ajudar. */
+  sharp: ['comerciante', 'ambulante', 'taberneiro', 'contrabandista', 'leiloeiro']
+});
+
+/**
+ * Falas das conversas. open = como a pessoa começa; cada resposta tem o que o capitão diz (say), o efeito
+ * (TALK_RULES.effects) e o que ela devolve: [de bom humor, de poucas palavras, de quem faz conta].
+ * {x} = o dado vivo do assunto, {manda} = quem manda na ilha, {cap} = o capitão, {ilha} = o lugar.
+ */
+const TALK_LINES = freezeDeep({
+  problema: { open: ['{x} É só disso que se fala aqui.', 'Chegou em má hora. {x}', 'Se veio comprar, compra logo. {x}'], re: [
+    { id: 'quem', fx: 'nada', say: ['Quem ganha com isso?', 'E quem manda aqui não faz nada?'], a: ['{manda} Falo baixo porque moro aqui.', 'Olha para o cais e vê quem tá sorrindo.', '{manda} Agora você sabe tanto quanto eu, e eu nem cobrei.'] },
+    { id: 'ajudar', fx: 'ajuda', say: ['Me mostra onde dói. Eu ajudo.', 'Tenho dois braços sobrando. Por onde começa?'], a: ['Sério? Então segura naquela ponta. Ninguém de fora tinha segurado.', 'Fala menos e carrega.', 'De graça? Desconfio, mas aceito. Pega ali.'] },
+    { id: 'frio', fx: 'atrito', say: ['Cada porto com o seu problema.', 'Não vim aqui para isso.'], a: ['É o que dizem todos os que passam. Boa viagem.', 'Então o cais é por ali.', 'Ainda não veio. Espera o preço chegar em você.'] }
+  ] },
+  chegada: { open: ['Barco novo. Deixa eu te contar uma coisa de {ilha}. {x}', 'Você olha para tudo como quem nunca pisou aqui. {x}', 'Primeira vez em {ilha}? {x}'], re: [
+    { id: 'evitar', fx: 'nada', say: ['Quem eu devo evitar?', 'Em que calo eu não devo pisar por aqui?'], a: ['{manda} O resto é gente boa. Quase todo.', 'Eu, antes do café.', '{manda} E cuidado com quem oferece ajuda. Menos eu.'] },
+    { id: 'nomes', fx: 'nome', say: ['E gente que valha a viagem, tem?', 'Me diz um nome que eu deva conhecer.'], a: ['Tem, sim. Chega mais que eu conto.', 'Um. Só vou falar uma vez.', 'Nome é mercadoria. Esse vai de amostra.'] },
+    { id: 'desdem', fx: 'atrito', say: ['Já vi porto melhor.', 'Tá mais feio que na carta.'], a: ['E ele já viu gente mais educada.', 'Já vi barco melhor.', 'Então a água vai custar o dobro. É a vista.'] }
+  ] },
+  boato: { open: ['Não ria. {x}', 'Você, que anda pelo mar, me explica. {x}', 'Minha avó já contava, e continuam contando. {x}'], re: [
+    { id: 'viu', fx: 'laco', say: ['E você, viu com os próprios olhos?', 'Conta direito. O que você viu?'], a: ['Vi. Uma vez só, e não dormi direito depois. Valeu por não rir.', 'Vi o bastante para não voltar lá.', 'Vi, e por um prato de sopa eu via de novo.'] },
+    { id: 'quem-sabe', fx: 'nome', say: ['Quem sabe mais sobre isso?', 'Com quem eu falo para saber o resto?'], a: ['Comigo não é. Mas tem quem saiba.', 'Gente que não fala de graça.', 'Sei de um nome. Você fica me devendo uma cerveja.'] },
+    { id: 'bebado', fx: 'atrito', say: ['Conversa de bêbado.', 'Isso é história para vender bebida.'], a: ['Eu não bebo. Mas tudo bem.', 'Vai lá, então. De noite.', 'E vendeu a sua? Não. Então a história é ruim mesmo.'] }
+  ] },
+  bando: { open: ['Ainda falam de vocês por aqui. {x}', 'Foi o seu bando, não foi? {x}', 'Eu estava aqui no dia. {x}'], re: [
+    { id: 'assume', fx: 'laco', say: ['Foi a gente, sim.', 'Fui eu. E faria de novo.'], a: ['Pelo menos você não vira o rosto. Isso conta.', 'Eu sei. Queria ver se você dizia.', 'Assumir é raro. Vou contar a história com essa parte.'] },
+    { id: 'falam', fx: 'nada', say: ['E falam bem ou falam mal?', 'O que o povo achou?'], a: ['Depende da rua. Na minha, {fama}.', 'Falam. {Fama}.', 'Para você, digo que {fama}. Para a Marinha, digo que não sei de nada.'] },
+    { id: 'nega', fx: 'atrito', say: ['Você tá confundindo a gente com outro bando.', 'Não sei do que você tá falando.'], a: ['Eu vi a sua cara, {cap}. Mas tá bom.', 'Mentira curta. Anda no cais com ela.', 'Então a fama fica sem dono. Alguém pega.'] }
+  ] },
+  cartaz: { open: ['É você no cartaz. O desenho te deixou com cara de quem deve dinheiro.', 'Vi o seu rosto no muro antes de ver você. Valem {x} por essa cabeça.', 'Fala baixo. Tem um papel com a sua cara pregado na taverna, e quem lê faz conta.'], re: [
+    { id: 'silencio', fx: 'laco', say: ['Você não me viu hoje.', 'Preciso de um favor: esquece o meu rosto.'], a: ['Rosto? Que rosto? Anda pela rua de trás, é mais escura.', 'Não vi. Some.', 'Minha memória é ruim. Ela melhora se você demorar.'] },
+    { id: 'piada', fx: 'nada', say: ['Erraram o meu nariz. Vou reclamar.', 'Só isso? Achei que eu valesse mais.'], a: ['Ha! Erraram a orelha também. Não quis ofender.', 'Cresce que eles mudam.', 'Por esse preço ninguém larga o emprego. Ainda.'] },
+    { id: 'ameaca', fx: 'atrito', say: ['Quer tentar a sorte?', 'Conta para alguém e a gente conversa de outro jeito.'], a: ['Eu só estava avisando. Da próxima vez, não aviso.', 'Não. Mas tem quem queira, e ele mora perto.', 'Ameaça não paga silêncio. Moeda paga.'] }
+  ] },
+  misterio: { open: ['Você anda perguntando de "{x}". Aqui pergunta corre mais que barco.', 'Sobre "{x}": tem gente que mudou de rua por causa disso.', 'Ouvi que você quer saber de "{x}". Por que alguém de fora se importa?'], re: [
+    { id: 'conta', fx: 'pista', say: ['Ninguém quer contar direito. Você quer?', 'O que você sabe, e o que você só ouviu?'], a: ['Vem mais para cá. Isso eu vi.', 'Uma coisa só, e depois a gente não se conhece.', 'Sei de uma coisa. Da próxima vez, cobro.'] },
+    { id: 'protege', fx: 'laco', say: ['Se isso te põe em perigo, não me conta.', 'Não precisa dizer nada. Só toma cuidado.'], a: ['Faz tempo que ninguém me diz isso. Toma cuidado você também.', 'Certo. Se eu mudar de ideia, acho você.', 'Ninguém me paga com cuidado. Gostei.'] },
+    { id: 'aperta', fx: 'atrito', say: ['Fala logo. Eu não tenho o dia todo.', 'Sem rodeio. O que você sabe?'], a: ['Ah, é assim? Então agora ninguém fala.', 'A porta é atrás de você.', 'Pressa é cara. Você não tem para pagar.'] }
+  ] },
+  meta: { open: ['{x}'], re: [
+    { id: 'falta', fx: 'laco', say: ['E falta muito?', 'Como anda isso?'], a: ['{falta} Ninguém tinha perguntado.', '{falta}', '{falta} Com um sócio ia mais rápido, só digo isso.'] },
+    { id: 'ajudar', fx: 'mao', say: ['Hoje eu te dou uma mão.', 'Me diz o que fazer que eu faço.'], a: ['Então arregaça a manga. Hoje rende por dois.', 'Não precisa. Mas já que insiste, começa por ali.', 'Mão de graça eu nunca recusei. Vamos.'] },
+    { id: 'larga', fx: 'atrito', say: ['Larga isso. Não vai dar em nada.', 'Com esse plano, você morre esperando.'], a: ['Pode ser. Mas é meu.', 'Ninguém te perguntou.', 'E o seu plano, {cap}? Tá dando em quê?'] }
+  ] },
+  amizade: { open: ['Olha quem voltou! Separei um peixe para vocês, e o gato ainda não achou.', 'Eu disse que você voltava. Perderam dinheiro apostando comigo.', 'Senta. Cara de mar a gente cura com sopa.'], re: [
+    { id: 'novas', fx: 'nome', say: ['O que eu perdi enquanto estava fora?', 'Me atualiza. Quem apareceu, quem sumiu?'], a: ['Muita coisa, e uma que interessa a você.', 'Pouco. Mas ouvi um nome.', 'Para você, sem cobrar. Não espalha.'] },
+    { id: 'ajudar', fx: 'mao', say: ['E você, do que precisa?', 'Minha vez. Tem serviço aí?'], a: ['De companhia e de um braço. Você trouxe os dois.', 'Aquilo ali, se não te pesar.', 'Cuidado com essa pergunta. Eu tenho uma lista.'] },
+    { id: 'obrigado', fx: 'laco', say: ['Tem pouca gente que eu fico feliz de ver.', 'Senti falta dessa sua cara.'], a: ['Não fala assim que eu choro na sopa.', 'Come. Vai esfriar.', 'Bonito. A sopa continua custando uma história.'] }
+  ] },
+  magoa: { open: ['Você tem coragem de passar na minha frente.', 'Não precisa fingir que não me viu. Eu também vi você.', 'Achei que tinha ido embora. Fiquei feliz dois dias.'], re: [
+    { id: 'desculpa', fx: 'mao', say: ['Eu errei com você. Deixa eu consertar.', 'Não vim brigar. Vim acertar.'], a: ['Consertar leva tempo. Começa hoje.', 'Palavra é fácil. Pega aquela caixa.', 'Desculpa aceita em serviço. Ali tem serviço.'] },
+    { id: 'deixa', fx: 'nada', say: ['Tudo bem. Eu saio do seu caminho.', 'Não vou te pedir nada.'], a: ['Melhor assim. Por enquanto.', 'Ótimo.', 'Já é mais do que eu esperava.'] },
+    { id: 'encara', fx: 'atrito', say: ['E vai fazer o quê?', 'Ainda nessa? Cresce.'], a: ['Nada. Lembrar.', 'Hoje, nada.', 'Cobrar. Um dia, com juros.'] }
+  ] },
+  crianca: { open: ['Você é pirata mesmo? Cadê o papagaio?', 'Minha mãe disse para não falar com pirata. Você conta como pirata?', 'Você não parece pirata. Pirata tem papagaio.'], re: [
+    { id: 'brinca', fx: 'laco', say: ['O papagaio pediu demissão.', 'Só de manhã. À tarde eu sou gente.'], a: ['Mentira! ...É mentira, né?', 'Pirata não mente. Ah, mente, sim.', 'Me dá uma moeda que eu não conto para ninguém.'] },
+    { id: 'pergunta', fx: 'nada', say: ['E você, o que vê aqui que os grandes não veem?', 'Quem manda nesta rua?'], a: ['O gato. E depois a dona da padaria.', 'Não posso falar. É segredo nosso.', 'Eu sei por onde se entra no armazém. Mas é caro.'] },
+    { id: 'casa', fx: 'nada', say: ['Obedece a sua mãe.', 'Vai para casa. Aqui hoje não é lugar de brincar.'], a: ['Tá. Mas eu volto com a espada!', 'Você é igual à minha mãe.', 'Então tchau, pirata sem papagaio.'] }
+  ] },
+  // A bordo: quem puxa o assunto é alguém do bando.
+  rumo: { sea: true, open: ['{x}. Você já decidiu o que a gente faz quando chegar?', 'Falta pouco para {x}, e ninguém me disse o plano.', 'Andam me perguntando o que tem em {x}. Eu inventei. Agora me conta a verdade.'], re: [
+    { id: 'plano', fx: 'animo', say: ['Primeiro comida, depois ouvido, e briga só se sobrar tempo.', 'A gente desce junto, olha em volta e decide junto.'], a: ['Isso eu consigo explicar para os outros.', 'Serve.', 'Um plano em três partes. Vou cobrar as três.'] },
+    { id: 'opina', fx: 'escuta', say: ['E você, o que faria?', 'Me diz o que você acha primeiro.'], a: ['Eu? Entrava devagar e deixava o barco virado para sair.', 'Pouca gente na rua, muita no barco.', 'Comprava antes de perguntar. Pergunta encarece tudo.'] },
+    { id: 'cala', fx: 'azeda', say: ['Quando for a hora, eu aviso.', 'O plano é você remar.'], a: ['Certo. A gente descobre no susto, então.', 'Entendido.', 'Quem não sabe do plano não tem culpa quando ele falha. Anota.'] }
+  ] },
+  aperto: { sea: true, open: ['{x} Eu não queria ser quem vai dizer isso.', 'Contei de novo, com calma. {x}', 'Melhor você ouvir de mim. {x}'], re: [
+    { id: 'divide', fx: 'animo', say: ['Corta a minha parte primeiro.', 'Então eu como por último. Todo mundo vai ver.'], a: ['Vão ver, sim. Eu faço questão.', 'Corto a minha também.', 'Isso vale mais que o barril. Não muito, mas vale.'] },
+    { id: 'ideia', fx: 'escuta', say: ['O que dá para fazer hoje?', 'Você já pensou em alguma saída. Fala.'], a: ['Linha na água, pano na chuva e ninguém correndo no convés.', 'Parar de gastar. Hoje.', 'Parar na primeira terra que venda fiado. Ou que não esteja olhando.'] },
+    { id: 'bronca', fx: 'azeda', say: ['E quem deixou chegar nisso?', 'Para de assustar os outros.'], a: ['Todo mundo. Você também, {cap}.', 'Já entendi.', 'Medo eu tenho é de quem não quer saber.'] }
+  ] },
+  noite: { sea: true, open: ['Não consigo dormir. Você também não, pelo visto.', 'O barco tá quieto demais. Quando é assim, eu penso em casa.', 'Apostei que você ronca. Perdi: você fala dormindo.'], re: [
+    { id: 'conta', fx: 'animo', say: ['Fica. Eu conto uma história, você conta outra.', 'Senta aí. Me conta uma daquelas da sua terra.'], a: ['Então lá vai. A minha tem um limoeiro e um tio ladrão.', 'Tá. Mas a minha é curta.', 'Conto, mas muda o nome de todo mundo quando for repetir.'] },
+    { id: 'pergunta', fx: 'escuta', say: ['O que tá te tirando o sono?', 'No que você anda pensando?'], a: ['No barulho de antes. Ou na falta dele. Bom que você perguntou.', 'Em casa. Passa.', 'No que eu deixei, e no que aquilo já deve estar valendo.'] },
+    { id: 'dorme', fx: 'nada', say: ['Dorme. Amanhã o mar não vai ter pena.', 'Fecha os olhos e escuta a água.'], a: ['Tá. Boa noite.', 'Boa noite.', 'Cinco minutos. Depois você me deve cinco.'] }
+  ] },
+  ferida: { sea: true, open: ['Você tá mancando e achando que ninguém viu.', 'Isso aí precisa de pano limpo. Não foi pergunta.', 'Da última vez que você disse "não foi nada", faltou pano para todo mundo.'], re: [
+    { id: 'aceita', fx: 'animo', say: ['Tá bom. Aperta de uma vez.', 'Você tem razão. Me ajuda aqui.'], a: ['Morde isto. E para de pedir desculpa.', 'Não se mexe.', 'Vou contar para os outros que você chorou.'] },
+    { id: 'graca', fx: 'escuta', say: ['O outro ficou pior.', 'Foi a escada. A escada também se arrependeu.'], a: ['O outro não tem que levar este barco para casa.', 'Não ficou.', 'Vou mandar a conta do pano para a escada.'] },
+    { id: 'recusa', fx: 'azeda', say: ['Cuida da sua vida.', 'Eu aguento. Volta para o serviço.'], a: ['A minha vida depende dessa sua perna, {cap}.', 'Como quiser.', 'Aguenta até não aguentar. Aí sobra para quem?'] }
+  ] }
+});
+
+/** Como cada meta de gente comum (NPC_GOALS) é dita em voz alta. */
+const TALK_GOALS = freezeDeep({
+  pagar_divida: ['Devo para gente que não esquece. Trabalho de dia para pagar e de noite para comer.', 'Tem uma dívida com o meu nome. Mais velha que esse cais, e mais bem cuidada.'],
+  abrir_negocio: ['Um dia esta esquina vai ter a minha banca. Já medi com passos.', 'Guardo moeda numa lata. Quando a lata encher, eu abro a minha própria porta.'],
+  mudar_de_ilha: ['Quanto cobram por uma passagem para longe daqui? Não é para hoje. É para quando der.', 'Já me despedi desta ilha três vezes. Falta só o barco.'],
+  virar_pirata: ['Eu sei dar nó. Três tipos. Falta um navio de bandeira preta que me queira.', 'Um dia eu embarco num navio de bandeira preta. Não conta para a minha família.'],
+  treinar: ['Repara no meu braço daqui a um mês. Hoje ainda não.', 'Perdi para alguém que nem suou. Não vai acontecer de novo.'],
+  aprender_oficio: ['Tô aprendendo um ofício. Já estraguei metade do material, mas a outra metade ficou boa.', 'Quem me ensina diz que eu levo jeito. Diz gritando, mas diz.'],
+  cuidar_familia: ['Tem gente me esperando em casa, e é por isso que eu aguento este porto.', 'Lá em casa são cinco bocas e um teto com goteira. Hoje eu conserto a goteira.'],
+  proteger_porto: ['Neste turno ninguém é roubado. Ontem foi. Hoje, não.', 'Eu conto os barcos que entram e as caras que descem. A sua eu já contei.']
 });
 
 const NPC_GOAL_TUNING = freezeDeep({
