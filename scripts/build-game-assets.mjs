@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
-import { build } from 'esbuild';
+import { build, transform } from 'esbuild';
 import { GAME_TAILWIND_THEME } from './lib/game-tailwind-theme.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -60,7 +60,9 @@ async function buildTailwindCss() {
     content: [path.join(ROOT, 'public/game.html'), path.join(ROOT, 'public/js/*.js')],
     theme: GAME_TAILWIND_THEME
   }), readableFontSizes]).process('@tailwind base;\n@tailwind components;\n@tailwind utilities;\n', { from: undefined });
-  return '/* Gerado por scripts/build-game-assets.mjs. Não edite à mão. */\n' + result.css;
+  // Compactado: o estilo entra na primeira tela e o teto dela não muda.
+  const small = await transform(result.css, { loader: 'css', minify: true, target: 'safari15', legalComments: 'none' });
+  return '/* Gerado por scripts/build-game-assets.mjs. Não edite à mão. */\n' + small.code;
 }
 
 /**
