@@ -57,7 +57,12 @@ function setDay(sb, day) { run(sb, `state.enginesV6.worldSim.day = ${day}; state
 const results = [];
 // V_ONLY=V6-03,V6-04 roda só esses (para refazer o que falhou).
 const ONLY = (process.env.V_ONLY || '').split(',').map(x => x.trim()).filter(Boolean);
-function t(id, name, fn) {
+// Cada jogo aberto na VM deixa uma promessa pendente (ex.: 14-illustrations) que só roda quando o laço de eventos anda.
+// Sem dar essa volta entre um teste e outro, todos os jogos abertos ficam na memória até o fim e o Node estoura
+// (4 GB no CI). Por isso os testes entram numa fila e rodam um por volta do laço, na ordem em que foram escritos.
+const fila = [];
+function t(id, name, fn) { fila.push([id, name, fn]); }
+function rodar(id, name, fn) {
   if (ONLY.length && !ONLY.includes(id)) return;
   try {
     fn();
@@ -1700,6 +1705,8 @@ t('V6-08', 'Transação que falha depois de intervir ou entregar volta tudo; sav
   assert.equal(r.pendingAfterLoad, null);
   assert.ok(r.rep <= -10);
 });
+
+for (const [id, name, fn] of fila) { await new Promise(r => setImmediate(r)); rodar(id, name, fn); }
 
 const failed = results.filter(r => !r.ok);
 console.log(`\n${results.length - failed.length}/${results.length} testes do Pacote V passaram.`);
