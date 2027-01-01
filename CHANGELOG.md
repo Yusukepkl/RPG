@@ -29,7 +29,11 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
-- Luta no mundo e no mar, parte A (0.21.0): quem confia no capitão cobre ele na luta, e quem não confia hesita; dois amigos de verdade batem juntos;
+- Luta no mundo e no mar, parte B (0.21.0), duelo contra chefão: o nome chega antes pelo boato e pelo cartaz, e a pessoa tem data para ir embora;
+  dias de treino e de informação, e quem vai junto; um encontro antes da luta que o capitão pode perder; chefe que muda de jeito quando perde sangue;
+  golpe forte avisado uma rodada antes; choque de golpes; aguentar um golpe a mais por um motivo forte, com preço; alguém do bando que entra na
+  frente sem ninguém pedir; e uma lição lenta para quem sobrevive.
+- Luta no mundo e no mar, parte A (0.21.0, PR 385): quem confia no capitão cobre ele na luta, e quem não confia hesita; dois amigos de verdade batem juntos;
   duelo um contra um, aceito ou recusado, com palavra que pode ser quebrada; navio contra navio, com dano no casco, nas velas e nos canhões, e navio
   que afunda; soltar, prender, chamar para o bando ou entregar quem caiu; saque de navio escolhido e dividido; água, comida e remédio que acabam no
   mar; e atalhos por tempestade, recife e mar com dono, escolhidos no mapa.

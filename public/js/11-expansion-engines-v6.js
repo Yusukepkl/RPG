@@ -1176,8 +1176,8 @@
     const boss = isPortBoss(id);
     const chased = isPursuer(id);
     const caves = !v.voyage.active && window.UVP_VOYAGE_ENGINE.partsHere().some(p => p.kind === 'ruina' || p.kind === 'gruta');
-    const ground = v.voyage.active ? 'conves' : boss || chased ? 'porto' : npcPickWeighted(rnd, { porto: 50, conves: hasOwnShip() ? 25 : 0, mata: 25, ruina: caves ? 25 : 0 });
-    if (boss || challengeWith(id) || streetDuel(id) || !canFace(id)) return { ground, goal: null };
+    const ground = v.voyage.active ? 'conves' : boss || chased || chiefIs(id) ? 'porto' : npcPickWeighted(rnd, { porto: 50, conves: hasOwnShip() ? 25 : 0, mata: 25, ruina: caves ? 25 : 0 });
+    if (isChief(id) || challengeWith(id) || streetDuel(id) || !canFace(id)) return { ground, goal: null };
     const make = (kind, who) => ({ id: kind, step: 0, need: BATTLE_GOALS[kind].need, limit: BATTLE_GOALS[kind].limit, who: who ? { id: who.id, name: who.name } : null });
     if (chased) return { ground, goal: rnd() * 100 < BATTLE_GOALS.pursuitDoor && standingCrew(null).length ? make('porta') : null };
     const who = v.voyage.active ? null : bystanderFor(id, rnd);
@@ -1199,8 +1199,10 @@
     const set = battleSetting(foeId);
     const f = fightWith(foeId) || { foeId, scene: 0, round: 0, order: null, deaf: [], said: {}, heals: 0, heart: 0, hurt: [], out: {}, lines: [] };
     const G = COMBAT_ROUND.guard;
+    const first = !f.round;
     const fresh = { ground: set.ground, goal: set.goal, habit: {}, guard: G.full, open: false, foeGuard: G.full, foeBreath: 100, breaks: 0, beat: 1, intent: 'golpe', call: 0, helped: false, read: 0, used: [], taken: 0, fought: {} };
     Object.keys(fresh).forEach(k => { if (f[k] === undefined || f[k] === null) f[k] = fresh[k]; });
+    if (first && isChief(foeId)) chiefOpens(f);
     f.scene = Number(state.meta.sceneNumber) || 0;
     f.round += 1;
     if (!f.sea && onOwnDeck()) f.sea = foeShip(foeId);
@@ -1229,7 +1231,8 @@
   /** Quem do bando ainda está nesta luta. */
   function standingCrew(fight) {
     if (fight && oneOnOne(fight.foeId)) return [];
-    return arcsFreeCrew().filter(m => memberWeight(m) > 0 && !(fight && fight.out[m.id]));
+    const team = fight && fight.team;
+    return arcsFreeCrew().filter(m => memberWeight(m) > 0 && !(fight && fight.out[m.id]) && (!team || team.includes(m.id)));
   }
 
   /** Ordem gritada no meio da luta: quem é teimoso ou está de mal com o capitão pode não obedecer. */
@@ -1491,7 +1494,7 @@
   /** Como cada pessoa do bando está na luta, para o placar da cena. */
   function crewInFight(fight, acts) {
     if (oneOnOne(fight.foeId)) return [];
-    return arcsFreeCrew().concat((state.crew || []).filter(m => m.captured && fight.out[m.id])).map(m => {
+    return arcsFreeCrew().filter(m => !fight.team || fight.team.includes(m.id) || fight.out[m.id]).concat((state.crew || []).filter(m => m.captured && fight.out[m.id])).map(m => {
       const a = acts.find(x => x.memberId === m.id);
       const how = m.captured ? 'preso' : fight.out[m.id] || (fight.hurt.includes(m.id) ? 'ferido' : a && a.act === 'hesitar' ? 'medo' : a && a.act === 'recuar' ? 'longe' : 'luta');
       return { name: m.name, how };
@@ -1511,7 +1514,7 @@
   /** Sobra fôlego para um golpe forte neste tempo? */
   function canHeavy(env) {
     const B = COMBAT_ROUND.breath;
-    return Number(ensureState().combat.playerStamina) >= 12 + B.heavyExtra + env.breath;
+    return Number(ensureState().combat.playerStamina) >= 12 + B.heavyExtra + lessonGain('folego', 'heavyExtra') + env.breath;
   }
 
   /** O elemento do inimigo, para quem já o leu: o que o fere mais, o que ele aguenta e o quanto o dele pega no capitão agora. */
@@ -1535,7 +1538,7 @@
     const mood = nerve < COMBAT_ROUND.nerve.leaveBelow ? 'por um fio' : nerve < COMBAT_ROUND.nerve.callBelow ? 'abalado' : 'firme';
     const weak = read >= W.weak ? FOE_WEAK_POINTS[h.weak] : null;
     const env = fightMods(fight ? fight.ground : battleSetting(foeId).ground);
-    return { mood, style: read >= W.pattern ? FOE_STYLES[h.style].label : null, next: read >= W.pattern ? fight.intent : null, weak: weak ? weak.label : null, gain: weak ? weak.gain : null, call: (fight && fight.call) || 0, helped: Boolean(fight && fight.helped), element: read >= W.pattern ? elementSight(foeId, env) : null, here: env.elements };
+    return { mood, style: read >= W.pattern ? FOE_STYLES[h.style].label : null, next: read >= W.pattern || (fight && fight.intent === 'forte' && isChief(foeId)) ? fight.intent : null, weak: weak ? weak.label : null, gain: weak ? weak.gain : null, call: (fight && fight.call) || 0, helped: Boolean(fight && fight.helped), element: read >= W.pattern ? elementSight(foeId, env) : null, here: env.elements };
   }
 
   /** O mesmo golpe de novo ensina o inimigo; qualquer outra coisa faz ele esquecer um pouco. */
@@ -1556,7 +1559,7 @@
       const extra = (plan.part === 'frente' ? S.front : 0) + (S.temperament[crewTemperament(plan.m).id] || 0);
       turns.push({ kind: 'bando', who: plan.m.name, act: plan.act, plan, first: plan.act === 'cobrir', speed: roundSpeed({ base: S.byRank[plan.rank] || S.byRank.D, act: plan.act, legs: fight.hurt.includes(plan.m.id) ? 0.8 : 1, breath: Number.isFinite(Number(plan.m.stamina)) ? Number(plan.m.stamina) : 100, extra }) });
     });
-    turns.push({ kind: 'inimigo', who: fighterName(fight.foeId), act: intent, first: false, speed: roundSpeed({ base: foe.scores.HT, act: intent, breath: fight.foeBreath, extra: weak ? weak.speed || 0 : 0 }) });
+    turns.push({ kind: 'inimigo', who: fighterName(fight.foeId), act: intent, first: false, speed: roundSpeed({ base: foe.scores.HT, act: intent, breath: fight.foeBreath, extra: (weak ? weak.speed || 0 : 0) + ((chiefMode(fight) || {}).speed || 0) }) });
     const rankOf = { capitao: 0, bando: 1, inimigo: 2 };
     return turns.sort((a, b) => Number(b.first) - Number(a.first) || b.speed - a.speed || rankOf[a.kind] - rankOf[b.kind]);
   }
@@ -1567,12 +1570,13 @@
     const side = defenderSide(fight.foeId).side;
     const hurt = 1 - hpPct(getActorVitals(fight.foeId)) / 100;
     fight.nerve = foeNerve({ side, rankOver: rankIndex(foeRank) - rankIndex(actorRankFromScores(getActorAxes('PLAYER').scores)), hurt, crew: standingCrew(fight).length, captainLow: hpPct(getActorVitals('PLAYER')) < COMBAT_ROUND.lowPct, helped: fight.helped, breaks: fight.breaks });
-    if (!isPortBoss(fight.foeId)) {
+    // Chefe não corre, não chama ninguém e não larga a arma: ele muda de jeito (chiefPhase).
+    if (!isChief(fight.foeId)) {
       // A Marinha recua, mas não entrega a arma.
       if (fight.nerve < N.leaveBelow) return side !== 'marinha' && hurt >= N.yieldHurt ? 'render' : 'fugir';
       if (fight.nerve < N.callBelow && hurt >= N.callHurt && side !== 'civil' && !isDuel(fight.foeId) && !(oneOnOne(fight.foeId) && keepsWord(fight.foeId, side)) && !fight.call && !fight.helped) return 'chamar';
     }
-    const turns = FOE_STYLES[foeHabits(fight.foeId).style].turns;
+    const turns = (chiefMode(fight) || FOE_STYLES[foeHabits(fight.foeId).style]).turns;
     const act = turns[fight.beat % turns.length];
     fight.beat += 1;
     return act === 'forte' && fight.foeBreath < -COMBAT_ROUND.breath.foe.forte ? 'guarda' : act;
@@ -1701,6 +1705,19 @@
       // O que a rodada tem para contar além dos golpes: a cena lê isto junto com o que mudou no bando.
       const told = [];
       const street = streetDuel(foeId);
+      const chief = isChief(foeId);
+      const mode = (chief && chiefMode(fight)) || { hit: 1, taken: 1 };
+      const big = chief && intent === 'forte';
+      // Golpe forte contra golpe forte: os dois se encontram no meio, e o choque decide quanto cada um vale.
+      const clash = big && p.act === 'golpe' && (p.heavy || p.powerTechniqueId) ? chiefClash(fight, foeId) : null;
+      const K = clash ? CHIEF_RULES.clash[clash.how] : { mine: 1, foe: 1 };
+      if (big || mode.onlyCaptain) onlyCaptain = true;
+      if (clash) {
+        fight.clashed = true;
+        if (clash.how === 'draw') { fight.foeBreath = clamp(fight.foeBreath + CHIEF_RULES.clash.breath, 0, 100); v.combat.playerStamina = clamp(v.combat.playerStamina + CHIEF_RULES.clash.breath, 0, 100); }
+        if (clash.how === 'win') nextOpening = R.guard.openMult;
+        told.push(chiefTold(CHIEF_LINES.clash[clash.how], foeId, `Choque de golpes: ${clash.mine} contra ${clash.his}. ${{ win: captainDisplayName() + ' passou por cima.', draw: 'Ninguém passou.', lose: fighterName(foeId) + ' passou por cima.' }[clash.how]}`));
+      }
       // Chamar o bando ou correr no meio de um duelo quebra a palavra na hora, na frente de todo mundo.
       if (street && !street.broken && (fleeing || (p.act === 'falar' && p.talk === 'ordem'))) {
         street.broken = 'capitao';
@@ -1763,7 +1780,7 @@
           if (!out.item.ok) return out.item;
         } else if (p.act === 'observar') {
           const mine = getActorAxes('PLAYER').scores;
-          fight.read += (R.watch.base + (mine.EI >= foe.scores.EI ? R.watch.sharp : 0)) * (env.slowWatch ? 0.5 : 1);
+          fight.read += (R.watch.base + lessonGain('leitura', 'watch') + (mine.EI >= foe.scores.EI ? R.watch.sharp : 0)) * (env.slowWatch ? 0.5 : 1);
           out.watched = { slow: env.slowWatch };
         } else if (p.act === 'salvar') {
           out.saved = { name: fight.dying.name, by: 'capitao' };
@@ -1780,8 +1797,8 @@
         out.habit = { key, seen, mult: habitMult(seen) };
         const short = breathMult(v.combat.playerStamina);
         out.shortBreath = short < 1;
-        const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * spent * (weak ? R.watch.weakMult : 1) * shut() * wall();
-        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: env.elements[techElement(p.powerTechniqueId)] || 1, extraBreath: (p.heavy ? B.heavyExtra : 0) + env.breath, extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
+        const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * spent * (weak ? R.watch.weakMult : 1) * shut() * wall() * K.mine * mode.taken * (1 + CHIEF_RULES.train.strike * chiefPrep(foeId).train);
+        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: env.elements[techElement(p.powerTechniqueId)] || 1, extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath, extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
         out.element = elementNote(p.powerTechniqueId, foeId, env, hit.result);
@@ -1797,7 +1814,7 @@
         if (fight.out[plan.m.id]) return;
         const mate = duo && (duo.a === plan ? duo.b : duo.b === plan ? duo.a : null);
         const first = mate ? out.crew.find(x => x.memberId === mate.m.id && x.damage) : null;
-        crewCtx.mult = env.crew * spent * shut() * wall() * (first ? R.crew.pair.mult : 1);
+        crewCtx.mult = env.crew * spent * shut() * wall() * mode.taken * (first ? R.crew.pair.mult : 1);
         const rec = crewActs(fight, plan, crewCtx, rnd);
         out.crew.push(rec);
         if (!rec.damage) return;
@@ -1826,14 +1843,27 @@
           if (street && !street.broken) { street.broken = 'inimigo'; told.push(duelTold('betrayed', foeId, 'Duelo quebrado por ' + fighterName(foeId) + '. O bando já pode entrar.')); }
           return;
         }
+        // Alguém que tinha ficado de fora entra na frente, sem ninguém mandar.
+        const brave = fleeing ? null : chiefStepIn(fight, foeId, rnd);
+        if (brave) {
+          fight.stepIn = brave.id;
+          if (fight.team) fight.team.push(brave.id);
+          if (street && !street.broken) { street.broken = 'capitao'; told.push(duelTold('broke', foeId, 'Duelo quebrado: ' + brave.name + ' entrou na luta por conta própria.')); }
+          fight.fought[brave.id] = (fight.fought[brave.id] || 0) + 1;
+          out.wounded = woundMember(fight, brave, foeRank, rnd);
+          touchCrewRelation(captainDisplayName(), brave.name, { affinity: 1, tension: 0, note: 'Entrou na frente de um golpe pelo capitão.' });
+          told.push(chiefTold(CHIEF_LINES.stepIn, foeId, brave.name + ' entrou na luta por conta própria e levou o golpe no lugar do capitão.', brave.name));
+          return;
+        }
         let block = 1;
+        if (clash && clash.how === 'lose') { fight.guard += K.guard; if (fight.guard <= 0) out.broke.captain = true; }
         if (guarding) {
-          fight.guard -= R.guard.onCaptain[intent];
+          fight.guard -= R.guard.onCaptain[intent] * (lessonGain('guarda', 'guardCost') || 1);
           out.broke.captain = fight.guard <= 0;
           block = out.broke.captain || wasOpen ? R.guard.brokenMult : R.guard.blockMult;
         }
         const foeEl = (defenderProfile(foeId) || {}).element || null;
-        const mult = Math.min(R.foeTurn.maxMult, R.foeTurn[intent] * foeElementMult(foeEl, env) * tired * (fight.helped ? R.foeTurn.helpedMult : 1) * env.foe * (weak && weak.hit ? weak.hit : 1) * (wasOpen ? R.guard.openMult : 1) * replyMult * (fleeing ? env.flee : 1)) * block;
+        const mult = Math.min(R.foeTurn.maxMult, (big ? CHIEF_RULES.tell : R.foeTurn[intent]) * mode.hit * K.foe * foeElementMult(foeEl, env) * tired * (fight.helped ? R.foeTurn.helpedMult : 1) * env.foe * (weak && weak.hit ? weak.hit : 1) * (wasOpen ? R.guard.openMult : 1) * replyMult * (fleeing ? env.flee : 1)) * block;
         const ans = foeAnswers(fight, plans.filter(x => !fight.out[x.m.id]), out.crew, foeRank, { onlyCaptain, retreating: fleeing, mult }, rnd);
         out.reply = ans.reply;
         out.wounded = ans.wounded;
@@ -1841,7 +1871,7 @@
         if (out.reply && foeEl) out.foeElement = { id: foeEl, mult: foeElementMult(foeEl, env) };
         // O golpe que quebraria a guarda foi para outra pessoa: a guarda aguenta.
         if (out.broke.captain) { fight.guard = R.guard.afterBreak; fight.open = true; }
-        if (out.reply && out.reply.defenderDefeated) { out.ended = 'derrota'; out.fallen = captainFalls(foeId, tx); }
+        if (out.reply && out.reply.defenderDefeated && !holdOn(fight, foeId, out.reply, told)) { out.ended = 'derrota'; out.fallen = captainFalls(foeId, tx); }
       };
 
       for (const t of turns) {
@@ -1850,6 +1880,7 @@
         t.acted = true;
         if (!out.ended && leaderDown()) out.ended = 'objetivo';
       }
+      out.clash = clash;
       out.order = turns.map(t => ({ who: t.who, kind: t.kind, act: t.act, speed: t.speed, first: t.first, acted: Boolean(t.acted) }));
 
       // Com os dois navios lado a lado, os canhões também têm a vez deles.
@@ -1873,7 +1904,9 @@
       }
       if (!out.ended) {
         if (goal && goal.limit && fight.round >= goal.limit) out.goalEnd = loseGoal(goal, day);
+        if (chief) chiefPhase(fight, foeId, told);
         fight.intent = planFoe(fight, foeRank);
+        if (chief && fight.intent === 'forte') told.push(chiefTold(CHIEF_LINES.tell, foeId, `Golpe forte de ${fighterName(foeId)} a caminho: dá para defender, sair da frente ou bater forte junto.`));
         if (nextOpening) v.combat.opening = { targetId: foeId, mult: nextOpening };
       }
       if (['rendicao', 'fuga_inimigo', 'acordo', 'objetivo'].includes(out.ended)) {
@@ -1888,6 +1921,7 @@
       if (goal && out.ended) out.goalEnd = ['derrota', 'recuo'].includes(out.ended) ? loseGoal(goal, day) : winGoal(goal, foeId, foeRank, day);
       if (out.ended && out.ended !== 'derrota') out.mark = leaveMark(fight, rnd);
       stepDying(fight, out, tx);
+      if (out.ended && chief) settleChief(fight, foeId, out.ended, told, tx);
       out.growth = told.concat(out.ended ? crewAfterFight(fight, out, foeId, foeRank, tx) : []);
       if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
       if (out.ended) afterTheFall(fight, foeId, foeRank, out);
@@ -2023,6 +2057,403 @@
     felt.forEach(({ m, n }) => touchCrewRelation(captainDisplayName(), m.name, { affinity: n > 0 ? 1 : 0, tension: -n, note }));
     const names = (sign) => felt.filter(x => x.n * sign > 0).map(x => x.m.name).join(', ');
     return [names(1) ? 'Aprovou: ' + names(1) + '.' : '', names(-1) ? 'Não gostou: ' + names(-1) + '.' : ''].filter(Boolean).join(' ');
+  }
+
+  // --- Duelo contra chefão (CHIEF_RULES, ADR 0028) ---
+
+  /** O chefe de quem o capitão já ouviu falar, com a ficha dele. null = nenhum. Só leitura. */
+  function chiefNow() {
+    const c = ensureState().combat.chefe;
+    const npc = c && c.heard ? findKnownNpc(c.npcId) : null;
+    return npc && !npcIsDead(npc.id) ? Object.assign({ npc }, c) : null;
+  }
+  function chiefIs(foeId) { const c = ensureState().combat.chefe; return Boolean(c && c.npcId && c.npcId === String(foeId || '').toUpperCase()); }
+  /** Quem luta como chefe: o que chegou ao mar, o dono de assento desafiado e quem manda no cais do arco 1. */
+  function isChief(foeId) { const d = challengeWith(foeId); return chiefIs(foeId) || Boolean(d && d.kind === 'assento') || isPortBoss(foeId); }
+  /** O preparo que vale contra esta pessoa. */
+  function chiefPrep(foeId) { const c = chiefIs(foeId) ? ensureState().combat.chefe : {}; return { train: Number(c.train) || 0, info: Number(c.info) || 0 }; }
+  /** O que o capitão já aprendeu com um chefe (0 quando ainda não). */
+  function lessonGain(kind, field) { const got = ensureState().combat.licoes || {}; return got[kind] ? CHIEF_RULES.lesson.kinds[kind][field] : 0; }
+
+  function chiefSay(list, foeName, who) {
+    const c = ensureState().combat.chefe || {};
+    const put = { '{foe}': foeName, '{cap}': captainDisplayName(), '{who}': who || '', '{crew}': c.crew || '', '{ilha}': c.island || '' };
+    return (Array.isArray(list) ? list : [list]).map(x => Object.keys(put).reduce((t, k) => t.split(k).join(put[k]), x));
+  }
+  function chiefTold(list, foeId, note, who) { return { lines: chiefSay(list, fighterName(foeId), who), note }; }
+  function chiefMoved(how, tx) {
+    const c = ensureState().combat.chefe;
+    if (tx) tx.queueEvent('CHIEF_MOVED', { npcId: c.npcId, code: c.code, how, day: livingDay() }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+  }
+  /** O códex guarda o nome do capitão com ponto no fim e o do bando com o número da ficha. */
+  function chiefName(crew) { return String(crew.captain).replace(/[.\s]+$/, ''); }
+  function chiefId(crew) { return ('CHEFE-' + crew.id).toUpperCase(); }
+  function chiefSpan(range, roll) { return range[0] + Math.floor(roll * (range[1] - range[0] + 1)); }
+
+  /**
+   * Quem do códex é o próximo chefe: um capitão original dos 600 bandos, do mesmo mar e um rank acima do capitão do jogo (ou o mais perto
+   * disso que o mar tiver, nunca abaixo), numa ilha próxima. null = ninguém serve hoje.
+   */
+  function chiefPick(day) {
+    const from = atlasIsland(state.islandCode);
+    const region = hereRegion();
+    const mine = rankIndex(captainRankNow());
+    const fresh = livingCrewsView(state).filter(c => c.origin === 'Original' && c.sea === region && !findKnownNpc(chiefId(c)) && !findKnownNpc(chiefName(c)));
+    const pool = [1, 0, 2].map(over => fresh.filter(c => rankIndex(c.tier) === mine + over)).find(list => list.length);
+    const near = baseIslandsOfRegion(region).filter(i => !i.rumorOnly && i.code !== state.islandCode && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(i.code)));
+    if (from) near.sort((a, b) => Math.abs(atlasPos(a) - atlasPos(from)) - Math.abs(atlasPos(b) - atlasPos(from)) || String(a.code).localeCompare(String(b.code)));
+    if (!pool || !near.length) return null;
+    const rnd = npcRng('chefe|' + livingSeed() + '|' + day);
+    return { crew: pickOne(pool, rnd), isl: pickOne(near.slice(0, CHIEF_RULES.nearIslands), rnd), region, stay: chiefSpan(CHIEF_RULES.stayDays, rnd()) };
+  }
+
+  /**
+   * O dia dos chefões: um chega, o boato corre, ele se recupera e vai embora na data dele. O capitão pode ignorar tudo isso. Dentro de transação.
+   * @returns {string[]} notas do dia
+   */
+  function stepChief(day, tx) {
+    const C = ensureState().combat;
+    const R = CHIEF_RULES;
+    const c = C.chefe;
+    if (c && c.npcId) {
+      if (C.fight && chiefIs(C.fight.foeId)) return [];
+      const rec = findKnownNpc(c.npcId);
+      if (c.fallen || npcIsDead(c.npcId) || (c.heard && !rec)) { chiefEnds(day); return []; }
+      const vit = C.actorVitals && C.actorVitals[c.npcId];
+      if (vit && vit.status === 'ativo') vit.hp = Math.min(vit.maxHp, vit.hp + Math.round(vit.maxHp * R.healPct / 100));
+      if (day >= c.untilDay) {
+        const text = chiefSay(CHIEF_LINES.gone, c.name)[0];
+        chiefMoved('partiu', tx);
+        if (rec) { rec.islandCode = null; npcHistory(rec, day, 'Foi embora de ' + c.island + '.'); }
+        chiefEnds(day);
+        if (!rec) return [];
+        arcsJournal(day, text);
+        return [text];
+      }
+      return !c.heard && inPort() && hereRegion() === c.region && day - c.day >= R.hearDays ? [chiefRumor(c, day, tx)] : [];
+    }
+    if (!arcOneOver() || !quietDays() || (ensureState().arcs && ensureState().arcs.phase) || !inPort()) return [];
+    // Save antigo, ou o arco 1 que acabou de fechar: a folga começa a contar hoje.
+    if (!c) { chiefEnds(day); return []; }
+    if (day < c.nextDay) return [];
+    const p = chiefPick(day);
+    if (!p) { c.nextDay = day + R.gapDays[0]; return []; }
+    const rnd = npcRng('chefe-jeito|' + livingSeed() + '|' + p.crew.id);
+    const modes = Object.keys(R.modes);
+    const one = Math.floor(rnd() * modes.length);
+    const two = (one + 1 + Math.floor(rnd() * (modes.length - 1))) % modes.length;
+    C.chefe = { npcId: chiefId(p.crew), crewId: p.crew.id, name: chiefName(p.crew), crew: String(p.crew.name).replace(/\s*#\d+$/, ''), rank: p.crew.tier, code: p.isl.code, island: p.isl.name, region: p.region,
+      day, untilDay: day + p.stay, heard: 0, train: 0, info: 0, first: null, team: null, modes: [modes[one], modes[two]] };
+    chiefMoved('chegou', tx);
+    return [];
+  }
+
+  /** Acabou para este chefe: conta a folga até o próximo. */
+  function chiefEnds(day) {
+    ensureState().combat.chefe = { npcId: null, nextDay: day + chiefSpan(CHIEF_RULES.gapDays, npcRng('chefe-folga|' + livingSeed() + '|' + day)()) };
+  }
+
+  /** O boato chega ao cais. Só agora a pessoa entra na ficha, na lista de boatos e no diário. @returns {string} nota do dia */
+  function chiefRumor(c, day, tx) {
+    c.heard = day;
+    const text = chiefSay(CHIEF_LINES.rumor, c.name)[0];
+    const crew = LIVING_CREWS_600.find(x => x.id === c.crewId) || {};
+    const rnd = npcRng('chefe-quem|' + livingSeed() + '|' + c.crewId);
+    const who = Object.assign(rollProceduralNpc(rnd, { place: c.region, forceKind: 'combatente', classId: 'capitao', ageGroup: 'adulto', rankMin: c.rank, rankMax: c.rank }), { name: c.name, culture: crew.culture || '' });
+    const rec = npcRecordFrom(who, { id: c.npcId, status: 'rumor', day, island: c.island, islandCode: c.code, sea: c.region, memoryNote: String(crew.background || '') || text });
+    const band = BOUNTY_BANDS[c.rank] || BOUNTY_BANDS.E;
+    Object.assign(rec, { role: 'À frente de ' + c.crew, bounty: roundBounty(band[0] * (1 + rnd())), relationScore: -1, relation: npcRelationLabel(-1) });
+    state.npcs.push(rec);
+    npcHistory(rec, day, 'O capitão ouviu falar: recompensa de ' + formatBerries(rec.bounty) + '.');
+    if (!Array.isArray(state.rumors)) state.rumors = [];
+    state.rumors.unshift({ day, source: 'Conversa de cais', trueVersion: text, spreadVersion: text, state: 'fresco', region: c.region, islandCode: null, deliveryDay: day, npcId: rec.id });
+    if (state.rumors.length > 30) state.rumors.length = 30;
+    arcsJournal(day, text);
+    chiefMoved('boato', tx);
+    return text;
+  }
+
+  /** O capitão está na ilha do chefe, e o chefe está de pé? */
+  function chiefHere() { const c = chiefNow(); return c && inPort() && state.islandCode === c.code && !isBeaten(c.npc.id) ? c : null; }
+
+  /** A força do encontro antes da luta, sem gastar nada: eixos dos dois lados e o preparo. */
+  function chiefFirstForce(c, how) {
+    const F = CHIEF_RULES.first[how];
+    const mine = getActorAxes('PLAYER').scores, his = getActorAxes(c.npc.id).scores;
+    const gap = F.axes.reduce((n, k) => n + mine[k] - his[k], 0) / F.axes.length;
+    return clamp(Math.round(F.base + F.perAxis * gap + F.trainSum * c.train + F.infoSum * c.info), 0, 100);
+  }
+
+  /** Quem iria com o capitão. Quem não confia nele fica, a não ser que seja leal. */
+  function chiefTeam(kind) {
+    const T = COMBAT_ROUND.crew.trust;
+    const able = arcsFreeCrew().filter(m => memberWeight(m) > 0);
+    const asked = kind === 'so' ? [] : able.filter(m => { const cls = memberClass(m); return kind === 'todos' || crewRoundPart(cls.classId, cls.subclass) === 'frente'; });
+    const no = asked.filter(m => trustInCaptain(m) < T.low && crewTemperament(m).id !== 'leal');
+    return { asked, go: asked.filter(m => !no.includes(m)), no, able };
+  }
+
+  /** O que dá para fazer com o chefe agora: preparo em qualquer porto; encontro e luta só na ilha dele. Só leitura. */
+  function chiefOffers(op, cap) {
+    const c = chiefNow();
+    if (!c || !inPort() || isBeaten(c.npc.id)) return [];
+    const R = CHIEF_RULES;
+    const n = c.name;
+    const list = [];
+    const here = chiefHere();
+    const h = npcHash32(c.npcId + '|' + livingDay());
+    const o = { rest: 3, rumo: 'Um nome no cartaz', signTitle: here ? 'Quem manda no cais' : 'O que se fala no porto', sign: chiefSay(!here ? CHIEF_LINES.poster : c.first ? CHIEF_LINES.back : CHIEF_LINES.here, n)[h % 2] };
+    // Cada parte descansa por conta própria: ter visto o preparo não esconde a luta.
+    const add = (choice, x) => list.push(op(R.first[choice] ? 'chefe-encontro' : ['treinar', 'informar'].includes(choice) ? 'chefe-preparo' : 'chefe-luta', 'chefe-' + choice, 'chefe', choice, Object.assign({}, o, x)));
+    if (here && !c.first) {
+      const odds = (how) => (chiefFirstForce(c, how) >= R.first.needs ? 'Do jeito que está, dá para sustentar' : `Do jeito que está, ${n} leva a melhor`);
+      add('conversa', { label: `Procurar ${n} e falar olho no olho`, prioridade: 'Medir a pessoa antes da luta', risco: odds('conversa'), preco: 'O bando vai estar ouvindo', outcome: `${cap} atravessa o cais.` });
+      add('choque', { label: `Trocar um golpe com ${n}, um só`, prioridade: 'Saber com o corpo', risco: odds('choque'), preco: 'Sangue, talvez', outcome: `${cap} atravessa o cais sem dizer nada.` });
+    } else if (here && !(c.first.how === 'choque' && !c.first.won && c.first.day === livingDay())) {
+      const T = { todos: chiefTeam('todos'), frente: chiefTeam('frente') };
+      if (T.todos.asked.length) add('todos', { label: `Enfrentar ${n} com o bando inteiro`, prioridade: 'Acabar com isso juntos', risco: hasOwnShip() ? 'O navio fica sozinho no cais' : 'Todo mundo na mira', preco: 'O sangue de quem for', outcome: `${cap} olha para trás, e ninguém precisa perguntar.` });
+      if (T.frente.asked.length && T.frente.asked.length < T.todos.asked.length) add('frente', { label: `Enfrentar ${n} só com quem é de briga`, prioridade: 'Quem fica cuida do navio', risco: 'Menos gente para tirar alguém de lá', preco: 'O sangue de quem for', outcome: `${cap} aponta para alguns e balança a cabeça para os outros.` });
+      add('so', { label: `Enfrentar ${n} sem levar ninguém`, prioridade: 'Ninguém se machuca por isso', risco: 'Não haver ninguém por perto', preco: 'O sangue do capitão', outcome: `${cap} manda todo mundo ficar.` });
+    }
+    const price = getScaledPrice(R.info.price);
+    if (c.train < R.train.max) add('treinar', { label: `Passar o dia treinando para encarar ${n}`, prioridade: 'Bater melhor nessa pessoa', risco: `${n} não vai esperar para sempre`, preco: 'Um dia inteiro', outcome: `${cap} acorda antes do sol.` });
+    if (c.info < R.info.max && Number(state.meta.berries) >= price) add('informar', { label: `Procurar quem já lutou com ${n}`, prioridade: ['Saber como luta', 'Saber onde dói', 'Saber do que é capaz quando está perdendo'][c.info], risco: `${n} não vai esperar para sempre`, preco: 'Um dia inteiro e ' + formatBerries(price), outcome: `${cap} começa pela taverna.` });
+    return list;
+  }
+
+  /** Uma escolha sobre o chefe: um dia de preparo, o encontro ou a luta. */
+  function chiefAct(choice) {
+    const c = chiefNow();
+    if (!c || !chiefOffers((key, id, act, ch) => ({ ch }), '').some(x => x.ch === choice)) return { ok: false, msg: 'Isso não dá mais para fazer.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    const R = CHIEF_RULES;
+    const id = c.npc.id;
+    return runTx('Chefe: ' + choice, ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE', 'UVP_ECON_ENGINE', 'UVP_NPC_ENGINE'], (tx) => {
+      const live = ensureState().combat.chefe;
+      const say = (key) => chiefSay(CHIEF_LINES[key], c.name);
+      if (choice === 'treinar') {
+        live.train += 1;
+        return { ok: true, hours: R.train.hours, lines: say('train'), note: `Preparo contra ${c.name}: treino ${live.train} de ${R.train.max}.` };
+      }
+      if (choice === 'informar') {
+        const price = getScaledPrice(R.info.price);
+        state.meta.berries -= price;
+        live.info += 1;
+        const hab = foeHabits(id);
+        const found = [`${c.name} ${FOE_STYLES[hab.style].label}`, `${c.name} ${FOE_WEAK_POINTS[hab.weak].label}`, `quando está perdendo, ${c.name} primeiro ${R.modes[c.modes[0]].label}, depois ${R.modes[c.modes[1]].label}`][live.info - 1];
+        npcHistory(c.npc, livingDay(), 'O capitão descobriu: ' + found + '.');
+        return { ok: true, hours: R.info.hours, lines: say('info'), note: `Preparo contra ${c.name}: informação ${live.info} de ${R.info.max} (-${formatBerries(price)}). O que se soube: ${found}.` };
+      }
+      const met = meetNpc(c.npc, { id, island: c.island, islandCode: c.code, sea: c.region });
+      if (!met || !met.ok) return met || { ok: false, msg: c.name + ' não está mais aqui.' };
+      return R.first[choice] ? chiefFirst(c, live, choice, tx) : chiefFight(c, live, choice, tx);
+    });
+  }
+
+  /** O encontro antes da luta. O capitão pode perder, e perder muda como a luta começa. Dentro de transação. */
+  function chiefFirst(c, live, how, tx) {
+    const F = CHIEF_RULES.first[how];
+    const N = CHIEF_RULES.first.needs;
+    const force = chiefFirstForce(c, how);
+    const won = force >= N;
+    const C = ensureState().combat;
+    live.first = { how, won, day: livingDay() };
+    let more = '';
+    if (how === 'conversa' && !won) { moodMove('morale', F.morale); more = ` Moral do bando ${F.morale}. ${c.name} já sabe como o capitão bate.`; }
+    if (how === 'conversa' && won) more = ` ${c.name} entra na luta sem fôlego inteiro e com a guarda baixa.`;
+    getActorVitals(c.npc.id); getActorVitals('PLAYER');
+    const his = C.actorVitals[c.npc.id], me = C.actorVitals.PLAYER;
+    if (how === 'choque' && won) { his.hp = Math.min(his.hp, Math.round(his.maxHp * F.foeHpPct / 100)); more = ` ${c.name} saiu com uma ferida: vida ${his.hp}/${his.maxHp}.`; }
+    if (how === 'choque' && !won) {
+      me.hp = Math.max(1, me.hp - Math.round(me.maxHp * F.hpPct / 100));
+      C.playerFatigue = clamp(C.playerFatigue + F.fatigue, 0, 100);
+      more = ` Vida do capitão ${me.hp}/${me.maxHp}. Hoje não dá para insistir.`;
+    }
+    const said = captainDisplayName() + (won ? ' levou a melhor no primeiro encontro com ' : ' levou a pior no primeiro encontro com ') + c.name + '.';
+    npcHistory(c.npc, livingDay(), said);
+    if (!won) crewTell('chefe|' + livingDay(), `Ninguém a bordo fala de ${c.name} perto do capitão.`);
+    safeLedger('CHEFE', said);
+    chiefMoved(won ? 'cedeu' : 'mediu', tx);
+    const key = how === 'conversa' ? (won ? 'talkWon' : 'talkLost') : won ? 'clashWon' : 'clashLost';
+    return { ok: true, hours: CHIEF_RULES.first.hours, lines: chiefSay(CHIEF_LINES[key], c.name), note: `${how === 'conversa' ? 'Conversa' : 'Primeiro choque'} com ${c.name}: força ${force}, precisava de ${N}.${more}` };
+  }
+
+  /** A luta começa, com quem o capitão chamou e quem aceitou ir. Dentro de transação. */
+  function chiefFight(c, live, kind, tx) {
+    const t = chiefTeam(kind);
+    const C = ensureState().combat;
+    live.team = t.go.map(m => m.id);
+    // Navio sem ninguém de vigia é convite.
+    const alone = kind === 'todos' && hasOwnShip() && !t.no.length && t.asked.length === t.able.length;
+    const S = CHIEF_RULES.shipAlone;
+    const gone = alone && npcRng('navio-so|' + livingSeed() + '|' + c.npcId + '|' + livingDay())() * 100 < S.pct ? loseHold(S.hold, 'Levado do navio sem vigia', tx) : 0;
+    if (gone) crewTell('navio-so|' + livingDay(), CHIEF_LINES.shipRobbed);
+    C.opening = null;
+    const vit = getActorVitals(c.npc.id);
+    chiefMoved('encarado', tx);
+    return { ok: true, npc: c.npc, vitals: { hp: vit.hp, maxHp: vit.maxHp }, hours: 1, lines: chiefSay(CHIEF_LINES.go, c.name),
+      note: `Duelo contra ${c.name}, rank ${c.npc.rank}. Com o capitão: ${t.go.length ? t.go.map(m => m.name).join(', ') : 'ninguém'}.${t.no.length ? ' Não quis ir: ' + t.no.map(m => m.name).join(', ') + '.' : ''}${gone ? ` Levaram ${gone} volumes do navio sem vigia.` : ''}` };
+  }
+
+  /** A luta com um chefe abre com o que o preparo e o encontro deixaram. */
+  function chiefOpens(f) {
+    f.phase = 0;
+    f.mode = null;
+    if (!chiefIs(f.foeId)) return;
+    const c = ensureState().combat.chefe;
+    const F = CHIEF_RULES.first.conversa;
+    f.team = Array.isArray(c.team) ? c.team.slice() : null;
+    f.read = c.info >= 2 ? COMBAT_ROUND.watch.weak : c.info ? COMBAT_ROUND.watch.pattern : 0;
+    if (c.first && c.first.how === 'conversa') {
+      if (c.first.won) { f.foeBreath = F.breath; f.foeGuard = F.guard; } else f.habit = { golpe: F.habit, forte: F.habit };
+    }
+  }
+
+  /** Como o chefe luta agora (null = do jeito de sempre). */
+  function chiefMode(fight) { return (fight && fight.mode && CHIEF_RULES.modes[fight.mode]) || null; }
+
+  /** Os jeitos que este chefe guarda para quando está perdendo: os do códex vêm com ele; os outros, da semente. */
+  function chiefModes(foeId) {
+    if (chiefIs(foeId)) return ensureState().combat.chefe.modes;
+    const all = Object.keys(CHIEF_RULES.modes);
+    const h = npcHash32('fases|' + livingSeed() + '|' + String(foeId).toUpperCase());
+    return [all[h % all.length], all[(h + 1 + (h >>> 8) % (all.length - 1)) % all.length]];
+  }
+
+  /** Caiu a certa vida: o chefe muda de jeito. Um golpe que passa por duas marcas leva direto à segunda. */
+  function chiefPhase(fight, foeId, told) {
+    const at = CHIEF_RULES.phases.filter(x => hpPct(getActorVitals(foeId)) <= x).length;
+    if (at <= (Number(fight.phase) || 0)) return;
+    fight.phase = at;
+    fight.mode = chiefModes(foeId)[at - 1];
+    fight.beat = 0;
+    fight.foeGuard = COMBAT_ROUND.guard.full;
+    fight.foeBreath = clamp(fight.foeBreath + CHIEF_RULES.phaseBreath, 0, 100);
+    told.push(chiefTold(CHIEF_LINES[fight.mode], foeId, `${fighterName(foeId)} mudou de jeito: agora ${chiefMode(fight).label}.`));
+  }
+
+  /** Os dois golpes fortes se encontram: quem passa sai da força, do fôlego e do preparo de cada um. Sem sorteio. */
+  function chiefClash(fight, foeId) {
+    const K = CHIEF_RULES.clash;
+    const power = (s) => (s.PD + s.RV) / 2;
+    const C = ensureState().combat;
+    const mine = Math.round(power(getActorAxes('PLAYER').scores) * breathMult(C.playerStamina) * getInjuryPenalty('Capitão', 'forca').multiplier + chiefPrep(foeId).train * CHIEF_RULES.train.clash + lessonGain('choque', 'clash'));
+    const his = Math.round(power(getActorAxes(foeId).scores) * breathMult(fight.foeBreath) * (chiefMode(fight) || { hit: 1 }).hit);
+    return { mine, his, how: mine - his >= K.edge ? 'win' : his - mine >= K.edge ? 'lose' : 'draw' };
+  }
+
+  /**
+   * O que segura o capitão de pé quando o corpo já desistiu: alguém do bando em perigo, a volta contra quem já o derrubou, ou o sonho que ele
+   * contou e foi atrás. null = nada forte o bastante.
+   * @returns {{id: string, who: string}|null}
+   */
+  function captainMotive(fight, foeId) {
+    const W = CHIEF_RULES.will;
+    if (fight.dying) return { id: 'alguem', who: fight.dying.name };
+    const near = (state.crew || []).filter(m => m && m.alive !== false && !m.captured && fight.hurt.includes(m.id) && trustInCaptain(m) >= W.bond).sort((a, b) => trustInCaptain(b) - trustInCaptain(a))[0];
+    if (near) return { id: 'alguem', who: near.name };
+    const lost = (ensureState().combat.quedas || {})[String(foeId).toUpperCase()];
+    // Cair de novo no mesmo dia é teimosia; a revanche pede que a derrota tenha tido tempo de doer.
+    if (lost && livingDay() > lost && livingDay() - lost <= W.lostDays) return { id: 'revanche', who: '' };
+    const s = captainStory();
+    return s.dream && s.step > 0 ? { id: 'sonho', who: '' } : null;
+  }
+
+  /** Vontade: o golpe que derrubaria o capitão não derruba, uma vez por luta. @returns {boolean} ficou de pé? */
+  function holdOn(fight, foeId, reply, told) {
+    const m = isChief(foeId) && !fight.will ? captainMotive(fight, foeId) : null;
+    if (!m) return false;
+    const me = ensureState().combat.actorVitals.PLAYER;
+    me.hp = Math.max(1, Math.round(me.maxHp * CHIEF_RULES.will.hpPct / 100));
+    me.status = 'ativo';
+    fight.will = m.id;
+    reply.defenderDefeated = false;
+    reply.defenderHpAfter = me.hp;
+    told.push(chiefTold(CHIEF_LINES.will[m.id], foeId, `Vontade: ${captainDisplayName()} fica de pé com ${me.hp} de vida. Só acontece uma vez por luta, e o corpo cobra depois.`, m.who));
+    return true;
+  }
+
+  /** Quem ficou de fora e não aguenta ver: entra na frente do golpe, pela confiança e pelo laço. Ninguém pede. @returns {object|null} o tripulante */
+  function chiefStepIn(fight, foeId, rnd) {
+    const S = CHIEF_RULES.stepIn;
+    if (!isChief(foeId) || fight.stepIn || hpPct(getActorVitals('PLAYER')) >= S.belowPct) return null;
+    const inside = standingCrew(fight).map(m => m.id);
+    const m = arcsFreeCrew().filter(x => memberWeight(x) > 0 && !fight.out[x.id] && !inside.includes(x.id) && trustInCaptain(x) >= S.trust).sort((a, b) => trustInCaptain(b) - trustInCaptain(a))[0];
+    return m && rnd() * 100 < S.basePct + S.perTrust * (trustInCaptain(m) - S.trust) ? m : null;
+  }
+
+  /** O fim da luta com um chefe: o que muda para ele, o que o corpo cobra e o que se aprendeu. Dentro de transação. */
+  function settleChief(fight, foeId, ended, told, tx) {
+    const C = ensureState().combat;
+    const day = livingDay();
+    const cap = captainDisplayName();
+    if (fight.will) {
+      const w = addInjury('Capitão', 'Corpo no limite', { part: 'tronco', severity: 'grave', days: CHIEF_RULES.will.days, cause: 'COMBAT_WILL' });
+      C.playerFatigue = 100;
+      C.playerStamina = 0;
+      told.push({ lines: [`Quando tudo para, ${cap} tenta andar e não consegue. O corpo mandou a conta.`, `Só depois ${cap} sente o que fez. As mãos não fecham.`], note: `O preço da vontade: ${w.label.toLowerCase()} por ${w.daysRemaining} dias e fadiga no máximo.` });
+    }
+    if (ended === 'derrota') C.quedas = Object.assign({}, C.quedas, { [String(foeId).toUpperCase()]: day });
+    if (chiefIs(foeId)) {
+      const c = C.chefe;
+      if (CREW_FIGHT_WON.includes(ended)) {
+        c.fallen = true;
+        if (inPort()) noteIslandStanding(state.islandCode, CHIEF_RULES.standing, cap + ' derrubou ' + c.name + ', que mandava no cais.', 'chefe');
+        chiefMoved('caiu', tx);
+      } else {
+        if (ended === 'acordo') c.untilDay = Math.min(c.untilDay, day + 1);
+        chiefMoved(ended === 'derrota' ? 'venceu' : 'ficou', tx);
+      }
+    }
+    const L = CHIEF_RULES.lesson;
+    const kinds = [fight.clashed ? 'choque' : '', { furia: 'folego', muralha: 'guarda', caca: 'leitura' }[fight.mode] || 'leitura', 'folego', 'guarda', 'leitura'];
+    const kind = kinds.find(k => k && !(C.licoes || {})[k]);
+    if (fight.round < L.minRounds || C.licao || !kind) return;
+    C.licao = { kind, from: fighterName(foeId), steps: 0, lastDay: day };
+    if (tx) tx.queueEvent('CHIEF_LESSON', { kind, step: 0, done: false, day }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    told.push(chiefTold(CHIEF_LINES.lesson, foeId, `Lição a tirar de ${fighterName(foeId)}: ${L.kinds[kind].label}. Pede ${L.sessions} sessões, com dias entre uma e outra.`));
+  }
+
+  /** A lição que o capitão pode praticar hoje. null = nenhuma, ou o corpo ainda está digerindo a última sessão. */
+  function lessonToday() {
+    const l = ensureState().combat.licao;
+    return l && CHIEF_RULES.lesson.kinds[l.kind] && livingDay() - l.lastDay >= CHIEF_RULES.lesson.restDays && quietDays() ? l : null;
+  }
+
+  /** Uma sessão da lição. Na última, vira um costume do capitão: pequeno, e dele. */
+  function practiceLesson() {
+    if (!lessonToday()) return { ok: false, msg: 'O corpo ainda não digeriu a última sessão.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    return runTx('Lição de chefão', ['UVP_COMBAT_RESOLVER'], (tx) => {
+      const C = ensureState().combat;
+      const L = CHIEF_RULES.lesson;
+      const l = C.licao;
+      l.steps += 1;
+      l.lastDay = livingDay();
+      const done = l.steps >= L.sessions;
+      const label = L.kinds[l.kind].label;
+      if (done) {
+        C.licoes = Object.assign({}, C.licoes, { [l.kind]: { from: l.from, day: livingDay() } });
+        C.licao = null;
+        safeLedger('LIÇÃO', captainDisplayName() + ' aprendeu a ' + label + '.');
+      }
+      if (tx) tx.queueEvent('CHIEF_LESSON', { kind: l.kind, step: l.steps, done, day: livingDay() }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      return { ok: true, hours: L.hours, lines: chiefSay(CHIEF_LINES[done ? 'learned' : 'practice'], l.from), note: done ? `Lição aprendida: ${label}.` : `Lição de ${l.from}, ${label}: sessão ${l.steps} de ${L.sessions}.` };
+    });
+  }
+
+  /** O que o cartão da luta mostra de um chefe: jeito, golpe anunciado e no que cada resposta daria. null = inimigo comum. Só leitura. */
+  function chiefView(foeId) {
+    const id = String(foeId || '').toUpperCase();
+    const fight = fightWith(id);
+    if (!fight || !isChief(id)) return null;
+    const big = fight.intent === 'forte';
+    const env = fightMods(fight.ground);
+    const force = tryForce('esquiva', getActorAxes('PLAYER').scores, getActorAxes(id).scores, ensureState().combat.playerFatigue, (fight.habit || {})['tentar:esquiva'] || 0, env.esquiva);
+    return { phase: Number(fight.phase) || 0, mode: chiefMode(fight) ? chiefMode(fight).label : null, big, needs: COMBAT_ROUND.needs, dodge: { force, ok: force >= COMBAT_ROUND.needs },
+      clash: canHeavy(env) ? chiefClash(fight, id) : null, will: Boolean(fight.will), next: chiefPrep(id).info >= CHIEF_RULES.info.max && fight.phase < CHIEF_RULES.phases.length ? CHIEF_RULES.modes[chiefModes(id)[Number(fight.phase) || 0]].label : null };
   }
 
   // --- Depois da luta: quem caiu e o que o navio dele levava (FOE_FATE, SPOILS_RULES) ---
@@ -2340,6 +2771,7 @@
     resolveTurn,
     exchange,
     duelAsk,
+    chiefView,
     roundChoices,
     battleSetting,
     canFace,
@@ -7456,7 +7888,7 @@
       mirrorGrowth(m, g);
     });
     Object.values(cl.trials || {}).forEach(t => { if (t.kind === 'trabalho' && inPort && t.code === state.islandCode) t.days += 1; });
-    return notes.concat(stepAboard(day, tx), stepPort(day, tx));
+    return notes.concat(stepAboard(day, tx), stepPort(day, tx), stepChief(day, tx));
   }
 
   // ---- O que o bando põe na cena ----
@@ -9175,6 +9607,15 @@
       urgent.push(op('duelo', 'duelo-recusar', 'duelo', 'recusar', Object.assign({ label: `Recusar o duelo com ${duel.npc.name}`, prioridade: 'Ninguém se machuca hoje', risco: 'Vão falar, e parte do bando também', preco: 'Um pouco do nome', outcome: `${cap} balança a cabeça.` }, o)));
     }
     const groups = [];
+    if (quietDays()) {
+      const chief = chiefOffers(op, cap);
+      const slow = (o) => ['licao', 'chefe-preparo'].includes(o.key);
+      const l = lessonToday();
+      if (l) chief.push(op('licao', 'licao', 'licao', '', { rest: 6, label: `Treinar o que ficou da luta com ${l.from}`, rumo: 'Lição', prioridade: 'Aprender a ' + CHIEF_RULES.lesson.kinds[l.kind].label, risco: 'Nenhum, só demora', preco: 'Umas horas, muitas vezes', outcome: `${cap} acha um canto vazio.` }));
+      // O encontro e a luta não esperam; o preparo e a lição revezam com o resto do porto.
+      urgent.push(...chief.filter(o => !slow(o)));
+      if (chief.some(slow)) groups.push(chief.filter(slow));
+    }
     const deal = dealHere();
     if (deal) {
       const T = DEAL_TEXT[deal.kind];
@@ -9207,6 +9648,8 @@
     if (ea.act === 'ladrao') return chaseThief();
     if (ea.act === 'batismo') return nameWeapon(ea.choice);
     if (ea.act === 'duelo') return answerDuel(ea.choice);
+    if (ea.act === 'chefe') return chiefAct(ea.choice);
+    if (ea.act === 'licao') return practiceLesson();
     if (ea.act === 'cerco') return answerHail(ea.choice);
     if (ea.act === 'derrotado') return decideFate(ea.choice);
     if (ea.act === 'saque') return pickSpoils(ea.choice);

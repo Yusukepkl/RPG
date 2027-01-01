@@ -297,13 +297,33 @@ function fightDetailsHtml(f) {
   return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${foeElement}${order}${place}`;
 }
 
+/** Botão de uma ordem da luta (sendFightOrder). */
+function fightOrderBtn(cmd, label) { return `<button type="button" data-fight-order="${cmd}" class="${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">${label}</button>`; }
+
+/** Luta com um chefe: o jeito dele agora e, com o golpe forte anunciado, no que daria cada resposta. */
+function chiefHtml(f, live) {
+  const c = live ? window.UVP_COMBAT_RESOLVER.chiefView(live.foeId) : null;
+  if (!c) return '';
+  const now = c.mode ? `<p id="cena-luta-fase" class="text-xs text-amber-200"><strong>${esc(f.enemy)} mudou de jeito:</strong> ${esc(c.mode)}.</p>` : '';
+  const next = c.next ? `<p id="cena-luta-fase-seguinte" class="text-xs text-slate-300">Se perder mais sangue, ${esc(c.next)}.</p>` : '';
+  if (!c.big) return now + next;
+  const meet = { win: 'passa por cima', draw: 'os dois param', lose: 'leva a pior' };
+  return `${now}${next}<div id="cena-luta-aviso" class="p-2 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-1.5 text-xs text-slate-300">
+      <p class="font-bold text-rose-200">Golpe forte de ${esc(f.enemy)} a caminho</p>
+      <p>Defender segura a maior parte e gasta a guarda.</p>
+      <p>Sair da frente: força ${c.dodge.force} de ${c.needs}, ${c.dodge.ok ? 'dá certo' : 'não dá certo'}.</p>
+      ${c.clash ? `<p>Bater forte junto: ${c.clash.mine} contra ${c.clash.his}, ${meet[c.clash.how]}.</p>` : '<p>Bater forte junto: falta fôlego.</p>'}
+      <div class="flex flex-wrap gap-1.5">${fightOrderBtn('defender', 'Defender')}${fightOrderBtn('esquivar', 'Sair da frente')}${c.clash ? fightOrderBtn('choque', 'Bater forte junto') : ''}</div>
+    </div>`;
+}
+
 /** Os dois navios lado a lado e o que o capitão pode mandar além do próprio golpe: um duelo, ou os canhões. */
 function fightOrdersHtml(f, live) {
   if (!live) return '';
   const E = window.UVP_COMBAT_RESOLVER;
   const sea = live.sea;
   const wear = state.enginesV6.craft.wear;
-  const btn = (cmd, label) => `<button type="button" data-fight-order="${cmd}" class="${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">${label}</button>`;
+  const btn = fightOrderBtn;
   const parts = (hull, sails, guns) => `casco <strong class="${hull < 30 ? 'text-rose-200' : 'text-slate-100'}">${Math.round(hull)}%</strong>, velas <strong class="${sails < 30 ? 'text-rose-200' : 'text-slate-100'}">${Math.round(sails)}%</strong>, canhões <strong class="${guns < 30 ? 'text-rose-200' : 'text-slate-100'}">${Math.round(guns)}%</strong>`;
   const ask = E.duelAsk(live.foeId);
   const seaHtml = sea ? `<div id="cena-luta-navios" class="text-xs text-slate-300 space-y-1.5">
@@ -316,7 +336,7 @@ function fightOrdersHtml(f, live) {
   return seaHtml + duel;
 }
 
-/** O capitão manda nos canhões ou propõe o duelo: é a vez dele na rodada, como qualquer outra escolha. */
+/** O capitão responde ao golpe anunciado, manda nos canhões ou propõe o duelo: é a vez dele na rodada, como qualquer outra escolha. */
 function sendFightOrder(cmd) {
   const live = state.enginesV6.combat.fight;
   const shown = state.currentScene;
@@ -325,6 +345,16 @@ function sendFightOrder(cmd) {
   const foe = (shown.combatState && shown.combatState.enemy) || 'o inimigo';
   const num = state.meta.sceneNumber;
   const duel = cmd === 'duelo';
+  // As três respostas ao golpe anunciado de um chefe são as mesmas ações da lista de escolhas.
+  const answer = {
+    defender: ['Defender o golpe de ' + foe, cap + ' firma os pés e fecha os braços.', { type: 'combat_guard' }],
+    esquivar: ['Sair da frente do golpe de ' + foe, cap + ' espera até o último instante.', { type: 'combat_try', tryKind: 'esquiva', strike: false }],
+    choque: ['Bater forte junto com ' + foe, cap + ' não sai do lugar e puxa o braço.', { type: 'combat', techniqueId: 'TEC-001', heavy: true }]
+  }[cmd];
+  if (answer) {
+    playAndShowScene(answer[0], answer[1], { engineAction: Object.assign({ defenderId: live.foeId, defenderName: foe }, answer[2]), expectedSceneNumber: num, idempotencyKey: 'ui-fight-' + num + '-' + cmd });
+    return;
+  }
   const where = { casco: 'no casco', velas: 'nas velas', canhoes: 'nos canhões' }[cmd];
   playAndShowScene(duel ? 'Propor um duelo a ' + foe : 'Mandar os canhões ' + where, duel ? cap + ' levanta a mão e pede espaço.' : cap + ' corre até a bateria e aponta com o braço.', {
     engineAction: { type: 'combat_talk', talk: duel ? 'duelo' : 'canhoes', aim: duel ? undefined : cmd, defenderId: live.foeId, defenderName: foe },
@@ -350,6 +380,7 @@ function fightCardHtml(f) {
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
     ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
     ${dying ? `<div id="cena-luta-risco" class="text-xs font-bold text-rose-200">${esc(dying.name)} pode morrer aqui. ${dying.left > 1 ? `Dá tempo de tirar dali: ${dying.left} rodadas.` : 'É agora ou nunca.'}</div>` : ''}
+    ${chiefHtml(f, live)}
     ${fightDetailsHtml(f)}
     ${fightOrdersHtml(f, live)}
   </div>`;
