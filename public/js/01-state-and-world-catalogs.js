@@ -30,10 +30,14 @@ const UVP_PACOTES = (function () {
       { mundo: 'UVP_CODEX_MUNDO', jutsus: 'UVP_CODEX_JUTSUS', lore: 'UVP_CODEX_LORE', textos: 'UVP_CODEX_TEXTOS' }));
 
   /** Refaz as fichas que vieram em colunas: null quer dizer "esta ficha não tem o campo"; coluna vazia espera o pacote. */
+  // Coluna de poucos valores vem como {v: valores, i: uma letra por ficha}, o índice do valor (gerar-codex-json.mjs).
+  const LETRAS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+  const coluna = (c) => (c && !Array.isArray(c) && typeof c === 'object' ? Array.from(c.i, l => c.v[LETRAS.indexOf(l)]) : c);
   function abrirColunas() {
     const D = naPagina.UVP_CODEX_DADOS;
-    Object.entries((D && D.colunas) || {}).forEach(([col, campos]) => {
+    Object.entries((D && D.colunas) || {}).forEach(([col, brutas]) => {
       if (D.colecoes[col]) return;
+      const campos = Object.fromEntries(Object.entries(brutas).map(([n, c]) => [n, coluna(c)]));
       const nomes = Object.keys(campos);
       const total = campos[nomes.find(n => Array.isArray(campos[n]))].length;
       D.colecoes[col] = Array.from({ length: total }, (_, i) => {
@@ -2452,6 +2456,8 @@ function migrateStateSchema(target) {
   if (!Array.isArray(target.delayedConsequences)) target.delayedConsequences = [];
   if (!target.timeControl || typeof target.timeControl !== 'object') target.timeControl = {};
   target.timeControl.agesLocked = true;
+  // A abertura das idades só existe dentro da transação do salto: se um save trouxer a marca, ela não vale.
+  delete target.timeControl.skip;
   if (fromV < 2 || !Array.isArray(target.sceneArchive)) {
     if (!Array.isArray(target.sceneArchive)) target.sceneArchive = [];
     if (!Array.isArray(target.vectorIndex)) target.vectorIndex = [];

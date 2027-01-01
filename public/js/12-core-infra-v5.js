@@ -294,6 +294,7 @@
     ARC5_MILESTONE: ev('UVP_ARCS', ['id', 'day'], [], 'Marco do arco 5 cumprido (C1 a C8).'),
     SAGA_STARTED: ev('UVP_ARCS', ['n', 'moldId', 'code', 'day'], [], 'Uma saga nova começou depois do arco 5 (gancho numa ilha do mesmo mar).'),
     SAGA_ENDED: ev('UVP_ARCS', ['n', 'moldId', 'code', 'ending', 'day'], [], 'Uma saga chegou ao desfecho, com o bando ou sem ele.'),
+    TIME_SKIPPED: ev('UVP_ARCS', ['choice', 'code', 'fromDay', 'day'], [], 'O jogador escolheu passar um tempo numa ilha: o mundo andou, o bando treinou e as idades andaram.'),
     CATASTROPHE_TRIGGERED: ev('UVP_ARCS', ['type', 'code', 'region', 'day', 'saved', 'lost'], [], 'A catástrofe do arco 5 aconteceu.'),
     SUPERNOVA_DECLARED: ev('UVP_ARCS', ['crewId', 'members', 'nickname', 'day'], [], 'O bando do jogador entrou na Pior Geração.'),
     CREW_MEMBER_CAPTURED: ev('UVP_ARCS', ['memberId', 'name', 'code', 'day'], [], 'Um tripulante foi levado pela Marinha na fuga.'),

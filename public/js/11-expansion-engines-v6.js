@@ -15484,6 +15484,7 @@
     const here = arcsHere();
     const out = { arc: a.current, phase: a.phase, far: Boolean(a.siege), replace: false, conspirator: a.conspirator ? a.conspirator.name : null };
     if (!here) return out;
+    Object.assign(out, timeSkipBeat(a, Number(sceneNumber) || 0, here));
     if (a.phase === 'crise') {
       out.replace = true;
       out.acts = arcsActsNow(a);
@@ -15646,7 +15647,10 @@
   /** Passo das sagas, no dia e na cena: abre, vira crise e fecha pelo relógio. */
   function sagaStep(a, day, tx) {
     if (!sagaOn(a)) return;
+    // No salto de tempo escolhido a próxima saga espera a volta do bando.
+    if (ensureTimeControl().skip) return;
     const S = sagaBook(a);
+    if (S.skip && S.skip.report && S.skip.report.scene < arcsScene()) S.skip.report = null;
     if (S.nextDay === null) S.nextDay = (Number(a.arcs.arc5.completedDay) || day) + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|0');
     if (!S.current) { if (day >= S.nextDay) sagaOpen(a, S, day, tx); return; }
     const s = S.current;
@@ -15671,6 +15675,198 @@
       calmUntil: s ? null : S.nextDay,
       past: S.history.slice(0, 5).map(h => ({ n: h.n, label: (sagaMold(h.moldId) || {}).label || '', place: h.name, ending: h.ending }))
     };
+  }
+
+  // ---- Salto de tempo escolhido (0.22.0) ----
+  // Só o jogador pula (TIME_SKIP em 02). No fim de uma saga, com o bando inteiro em porto, a cena pode
+  // oferecer uns meses na ilha. O mundo anda dia a dia pelo relógio único, o bando treina pelo que já
+  // existe, as idades andam (03) e a cena da volta conta o que mudou, uma vez.
+
+  /** Por que o bando não pode passar um tempo aqui agora (null = pode). Só leitura. */
+  function timeSkipBlock(a) {
+    const S = sagaOn(a) ? a.sagas : null;
+    if (!S || S.current || a.phase || a.siege) return 'O mundo não está calmo para isso.';
+    const K = S.skip || {};
+    const last = S.history && S.history[0];
+    if (!last || S.n < TIME_SKIP.firstAfterSagas || (K.last && S.n - K.last < TIME_SKIP.sagasBetween)) return 'Ainda é cedo para o bando parar.';
+    if (K.declined === S.n) return 'O capitão já decidiu seguir.';
+    if (livingDay() - last.endDay > TIME_SKIP.offerDays) return 'A hora de parar passou.';
+    const v = ensureState();
+    const L = ensureLiving();
+    if (!arcsHere() || v.voyage.active) return 'Só em porto.';
+    if (L.prison || v.combat.fight) return 'Agora não dá.';
+    const crew = state.crew || [];
+    const away = crew.some(m => !arcsFreeCrew().includes(m) || atSchool(m));
+    if (!crew.length || away || (a.captured && a.captured.status === 'preso')) return 'Falta gente do bando.';
+    if (mourningView().waiting) return 'O bando tem alguém para enterrar.';
+    const cl = crewLifeState() || {};
+    return cl.mutiny || cl.leaving ? 'O bando precisa se acertar antes.' : null;
+  }
+
+  /** A duração só vale na cena logo depois de o capitão pensar no assunto: é a prova de que foi pedido dele. */
+  function timeSkipReady() {
+    const a = arcsState();
+    const K = a && a.sagas && a.sagas.skip;
+    return Boolean(K && K.asked === arcsScene() && !timeSkipBlock(a));
+  }
+
+  /** O que a cena recebe: a calma entre sagas, o convite (só de manhã), as durações ou o resumo da volta. Só leitura. */
+  function timeSkipBeat(a, sceneNumber, here) {
+    const S = sagaOn(a) ? a.sagas : null;
+    if (!S) return {};
+    const K = S.skip || {};
+    const out = { calm: !S.current && Number(S.nextDay) - livingDay() > SAGA_TUNING.calmRestHours / 24 };
+    if (K.report && K.report.scene === sceneNumber) out.skipReport = K.report;
+    if (timeSkipBlock(a)) return out;
+    if (K.asked === sceneNumber) out.skipChoices = { place: here.name, list: TIME_SKIP.choices.map(c => ({ id: c.id, label: c.label })) };
+    else if (dayPartOf(UVP_CLOCK.getMinute()).id === 'manha') out.skipOffer = { place: here.name };
+    return out;
+  }
+
+  /** O que se compara antes e depois do salto. */
+  function timeSkipPhoto() {
+    const L = ensureLiving();
+    const ps = ensurePowerSheet();
+    const grown = (m) => {
+      const g = growthOf(m);
+      const stage = {};
+      growthSystems(g).forEach(id => { stage[id] = stageForXp(g.mastery[id]).stage; });
+      return { id: m.id, name: m.name, rank: g.rank, stage, second: Boolean(g.second), fruit: Boolean(g.fruit), haki: Object.keys(HAKI_KINDS).filter(k => g.haki[k].day) };
+    };
+    const control = {};
+    Object.keys(L.islandControl).forEach(code => { control[code] = L.islandControl[code].fac + '|' + (L.islandControl[code].seat || ''); });
+    const poster = {};
+    posterList(L).forEach(p => { poster[p.alvo] = Number(p.valor) || 0; });
+    const cap = {};
+    activeSystemIds(ps).forEach(id => { cap[id] = stageForXp(ps.mastery[id]).stage; });
+    return { day: livingDay(), crew: (state.crew || []).map(grown), control, poster, cap };
+  }
+
+  /** Um dia de treino do bando todo, descansado: a mesma conta do treino da cena, uma vez por dia para cada um. */
+  function timeSkipTraining(tx) {
+    const crew = state.crew || [];
+    const rested = () => crew.forEach(m => { m.stamina = 100; m.lastActivity = ''; m.restedThisScene = false; });
+    crew.forEach(m => { rested(); if (memberWeight(m) > 0) trainMember(m, tx); });
+    rested();
+    if (hasOwnShip()) state.meta.hull = Math.min(100, (Number(state.meta.hull) || 0) + TIME_SKIP.hullPerBreak);
+    const ps = ensurePowerSheet();
+    const id = ps && activeSystemIds(ps)[0];
+    if (id) trainSystem(id, 'Meses em terra');
+  }
+
+  function namesInProse(list) { return list.length < 2 ? list.join('') : list.slice(0, -1).join(', ') + ' e ' + list[list.length - 1]; }
+
+  /** A volta em prosa curta: quem envelheceu, o que aprendeu, o que mudou lá fora. Sem número de sistema. */
+  function timeSkipTell(a, before, years, isl, cut) {
+    const T = TIME_SKIP_LINES;
+    const L = ensureLiving();
+    const put = (text, f) => String(text).replace(/\{(\w+)\}/g, (_, k) => f[k] || '');
+    const pick = (list, salt) => list[npcHash32(livingSeed() + '|volta|' + before.day + '|' + salt) % list.length];
+    const cap = captainDisplayName();
+    const crew = state.crew || [];
+    const say = (emotion, parts) => ({ emotion, text: parts.filter(Boolean).join(' ') });
+
+    const older = crew.filter(m => years['crew:' + (m.id || m.name)]).map(m => m.name);
+    if (years['captainCanon:age'] || years['captain:age']) older.unshift(cap);
+    const used = new Set();
+    const learned = before.crew.map(was => {
+      const m = crewMemberById(was.id);
+      if (!m) return null;
+      const now = growthOf(m);
+      const fresh = growthSystems(now).filter(id => !(id in was.stage));
+      const haki = Object.keys(HAKI_KINDS).find(k => now.haki[k].day && !was.haki.includes(k));
+      const up = growthSystems(now).find(id => was.stage[id] && stageForXp(now.mastery[id]).stage > was.stage[id]);
+      if (fresh.length || haki) return { weight: 3, text: put(pick(T.learned.novo, was.id), { quem: m.name, poder: fresh.length ? growthSystemName(now, fresh[0]) : HAKI_KINDS[haki].label }) };
+      if (up) return { weight: 2, text: put(pick(T.learned.estagio, was.id), { quem: m.name, poder: growthSystemName(now, up) }) };
+      if (now.rank !== was.rank) return { weight: 1, text: put(pick(T.learned.forca, was.id), { quem: m.name }) };
+      const line = T.learned.treino.find((t, i) => !used.has(i) && used.add(i));
+      const own = growthSystems(now)[0];
+      return line ? { weight: 0, text: put(line, { quem: m.name, poder: own ? growthSystemName(now, own) : 'os punhos' }) } : null;
+    }).filter(Boolean).sort((x, y) => y.weight - x.weight).slice(0, TIME_SKIP.report.learned).map(x => x.text);
+    const ps = ensurePowerSheet();
+    const capUp = activeSystemIds(ps).find(id => before.cap[id] && stageForXp(ps.mastery[id]).stage > before.cap[id]);
+    learned.push(capUp ? put(T.learned.estagio[0], { quem: cap, poder: (getSystem(capUp) || {}).label || 'a fruta' }) : put(T.learned.capitao, { quem: cap }));
+    const left = before.crew.filter(was => !crewMemberById(was.id)).map(was => put(T.left, { quem: was.name }));
+
+    const changed = Object.keys(L.islandControl).filter(code => (L.islandControl[code].fac + '|' + (L.islandControl[code].seat || '')) !== (before.control[code] || ''))
+      .map(code => ({ isl: islandByCode(code), ctl: L.islandControl[code] })).filter(x => x.isl)
+      .sort((x, y) => Number(y.isl.sea === isl.sea) - Number(x.isl.sea === isl.sea) || y.ctl.sinceDay - x.ctl.sinceDay || String(x.isl.code).localeCompare(String(y.isl.code)))
+      .slice(0, TIME_SKIP.report.islands).map((x, i) => put(T.islandOne[i % T.islandOne.length], { ilha: x.isl.name, dono: ofActor(x.ctl.fac, x.ctl.seat) }));
+    const mine = captainPoster(L);
+    const raised = posterList(L).filter(p => p.estado !== 'morto' && Number(p.valor) > (before.poster[p.alvo] || 0) && (p.alvo === 'crew:capitao' || crew.some(m => p.alvo === 'crew:' + m.id)))
+      .map(p => p.alvo === 'crew:capitao' ? cap : crew.find(m => p.alvo === 'crew:' + m.id).name);
+    const poster = raised.length ? put(T.posterUp, { quem: namesInProse(raised) }) : mine ? T.posterSame : T.noPoster;
+
+    // Só manchete que já chegou aqui, curta, sem conta e sem lista.
+    const headlines = (state.morgansNews || []).filter(n => n && n.day > before.day && Number(n.deliveryDay) <= livingDay() && !/[\d()";]/.test(n.headline || '') && String(n.headline).length <= 120)
+      .sort((x, y) => Number(y.peso) - Number(x.peso) || y.day - x.day);
+    const rc = state.rivalCrew;
+    const rivalNews = rc && headlines.find(n => n.headline.includes(rc.name));
+    const rival = !rc || !rc.name ? '' : rivalNews ? put(T.rivalNews, { rival: rc.captainName || rc.name, texto: rivalNews.headline.replace(/\.$/, '') }) : put(T.rival[rc.estado] || T.rival.rival, { rival: rc.captainName || rc.name });
+    const top = headlines.find(n => n !== rivalNews && !n.aboutPlayer);
+    return [
+      say('O tempo que passou', [put(pick(T.work.filter(t => hasOwnShip() || !/navio/.test(t)), 'dias'), { ilha: isl.name }), cut ? T.cut : '']),
+      say('Quem volta', [older.length ? put(T.older, { quem: namesInProse(older) }) : T.noBirthday].concat(learned, left)),
+      say('O que mudou lá fora', (changed.length ? changed : [T.worldStill]).concat(poster)),
+      say('Notícia velha', [rival, top ? put(T.news, { texto: top.headline.replace(/\.$/, '') }) : ''])
+    ].filter(p => p.text);
+  }
+
+  /**
+   * Passar um tempo nesta ilha. 'pensar' abre as durações na cena seguinte; uma duração de TIME_SKIP roda o
+   * salto inteiro numa transação; 'depois' fecha a oferta até a próxima saga.
+   */
+  function timeSkip(choice) {
+    const blocked = playerGate('time_skip');
+    if (blocked) return blocked;
+    const pick = TIME_SKIP.choices.find(c => c.id === choice) || null;
+    return arcsAct('tempo numa ilha', (a) => {
+      if (!pick && choice !== 'pensar' && choice !== 'depois') return 'Essa escolha não existe.';
+      const why = timeSkipBlock(a);
+      if (why) return why;
+      return choice !== 'pensar' && (a.sagas.skip || {}).asked !== arcsScene() - 1 ? 'A conversa sobre parar já passou.' : null;
+    }, (a, tx) => {
+      const S = a.sagas;
+      if (!S.skip) S.skip = { last: null, count: 0, asked: null, declined: null, report: null };
+      const K = S.skip;
+      const isl = arcsHere();
+      if (choice === 'pensar') { K.asked = arcsScene(); return { ok: true, hours: 0.5, prose: 'A mesa fica quieta. Alguém pergunta: por quanto tempo?' }; }
+      K.asked = null;
+      if (choice === 'depois') { K.declined = S.n; return { ok: true, hours: 0.5, prose: 'Fica para outra vez. Ninguém discute, e alguém já desdobra a carta.' }; }
+
+      const before = timeSkipPhoto();
+      const opened = openTimeSkip({ playerTimeOrder: true, choice });
+      if (!opened.ok) return opened;
+      let passed = 0;
+      let cut = false;
+      while (passed < pick.days && !cut) {
+        const step = Math.min(TIME_SKIP.stepDays, pick.days - passed);
+        const r = advanceDays(step, 'tempo em ' + isl.name);
+        if (!r || !r.ok) throw new Error((r && r.msg) || 'O relógio do salto não andou.');
+        passed += step;
+        tickInjuriesByDays(step);
+        if (passed % TIME_SKIP.trainEveryDays === 0) timeSkipTraining(tx);
+        cut = passed < pick.days && Boolean((crewLifeState() || {}).mutiny);
+      }
+      const vit = ensureState().combat.actorVitals && ensureState().combat.actorVitals.PLAYER;
+      if (vit && vit.status !== 'morto') vit.hp = vit.maxHp;
+      if (state.crewMorale) state.crewMorale.fatigue = 0;
+      const years = closeTimeSkip(passed).years;
+      // A lista da Pior Geração guarda a própria cópia da idade do bando.
+      (a.supernovas || []).forEach(s => {
+        const own = s.id === 'PLAYER' ? state.captainCanon : crewMemberById(s.id);
+        if (own && Number(own.age)) s.age = Number(own.age);
+      });
+      const day = livingDay();
+      S.nextDay = day + sagaSpan(a, SAGA_TUNING.calmDays, 'salto|' + S.n);
+      Object.assign(K, { last: S.n, count: K.count + 1, declined: null });
+      K.report = { scene: arcsScene(), title: (cut ? 'Antes do combinado' : pick.after) + ', em ' + isl.name, parts: timeSkipTell(a, before, years, isl, cut) };
+      arcsCause('TIME_SKIPPED', 'O bando passou ' + pick.label + ' em ' + isl.name + ', por escolha do capitão.', [isl.code], a.rootCauseId);
+      arcsLog(a, day, 'O bando passou um tempo em ' + isl.name + '.');
+      safeLedger('TEMPO', 'Salto escolhido pelo jogador em ' + isl.name + ': do dia ' + before.day + ' ao dia ' + day + '. Idades travadas de novo.');
+      if (tx) tx.queueEvent('TIME_SKIPPED', { choice, code: isl.code, fromDay: before.day, day }, { sourceEngine: 'UVP_ARCS' });
+      return { ok: true, hours: 1, days: passed, note: 'Tempo em ' + isl.name + ': ' + passed + ' dias.' };
+    });
   }
 
   // ---- Ações do capitão nos arcos livres ----
@@ -15813,7 +16009,9 @@
     chooseThird: arcsChooseThird,
     escape: arcsEscape,
     rescue: arcsRescue,
-    seekTruth: arcsSeekTruth
+    seekTruth: arcsSeekTruth,
+    timeSkip,
+    timeSkipReady
   });
 
   // ---------------------------------------------------------------------------

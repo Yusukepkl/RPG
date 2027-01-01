@@ -10,7 +10,7 @@
 1. **Nenhum motor novo.** O diretor das sagas é um bloco de `UVP_ARCS` (11), chamado por `arcsEvaluate` no passo do dia e da cena. Regras em 02
    (`SAGA_TUNING`, `SAGA_MOLDS`). A figura do centro vem do motor procedural (`UVP_PROCEDURAL_ENGINE.generateSagaFigure`, 12), sem gravar encontro.
 2. **Uma saga por vez, sem limite:** calma, gancho, crise e desfecho, cada fase com uma faixa de dias sorteada pela semente da partida. Vinte sagas
-   somam perto de um ano e meio de história.
+   somam perto de dois anos de história (faixas ajustadas no ADR-0030).
 3. **O mundo não espera.** A saga acontece numa ilha do mesmo mar, perto do bando, e fecha no dia dela, com o bando ou sem ele.
 4. **O desfecho sai dos atos.** O diretor só lê os atos do mundo vivo (`deeds`) feitos na ilha entre o gancho e o desfecho: os que o molde conta a
    favor de quem sofre e os que contam contra. Sem ato do bando, um dos dois fins "sem o bando".

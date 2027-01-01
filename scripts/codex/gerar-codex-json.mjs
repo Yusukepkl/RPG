@@ -60,6 +60,8 @@ export const PACOTES = {
   lore: { janela: 'UVP_CODEX_LORE', lore: true, listas: ['CODEX_CARTAS_NARRADOR'] },
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
 };
+/** Coleções que ficam inteiras na abertura, mas em colunas: o nome de cada campo entra uma vez só, e a primeira tela fica mais leve. */
+const EM_COLUNAS = ['JUJUTSU_CATALOG', 'BESTIARY_CATALOG_60', 'CULTURE_EVENTS', 'UNIVERSAL_POWERS_4', 'CULTURE_MILESTONES', 'RELIC_CHRONICLES_40'];
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 // O jornal e os cartazes são a especificação do motor (modelos com {bando}, formato dos dados): o jogador lê as notícias, não a receita.
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/, /^mundo\/doze-universos/, /^ilhas\/mapa-e-ilhas/, /^sagas\//, /^bando\//];
@@ -219,10 +221,19 @@ export function lerCodex() {
  * Lista de fichas em colunas: { campo: [valor de cada ficha] }, sem repetir o nome dos campos em cada ficha.
  * Ficha sem o campo leva null; campo de `vazios` leva '' no lugar da coluna (o texto vem no pacote).
  */
+// Coluna com até 64 valores diferentes vai como {v: valores, i: uma letra por ficha}: a primeira tela fica bem menor.
+// Quem abre é abrirColunas (01), com as mesmas letras.
+const LETRAS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+function poucosValores(valores) {
+  const v = [...new Set(valores.map(x => JSON.stringify(x)))];
+  if (v.length > LETRAS.length) return valores;
+  const d = { v: v.map(x => JSON.parse(x)), i: valores.map(x => LETRAS[v.indexOf(JSON.stringify(x))]).join('') };
+  return JSON.stringify(d).length < JSON.stringify(valores).length ? d : valores;
+}
 function emColunas(col, lista, vazios) {
   const campos = [...new Set(lista.flatMap(o => Object.keys(o)))];
   if (lista.some(o => Object.values(o).includes(null))) throw new Error(`${col}: campo com null não cabe em colunas`);
-  return Object.fromEntries(campos.map(c => [c, vazios.includes(c) ? '' : lista.map(o => (c in o ? o[c] : null))]));
+  return Object.fromEntries(campos.map(c => [c, vazios.includes(c) ? '' : poucosValores(lista.map(o => (c in o ? o[c] : null)))]));
 }
 
 /** Separa a abertura dos pacotes. Quem junta de volta é UVP_PACOTES (01), sem perder nem mudar nada. */
@@ -243,6 +254,10 @@ export function separar({ colecoes, lore }) {
       abertura.colecoes[col] = [];
     }
     if (regra.lore) { p.lore = lore; abertura.lore = {}; }
+  }
+  for (const col of EM_COLUNAS) {
+    abertura.colunas[col] = emColunas(col, colecoes[col], []);
+    delete abertura.colecoes[col];
   }
   return { abertura, pacotes };
 }
