@@ -1,0 +1,16 @@
+{
+  "lote": 89,
+  "nota": "Codinomes que sobraram da obra de origem, trocados em 01/01 (comando 1 do Antigravity, feito pelo Claude). Só onde a palavra é o nome de alguém ou de um lugar; clima, bicho, natureza de técnica e poder ficaram como estavam. Registro: estas trocas foram feitas à mão nos arquivos listados em 'onde'; o aplicar do originais.mjs não reaplica este lote.",
+  "nomes": {
+    "CAN-TEMPESTADE-ORORO": { "nome": "Iara Fontes", "trocar": ["Tempestade"], "antigo": "Tempestade", "onde": ["faccoes/faccoes-e-bandos.md", "faccoes/fichas.md", "tripulacoes/atois-dos-despertos.md", "culturas/atois-dos-despertos/historia.md", "culturas/atois-dos-despertos/marcos.md", "culturas/atois-dos-despertos/eventos.md", "poderes/tecnicas-atois-dos-despertos.md", "ilhas/grand-line.md"] },
+    "CAN-NOTURNO-KURT-WAGNER": { "nome": "Benito Salgado", "trocar": ["Noturno"], "antigo": "Noturno", "onde": ["faccoes/faccoes-e-bandos.md", "tripulacoes/atois-dos-despertos.md", "culturas/atois-dos-despertos/marcos.md", "culturas/atois-dos-despertos/eventos.md", "poderes/tecnicas-atois-dos-despertos.md"] },
+    "CAN-MISTICA": { "nome": "Celeste Queiroz", "trocar": ["Mística"], "antigo": "Mística", "onde": ["faccoes/faccoes-e-bandos.md", "culturas/atois-dos-despertos/marcos.md", "culturas/atois-dos-despertos/codex.md", "personagens/_catalogo-das-obras.md", "poderes/tecnicas-atois-dos-despertos.md"] },
+    "ATO-CAN-magia-illyana": { "nome": "Lívia Bicalho", "trocar": ["Magia (Lívia Bicalho)"], "antigo": "Magia", "onde": ["itens/culturas/atois-dos-despertos.md", "poderes/tecnicas-atois-dos-despertos.md"] },
+    "ATO-CAN-fera-hank-mccoy": { "nome": "Teodoro Pimenta", "trocar": [], "antigo": "Fera", "onde": [], "nota": "Nenhuma citação como nome sobrou; \"Fera\" no códex é bicho." },
+    "ATO-CAN-anjo-warren": { "nome": "Lauro Camargo", "trocar": [], "antigo": "Anjo", "onde": [], "nota": "Nenhuma citação como nome sobrou; \"Anjo\" no códex é rank de poder e lugar." },
+    "COR-CAN-charlotte-linlin": { "nome": "Hortênsia Viana", "trocar": ["Big Mom"], "antigo": "Big Mom", "onde": ["faccoes/faccoes-e-bandos.md", "faccoes/fichas.md", "poderes/frutas-paramecia.md"] },
+    "IMPERADOR-BARBA-BRANCA": { "nome": "Anselmo Alvarenga", "trocar": ["Barba Branca"], "antigo": "Barba Branca", "onde": ["faccoes/faccoes-e-bandos.md", "faccoes/fichas.md", "poderes/frutas-paramecia.md"], "nota": "Imperador citado só nas facções e nos marcos; não tinha entrada própria." },
+    "CAN-MONKEY-D-LUFFY": { "nome": "Mateus Fagundes", "trocar": ["Luffy"], "antigo": "Luffy", "onde": ["faccoes/faccoes-e-bandos.md"], "nota": "Citações que sobraram na tabela dos marcos do Chapéu de Palha." },
+    "atlas-encosta-de-syrup": { "nome": "Encosta do Melaço", "trocar": ["Encosta de Syrup", "vila de Syrup"], "antigo": "Encosta de Syrup", "onde": ["ilhas/east-blue.md", "ilhas/_atlas-notas.md", "personagens/corsarios.md", "personagens/_catalogo-das-obras.md", "culturas/corsarios/codex.md", "itens/culturas/corsarios.md"] }
+  }
+}

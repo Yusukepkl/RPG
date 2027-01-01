@@ -3089,10 +3089,10 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Félix Palheta man
 **Ditado local:** "Laranja boa aguenta vento forte, mas não aguenta mão preguiçosa."
 **Subcultura:** Vilas e Estaleiros do Mar do Leste
 **Clima:** Sol ameno com brisa salgada da tarde e chuvas rápidas no fim da estação seca
-**Vizinhos e rotas:** Três dias de escuna até Encosta de Syrup e duas luas curtas rumo a Cocoyasi
+**Vizinhos e rotas:** Três dias de escuna até Encosta do Melaço e duas luas curtas rumo a Cocoyasi
 **Rivalidades:** Disputa freguesia de pomares com vilas vizinhas e desconfia da presença do palhaço no cais
 
-## atlas-encosta-de-syrup — Encosta de Syrup
+## atlas-encosta-de-syrup — Encosta do Melaço
 `mar: Mar do Leste · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
 **Mar do Leste** · faixa E–C · tradição: Corsários dos Mares Indomáveis (One Piece)  

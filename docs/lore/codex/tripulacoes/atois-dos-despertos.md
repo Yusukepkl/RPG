@@ -7,7 +7,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 `capitão: Arnaldo Bastos · navio: Asa Escura · mar: Grande Linha · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
 **Navio:** Asa Escura
 **Bandeira:** Pano azul-escuro liso com pequeno círculo dourado cruzado ao meio.
-**Tripulação:** Arnaldo Bastos, Tempestade, Bento Arruda, Noturno e Catarina Prado.
+**Tripulação:** Arnaldo Bastos, Iara Fontes, Bento Arruda, Benito Salgado e Catarina Prado.
 **História:** Navio rápido silencioso usado em resgates discretos de jovens recém-despertos.
 **Fonte:** x-men.fandom.com/wiki/Blackbird
 

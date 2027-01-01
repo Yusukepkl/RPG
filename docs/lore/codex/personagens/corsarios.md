@@ -313,14 +313,14 @@ Rank: D · Região: Mar do Leste (ilha dominada por Ramiro Salema) · Papel: Nav
 **Aparência:** Humano comprido e magro de pele negra, cabelo crespo curto, sobrancelhas muito expressivas e sorriso nervoso de lado. Veste camisa marrom de trabalho com mangas presas, calça simples e bolsa de couro cruzada no peito cheia de cordame fino e bolinhas de chumbo, espiando atrás de barris empilhados num cais calmo.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: E · Região: Mar do Leste (vila de Syrup) · Papel: Atirador e inventor do Chapéu de Palha (neutro).
+Rank: E · Região: Mar do Leste (vila do Melaço) · Papel: Atirador e inventor do Chapéu de Palha (neutro).
 **Jeito:** Exagera números e feitos sem piscar, mas olha cada nó de corda com cuidado real.
 **Gesto:** Rola uma bolinha de chumbo entre os dedos enquanto espia por trás do barril.
 **Quer / Evita:** Acertar um tiro limpo e ser levado a sério / admitir que tá morrendo de frio na barriga.
 **Trato:** Desconhecido: inventa proeza pra espantar briga. Aliado: conserta tralha e vigia de cima. Inimigo: blefa até sobrar abertura.
 - "Se eu contasse a serpente que afundei na terça, você virava o barco aqui mesmo! Mas olha: tem cabo fino pra vender?"
 - "Hoje é dia de comprar prego e ir embora sossegado, tá? Nada de confusão com o pessoal de vocês."
-<!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Bartolomeu Teles","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila de Syrup"},"tags":["combatente","Mar do Leste"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Bartolomeu Teles","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila do Melaço"},"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-SANJI — Gael Resende
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 0 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
@@ -1225,7 +1225,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 
 ## COR-ORG-28 — Cláudio Moinho
 `idade: 50 · cultura: Corsários (One Piece) · rank: civil · região: Mar do Leste · profissão: Pescador de arrasto e barqueiro civil · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Pescador de arrasto e barqueiro civil · Encosta de Syrup (Mar do Leste)
+**Profissão e ilha:** Pescador de arrasto e barqueiro civil · Encosta do Melaço (Mar do Leste)
 **Aparência:** Homem largo de pele curtida pelo mar, calvície na frente, cabelo castanho grisalho nas têmporas e rosto marcado por linhas de riso. Veste camiseta azul desbotada, macacão de lona cinzenta e chapéu mole de pano, remendando uma rede verde de pesca sentado num caixote de cais tranquilo.
 **Raça:** Humano
 **Voz:** Conversador e tranquilo; sempre sabe onde o peixe mordeu ontem.

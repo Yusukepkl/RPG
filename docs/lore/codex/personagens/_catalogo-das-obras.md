@@ -83,7 +83,7 @@ na própria ilha até o marco de entrada.
 | Mateus Fagundes | Capitão/Lutador | Akuma Zoan (borracha, est. 1) + Haki latente | D | Mar do Leste (vila de moinhos) | Funda o bando (marco 1) |
 | Tobias Caldas | Combatente/Espadachim | — (três espadas) | C | Mar do Leste (base da Marinha, preso) | Marco 1 |
 | Nami | Navegador/Meteorologista | — | D | Mar do Leste (ilha dominada por Ramiro Salema) | Marco 2, de vez no marco 5 |
-| Bartolomeu Teles | Combatente/Atirador | — | E | Mar do Leste (vila de Syrup) | Marco 3 |
+| Bartolomeu Teles | Combatente/Atirador | — | E | Mar do Leste (vila do Melaço) | Marco 3 |
 | Gael Resende | Cozinheiro/Combatente | — | C | Mar do Leste (restaurante flutuante) | Marco 4 |
 | Guto Esteves | Médico/Boticário | Akuma Zoan (est. 1) | D | Grande Linha (ilha de inverno) | Marco 9 |
 | Amália Silveira | Especialista/Arqueóloga | Akuma Paramecia (est. 3) | B | Grande Linha (a serviço de Severino Maltez) | Marco 10 |
@@ -290,7 +290,7 @@ Atóis onde o gene desperta. Um dom por personagem, como na obra.
 | Benito Salgado | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grande Linha | Acrobata azul de fé profunda; some num estalo. |
 | Olegário Bicalho | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grande Linha | Gigante gentil de pele metálica. |
 | Caetano Duarte | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grande Linha | Ladrão de cartas carregadas de energia. |
-| Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grande Linha | Muda de rosto; espiã de causas próprias. |
+| Celeste Queiroz | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grande Linha | Muda de rosto; espiã de causas próprias. |
 | Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grande Linha | Caçador selvagem, rival de Bento Arruda. |
 | Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grande Linha | Comanda ventos e raios; respeitada por marinheiros. |
 | Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grande Linha | Sobrevivente velho de garras e memória quebrada. |

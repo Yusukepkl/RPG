@@ -29,7 +29,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Oficinas financiadas por governos temerosos ergueram autômatos blindados caçadores de traço genético.
 **Guerras e viradas:** Patrulhas invadiram portos mistos obrigando dezenas de civis a descer para os túneis Morlock.
 **Quedas e cicatrizes:** Bairros inteiros foram queimados deixando cicatrizes em inocentes sem dom nenhum.
-**Figuras marcantes:** Arnaldo Bastos, Tempestade, Bento Arruda e líderes Morlock.
+**Figuras marcantes:** Arnaldo Bastos, Iara Fontes, Bento Arruda e líderes Morlock.
 **Legado hoje:** O medo dessas máquinas de ferro segue aceso em cada vigília costeira.
 **Fonte:** x-men.fandom.com/wiki/Sentinels
 
@@ -49,7 +49,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Sobre um atol vivo coberto de árvores raras, antigas facções rivais selaram trégua precária.
 **Guerras e viradas:** Remédios naturais cultivados ali abriram mesas diplomáticas com reinos distantes e a Marinha.
 **Quedas e cicatrizes:** Contrabandistas e agentes do Salão dos Anéis de Cera logo testaram os limites da nova paz.
-**Figuras marcantes:** Junta das Raízes Vivas, Tempestade, Mônica Couto e Nélson Barreto.
+**Figuras marcantes:** Junta das Raízes Vivas, Iara Fontes, Mônica Couto e Nélson Barreto.
 **Legado hoje:** Krakoa tornou-se marco de orgulho frágil vigiado por quase todos os mares.
 **Fonte:** x-men.fandom.com/wiki/Krakoa
 
@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje escolas, túneis Morlock, Madripoor e o norte frio mantêm redes silenciosas de passagem segura.
 **Guerras e viradas:** Jovens continuam despertando sem aviso em vilas comuns pedindo escolta discreta até portos calmos.
 **Quedas e cicatrizes:** Nenhuma frota controla todas as correntes que ligam os atóis.
-**Figuras marcantes:** Tempestade, Bento Arruda, Catarina Prado, Teodoro Pimenta e Estela Peixoto.
+**Figuras marcantes:** Iara Fontes, Bento Arruda, Catarina Prado, Teodoro Pimenta e Estela Peixoto.
 **Legado hoje:** Cada capitão que aporta escolhe entre entregar nomes, lucrar ou apenas abrir passagem.
 **Fonte:** x-men.fandom.com/wiki/X-Men
