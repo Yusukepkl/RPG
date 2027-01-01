@@ -214,7 +214,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-MON-a-colheita-das-gotas-de-orvalho` — **Terraço das Taças de Bambu** (ionia) · fonte: `lor/set9/09IO049`
 - `RUN-MON-o-caminho-da-raiz` — **A Passarela das Samambaias** (ionia) · fonte: `lor/set9/09IO051`
 - `RUN-MON-o-coracao-da-arvore` — **A Clareira das Velas Rosas** (ionia) · fonte: `lor/set9/09IO058`
-- `RUN-MON-anfitriao-das-escamas-de-nevoa` — **Arco do Peixe-Bruma** (mount-targon) · fonte: `lor/set9/09MT002`
+- `RUN-MON-anfitriao-das-escamas-de-nevoa` — **Pórtico do Peixe-Bruma** (mount-targon) · fonte: `lor/set9/09MT002`
 - `RUN-MON-o-maioral-da-arena` — **O Pedestal de Ferro Batido** (noxus) · fonte: `lor/set9/09NX025`
 - `RUN-MON-a-prece-da-luz-de-velas` — **Muro dos Pavios Baixos** (piltover-zaun) · fonte: `lor/set9/09PZ044`
 - `RUN-MON-o-exercito-do-imperador` — **A Parada de Arenito** (shurima) · fonte: `lor/set9/09SH009`
