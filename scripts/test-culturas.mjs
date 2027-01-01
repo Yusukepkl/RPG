@@ -58,8 +58,79 @@ function t(name, fn) {
 
 // ---- 1. Dados e contas puras ----
 
+/**
+ * Confere os dados das culturas: contagens, figuras, regiões, preços, efeitos e texto sem número nem código.
+ * @returns {{ok: boolean, milestones: number, events: number, festas: number, issues: string[]}}
+ */
+const CULTURE_CHECK = String.raw`
+function cultureDataIntegrity() {
+  const issues = [];
+  const facs = new Set(FACTION_SHEETS.map(s => s.id));
+  const OPS = ['shock', 'heat', 'people', 'pact', 'fora', 'ferido', 'paz', 'paga', 'alegria'];
+  const fxOk = (where, fx) => parseCultureFx(fx).forEach(e => {
+    if (!OPS.includes(e.op)) issues.push(where + ': efeito desconhecido ' + e.op);
+    [e.fac, e.a, e.b].filter(Boolean).forEach(f => { if (!facs.has(f)) issues.push(where + ': facção desconhecida ' + f); });
+    if (e.id && !npcBankById(e.id)) issues.push(where + ': figura desconhecida ' + e.id);
+    if (e.op === 'shock' && (!ECONOMY_TUNING.conflictKinds.includes(e.kind) || !(e.severity > 0))) issues.push(where + ': choque inválido');
+    if ((e.op === 'heat' || e.op === 'people') && !e.delta) issues.push(where + ': efeito vazio ' + e.op);
+  });
+  const textOk = (where, text, figures) => {
+    if (!text || typeof text !== 'string') { issues.push(where + ': texto vazio'); return; }
+    (text.match(/\{[^}]*\}/g) || []).forEach(tok => { if (tok !== '{ilha}' && !figures[Number(tok.slice(1, -1)) - 1]) issues.push(where + ': marcador sem dono ' + tok); });
+    const bare = text.replace(/\{[^}]*\}/g, '');
+    if (/\d/.test(bare)) issues.push(where + ': número na prosa');
+    if (/\b(rank|missão|objetivo|NPC|CAN-)\b/i.test(bare)) issues.push(where + ': palavra de sistema na prosa');
+    if (/—/.test(bare)) issues.push(where + ': travessão');
+  };
+  const optionOk = (where, o, figures, paid) => {
+    [0, 1, paid ? 3 : 2].forEach(i => textOk(where, o[i], figures));
+    if (paid && !Object.prototype.hasOwnProperty.call(CULTURE_COSTS, o[2])) issues.push(where + ': preço desconhecido ' + o[2]);
+  };
+  const common = (where, x) => {
+    x.figures.forEach(id => { if (!npcBankById(id)) issues.push(where + ': figura desconhecida ' + id); });
+    textOk(where, x.t.sinal, x.figures);
+  };
+  CULTURES.forEach((_c, c) => {
+    const list = CULTURE_MILESTONES.filter(m => m.culture === c);
+    const want = c === 0 ? 0 : 6;
+    if (list.length !== want || list.some((m, i) => m.n !== i + 1)) issues.push('cultura ' + c + ': marcos fora da ordem');
+    ['local', 'local', 'local', 'regional', 'regional', 'raro', 'festa', 'festa'].forEach((scope, i, all) => {
+      if (CULTURE_EVENTS.filter(e => e.culture === c && e.scope === scope).length !== all.filter(s => s === scope).length) issues.push('cultura ' + c + ': eventos ' + scope);
+    });
+  });
+  CULTURE_MILESTONES.forEach(m => {
+    const w = 'marco ' + m.key;
+    common(w, m);
+    if (!REGION_DIFFICULTY.regions[m.region]) issues.push(w + ': região inválida');
+    if (m.t.at && !ALL_ISLANDS.some(i => i.code === m.t.at && regionOfPlace(i) === m.region)) issues.push(w + ': ilha fixa fora da região');
+    textOk(w, m.t.boato, m.figures);
+    if ((m.n > 1) !== (Array.isArray(m.t.antes) && m.t.antes.length === 2)) issues.push(w + ': elo com o marco anterior');
+    (m.t.antes || []).forEach(x => textOk(w, x, m.figures));
+    ['melhor', 'padrao', 'pior'].forEach(k => { textOk(w, m.t[k][0], m.figures); fxOk(w, m.t[k][1]); });
+    ['ajudar', 'atrapalhar'].forEach(k => optionOk(w + ' ' + k, m.t[k], m.figures, true));
+    optionOk(w + ' lucrar', m.t.lucrar, m.figures, false);
+    m.t.assistir.forEach(x => textOk(w, x, m.figures));
+  });
+  CULTURE_EVENTS.forEach(e => {
+    const w = 'evento ' + e.id;
+    common(w, e);
+    if (e.regions.some(r => !REGION_DIFFICULTY.regions[r])) issues.push(w + ': região inválida');
+    ['a', 'b', 'c'].filter(k => e.t[k]).forEach(k => {
+      optionOk(w + ' ' + k, e.t[k], e.figures, true);
+      if (!(Math.abs(e.t[k][4]) <= 2)) issues.push(w + ': laço fora da escala');
+      fxOk(w, e.t[k][5]);
+    });
+  });
+  if (CULTURE_TIES.some((row, i) => row.length !== CULTURES.length - 1 - i || /[^acdex]/.test(row))) issues.push('laços entre culturas incompletos');
+  return {
+    ok: issues.length === 0, milestones: CULTURE_MILESTONES.length,
+    events: CULTURE_EVENTS.filter(e => e.scope !== 'festa').length, festas: CULTURE_EVENTS.filter(e => e.scope === 'festa').length, issues
+  };
+}
+`;
+
 t('CU-01: 66 marcos, 72 eventos e 24 festas, com figura, região, preço e efeito que existem', () => {
-  const r = run(boot(), 'return cultureDataIntegrity();');
+  const r = run(boot(), CULTURE_CHECK + 'return cultureDataIntegrity();');
   assert.deepEqual(r.issues, []);
   assert.deepEqual([r.milestones, r.events, r.festas], [66, 72, 24]);
 });
