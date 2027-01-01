@@ -58,7 +58,8 @@ const UVP_PACOTES = (function () {
     const P = naPagina[JANELA[nome]];
     if (!D || !P || P.hash !== D.hash) return false;
     Object.entries(P.campos || {}).forEach(([col, campos]) => {
-      Object.entries(campos).forEach(([campo, valores]) => valores.forEach((v, i) => { D.colecoes[col][i][campo] = v; }));
+      // null: a ficha não tem o campo (ex.: fruta canônica sem história); o vazio da abertura sai.
+      Object.entries(campos).forEach(([campo, valores]) => valores.forEach((v, i) => { if (v === null) delete D.colecoes[col][i][campo]; else D.colecoes[col][i][campo] = v; }));
     });
     Object.entries(P.listas || {}).forEach(([col, lista]) => lista.forEach(x => D.colecoes[col].push(x)));
     Object.assign(D.lore, P.lore || {});
