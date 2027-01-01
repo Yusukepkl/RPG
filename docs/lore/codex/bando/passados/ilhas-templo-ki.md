@@ -3,7 +3,7 @@
 ## BANDO-PAS-TKI-01 — O templo do topo
 **Cedo:** {n} subiu mil degraus todo dia por três anos para treinar num templo do alto de uma ilha.
 **A quem fica:** O mestre do templo mandou {n} embora antes do fim do treino, sem explicar.
-**A ninguém:** {n} sabe por quê: usou o ki para ferir um colega de treino numa briga boba, e mentiu sobre isso.
+**A ninguém:** {n} sabe por quê: usou a Energia Vital para ferir um colega de treino numa briga boba, e mentiu sobre isso.
 **Custo:** {n} tem técnica pela metade, e sabe disso toda vez que tenta ir além.
 
 ## BANDO-PAS-TKI-02 — A arena de areia
