@@ -915,7 +915,7 @@ const READ_ONLY_API = {
   UVP_ECON_ENGINE: { market: 'leitura do preço', priceOfGood: 'leitura do preço', codexItemPrice: 'preço portuário de item do códex (lore no motor parte 2)' },
   UVP_CRAFT_ENGINE: { codexBeasts: 'consulta criaturas do bestiário do códex por mar/bioma (lore no motor parte 2)' },
   UVP_POWER_ENGINE: { codexTechniquesForPath: 'lista técnicas 025..174 ensinadas por um caminho (lore no motor parte 2)', cultureRuleFor: 'regras próprias de cada uma das 12 culturas para combate e cena (lore no motor parte 2)', evaluateSpecialRules: 'avalia Petricita, Gelo Verdadeiro, Vazio e armas Darkin para a luta 0.21.0 (lore no motor parte 2)' },
-  UVP_EQUIPMENT_ENGINE: { codexItems: 'consulta itens do códex por mar/cultura/raridade/regra (lore no motor parte 2)' },
+  UVP_EQUIPMENT_ENGINE: { codexItems: 'consulta itens do códex por mar/cultura/raridade/regra (lore no motor parte 2)', holderOf: 'quem está com a peça (capitão ou tripulante), para prova isolada do equipamento do bando' },
   UVP_NPC_ENGINE: { agendaOf: 'leitura da rotina', strawHatRelation: 'leitura da relação', codexPool: 'pessoas do códex disponíveis no mar/ilha (lore no motor)' },
   UVP_CULTURE_ENGINE: { schedule: 'agenda dos marcos, segredo do mundo que nenhuma tela mostra', codexMilestones: 'marcos de expansão das culturas/Runeterra elegíveis', codexEvents: 'eventos de expansão das culturas/Runeterra elegíveis', codexEventHere: 'evento do códex ativo no porto', actOnCodexEvent: 'executa escolha de evento do códex com custo e consequência' },
   UVP_MYSTERY_ENGINE: { drawIslandClue: 'sorteia e coleta a próxima pista pública da ilha (lore no motor)' },
