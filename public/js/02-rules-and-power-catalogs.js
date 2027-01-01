@@ -6148,7 +6148,7 @@ function headlinesViewFor(target) {
     .slice()
     .sort((a, b) => (Number(b.deliveredDay) || Number(b.day) || 0) - (Number(a.deliveredDay) || Number(a.day) || 0) || (Number(b.peso) || 0) - (Number(a.peso) || 0))
     .slice(0, 24)
-    .map(n => ({ id: n.id || null, day: n.day, scope: n.originSea || 'mundo', source: n.source, text: n.headline, tipo: n.tipo || null, lugar: n.lugar || 'nota' }));
+    .map(n => ({ id: n.id || null, day: n.day, mine: n.aboutPlayer === true, scope: n.originSea || 'mundo', source: n.source, text: n.headline, tipo: n.tipo || null, lugar: n.lugar || 'nota' }));
 }
 
 // ========
@@ -7327,7 +7327,20 @@ const CULTURE_ACTS = freezeDeep(['ajudar', 'atrapalhar', 'lucrar', 'assistir']);
 const CULTURE_MILESTONES = codexCongelar(codexColecao('CULTURE_MILESTONES'));
 
 /** Eventos de porto e festas, na ordem de CULTURES (docs/lore/codex/culturas/<cultura>/eventos-no-jogo.md). */
-const CULTURE_EVENTS = codexCongelar(codexColecao('CULTURE_EVENTS'));
+// O texto de cada evento (t) chega no pacote 'mundo', junto do primeiro toque: por isso a lista não é congelada.
+const CULTURE_EVENTS = codexColecao('CULTURE_EVENTS');
+/** Evento do relógio do mundo (EVT-001 a 010): dura tantos dias e acaba, com ou sem o capitão. */
+const WORLD_EVENT_DAYS = 12;
+/** Estado de uma peça para avisar o jogador: '' (inteira), 'gasta', 'por um fio' (até um décimo) ou 'quebrada'. */
+function gearWearLabel(durability, max) {
+  const part = durability / Math.max(1, max);
+  return durability <= 0 ? 'quebrada' : part <= 0.1 ? 'por um fio' : part < ITEM_TUNING.wornAt ? 'gasta' : '';
+}
+/** Evento do códex no porto: risco pelo tipo, e a fama que o rank do capitão já vale (cada degrau) além da nota da ilha. */
+const CODEX_EVENT_RULES = freezeDeep({
+  weight: 3, famePerRank: 10,
+  risk: { encontro: 'Gente nova cobra conversa nova', zona_perigosa: 'Quem mora aqui não passa por ali', crise: 'O porto inteiro está olhando', boato: 'Pode ser só conversa', prova: 'Falhar na frente dos outros', comercio: 'Alguém sai perdendo', investigacao: 'Alguém não quer que se pergunte' }
+});
 
 /** Nome da cultura sem a obra entre parênteses. */
 function cultureName(index) { return String(CULTURES[index] || '').replace(/\s*\(.*\)$/, ''); }

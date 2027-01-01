@@ -24,7 +24,7 @@ function play(seed, n) {
     for (let i = 0; i < ${n}; i++) {
       const sc = state.currentScene, opts = sc.options || [];
       log.push({ n: state.meta.sceneNumber, day: state.worldDay, island: state.currentIsland && state.currentIsland.code, voyage: Boolean(state.enginesV6.voyage.active), title: sc.title,
-        prose: (sc.paragraphs || []).map(p => p.text).join(' '), premise: String(sc.premise || ''), opts: opts.map(o => ({ id: o.id, label: o.label })) });
+        prose: (sc.paragraphs || []).map(p => p.text).join(' '), premise: String(sc.premise || ''), opts: opts.map(o => ({ id: o.id, label: o.label, step: o.prioridade })) });
       if (!opts.length) break;
       const o = opts[Math.floor(R() * opts.length)], before = state.meta.sceneNumber;
       log[log.length - 1].picked = o.id;
@@ -49,9 +49,10 @@ t('REP-02 na mesma ilha, a opção de investigar fala sempre do mesmo mistério 
     log.filter(s => s.n && !s.voyage).forEach(s => {
       const o = s.opts.find(x => /^Investigar pistas sobre/.test(x.label));
       if (!o) return;
-      const topic = o.label.replace(/\s*\(\d+\/\d+\)$/, '');
-      if (last && last.island === s.island && last.topic !== topic && last.count === o.label.match(/\((\d+)\//)[1]) bad.push(last.topic + ' -> ' + topic);
-      last = { island: s.island, topic, count: o.label.match(/\((\d+)\//)[1] };
+      assert.ok(/^Pista \d+ de \d+$/.test(o.step), 'a opção diz qual é a pista: ' + o.step);
+      const topic = o.label;
+      if (last && last.island === s.island && last.topic !== topic && last.count === o.step) bad.push(last.topic + ' -> ' + topic);
+      last = { island: s.island, topic, count: o.step };
     });
   });
   assert.deepEqual(bad, []);

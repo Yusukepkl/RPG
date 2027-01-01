@@ -863,21 +863,25 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       ? w.UVP_DIRECTOR_ENGINE.recommendNextBeat()
       : { beat: 'exploracao', tension: 20, respectInjuries: false, injuriesCount: 0, reason: 'Ritmo padrão.' };
 
-    const publicMysteries = (w.UVP_MYSTERY_ENGINE && typeof w.UVP_MYSTERY_ENGINE.listPublicMysteries === 'function')
-      ? w.UVP_MYSTERY_ENGINE.listPublicMysteries()
-          .filter(m => m && !m.crossReferenced)
+    // O que se pergunta nesta ilha. O que já tem resposta não volta.
+    const publicMysteries = (w.UVP_MYSTERY_ENGINE && typeof w.UVP_MYSTERY_ENGINE.islandMysteries === 'function')
+      ? w.UVP_MYSTERY_ENGINE.islandMysteries()
+          .filter(m => m && m.status !== 'Confirmado')
           .slice(0, 4)
           .map(m => ({
             id: m.id,
             title: sanitizeNarrativeOutput(m.question || m.title || m.id),
             publicPrompt: sanitizeNarrativeOutput(m.publicKnowledge || m.publicPrompt || ''),
             cluesFound: Array.isArray(m.discoveredClues) ? m.discoveredClues.length : Number(m.cluesFound || 0),
-            cluesNeeded: Number(m.cluesNeeded || 3)
+            cluesNeeded: Number(m.cluesTotal)
           }))
       : [];
 
+    const hereSea = w.UVP_LIVING_WORLD && typeof w.UVP_LIVING_WORLD.weatherHere === 'function' ? w.UVP_LIVING_WORLD.weatherHere().region : (s.currentIsland && s.currentIsland.sea);
     const headlines = (w.UVP_WORLD_SIM && typeof w.UVP_WORLD_SIM.getHeadlines === 'function')
       ? w.UVP_WORLD_SIM.getHeadlines()
+          // O cais conversa do próprio mar; de longe só chega o que é do bando.
+          .filter(h => h.mine || !h.scope || h.scope === hereSea)
           .slice(0, 3)
           .map(h => sanitizeNarrativeOutput(typeof h === 'string' ? h : (h.text || h.headline || h.title || '')))
           .filter(Boolean)
@@ -1707,7 +1711,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // E notícia não vem em toda cena: o correio também dorme.
       const newsDay = Boolean(fresh([{ key: 'ritmo-noticia', text: 'noticia' }], { rest: 3 }));
       const headline = !newsDay ? '' : fresh(((liveCtx && liveCtx.headlines) || []).slice(0, 4).map(h => sanitizeNarrativeOutput(h)), { once: true, inOrder: true });
-      const rumor = headline || !newsDay ? '' : fresh((state.rumors || []).slice(0, 4).map(x => sanitizeNarrativeOutput(x && x.spreadVersion)), { once: true, inOrder: true });
+      const rumor = headline || !newsDay ? '' : fresh(window.UVP_LIVING_WORLD.rumorsHere().slice(0, 4).map(x => sanitizeNarrativeOutput(x && x.spreadVersion)), { once: true, inOrder: true });
       if (headline) {
         const lead = fresh(['A gazeta chega molhada no barco do correio:', 'A gaivota do jornal larga o rolo no meio da rua:', 'Alguém lê a gazeta em voz alta para quem não sabe ler:', 'Na porta da taverna, a primeira página já tá pregada:', 'O pássaro do correio pousa, larga o rolo e cobra na hora:', 'A gazeta é de anteontem, mas é a que tem:'], { always: true });
         const aside = activeMystery && !voyageActive ? mysteryTalk(activeMystery.title, sceneNumber) : '';
@@ -1858,21 +1862,36 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
     }
 
-    // Opção C: Investigação conectada ao UVP_MYSTERY_ENGINE (zero spoiler / apenas pista pública)
-    if (activeMystery) {
+    // Opção C: o mistério desta ilha. Cada passo é uma pista do códex; com todas, o bando vai ver a resposta. Descansa entre as cenas.
+    const clueStep = activeMystery && !voyageActive ? window.UVP_MYSTERY_ENGINE.nextStep(activeMystery.id) : null;
+    const clueTurn = Boolean(clueStep && fresh([{ key: 'opcao-misterio', text: 'misterio' }], { rest: 2 }));
+    const canBribe = Number(state.meta.berries) >= 1000;
+    if (clueTurn && !clueStep.clue) {
       options.push({
         id: `opt-${sceneNumber}-c`,
-        label: voyageActive ? `Perguntar aos barcos que cruzam a rota: "${activeMystery.title}" (${activeMystery.cluesFound}/${activeMystery.cluesNeeded})` : `Investigar pistas sobre "${activeMystery.title}" (${activeMystery.cluesFound}/${activeMystery.cluesNeeded})`,
+        label: `Ir ver com os próprios olhos: "${activeMystery.title}"`,
         rumo: 'Investigação & Mistério',
-        prioridade: 'Coletar pista real sem atalhos',
-        risco: voyageActive ? 'Despertar atenção de quem protege o segredo' : 'Despertar atenção de quem protege o segredo no porto',
-        preco: '1.000 B$ em subornos discretos e 2% de suprimentos',
-        outcome: `${cap} ${fresh(voyageActive ? ['paga caro pelo diário de um barqueiro que cruza a rota, e uma pista nova aparece na margem.', 'troca moeda por conversa com um pesqueiro que passa, e um nome se repete.', 'compra uma carta velha de um barco mercante e acha uma anotação que não é do dono.'] : ['cruza testemunhos e marcas de carga nas docas, e uma pista nova aparece.', 'paga duas rodadas e ouve três versões. Num ponto, as três combinam.', 'acha o mesmo sinal riscado em dois lugares que não deviam ter nada em comum.', 'segue um estivador que mente mal até a porta certa.'], { always: true })}`,
-        berriesDelta: -1000,
-        suppliesDelta: -2,
+        prioridade: 'As pistas já bastam: falta a resposta',
+        risco: 'Quem guardou o segredo pode estar perto',
+        preco: 'Metade do dia',
+        outcome: `${cap} ${fresh(['junta o que ouviu, escolhe a hora de menos gente e vai.', 'para de perguntar e segue a pista até onde ela acaba.', 'chama quem está à mão, apaga a lanterna na última curva e olha.'], { always: true })}`,
         engineAction: { type: 'clue', mysteryId: activeMystery.id, title: activeMystery.title }
       });
-    } else {
+    } else if (clueTurn) {
+      options.push({
+        id: `opt-${sceneNumber}-c`,
+        label: `Investigar pistas sobre "${activeMystery.title}"`,
+        rumo: 'Investigação & Mistério',
+        prioridade: `Pista ${clueStep.step + 1} de ${clueStep.need}`,
+        risco: 'Despertar atenção de quem protege o segredo no porto',
+        preco: canBribe ? '1.000 B$ em subornos discretos e 2% de suprimentos' : 'Uma tarde inteira de conversa, sem moeda para apressar ninguém',
+        outcome: `${cap} ${fresh(['cruza testemunhos e marcas de carga nas docas, e uma pista nova aparece.', 'paga duas rodadas e ouve três versões. Num ponto, as três combinam.', 'acha o mesmo sinal riscado em dois lugares que não deviam ter nada em comum.', 'segue um estivador que mente mal até a porta certa.'], { always: true })}`,
+        berriesDelta: canBribe ? -1000 : 0,
+        suppliesDelta: canBribe ? -2 : 0,
+        hours: canBribe ? undefined : 6,
+        engineAction: { type: 'clue', mysteryId: activeMystery.id, title: activeMystery.title }
+      });
+    } else if (!clueStep && (voyageActive || fresh([{ key: 'opcao-enseada', text: 'enseada' }], { rest: 3 }))) {
       options.push({
         id: `opt-${sceneNumber}-c`,
         label: `Rastrear os sussurros marítimos sobre as correntes de ${topFruit ? topFruit.name : 'uma enseada oculta'}`,
@@ -2907,6 +2926,13 @@ function tellFight(res, ea, scene) {
     }
     if (res.shortBreath && !res.outOfBreath) notes.push('Sem fôlego: o golpe perde força até descansar.');
   }
+  // Peça que mudou de estado nesta rodada: o aviso vem antes de ela quebrar.
+  [r, back].forEach(x => Object.values((x && x.gear && x.gear.wear) || {}).filter(w => w && w.warn).forEach(w => {
+    notes.unshift(w.warn === 'quebrada' ? `${w.name} quebrou. Sem conserto, não serve para nada.` : `${w.name} está ${w.warn}: ${w.durability} de ${w.maxDurability}. Conserte no Porão, na aba Bando.`);
+    (w.slot === 'arma' ? capBits : foeBits).push(w.warn === 'quebrada' ? say([`${w.name} se parte, e um pedaço vai longe.`, `Um estalo seco, e ${w.name} vira duas coisas inúteis.`], { key: 'peca-quebrou|' })
+      : w.warn === 'gasta' ? say([`${w.name} já não responde como antes: lascou.`, `${w.name} range. Já viu dias melhores.`], { key: 'peca-gasta|' })
+        : say([`${w.name} estala feio. Não aguenta muito mais.`, `Uma trinca corre por ${w.name}, de ponta a ponta.`], { key: 'peca-fio|' }));
+  }));
   if (res.broke.foe) notes.push(`Guarda de ${foe} quebrada: o próximo golpe entra melhor.`);
   const goal = goalProse(res, foe, cap, say);
   if (goal) capBits.push(goal);
@@ -3124,6 +3150,25 @@ function tellFreedom(freed, scene) {
   };
 }
 
+/** Um passo no mistério da ilha: ouvir a próxima pista do códex ou, com todas na mão, ir ver a resposta. */
+function followMystery(ea, scene) {
+  const M = window.UVP_MYSTERY_ENGINE;
+  const say = (list) => window.UVP_NARRATIVE_ENGINE.freshLine(list, scene, { always: true });
+  const title = ea.title || 'o que se conta aqui';
+  const step = M.nextStep(ea.mysteryId);
+  if (step && step.clue) {
+    // Pela corrente de causas: a pista fica ligada ao que veio antes e ao ritmo do diretor.
+    const r = window.UVP_CAUSALITY_ENGINE.executeSecretDiscovery({ mysId: ea.mysteryId, clueText: step.clue, source: 'Cena ' + scene });
+    if (!r || !r.ok) return { prose: 'Ninguém quer falar disso hoje.', note: (r && r.msg) || 'Sem pista nova.' };
+    const prose = step.step === 0 ? say(['Primeiro vem o que todo mundo repete:', 'A resposta pronta do cais é uma só:', 'Quem responde depressa responde igual:']) + ` "${step.clue}"`
+      : say(['Só que uma pessoa espera os outros saírem e diz que não foi assim. Ela viu, e aponta o lado.', 'Uma voz no fundo discorda de todas as outras, e a mão dela treme quando desenha o caminho na mesa.', 'A última pessoa não responde. Só olha para um canto da ilha tempo demais, e isso já é resposta.']);
+    return { prose, note: `Mistério "${title}": pista ${Math.min(step.need, step.step + 1)} de ${step.need}.` };
+  }
+  const end = M.solveMystery(ea.mysteryId, 'Cena ' + scene);
+  if (!end.ok) return { prose: 'O rastro já esfriou.', note: end.msg };
+  return { prose: `${say(['E está lá.', 'A resposta é menor do que a história, e mais estranha.', 'Ninguém fala por um tempo.'])} ${end.truth}`, note: `Mistério resolvido: "${end.question}" A ilha vai lembrar disso.`, hours: 6 };
+}
+
 /** Ações de cena com gente do mundo (UVP_NPC_ENGINE). Todas devolvem {ok, prose, note, msg}. */
 const WORLD_SCENE_ACTIONS = {
   arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
@@ -3218,7 +3263,7 @@ const WORLD_SCENE_ACTIONS = {
   buy_nav_gear: (ea) => window.UVP_VOYAGE_ENGINE.buyNavGear(ea.gearId),
   explore_part: (ea) => window.UVP_VOYAGE_ENGINE.explorePart(ea.partId, { inScene: true }),
   set_sail: (ea) => {
-    const r = window.UVP_VOYAGE_ENGINE.startVoyage(null, ea.toCode, false);
+    const r = window.UVP_VOYAGE_ENGINE.startVoyage(null, ea.toCode, false, { route: ea.route });
     if (!r.ok) return r;
     const p = r.voyage.passage;
     const to = r.voyage.toName;
@@ -3332,15 +3377,10 @@ function advanceScene(label, outcome, meta = {}) {
           mechNotes.push(`Ação contida pela regra: ${cRes.msg || cRes.blockedByRule}.`);
         }
       } else if (ea.type === 'clue' && ea.mysteryId && window.UVP_CAUSALITY_ENGINE) {
-        // Pela corrente de causas: a pista fica ligada ao que veio antes e ao ritmo do diretor.
-        const mRes = window.UVP_CAUSALITY_ENGINE.executeSecretDiscovery({
-          mysId: ea.mysteryId,
-          clueText: `Pista levantada na Cena ${nextScene} em ${state.meta.location || 'porto'}`,
-          source: 'Cena ' + nextScene
-        });
-        if (mRes && mRes.ok) {
-          mechNotes.push(`Mistério: ${ea.title || ea.mysteryId} — ${mRes.cluesCount || 1} pista(s) registrada(s).`);
-        }
+        const found = followMystery(ea, nextScene);
+        resolvedOutcome += ' ' + found.prose;
+        mechNotes.push(found.note);
+        if (found.hours) actionHours = found.hours;
       } else if (ea.type === 'voyage_day' && window.UVP_VOYAGE_ENGINE && typeof window.UVP_VOYAGE_ENGINE.advanceVoyageDay === 'function') {
         const vRes = window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
         if (vRes && vRes.ok) {

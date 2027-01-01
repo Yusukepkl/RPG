@@ -589,7 +589,7 @@ await t('PROC-02 explorar gera gancho da ilha, às vezes uma peça, e nunca duas
 await t('SEC-01 pista de cena entra na corrente de causas', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    H.start('pista'); const id = Object.keys(state.enginesV6.mysteries)[0];
+    H.start('pista'); const id = UVP_MYSTERY_ENGINE.islandMysteries()[0].id;
     advanceScene('Investigar', '', { engineAction: { type: 'clue', mysteryId: id, title: 'x' } });
     const ev = UVP_EVENT_BUS.getHistory().some(e => e.type === 'SECRET_CLUE_FOUND');
     return { ev, clues: state.enginesV6.mysteries[id].discoveredClues.length, note: (state.currentScene.mechanicalNotes || []).some(n => /pista/.test(n)) };

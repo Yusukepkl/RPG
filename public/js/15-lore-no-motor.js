@@ -476,7 +476,8 @@
       discoveredClues: (ms.discoveredClues || []).slice(),
       linkedInsights: (ms.linkedInsights || []).slice(),
       crossReferenced: Boolean(ms.crossReferenced),
-      revealedTruth: null,
+      // A resposta só aparece depois que o bando foi ver (UVP_MYSTERY_ENGINE.solveMystery).
+      revealedTruth: ms.status === 'Confirmado' ? m.authorTruth : null,
       hasAuthorTruth: false
     };
   }

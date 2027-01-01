@@ -6,16 +6,16 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "f39f8a7294eb163995d76d37accabe32bd82392d34f70b453a9ace4862fd4ce5",
-      "size": 92995
+      "sha256": "778d9c366a0180f01cacfc87066201a2f34efe691ee72177e1224a9ea0b81c42",
+      "size": 93105
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "4007c22225301aa050750594e388dfee74e695aad50bb7237eda825a5cfa7c58",
       "size": 174310
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "d8d2aaba0f7a95d28e02d164f9a76d2d0229bae14f88e6471e437cbb63f9075e",
-      "size": 485103
+      "sha256": "ecbd67e86914fcd4a598c686e461ebaa45c01142c11768ab996ec63fd71035cc",
+      "size": 486188
     },
     "public/js/03-rules-authority.js": {
       "sha256": "5a57a7c671966b52f0bf4c70a46c7379141b88b2fd995ada0834a93a26f78b9b",
@@ -34,12 +34,12 @@
       "size": 87684
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "f7424510da64f38a3c53297bf00b4609309a98a9935642614e72969cbff6bdd9",
-      "size": 289417
+      "sha256": "4fc82c9352fe16172372df2fe3eede46304918f396ff3702ac13c3d8385c1814",
+      "size": 292936
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "880ef18d64da7ec2bcaf5b730f634880ee6ffe2689efd3a66ac57c6d97a1b4a4",
-      "size": 368721
+      "sha256": "c18912da530a73f960cc0541cbb270ec4b66f62f5e0f17383e7a4c0c43daf7dd",
+      "size": 370637
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "790261b97a9631da6e52b008ce48e4792fc960cc6854279ad0fe47503dd6ea24",
@@ -50,8 +50,8 @@
       "size": 8283
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "bbcec301fd4df5bb1938eebd95fbdca4200f1b8df61dfa819d65bb35f2f876c9",
-      "size": 996678
+      "sha256": "4745a4e5f288a8a40f6b4c3d596606b37d46f03b635a4b92a714009e8477c59a",
+      "size": 1001295
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "76e00cafc4c6d522293c73805aa03036982ff6718c56e462c9a4b1ce68cef580",
