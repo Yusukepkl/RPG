@@ -1917,7 +1917,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         hours: canBribe ? undefined : 6,
         engineAction: { type: 'clue', mysteryId: activeMystery.id, title: activeMystery.title }
       });
-    } else if (!clueStep && (voyageActive || fresh([{ key: 'opcao-enseada', text: 'enseada' }], { rest: 3 }))) {
+    } else if (!clueStep && fresh([{ key: 'opcao-enseada', text: 'enseada' }], { rest: 3 })) {
       options.push({
         id: `opt-${sceneNumber}-c`,
         label: `Rastrear os sussurros marítimos sobre as correntes de ${topFruit ? topFruit.name : 'uma enseada oculta'}`,
@@ -1925,7 +1925,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Poder & Segredos Navais',
         risco: 'Correntes violentas e possibilidade de emboscada costeira',
         preco: ownShip ? 'Desgaste de velas e cansaço dos remadores' : 'Braço cansado e roupa molhada',
-        outcome: ownShip || voyageActive ? 'O barco passa rente aos recifes rasos, contra a arrebentação, para ver de perto se o boato tem fundo.' : `Um pescador empresta o bote por umas horas, e ${cap} rema rente aos recifes para ver se o boato tem fundo.`,
+        outcome: fresh((ownShip || voyageActive ? [
+          'O barco passa rente aos recifes rasos, contra a arrebentação, para ver de perto se o boato tem fundo.',
+          `${cap} manda baixar a vela e segue a corrente fria com a mão na água, para saber de onde ela vem.`,
+          'Alguém sobe no mastro e aponta a mancha escura entre duas ondas. O barco vira para lá devagar.'
+        ] : [
+          `Um pescador empresta o bote por umas horas, e ${cap} rema rente aos recifes para ver se o boato tem fundo.`,
+          `${cap} desce pelas pedras na maré baixa e procura a boca da enseada com água pela cintura.`,
+          `Um menino conhece o caminho e cobra uma maçã. ${cap} paga e vai atrás dele pela beira da água.`
+        ]).map((text, i) => ({ key: (ownShip || voyageActive ? 'recife-' : 'enseada-') + i, text })), { always: true }),
         hullDelta: -2,
         suppliesDelta: -3
       });
@@ -1979,7 +1987,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const crewEngine = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
     const crewFull = (state.crew || []).length >= 11;
     if (!voyageActive && crewEngine && !crewFull) {
-      const here = crewEngine.candidatesHere();
+      // Quem pede mais do que há no caixa espera: convite que não pode ser aceito não é escolha.
+      const here = crewEngine.candidatesHere().filter(c => (Number(c.cost) || 0) <= (Number(state.meta.berries) || 0));
       const met = (arcBeats && arcBeats.companionId && here.find(c => c.id === arcBeats.companionId)) || here[0];
       if (met) {
         const fn = crewEngine.crewClassText(met);
@@ -1988,14 +1997,14 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         options.push({
           id: `opt-${sceneNumber}-e`,
           label: asked ? `Voltar a ${met.name} (${fn}) com o combinado` : `Convidar ${met.name} (${fn}) para o bando`,
-          rumo: 'Tripulação',
+          rumo: met.rare ? 'Gente rara' : 'Tripulação',
           prioridade: `Uma nova função a bordo: ${fn}`,
           risco: 'Cada pessoa traz o próprio passado e as próprias dívidas',
           preco: cost > 0 ? `${cost.toLocaleString('pt-BR')} B$ para acertar as pendências dela` : 'A palavra do capitão',
           outcome: `${cap} faz o convite a ${met.name} sem promessas fáceis e espera a resposta.`,
           engineAction: { type: 'recruit', candidateId: met.id, candidateName: met.name }
         });
-      } else if (part.id !== 'noite' && sceneNumber % 3 === 0) {
+      } else if (part.id !== 'noite' && sceneNumber % 3 === 0 && crewEngine.seekReady()) {
         options.push({
           id: `opt-${sceneNumber}-e`,
           label: `Procurar gente capaz e sem rumo pelo cais de ${loc}`,
@@ -3209,6 +3218,16 @@ function followMystery(ea, scene) {
   return { prose: `${say(['E está lá.', 'A resposta é menor do que a história, e mais estranha.', 'Ninguém fala por um tempo.'])} ${end.truth}`, note: `Mistério resolvido: "${end.question}" A ilha vai lembrar disso.`, hours: 6 };
 }
 
+/** Procurar gente e não achar também é história. */
+const SEEK_MISSES = Object.freeze([
+  'Quem trabalha bem já tem patrão, e quem não tem olha para a bandeira e muda de assunto.',
+  'Dois estivadores ouvem até o fim, agradecem e voltam para a carga. Têm filho pequeno em casa.',
+  'Aparece um sujeito disposto a tudo. O dono da taverna faz que não com a cabeça, atrás dele, e o capitão entende.',
+  'Todo mundo conhece alguém perfeito para o bando. Esse alguém sempre embarcou na semana passada.',
+  'A única pessoa que aceita na hora quer fugir de uma dívida, e a dívida vem dobrando a esquina.',
+  'O porto escuta com educação. Ninguém larga a vida por um navio que acabou de conhecer.'
+]);
+
 /** A chegada a cada tipo de lugar da ilha (PLACE_ROLE_IDS). */
 const PLACE_ARRIVALS = Object.freeze({
   porto: ['O cais trabalha sem olhar para quem chega. Corda, grito, peixe.', 'Um barco descarrega sal, outro espera a vez. Ninguém tem pressa de ser educado.', 'Entre uma carga e outra, sobra gente encostada nos barris com tempo para falar.'],
@@ -3501,14 +3520,20 @@ function advanceScene(label, outcome, meta = {}) {
         }
       } else if (ea.type === 'rest_respiro' && window.UVP_COMBAT_RESOLVER && typeof window.UVP_COMBAT_RESOLVER.restPlayer === 'function') {
         window.UVP_COMBAT_RESOLVER.restPlayer();
-      } else if (ea.type === 'seek_companion' && window.UVP_PROCEDURAL_ENGINE && typeof window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate === 'function') {
-        // Andar pelo cais faz o mundo apresentar alguém capaz; entrar no bando é outra cena.
-        const gRes = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate(Object.assign({ salt: 'cena-' + nextScene }, window.UVP_ARC1 && window.UVP_ARC1.companionWanted()));
+      } else if (ea.type === 'seek_companion') {
+        // Andar pelo cais às vezes apresenta alguém capaz; entrar no bando é outra cena.
+        const gRes = window.UVP_CREW_ENGINE.seekCompanion('cena-' + nextScene);
         if (gRes && gRes.ok && gRes.candidate) {
           const c = gRes.candidate;
           const fn = window.UVP_CREW_ENGINE ? window.UVP_CREW_ENGINE.crewClassText(c) : c.role;
           mechNotes.push(`Encontro: ${c.name}, ${fn}, ${c.age} anos — ${String(c.bgHook || c.loreSummary || 'procura um rumo').replace(/[.\s]+$/, '')}.`);
-          resolvedOutcome += ` No caminho, ${c.name} chama atenção pelo jeito de trabalhar.`;
+          resolvedOutcome += c.rare
+            ? ` No fim do cais, o barulho some em volta de ${c.name}. Gente assim o capitão ouve falar uma vez na vida, e quase nunca encontra.`
+            : ` No caminho, ${c.name} chama atenção pelo jeito de trabalhar.`;
+          if (c.rare) mechNotes.push('Gente rara.');
+        } else if (gRes && gRes.ok) {
+          resolvedOutcome += ' ' + window.UVP_NARRATIVE_ENGINE.freshLine(SEEK_MISSES, nextScene, { always: true });
+          mechNotes.push('Ninguém para o bando hoje.');
         } else if (gRes && gRes.reason) {
           mechNotes.push(String(gRes.reason));
         }

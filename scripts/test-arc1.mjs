@@ -13,7 +13,7 @@ import { bootGameInIsolatedVm } from './update-engine.mjs';
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 
 /** Teto de cenas só para o teste acabar: o arco anda pelo calendário e não tem prazo de cenas. */
-const ARC_SCENE_BUDGET = 60;
+const ARC_SCENE_BUDGET = 110;
 /** Sementes fixas para as campanhas de teste (determinismo). */
 const SEEDS = ['teste-a1-alfa', 'teste-a1-beta', 'teste-a1-gama'];
 /** Palavras que não podem aparecer na fala do Narrador (mesma regra de test-narrator-tone). */
@@ -46,7 +46,7 @@ const PLAY = `(function play(input, budget, rivalPolicy) {
     const pick = (re) => sc.options.find(o => re.test(o.id));
     const fat = state.enginesV6.combat.playerFatigue;
     const rest = sc.options.find(o => /respiro/i.test(o.label));
-    const recruit = sc.options.find(o => o.engineAction && o.engineAction.type === 'recruit' && /Combatente|Navegador/.test(o.label));
+    const recruit = sc.options.find(o => o.engineAction && o.engineAction.type === 'recruit');
     const rivalOpt = pick(/arc-rival/);
     const wantRival = rivalOpt && rivalPolicy && rivalPolicy(rivalOpt);
     const opt = pick(/arc-zarpar|arc-mare|arc-tesouro/) || recruit || (wantRival && rivalOpt) || (fat >= 50 && rest) || pick(/arc-antagonista/) || rivalOpt || sc.options[0];
@@ -241,7 +241,7 @@ SEEDS.forEach((seed, i) => {
     r.milestones.forEach(m => assert.equal(m.done, true, 'marco ' + m.id));
     // Companheiros do marco: Combatente braço direito e Navegador, sem repetir Classe/Subclasse do capitão.
     const right = r.crew.find(c => c.title === 'Braço direito');
-    assert.ok(right && right.classId === 'combatente', 'braço direito é Combatente');
+    assert.ok(right, 'o primeiro companheiro é o braço direito, de qualquer função (ADR 0033)');
     if (input.classId === 'combatente') assert.notEqual(right.subclass, input.subclass, 'subclasse do capitão não se repete');
     assert.ok(r.crew.some(c => c.classId === 'navegador'), 'navegador a bordo');
     // Tesouro: fruta comida agora, ou peça da classe.
@@ -262,7 +262,7 @@ SEEDS.forEach((seed, i) => {
     assert.equal(r.rival.met, true);
     // O relógio anda pela ação: recrutar 1 h, briga 1 h; nenhuma cena para o tempo.
     r.log.forEach(l => assert.ok(l.dMin > 0, 'cena ' + l.scene + ' passou tempo'));
-    r.log.filter(l => l.type === 'combat').forEach(l => assert.equal(l.dMin, 60, 'combate dura 1 hora'));
+    r.log.filter(l => l.type === 'combat').forEach(l => assert.equal(l.dMin, /8 horas desacordado/.test(l.notes) ? 480 : 60, 'combate dura 1 hora, e a derrota deixa 8 horas desacordado'));
     // Prosa do Narrador sem número, código nem palavra de sistema.
     const bad = r.prose.map(p => p.replace(/"[^"]*"/g, '""')).filter(p => FORBIDDEN.test(p)).map(p => p.match(FORBIDDEN)[0] + ' ← ' + p.slice(0, 90));
     assert.deepEqual(bad, []);

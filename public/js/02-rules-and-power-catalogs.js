@@ -1669,6 +1669,7 @@ function getAllSheetMembers() {
     id: c.id,
     name: c.name,
     epithet: c.epithet || '',
+    rare: Boolean(c.rare),
     role: (crewEngine ? crewEngine.crewClassText(c) : '') || c.role || 'Tripulante',
     classId: crewEngine ? crewEngine.memberClass(c).classId : null,
     age: c.age || 19,
@@ -3019,7 +3020,7 @@ const CHIEF_LINES = freezeDeep({
   clashLost: ['Um golpe só. {cap} acorda do outro lado de uma pilha de caixas, com {foe} já de costas, indo embora.', '{foe} nem tira o casaco. {cap} descobre no chão a distância que existe entre os dois.'],
   go: ['{foe} levanta quando vê {cap} chegar. Quem estava perto já tinha ido embora.', '"Demorou", diz {foe}. {cap} não responde. Não veio para isso.'],
   shipRobbed: 'Enquanto o bando inteiro estava em terra, alguém subiu no navio sem dono à vista e saiu com o que deu para carregar.',
-  tell: ['{foe} recua meio passo e enche o peito. O próximo golpe vem com tudo, e {foe} quer que {cap} saiba.', 'O chão range debaixo do pé de {foe}. Vem um golpe grande, e dá para ver de onde.', '{foe} abaixa o ombro e não faz som nenhum por um instante. Quem já apanhou na vida sabe o que vem depois.'],
+  tell: ['{foe} recua meio passo e enche o peito. O próximo golpe vem com tudo, e {foe} quer que {cap} saiba.', 'O chão range debaixo do pé de {foe}. Vem um golpe grande, e dá para ver de onde.', '{foe} abaixa o ombro e não faz som nenhum por um instante. Quem já apanhou na vida sabe o que vem depois.', '{foe} troca o pé de apoio e para de piscar. A próxima pancada já está escolhida.', 'O ar em volta de {foe} fica pesado. Ou alguém sai da frente, ou alguém aguenta.'],
   furia: ['{foe} cospe no chão e ri. Daqui para a frente, não guarda mais nada.', '{foe} larga a paciência no mesmo lugar em que largou o casaco.'],
   muralha: ['{foe} para de avançar. Fecha os braços, firma os pés e espera {cap} errar.', 'O jeito de {foe} muda: menos passos, menos brechas, nenhuma pressa.'],
   caca: ['{foe} deixa de olhar para o resto. Só existe {cap} na frente.', '{foe} vira o corpo inteiro para {cap}. O bando grita, e é como se ninguém gritasse.'],
@@ -4305,8 +4306,10 @@ function rollProceduralNpc(rnd, ctx) {
   // Faixa de rank pedida fica dentro da faixa da região.
   const lo = Math.max(rankIndex(range.min), rankIndex(c.rankMin || range.min));
   const hi = Math.max(lo, Math.min(rankIndex(range.max), rankIndex(c.rankMax || range.max)));
-  out.rank = rollRank(rnd, RANK_TIERS[hi], RANK_TIERS[lo]);
-  if (tradition && rnd() * 100 < T.affinityFromTraditionPct) out.affinityId = tradition.systemId;
+  // Gente rara (gifted): o topo do mar, sempre com um poder próprio.
+  out.rank = c.gifted ? range.max : rollRank(rnd, RANK_TIERS[hi], RANK_TIERS[lo]);
+  if (tradition && (rnd() * 100 < T.affinityFromTraditionPct || c.gifted)) out.affinityId = tradition.systemId;
+  else if (c.gifted) out.affinityId = npcPick(rnd, cls.affinities);
   if (rnd() * 100 < T.akumaPct) out.akumaType = npcPickWeighted(rnd, T.akumaTypeWeights);
   out.stage = npcStageForRank(out.rank, Boolean(out.affinityId || out.akumaType));
   out.techniques = npcTechniques(out);
@@ -4917,11 +4920,26 @@ function migrateRetiredCrewClasses(st) {
 // quem muda o estado são os motores de sempre (tripulação, combate, ficha de poder, itens).
 // ========
 
+/**
+ * Gente para o bando: aparece devagar e por um motivo. restDays separa uma pessoa que se oferece da próxima; procurar dá certo
+ * às vezes e nunca falha mais de maxMisses vezes seguidas; quem não foi chamado segue a vida depois de stayDays.
+ * No arco 1, o primeiro companheiro espera firstDays desde o começo, e o navegador espera arcDays depois dele.
+ * lost: a função de quem morreu ou saiu volta a aparecer depois de waitDays, e com certeza a partir de sureDays.
+ */
+const CREW_MEET = freezeDeep({
+  restDays: 12, firstDays: 3, arcDays: 6, stayDays: 20, minaPct: 8,
+  /** small: bando com menos de tantas pessoas (sem o capitão) acha gente mais fácil, porque ainda falta quase tudo. */
+  seek: { pct: 35, lostPct: 25, days: 2, maxMisses: 4, small: { under: 3, pct: 20, maxMisses: 2 } },
+  lost: { waitDays: 5, sureDays: 25, pct: 65 },
+  need: { medico: 5, navegador: 5, cozinheiro: 4, carpinteiro: 4 }, needBase: 3,
+  rare: { pct: 12, pity: 6, growth: 1.5 }
+});
+
 /** Dados do arco 1: marcos, ritmo, antagonista, rival, horas por ação e maré. */
 const ARC1_RULES = Object.freeze({
   milestones: Object.freeze([
     Object.freeze({ id: 'rival', label: 'Cruzar com a tripulação rival' }),
-    Object.freeze({ id: 'bracoDireito', label: 'Primeiro companheiro: um Combatente, o braço direito' }),
+    Object.freeze({ id: 'bracoDireito', label: 'Primeiro companheiro, o braço direito' }),
     Object.freeze({ id: 'navegador', label: 'Um(a) Navegador(a) a bordo' }),
     Object.freeze({ id: 'antagonista', label: 'O fim de quem mandava no cais' }),
     Object.freeze({ id: 'tesouro', label: 'O tesouro que ele guardava' }),
