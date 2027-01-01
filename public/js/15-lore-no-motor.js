@@ -55,7 +55,7 @@
   const _cache = {
     npcsLen: -1, npcById: {}, facLen: -1, facById: {}, trpLen: -1, trpById: {},
     marLen: -1, marById: {}, evLen: -1, evById: {}, mysLen: -1, mysById: {},
-    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}
+    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}, sagLen: -1, sagById: {}, bndLen: -1, bndById: {}
   };
 
   function indexOf(colName, lenKey, mapKey) {
@@ -908,6 +908,90 @@
     };
   }
 
+  // ---------------------------------------------------------------------------
+  // 9. MOLDES DE SAGA (CODEX_MOLDES_SAGA, pacote 'mundo') -> diretor da campanha sem fim (0.22.0)
+  // Só leitura: não escolhe saga nem mexe no save. Quem escolhe é o diretor, pelo estado do mundo.
+  // ---------------------------------------------------------------------------
+
+  function copiaMolde(m) {
+    return m ? Object.assign({}, m, { stages: (m.stages || []).slice(), links: (m.links || []).slice() }) : null;
+  }
+
+  function sagaTemplateById(id) {
+    const key = String(id || '').trim().toUpperCase();
+    if (!key) return null;
+    const { map } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
+    return copiaMolde(map[key] || null);
+  }
+
+  /**
+   * Moldes de saga, com filtro opcional.
+   * @param {{cultura?: string, mar?: string, gatilho?: string, geral?: boolean}} [filtro]
+   *   cultura: nome ou começo do nome da cultura ("Corsários"), ou "geral"; mar: nome do mar; gatilho: fama,
+   *   dívida, rival, facção, mistério, ferida ou mar; geral: true junta os moldes gerais aos da cultura pedida.
+   */
+  function sagaTemplates(filtro) {
+    const f = filtro || {};
+    const { list } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
+    const cult = norm(f.cultura);
+    const mar = norm(f.mar);
+    const gat = norm(f.gatilho);
+    return list.filter(m => {
+      if (!m) return false;
+      if (cult) {
+        const daCultura = norm(m.culture).startsWith(cult);
+        if (!daCultura && !(f.geral && m.kind === 'geral')) return false;
+      }
+      if (mar && norm(m.sea) !== mar) return false;
+      if (gat && norm(m.trigger) !== gat) return false;
+      return true;
+    }).map(copiaMolde);
+  }
+
+  // ---------------------------------------------------------------------------
+  // 10. BANDO (CODEX_BANDO, pacote 'mundo'): falas dos sonhos, passados por cultura e falas por classe.
+  // Só leitura, para o motor do bando (Vida a bordo, módulo 11) ler depois. {n} é o nome de quem fala.
+  // ---------------------------------------------------------------------------
+
+  const MOMENTOS_DE_CLASSE = Object.freeze({
+    chegada: 'chegada ao porto', antesLuta: 'antes da luta', depoisLuta: 'depois da luta', ferido: 'ferido',
+    avariado: 'navio avariado', fome: 'fome', festa: 'festa', despedida: 'despedida',
+    ordemArriscada: 'ordem arriscada', confiancaBaixa: 'confianca baixa'
+  });
+
+  function bandoDe(kind) {
+    return indexOf('CODEX_BANDO', 'bndLen', 'bndById').list.filter(x => x && x.kind === kind);
+  }
+
+  /**
+   * Falas de um sonho: fogueira (6), ajuda (4) e os três fins. cultura fica para quando o códex tiver falas próprias
+   * de uma cultura; hoje as falas servem a todas.
+   */
+  function crewDreamLines(dreamId, cultura) {
+    const id = norm(dreamId);
+    const s = bandoDe('sonho').find(x => norm(x.dream) === id);
+    if (!s) return null;
+    return { dream: s.dream, of: s.of, label: s.label, culture: cultura || null, fire: s.fire.slice(), help: s.help.slice(), end: Object.assign({}, s.end) };
+  }
+
+  /** Passados de uma cultura (nome ou começo do nome), ou todos. Cada um: três partes e um custo. */
+  function crewBackstories(cultura) {
+    const c = norm(cultura);
+    return bandoDe('passado')
+      .filter(p => !c || norm(p.culture).startsWith(c))
+      .map(p => ({ id: p.id, culture: p.culture, label: p.label, parts: p.parts.slice(), cost: p.cost }));
+  }
+
+  /** Falas de uma classe. Com momento (chave ou nome, ex.: 'antesLuta' ou 'antes da luta'), a fala dele; sem, todas. */
+  function crewClassLines(classId, momento) {
+    const c = bandoDe('classe').find(x => norm(x.classId) === norm(classId));
+    if (!c) return null;
+    if (momento == null || momento === '') return Object.assign({}, c.lines);
+    const m = norm(momento);
+    const key = Object.keys(MOMENTOS_DE_CLASSE).find(k => norm(k) === m || MOMENTOS_DE_CLASSE[k] === m);
+    return key ? c.lines[key] || null : null;
+  }
+
   function stats() {
     return {
       npcs: colecao('CODEX_NPCS').length,
@@ -919,7 +1003,9 @@
       items: colecao('CODEX_ITENS').length,
       creatures: colecao('CODEX_CRIATURAS').length,
       techniques: colecao('CODEX_TECNICAS').length,
-      specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length
+      specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length,
+      sagaTemplates: colecao('CODEX_MOLDES_SAGA').length,
+      crewLore: colecao('CODEX_BANDO').length
     };
   }
 
@@ -968,6 +1054,13 @@
     cultureRuleBySystem,
     listSpecialRules,
     evaluateBearerRules,
-    evaluateCombatSpecialRules
+    evaluateCombatSpecialRules,
+    // Moldes de saga (campanha sem fim)
+    sagaTemplates,
+    sagaTemplateById,
+    // Bando: sonhos, passados e falas por classe
+    crewDreamLines,
+    crewBackstories,
+    crewClassLines
   });
 })();
