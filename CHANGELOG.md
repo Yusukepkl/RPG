@@ -29,6 +29,15 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Árvore de talentos, parte 5, golpe da raça: um golpe do corpo para cada uma das 84 raças, aberto desde a criação, e o galho Raça na árvore
+  (fôlego, força do golpe do corpo e vida); a passiva da raça e o golpe aparecem na criação e na ficha.
+- Árvore de talentos, parte 4, golpes de classe e subclasse: 30 golpes que abrem com talentos (Capitão, as quatro subclasses e as dez classes do
+  bando); o capitão usa no menu, e o bando usa os dele sozinho na luta; a ficha de cada tripulante mostra os golpes da classe e da fruta.
+- Árvore de talentos, parte 3, golpes das frutas: cinco golpes para cada uma das 376 frutas, um por estágio de domínio, com o elemento da fruta na
+  tabela de fraquezas; galho Fruta do Diabo no menu da luta, bloco Golpes na aba Capitão e golpes da fruta na ficha do tripulante.
+- Árvore de talentos, parte 2, talentos e passivas: pontos que vêm de subir de estágio, aprender com mestre, lição de chefão e vitória difícil;
+  galhos de poder, classe e subclasse na aba Capitão, com a subclasse de Capitão escolhida pela árvore; o bando escolhe os talentos da classe sozinho,
+  e a ficha de cada tripulante mostra os dele.
 - Árvore de talentos, parte 1, golpes, status e atributos na luta: menu com todos os golpes aprendidos, por galho, com fôlego, acerto,
   elemento e efeito; queimado, sangrando, envenenado, congelado, atordoado, encharcado e cego; força, defesa, velocidade e foco que sobem e descem;
   barra de golpe especial; e o elemento fraco que quebra a guarda. As rodadas simultâneas, a ação livre, a conversa e a fuga seguem iguais.

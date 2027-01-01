@@ -3508,9 +3508,11 @@ function renderCrewTaskHtml(member) {
       </div>`;
 }
 
-/** O bom e o ruim de uma raça, na criação e na ficha. */
+/** O bom e o ruim de uma raça (a passiva dela, sempre ligada) e o golpe do corpo (ADR 0041), na criação e na ficha. */
 function raceTraitsHtml(race) {
-  return [['Bom', race.good, 'text-emerald-200'], ['Ruim', race.bad, 'text-rose-200']].filter(x => x[1]).map(x => `<div class="text-[11px] text-slate-300 leading-snug"><strong class="${x[2]}">${x[0]}:</strong> ${esc(x[1])}</div>`).join('');
+  const g = race.golpe;
+  const golpe = g ? g.name + ' (' + [g.element ? ELEMENT_TABLE[g.element].label : '', g.status ? STATUS_EFFECTS[g.status].label : '', g.stat ? (g.stat.who === 'eu' ? '+' : '−') + STAT_LABELS[g.stat.id] : '', g.kind === 'ataque' ? 'ataque' : g.kind === 'reforco' ? 'reforço' : 'sem dano'].filter(Boolean).join(', ') + ')' : '';
+  return [['Bom', race.good, 'text-emerald-200'], ['Ruim', race.bad, 'text-rose-200'], ['Golpe do corpo', golpe, 'text-sky-200']].filter(x => x[1]).map(x => `<div class="text-[11px] text-slate-300 leading-snug"><strong class="${x[2]}">${x[0]}:</strong> ${esc(x[1])}</div>`).join('');
 }
 
 /** Raça e elemento do capitão, na ficha. */
@@ -3534,6 +3536,14 @@ function renderCrewConditionHtml(member) {
           ${member.bond ? `<div class="text-[11px] text-slate-400">Moral: <strong class="text-emerald-300">${esc(member.bond)}</strong></div>` : ''}`;
 }
 
+/** Os talentos que o tripulante escolheu sozinho e os que vêm depois (ADR 0038). */
+function crewTalentsHtml(m) {
+  const t = window.UVP_COMBAT_RESOLVER.crewTalentView(m.id);
+  if (!t || !t.nodes.length) return '';
+  return `<div id="ficha-talentos" class="space-y-1"><strong class="text-slate-100">Talentos (${t.points} ${t.points === 1 ? 'ponto' : 'pontos'})</strong>
+    <ul class="space-y-0.5">${t.nodes.map(n => `<li class="text-xs leading-snug ${n.got ? 'text-emerald-200' : 'text-slate-400'}">${n.got ? '' : 'Depois: '}<strong>${esc(n.name)}</strong>. ${esc(n.text)}${n.move ? ' Abre o golpe ' + esc(n.move) + '.' : ''}</li>`).join('')}</ul></div>`;
+}
+
 /** Como esta pessoa cresce: rank, caminhos, fruta, Haki e escola. Só leitura; o capitão tem a ficha de poder dele. */
 function renderCrewGrowthHtml(member) {
   const m = member.isCaptain ? null : (state.crew || []).find(c => c.name === member.name);
@@ -3551,7 +3561,9 @@ function renderCrewGrowthHtml(member) {
         ${g.rankWall ? row('Falta um feito: vencer, ao lado do bando, alguém do mesmo rank ou mais forte.', 'text-amber-200') : ''}
         ${systems || row('Ainda não segue nenhum caminho de poder.', 'text-slate-400')}
         ${g.fruit ? row(`<strong class="text-rose-200">Fruta do Diabo:</strong> ${esc(g.fruit.name || g.fruit.type)}. Não nada, e não há como desfazer.`) : ''}
+        ${moveBookHtml(window.UVP_COMBAT_RESOLVER.crewMoveBook(m.id), 'ficha-golpes', 'Golpes')}
         ${g.haki.map(h => row(`<strong class="text-violet-200">Haki, ${esc(h.label)}:</strong> ${esc(h.effect)}`)).join('')}
+        ${crewTalentsHtml(m)}
         ${g.school ? row(`<strong class="text-emerald-200">Escola:</strong> ${esc(g.school.label)}, ${g.school.days} de ${g.school.need} dias de aula. ${g.school.here ? 'Fora do serviço até acabar.' : 'Parada: só anda na ilha de quem ensina.'}`) : ''}
       </div>`;
 }
@@ -4788,10 +4800,60 @@ function showCaptainCard() {
   inner.className = 'uvp-power-book-body';
   book.appendChild(inner);
   book.addEventListener('toggle', () => { powerBookOpen = book.open; });
+  const talents = document.createElement('div');
+  talents.className = 'card';
+  talents.innerHTML = captainTalentsHtml();
+  talents.querySelectorAll('[data-talent]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_COMBAT_RESOLVER.learnTalent(b.dataset.talent);
+    if (typeof showToast === 'function') showToast(r.ok ? 'Talento aprendido: ' + r.name + '.' : r.msg, r.ok ? 'ok' : 'err');
+    if (r.ok && typeof saveState === 'function') saveState();
+    showCaptainCard();
+  }));
+  const moves = document.createElement('div');
+  moves.className = 'card';
+  moves.innerHTML = moveBookHtml(window.UVP_COMBAT_RESOLVER.moveBook(), 'capitao-golpes', 'Golpes');
   root.innerHTML = '';
-  root.append(card, book);
+  root.append(card, moves, talents, book);
   return window.UVP_POWER_REGISTRY.renderHub(inner);
 }
+/** Uma linha de golpe numa ficha: nome, elemento e efeito; o fechado diz o que falta (estágio da fruta ou talento). */
+function moveLineHtml(m) {
+  const bits = [m.element ? ELEMENT_TABLE[m.element].label : '', m.status || '', m.stat || '', m.kind === 'reforco' ? 'reforço' : m.kind === 'status' ? 'sem dano' : ''].filter(Boolean);
+  const lock = !m.locked ? '' : m.talent ? ` · abre com o talento ${esc(m.talent)}` : ` · abre no estágio ${m.stage} da fruta`;
+  return `<li class="text-xs leading-snug ${m.locked ? 'text-slate-500' : 'text-slate-200'}"><strong class="${m.locked ? 'text-slate-400' : 'text-slate-100'}">${esc(m.name)}</strong>${m.sub ? ' (' + esc(m.sub) + ')' : ''}${bits.length ? ' · ' + esc(bits.join(', ')) : ''}${lock}</li>`;
+}
+
+/**
+ * Os golpes de quem luta, fora da luta (ADR 0039), por galho, cada galho num bloco que abre.
+ * @param {Array<{id: string, label: string, moves: object[]}>} groups
+ */
+function moveBookHtml(groups, id, title) {
+  if (!groups.length) return '';
+  const fold = (g) => `<details class="uvp-fold text-xs"><summary><span class="text-slate-100 font-semibold">${esc(g.label)} (${g.moves.filter(m => !m.locked).length} de ${g.moves.length})</span></summary>
+    <ul class="space-y-0.5 pt-1">${g.moves.map(moveLineHtml).join('')}</ul></details>`;
+  return `<div id="${id}" class="space-y-1.5 text-xs"><strong class="text-slate-100">${esc(title)}</strong>${groups.map(fold).join('')}</div>`;
+}
+
+/**
+ * A árvore de talentos do capitão (ADR 0038): os pontos, de onde vieram, e cada galho com o que já aprendeu, o que dá para aprender e o
+ * que falta. Aprender é toque e não se desfaz.
+ */
+function captainTalentsHtml() {
+  const t = window.UVP_COMBAT_RESOLVER.talentView();
+  const from = [['estágio de poder', t.earned.stage], ['técnica com mestre', t.earned.master], ['lição de chefão', t.earned.lesson], ['vitória difícil', t.earned.bigWin]]
+    .filter(x => x[1]).map(x => `${x[1]} de ${x[0]}`).join(', ');
+  const node = (n) => `<li class="p-2 rounded-lg bg-slate-950/80 border ${n.got ? 'border-emerald-500/40' : 'border-slate-800'} space-y-1">
+      <div class="flex flex-wrap items-center justify-between gap-2"><strong class="${n.got ? 'text-emerald-200' : 'text-slate-100'}">${esc(n.name)}</strong>
+        ${n.got ? '<span class="text-emerald-200">Aprendido</span>' : n.why ? `<span class="text-slate-400">${esc(n.why)}</span>` : `<button type="button" data-talent="${esc(n.id)}" class="${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">Aprender (${n.cost} ${n.cost > 1 ? 'pontos' : 'ponto'})</button>`}</div>
+      <p class="text-slate-300">${n.sub ? esc(n.sub) + ': ' : ''}${esc(n.text)}${n.move ? ' Abre o golpe ' + esc(n.move) + '.' : ''}</p></li>`;
+  const branches = t.branches.map(b => `<details class="uvp-fold text-xs"><summary><span class="text-slate-100 font-semibold">${esc(b.label)} (${b.nodes.filter(n => n.got).length} de ${b.nodes.length})</span></summary>
+    <ul class="space-y-1.5 pt-1">${b.nodes.map(node).join('')}</ul></details>`).join('');
+  return `<div id="capitao-talentos" class="space-y-1.5 text-xs">
+    <div class="flex flex-wrap items-center justify-between gap-2"><strong class="text-slate-100">Árvore de talentos</strong><span class="tabular-nums text-amber-200">${t.left} ${t.left === 1 ? 'ponto livre' : 'pontos livres'}</span></div>
+    <p class="text-slate-300">${from ? 'Pontos ganhos: ' + esc(from) + '.' : 'Nenhum ponto ainda. Eles vêm de subir de estágio, aprender com mestre, terminar lição de chefão e vencer quem é do seu rank ou mais forte.'}</p>
+    ${branches}</div>`;
+}
+
 /** O livro de poderes da aba Capitão fica aberto se o jogador abriu (só tela). */
 let powerBookOpen = false;
 

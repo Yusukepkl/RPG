@@ -164,7 +164,9 @@ await t('LM-08 moral: quem vai mal chama reforço, foge ou larga a arma; a Marin
     T.fight({ intent: 'chamar', call: 0, helped: false }); T.set(T.foe.id, 90); const steps = []; for (let i = 0; i < 3; i++) { T.set('PLAYER', 100); if (i) T.fight({ intent: 'golpe' }); const x = T.go({ act: 'guarda' }); steps.push([x.foeTurn, x.sight.call, x.helpCame]); }
     const hit = (h) => { T.set('PLAYER', 100); T.fight({ helped: h, intent: 'golpe', open: false }); return mean(T.many({}, 40).filter(o => o.reply).map(o => o.reply.totalDamage)); };
     const out = { calls, helped, runs, away: [away.ended, away.reply, away.loot], steps, hard: hit(true), plain: hit(false) };
-    T.tx(() => { state.enginesV6.combat.fight = null; }); T.foe = { id: 'NPC-CAC-T', name: 'Dona Fisga' }; T.rank('E'); out.hunter = next(4, { breaks: 3 }); T.fight({ intent: 'render' }); const y = T.go({ act: 'guarda' }); out.yields = [y.ended, F.canFace(T.foe.id)]; return out;`);
+    T.tx(() => { state.enginesV6.combat.fight = null; }); T.foe = { id: 'NPC-CAC-T', name: 'Dona Fisga' }; T.rank('E'); out.hunter = next(4, { breaks: 3 });
+    // O bando fica de fora: com os golpes de classe (ADR 0040), um tripulante rápido derruba antes quem está com 4 de vida e ia se render.
+    T.tx(() => { state.crew.forEach(m => { m.captured = true; }); }); T.fight({ intent: 'render' }); const y = T.go({ act: 'guarda' }); out.yields = [y.ended, F.canFace(T.foe.id)]; return out;`);
   assert.equal(r.calls, 'chamar');
   assert.notEqual(r.helped, 'chamar', 'só chama uma vez');
   assert.equal(r.runs, 'fugir');

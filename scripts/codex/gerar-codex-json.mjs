@@ -20,6 +20,7 @@
 // - As ilhas do Atlas e das culturas (sem "dados") viram a coleção ATLAS_NOVAS: ver ilhas-do-mapa.mjs.
 // - As técnicas das culturas (sem "dados") viram as coleções TECNICAS_<sistema>: ver tecnicas-regras.mjs.
 // - As raças das culturas (sem "dados") viram a coleção RACAS: ver racas-regras.mjs.
+// - Os golpes de cada fruta viram a coleção GOLPES_FRUTAS, no pacote mundo: ver golpes-frutas.mjs.
 // - O elemento de técnicas e frutas que o códex só conta em prosa: ver elementos-regras.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -29,6 +30,7 @@ import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilha
 import { montarTecnicas, montarTecnicasCodex, VIAS } from './tecnicas-regras.mjs';
 import { montarRacas } from './racas-regras.mjs';
 import { porElementos } from './elementos-regras.mjs';
+import { montarGolpesFrutas } from './golpes-frutas.mjs';
 import { montarPessoas } from './pessoas-regras.mjs';
 import { montarFaccoesETripulacoes } from './faccoes-regras.mjs';
 import { montarEventosEMarcos } from './eventos-regras.mjs';
@@ -54,7 +56,7 @@ export const PACOTES = {
   mundo: {
     janela: 'UVP_CODEX_MUNDO',
     campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'], CULTURE_EVENTS: ['t'], FRUITS_CATALOG: ['background', 'description', 'traits', 'historyLog'] },
-    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS', 'CODEX_MOLDES_SAGA', 'CODEX_BANDO']
+    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS', 'CODEX_MOLDES_SAGA', 'CODEX_BANDO', 'GOLPES_FRUTAS']
   },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
   lore: { janela: 'UVP_CODEX_LORE', lore: true, listas: ['CODEX_CARTAS_NARRADOR'] },
@@ -298,10 +300,14 @@ export function gerar({ darCodigos = false } = {}) {
   d.colecoes.CODEX_BANDO = bando.bando;
   const cartas = montarCartasDoNarrador(d);
   d.colecoes.CODEX_CARTAS_NARRADOR = cartas.cartas;
+  const elementos = porElementos(d.colecoes);
+  // Golpes de cada fruta: depois dos elementos, porque o golpe leva o elemento da fruta.
+  const golpesFrutas = montarGolpesFrutas(d.colecoes.FRUITS_CATALOG);
+  d.colecoes.GOLPES_FRUTAS = golpesFrutas.golpes;
   d.problemas.push(
     ...racas.problemas, ...pessoas.problemas, ...faccoes.problemas, ...eventos.problemas, ...misterios.problemas,
     ...itens.problemas, ...criaturas.problemas, ...tecnicasCodex.problemas, ...especiais.problemas, ...sagas.problemas, ...bando.problemas, ...cartas.problemas,
-    ...porElementos(d.colecoes)
+    ...elementos, ...golpesFrutas.problemas
   );
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
