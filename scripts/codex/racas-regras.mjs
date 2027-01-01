@@ -9,9 +9,55 @@
 // - prices: preço no mercado por região (rest = nas outras). meet: ofícios que recebem bem ou mal na primeira vez.
 // - lines: o porto reagindo à raça. {cap} = capitão. at: só nestas regiões.
 
+import { preset } from './golpes-frutas.mjs';
+
 const NEUTRA = { hp: 0, swim: 'comum', food: 0, base: {}, grounds: {}, skies: {}, clearSight: [], elem: {}, prices: {}, meet: { likes: [], dislikes: [] } };
 
 export const RACA_PADRAO = 'COR-RAC-01';
+
+/**
+ * O golpe de cada raça (árvore de talentos, parte 5; ADR 0041): um só, do corpo, aberto desde o começo. Jeito em `preset` (golpes-frutas.mjs);
+ * o terceiro campo é o elemento, quando o golpe é do elemento. Raça sem golpe escrito usa GOLPE_COMUM.
+ */
+const GOLPES = {
+  'COR-RAC-01': ['Soco de Marujo', 'A'], 'COR-RAC-02': ['Puxão para o Fundo', 'Ad:velocidade', 'agua'], 'COR-RAC-03': ['Rasante de Asas', 'AD'],
+  'COR-RAC-04': ['Garrada', 'A:sangrando'], 'COR-RAC-05': ['Pisão de Gigante', 'A:atordoado'], 'COR-RAC-06': ['Entre as Pernas', 'B:velocidade'],
+  'COR-RAC-07': ['Braço Longo', 'AD'],
+  'SEL-RAC-01': ['Remada', 'A'], 'SEL-RAC-02': ['Sopro de Névoa', 'S:cego'], 'SEL-RAC-03': ['Enxame', 'A:envenenado'], 'SEL-RAC-04': ['Casca de Barro', 'B:defesa'],
+  'SEL-RAC-05': ['Leitura do Anil', 'B:foco'], 'SEL-RAC-06': ['Agarre Úmido', 'Ad:velocidade'],
+  'ATO-RAC-01': ['Anzol no Braço', 'Ad:velocidade'], 'ATO-RAC-02': ['Brilho de Nácar', 'S:cego'], 'ATO-RAC-03': ['Ataque da Parede', 'A'], 'ATO-RAC-04': ['Unhada', 'A:sangrando'],
+  'ATO-RAC-05': ['Punho de Ferro', 'A+'], 'ATO-RAC-06': ['Sumir na Parede', 'B:velocidade'],
+  'DOJ-RAC-01': ['Golpe de Treino', 'A'], 'DOJ-RAC-02': ['Pó de Cal', 'S:cego'], 'DOJ-RAC-03': ['Cabeçada de Salitre', 'A:atordoado'], 'DOJ-RAC-04': ['Olho Estreito', 'B:foco'],
+  'DOJ-RAC-05': ['Pé no Convés', 'B:defesa'], 'DOJ-RAC-06': ['Rasteira de Pé Largo', 'Ad:velocidade'],
+  'TKI-RAC-01': ['Postura do Templo', 'B:defesa'], 'TKI-RAC-02': ['Braço Esticado', 'AD'], 'TKI-RAC-03': ['Rabada', 'A:atordoado'], 'TKI-RAC-04': ['Casca de Búzio', 'B:defesa'],
+  'TKI-RAC-05': ['Palma Quente', 'A:queimado', 'fogo'], 'TKI-RAC-06': ['Cabeçada de Bicho', 'A'],
+  'SER-RAC-01': ['Subida Firme', 'B:forca'], 'SER-RAC-02': ['Punho de Pedra', 'A+'], 'SER-RAC-03': ['Ataque no Escuro', 'A'], 'SER-RAC-04': ['Passo de Crista', 'B:velocidade'],
+  'SER-RAC-05': ['Emboscada na Mata', 'A+'], 'SER-RAC-06': ['Abraço Quente', 'A:queimado', 'fogo'],
+  'CON-RAC-01': ['Cera Quente', 'A:queimado'], 'CON-RAC-02': ['Bote de Caça', 'A'], 'CON-RAC-03': ['Grito Cortante', 'S:atordoado'], 'CON-RAC-04': ['Fechar a Ferida', 'B:defesa'],
+  'CON-RAC-05': ['Olhar Duplo', 'B:foco'], 'CON-RAC-06': ['Piche Grudento', 'Ad:velocidade'],
+  'CAC-RAC-01': ['Laço de Caçador', 'Ad:velocidade'], 'CAC-RAC-02': ['Investida de Casca', 'A+'], 'CAC-RAC-03': ['Olho Aceso', 'B:forca'], 'CAC-RAC-04': ['Corpo que Cede', 'B:defesa'],
+  'CAC-RAC-05': ['Salto Rápido', 'B:velocidade'], 'CAC-RAC-06': ['Lama nos Olhos', 'S:cego'],
+  'OFI-RAC-01': ['Chave na Mão', 'A'], 'OFI-RAC-02': ['Encarada Seca', 'D:forca'], 'OFI-RAC-03': ['Cotovelo Blindado', 'A+'], 'OFI-RAC-04': ['Corpo de Tijolo', 'B:defesa'],
+  'OFI-RAC-05': ['Salto de Emenda', 'A'], 'OFI-RAC-06': ['Unha Comprida', 'A:sangrando'],
+  'FER-RAC-01': ['Marretada', 'A+'], 'FER-RAC-02': ['Fôlego de Fole', 'B:forca'], 'FER-RAC-03': ['Passo no Vento', 'B:velocidade'], 'FER-RAC-04': ['Chute de Areia', 'S:cego'],
+  'FER-RAC-05': ['Emboscada no Musgo', 'A'], 'FER-RAC-06': ['Investida de Cornos', 'A:atordoado'],
+  'DET-RAC-01': ['Golpe de Beco', 'A'], 'DET-RAC-02': ['Pulo do Telhado', 'A+'], 'DET-RAC-03': ['Punho de Laje', 'A'], 'DET-RAC-04': ['Jato de Brânquia', 'AD', 'agua'],
+  'DET-RAC-05': ['Nuvem de Fuligem', 'S:cego'], 'DET-RAC-06': ['Braço de Cais', 'A+'],
+  'GRI-RAC-01': ['Pá de Forno', 'A'], 'GRI-RAC-02': ['Ouvido Atento', 'B:foco'], 'GRI-RAC-03': ['Peito Largo', 'B:defesa'], 'GRI-RAC-04': ['Seiva Grudenta', 'Ad:velocidade'],
+  'GRI-RAC-05': ['Pó de Giz', 'S:cego'], 'GRI-RAC-06': ['Chifrada Baixa', 'A:atordoado'],
+  'RUN-RAC-01': ['Grito de Reunião', 'B:forca'], 'RUN-RAC-02': ['Mordida Rápida', 'A'], 'RUN-RAC-03': ['Salto Encantado', 'B:velocidade'], 'RUN-RAC-04': ['Puxão da Maré', 'Ad:velocidade', 'agua'],
+  'RUN-RAC-05': ['Hálito de Geada', 'Ad:velocidade', 'gelo'], 'RUN-RAC-06': ['Pancada de Pedra', 'A+'], 'RUN-RAC-07': ['Marca Dourada', 'S:cego'], 'RUN-RAC-08': ['Golpe da Lâmina Viva', 'A:sangrando'],
+  'RUN-RAC-09': ['Pinça de Carapaça', 'A'], 'RUN-RAC-10': ['Frio de Fantasma', 'D:forca'], 'RUN-RAC-11': ['Brasa da Fenda', 'A:queimado', 'fogo']
+};
+const GOLPE_COMUM = ['Golpe de Sobrevivente', 'A'];
+
+/** O golpe de uma raça, pronto para o jogo: id, nome, jeito e elemento. */
+function golpeDaRaca(id) {
+  const [name, code, element] = GOLPES[id] || GOLPE_COMUM;
+  const g = Object.assign({ id: 'RAC-' + id, name }, preset(code));
+  if (element) g.element = element;
+  return g;
+}
 
 const REGRAS = {
   'COR-RAC-01': { name: 'Humano', look: 'porte médio, pele curtida de sal, mãos calejadas de cabo', good: 'Serve em qualquer lugar', bad: 'Não se destaca em nenhum', rules: {}, lines: [] },
@@ -885,11 +931,12 @@ export function montarRacas({ textos }) {
     // com o corpo, a força e a fraqueza tiradas do próprio códex (só texto; a regra de jogo vem depois).
     const r = REGRAS[e.id] || semRegra(e);
     falta.delete(e.id);
-    const raca = { id: e.id, name: r.name, culture: cultura(e), look: r.look, good: r.good, bad: r.bad, rules: { ...NEUTRA, ...(r.rules || {}) }, lines: r.lines || [], neutral: !REGRAS[e.id], body: linha(e.texto, 'Corpo'), world: linha(e.texto, 'Como o mundo trata') };
+    const raca = { id: e.id, name: r.name, culture: cultura(e), look: r.look, good: r.good, bad: r.bad, rules: { ...NEUTRA, ...(r.rules || {}) }, lines: r.lines || [], neutral: !REGRAS[e.id], golpe: golpeDaRaca(e.id), body: linha(e.texto, 'Corpo'), world: linha(e.texto, 'Como o mundo trata') };
     if (!raca.body || !raca.world) problemas.push(`${e.id}: falta o texto de Corpo ou de Como o mundo trata`);
     racas.push(raca);
   }
   for (const id of falta) problemas.push(`${id}: tem regra, mas não existe no códex`);
+  for (const id of Object.keys(GOLPES)) if (!racas.some(x => x.id === id)) problemas.push(`${id}: tem golpe em GOLPES, mas não existe no códex`);
   // O humano dos Corsários vem primeiro; depois cada cultura junta, na ordem do códex, para a criação mostrar em grupos.
   const padrao = racas.find(x => x.id === RACA_PADRAO);
   const ordemCultura = [...new Set([padrao && padrao.culture, ...racas.map(x => x.culture)])];
