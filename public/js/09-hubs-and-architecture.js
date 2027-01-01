@@ -961,8 +961,8 @@
     const atSea = Boolean(s.liveContext && s.liveContext.voyageActive);
     const N = window.UVP_NARRATIVE_ENGINE;
     // Notícia do mar não é obrigação de toda cena, e nenhuma volta antes de o porto ter tempo de esquecer.
-    if (!s.arcMoment && !s.closeUp && N.freshLine([{ key: 'ritmo-mundo', text: 'mundo' }], s.id, { rest: 2 })) {
-      const news = N.freshLine(notes.filter(n => placeFits(n.text, { atSea, ship: hasOwnShip() })), s.id, { rest: 15 })
+    if (!s.arcMoment && !s.closeUp && N.freshLine([{ key: 'ritmo-mundo', text: 'mundo' }], s.id, { rest: 4 })) {
+      const news = N.freshLine(notes.filter(n => placeFits(n.text, { atSea, ship: hasOwnShip() })), s.id, { rest: 30 })
         || (atSea ? '' : N.mysteryTalk(turn(b.openMysteries)[0], s.id));
       if (news) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: news });
     }

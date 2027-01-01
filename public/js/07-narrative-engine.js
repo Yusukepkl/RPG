@@ -693,8 +693,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   };
 
   /** Cenas que uma frase do mundo espera antes de voltar, e por quantas o narrador se lembra dela. */
-  const LINE_REST = 9;
-  const LINE_MEMORY = 40;
+  const LINE_REST = 20;
+  const LINE_MEMORY = 60;
 
   /** Marca curta de uma frase: o save guarda a marca e o número da cena, não o texto. */
   function lineMark(key) {
@@ -1050,7 +1050,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         suppliesDelta: -1,
         engineAction: { type: 'combat', defenderId: beats.confront.npcId, defenderName: beats.confront.name, techniqueId: 'TEC-001' }
       });
-      out.push(...buildPowerFightOptions({ id: beats.confront.npcId, name: beats.confront.name }, 'arc-antagonista', ctx).options);
+      // Fora da luta, só abrir com a técnica; guarda, água e o resto aparecem dentro da luta (antes eram três opções a mais em toda cena).
+      out.push(...buildPowerFightOptions({ id: beats.confront.npcId, name: beats.confront.name }, 'arc-antagonista', ctx).options.filter(o => /-(tecnica|forcar)$/.test(o.id)));
     }
     if (beats.rally) {
       const last = beats.rally.step + 1 >= beats.rally.steps;
@@ -1470,6 +1471,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /**
+   * Título da cena a partir da escolha feita: "Pescar nas pedras", "Treinar Haki". Sem escolha
+   * (primeira cena, volta de viagem), a parte do dia e o lugar: "Manhã em Enseada da Bruma Serena".
+   */
+  function sceneTitleFromChoice(label, loc, partLabel) {
+    if (/^(Investigar pistas|Perguntar aos barcos que cruzam)/.test(String(label || ''))) return `Atrás de pistas em ${loc || 'Docas'}`.slice(0, 52);
+    let t = String(label || '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/["“”]/g, '').split(/[:;,.!?]| e depois | enquanto | para (?=ouvir|ver|saber)/)[0].replace(/\s+/g, ' ').trim();
+    if (t.length > 44) t = t.slice(0, 44).replace(/\s+\S*$/, '');
+    if (t.length >= 6) return t.charAt(0).toUpperCase() + t.slice(1);
+    const where = loc || 'Docas';
+    return partLabel ? `${partLabel} em ${where}` : where;
+  }
+
   function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap, fight }) {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
@@ -1497,9 +1511,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const foes = [arcBoss && !arcBoss.resolved && arcBoss.npcId, state.rivalCrew && state.rivalCrew.captainNpcId].filter(Boolean).map(id => String(id).toUpperCase());
     const favorable = liveNpcs.filter(n => !foes.includes(String(n.id).toUpperCase()));
     const altNpc = favorable.length ? favorable[(sceneNumber + 1) % favorable.length] : null;
-    const activeMystery = (liveCtx && liveCtx.publicMysteries && liveCtx.publicMysteries.length)
-      ? liveCtx.publicMysteries[sceneNumber % liveCtx.publicMysteries.length]
-      : null;
+    // Um mistério por vez: o que já tem pista segue na frente; sem pista, a ilha escolhe sempre o mesmo.
+    // (Antes trocava a cada cena, e a opção "Investigar" mudava de assunto toda hora.)
+    const activeMystery = (() => {
+      const list = (liveCtx && liveCtx.publicMysteries) || [];
+      if (!list.length) return null;
+      const started = list.filter(m => Number(m.cluesFound) > 0).sort((a, b) => Number(b.cluesFound) - Number(a.cluesFound) || String(a.id).localeCompare(String(b.id)));
+      if (started.length) return started[0];
+      const key = String((state.currentIsland && state.currentIsland.code) || loc || '');
+      let h = 0; for (let i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
+      return list[h % list.length];
+    })();
     const voyageActive = Boolean(liveCtx && liveCtx.voyage && liveCtx.voyage.active);
     const activeInjuries = (liveCtx && liveCtx.injuries) || [];
     // A ferida de uma derrota dura dias, mas só os primeiros prendem ao descanso: depois a briga volta, com o corpo ruim.
@@ -1574,12 +1596,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const coming = jail.crewIn === null ? '' : fresh(jail.crewIn <= 1 ? JAIL_LINES.perto : JAIL_LINES.bando);
       openingText = [moved, turnLine, fresh(JAIL_LINES[jail.side === 'marinha' ? 'marinha' : 'cacador'], { always: !moved }), coming].filter(Boolean).join(' ');
     } else {
-      const image = fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
-      // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
+      // A cena abre pelo que o capitão fez. Em volta, no máximo uma imagem, e só de vez em quando:
+      // antes eram quatro ou cinco frases de cenário por cena (céu, imagem, hora, região), e elas se repetiam.
       const rough = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
-      const sky = fresh(rough ? [{ key: 'virando-1', text: `Tempo virando sobre ${loc}.` }, { key: 'virando-2', text: `Em ${loc}, já tem gente pregando tábua na janela.` }]
-        : [{ key: 'ceu-1', text: `${weather} sobre ${loc}.` }, { key: 'ceu-2', text: `${weather}, e ${loc} segue no próprio passo.` }, { key: 'ceu-3', text: `${weather}. No cais de ${loc}, a carga não para de chegar.` }], { always: !image && !moved });
-      openingText = [sky, image, moved, turnLine, hazardLine || fresh(REGION_LINES[region])].filter(Boolean).join(' ');
+      const skyLine = () => fresh(rough ? [{ key: 'virando-1', text: `Tempo virando sobre ${loc}.` }, { key: 'virando-2', text: `Em ${loc}, já tem gente pregando tábua na janela.` }]
+        : [{ key: 'ceu-1', text: `${weather} sobre ${loc}.` }, { key: 'ceu-2', text: `${weather}, e ${loc} segue no próprio passo.` }, { key: 'ceu-3', text: `${weather}. No cais de ${loc}, a carga não para de chegar.` }], { always: !moved });
+      const scenery = turnLine || hazardLine || (!moved ? skyLine() : sceneNumber % 3 === 0 ? skyLine() : sceneNumber % 3 === 1 ? fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao) : '');
+      openingText = moved ? [moved, scenery].filter(Boolean).join(' ') : [scenery, fresh(REGION_LINES[region])].filter(Boolean).join(' ');
     }
 
     const capSpeech = moment ? pickOf(moment.captain) : fresh(capLines, { always: true });
@@ -1632,7 +1655,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     // Presença viva real de agentes do UVP_NPC_BRAIN (mortos são estritamente excluídos)
     if (!voyageActive && leadNpc && calm) {
-      const repLine = fresh(REPUTATION_LINES[{ Proibida: 'proibida', Aliada: 'aliada' }[islandPosture(islandRep).posture] || (islandRep <= -10 ? 'ruim' : islandRep >= 10 ? 'boa' : 'neutra')]);
+      const repLine = () => fresh(REPUTATION_LINES[{ Proibida: 'proibida', Aliada: 'aliada' }[islandPosture(islandRep).posture] || (islandRep <= -10 ? 'ruim' : islandRep >= 10 ? 'boa' : 'neutra')]);
       const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
       const rec = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.findKnown(leadNpc.id) : null;
       const ways = PRESENCE_LINES[rec && rec.ageGroup === 'crianca' ? 'crianca' : rec && rec.kind && rec.kind !== 'civil' ? 'lutador' : 'civil'];
@@ -1642,8 +1665,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // Um gesto novo também conta como aparição: sem isto a pessoa era reapresentada logo depois, com o gesto antigo.
       if (doing && !introduce) fresh([{ key: 'presenca|' + leadNpc.name, text: leadNpc.name }], { always: true });
       // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
-      const seen = doing ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
-      if (seen || repLine) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine].filter(Boolean).join(' ') });
+      // Só aparece quando a pessoa entra em cena; quem já está ali não ganha um gesto novo a cada cena.
+      const seen = doing && introduce ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
+      if (seen) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine()].filter(Boolean).join(' ') });
     }
 
     // O porto repara no corpo do capitão (raça), de vez em quando. As falas moram no códex de regras (RACES[].lines).
@@ -2037,11 +2061,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     ];
 
-    const titlePrefixes = ['Os Segredos de', 'A Névoa Sobre', 'Maré Agitada em', 'Passos Firmes em', 'Entre o Aço e a Salmoura em'];
-    // O título cabe inteiro: nome comprido de ilha pede começo curto.
-    const fitting = titlePrefixes.filter(p => (p + ' ' + loc).length <= 52);
-    const pfx = fitting.length ? fitting[sceneNumber % fitting.length] : '';
-    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : `${pfx} ${loc || 'Docas'}`.trim();
+    // O título diz o que o capitão acabou de fazer, e onde. Antes era um de cinco começos sorteados
+    // ("Maré Agitada em", "Passos Firmes em"...) que não tinham nada a ver com a cena.
+    const doneTitle = sceneTitleFromChoice(label, loc, (DAY_PARTS[part.id] || {}).label);
+    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : doneTitle;
 
     return {
       id: sceneNumber,
