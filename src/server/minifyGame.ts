@@ -25,7 +25,7 @@ export async function minifyGameModules(jsDir: string): Promise<{ before: number
 }
 
 /**
- * Põe em cada /js/ e /css/ da página publicada um ?v= tirado do conteúdo do arquivo.
+ * Põe em cada /js/, /css/ e no Lucide da página publicada um ?v= tirado do conteúdo do arquivo.
  * Sem isso o Safari do iPhone pode juntar um módulo novo com outro antigo guardado no aparelho,
  * e um nome global de um módulo some para o outro (ex.: "Can't find variable: DEAL_RULES").
  */
@@ -41,7 +41,7 @@ export function versionGameAssets(distDir: string, pages = ['game.html']): numbe
   for (const page of pages) {
     const file = path.join(distDir, page);
     if (!fs.existsSync(file)) continue;
-    const html = fs.readFileSync(file, 'utf8').replace(/(<script[^>]*\ssrc|<link[^>]*\shref)="(\/(?:js|css)\/[^"?#]+)"/g, (all, head, url) => {
+    const html = fs.readFileSync(file, 'utf8').replace(/(<script[^>]*\ssrc|<link[^>]*\shref)="(\/(?:js|css)\/[^"?#]+|\/vendor\/lucide\.min\.js)"/g, (all, head, url) => {
       const asset = path.join(distDir, url);
       if (!fs.existsSync(asset)) return all;
       count++;

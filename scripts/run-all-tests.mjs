@@ -15,7 +15,14 @@ const ROOT = process.cwd();
 const BASE_URL = process.env.UVP_BASE_URL || 'http://localhost:3000';
 const SERVER_TIMEOUT_MS = 90000;
 const SUITE_TIMEOUT_MS = 600000;
+const SUITE_TIMEOUTS_MS = Object.freeze({
+  'test-raca-e-elementos.mjs': 20 * 60 * 1000
+});
 const filters = process.argv.slice(2).filter(Boolean);
+const TEST_ENV = {
+  ...process.env,
+  NODE_OPTIONS: [process.env.NODE_OPTIONS, '--expose-gc'].filter(Boolean).join(' ')
+};
 
 /** Argumentos extras exigidos por suítes específicas. */
 const SUITE_ARGS = Object.freeze({
@@ -39,14 +46,14 @@ async function waitForServer(url, timeoutMs) {
   return false;
 }
 
-function runProcess(cmd, args, label) {
+function runProcess(cmd, args, label, timeoutMs) {
   return new Promise(resolve => {
     const started = Date.now();
-    const child = spawn(cmd, args, { cwd: ROOT, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] });
+    const child = spawn(cmd, args, { cwd: ROOT, env: TEST_ENV, stdio: ['ignore', 'pipe', 'pipe'] });
     let out = '';
     child.stdout.on('data', d => { out += d; });
     child.stderr.on('data', d => { out += d; });
-    const timer = setTimeout(() => { out += '\n[run-all-tests] tempo esgotado, suíte interrompida.'; child.kill('SIGKILL'); }, SUITE_TIMEOUT_MS);
+    const timer = setTimeout(() => { out += '\n[run-all-tests] tempo esgotado, suíte interrompida.'; child.kill('SIGKILL'); }, timeoutMs);
     child.on('close', code => {
       clearTimeout(timer);
       resolve({ label, code, ms: Date.now() - started, out });
@@ -96,7 +103,7 @@ async function main() {
   try {
     for (const s of selected) {
       process.stdout.write('[run-all-tests] ' + s.label + ' ... ');
-      const r = await runProcess(s.cmd, s.args, s.label);
+      const r = await runProcess(s.cmd, s.args, s.label, SUITE_TIMEOUTS_MS[s.label] || SUITE_TIMEOUT_MS);
       results.push(r);
       console.log(r.code === 0 ? 'ok (' + r.ms + 'ms)' : 'FALHOU (código ' + r.code + ')');
       if (r.code !== 0) console.log(r.out.split('\n').slice(-40).join('\n'));

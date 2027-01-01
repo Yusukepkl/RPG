@@ -7,6 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 const SCALE = ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
@@ -28,19 +29,7 @@ const START = (mode, fruitPick) => `(() => {
   return cc.startCampaign({ name: 'Teste Rank', age: 20, description: '', classId: 'combatente', subclass: 'Lutador', mode: '${mode}', affinityId: 'haki', fruit: typeof fruit === 'function' ? fruit(draw) : fruit }, draw);
 })()`;
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  total += 1;
-  try {
-    fn();
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 4).join('\n') : e);
-  }
-}
+const { t, finish } = createSequentialTestRunner({ stackLines: 4 });
 
 t('RNK-01: uma escala, pisos crescentes; rótulos antigos viram rank da escala', () => {
   const sb = boot();
@@ -219,5 +208,6 @@ t('RNK-09: save antigo com "S+" e preço fora da faixa é corrigido ao carregar'
   assert.equal(r[1][2], 1.2e9 - 1);
 });
 
+const { passed, total } = await finish();
 console.log(`\n=== PACOTE R (RANK ÚNICO E → SSS): ${passed}/${total} PASSARAM ===`);
 process.exit(passed === total ? 0 : 1);

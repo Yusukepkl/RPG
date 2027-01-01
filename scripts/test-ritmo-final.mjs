@@ -7,6 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 import { FIGHT_SETUP } from './lib/fight-driver.mjs';
 import { openRealBrowser } from './lib/real-browser.mjs';
@@ -24,14 +25,7 @@ function boot(o = {}) {
 }
 const run = (sb, code) => JSON.parse(JSON.stringify(vm.runInContext(`(() => { ${code} })()`, sb)) ?? 'null');
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  try { fn(); passed += 1; console.log('PASS:', name); }
-  catch (e) { console.log('FAIL:', name); console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 25).join('\n') : e); }
-}
+const { t, finish } = createSequentialTestRunner({ filters: ONLY, stackLines: 25 });
 
 // ---- 1. Muro de estágio ----
 
@@ -418,41 +412,36 @@ const SHOTS = process.env.RF_SHOTS || '';
  * @param {(r: any) => void} check @param {{crew?: string, fresh?: boolean}} [o] fresh: sem campanha montada
  */
 async function phone(name, code, target, check, o = {}) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  let browser = null;
-  try {
-    browser = await openRealBrowser();
-    const { page } = browser;
-    await page.size(390, 844, true);
-    await page.openGame();
-    if (!o.fresh) { await page.eval(ARCS_DRIVER); await page.eval(FIGHT_SETUP(o.crew)); }
-    const r = await page.eval(`(async () => {
-      const until = async (f) => { for (let i = 0; i < 100; i++) { const v = f(); if (v) return v; await new Promise(ok => setTimeout(ok, 50)); } throw new Error('não apareceu: ' + f); };
-      /** O menor elemento visível da aba com esse texto. */
-      const seek = (tab, re) => until(() => { document.querySelectorAll('#tab-' + tab + ' details').forEach(d => { d.open = true; }); const all = [...document.querySelectorAll('#tab-' + tab + ' *')].filter(x => re.test(x.textContent) && x.getBoundingClientRect().height); const el = all[all.length - 1]; if (el) el.id = 'foto'; return el; });
-      const show = (tab) => { if (tab === 'jogar') renderJogar(); jumpToTab(tab); };
-      const tap = async (type) => { const n = state.meta.sceneNumber; const op = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === type); if (!op) throw new Error('sem a escolha ' + type + ': ' + state.currentScene.options.map(x => x.label).join(' | ')); const b = await until(() => document.querySelector('[data-opt="' + op.id + '"]')); const box = b.closest('details'); if (box) box.open = true; b.click(); await until(() => state.meta.sceneNumber !== n); return op.label; };
-      const offer = async (type, max) => { for (let i = 0; i < max; i++) { const op = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === type); if (op) return op.label; scene({}); } throw new Error('a cena não ofereceu ' + type); };
-      ${code}
-    })()`);
-    check(r);
-    assert.ok(await page.eval('document.documentElement.scrollWidth - innerWidth') <= 0, 'sobra de largura');
-    assert.deepEqual(page.exceptions, [], 'sem erro na página');
-    if (SHOTS) {
-      await page.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
-      await page.eval(`new Promise(ok => { const b = document.getElementById('toast-box'); if (b) b.innerHTML = ''; document.querySelectorAll('#cena-decisao details').forEach(d => { d.open = true; }); ${target}.scrollIntoView({ block: 'start', behavior: 'instant' }); window.scrollBy({ top: -80, behavior: 'instant' }); setTimeout(ok, 500); })`);
-      const shot = await page.send('Page.captureScreenshot', { format: 'png' });
-      fs.writeFileSync(path.join(SHOTS, name.split(' ')[1].replace(':', '') + '.png'), Buffer.from(shot.data, 'base64'));
+  t(name, async () => {
+    let browser = null;
+    try {
+      browser = await openRealBrowser();
+      const { page } = browser;
+      await page.size(390, 844, true);
+      await page.openGame();
+      if (!o.fresh) { await page.eval(ARCS_DRIVER); await page.eval(FIGHT_SETUP(o.crew)); }
+      const r = await page.eval(`(async () => {
+        const until = async (f) => { for (let i = 0; i < 100; i++) { const v = f(); if (v) return v; await new Promise(ok => setTimeout(ok, 50)); } throw new Error('não apareceu: ' + f); };
+        /** O menor elemento visível da aba com esse texto. */
+        const seek = (tab, re) => until(() => { document.querySelectorAll('#tab-' + tab + ' details').forEach(d => { d.open = true; }); const all = [...document.querySelectorAll('#tab-' + tab + ' *')].filter(x => re.test(x.textContent) && x.getBoundingClientRect().height); const el = all[all.length - 1]; if (el) el.id = 'foto'; return el; });
+        const show = (tab) => { if (tab === 'jogar') renderJogar(); jumpToTab(tab); };
+        const tap = async (type) => { const n = state.meta.sceneNumber; const op = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === type); if (!op) throw new Error('sem a escolha ' + type + ': ' + state.currentScene.options.map(x => x.label).join(' | ')); const b = await until(() => document.querySelector('[data-opt="' + op.id + '"]')); const box = b.closest('details'); if (box) box.open = true; b.click(); await until(() => state.meta.sceneNumber !== n); return op.label; };
+        const offer = async (type, max) => { for (let i = 0; i < max; i++) { const op = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === type); if (op) return op.label; scene({}); } throw new Error('a cena não ofereceu ' + type); };
+        ${code}
+      })()`);
+      check(r);
+      assert.ok(await page.eval('document.documentElement.scrollWidth - innerWidth') <= 0, 'sobra de largura');
+      assert.deepEqual(page.exceptions, [], 'sem erro na página');
+      if (SHOTS) {
+        await page.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
+        await page.eval(`new Promise(ok => { const b = document.getElementById('toast-box'); if (b) b.innerHTML = ''; document.querySelectorAll('#cena-decisao details').forEach(d => { d.open = true; }); ${target}.scrollIntoView({ block: 'start', behavior: 'instant' }); window.scrollBy({ top: -80, behavior: 'instant' }); setTimeout(ok, 500); })`);
+        const shot = await page.send('Page.captureScreenshot', { format: 'png' });
+        fs.writeFileSync(path.join(SHOTS, name.split(' ')[1].replace(':', '') + '.png'), Buffer.from(shot.data, 'base64'));
+      }
+    } finally {
+      if (browser) browser.close();
     }
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 12).join('\n') : e);
-  } finally {
-    if (browser) browser.close();
-  }
+  });
 }
 const SCENE = "document.getElementById('cena-atual')";
 
@@ -509,5 +498,6 @@ await phone('RF-N10 10-assento: quem encontra o dono de um assento em casa pode 
 
 // FIM DOS TESTES
 
+const { passed, total } = await finish();
 console.log(`\n${passed}/${total} testes passaram`);
 process.exit(passed === total ? 0 : 1);

@@ -6,6 +6,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
@@ -53,14 +54,7 @@ function bootArcs() {
 const runArcs = (code) => JSON.parse(JSON.stringify(vm.runInContext(`(() => { ${code} })()`, bootArcs())) ?? 'null');
 const run = (code) => JSON.parse(JSON.stringify(vm.runInContext(`(() => { ${code} })()`, boot())) ?? 'null');
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  try { fn(); passed += 1; console.log('PASS:', name); }
-  catch (e) { console.log('FAIL:', name); console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 25).join('\n') : e); }
-}
+const { t, finish } = createSequentialTestRunner({ filters: ONLY, stackLines: 25 });
 
 t('RIT-01 um treino por dia: o segundo é recusado, o do dia seguinte vale, e o topo do estágio 1 pede 12 dias', () => {
   const r = run(`
@@ -341,5 +335,6 @@ t('RIT-22 quem está em casa a essa hora não aparece na rua', () => {
   assert.ok(r.day[0] > 0 && r.day[1] === false, JSON.stringify(r));
 });
 
+const { passed, total } = await finish();
 console.log(`\n${passed}/${total} testes de ritmo e consequência passaram.`);
 if (passed !== total) process.exit(1);
