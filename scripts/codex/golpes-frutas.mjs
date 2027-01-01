@@ -11,8 +11,8 @@
 
 export const ESTAGIOS = [1, 2, 3, 4, 5];
 
-/** Jeitos de golpe. A = ataque; AD = de longe; A+ = forte; S:x = só status; A:x = ataque com status; B:x = reforço; D:x = baixa no alvo; Ad:x = ataque que baixa; X = o maior. */
-function preset(code) {
+/** Jeitos de golpe (também os golpes de raça, racas-regras.mjs). A = ataque; AD = de longe; A+ = forte; S:x = só status; A:x = ataque com status; B:x = reforço; D:x = baixa no alvo; Ad:x = ataque que baixa; X = o maior. */
+export function preset(code) {
   const [k, arg] = code.split(':');
   const P = {
     A: { kind: 'ataque', power: 1, cost: 4, acc: 90 },

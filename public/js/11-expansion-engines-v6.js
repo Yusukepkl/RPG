@@ -741,7 +741,7 @@
 
   /** Vida cheia de alguém pelos eixos. Só o corpo do capitão tem raça na conta. */
   function fullHp(actorId, scores) {
-    const pct = actorId === 'PLAYER' ? captainRace().rules.hp : 0;
+    const pct = actorId === 'PLAYER' ? captainRace().rules.hp + (talentFx().raceHp || 0) : 0;
     return Math.max(80, Math.round(scores.RV * 2.2 * (1 + pct / 100)));
   }
 
@@ -1364,11 +1364,22 @@
     if (p.act === 'golpe') {
       const el = crewElement(p, ctx);
       cost += el.cost;
-      const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
+      // O golpe da classe ou da fruta, quando o tripulante já tem (ADR 0040): muda a força, põe status ou degrau, e a frase é dele.
+      const mv = crewMovePick(p.m, fight.round);
+      if (mv) {
+        rec.move = { id: mv.id, name: mv.name, status: null, stat: null };
+        rec.line = mv.line.split('{cap}').join(p.m.name).split('{foe}').join(fighterName(fight.foeId));
+        // A chance do efeito sai do sorteio dos efeitos (fxRnd), não do sorteio da rodada: o resto da rodada fica como era.
+        if ((mv.status || mv.stat) && (ctx.fxRnd || rnd)() * 100 < mv.acc) {
+          if (mv.status && fight.fx && putFx(fight, 'foe', mv.status, ctx.foeElement, ctx.boss)) rec.move.status = mv.status;
+          if (mv.stat && fight.st) rec.move.stat = { id: mv.stat.id, step: stepStat(fight, 'foe', mv.stat.id, mv.stat.step) };
+        }
+      }
+      const raw = !mv || mv.power ? C.strikeByRank[p.rank] * (mv ? mv.power : 1) * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
         * rankClashMult(p.rank, ctx.foeRank) * el.mult * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
         * memberGear(p.m.id).strikeMult // arma e acessório que o tripulante leva do baú
-        * (crewTalentFx(p.m).strike || 1);
-      rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
+        * (crewTalentFx(p.m).strike || 1) : 0;
+      rec.damage = raw ? Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw))) : 0;
       ctx.room -= rec.damage;
       foe.hp -= rec.damage;
     } else if (p.act === 'tratar') {
@@ -1698,10 +1709,10 @@
 
   /**
    * Os golpes de uma fruta com o estágio de domínio de quem comeu: cada estágio abre um (ESTAGIOS em golpes-frutas.mjs).
-   * O golpe ganha o galho, a frase da cena (FRUIT_MOVE_LINES, 02) e `locked` quando ainda não abriu.
+   * O golpe ganha o galho, a frase da cena (MOVE_KIND_LINES, 02) e `locked` quando ainda não abriu.
    */
   function fruitMovesFor(fruitName, stage) {
-    return fruitMoveList(fruitName).map(g => Object.assign({}, g, { branch: 'fruta', line: FRUIT_MOVE_LINES[g.kind].split('{golpe}').join(g.name), locked: g.stage > stage }));
+    return fruitMoveList(fruitName).map(g => Object.assign({}, g, { branch: 'fruta', line: MOVE_KIND_LINES[g.kind].split('{golpe}').join(g.name), locked: g.stage > stage }));
   }
 
   /** Estágio de domínio da fruta do capitão (0 = não comeu). */
@@ -1716,10 +1727,56 @@
     return ps && ps.fruit ? fruitMovesFor(ps.fruit.name, captainFruitStage()) : [];
   }
 
+  // --- Golpe da raça (ADR 0041) ---
+
+  /** O golpe do corpo do capitão (RACAS.golpe), com o que os talentos de raça mudam. null = save sem raça no códex. */
+  function captainRaceMove() {
+    const g = captainRace().golpe;
+    if (!g) return null;
+    const TF = talentFx();
+    return Object.assign({}, g, { branch: 'raca', power: g.power * (TF.racePower || 1), cost: Math.max(0, g.cost - (TF.raceBreath || 0)),
+      line: MOVE_KIND_LINES[g.kind].split('{golpe}').join(g.name) });
+  }
+
+  // --- Golpes de classe e subclasse (ADR 0040) ---
+
+  /** Um golpe de classe com `locked` e o nome do talento que abre. */
+  function classMoveOf(m, have) {
+    const t = TALENT_TREE.find(x => x.id === m.talent);
+    return Object.assign({}, m, { locked: !have.includes(m.talent), talentName: t ? t.name : '' });
+  }
+
+  /** Os golpes de classe do capitão: os de Capitão e os da subclasse dele (as outras subclasses ficam fora quando ele já escolheu). */
+  function captainClassMoves() {
+    const have = captainTalents();
+    const sub = captainSub();
+    return CLASS_MOVES.filter(m => m.cls === 'capitao' && (!m.sub || !sub || m.sub === sub)).map(m => classMoveOf(m, have));
+  }
+
+  /** Os golpes de um tripulante: os da classe dele, pelos talentos que já pegou, e os da fruta, pelo domínio. */
+  function crewMovesOf(m) {
+    const have = crewTalentIds(m);
+    const cls = CLASS_MOVES.filter(x => x.cls === memberClass(m).classId).map(x => classMoveOf(x, have));
+    const g = growthOf(m);
+    const fruit = g && g.fruit && g.fruit.name ? fruitMovesFor(g.fruit.name, stageForXp(g.mastery && g.mastery.akuma_no_mi).stage) : [];
+    return { cls, fruit };
+  }
+
+  /**
+   * O golpe que o tripulante usa quando decide bater: um dos abertos que acertam o inimigo (reforço não serve para quem luta sozinho),
+   * em rodízio pela rodada, sem sorteio. null = bate com o golpe de sempre.
+   */
+  function crewMovePick(m, round) {
+    const all = crewMovesOf(m);
+    const open = all.cls.concat(all.fruit).filter(x => !x.locked && x.kind !== 'reforco');
+    return open.length ? open[(Number(round) || 0) % open.length] : null;
+  }
+
   /** Como um golpe aparece numa ficha, fora da luta: nome, jeito, elemento, efeito e o estágio da fruta em que abre. */
   function moveCard(m) {
     return { id: m.id, name: m.name, kind: m.kind, element: m.element || null, status: m.status ? STATUS_EFFECTS[m.status].label : null,
-      stat: m.stat ? (m.stat.who === 'eu' ? '+' : '−') + STAT_LABELS[m.stat.id] : null, stage: m.stage || null, locked: Boolean(m.locked) };
+      stat: m.stat ? (m.stat.who === 'eu' ? '+' : '−') + STAT_LABELS[m.stat.id] : null, stage: m.stage || null, talent: m.talentName || null,
+      sub: m.sub || null, locked: Boolean(m.locked) };
   }
 
   /** Os golpes do capitão fora da luta, por galho (as técnicas de poder ficam na ficha de poder). Só leitura. */
@@ -1728,22 +1785,28 @@
     return [
       { id: 'corpo', label: 'Corpo', moves: BASE_MOVES.filter(m => m.branch === 'corpo') },
       { id: 'arma', label: 'Arma', moves: BASE_MOVES.filter(m => m.branch === 'arma' && m.weapon === arm) },
+      { id: 'raca', label: 'Raça', moves: [captainRaceMove()].filter(Boolean) },
+      { id: 'classe', label: 'Classe e subclasse', moves: captainClassMoves() },
       { id: 'fruta', label: 'Fruta do Diabo', moves: captainFruitMoves() },
       { id: 'especial', label: 'Especial', moves: BASE_MOVES.filter(m => m.special) }
     ].map(g => ({ id: g.id, label: g.label, moves: g.moves.map(moveCard) })).filter(g => g.moves.length);
   }
 
-  /** Os golpes da fruta de um tripulante, abertos e fechados, pelo domínio dele na fruta. Só leitura. */
+  /** Os golpes de um tripulante por galho: os da classe (pelos talentos) e os da fruta (pelo domínio), abertos e fechados. Só leitura. */
   function crewMoveBook(memberId) {
     const m = crewMemberById(memberId);
-    const g = m ? growthOf(m) : null;
-    return g && g.fruit && g.fruit.name ? fruitMovesFor(g.fruit.name, stageForXp(g.mastery && g.mastery.akuma_no_mi).stage).map(moveCard) : [];
+    if (!m) return [];
+    const all = crewMovesOf(m);
+    return [{ id: 'classe', label: 'Golpes da classe', moves: all.cls.map(moveCard) }, { id: 'fruta', label: 'Golpes da fruta', moves: all.fruit.map(moveCard) }]
+      .filter(g => g.moves.length);
   }
 
   /** O golpe de rua, de arma ou da fruta que o capitão sabe, pelo código. O especial entra sempre: quem libera é a barra. */
   function baseMove(id) {
     const key = String(id || '').toUpperCase();
     if (key.startsWith('FRT-')) return captainFruitMoves().find(x => x.id === key && !x.locked) || null;
+    if (key.startsWith('CLS-')) return captainClassMoves().find(x => x.id === key && !x.locked) || null;
+    if (key.startsWith('RAC-')) { const r = captainRaceMove(); return r && r.id === key ? r : null; }
     const m = BASE_MOVES.find(x => x.id === key);
     return m && (!m.weapon || m.weapon === armKind()) ? m : null;
   }
@@ -1868,9 +1931,15 @@
     const nextLocked = fruitAll.find(m => m.locked);
     const fruta = fruitAll.filter(m => !m.locked || m === nextLocked)
       .map(m => row(m, { element: m.element || null, fruit: true, why: m.locked ? 'Abre no estágio ' + m.stage + ' da fruta' : '' }));
+    // Golpes de classe: os abertos e, de cada galho, o próximo fechado, com o talento que abre.
+    const clsAll = captainClassMoves();
+    const classe = clsAll.filter(m => !m.locked || clsAll.find(x => x.locked && (x.sub || '') === (m.sub || '')) === m)
+      .map(m => row(m, { why: m.locked ? 'Abre com o talento ' + m.talentName : '' }));
     const groups = [
       { id: 'corpo', label: 'Corpo', moves: corpo },
       { id: 'arma', label: 'Arma', moves: arma },
+      { id: 'raca', label: 'Raça', moves: [captainRaceMove()].filter(Boolean).map(m => row(m, { element: m.element || null })) },
+      { id: 'classe', label: 'Classe e subclasse', moves: classe },
       { id: 'fruta', label: 'Fruta do Diabo', moves: fruta },
       { id: 'tecnica', label: 'Técnicas e poderes', moves: tecs },
       { id: 'especial', label: 'Especial', moves: esp }
@@ -1906,6 +1975,9 @@
     return t ? t.sub : null;
   }
 
+  /** O nome do golpe que um talento abre (CLASS_MOVES), ou null. */
+  function talentMove(id) { const m = CLASS_MOVES.find(x => x.talent === id); return m ? m.name : null; }
+
   /** O que os talentos do capitão mudam agora. */
   function talentFx() { return talentFxOf(captainTalents()); }
 
@@ -1927,7 +1999,7 @@
     const spent = have.reduce((n, id) => n + TALENT_TREE.find(t => t.id === id).cost, 0);
     const left = Math.max(0, earned.total - spent);
     const branches = TALENT_BRANCHES.map(b => ({ id: b.id, label: b.label, nodes: TALENT_TREE.filter(t => t.branch === b.id && (!t.cls || t.cls === 'capitao'))
-      .map(t => ({ id: t.id, name: t.name, text: t.text, cost: t.cost, sub: t.sub || null, got: have.includes(t.id), why: talentWhy(t, have, left) })) })).filter(b => b.nodes.length);
+      .map(t => ({ id: t.id, name: t.name, text: t.text, cost: t.cost, sub: t.sub || null, got: have.includes(t.id), why: talentWhy(t, have, left), move: talentMove(t.id) })) })).filter(b => b.nodes.length);
     return { earned, spent, left, sub: captainSub(), branches, fx: talentFx() };
   }
 
@@ -1963,7 +2035,7 @@
     if (!m) return null;
     const cls = memberClass(m).classId;
     const have = crewTalentIds(m);
-    return { points: crewTalentPoints(m), nodes: TALENT_TREE.filter(t => t.branch === 'classe' && t.cls === cls).map(t => ({ id: t.id, name: t.name, text: t.text, got: have.includes(t.id) })) };
+    return { points: crewTalentPoints(m), nodes: TALENT_TREE.filter(t => t.branch === 'classe' && t.cls === cls).map(t => ({ id: t.id, name: t.name, text: t.text, got: have.includes(t.id), move: talentMove(t.id) })) };
   }
 
   /** A frase de um status que dói no começo da rodada ({who}). */
@@ -2120,7 +2192,7 @@
       const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
       const turns = roundOrder(fight, p, plans, foe, foeRank, intent, weak);
       const duo = pairUp(fight, plans, rnd);
-      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements, foeItems: ruleItems(foeId), foeBody: (defenderProfile(foeId) || {}).body || null };
+      const crewCtx = { boss, fxRnd, foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements, foeItems: ruleItems(foeId), foeBody: (defenderProfile(foeId) || {}).body || null };
 
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
       const hitFoeGuard = (kind) => {
@@ -2191,10 +2263,10 @@
           return null;
         }
         const aim = mv ? aimOf(mv, foeId, fight) : p.powerTechniqueId ? aimOf({ acc: MOVE_RULES.techAcc }, foeId, fight) : { force: 100, ok: true };
-        // Golpe da fruta com elemento (ADR 0039): a tabela de fraquezas vale no soco, como vale na técnica.
-        const fruitEl = mv && mv.element ? elementOf(mv.element) : null;
-        const fruitEdge = fruitEl ? elementEdge(fruitEl, foeElId) * (env.elements[fruitEl] || 1) * fxElem(fight, 'foe', fruitEl) * (TF.elem || 1) : 1;
-        const fxMult = fruitEdge * (mv ? mv.power : 1) * stageValue('forca', fight.st.cap.forca) / stageValue('defesa', fight.st.foe.defesa) * fxHit(fight, 'cap') * (aim.ok ? 1 : MOVE_RULES.grazeMult) * (mv && mv.special ? MOVE_RULES.gauge.mult : 1);
+        // Golpe de fruta ou de raça com elemento (ADR 0039): a tabela de fraquezas vale no soco, como vale na técnica.
+        const moveEl = mv && mv.element ? elementOf(mv.element) : null;
+        const moveEdge = moveEl ? elementEdge(moveEl, foeElId) * (env.elements[moveEl] || 1) * fxElem(fight, 'foe', moveEl) * (TF.elem || 1) : 1;
+        const fxMult = moveEdge * (mv ? mv.power : 1) * stageValue('forca', fight.st.cap.forca) / stageValue('defesa', fight.st.foe.defesa) * fxHit(fight, 'cap') * (aim.ok ? 1 : MOVE_RULES.grazeMult) * (mv && mv.special ? MOVE_RULES.gauge.mult : 1);
         const B = R.breath;
         const key = p.powerTechniqueId ? 'tecnica:' + p.powerTechniqueId : p.heavy ? 'forte' : mv && mv.id !== 'GLP-01' ? 'golpe:' + mv.id : 'golpe';
         const seen = fight.habit[key] || 0;
@@ -2208,7 +2280,7 @@
         const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: (env.elements[techEl] || 1) * fxElem(fight, 'foe', techEl) * (techEl ? TF.elem || 1 : 1), extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath + (mv ? mv.cost : 0) - (TF.breath || 0), extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
-        out.element = fruitEl ? (hit.result.totalDamage > 0 && foeElId ? { id: fruitEl, edge: elementEdge(fruitEl, foeElId), foe: foeElId, place: env.elements[fruitEl] || 1 } : null)
+        out.element = moveEl ? (hit.result.totalDamage > 0 && foeElId ? { id: moveEl, edge: elementEdge(moveEl, foeElId), foe: foeElId, place: env.elements[moveEl] || 1 } : null)
           : elementNote(p.powerTechniqueId, foeId, env, hit.result);
         // A barra do especial: o que o golpe tirou e o elemento fraco acertado. O especial gasta a barra inteira.
         const G = MOVE_RULES.gauge;

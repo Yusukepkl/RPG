@@ -150,7 +150,7 @@ t('GF-07 bando: a ficha de quem comeu fruta mostra os golpes dela pelo domínio 
     const before = F.crewMoveBook(m.id);
     T.tx(() => { const cl = state.enginesV6.crewLife; cl.growth = Object.assign({}, cl.growth || {}, { [m.id]: { v: 1, rank: 'C', rankXp: 0, rankFeat: false, affinityId: null, path: null, second: null,
       mastery: { akuma_no_mi: POWER_STAGES[1].xp }, feats: {}, fruit: { name: 'Fruta da Borracha', type: 'Paramecia' }, haki, school: null, lastTrainDay: null, lastFightDay: null } }); });
-    return { before, after: F.crewMoveBook(m.id).map(x => [x.name, x.locked]) };`);
+    return { before: F.crewMoveBook(m.id).length ? before.filter(g => g.id === 'fruta') : [], after: F.crewMoveBook(m.id).find(g => g.id === 'fruta').moves.map(x => [x.name, x.locked]) };`);
   assert.deepEqual(out.before, []);
   assert.deepEqual(out.after.slice(0, 3), [['Soco Esticado', false], ['Chicote de Borracha', false], ['Corpo de Balão', true]]);
 });

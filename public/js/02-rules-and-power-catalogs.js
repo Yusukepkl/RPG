@@ -2746,10 +2746,10 @@ const BASE_MOVES = Object.freeze([
 ]);
 
 /**
- * A frase da cena de um golpe de fruta, pelo jeito dele ({golpe} = o nome). Os golpes de cada fruta moram no códex (GOLPES_FRUTAS,
- * feita por scripts/codex/golpes-frutas.mjs); cada estágio de domínio da fruta abre um (ADR 0039).
+ * A frase da cena de um golpe de fruta ou de raça, pelo jeito dele ({golpe} = o nome). Os golpes de cada fruta moram no códex (GOLPES_FRUTAS,
+ * feita por scripts/codex/golpes-frutas.mjs; cada estágio de domínio da fruta abre um, ADR 0039); o de cada raça, na ficha da raça (RACAS, ADR 0041).
  */
-const FRUIT_MOVE_LINES = Object.freeze({
+const MOVE_KIND_LINES = Object.freeze({
   ataque: '{cap} solta {golpe} em cima de {foe}.',
   status: '{cap} usa {golpe} contra {foe}.',
   reforco: '{cap} usa {golpe}, e o corpo responde.'
@@ -2808,10 +2808,11 @@ const TALENT_BRANCHES = Object.freeze([
  * O que um talento muda, sempre ligado. Do capitão: breath (fôlego a menos por golpe), acc (acerto a mais), gauge (barra do especial,
  * multiplica), elem (golpe com elemento, multiplica), guard (gasto da guarda, multiplica), fxShort (rodadas a menos de status nele), speed
  * (velocidade), watch (leitura a mais ao observar), talk (força a mais na conversa), crewStrike (golpe do bando, multiplica), crewFear
- * (medo a menos no bando). Do tripulante: strike (golpe dele, multiplica), fear (medo a menos), speed, heal (cura dele, multiplica).
+ * (medo a menos no bando), raceBreath (fôlego a menos no golpe da raça), racePower (força do golpe da raça, multiplica), raceHp (vida em %
+ * a mais). Do tripulante: strike (golpe dele, multiplica), fear (medo a menos), speed, heal (cura dele, multiplica).
  * FX_MULT diz quais se multiplicam; o resto soma.
  */
-const TALENT_FX_MULT = Object.freeze(['gauge', 'elem', 'guard', 'crewStrike', 'strike', 'heal']);
+const TALENT_FX_MULT = Object.freeze(['gauge', 'elem', 'guard', 'crewStrike', 'strike', 'heal', 'racePower']);
 
 /**
  * Os talentos. needs: talentos que vêm antes no mesmo galho. cost: pontos. cls/sub: de qual classe ou subclasse é (o capitão escolhe uma
@@ -2838,6 +2839,10 @@ const TALENT_TREE = Object.freeze([
   { id: 'TAL-CAR-02', branch: 'subclasse', cls: 'capitao', sub: 'Carismático', name: 'Inspirar', cost: 1, needs: ['TAL-CAR-01'], fx: { crewStrike: 1.08 }, text: 'O bando bate 8% mais forte.' },
   { id: 'TAL-DUE-01', branch: 'subclasse', cls: 'capitao', sub: 'Duelista', name: 'Olho no Olho', cost: 1, needs: [], fx: { acc: 6 }, text: '+6 de acerto em todo golpe.' },
   { id: 'TAL-DUE-02', branch: 'subclasse', cls: 'capitao', sub: 'Duelista', name: 'Passo Leve', cost: 1, needs: ['TAL-DUE-01'], fx: { speed: 8 }, text: '+8 de velocidade na ordem da rodada.' },
+  // Raça do capitão (ADR 0041): o corpo que ele já tem, treinado. Vale para qualquer raça.
+  { id: 'TAL-RAC-01', branch: 'raca', name: 'Corpo Acostumado', cost: 1, needs: [], fx: { raceBreath: 3 }, text: 'O golpe da raça gasta 3 de fôlego a menos.' },
+  { id: 'TAL-RAC-02', branch: 'raca', name: 'Corpo Forte', cost: 1, needs: ['TAL-RAC-01'], fx: { raceHp: 4 }, text: '4% a mais de vida.' },
+  { id: 'TAL-RAC-03', branch: 'raca', name: 'Golpe do Corpo', cost: 2, needs: ['TAL-RAC-01'], fx: { racePower: 1.25 }, text: 'O golpe da raça entra 25% mais forte.' },
   // Classes do bando: cada um escolhe sozinho, nesta ordem.
   { id: 'TAL-CMB-01', branch: 'classe', cls: 'combatente', name: 'Braço Firme', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
   { id: 'TAL-CMB-02', branch: 'classe', cls: 'combatente', name: 'Sem Recuar', cost: 1, needs: ['TAL-CMB-01'], fx: { fear: 10 }, text: 'Sente menos medo.' },
@@ -2870,6 +2875,46 @@ const TALENT_TREE = Object.freeze([
   { id: 'TAL-MUS-02', branch: 'classe', cls: 'musico', name: 'Ritmo', cost: 1, needs: ['TAL-MUS-01'], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
   { id: 'TAL-MUS-03', branch: 'classe', cls: 'musico', name: 'Refrão de Briga', cost: 1, needs: ['TAL-MUS-02'], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' }
 ].map(t => Object.freeze(Object.assign({}, t, { needs: Object.freeze(t.needs), fx: Object.freeze(t.fx) }))));
+
+/**
+ * Golpes de classe e subclasse (ADR 0040): cada um abre com um talento da árvore (`talent`). Os do capitão vão para o menu da luta; os do
+ * bando, o tripulante usa sozinho quando decide bater. {cap} = quem usa, {foe} = o inimigo. Mesmo formato de BASE_MOVES.
+ */
+const classMoveStat = (who, id, step) => Object.freeze({ who, id, step });
+const CLASS_MOVES = Object.freeze([
+  // Capitão.
+  { id: 'CLS-CAP-01', cls: 'capitao', talent: 'TAL-CAP-01', name: 'Ordem de Ataque', kind: 'ataque', power: 0.8, cost: 6, acc: 90, stat: classMoveStat('alvo', 'defesa', -1), line: '{cap} aponta a brecha na guarda de {foe} e entra por ela.' },
+  { id: 'CLS-CAP-02', cls: 'capitao', talent: 'TAL-CAP-04', name: 'Bandeira no Alto', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: classMoveStat('eu', 'defesa', 1), line: '{cap} se planta na frente do bando, e ninguém recua.' },
+  { id: 'CLS-EST-01', cls: 'capitao', sub: 'Estrategista', talent: 'TAL-EST-01', name: 'Golpe Calculado', kind: 'ataque', power: 1, cost: 6, acc: 100, line: '{cap} espera o segundo certo e bate onde {foe} não cobriu.' },
+  { id: 'CLS-EST-02', cls: 'capitao', sub: 'Estrategista', talent: 'TAL-EST-02', name: 'Armadilha', kind: 'status', power: 0, cost: 8, acc: 75, status: 'atordoado', line: '{cap} leva {foe} para o lugar que escolheu antes, e o chão some.' },
+  { id: 'CLS-DIP-01', cls: 'capitao', sub: 'Diplomata', talent: 'TAL-DIP-01', name: 'Palavra que Pesa', kind: 'status', power: 0, cost: 4, acc: 85, stat: classMoveStat('alvo', 'forca', -1), line: '{cap} diz a {foe} uma coisa que ele não queria ouvir, e o braço dele pesa.' },
+  { id: 'CLS-DIP-02', cls: 'capitao', sub: 'Diplomata', talent: 'TAL-DIP-02', name: 'Desarmar', kind: 'ataque', power: 0.7, cost: 6, acc: 80, stat: classMoveStat('alvo', 'forca', -1), line: '{cap} torce o pulso de {foe}, e a arma quase cai.' },
+  { id: 'CLS-CAR-01', cls: 'capitao', sub: 'Carismático', talent: 'TAL-CAR-01', name: 'Chamar o Bando', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: classMoveStat('eu', 'forca', 1), line: '{cap} chama o bando pelo nome, e o sangue esquenta.' },
+  { id: 'CLS-CAR-02', cls: 'capitao', sub: 'Carismático', talent: 'TAL-CAR-02', name: 'Olhar de Capitão', kind: 'status', power: 0, cost: 5, acc: 85, stat: classMoveStat('alvo', 'velocidade', -1), line: '{cap} encara {foe}, e {foe} hesita meio segundo.' },
+  { id: 'CLS-DUE-01', cls: 'capitao', sub: 'Duelista', talent: 'TAL-DUE-01', name: 'Estocada', kind: 'ataque', power: 1.1, cost: 6, acc: 95, line: '{cap} entra numa linha reta e acerta {foe} no peito.' },
+  { id: 'CLS-DUE-02', cls: 'capitao', sub: 'Duelista', talent: 'TAL-DUE-02', name: 'Finta', kind: 'ataque', power: 0.9, cost: 6, acc: 100, stat: classMoveStat('alvo', 'defesa', -1), line: '{cap} finge um lado e bate no outro.' },
+  // Bando: dois por classe, no primeiro e no terceiro talento.
+  { id: 'CLS-CMB-01', cls: 'combatente', talent: 'TAL-CMB-01', name: 'Soco Duplo', kind: 'ataque', power: 1.2, cost: 6, acc: 90, line: '{cap} acerta {foe} com as duas mãos, uma depois da outra.' },
+  { id: 'CLS-CMB-02', cls: 'combatente', talent: 'TAL-CMB-03', name: 'Investida', kind: 'ataque', power: 0.9, cost: 8, acc: 75, status: 'atordoado', line: '{cap} entra de ombro em {foe} e derruba o fôlego dele.' },
+  { id: 'CLS-ART-01', cls: 'artilheiro', talent: 'TAL-ART-01', name: 'Tiro Certeiro', kind: 'ataque', power: 1.1, cost: 6, acc: 95, line: '{cap} mira com calma e o tiro pega {foe} no ombro.' },
+  { id: 'CLS-ART-02', cls: 'artilheiro', talent: 'TAL-ART-03', name: 'Bala de Fumaça', kind: 'status', power: 0, cost: 6, acc: 80, status: 'cego', line: '{cap} atira no chão, e a fumaça cobre a cara de {foe}.' },
+  { id: 'CLS-NAV-01', cls: 'navegador', talent: 'TAL-NAV-01', name: 'Rasteira de Convés', kind: 'ataque', power: 0.7, cost: 4, acc: 90, stat: classMoveStat('alvo', 'velocidade', -1), line: '{cap} passa o pé por baixo de {foe} no balanço do chão.' },
+  { id: 'CLS-NAV-02', cls: 'navegador', talent: 'TAL-NAV-03', name: 'Golpe de Remo', kind: 'ataque', power: 1.1, cost: 6, acc: 85, line: '{cap} acerta {foe} com o que tinha na mão, e era pesado.' },
+  { id: 'CLS-INV-01', cls: 'inventor', talent: 'TAL-INV-01', name: 'Bomba de Fumaça', kind: 'status', power: 0, cost: 6, acc: 80, status: 'cego', line: '{cap} joga uma engenhoca que estoura em fumaça na cara de {foe}.' },
+  { id: 'CLS-INV-02', cls: 'inventor', talent: 'TAL-INV-03', name: 'Engenhoca Explosiva', kind: 'ataque', power: 1.2, cost: 8, acc: 80, line: '{cap} solta uma engenhoca nos pés de {foe}, e ela explode.' },
+  { id: 'CLS-CRP-01', cls: 'carpinteiro', talent: 'TAL-CRP-01', name: 'Martelada', kind: 'ataque', power: 1.2, cost: 6, acc: 85, line: '{cap} desce o martelo em {foe} como quem prega tábua.' },
+  { id: 'CLS-CRP-02', cls: 'carpinteiro', talent: 'TAL-CRP-03', name: 'Prego na Bota', kind: 'ataque', power: 0.8, cost: 6, acc: 85, stat: classMoveStat('alvo', 'velocidade', -1), line: '{cap} prega a bota de {foe} no chão, e ele tropeça.' },
+  { id: 'CLS-COZ-01', cls: 'cozinheiro', talent: 'TAL-COZ-01', name: 'Chute de Cozinheiro', kind: 'ataque', power: 1.15, cost: 6, acc: 90, line: '{cap} guarda as mãos e acerta {foe} com a perna.' },
+  { id: 'CLS-COZ-02', cls: 'cozinheiro', talent: 'TAL-COZ-03', name: 'Pimenta nos Olhos', kind: 'status', power: 0, cost: 4, acc: 80, status: 'cego', line: '{cap} joga um punhado de pimenta na cara de {foe}.' },
+  { id: 'CLS-MED-01', cls: 'medico', talent: 'TAL-MED-01', name: 'Ponto de Pressão', kind: 'status', power: 0, cost: 6, acc: 75, status: 'atordoado', line: '{cap} aperta um ponto no pescoço de {foe}, e o corpo dele trava.' },
+  { id: 'CLS-MED-02', cls: 'medico', talent: 'TAL-MED-03', name: 'Bisturi', kind: 'ataque', power: 0.8, cost: 6, acc: 90, status: 'sangrando', line: '{cap} abre um corte fino no braço de {foe}.' },
+  { id: 'CLS-TIM-01', cls: 'timoneiro', talent: 'TAL-TIM-01', name: 'Golpe de Leme', kind: 'ataque', power: 1.1, cost: 6, acc: 90, line: '{cap} gira o corpo como quem vira o leme e acerta {foe}.' },
+  { id: 'CLS-TIM-02', cls: 'timoneiro', talent: 'TAL-TIM-03', name: 'Salto de Abordagem', kind: 'ataque', power: 1.2, cost: 8, acc: 80, line: '{cap} salta de cima e cai em cima de {foe}.' },
+  { id: 'CLS-VIG-01', cls: 'vigia', talent: 'TAL-VIG-01', name: 'Pedrada de Longe', kind: 'ataque', power: 1, cost: 4, acc: 95, line: '{cap} acerta {foe} de longe, sem ser visto.' },
+  { id: 'CLS-VIG-02', cls: 'vigia', talent: 'TAL-VIG-03', name: 'Ponto Fraco', kind: 'ataque', power: 0.8, cost: 6, acc: 90, stat: classMoveStat('alvo', 'defesa', -1), line: '{cap} viu onde {foe} protege menos e bate ali.' },
+  { id: 'CLS-MUS-01', cls: 'musico', talent: 'TAL-MUS-01', name: 'Nota Aguda', kind: 'status', power: 0, cost: 6, acc: 75, status: 'atordoado', line: '{cap} solta uma nota tão aguda que {foe} leva as mãos aos ouvidos.' },
+  { id: 'CLS-MUS-02', cls: 'musico', talent: 'TAL-MUS-03', name: 'Batida de Tambor', kind: 'ataque', power: 1, cost: 6, acc: 90, line: '{cap} marca o ritmo e acerta {foe} na batida.' }
+].map(m => Object.freeze(Object.assign({ branch: 'classe' }, m))));
 
 /** Soma os efeitos de uma lista de talentos (TALENT_FX_MULT multiplica; o resto soma). Conta pura. */
 function talentFxOf(ids) {

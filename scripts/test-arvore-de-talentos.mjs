@@ -42,7 +42,7 @@ t('AT-01 contas puras: efeitos somam ou multiplicam, e o tripulante pega os tale
 t('AT-02 capitão novo: nenhum ponto, a árvore aparece por galho, e aprender sem ponto é recusado', () => {
   const out = run(`const v = F.talentView(); return { left: v.left, branches: v.branches.map(b => b.id), learn: F.learnTalent('TAL-POD-01'), other: v.branches.some(b => b.nodes.some(n => n.id === 'TAL-CMB-01')) };`);
   assert.equal(out.left, 0);
-  assert.deepEqual(out.branches, ['poder', 'classe', 'subclasse']);
+  assert.deepEqual(out.branches, ['poder', 'classe', 'subclasse', 'raca']);
   assert.equal(out.learn.ok, false);
   assert.match(out.learn.msg, /pontos/);
   assert.equal(out.other, false, 'talento de outra classe não aparece na árvore do capitão');
