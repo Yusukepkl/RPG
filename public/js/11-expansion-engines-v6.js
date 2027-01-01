@@ -15832,7 +15832,7 @@
     if (w.acted) arcsJournal(day, text);
     a.notes.push(text);
     const clue = sagaAftermath(a, s, mold, ending, w, day);
-    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending, ch: chapterPack(chapterOf(s.startedDay, day)), mys: clue || undefined });
+    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending, ch: chapterPack(chapterOf(s.startedDay, day)), mys: clue || undefined, rival: s.rival || undefined });
     if (S.history.length > SAGA_TUNING.historyKept) S.history.length = SAGA_TUNING.historyKept;
     S.current = null;
     S.nextDay = day + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|' + s.n);
@@ -15859,6 +15859,7 @@
         L.codexFactions[f.id] = Object.assign({}, cur, { heat, status: heat >= 5 ? 'alerta' : 'ativa', lastAction: f.name + (step > 0 ? ' saiu mais forte' : ' perdeu força') + ' depois da saga em ' + s.name + '.' });
       });
     }
+    if (!w.acted) sagaRival(a, s, ending, day);
     const mysId = Array.isArray(mold.mys) ? mold.mys[0] : null;
     if (!w.acted || !mysId) return null;
     const v = ensureState();
@@ -15872,6 +15873,29 @@
     const m = Lm.mysteryById(mysId);
     a.notes.push('No meio da saga, o bando guardou um pedaço de um mistério antigo: ' + (m && m.question ? m.question : m ? m.title : 'uma pergunta sem resposta') + '.');
     return mysId;
+  }
+
+  /** Sem o bando, outro bando do códex daquele mar fica com a saga (SAGA_CODEX_RULES.rival): jornal, cena e o nome na saga. */
+  function sagaRival(a, s, ending, day) {
+    const Lm = window.UVP_LORE_MOTOR;
+    const tpl = SAGA_CODEX_RULES.rival[ending];
+    const isl = atlasIsland(s.code);
+    if (!Lm || typeof Lm.crewsView !== 'function' || !tpl || !isl) return null;
+    const L = ensureLiving();
+    const pool = Lm.crewsView(L, isl.sea).filter(c => c && c.name && c.captain).sort((x, y) => String(x.id).localeCompare(String(y.id)));
+    if (!pool.length) return null;
+    const c = pool[Math.floor(arcsRoll(a, 'saga-rival|' + s.n) * pool.length) % pool.length];
+    const text = arcText(tpl, { bando: c.name, capitao: c.captain, ilha: s.name });
+    if (L) {
+      if (!L.codexCrews || typeof L.codexCrews !== 'object') L.codexCrews = {};
+      const cur = L.codexCrews[c.id] || { sea: c.sea, lastDay: 0, status: 'navegando', clashes: 0 };
+      L.codexCrews[c.id] = Object.assign({}, cur, { sea: isl.sea, lastAction: text });
+    }
+    publishNews({ tipo: 'bando-famoso', code: s.code, headline: text, day, rank: 'B' });
+    const here = arcsHere();
+    if (here && here.sea === isl.sea) a.notes.push('Dizem no cais: ' + text.charAt(0).toLowerCase() + text.slice(1));
+    s.rival = c.name;
+    return c;
   }
 
   /** Passo das sagas, no dia e na cena: abre, vira crise e fecha pelo relógio. */
@@ -15986,7 +16010,7 @@
           if (lines[0] !== chapterLines(chapterUnpack({}))[0]) out.push({ id: 'calma-' + h.n, title: 'Depois da saga ' + h.n, place: '', from: h.endDay + 1, to: null, open: true, ending: '', lines });
         }
         out.push({ id: 'saga-' + h.n, title: 'Saga ' + h.n + ': ' + (mold.label || ''), place: h.name, from: h.startedDay, to: h.endDay, open: false,
-          ending: mold[h.ending] ? sagaText(mold[h.ending], { name: h.name, figure: h.figure, papel: (mold.figure || {}).papel }) : '', lines: chapterLines(c) });
+          ending: mold[h.ending] ? sagaText(mold[h.ending], { name: h.name, figure: h.figure, papel: (mold.figure || {}).papel }) : '', lines: (h.rival ? ['Quem ficou com a saga: ' + h.rival + '.'] : []).concat(chapterLines(c)) });
       });
     }
     if (a && a.arcs) {

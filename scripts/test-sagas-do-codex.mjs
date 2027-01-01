@@ -145,5 +145,23 @@ await t('SC-04 desfecho: o bando ajuda e guarda um pedaço do mistério, e a fac
   assert.ok(r.after2.every((h, i) => delta > 0 ? h >= r.before2[i] : h <= r.before2[i]), 'a tensão das facções segue o fim: ' + JSON.stringify(r));
 });
 
+await t('SC-05 sem o bando, outro bando do códex daquele mar fica com a saga: jornal, nome na saga e no diário', () => {
+  const r = run(boot(), `(() => {
+    const SEED = 'sc-05';
+    ${AFTER_ARC5('GL-100')}
+    untilClosed(2);
+    const S = H.A().sagas;
+    const h = S.history.find(x => ['semA', 'semB'].includes(x.ending));
+    const crews = UVP_LORE_MOTOR.crewsView(state.enginesV6.living, 'Grande Linha').map(c => c.name);
+    const news = JSON.stringify(state.morgansNews || []);
+    const ch = UVP_ARCS.diary().find(c => c.id === 'saga-' + (h ? h.n : 0));
+    return { h: h ? { ending: h.ending, rival: h.rival || null, name: h.name } : null, crews, inNews: h && h.rival ? news.includes(h.rival) : false, line: ch ? ch.lines[0] : null };
+  })()`);
+  assert.ok(r.h, 'uma saga acabou sem o bando');
+  assert.ok(r.h.rival && r.crews.includes(r.h.rival), 'um bando do códex daquele mar ficou com a saga: ' + JSON.stringify(r.h));
+  assert.ok(r.inNews, 'saiu no jornal');
+  assert.equal(r.line, 'Quem ficou com a saga: ' + r.h.rival + '.');
+});
+
 console.log(`[test-sagas-do-codex] ${passed}/${total}`);
 if (passed !== total) process.exitCode = 1;

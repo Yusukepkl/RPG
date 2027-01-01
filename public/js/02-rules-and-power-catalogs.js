@@ -7093,6 +7093,14 @@ const SAGA_CODEX_RULES = freezeDeep({
   figure: { kind: 'civil', papel: 'gente do lugar' },
   /** Tensão das facções ligadas no desfecho: cai quando o bando ajudou, sobe quando piorou ou ninguém segurou. */
   heat: { ajudou: -2, piorou: 2, semA: -1, semB: 2 },
+  /**
+   * Quando o bando não agiu, outro bando do códex que navega naquele mar fica com a saga: resolve a crise (semA) ou
+   * tira proveito dela (semB). Sai no jornal e, para quem está no mesmo mar, na cena. O mundo não espera o bando.
+   */
+  rival: {
+    semA: 'O bando {bando}, do capitão {capitao}, resolveu a crise em {ilha} antes de todo mundo.',
+    semB: 'O bando {bando}, do capitão {capitao}, tirou proveito da crise em {ilha} e saiu de lá mais forte.'
+  },
   /** Começo de cada texto (o resto vem do molde). */
   lead: {
     hook: 'Em {ilha}, {figura} traz a notícia: ', stage: 'De {ilha} chega mais: ', crisis: 'Em {ilha}, a coisa aperta: ',
