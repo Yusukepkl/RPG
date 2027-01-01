@@ -55,7 +55,7 @@
   const _cache = {
     npcsLen: -1, npcById: {}, facLen: -1, facById: {}, trpLen: -1, trpById: {},
     marLen: -1, marById: {}, evLen: -1, evById: {}, mysLen: -1, mysById: {},
-    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}
+    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}, sagLen: -1, sagById: {}
   };
 
   function indexOf(colName, lenKey, mapKey) {
@@ -908,6 +908,46 @@
     };
   }
 
+  // ---------------------------------------------------------------------------
+  // 9. MOLDES DE SAGA (CODEX_MOLDES_SAGA, pacote 'mundo') -> diretor da campanha sem fim (0.22.0)
+  // Só leitura: não escolhe saga nem mexe no save. Quem escolhe é o diretor, pelo estado do mundo.
+  // ---------------------------------------------------------------------------
+
+  function copiaMolde(m) {
+    return m ? Object.assign({}, m, { stages: (m.stages || []).slice(), links: (m.links || []).slice() }) : null;
+  }
+
+  function sagaTemplateById(id) {
+    const key = String(id || '').trim().toUpperCase();
+    if (!key) return null;
+    const { map } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
+    return copiaMolde(map[key] || null);
+  }
+
+  /**
+   * Moldes de saga, com filtro opcional.
+   * @param {{cultura?: string, mar?: string, gatilho?: string, geral?: boolean}} [filtro]
+   *   cultura: nome ou começo do nome da cultura ("Corsários"), ou "geral"; mar: nome do mar; gatilho: fama,
+   *   dívida, rival, facção, mistério, ferida ou mar; geral: true junta os moldes gerais aos da cultura pedida.
+   */
+  function sagaTemplates(filtro) {
+    const f = filtro || {};
+    const { list } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
+    const cult = norm(f.cultura);
+    const mar = norm(f.mar);
+    const gat = norm(f.gatilho);
+    return list.filter(m => {
+      if (!m) return false;
+      if (cult) {
+        const daCultura = norm(m.culture).startsWith(cult);
+        if (!daCultura && !(f.geral && m.kind === 'geral')) return false;
+      }
+      if (mar && norm(m.sea) !== mar) return false;
+      if (gat && norm(m.trigger) !== gat) return false;
+      return true;
+    }).map(copiaMolde);
+  }
+
   function stats() {
     return {
       npcs: colecao('CODEX_NPCS').length,
@@ -919,7 +959,8 @@
       items: colecao('CODEX_ITENS').length,
       creatures: colecao('CODEX_CRIATURAS').length,
       techniques: colecao('CODEX_TECNICAS').length,
-      specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length
+      specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length,
+      sagaTemplates: colecao('CODEX_MOLDES_SAGA').length
     };
   }
 
@@ -968,6 +1009,9 @@
     cultureRuleBySystem,
     listSpecialRules,
     evaluateBearerRules,
-    evaluateCombatSpecialRules
+    evaluateCombatSpecialRules,
+    // Moldes de saga (campanha sem fim)
+    sagaTemplates,
+    sagaTemplateById
   });
 })();

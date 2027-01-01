@@ -36,6 +36,7 @@ import { montarMisterios } from './misterios-regras.mjs';
 import { montarItens } from './itens-regras.mjs';
 import { montarCriaturas } from './criaturas-regras.mjs';
 import { montarRegrasEspeciais } from './especiais-regras.mjs';
+import { montarMoldesDeSaga } from './sagas-regras.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -51,7 +52,7 @@ export const PACOTES = {
   mundo: {
     janela: 'UVP_CODEX_MUNDO',
     campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'] },
-    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS']
+    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS', 'CODEX_MOLDES_SAGA']
   },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
   lore: { janela: 'UVP_CODEX_LORE', lore: true },
@@ -59,7 +60,7 @@ export const PACOTES = {
 };
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 // O jornal e os cartazes são a especificação do motor (modelos com {bando}, formato dos dados): o jogador lê as notícias, não a receita.
-const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/, /^mundo\/doze-universos/, /^ilhas\/mapa-e-ilhas/];
+const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/, /^mundo\/doze-universos/, /^ilhas\/mapa-e-ilhas/, /^sagas\//];
 // Linhas que são nota de quem escreve, não lore: a fonte de pesquisa (link de wiki) e as notas de adaptação. Ficam só no códex, fora do jogo (0.14.0).
 const SO_DO_AUTOR = /^(\*\*Fonte:\*\*|`\[adapta[çc][ãa]o\]`|\[adapta[çc][ãa]o\])/;
 // Marcas que são só do autor e não podem chegar ao jogador: nome da obra de origem entre parênteses,
@@ -274,9 +275,11 @@ export function gerar({ darCodigos = false } = {}) {
   d.colecoes.CODEX_CRIATURAS = criaturas.criaturas;
   const especiais = montarRegrasEspeciais(d);
   d.colecoes.CODEX_REGRAS_ESPECIAIS = especiais.regras;
+  const sagas = montarMoldesDeSaga(d);
+  d.colecoes.CODEX_MOLDES_SAGA = sagas.moldes;
   d.problemas.push(
     ...racas.problemas, ...pessoas.problemas, ...faccoes.problemas, ...eventos.problemas, ...misterios.problemas,
-    ...itens.problemas, ...criaturas.problemas, ...tecnicasCodex.problemas, ...especiais.problemas,
+    ...itens.problemas, ...criaturas.problemas, ...tecnicasCodex.problemas, ...especiais.problemas, ...sagas.problemas,
     ...porElementos(d.colecoes)
   );
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
