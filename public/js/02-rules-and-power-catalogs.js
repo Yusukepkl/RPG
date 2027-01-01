@@ -1783,6 +1783,7 @@ function pro50BountyResponseTier(totalBounty) {
 function pro50LogOffscreenClash(summary) {
   if (!Array.isArray(state.offscreenClashes)) state.offscreenClashes = [];
   state.offscreenClashes.unshift({ summary, day: state.worldDay || 1 });
+  if (state.offscreenClashes.length > SAVE_TRIM_RULES.clashesKept) state.offscreenClashes.length = SAVE_TRIM_RULES.clashesKept;
   return true;
 }
 
@@ -2746,6 +2747,16 @@ const BASE_MOVES = Object.freeze([
   Object.freeze({ id: 'GLP-ESP', name: 'Golpe Especial', branch: 'especial', kind: 'ataque', power: 1, cost: 0, acc: 100, special: true, line: '{cap} junta tudo o que guardou na luta num golpe só.' })
 ]);
 
+/**
+ * A frase da cena de um golpe de fruta ou de raça, pelo jeito dele ({golpe} = o nome). Os golpes de cada fruta moram no códex (GOLPES_FRUTAS,
+ * feita por scripts/codex/golpes-frutas.mjs; cada estágio de domínio da fruta abre um, ADR 0039); o de cada raça, na ficha da raça (RACAS, ADR 0041).
+ */
+const MOVE_KIND_LINES = Object.freeze({
+  ataque: '{cap} solta {golpe} em cima de {foe}.',
+  status: '{cap} usa {golpe} contra {foe}.',
+  reforco: '{cap} usa {golpe}, e o corpo responde.'
+});
+
 /** Quanto um degrau de atributo vale: multiplicador para força e defesa, pontos para velocidade e foco. Conta pura. */
 function stageValue(stat, step) {
   const S = MOVE_RULES.stages;
@@ -2774,6 +2785,156 @@ function statusRounds(statusId, element, boss) {
 /** O status que o golpe de um elemento deixa (STATUS_EFFECTS.from). @returns {string|null} */
 function statusFromElement(element) {
   return Object.keys(STATUS_EFFECTS).find(id => STATUS_EFFECTS[id].from && STATUS_EFFECTS[id].from === element) || null;
+}
+
+/**
+ * Árvore de talentos (ADR 0038; pedido do Jhon de 01/01). Ninguém nasce com talento: os pontos vêm devagar, do que o capitão faz.
+ * points: de onde vem cada ponto, contado do que o save já guarda: estágio de poder que subiu (além do primeiro), técnica aprendida
+ *   com mestre, lição de chefão terminada e vitória contra alguém do rank do capitão ou acima (bigWin, a única que o save passa a contar).
+ * crew: o tripulante ganha um ponto por rank acima de E e por estágio acima do primeiro, e escolhe sozinho, na ordem do galho da classe.
+ */
+const TALENT_RULES = Object.freeze({
+  points: Object.freeze({ stage: 1, master: 1, lesson: 1, bigWin: 1 }),
+  crew: Object.freeze({ perRank: 1, perStage: 1 })
+});
+
+/** Os galhos, na ordem da tela. */
+const TALENT_BRANCHES = Object.freeze([
+  Object.freeze({ id: 'poder', label: 'Poder' }),
+  Object.freeze({ id: 'classe', label: 'Classe' }),
+  Object.freeze({ id: 'subclasse', label: 'Subclasse' }),
+  Object.freeze({ id: 'raca', label: 'Raça' })
+]);
+
+/**
+ * O que um talento muda, sempre ligado. Do capitão: breath (fôlego a menos por golpe), acc (acerto a mais), gauge (barra do especial,
+ * multiplica), elem (golpe com elemento, multiplica), guard (gasto da guarda, multiplica), fxShort (rodadas a menos de status nele), speed
+ * (velocidade), watch (leitura a mais ao observar), talk (força a mais na conversa), crewStrike (golpe do bando, multiplica), crewFear
+ * (medo a menos no bando), raceBreath (fôlego a menos no golpe da raça), racePower (força do golpe da raça, multiplica), raceHp (vida em %
+ * a mais). Do tripulante: strike (golpe dele, multiplica), fear (medo a menos), speed, heal (cura dele, multiplica).
+ * FX_MULT diz quais se multiplicam; o resto soma.
+ */
+const TALENT_FX_MULT = Object.freeze(['gauge', 'elem', 'guard', 'crewStrike', 'strike', 'heal', 'racePower']);
+
+/**
+ * Os talentos. needs: talentos que vêm antes no mesmo galho. cost: pontos. cls/sub: de qual classe ou subclasse é (o capitão escolhe uma
+ * subclasse de Capitão pelo primeiro talento dela, e as outras fecham). text: o que o jogador lê.
+ */
+const TALENT_TREE = Object.freeze([
+  // Poder: vale para qualquer fruta ou estilo.
+  { id: 'TAL-POD-01', branch: 'poder', name: 'Fôlego Treinado', cost: 1, needs: [], fx: { breath: 2 }, text: 'Cada golpe gasta 2 de fôlego a menos.' },
+  { id: 'TAL-POD-02', branch: 'poder', name: 'Mira Calma', cost: 1, needs: ['TAL-POD-01'], fx: { acc: 6 }, text: '+6 de acerto em todo golpe.' },
+  { id: 'TAL-POD-03', branch: 'poder', name: 'Carga Rápida', cost: 1, needs: ['TAL-POD-01'], fx: { gauge: 1.2 }, text: 'A barra do especial enche 20% mais rápido.' },
+  { id: 'TAL-POD-04', branch: 'poder', name: 'Elemento Afiado', cost: 2, needs: ['TAL-POD-02'], fx: { elem: 1.1 }, text: 'Golpe com elemento entra 10% mais forte.' },
+  { id: 'TAL-POD-05', branch: 'poder', name: 'Segundo Fôlego', cost: 2, needs: ['TAL-POD-03'], fx: { breath: 3 }, text: 'Mais 3 de fôlego poupados em cada golpe.' },
+  // Classe do capitão.
+  { id: 'TAL-CAP-01', branch: 'classe', cls: 'capitao', name: 'Voz de Comando', cost: 1, needs: [], fx: { crewStrike: 1.1 }, text: 'O bando bate 10% mais forte.' },
+  { id: 'TAL-CAP-02', branch: 'classe', cls: 'capitao', name: 'Cabeça Fria', cost: 1, needs: ['TAL-CAP-01'], fx: { fxShort: 1 }, text: 'Status no capitão dura uma rodada a menos.' },
+  { id: 'TAL-CAP-03', branch: 'classe', cls: 'capitao', name: 'Guarda de Veterano', cost: 1, needs: ['TAL-CAP-01'], fx: { guard: 0.85 }, text: 'A guarda cansa 15% menos.' },
+  { id: 'TAL-CAP-04', branch: 'classe', cls: 'capitao', name: 'Bandeira Erguida', cost: 2, needs: ['TAL-CAP-02'], fx: { crewFear: 10 }, text: 'O bando sente menos medo.' },
+  // Subclasses de Capitão: o capitão fica com uma.
+  { id: 'TAL-EST-01', branch: 'subclasse', cls: 'capitao', sub: 'Estrategista', name: 'Ler a Briga', cost: 1, needs: [], fx: { watch: 1 }, text: 'Observar rende uma leitura a mais.' },
+  { id: 'TAL-EST-02', branch: 'subclasse', cls: 'capitao', sub: 'Estrategista', name: 'Um Passo à Frente', cost: 1, needs: ['TAL-EST-01'], fx: { speed: 6 }, text: '+6 de velocidade na ordem da rodada.' },
+  { id: 'TAL-DIP-01', branch: 'subclasse', cls: 'capitao', sub: 'Diplomata', name: 'Palavra Pesada', cost: 1, needs: [], fx: { talk: 8 }, text: 'Conversa na luta com 8 de força a mais.' },
+  { id: 'TAL-DIP-02', branch: 'subclasse', cls: 'capitao', sub: 'Diplomata', name: 'Sangue Frio', cost: 1, needs: ['TAL-DIP-01'], fx: { fxShort: 1 }, text: 'Status no capitão dura uma rodada a menos.' },
+  { id: 'TAL-CAR-01', branch: 'subclasse', cls: 'capitao', sub: 'Carismático', name: 'Presença', cost: 1, needs: [], fx: { crewFear: 8 }, text: 'O bando sente menos medo.' },
+  { id: 'TAL-CAR-02', branch: 'subclasse', cls: 'capitao', sub: 'Carismático', name: 'Inspirar', cost: 1, needs: ['TAL-CAR-01'], fx: { crewStrike: 1.08 }, text: 'O bando bate 8% mais forte.' },
+  { id: 'TAL-DUE-01', branch: 'subclasse', cls: 'capitao', sub: 'Duelista', name: 'Olho no Olho', cost: 1, needs: [], fx: { acc: 6 }, text: '+6 de acerto em todo golpe.' },
+  { id: 'TAL-DUE-02', branch: 'subclasse', cls: 'capitao', sub: 'Duelista', name: 'Passo Leve', cost: 1, needs: ['TAL-DUE-01'], fx: { speed: 8 }, text: '+8 de velocidade na ordem da rodada.' },
+  // Raça do capitão (ADR 0041): o corpo que ele já tem, treinado. Vale para qualquer raça.
+  { id: 'TAL-RAC-01', branch: 'raca', name: 'Corpo Acostumado', cost: 1, needs: [], fx: { raceBreath: 3 }, text: 'O golpe da raça gasta 3 de fôlego a menos.' },
+  { id: 'TAL-RAC-02', branch: 'raca', name: 'Corpo Forte', cost: 1, needs: ['TAL-RAC-01'], fx: { raceHp: 4 }, text: '4% a mais de vida.' },
+  { id: 'TAL-RAC-03', branch: 'raca', name: 'Golpe do Corpo', cost: 2, needs: ['TAL-RAC-01'], fx: { racePower: 1.25 }, text: 'O golpe da raça entra 25% mais forte.' },
+  // Classes do bando: cada um escolhe sozinho, nesta ordem.
+  { id: 'TAL-CMB-01', branch: 'classe', cls: 'combatente', name: 'Braço Firme', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-CMB-02', branch: 'classe', cls: 'combatente', name: 'Sem Recuar', cost: 1, needs: ['TAL-CMB-01'], fx: { fear: 10 }, text: 'Sente menos medo.' },
+  { id: 'TAL-CMB-03', branch: 'classe', cls: 'combatente', name: 'Golpe Certo', cost: 1, needs: ['TAL-CMB-02'], fx: { strike: 1.1 }, text: 'Bate mais 10% mais forte.' },
+  { id: 'TAL-ART-01', branch: 'classe', cls: 'artilheiro', name: 'Pólvora Seca', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-ART-02', branch: 'classe', cls: 'artilheiro', name: 'Mão Rápida', cost: 1, needs: ['TAL-ART-01'], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-ART-03', branch: 'classe', cls: 'artilheiro', name: 'Fogo de Cobertura', cost: 1, needs: ['TAL-ART-02'], fx: { strike: 1.1 }, text: 'Bate mais 10% mais forte.' },
+  { id: 'TAL-NAV-01', branch: 'classe', cls: 'navegador', name: 'Olho no Vento', cost: 1, needs: [], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-NAV-02', branch: 'classe', cls: 'navegador', name: 'Pé Firme', cost: 1, needs: ['TAL-NAV-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-NAV-03', branch: 'classe', cls: 'navegador', name: 'Leitura do Mar', cost: 1, needs: ['TAL-NAV-02'], fx: { speed: 6 }, text: 'Age ainda mais cedo.' },
+  { id: 'TAL-INV-01', branch: 'classe', cls: 'inventor', name: 'Engenhoca de Bolso', cost: 1, needs: [], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' },
+  { id: 'TAL-INV-02', branch: 'classe', cls: 'inventor', name: 'Cabeça no Lugar', cost: 1, needs: ['TAL-INV-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-INV-03', branch: 'classe', cls: 'inventor', name: 'Peça Sobressalente', cost: 1, needs: ['TAL-INV-02'], fx: { strike: 1.08 }, text: 'Bate mais 8% mais forte.' },
+  { id: 'TAL-CRP-01', branch: 'classe', cls: 'carpinteiro', name: 'Braço de Martelo', cost: 1, needs: [], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-CRP-02', branch: 'classe', cls: 'carpinteiro', name: 'Couro Duro', cost: 1, needs: ['TAL-CRP-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-CRP-03', branch: 'classe', cls: 'carpinteiro', name: 'Marreta', cost: 1, needs: ['TAL-CRP-02'], fx: { strike: 1.1 }, text: 'Bate mais 10% mais forte.' },
+  { id: 'TAL-COZ-01', branch: 'classe', cls: 'cozinheiro', name: 'Faca de Cozinha', cost: 1, needs: [], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' },
+  { id: 'TAL-COZ-02', branch: 'classe', cls: 'cozinheiro', name: 'Pé no Chão', cost: 1, needs: ['TAL-COZ-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-COZ-03', branch: 'classe', cls: 'cozinheiro', name: 'Mão Pesada', cost: 1, needs: ['TAL-COZ-02'], fx: { strike: 1.08 }, text: 'Bate mais 8% mais forte.' },
+  { id: 'TAL-MED-01', branch: 'classe', cls: 'medico', name: 'Mão Leve', cost: 1, needs: [], fx: { heal: 1.25 }, text: 'Cura 25% mais.' },
+  { id: 'TAL-MED-02', branch: 'classe', cls: 'medico', name: 'Calma no Sangue', cost: 1, needs: ['TAL-MED-01'], fx: { fear: 10 }, text: 'Sente menos medo.' },
+  { id: 'TAL-MED-03', branch: 'classe', cls: 'medico', name: 'Ponto Firme', cost: 1, needs: ['TAL-MED-02'], fx: { heal: 1.2 }, text: 'Cura mais 20%.' },
+  { id: 'TAL-TIM-01', branch: 'classe', cls: 'timoneiro', name: 'Reflexo de Leme', cost: 1, needs: [], fx: { speed: 8 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-TIM-02', branch: 'classe', cls: 'timoneiro', name: 'Sem Enjoo', cost: 1, needs: ['TAL-TIM-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-TIM-03', branch: 'classe', cls: 'timoneiro', name: 'Abordagem', cost: 1, needs: ['TAL-TIM-02'], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-VIG-01', branch: 'classe', cls: 'vigia', name: 'Olho Aberto', cost: 1, needs: [], fx: { speed: 8 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-VIG-02', branch: 'classe', cls: 'vigia', name: 'Sombra no Canto', cost: 1, needs: ['TAL-VIG-01'], fx: { fear: 8 }, text: 'Sente menos medo.' },
+  { id: 'TAL-VIG-03', branch: 'classe', cls: 'vigia', name: 'Golpe Certeiro', cost: 1, needs: ['TAL-VIG-02'], fx: { strike: 1.1 }, text: 'Bate 10% mais forte.' },
+  { id: 'TAL-MUS-01', branch: 'classe', cls: 'musico', name: 'Canto Forte', cost: 1, needs: [], fx: { fear: 10 }, text: 'Sente menos medo.' },
+  { id: 'TAL-MUS-02', branch: 'classe', cls: 'musico', name: 'Ritmo', cost: 1, needs: ['TAL-MUS-01'], fx: { speed: 6 }, text: 'Age mais cedo na rodada.' },
+  { id: 'TAL-MUS-03', branch: 'classe', cls: 'musico', name: 'Refrão de Briga', cost: 1, needs: ['TAL-MUS-02'], fx: { strike: 1.08 }, text: 'Bate 8% mais forte.' }
+].map(t => Object.freeze(Object.assign({}, t, { needs: Object.freeze(t.needs), fx: Object.freeze(t.fx) }))));
+
+/**
+ * Golpes de classe e subclasse (ADR 0040): cada um abre com um talento da árvore (`talent`). Os do capitão vão para o menu da luta; os do
+ * bando, o tripulante usa sozinho quando decide bater. {cap} = quem usa, {foe} = o inimigo. Mesmo formato de BASE_MOVES.
+ */
+const classMoveStat = (who, id, step) => Object.freeze({ who, id, step });
+const CLASS_MOVES = Object.freeze([
+  // Capitão.
+  { id: 'CLS-CAP-01', cls: 'capitao', talent: 'TAL-CAP-01', name: 'Ordem de Ataque', kind: 'ataque', power: 0.8, cost: 6, acc: 90, stat: classMoveStat('alvo', 'defesa', -1), line: '{cap} aponta a brecha na guarda de {foe} e entra por ela.' },
+  { id: 'CLS-CAP-02', cls: 'capitao', talent: 'TAL-CAP-04', name: 'Bandeira no Alto', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: classMoveStat('eu', 'defesa', 1), line: '{cap} se planta na frente do bando, e ninguém recua.' },
+  { id: 'CLS-EST-01', cls: 'capitao', sub: 'Estrategista', talent: 'TAL-EST-01', name: 'Golpe Calculado', kind: 'ataque', power: 1, cost: 6, acc: 100, line: '{cap} espera o segundo certo e bate onde {foe} não cobriu.' },
+  { id: 'CLS-EST-02', cls: 'capitao', sub: 'Estrategista', talent: 'TAL-EST-02', name: 'Armadilha', kind: 'status', power: 0, cost: 8, acc: 75, status: 'atordoado', line: '{cap} leva {foe} para o lugar que escolheu antes, e o chão some.' },
+  { id: 'CLS-DIP-01', cls: 'capitao', sub: 'Diplomata', talent: 'TAL-DIP-01', name: 'Palavra que Pesa', kind: 'status', power: 0, cost: 4, acc: 85, stat: classMoveStat('alvo', 'forca', -1), line: '{cap} diz a {foe} uma coisa que ele não queria ouvir, e o braço dele pesa.' },
+  { id: 'CLS-DIP-02', cls: 'capitao', sub: 'Diplomata', talent: 'TAL-DIP-02', name: 'Desarmar', kind: 'ataque', power: 0.7, cost: 6, acc: 80, stat: classMoveStat('alvo', 'forca', -1), line: '{cap} torce o pulso de {foe}, e a arma quase cai.' },
+  { id: 'CLS-CAR-01', cls: 'capitao', sub: 'Carismático', talent: 'TAL-CAR-01', name: 'Chamar o Bando', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: classMoveStat('eu', 'forca', 1), line: '{cap} chama o bando pelo nome, e o sangue esquenta.' },
+  { id: 'CLS-CAR-02', cls: 'capitao', sub: 'Carismático', talent: 'TAL-CAR-02', name: 'Olhar de Capitão', kind: 'status', power: 0, cost: 5, acc: 85, stat: classMoveStat('alvo', 'velocidade', -1), line: '{cap} encara {foe}, e {foe} hesita meio segundo.' },
+  { id: 'CLS-DUE-01', cls: 'capitao', sub: 'Duelista', talent: 'TAL-DUE-01', name: 'Estocada', kind: 'ataque', power: 1.1, cost: 6, acc: 95, line: '{cap} entra numa linha reta e acerta {foe} no peito.' },
+  { id: 'CLS-DUE-02', cls: 'capitao', sub: 'Duelista', talent: 'TAL-DUE-02', name: 'Finta', kind: 'ataque', power: 0.9, cost: 6, acc: 100, stat: classMoveStat('alvo', 'defesa', -1), line: '{cap} finge um lado e bate no outro.' },
+  // Bando: dois por classe, no primeiro e no terceiro talento.
+  { id: 'CLS-CMB-01', cls: 'combatente', talent: 'TAL-CMB-01', name: 'Soco Duplo', kind: 'ataque', power: 1.2, cost: 6, acc: 90, line: '{cap} acerta {foe} com as duas mãos, uma depois da outra.' },
+  { id: 'CLS-CMB-02', cls: 'combatente', talent: 'TAL-CMB-03', name: 'Investida', kind: 'ataque', power: 0.9, cost: 8, acc: 75, status: 'atordoado', line: '{cap} entra de ombro em {foe} e derruba o fôlego dele.' },
+  { id: 'CLS-ART-01', cls: 'artilheiro', talent: 'TAL-ART-01', name: 'Tiro Certeiro', kind: 'ataque', power: 1.1, cost: 6, acc: 95, line: '{cap} mira com calma e o tiro pega {foe} no ombro.' },
+  { id: 'CLS-ART-02', cls: 'artilheiro', talent: 'TAL-ART-03', name: 'Bala de Fumaça', kind: 'status', power: 0, cost: 6, acc: 80, status: 'cego', line: '{cap} atira no chão, e a fumaça cobre a cara de {foe}.' },
+  { id: 'CLS-NAV-01', cls: 'navegador', talent: 'TAL-NAV-01', name: 'Rasteira de Convés', kind: 'ataque', power: 0.7, cost: 4, acc: 90, stat: classMoveStat('alvo', 'velocidade', -1), line: '{cap} passa o pé por baixo de {foe} no balanço do chão.' },
+  { id: 'CLS-NAV-02', cls: 'navegador', talent: 'TAL-NAV-03', name: 'Golpe de Remo', kind: 'ataque', power: 1.1, cost: 6, acc: 85, line: '{cap} acerta {foe} com o que tinha na mão, e era pesado.' },
+  { id: 'CLS-INV-01', cls: 'inventor', talent: 'TAL-INV-01', name: 'Bomba de Fumaça', kind: 'status', power: 0, cost: 6, acc: 80, status: 'cego', line: '{cap} joga uma engenhoca que estoura em fumaça na cara de {foe}.' },
+  { id: 'CLS-INV-02', cls: 'inventor', talent: 'TAL-INV-03', name: 'Engenhoca Explosiva', kind: 'ataque', power: 1.2, cost: 8, acc: 80, line: '{cap} solta uma engenhoca nos pés de {foe}, e ela explode.' },
+  { id: 'CLS-CRP-01', cls: 'carpinteiro', talent: 'TAL-CRP-01', name: 'Martelada', kind: 'ataque', power: 1.2, cost: 6, acc: 85, line: '{cap} desce o martelo em {foe} como quem prega tábua.' },
+  { id: 'CLS-CRP-02', cls: 'carpinteiro', talent: 'TAL-CRP-03', name: 'Prego na Bota', kind: 'ataque', power: 0.8, cost: 6, acc: 85, stat: classMoveStat('alvo', 'velocidade', -1), line: '{cap} prega a bota de {foe} no chão, e ele tropeça.' },
+  { id: 'CLS-COZ-01', cls: 'cozinheiro', talent: 'TAL-COZ-01', name: 'Chute de Cozinheiro', kind: 'ataque', power: 1.15, cost: 6, acc: 90, line: '{cap} guarda as mãos e acerta {foe} com a perna.' },
+  { id: 'CLS-COZ-02', cls: 'cozinheiro', talent: 'TAL-COZ-03', name: 'Pimenta nos Olhos', kind: 'status', power: 0, cost: 4, acc: 80, status: 'cego', line: '{cap} joga um punhado de pimenta na cara de {foe}.' },
+  { id: 'CLS-MED-01', cls: 'medico', talent: 'TAL-MED-01', name: 'Ponto de Pressão', kind: 'status', power: 0, cost: 6, acc: 75, status: 'atordoado', line: '{cap} aperta um ponto no pescoço de {foe}, e o corpo dele trava.' },
+  { id: 'CLS-MED-02', cls: 'medico', talent: 'TAL-MED-03', name: 'Bisturi', kind: 'ataque', power: 0.8, cost: 6, acc: 90, status: 'sangrando', line: '{cap} abre um corte fino no braço de {foe}.' },
+  { id: 'CLS-TIM-01', cls: 'timoneiro', talent: 'TAL-TIM-01', name: 'Golpe de Leme', kind: 'ataque', power: 1.1, cost: 6, acc: 90, line: '{cap} gira o corpo como quem vira o leme e acerta {foe}.' },
+  { id: 'CLS-TIM-02', cls: 'timoneiro', talent: 'TAL-TIM-03', name: 'Salto de Abordagem', kind: 'ataque', power: 1.2, cost: 8, acc: 80, line: '{cap} salta de cima e cai em cima de {foe}.' },
+  { id: 'CLS-VIG-01', cls: 'vigia', talent: 'TAL-VIG-01', name: 'Pedrada de Longe', kind: 'ataque', power: 1, cost: 4, acc: 95, line: '{cap} acerta {foe} de longe, sem ser visto.' },
+  { id: 'CLS-VIG-02', cls: 'vigia', talent: 'TAL-VIG-03', name: 'Ponto Fraco', kind: 'ataque', power: 0.8, cost: 6, acc: 90, stat: classMoveStat('alvo', 'defesa', -1), line: '{cap} viu onde {foe} protege menos e bate ali.' },
+  { id: 'CLS-MUS-01', cls: 'musico', talent: 'TAL-MUS-01', name: 'Nota Aguda', kind: 'status', power: 0, cost: 6, acc: 75, status: 'atordoado', line: '{cap} solta uma nota tão aguda que {foe} leva as mãos aos ouvidos.' },
+  { id: 'CLS-MUS-02', cls: 'musico', talent: 'TAL-MUS-03', name: 'Batida de Tambor', kind: 'ataque', power: 1, cost: 6, acc: 90, line: '{cap} marca o ritmo e acerta {foe} na batida.' }
+].map(m => Object.freeze(Object.assign({ branch: 'classe' }, m))));
+
+/** Soma os efeitos de uma lista de talentos (TALENT_FX_MULT multiplica; o resto soma). Conta pura. */
+function talentFxOf(ids) {
+  const out = {};
+  (ids || []).map(id => TALENT_TREE.find(t => t.id === id)).filter(Boolean).forEach(t => Object.keys(t.fx).forEach(k => {
+    out[k] = TALENT_FX_MULT.includes(k) ? (out[k] || 1) * t.fx[k] : (out[k] || 0) + t.fx[k];
+  }));
+  return out;
+}
+
+/** O que o tripulante escolhe sozinho com os pontos que tem: os talentos da classe dele, na ordem. Conta pura. */
+function crewTalentPicks(classId, points) {
+  let left = Math.max(0, Math.floor(Number(points) || 0));
+  const got = [];
+  TALENT_TREE.filter(t => t.branch === 'classe' && t.cls === classId).forEach(t => {
+    if (left >= t.cost && t.needs.every(n => got.includes(n))) { got.push(t.id); left -= t.cost; }
+  });
+  return got;
 }
 
 /** O que um tripulante sabe fazer numa briga, pela classe e pela subclasse. */
@@ -7137,6 +7298,97 @@ const WORST_GENERATION_CANON = freezeDeep([
  * Relógio lento (pedido do Jhon): uma campanha longa é de uns dois anos de história. O meio das três faixas
  * soma 36 a 37 dias por saga, e 20 sagas dão perto de 730 dias. Antes davam uns 450.
  */
+/**
+ * Diário do capitão e resumo ao abrir (0.22.0, melhorias 7 e 34). Cada capítulo (o começo, os arcos e cada
+ * saga) guarda o que o bando fez, quem perdeu, o que passou a dever e as promessas. O resumo ao abrir conta
+ * em até quatro parágrafos onde a história parou, para quem volta depois de dias sem jogar.
+ */
+const DIARY_RULES = freezeDeep({
+  /** Capítulos mostrados no diário (o mais novo primeiro). */
+  chapters: 12,
+  /** Tipos de feito mostrados por capítulo, os mais frequentes. */
+  deedsShown: 3,
+  /** Parágrafos do resumo ao abrir. */
+  recapParagraphs: 4,
+  /** Prazo (em dias) que entra no resumo como "falta pouco". */
+  dueSoonDays: 10,
+  /** Como cada ato do mundo aparece no diário. */
+  deedLabels: {
+    'vitoria-marinha': 'venceu a Marinha', 'afundar-navio-marinha': 'afundou navio da Marinha', 'base-atacada': 'atacou uma base',
+    'saque-mercante': 'saqueou mercantes', 'fuga-prisao': 'fugiu da prisão', 'salvamento': 'salvou gente', 'libertar-ilha': 'libertou uma ilha',
+    'ataque-civis': 'atacou civis', 'briga': 'brigou em porto', 'entregar-procurado': 'entregou um procurado', 'contrato-cacador': 'cumpriu contrato de caçador',
+    'delatar-lacre': 'delatou o mercado negro', 'mercado-negro': 'fez negócio no mercado negro', 'feito-tripulante': 'alguém do bando se destacou',
+    'resgate-preso': 'resgatou um preso', 'ato-contra-governo': 'enfrentou o Governo', 'aceitar-pacto': 'aceitou o pacto do Governo',
+    'recusar-pacto': 'recusou o pacto do Governo', 'romper-pacto': 'rompeu o pacto', 'avisar-procurado': 'avisou um procurado', 'arco1-fim': 'deixou a ilha do começo'
+  }
+});
+
+/**
+ * Moldes de saga do códex no jogo (0.22.0): os 30 moldes (docs/lore/codex/sagas, UVP_LORE_MOTOR.sagaTemplates) viram
+ * sagas. Cada um tem mar, gatilho, etapas, custo de ganhar, custo de perder e o que fica, ligados a facções,
+ * mistérios e ilhas do códex. A saga vem do mar onde o bando está; as etapas do meio chegam como notícia a quem
+ * está no mesmo mar; o desfecho mexe com as facções ligadas e, quando o bando agiu, deixa um pedaço do mistério.
+ */
+const SAGA_CODEX_RULES = freezeDeep({
+  /** Quanto o gatilho puxa cada fama do bando (a fama pesa na escolha, como nos moldes base). */
+  paths: {
+    'fama': { temido: 3, defensor: 1 }, 'facção': { colaborador: 2, discreto: 2 }, 'rival': { temido: 2, defensor: 1 },
+    'mistério': { discreto: 3, defensor: 1 }, 'dívida': { colaborador: 3 }, 'ferida': { defensor: 3 }, 'mar': { discreto: 1, defensor: 1 }
+  },
+  /**
+   * A saga vem do mar onde o bando está: moldes desse mar e os gerais (sem mar). Só quando sobram menos que minSameSea
+   * (sem repetir o da saga anterior) entram os de outros mares, e aí o do mesmo mar vale sameSeaWeight vezes mais.
+   */
+  minSameSea: 2,
+  sameSeaWeight: 4,
+  /** Atos do bando que ajudam quem sofre e que pioram, para todo molde do códex. */
+  help: ['salvamento', 'libertar-ilha', 'resgate-preso', 'feito-tripulante', 'avisar-procurado'],
+  harm: ['ataque-civis', 'entregar-procurado', 'saque-mercante', 'delatar-lacre'],
+  /** Quem está no centro da saga do códex. */
+  figure: { kind: 'civil', papel: 'gente do lugar' },
+  /** Tensão das facções ligadas no desfecho: cai quando o bando ajudou, sobe quando piorou ou ninguém segurou. */
+  heat: { ajudou: -2, piorou: 2, semA: -1, semB: 2 },
+  /**
+   * Quando o bando não agiu, outro bando do códex que navega naquele mar fica com a saga: resolve a crise (semA) ou
+   * tira proveito dela (semB). Sai no jornal e, para quem está no mesmo mar, na cena. O mundo não espera o bando.
+   */
+  rival: {
+    semA: 'O bando {bando}, do capitão {capitao}, resolveu a crise em {ilha} antes de todo mundo.',
+    semB: 'O bando {bando}, do capitão {capitao}, tirou proveito da crise em {ilha} e saiu de lá mais forte.'
+  },
+  /** Começo de cada texto (o resto vem do molde). */
+  lead: {
+    hook: 'Em {ilha}, {figura} traz a notícia: ', stage: 'De {ilha} chega mais: ', crisis: 'Em {ilha}, a coisa aperta: ',
+    ajudou: 'Em {ilha}, o bando pesou a favor de quem sofria. ', piorou: 'Em {ilha}, o bando ficou do lado de quem apertava. ',
+    semA: 'Em {ilha}, a coisa se acertou sem o bando. ', semB: 'Em {ilha}, ninguém segurou a situação. '
+  }
+});
+
+/**
+ * Save enxuto (0.22.0): uma vez por mês de história o jogo arruma o que só cresce. Nada que o jogador vê
+ * de perto some: só encurta o que ficou longe e quieto. Numa campanha de vinte sagas o save crescia uns 27 KB
+ * por saga; o teste de 20 sagas (test-save-enxuto) segura o teto.
+ */
+const SAVE_TRIM_RULES = freezeDeep({
+  /** De quantos em quantos dias o jogo arruma o save. */
+  everyDays: 30,
+  /**
+   * Ilha onde o bando nunca pisou guarda só as linhas mais novas do histórico, e só as do último ano (a de perto
+   * guarda ISLAND_LOG_RULES.kept): notícia velha de ilha distante ninguém mais conta.
+   */
+  farIslandLog: 3,
+  farIslandDays: 365,
+  /** Pessoa da ilha vista uma vez só, sem laço com o bando, fica quieta depois destes dias sem ser vista. */
+  npcQuietDays: 120,
+  /** O que uma pessoa quieta guarda da vida dela: as linhas e as metas mais novas (nome, ficha e nota ficam). */
+  npcQuietHistory: 3,
+  npcQuietGoals: 1,
+  /** Relação que já é laço (para o bem ou para o mal): a pessoa não fica quieta. */
+  npcTieScore: 5,
+  /** Brigas longe da vista do bando que o save guarda. */
+  clashesKept: 40
+});
+
 const SAGA_TUNING = freezeDeep({
   /** Calma entre duas sagas (melhoria 31): descanso, notícias e o próximo gancho. */
   calmDays: [14, 20],
