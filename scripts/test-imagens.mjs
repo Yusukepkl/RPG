@@ -29,6 +29,64 @@ const MEET = `(() => {
   return rec.name;
 })()`;
 
+await t('NAV-06 readySrc espera indice.json e encontra ilhas de ATLAS_NOVAS', async () => {
+  const source = fs.readFileSync('public/js/14-illustrations.js', 'utf8');
+  const listeners = new Map();
+  const windowListeners = new Map();
+  let resolveIndex;
+  const newIsland = { name: 'Ilha de Teste Nova', code: 'NEW-001' };
+  const sandbox = {
+    window: {
+      UVP: { diag: { log() {} } },
+      addEventListener(name, fn) { windowListeners.set(name, fn); }
+    },
+    document: {
+      hidden: false,
+      addEventListener(name, fn) { listeners.set(name, fn); },
+      querySelectorAll() { return []; }
+    },
+    fetch: () => new Promise(resolve => { resolveIndex = resolve; }),
+    ALL_ISLANDS: [],
+    ATLAS_NOVAS: [newIsland],
+    ILLUSTRATION_SUBJECTS: new Map(),
+    illustrationPlainName: name => name,
+    illustrationPlaceholder: () => '',
+    console
+  };
+  vm.createContext(sandbox);
+  const instrumented = source.replace(
+    'window.UVP_ILLUSTRATIONS = Object.freeze({ readySrc, carregar });',
+    'window.__testIllustrations = { acervo, found, readySrc, carregar, sceneSrc }; window.UVP_ILLUSTRATIONS = Object.freeze({ readySrc, carregar });'
+  );
+  assert.notEqual(instrumented, source, 'o ponto de instrumentação do módulo deve existir');
+  vm.runInContext(instrumented, sandbox);
+  const api = sandbox.window.__testIllustrations;
+  windowListeners.get('DOMContentLoaded')();
+  const subject = { key: 'item:alvo', kind: 'item', name: 'alvo', data: {}, rumor: false };
+  api.acervo.set('pessoa:outro', '/outro.webp');
+  const loading = api.carregar();
+  assert.equal(api.readySrc(subject), '', 'sem índice, a silhueta continua até a lista chegar');
+  resolveIndex({
+    ok: true,
+    json: async () => [
+      { kind: 'item', name: 'alvo', src: '/alvo.webp' },
+      { kind: 'ilha', name: newIsland.name, src: '/ilha-nova.webp' }
+    ]
+  });
+  await loading;
+  assert.equal(api.readySrc(subject), '/alvo.webp', 'o resultado anterior não pode prender a silhueta');
+
+  const scene = { name: 'Avistamento', data: { look: `A costa de ${newIsland.name} surge no horizonte.` } };
+  assert.equal(api.sceneSrc(scene), '/ilha-nova.webp', 'a busca inclui ilhas novas fora de ALL_ISLANDS');
+
+  const late = { key: 'item:chegou-depois', kind: 'item', name: 'chegou-depois', data: {}, rumor: false };
+  assert.equal(api.readySrc(late), '', 'item ausente no índice atual');
+  api.acervo.set('item:chegou-depois', '/chegou-depois.webp');
+  listeners.get('visibilitychange')();
+  await Promise.resolve();
+  assert.equal(api.readySrc(late), '/chegou-depois.webp', 'voltar à aba descarta negativos e reavalia');
+});
+
 const r = bootGameInIsolatedVm(html);
 const run = (code) => JSON.parse(JSON.stringify(vm.runInContext(`(() => {${code}})()`, r.sandbox)) ?? 'null');
 

@@ -6,8 +6,8 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "4de20d92376dd58c10871c997d123948dd4f19ef8e02c7d366288d7efcd42915",
-      "size": 93995
+      "sha256": "b18890c9581a3ae2dec5c6a2cad0379a5092a0ce68ec2de2f6f189ee637bbb13",
+      "size": 93768
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "74c0c81caa435aa66bed0f183c48cee47275e9238c3faabfaf32b0dbd497c06f",
@@ -62,8 +62,12 @@
       "size": 38369
     },
     "public/js/14-illustrations.js": {
-      "sha256": "aa39891bc6bf50732d843ad766c624293441f37083d7d32999c21c55fc8bcc16",
-      "size": 7076
+      "sha256": "0b5bc3fdc2eff06da7d75dd70aff48c252e64d1ec0ad9fd98256a3ef5537bf6d",
+      "size": 7641
+    },
+    "public/js/15-lore-no-motor.js": {
+      "sha256": "34e54b4149e6aca8f976fa1b0b3c85eb694e85361ed108720a22612f4b5b4754",
+      "size": 48221
     }
   },
   "intentionalExclusions": [

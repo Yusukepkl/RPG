@@ -14,6 +14,7 @@
   /** "tipo:nome", "tipo:#código" e "tipo:~nome sem parênteses" → endereço. Vazio até a lista chegar. */
   const acervo = new Map();
   let loading = null;
+  let indexLoaded = false;
 
   /** Baixa a lista do acervo uma vez e troca as silhuetas que já estão na tela. Sem rede, dá para chamar de novo. */
   function carregar() {
@@ -27,6 +28,8 @@
               if (key && !acervo.has(key)) acervo.set(key, e.src);
             }
           }
+          indexLoaded = true;
+          clearNegativeFound();
           paintAll(document);
         })
         .catch(err => { loading = null; window.UVP.diag.log('imagens:acervo', err); });
@@ -41,7 +44,12 @@
   /** Cena não tem desenho próprio: mostra a ilha que o texto cita, a de nome mais comprido se citar várias. */
   function sceneSrc(subject) {
     const text = `${subject.name} ${subject.data.look || ''}`;
-    const cited = ALL_ISLANDS.filter(i => {
+    const islandsByCode = new Map();
+    [...ALL_ISLANDS, ...(typeof ATLAS_NOVAS !== 'undefined' ? ATLAS_NOVAS : [])].forEach(island => {
+      const identity = island.code || normal(island.name);
+      if (!islandsByCode.has(identity)) islandsByCode.set(identity, island);
+    });
+    const cited = [...islandsByCode.values()].filter(i => {
       const at = text.indexOf(i.name);
       return at >= 0 && !/\p{L}/u.test((text[at - 1] || '') + (text[at + i.name.length] || ''));
     }).sort((a, b) => b.name.length - a.name.length);
@@ -90,10 +98,17 @@
   /** Endereços que não abriram nesta visita: fica a silhueta em vez do ícone quebrado. */
   const broken = new Set();
 
+  function clearNegativeFound() {
+    for (const [key, src] of found) if (!src) found.delete(key);
+  }
+
   /** Endereço da imagem pronta, ou '' (silhueta). De quem só se ouviu falar, o rosto do acervo não aparece. */
   function readySrc(subject) {
     const { key } = subject;
-    if (acervo.size && !found.has(key)) found.set(key, acervoSrc(subject));
+    if (!found.has(key)) {
+      const src = acervoSrc(subject);
+      if (src || indexLoaded) found.set(key, src);
+    }
     const src = (subject.rumor ? '' : found.get(key)) || kept.get(key) || '';
     return broken.has(src) ? '' : src;
   }
@@ -149,6 +164,7 @@
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) return;
       broken.clear();
+      clearNegativeFound();
       void carregar().then(() => paintAll(document));
     });
     void readKept().then(() => paintAll(document));

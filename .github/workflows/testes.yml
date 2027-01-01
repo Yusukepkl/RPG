@@ -41,6 +41,9 @@ jobs:
       - name: Códex em dia
         run: npm run codex -- --check
 
+      - name: Assets do jogo em dia
+        run: node scripts/build-game-assets.mjs --check
+
       - name: Tipos
         run: npx tsc --noEmit
 

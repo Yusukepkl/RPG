@@ -330,10 +330,29 @@ if (wantsBrowser) {
     });
 
     await t('TEL-03 parte dobrada abre com um toque e continua aberta depois de redesenhar', async () => {
-      const r = await page.eval(`(async () => { jumpToTab('mundo'); await new Promise(ok => setTimeout(ok, 120)); const more = document.querySelector('[data-world-group-btn="mais"]'); if (more) { more.click(); await new Promise(ok => setTimeout(ok, 120)); } const shut = [...document.querySelectorAll('#tab-mundo details.uvp-fold:not([open]) > summary')].find(e => e.getClientRects().length);
-        const title = shut.textContent; shut.click(); await new Promise(ok => setTimeout(ok, 120)); renderMundo(); await new Promise(ok => setTimeout(ok, 120));
-        return [...document.querySelectorAll('#tab-mundo details.uvp-fold')].some(d => d.open && d.querySelector('summary').textContent === title); })()`);
-      assert.equal(r, true);
+      const r = await page.eval(`(async () => {
+        const waitFor = async (test, attempts = 60) => {
+          for (let i = 0; i < attempts; i++) { if (test()) return true; await new Promise(ok => setTimeout(ok, 50)); }
+          return false;
+        };
+        jumpToTab('dossie');
+        const closedReady = await waitFor(() => [...document.querySelectorAll('#tab-dossie details.uvp-fold')]
+          .some(d => d.querySelector(':scope > summary h1, :scope > summary h2, :scope > summary h3') && !d.open && d.getClientRects().length));
+        if (!closedReady) return { found: false, opened: false, restored: false };
+        const shut = [...document.querySelectorAll('#tab-dossie details.uvp-fold')]
+          .find(d => d.querySelector(':scope > summary h1, :scope > summary h2, :scope > summary h3') && !d.open && d.getClientRects().length);
+        const summary = shut.querySelector(':scope > summary');
+        const title = summary.textContent.trim();
+        summary.click();
+        const opened = await waitFor(() => shut.open);
+        if (!opened) return { found: true, opened: false, restored: false };
+        await new Promise(ok => setTimeout(ok, 50));
+        _uvpRenderTabById('dossie');
+        const restored = await waitFor(() => [...document.querySelectorAll('#tab-dossie details.uvp-fold')]
+          .some(d => d.open && d.querySelector(':scope > summary').textContent.trim() === title));
+        return { found: true, opened, restored };
+      })()`);
+      assert.deepEqual(r, { found: true, opened: true, restored: true });
     });
 
     await t('TEL-04 um recado por vez na tela', async () => {
