@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Lore no motor (0.15.0 parte 2) — Item 4: Regras especiais (Petricita, Gelo Verdadeiro, Vazio, armas Darkin
 // e regras próprias das 12 culturas) no UVP_POWER_ENGINE e UVP_EQUIPMENT_ENGINE.
-// Confere que carregar Petricita silencia a fruta enquanto carrega, Gelo Verdadeiro e Darkin cobram custo real
-// abaixo do estágio 3, Vazio drena energia, e save antigo abre sem perder nada.
+// Confere que Petricita afeta só mana, Kairouseki continua anulando frutas, Gelo Verdadeiro e Darkin cobram custo real
+// abaixo do estágio 3, Vazio drena energia, o Selo dos Clãs tem lista fechada e save antigo abre sem perda.
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -35,7 +35,7 @@ await t('LME-01 todas as regras especiais (materiais/fenômenos + 12 culturas) e
   assert.deepEqual(res.missingCults, []);
 });
 
-await t('LME-02 quem carrega Petricita perde o poder da fruta (e mana) enquanto carrega, e recupera ao largar', () => {
+await t('LME-02 Petricita afeta mana, mas não fruta; Kairouseki continua anulando frutas', () => {
   const res = run(`
     UVP_CHARACTER_CREATION.startCampaign({ name: 'Caio Mar', age: 21, description: 'Cicatriz no queixo.', classId: 'combatente', subclass: 'Espadachim', mode: 'fruta_e_afinidade', affinityId: 'mana', fruit: 'Logia — Mera Mera no Mi', seed: 'lme-02' });
     UVP_POWER_ENGINE.eatPendingFruit('Comeu a fruta no fim do arco 1.');
@@ -48,10 +48,13 @@ await t('LME-02 quem carrega Petricita perde o poder da fruta (e mana) enquanto 
     const got = UVP_EQUIPMENT_ENGINE.acquire(petItem.id, { source: 'achado' });
     const bearerWhile = UVP_EQUIPMENT_ENGINE.bearerSpecialEffects();
     const duringCheck = UVP_POWER_ENGINE.checkTechnique(fruitTech.id);
-    // Vende/larga a Petricita: o poder da fruta volta.
     delete state.enginesV6.gear.items[got.instId];
     const bearerAfter = UVP_EQUIPMENT_ENGINE.bearerSpecialEffects();
     const afterCheck = UVP_POWER_ENGINE.checkTechnique(fruitTech.id);
+    const seaStoneItem = UVP_EQUIPMENT_ENGINE.codexItems({ specialRule: 'kairouseki', limit: 1 })[0];
+    UVP_EQUIPMENT_ENGINE.acquire(seaStoneItem.id, { source: 'achado' });
+    const seaStoneBearer = UVP_EQUIPMENT_ENGINE.bearerSpecialEffects();
+    const seaStoneAttack = UVP_POWER_ENGINE.evaluateSpecialRules({ defenderRules: ['kairouseki'], attackerSystem: 'akuma_no_mi' });
     return {
       petId: petItem.id,
       beforeOk: beforeCheck.ok,
@@ -60,16 +63,20 @@ await t('LME-02 quem carrega Petricita perde o poder da fruta (e mana) enquanto 
       duringOk: duringCheck.ok,
       duringRule: duringCheck.blockedByRule,
       fruitSuppressedAfter: bearerAfter.fruitSuppressed,
-      afterOk: afterCheck.ok
+      afterOk: afterCheck.ok,
+      seaStoneFruitSuppressed: seaStoneBearer.fruitSuppressed,
+      seaStoneDamageMult: seaStoneAttack.damageMult
     };
   `);
   assert.equal(res.beforeOk, true, 'antes de carregar Petricita a fruta funciona');
-  assert.equal(res.fruitSuppressedWhile, true, 'carregar Petricita silencia a fruta');
+  assert.equal(res.fruitSuppressedWhile, false, 'carregar Petricita não silencia fruta');
   assert.equal(res.manaSuppressedWhile, true, 'carregar Petricita silencia mana');
-  assert.equal(res.duringOk, false, 'técnica de fruta deve ser bloqueada enquanto carrega Petricita');
-  assert.equal(res.duringRule, 'SPECIAL-PETRICITA');
-  assert.equal(res.fruitSuppressedAfter, false, 'sem Petricita a fruta volta');
+  assert.equal(res.duringOk, true, 'técnica de fruta continua disponível enquanto carrega Petricita');
+  assert.equal(res.duringRule, undefined);
+  assert.equal(res.fruitSuppressedAfter, false);
   assert.equal(res.afterOk, true);
+  assert.equal(res.seaStoneFruitSuppressed, true, 'Kairouseki continua silenciando fruta');
+  assert.equal(res.seaStoneDamageMult, 0, 'Kairouseki ainda anula o ataque de fruta');
 });
 
 await t('LME-03 Gelo Verdadeiro, Vazio e armas Darkin devolvem consequências reais via evaluateSpecialRules', () => {
@@ -80,6 +87,7 @@ await t('LME-03 Gelo Verdadeiro, Vazio e armas Darkin devolvem consequências re
     const vazio = UVP_POWER_ENGINE.evaluateSpecialRules({ defenderRules: ['vazio'], attackerSystem: 'mana' });
     const petVsPhys = UVP_POWER_ENGINE.evaluateSpecialRules({ defenderRules: ['petricita'], attackerSystem: 'ferro_negro' });
     const petVsMana = UVP_POWER_ENGINE.evaluateSpecialRules({ defenderRules: ['petricita'], attackerSystem: 'mana' });
+    const petVsFruit = UVP_POWER_ENGINE.evaluateSpecialRules({ defenderRules: ['petricita'], attackerSystem: 'akuma_no_mi' });
     return {
       geloSelfDmg: geloLow.attackerSelfDamage,
       geloFireMult: geloLow.damageMult,
@@ -89,7 +97,8 @@ await t('LME-03 Gelo Verdadeiro, Vazio e armas Darkin devolvem consequências re
       vazioDrain: vazio.energyDrain,
       vazioHull: vazio.hullWear,
       petVsPhysMult: petVsPhys.damageMult,
-      petVsManaMult: petVsMana.damageMult
+      petVsManaMult: petVsMana.damageMult,
+      petVsFruitMult: petVsFruit.damageMult
     };
   `);
   assert.ok(res.geloSelfDmg > 0, 'Gelo Verdadeiro fere quem está abaixo do estágio 3');
@@ -100,6 +109,7 @@ await t('LME-03 Gelo Verdadeiro, Vazio e armas Darkin devolvem consequências re
   assert.ok(res.vazioDrain > 0 && res.vazioHull > 0, 'Vazio drena energia e desgasta casco');
   assert.equal(res.petVsPhysMult, 1, 'Petricita não bloqueia golpe físico');
   assert.equal(res.petVsManaMult, 0.45, 'Petricita amortece ataque de mana');
+  assert.equal(res.petVsFruitMult, 1, 'Petricita não amortece ataque de fruta');
 });
 
 await t('LME-04 save antigo sem gear.items especiais abre normalmente sem efeitos falsos', () => {
@@ -109,6 +119,19 @@ await t('LME-04 save antigo sem gear.items especiais abre normalmente sem efeito
     return { fruitSuppressed: fx.fruitSuppressed, activeLen: fx.activeRules.length, selfDamage: fx.selfDamagePerTurn };
   `);
   assert.deepEqual(res, { fruitSuppressed: false, activeLen: 0, selfDamage: 0 });
+});
+
+await t('LME-05 o Selo dos Clãs anula somente chakra e energia amaldiçoada', () => {
+  const res = run(`
+    const rule = UVP_POWER_ENGINE.cultureRuleFor('chakra');
+    const sealNullifies = rule && rule.mechanics && rule.mechanics.sealNullifies;
+    return {
+      sealNullifies,
+      forbidden: ['nen', 'ki', 'fator_mutante'].filter(system => sealNullifies.includes(system))
+    };
+  `);
+  assert.deepEqual(res.sealNullifies, ['chakra', 'energia_amaldicoada']);
+  assert.deepEqual(res.forbidden, [], 'Aura, Energia Vital e fator mutante nunca são anulados pelo selo');
 });
 
 console.log(`[test-lore-motor-especiais] ${pass}/${total}`);

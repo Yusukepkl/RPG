@@ -761,9 +761,17 @@
     return Array.from(ids);
   }
 
+  function targetDampeningRule(ruleIds, systemId) {
+    for (let i = 0; i < ruleIds.length; i++) {
+      const rule = specialRuleById(ruleIds[i]);
+      if (rule && Array.isArray(rule.dampensTargetSystems) && rule.dampensTargetSystems.includes(systemId)) return rule;
+    }
+    return null;
+  }
+
   /**
    * Avalia os efeitos ativos em quem carrega/equipa itens com regras especiais do códex.
-   * Ex.: quem carrega Petricita perde o poder da fruta (e mana) enquanto carrega;
+   * Ex.: quem carrega Petricita perde o poder de mana enquanto carrega;
    * Gelo Verdadeiro e armas Darkin cobram fadiga/dano se o portador estiver abaixo do estágio 3.
    */
   function evaluateBearerRules(carriedItems, actorState) {
@@ -789,7 +797,7 @@
         for (let j = 0; j < rule.suppressesBearerSystems.length; j++) suppressed.add(rule.suppressesBearerSystems[j]);
       }
       if (rule.id === 'petricita') {
-        activeRules.push({ id: rule.id, name: rule.name, reason: 'Carregar Petricita silencia Fruta do Diabo e mana enquanto estiver no corpo ou no baú à mão.' });
+        activeRules.push({ id: rule.id, name: rule.name, reason: 'Carregar Petricita silencia mana enquanto estiver no corpo ou no baú à mão.' });
       } else if (rule.id === 'kairouseki') {
         if (hasFruit) fatiguePerTurn += Number(rule.bearerFatiguePerTurn) || 6;
         activeRules.push({ id: rule.id, name: rule.name, reason: 'Kairouseki desliga Fruta do Diabo e drena o fôlego do usuário.' });
@@ -871,10 +879,12 @@
       damageMult = 0;
       reasons.push('O poder do atacante (' + atkSys + ') está calado pelo que ele carrega.');
     }
-    if (defEff.ruleIds.includes('petricita') && (atkSys === 'mana' || atkSys === 'akuma_no_mi')) {
-      const pet = specialRuleById('petricita');
-      damageMult *= (pet && Number(pet.dampenMult)) || 0.45;
-      reasons.push('Petricita do defensor absorve parte do ataque arcano/fruta (não segura golpe físico).');
+    const targetDampener = atkSys ? targetDampeningRule(defEff.ruleIds, atkSys) : null;
+    if (targetDampener) {
+      const dampenMult = Number(targetDampener.dampenMult);
+      damageMult *= Number.isFinite(dampenMult) ? dampenMult : 1;
+      if (dampenMult === 0) cancelsAttackerPower = true;
+      reasons.push(targetDampener.name + ' do defensor reduz o ataque de ' + atkSys + '.');
     }
     if (defEff.ruleIds.includes('gelo_verdadeiro') && atkElem === 'fogo') {
       damageMult *= defEff.fireResistMult;
