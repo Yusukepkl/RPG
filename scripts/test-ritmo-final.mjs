@@ -125,7 +125,7 @@ t('RF-08 ilha proibida fecha as portas, mas ainda vende comida e barco; a cena m
 t('RF-09 fugir à vista do porto fica na memória daquela ilha, e só dela', () => {
   const r = run(boot(), `
     const here = state.islandCode; const other = ALL_ISLANDS.find(i => i.code !== here).code; const L = UVP_LIVING_WORLD;
-    const before = islandReputationIn(state, state.currentIsland); const f = T.go({ act: 'fugir' });
+    const before = islandReputationIn(state, state.currentIsland); T.fight({ crowd: 1 }); const f = T.go({ act: 'fugir' });
     return { ended: f.ended, drop: islandReputationIn(state, state.currentIsland) - before, other: islandReputationIn(state, ALL_ISLANDS.find(i => i.code === other)), note: L.islandHistory(here).entries[0].text, who: L.islandHistory(here).suffered };`);
   assert.equal(r.ended, 'recuo');
   assert.deepEqual([r.drop, r.other], [-6, 0]);

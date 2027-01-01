@@ -3,9 +3,9 @@
   'use strict';
   if (typeof window === 'undefined' || window.UVP_ENGINES_V6) return;
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 0. UTILIDADES, DETERMINISMO & ACESSO SOMENTE-LEITURA A UVP_EXPANSAO_COLOSSAL
-  // ---------------------------------------------------------------------------
+  // --------
   const SEA_MULT = Object.freeze({
     'Mar do Leste': 1,
     'Mar do Oeste': 1.35,
@@ -193,9 +193,9 @@
     { id: 'CHAR-002', loc: 'LOC-012', goal: 'Ocultar o protótipo da Manopla 1/1 e orientar Mina Forja-Fina' }
   ]);
 
-  // ---------------------------------------------------------------------------
+  // --------
   // ESTADO MUTÁVEL ISOLADO: state.enginesV6
-  // ---------------------------------------------------------------------------
+  // --------
   function buildDefaultV6State() {
     const db = getDb();
     const locations = (db && Array.isArray(db.locations)) ? db.locations : [];
@@ -388,9 +388,9 @@
     return v;
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 1. UVP_WORLD_SIM (P0 — Relógio Mundial & Simulação Off-Screen)
-  // ---------------------------------------------------------------------------
+  // --------
   /**
    * Nome antigo de "pôr no jornal". Agora toda notícia vai para a lista única pelo mundo vivo
    * (publishNews: fonte, tipo, viés, peso e atraso do mar). `scope` é o lugar (código de ilha, local do
@@ -702,9 +702,9 @@
     getHeadlines: () => { const v = ensureState(); return v ? v.worldSim.headlines.slice() : []; },
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 2. UVP_COMBAT_RESOLVER (P0 — 5 Eixos PD/HT/EI/RV/IP & Matriz VOL05)
-  // ---------------------------------------------------------------------------
+  // --------
   function getActorAxes(actorId, extraBoost) {
     const id = String(actorId || 'PLAYER').toUpperCase();
     // Atores fixos do Códex primeiro; depois quem o capitão conhece ou o banco (nota pelo rank).
@@ -818,6 +818,13 @@
         v.combat.actorVitals[def.id] = { hp: defMaxHp, maxHp: defMaxHp, status: 'ativo' };
       }
 
+      // 0a. O que o códex cobra do que cada lado carrega, neste golpe.
+      const strikeSystem = powerTech ? powerTech.systemId : p.reply ? (p.foeSystem || LEGACY_SYS_TO_POWER[atkSys] || null) : null;
+      const strikeElement = byPlayer ? techElement(p.powerTechniqueId) : (defenderProfile(atk.id) || {}).element || null;
+      const special = specialsOf(atk.id, def.id, { system: strikeSystem, element: strikeElement, bodyElement: byPlayer ? null : strikeElement, foeSystem: target.defenderFruit ? 'akuma_no_mi' : target.defenderSystem, body: target.defenderBody });
+      const sp = special || { phys: 1, power: 1, mute: false, cutsFoe: false };
+      if (sp.cutsFoe) blade.seaStone = true;
+
       // 0b. Técnica de poder: gasta energia e valida estágio antes de qualquer dano.
       let powerUse = null;
       let interaction = null;
@@ -897,7 +904,7 @@
       const strikeMult = (Number(p.strikeMult) || 1) * (inWater && byPlayer ? RACE_RULES.swim[captainSwim()] : 1);
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : replyDamage || Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore * strikeMult));
+        : replyDamage ? Math.max(1, Math.round(replyDamage * sp.phys)) : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore * strikeMult * sp.phys));
 
       // Equipamento do capitão: a arma gasta a cada golpe dado; a defesa, a cada golpe que entra (mais no golpe pesado).
       const gearWear = {};
@@ -953,10 +960,10 @@
           ? { technique: techniqueRank(powerUse.technique), defender: actorRankFromScores(def.scores) }
           : null;
         if (rankClash) rankClash.multiplier = powerUse.technique.sureHit ? 1 : rankClashMult(rankClash.technique, rankClash.defender);
-        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1) * openingBefore * strikeMult * (Number(p.elementMult) || 1)));
+        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1) * openingBefore * strikeMult * (Number(p.elementMult) || 1) * sp.power));
         sourceCancelled = Boolean(interaction.cancelsDefenderPower);
       } else if (isEnergySys) {
-        residualEnergyDamage = Math.max(2, Math.round(physicalDamageApplied * 0.35 * (interaction ? interaction.multiplier : 1)));
+        residualEnergyDamage = sp.mute ? 0 : Math.max(2, Math.round(physicalDamageApplied * 0.35 * (interaction ? interaction.multiplier : 1) * sp.power / (sp.phys || 1)));
       }
 
       const totalDamage = physicalDamageApplied + residualEnergyDamage; // physicalDamageApplied strictly preserved!
@@ -965,6 +972,7 @@
       const defVital = v.combat.actorVitals[def.id];
       const hpBefore = defVital.hp;
       defVital.hp = Math.max(0, defVital.hp - totalDamage);
+      if (special) paySpecials(atk.id, special);
       const defenderDefeated = defVital.hp === 0;
       const down = defenderDefeated
         ? markFallen(def.id, atk.id, { lethal: Boolean(p.lethal), how: tech ? tech.name : 'golpe letal' })
@@ -1015,6 +1023,7 @@
         physicalDamagePreserved: true,
         undoPhysicalAttempted: false,
         interactionRule,
+        special,
         newInjury,
         crewSupportPct: crewSupport,
         gear: {
@@ -1121,7 +1130,7 @@
     const gearLost = !bigKind && !debt && !duel && who.side !== 'civil' && rnd() * 100 < D.stealPct ? stealGear(foeId, rnd(), tx) : null;
     const taken = !bigKind && !duel && (who.side === 'marinha' || who.side === 'cacador') && rnd() * 100 < D.capturePct ? arcsCaptureInDefeat(rnd(), salt, tx) : null;
     // No mar ninguém de fora viu a queda.
-    const fame = v.voyage.active || duel ? null : fameAfterDefeat(foeName, tx);
+    const fame = v.voyage.active || duel || watchOf(foeId) === 0 ? null : fameAfterDefeat(foeName, tx);
     const big = bigKind ? bigDefeat(bigKind, foeId, who.side, tx) : null;
     if (debt) { debt.amount -= lost; if (debt.amount <= 0) closeDebt(debt, 'tomada à força', tx); }
     if (foe) npcHistory(foe, v.worldSim.day, 'Derrubou ' + captainDisplayName() + ' numa briga.');
@@ -1203,6 +1212,13 @@
     const fresh = { ground: set.ground, goal: set.goal, habit: {}, guard: G.full, open: false, foeGuard: G.full, foeBreath: 100, breaks: 0, beat: 1, intent: 'golpe', call: 0, helped: false, read: 0, used: [], taken: 0, fought: {} };
     Object.keys(fresh).forEach(k => { if (f[k] === undefined || f[k] === null) f[k] = fresh[k]; });
     if (first && isChief(foeId)) chiefOpens(f);
+    if (first) {
+      f.crowd = crowdAt(foeId, f.ground);
+      f.kit = foeKit(foeId);
+      const back = (ensureState().combat.rivais || {})[foeId];
+      // Quem voltou já viu este golpe antes.
+      if (back && back.here && back.habit) f.habit = { [back.habit]: 1 };
+    }
     f.scene = Number(state.meta.sceneNumber) || 0;
     f.round += 1;
     if (!f.sea && onOwnDeck()) f.sea = foeShip(foeId);
@@ -1303,11 +1319,21 @@
     return best;
   }
 
-  /** O elemento de quem do bando bate, contra o do inimigo e no lugar da luta. */
-  function crewElementMult(m, ctx) {
-    // Quem tem mais de um elemento usa o que serve melhor.
-    const all = growthElements(m).map(el => elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1));
-    return all.length ? Math.max(...all) : 1;
+  /**
+   * O elemento de quem do bando bate e o que a peça que essa pessoa leva faz com o golpe (regras do códex).
+   * @returns {{mult: number, cost: number}} cost = fôlego a mais que a peça cobra
+   */
+  function crewElement(p, ctx) {
+    const arms = memberGear(p.m.id).pieces.filter(x => x.condition !== 'quebrado').map(x => catalogItem(x.itemId)).filter(x => (x.specialRules || []).length);
+    const ask = (more) => window.UVP_POWER_ENGINE.evaluateSpecialRules(Object.assign({ attackerRules: arms, attackerStage: NPC_TUNING.stageByRank[p.rank] || 1, defenderRules: ctx.foeItems, defenderBody: ctx.foeBody }, more));
+    const base = arms.length || ctx.foeItems.length ? ask({}) : null;
+    const plain = base ? base.damageMult : 1;
+    // Quem tem mais de um elemento usa o que serve melhor; poder calado deixa só o braço.
+    const all = growthElements(p.m).map(el => {
+      const r = base ? ask({ attackerElement: el, attackerSystem: growthSystem(p.m, el) }) : null;
+      return r && r.cancelsAttackerPower ? plain : elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1) * (r ? r.damageMult : 1);
+    });
+    return { mult: all.length ? Math.max(...all) : plain, cost: base ? base.attackerFatigue + base.attackerSelfDamage : 0 };
   }
 
   /**
@@ -1331,9 +1357,12 @@
     const line = picked.replace('{foe}', fighterName(fight.foeId)).replace('{cap}', captainDisplayName());
     if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) fight.fought[p.m.id] = (fight.fought[p.m.id] || 0) + 1;
     const rec = { memberId: p.m.id, who: p.m.name, act: p.act, line, why: p.why, defies: p.defies, damage: 0, healed: 0 };
+    let cost = C.stamina;
     if (p.act === 'golpe') {
+      const el = crewElement(p, ctx);
+      cost += el.cost;
       const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
-        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
+        * rankClashMult(p.rank, ctx.foeRank) * el.mult * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
         * memberGear(p.m.id).strikeMult; // arma e acessório que o tripulante leva do baú
       rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
       ctx.room -= rec.damage;
@@ -1345,7 +1374,7 @@
       fight.heals += 1;
     } else if (p.act === 'animar') fight.heart = Math.min(C.cheerMax, fight.heart + C.cheer);
     else if (p.act === 'fugir') fight.out[p.m.id] = 'fugiu';
-    if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) p.m.stamina = clamp((Number.isFinite(Number(p.m.stamina)) ? Number(p.m.stamina) : 100) - C.stamina, 0, 100);
+    if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) p.m.stamina = clamp((Number.isFinite(Number(p.m.stamina)) ? Number(p.m.stamina) : 100) - cost, 0, 100);
     return rec;
   }
 
@@ -1460,7 +1489,7 @@
     if (price.kind === 'gente') out.taken = arcsCapture(arcsState(), state.crew.find(m => m.id === price.memberId), tx, 'fuga|' + livingSeed() + '|' + foeId + '|' + v.worldSim.day + '|' + v.combat.turnCount);
     if (price.kind === 'bolsa') { out.berriesLost = price.berries; state.meta.berries -= price.berries; safeLedger('FUGA', 'Bolsa largada na fuga: -' + formatBerries(price.berries) + '.'); }
     if (price.kind === 'peca') out.gearLost = stealGear(foeId, rnd(), tx);
-    if (!v.voyage.active) {
+    if (!v.voyage.active && watchOf(foeId) !== 0) {
       out.fame = fameAfterDefeat(fighterName(foeId), tx, true);
       noteIslandStanding(state.islandCode, COMBAT_ROUND.flee.islandWeight, captainDisplayName() + ' fugiu de ' + fighterName(foeId) + ' à vista do porto.', 'fuga');
     }
@@ -1736,7 +1765,7 @@
       const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
       const turns = roundOrder(fight, p, plans, foe, foeRank, intent, weak);
       const duo = pairUp(fight, plans, rnd);
-      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements };
+      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements, foeItems: ruleItems(foeId), foeBody: (defenderProfile(foeId) || {}).body || null };
 
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
       const hitFoeGuard = (kind) => {
@@ -1803,6 +1832,7 @@
         out.result = hit.result;
         out.element = elementNote(p.powerTechniqueId, foeId, env, hit.result);
         out.loot = hit.result.gear.loot;
+        specialTold(fight, hit.result, told);
         if (hit.result.openedGuard) { if (foeActed) nextOpening = v.combat.opening.mult; else foeOpen = true; }
         if (hit.result.defenderDefeated) out.ended = 'vitoria';
         else if (hit.result.totalDamage > 0) hitFoeGuard(p.powerTechniqueId ? 'tecnica' : p.heavy ? 'forte' : 'golpe');
@@ -1868,6 +1898,7 @@
         out.reply = ans.reply;
         out.wounded = ans.wounded;
         if (out.reply) fight.taken += Number(out.reply.totalDamage) || 0;
+        specialTold(fight, out.reply, told);
         if (out.reply && foeEl) out.foeElement = { id: foeEl, mult: foeElementMult(foeEl, env) };
         // O golpe que quebraria a guarda foi para outra pessoa: a guarda aguenta.
         if (out.broke.captain) { fight.guard = R.guard.afterBreak; fight.open = true; }
@@ -1923,8 +1954,11 @@
       stepDying(fight, out, tx);
       if (out.ended && chief) settleChief(fight, foeId, out.ended, told, tx);
       out.growth = told.concat(out.ended ? crewAfterFight(fight, out, foeId, foeRank, tx) : []);
+      if (out.ended) witnessTalk(fight, foeId, out, out.growth, tx);
+      const clean = out.ended && oneOnOne(foeId);
       if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
       if (out.ended) afterTheFall(fight, foeId, foeRank, out);
+      if (out.ended && !clean) settleRival(fight, foeId, out.ended);
       if (out.ended && streetDuel(foeId)) out.growth.push(settleStreetDuel(foeId, out.ended, tx));
       if (out.ended) out.port = portAfterFight(foeId, out.ended, foeRank, out.fallen, tx);
 
@@ -2069,7 +2103,7 @@
   }
   function chiefIs(foeId) { const c = ensureState().combat.chefe; return Boolean(c && c.npcId && c.npcId === String(foeId || '').toUpperCase()); }
   /** Quem luta como chefe: o que chegou ao mar, o dono de assento desafiado e quem manda no cais do arco 1. */
-  function isChief(foeId) { const d = challengeWith(foeId); return chiefIs(foeId) || Boolean(d && d.kind === 'assento') || isPortBoss(foeId); }
+  function isChief(foeId) { const d = challengeWith(foeId); return chiefIs(foeId) || Boolean(d && d.kind === 'assento') || isPortBoss(foeId) || Boolean((((ensureState().combat.rivais || {})[String(foeId || '').toUpperCase()] || {}).here) && /^CHEFE-/i.test(foeId)); }
   /** O preparo que vale contra esta pessoa. */
   function chiefPrep(foeId) { const c = chiefIs(foeId) ? ensureState().combat.chefe : {}; return { train: Number(c.train) || 0, info: Number(c.info) || 0 }; }
   /** O que o capitão já aprendeu com um chefe (0 quando ainda não). */
@@ -2125,6 +2159,8 @@
         const text = chiefSay(CHIEF_LINES.gone, c.name)[0];
         chiefMoved('partiu', tx);
         if (rec) { rec.islandCode = null; npcHistory(rec, day, 'Foi embora de ' + c.island + '.'); }
+        // Quem derrubou o capitão pode cruzar com ele de novo: é a revanche.
+        if (rec && (C.quedas || {})[c.npcId] >= c.day) rivalLeft(c.npcId, 'derrubou');
         chiefEnds(day);
         if (!rec) return [];
         arcsJournal(day, text);
@@ -2456,6 +2492,306 @@
       clash: canHeavy(env) ? chiefClash(fight, id) : null, will: Boolean(fight.will), next: chiefPrep(id).info >= CHIEF_RULES.info.max && fight.phase < CHIEF_RULES.phases.length ? CHIEF_RULES.modes[chiefModes(id)[Number(fight.phase) || 0]].label : null };
   }
 
+  // --- Quem vê a luta (WITNESS_RULES, ADR 0029) ---
+
+  /** Quanta gente vê esta luta: 0 ninguém, 1 pouca, 2 lugar cheio. Sai do lugar, da parte do dia e da semente. Só leitura. */
+  function crowdAt(foeId, ground) {
+    const W = WITNESS_RULES;
+    const roll = npcRng('olhares|' + livingSeed() + '|' + foeId + '|' + livingDay())() * 100;
+    if (ensureState().voyage.active) return raidWith(foeId) || roll < W.seaPct ? 1 : 0;
+    if (!inPort() || !['porto', 'conves'].includes(ground)) return roll < W.wildPct ? 1 : 0;
+    return roll < W.fullPct[dayPartOf(UVP_CLOCK.getMinute()).id] ? 2 : 1;
+  }
+  /** Lotação da luta em andamento com esta pessoa. undefined = briga fora da rodada ou save antigo: vale a conta de antes. */
+  function watchOf(foeId) { return (fightWith(foeId) || {}).crowd; }
+
+  /** Testemunha que pesa: alguém conhecido da ilha com esse ofício ou, se não houver, gente nova. null = ninguém assim hoje. */
+  function bigWitness(foeId, day, rnd) {
+    const V = WITNESS_RULES.vip;
+    const C = ensureState().combat;
+    if (!arcOneOver() || !inPort() || day - (Number(C.vipDay) || -99) < V.restDays || rnd() * 100 >= V.pct) return null;
+    const near = presenceIn(weatherHere().region);
+    const boss = near.find(f => !['fac-mar', 'fac-gov'].includes(f.id) && f.people > 0);
+    const kind = pickOne(['reporter', near.some(f => f.id === 'fac-mar') ? 'oficial' : '', boss ? 'chefe' : ''].filter(Boolean), rnd);
+    const role = V.roles[kind] + (kind === 'chefe' ? ' · ' + boss.name : '');
+    const known = knownNpcs().find(n => n.role === role && n.islandCode === state.islandCode && npcLives(n) && String(n.id).toUpperCase() !== foeId);
+    const made = known ? null : window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'testemunha-' + day, forceKind: kind === 'reporter' ? 'civil' : 'combatente' });
+    const npc = known || (made && made.ok ? made.npc : null);
+    if (!npc) return null;
+    npc.role = role;
+    C.vipDay = day;
+    return { npc, kind, facId: kind === 'chefe' ? boss.id : null };
+  }
+
+  /** A luta acabou: quem viu conta o bem e o mal, pode chamar a Marinha, e alguém importante pode guardar o rosto do capitão. Dentro de transação. */
+  function witnessTalk(fight, foeId, out, told, tx) {
+    const W = WITNESS_RULES;
+    const n = fight.crowd;
+    if (n === undefined) return;
+    const day = livingDay();
+    const region = weatherHere().region;
+    const won = CREW_FIGHT_WON.includes(out.ended);
+    const street = streetDuel(foeId);
+    const dead = npcIsDead(foeId);
+    const saved = won && fight.goal && fight.goal.id === 'salvar' && fight.goal.done ? fight.goal.who : null;
+    const put = (t, who) => t.split('{cap}').join(captainDisplayName()).split('{foe}').join(fighterName(foeId)).split('{who}').join(who || '');
+    const say = (key, who) => W.lines[key].map(x => put(x, who));
+    if (!n) { if (won) told.push({ lines: say('ninguem'), note: 'Ninguém viu a luta: o cartaz sobe menos.' }); return; }
+    const bad = dead ? 'matou' : street && street.broken === 'capitao' ? 'quebrou' : { recuo: 'correu', derrota: 'caiu' }[out.ended];
+    const good = saved ? 'salvou' : ['rendicao', 'acordo'].includes(out.ended) ? 'poupou' : won && !bad ? 'venceu' : null;
+    const seen = [bad, good].filter(Boolean);
+    seen.forEach(k => {
+      const T = W.tell[k];
+      if (T.axis && n > 1) moveAxis(T.axis, T.n);
+      if (!T.text) return;
+      const text = put(T.text, saved && saved.name);
+      if (T.povo && state.islandCode) noteIslandStanding(state.islandCode, Math.round(T.povo * n / 2), text, 'testemunha');
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      state.rumors.unshift({ day, source: 'Quem viu a luta', trueVersion: text, spreadVersion: pro50DistortRumor(text, 1), state: 'fresco', region, islandCode: null, deliveryDay: day });
+      if (state.rumors.length > 30) state.rumors.length = 30;
+    });
+    const L = ensureLiving();
+    const rnd = npcRng('testemunha|' + livingSeed() + '|' + foeId + '|' + day);
+    const crime = dead || ['marinha', 'civil'].includes(defenderSide(foeId).side);
+    const called = won && inPort() && !raidAlarm(L, day, region) && presenceIn(region).some(f => f.id === 'fac-mar') && rnd() * 100 < W.callPct[n] + (crime ? W.callCrime : 0);
+    if (called) { L.alarm = { day, region }; addRegionHeat('fac-mar', region, W.heat); }
+    const vip = n > 1 ? bigWitness(foeId, day, rnd) : null;
+    if (vip) {
+      const what = seen.map(k => put(W.tell[k].text || '{cap} venceu {foe}.', saved && saved.name)).join(' ');
+      if (!Array.isArray(vip.npc.witnessed)) vip.npc.witnessed = [];
+      const deed = won ? L.deeds.find(d => d.day === day && d.key.endsWith('|' + foeId)) : null;
+      vip.npc.witnessed.unshift({ deedId: deed ? deed.id : null, day, kind: 'luta', text: what });
+      npcHistory(vip.npc, day, 'Viu de perto: ' + what);
+      adjustNpcRelation(vip.npc.id, bad && bad !== 'caiu' || (vip.kind === 'oficial' && won) ? -1 : 1, 'Viu o capitão lutar.');
+      if (vip.kind === 'reporter' && deed) deed.watch = 3;
+      if (vip.kind === 'oficial' && won) addRegionHeat('fac-mar', region, W.heat);
+      if (vip.facId && won) changePlayerRep(vip.facId, dead ? -W.vip.rep : W.vip.rep, what);
+    }
+    if (tx) tx.queueEvent('FIGHT_WITNESSED', { foeId, crowd: n, seen, called, witnessId: vip ? vip.npc.id : null, day }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    told.push({ lines: vip ? say('vip', vip.npc.name) : say(called ? 'marinha' : 'viram'), note: `Quem viu: ${W.labels[n]}.${called ? ' Chamaram a Marinha.' : ''}${vip ? ` ${vip.npc.name} (${vip.npc.role}) vai lembrar.` : ''}` });
+  }
+
+  // --- Quem perdeu e volta (RIVAL_RULES, ADR 0029) ---
+
+  /** Gente com história própria nunca vira rival de rua: canônicos, o dono do cais do arco 1 e quem comanda o bando rival. */
+  function storyFoe(id) {
+    const rec = findKnownNpc(id);
+    const known = npcBankById(id);
+    return (rec && rec.origin === 'Canônico') || (known && known.origin === 'Canônico') || isPortBoss(id) || Boolean(state.rivalCrew && String(state.rivalCrew.captainNpcId).toUpperCase() === id);
+  }
+
+  /** O que o capitão fez com esta pessoa pode trazê-la de volta. A chance e o prazo saem disso. how: chave de RIVAL_RULES.by. Dentro de transação. */
+  function rivalLeft(foeId, how, habit) {
+    const C = ensureState().combat;
+    const R = RIVAL_RULES;
+    const id = String(foeId).toUpperCase();
+    const rec = findKnownNpc(id);
+    const old = (C.rivais || {})[id];
+    const count = old ? old.count : 0;
+    C.rivais = Object.assign({}, C.rivais);
+    delete C.rivais[id];
+    if (!rec || rec.kind === 'civil' || rec.ageGroup === 'crianca' || npcIsDead(id) || storyFoe(id) || count >= R.maxTimes) return;
+    const rnd = npcRng('rival|' + livingSeed() + '|' + id + '|' + livingDay());
+    if (rnd() * 100 < R.by[how].pct - R.again * count) C.rivais[id] = { how, due: livingDay() + chiefSpan(R.by[how].days, rnd()), count, tries: 0, habit: habit || null, here: null };
+  }
+  /** O golpe que o capitão mais repetiu nesta luta: é disso que a pessoa vai lembrar. */
+  function topHabit(fight) { const h = fight.habit || {}; return Object.keys(h).sort((a, b) => h[b] - h[a])[0] || null; }
+  function dropRival(id) { const C = ensureState().combat; if (C.rivais && C.rivais[id]) { C.rivais = Object.assign({}, C.rivais); delete C.rivais[id]; } }
+  function rivalMoved(id, how, tx) { if (tx) tx.queueEvent('RIVAL_MOVED', { npcId: id, how, code: state.islandCode || null, day: livingDay() }, { sourceEngine: 'UVP_COMBAT_RESOLVER' }); }
+
+  /** Quem voltou e espera o capitão nesta ilha. null = ninguém. Só leitura. */
+  function rivalNow() {
+    const list = ensureState().combat.rivais || {};
+    const id = Object.keys(list).find(k => list[k].here);
+    const npc = id ? findKnownNpc(id) : null;
+    return npc && !npcIsDead(id) ? Object.assign({ id, npc }, list[id]) : null;
+  }
+
+  /** O dia de quem perdeu: um por vez chega, espera e cansa de esperar. Dentro de transação. */
+  function stepRivals(day, tx) {
+    const C = ensureState().combat;
+    const R = RIVAL_RULES;
+    const b = C.beaten;
+    // Ninguém decidiu nada: a pessoa se levantou e foi embora.
+    if (b && day - b.day > FOE_FATE.days) { C.beaten = null; rivalLeft(b.npcId, b.mocked ? 'humilhou' : 'largou', b.habit); }
+    const list = C.rivais;
+    if (!list) return [];
+    const now = Object.keys(list).find(k => list[k].here);
+    if (now) {
+      const r = list[now];
+      if (day < r.here.untilDay || (C.fight && C.fight.foeId === now)) return [];
+      const rec = findKnownNpc(now);
+      if (rec) { rec.islandCode = null; npcHistory(rec, day, 'Cansou de esperar pelo capitão e foi embora.'); }
+      r.tries += 1;
+      r.here = null;
+      r.due = day + R.late;
+      if (r.tries > 1 || npcRng('rival-cansou|' + livingSeed() + '|' + now + '|' + day)() * 100 >= R.keep) dropRival(now);
+      rivalMoved(now, 'partiu', tx);
+      return [];
+    }
+    const c = C.chefe;
+    if (!inPort() || !shipMaySink() || !quietDays() || C.fight || (c && c.npcId && c.code === state.islandCode) || (state.injuries || []).some(i => i && i.cause === 'COMBAT_DEFEAT' && day - Number(i.startedDay) < COMBAT_FLOW.defeat.bedDays)) return [];
+    const id = Object.keys(list).filter(k => list[k].due && list[k].due <= day).sort((x, y) => list[x].due - list[y].due || (x < y ? -1 : 1))[0];
+    if (!id) return [];
+    const r = list[id];
+    const rec = findKnownNpc(id);
+    if (!rec || npcIsDead(id) || window.UVP_CREW_ENGINE.isCrewMember(rec.name) || (state.prisonersList || []).some(p => p && p.npcId === id)) { dropRival(id); return []; }
+    const isl = atlasIsland(state.islandCode);
+    const grew = r.how !== 'derrubou';
+    if (!r.tries) {
+      r.count += 1;
+      const at = rankIndex(rec.rank);
+      if (grew && at <= rankIndex(captainRankNow()) && RANK_TIERS[at + 1]) rec.rank = RANK_TIERS[at + 1];
+    }
+    Object.assign(rec, { beatenUntil: 0, islandCode: isl.code, island: isl.name, sea: isl.sea });
+    if (ensureState().npcs[id]) ensureState().npcs[id].status = 'ativo';
+    delete C.actorVitals[id];
+    getActorVitals(id);
+    const vit = C.actorVitals[id];
+    if (grew) vit.hp = vit.maxHp = Math.round(vit.maxHp * (1 + R.hpPct * r.count / 100));
+    const thanks = r.how === 'poupou' && r.count < 2 && npcRng('rival-grato|' + livingSeed() + '|' + id + '|' + day)() * 100 < R.thanks;
+    if (!thanks && !(Number(rec.relationScore) < 0)) { rec.relationScore = -1; rec.relation = npcRelationLabel(-1); }
+    r.here = { code: isl.code, untilDay: day + R.stay, thanks };
+    npcHistory(rec, day, 'Voltou atrás do capitão em ' + isl.name + '.');
+    rivalMoved(id, 'voltou', tx);
+    return [];
+  }
+
+  function rivalSay(key, r) { return RIVAL_RULES.lines[key].map(x => x.split('{foe}').join(r.npc.name).split('{cap}').join(captainDisplayName())); }
+  /** A conversa com quem voltou: o que o capitão fez pesa mais do que a voz dele. */
+  function rivalTalk(r) { return clamp(Math.round(RIVAL_RULES.by[r.how].talk + RIVAL_RULES.talkAxis * (getActorAxes('PLAYER').scores.EI - getActorAxes(r.id).scores.EI)), 0, 100); }
+
+  function rivalOffers(op, cap) {
+    const r = rivalNow();
+    if (!r || !inPort() || r.here.code !== state.islandCode || r.here.avoided || !quietDays() || (!r.here.thanks && !canFace(r.id))) return [];
+    const n = r.npc.name;
+    const o = { first: true, rest: 1, rumo: 'Alguém do passado', signTitle: 'Quem volta', sign: rivalSay(r.here.thanks ? 'grato' : r.how, r)[npcHash32(r.id + r.count) % 2] };
+    const add = (choice, x) => op('rival', 'rival-' + choice, 'rival', choice, Object.assign({}, o, x));
+    const out = add('evitar', { label: `Evitar ${n}`, prioridade: 'Hoje não', risco: 'O cais repara, e a pessoa pode tentar de novo', preco: 'Um pouco do nome', outcome: `${cap} muda de rumo.` });
+    if (r.here.thanks) return [add('ouvir', { label: `Ouvir o que ${n} veio dizer`, prioridade: 'Fechar uma conta antiga', risco: 'Nenhum à vista', preco: 'Um pouco de tempo', outcome: `${cap} chega perto.` }), out];
+    return [add('encarar', { label: `Encarar ${n} de novo`, prioridade: 'Resolver isso', risco: r.how === 'derrubou' ? 'Essa pessoa já venceu uma vez' : 'Essa pessoa voltou mais forte e lembra da última luta', preco: 'Sangue', outcome: `${cap} tira o casaco.` }),
+      add('falar', { label: `Falar com ${n} antes que vire briga`, prioridade: 'Ninguém se machucar', risco: rivalTalk(r) >= COMBAT_ROUND.needs ? 'Do jeito que está, dá para convencer' : 'Do jeito que está, acaba em briga', preco: 'Engolir o orgulho', outcome: `${cap} levanta a mão vazia.` }), out];
+  }
+
+  /** O que o capitão faz com quem voltou. 'encarar' e a conversa que falha abrem a luta. */
+  function rivalAct(choice) {
+    const r = rivalNow();
+    if (!r || !rivalOffers((key, id, act, ch) => ({ ch }), '').some(x => x.ch === choice)) return { ok: false, msg: 'Essa pessoa não está mais aqui.' };
+    const blocked = playerGate('port_act');
+    if (blocked) return blocked;
+    return runTx('Quem volta: ' + choice, ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE', 'UVP_NPC_ENGINE', 'UVP_LIVING_WORLD'], (tx) => {
+      const R = RIVAL_RULES;
+      const cap = captainDisplayName();
+      const n = r.npc.name;
+      const why = `${n} ${R.why[r.how].split('{cap}').join(cap)}.`;
+      if (choice === 'evitar') {
+        Object.assign(ensureState().combat.rivais[r.id].here, { avoided: true, untilDay: livingDay() + 1 });
+        moveAxis('streetCred', R.avoid);
+        const felt = crewFeels({ orgulhoso: -1, impulsivo: -1, prudente: 1 }, cap + ' evitou ' + n + '.');
+        return { ok: true, hours: 1, lines: rivalSay('avoid', r), note: `${cap} evitou ${n}. Respeito nas ruas ${R.avoid}.${felt ? ' ' + felt : ''}` };
+      }
+      const talk = choice === 'falar' ? rivalTalk(r) : 0;
+      if (choice === 'ouvir' || (choice === 'falar' && talk >= COMBAT_ROUND.needs)) {
+        const region = weatherHere().region;
+        const L = ensureLiving();
+        adjustNpcRelation(r.id, R.thanksRelation, 'Acertou as contas com o capitão sem briga.');
+        if (choice === 'ouvir') { addRegionHeat('fac-mar', region, -R.lessHeat); if (raidAlarm(L, livingDay(), region)) L.alarm = null; }
+        dropRival(r.id);
+        rivalMoved(r.id, choice === 'ouvir' ? 'pagou' : 'desistiu', tx);
+        return { ok: true, hours: 1, lines: rivalSay(choice === 'ouvir' ? 'thanks' : 'talkYes', r), note: choice === 'ouvir' ? `${why} Veio pagar: a Marinha procura menos por aqui.` : `${why} Conversa: força ${talk} de ${COMBAT_ROUND.needs}. Foi embora sem luta.` };
+      }
+      ensureState().combat.opening = null;
+      const vit = getActorVitals(r.id);
+      rivalMoved(r.id, 'encarado', tx);
+      return { ok: true, npc: r.npc, vitals: { hp: vit.hp, maxHp: vit.maxHp }, hours: 1, lines: rivalSay(choice === 'falar' ? 'talkNo' : 'go', r),
+        note: `${why} Agora rank ${r.npc.rank}, vida ${vit.hp}.${choice === 'falar' ? ` Conversa: força ${talk} de ${COMBAT_ROUND.needs} pedidos.` : ''}` };
+    });
+  }
+
+  /** O fim da luta mexe na lista de quem volta. Dentro de transação. */
+  function settleRival(fight, foeId, ended) {
+    const C = ensureState().combat;
+    const r = (C.rivais || {})[foeId];
+    const mocked = Boolean((fight.said || {}).provocar);
+    if (C.beaten && C.beaten.npcId === foeId) Object.assign(C.beaten, { mocked, habit: topHabit(fight) });
+    if (ended === 'fuga_inimigo') rivalLeft(foeId, mocked ? 'humilhou' : 'fugiu', topHabit(fight));
+    else if (['derrota', 'acordo'].includes(ended)) dropRival(foeId);
+    else if (r && ended !== 'recuo') { r.here = null; r.due = null; }
+  }
+
+  // --- O que o códex cobra de quem bate (UVP_POWER_ENGINE.evaluateSpecialRules, ADR 0029) ---
+
+  /** As peças com regra especial que esta pessoa tem consigo: as do capitão, a rara do inimigo e a que ele tomou do capitão. */
+  function ruleItems(id) {
+    if (id === 'PLAYER') return bearerItems();
+    const f = ensureState().combat.fight;
+    const ids = (f && f.foeId === id && f.kit ? [f.kit] : []).concat(((ensureGear().stolen || {})[id] || []).map(x => x.itemId));
+    return ids.map(catalogItem).filter(x => x && (x.specialRules || []).length);
+  }
+
+  /** Uma peça com regra especial na mão do inimigo, dentro do que o saque dele permitiria. Sempre a mesma, pela semente. null = nada assim. */
+  function foeKit(foeId) {
+    const rnd = npcRng('peca|' + livingSeed() + '|' + foeId);
+    if (!window.UVP_LORE_MOTOR || rnd() * 100 >= (isChief(foeId) ? SPECIAL_RULES.chiefKitPct : SPECIAL_RULES.kitPct)) return null;
+    const top = rankIndex(actorRankFromScores(getActorAxes(foeId).scores)) - gearTuning().loot.ranksBelowDefender;
+    const mutes = ['petricita', 'kairouseki'];
+    const pool = window.UVP_LORE_MOTOR.codexItemsPool({ excludeCurated: true }).filter(x => (x.specialRules || []).length && x.slot !== 'consumivel' && rankIndex(x.tier) <= top
+      && !((defenderProfile(foeId) || {}).systems || []).some(y => ['mana', 'akuma_no_mi'].includes(y) && x.specialRules.some(z => mutes.includes(z))));
+    return pool.length ? pickOne(pool, rnd).id : null;
+  }
+
+  /**
+   * O que as regras especiais fazem com este golpe. O corpo e o poder contam separados: Petricita não segura um soco. null = ninguém carrega nada assim.
+   * @param {{system: string|null, element: string|null, bodyElement: string|null, foeSystem: string|null, body: string|null}} c
+   * @returns {null|{phys: number, power: number, mute: boolean, cutsFoe: boolean, fatigue: number, self: number, drain: number, rot: number, keys: string[]}}
+   */
+  function specialsOf(atkId, defId, c) {
+    const mine = ruleItems(atkId), his = ruleItems(defId);
+    const stageOf = (id) => (id === 'PLAYER' ? captainTopStage() : NPC_TUNING.stageByRank[actorRankFromScores(getActorAxes(id).scores)] || 1);
+    const ask = (more) => window.UVP_POWER_ENGINE.evaluateSpecialRules(Object.assign({ attackerRules: mine, defenderRules: his, attackerStage: stageOf(atkId), defenderStage: stageOf(defId), defenderSystem: c.foeSystem, defenderBody: c.body }, more));
+    const full = ask({ attackerSystem: c.system, attackerElement: c.element });
+    if (!full || !(mine.length || his.length)) return null;
+    const a = full.attackerEffects.ruleIds, d = full.defenderEffects.ruleIds;
+    const keys = [full.cancelsAttackerPower ? 'calado' : d.includes('petricita') && ['mana', 'akuma_no_mi'].includes(c.system) ? 'petricita' : '', full.cancelsDefenderPower ? 'kairouseki' : '',
+      full.attackerEffects.solarForge && c.body === 'maldito' ? 'forja_solar' : '', d.includes('gelo_verdadeiro') && c.element === 'fogo' ? 'gelo_fogo' : '',
+      a.includes('gelo_verdadeiro') && full.attackerSelfDamage ? 'gelo_verdadeiro' : '', a.includes('darkin') ? 'darkin' : '', a.includes('vazio') || d.includes('vazio') ? 'vazio' : '', a.includes('hextec') || a.includes('quimtec') ? 'hextec' : ''].filter(Boolean);
+    return { phys: ask({ attackerElement: c.bodyElement }).damageMult, power: full.damageMult, mute: full.cancelsAttackerPower, cutsFoe: full.cancelsDefenderPower, fatigue: full.attackerFatigue, self: full.attackerSelfDamage,
+      drain: full.energyDrain, rot: full.hullWear, keys, voidFoe: !a.includes('vazio') };
+  }
+
+  /** Quem bate paga: cansaço, ferida e energia. A conta nunca derruba ninguém sozinha. Dentro de transação. */
+  function paySpecials(atkId, sp) {
+    const C = ensureState().combat;
+    const vit = C.actorVitals[atkId];
+    const before = vit ? vit.hp : 0;
+    if (vit && vit.hp > 0) vit.hp = Math.max(1, vit.hp - sp.self);
+    sp.hurt = vit ? before - vit.hp : 0;
+    const f = C.fight;
+    if (atkId === 'PLAYER') {
+      C.playerFatigue = clamp(C.playerFatigue + sp.fatigue, 0, 100);
+      const ps = sp.drain ? ensurePowerSheet() : null;
+      if (ps) activeSystemIds(ps).forEach(id => { ps.energy[id] = Math.max(0, Number(ps.energy[id] || 0) - sp.drain); });
+    } else if (f && f.foeId === atkId) f.foeBreath = clamp(f.foeBreath - sp.fatigue - sp.drain, 0, 100);
+    // O casco sente uma vez por luta, e só quando a briga é em cima dele.
+    if (sp.rot && f && !f.rotted && ensureState().voyage.active && hasOwnShip()) { f.rotted = true; hitShip('hull', sp.rot); } else sp.rot = 0;
+  }
+
+  /** A frase e a conta da regra nesta rodada. A prosa de cada regra sai duas vezes por luta; a conta sai sempre. */
+  function specialTold(fight, res, told) {
+    const sp = res && res.special;
+    if (!sp || !sp.keys.length) return;
+    const name = (id) => (id === 'PLAYER' ? captainDisplayName() : fighterName(id));
+    const count = fight.rules = fight.rules || {};
+    const key = sp.keys.find(k => !count[k]) || sp.keys[0];
+    count[key] = (count[key] || 0) + 1;
+    const flip = key === 'vazio' && sp.voidFoe;
+    const who = name(flip ? res.defenderId : res.attackerId), alvo = name(flip ? res.attackerId : res.defenderId);
+    const x = (v) => '×' + String(v).replace('.', ',');
+    const bits = [sp.mute ? 'poder calado' : res.residualEnergyDamage && sp.power !== 1 ? 'poder ' + x(sp.power) : '', sp.phys !== 1 ? 'golpe ' + x(sp.phys) : '', sp.fatigue ? 'cansaço +' + sp.fatigue : '', sp.hurt ? 'vida -' + sp.hurt : '', sp.drain ? 'energia -' + sp.drain : '', sp.rot ? 'casco -' + sp.rot : ''].filter(Boolean);
+    const rule = sp.keys.map(k => SPECIAL_RULES.names[k]).join(', ');
+    told.push({ lines: count[key] > 2 ? [] : SPECIAL_RULES.lines[key].map(t => t.split('{who}').join(who).split('{alvo}').join(alvo)), note: `${rule} (${name(res.attackerId)} bate)${bits.length ? ': ' + bits.join(', ') : ''}.` });
+  }
+
   // --- Depois da luta: quem caiu e o que o navio dele levava (FOE_FATE, SPOILS_RULES) ---
 
   /** Guarda o que o capitão ainda precisa decidir. Quem venceu num duelo honrado não leva ninguém. Dentro de transação. */
@@ -2467,10 +2803,8 @@
     const id = String(foeId).toUpperCase();
     if (fight.sea) C.spoils = { npcId: id, rank: foeRank, day, pick: null, fought: Object.assign({}, fight.fought) };
     const rec = findKnownNpc(id);
-    const known = npcBankById(id);
-    const story = (rec && rec.origin === 'Canônico') || (known && known.origin === 'Canônico') || isPortBoss(id) || isPursuer(id) || (state.rivalCrew && String(state.rivalCrew.captainNpcId).toUpperCase() === id);
-    if (!rec || rec.kind === 'civil' || npcIsDead(id) || story || oneOnOne(id)) return;
-    C.beaten = { npcId: id, rank: foeRank, side: defenderSide(id).side, day };
+    if (!rec || rec.kind === 'civil' || npcIsDead(id) || storyFoe(id) || isPursuer(id) || oneOnOne(id)) return;
+    C.beaten = { npcId: id, rank: foeRank, side: defenderSide(id).side, day, robbed: Boolean(out.loot) };
   }
 
   /** Quem caiu e ainda está ali, esperando. null = ninguém. */
@@ -2511,6 +2845,8 @@
       const hold = () => {
         state.prisonersList = [{ id: 'pr-' + id, npcId: id, name, role: b.npc.role || 'Prisioneiro', rank: b.rank, bounty: Number(b.npc.bounty) || 0, sea: weatherHere().region, capturedDay: livingDay(), reason: 'Caiu numa luta com o bando.', status: 'A bordo desde o dia ' + livingDay() + ' (-1 comida/dia)' }].concat(state.prisonersList || []);
       };
+      if (choice === 'soltar') rivalLeft(id, b.mocked ? 'humilhou' : b.robbed ? 'roubou' : 'poupou', b.habit);
+      else dropRival(id);
       if (choice === 'prender') {
         hold();
         if (b.side === 'marinha') { addRegionHeat('fac-mar', weatherHere().region, FOE_FATE.heat); extra = ' A Marinha procura mais por aqui.'; }
@@ -3090,9 +3426,9 @@
     getAgent: (id) => { const v = ensureState(); return (v && v.npcs[id]) ? v.npcs[id] : null; }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 5. UVP_SOCIAL_MEMORY (P1 — Favores, Dívidas, Traições, Promessas & Rep Local/Global)
-  // ---------------------------------------------------------------------------
+  // --------
   function logSocialEvent(input) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
@@ -3178,9 +3514,9 @@
     }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 6. UVP_ECON_ENGINE (P2 — SEA_ECONOMY_MULTIPLIERS, ORG-001, ORG-003, ITEM-015)
-  // ---------------------------------------------------------------------------
+  // --------
   /**
    * Passo diário da economia: o porto volta aos poucos para o estoque de equilíbrio (a carga chega),
    * menos quando a região está bloqueada ou com tempestade e ciclone; choques vencidos saem; o calor do
@@ -3528,9 +3864,9 @@
     }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 7. UVP_CRAFT_ENGINE (P2 — Desgaste, Receitas Multiculturais & Manopla 1/1)
-  // ---------------------------------------------------------------------------
+  // --------
   /**
    * Desgasta uma parte do navio. Roda dentro de transação: chamada solta abre
    * a sua; chamada de dentro de outra (combate, viagem) entra na transação dela.
@@ -3695,9 +4031,9 @@
     getState: () => { const v = ensureState(); return v ? v.craft : null; }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 8. UVP_VOYAGE_ENGINE (P2 — Logística, Consumo Água/Comida, Fadiga & Rotas)
-  // ---------------------------------------------------------------------------
+  // --------
   /** Ilha do atlas por código, LOC-xxx, nome ou objeto (mapa único). */
   function atlasIsland(ref) {
     return window.UVP_SLICES ? window.UVP_SLICES.findIsland(ref) : null;
@@ -4648,11 +4984,11 @@
       '</div>';
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // UVP_POWER_ENGINE (Sistemas de poder dos 12 universos + Fruta do Diabo)
   // Ficha de poder do jogador, estágios de domínio, energia, técnicas e a regra
   // de interação por natureza de energia (quem afeta quem). Dados em 02.
-  // ---------------------------------------------------------------------------
+  // --------
   const AXIS_LETTERS = Object.freeze(['E', 'E+', 'D', 'D+', 'C', 'C+', 'B', 'B+', 'A', 'A+', 'S']);
   const LEGACY_AFFINITY_TO_SYSTEM = Object.freeze({
     'haki': 'haki', 'chakra': 'chakra', 'ki': 'ki', 'energia amaldiçoada': 'energia_amaldicoada',
@@ -5431,7 +5767,7 @@
     const arm = getGearBoost().pieces.find(x => x.slot === 'arma');
     const name = arm ? arm.name : '';
     const S = POWER_SCENE_RULES;
-    return { seaStone: S.seaStoneGear.test(name), solar: S.solarGear.test(name), blessed: S.blessedGear.test(name) };
+    return { seaStone: S.seaStoneGear.test(name), solar: S.solarGear.test(name) || Boolean(arm && ((catalogItem(arm.itemId) || {}).specialRules || []).includes('forja_solar')), blessed: S.blessedGear.test(name) };
   }
 
   /** Técnicas de luta que o capitão pode usar agora, da mais forte para a mais fraca. */
@@ -5617,11 +5953,11 @@
     evaluateSpecialRules: (ctx) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.evaluateCombatSpecialRules(ctx) : null),
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // CRIAÇÃO RÁPIDA DE PERSONAGEM (UVP_CHARACTER_CREATION)
   // Nome, idade, descrição curta e poder (1 afinidade, ou 1 fruta + 1 afinidade).
   // Sem bando, navio, capítulo ou recrutas prontos: tudo isso vem da narração.
-  // ---------------------------------------------------------------------------
+  // --------
   function creationRules() {
     return (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : {
       nameMax: 40, ageMin: 14, ageMax: 60, ageDefault: 18, descriptionMax: 280, fruitDrawPerType: 3,
@@ -5843,12 +6179,12 @@
     }))
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // TRIPULAÇÃO: CLASSES, RECRUTAMENTO E EFEITOS (UVP_CREW_ENGINE)
   // Classe/Subclasse de cada tripulante (dados em CREW_CLASSES, módulo 02) e o efeito delas
   // na viagem, no reparo, na cura, no combate e no moral. Entrar no bando acontece pela cena
   // (engineAction 'recruit'), sempre dentro de uma transação.
-  // ---------------------------------------------------------------------------
+  // --------
   function crewClassData() {
     return {
       classes: (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : [],
@@ -6516,6 +6852,13 @@
     const g = growthOf(m);
     const ways = [g.path, g.second && g.second.path].map(id => (id ? powerPathById(id) : null)).filter(Boolean).map(p => elementOf(p.element));
     return ways.concat(g.fruit ? g.fruit.element : null).filter((x, i, l) => x && l.indexOf(x) === i);
+  }
+
+  /** De que poder vem este elemento do tripulante: o caminho ou a fruta. */
+  function growthSystem(m, el) {
+    const g = growthOf(m);
+    const way = [g.path, g.second && g.second.path].map(id => (id ? powerPathById(id) : null)).find(p => p && elementOf(p.element) === el);
+    return way ? way.systemId : 'akuma_no_mi';
   }
 
   function hasHaki(m, kind) { return Boolean(growthOf(m).haki[kind].day); }
@@ -7888,7 +8231,7 @@
       mirrorGrowth(m, g);
     });
     Object.values(cl.trials || {}).forEach(t => { if (t.kind === 'trabalho' && inPort && t.code === state.islandCode) t.days += 1; });
-    return notes.concat(stepAboard(day, tx), stepPort(day, tx), stepChief(day, tx));
+    return notes.concat(stepAboard(day, tx), stepPort(day, tx), stepChief(day, tx), stepRivals(day, tx));
   }
 
   // ---- O que o bando põe na cena ----
@@ -7983,9 +8326,9 @@
     memberWeight
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // EQUIPAMENTO DO CAPITÃO (UVP_EQUIPMENT_ENGINE) — Pacote I
-  // ---------------------------------------------------------------------------
+  // --------
   // Cada peça é uma instância de um item do catálogo (ITEMS_CATALOG, módulo 02) com rank,
   // durabilidade e origem. Peças equipadas somam passos de letra nos eixos do capitão pela mesma
   // regra dos sistemas de poder; desgaste, estágio de domínio e afinidade mudam o quanto rendem.
@@ -8142,13 +8485,21 @@
    */
   function bearerSpecialEffects() {
     if (!window.UVP_LORE_MOTOR) return null;
+    const ps = ensurePowerSheet();
+    return window.UVP_LORE_MOTOR.evaluateBearerRules(bearerItems(), { stage: captainTopStage(), hasFruit: Boolean(ps && ps.fruit) });
+  }
+
+  /** As peças do capitão que têm regra especial valendo agora. */
+  function bearerItems() {
     const v = ensureState();
     const g = v && v.gear;
     const carried = [];
     if (g && g.items) {
       const equippedIds = new Set(Object.values(g.equipped || {}).filter(Boolean));
+      const crewHeld = Object.values(crewGearMap(g)).flatMap(x => Object.values(x));
       Object.values(g.items).forEach(inst => {
-        if (!inst || !inst.itemId) return;
+        // O que está com alguém do bando pesa nessa pessoa, e não no capitão.
+        if (!inst || !inst.itemId || crewHeld.includes(inst.instId)) return;
         const item = catalogItem(inst.itemId);
         if (!item || !Array.isArray(item.specialRules) || !item.specialRules.length) return;
         // Petricita, Kairouseki e Vazio agem só de carregar; armas/materiais de uso agem quando equipados.
@@ -8157,9 +8508,7 @@
         else if (passive.length) carried.push({ specialRules: passive });
       });
     }
-    const ps = ensurePowerSheet();
-    const stage = ps ? activeSystemIds(ps).reduce((best, id) => Math.max(best, stageForXp(ps.mastery[id]).stage), 1) : 1;
-    return window.UVP_LORE_MOTOR.evaluateBearerRules(carried, { stage, hasFruit: Boolean(ps && ps.fruit) });
+    return carried;
   }
 
   /** Fração do dano físico que passa pela armadura (armorK / (armorK + armadura)). */
@@ -8614,6 +8963,9 @@
     const t = gearTuning();
     const roll = detHash('saque|' + defenderId + '|' + salt);
     if (roll * 100 >= t.loot.dropChancePct) return null;
+    // Quem lutava com uma peça rara deixa essa, e não outra.
+    const f = ensureState().combat.fight;
+    if (f && f.kit && f.foeId === String(defenderId).toUpperCase()) return catalogItem(f.kit);
     const range = locationRankRange(currentLocId());
     const cap = Math.min(rankIndex(range.max), Math.max(0, rankIndex(defenderRank || 'E') - t.loot.ranksBelowDefender));
     const minIdx = Math.min(cap, rankIndex(range.min));
@@ -8742,12 +9094,12 @@
     return 'Equipamento do capitão: ' + parts.join('; ') + '.';
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // NAVIO, FORJA E MERCADO (ADR 0025): obra e troca de navio, encomenda na forja, arma com nome, tratos que
   // nascem na cena, carga entre ilhas, criaturas do bestiário e jogos de taverna. Dados no módulo 02.
   // Estado, todo opcional: craft.ships, craft.shipOffer, craft.shipOfferDay, craft.order, craft.beasts,
   // econ.hold, econ.dealTaken, econ.tables, gear.thief e, na peça, deeds, title, fame.
-  // ---------------------------------------------------------------------------
+  // --------
 
   function captainRankNow() { return actorRankFromScores(getActorAxes('PLAYER').scores); }
   function moveAxis(key, delta) { const r = state.reputationAxes; if (r) r[key] = clamp((Number(r[key]) || 0) + delta, 0, 100); }
@@ -9600,6 +9952,7 @@
       vet.names.forEach((n, i) => urgent.push(op('batismo', 'batismo-' + i, 'batismo', n, Object.assign({}, o, { label: `Chamar a arma de ${n}`, outcome: `${cap} olha para a lâmina, para o cabo e para o bando.` }))));
       urgent.push(op('batismo', 'batismo-nao', 'batismo', '', Object.assign({}, o, { label: 'Deixar a arma sem nome', prioridade: 'Ferro é ferro', risco: 'Nenhum', outcome: `${cap} dá de ombros.` })));
     }
+    urgent.push(...rivalOffers(op, cap));
     const duel = challengerHere();
     if (duel) {
       const o = { rest: 3, rumo: 'Duelo', signTitle: 'Um desafio', sign: duel.sign };
@@ -9649,6 +10002,7 @@
     if (ea.act === 'batismo') return nameWeapon(ea.choice);
     if (ea.act === 'duelo') return answerDuel(ea.choice);
     if (ea.act === 'chefe') return chiefAct(ea.choice);
+    if (ea.act === 'rival') return rivalAct(ea.choice);
     if (ea.act === 'licao') return practiceLesson();
     if (ea.act === 'cerco') return answerHail(ea.choice);
     if (ea.act === 'derrotado') return decideFate(ea.choice);
@@ -9701,9 +10055,9 @@
     bearerSpecialEffects
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // NPCs CONHECIDOS (UVP_NPC_ENGINE) — Pacote N
-  // ---------------------------------------------------------------------------
+  // --------
   // state.npcs é o único registro de pessoas que o capitão conhece (encontro ou boato). Os
   // perfis vêm do banco (NPC_BANK) ou do gerador (rollProceduralNpc), ambos no módulo 02. Todo
   // NPC encontrado fica salvo e pode voltar; nada é descartado por teto. Escrita só via runTx.
@@ -10040,11 +10394,11 @@
   }
 
 
-  // ---------------------------------------------------------------------------
+  // --------
   // VIDA DAS PESSOAS (Pacote V, etapa 5): meta que anda por dia e termina, rotina por hora e maré,
   // lembrança do que viram o bando fazer. Regras e tabelas no módulo 02 (NPC_ROUTINES, NPC_GOALS).
   // Só pessoas conhecidas (state.npcs, vivas, fora de boato). Tudo pela semente e pelo dia.
-  // ---------------------------------------------------------------------------
+  // --------
   const _placesByIsland = new Map();
 
   /** A pessoa vive no mundo (não morreu e já foi encontrada)? */
@@ -10715,14 +11069,14 @@
     pickSceneNpc: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.pickSceneNpc(Object.assign({ sea: hereRegion(), islandCode: state.islandCode, seed: livingSeed(), day: livingDay() }, opts || {})) : null)
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // ARCO 1 COM RESULTADO FIXO (UVP_ARC1) — Pacote A1
   // Os marcos de ARC1_RULES (módulo 02) são os mesmos em toda partida; o caminho, as pessoas, a ordem e
   // a forma de cada um saem das escolhas. Nada prende o bando: quem vai embora leva o arco consigo, e
   // quem deixa o antagonista para lá vê a rival resolver. O diretor confere os marcos no estado,
   // oferece a cena e chama os motores de sempre (tripulação, combate, ficha de poder, itens, relógio). Estado em enginesV6.arc1; a rival fica em state.rivalCrew
   // (vale depois do arco, faccoes-e-bandos.md 15.2).
-  // ---------------------------------------------------------------------------
+  // --------
   function arc1Rules() {
     return (typeof ARC1_RULES !== 'undefined') ? ARC1_RULES : null;
   }
@@ -11337,9 +11691,9 @@
     describeForNarration: arc1DescribeForNarration
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // MUNDO VIVO (UVP_LIVING_WORLD) — Pacote V
-  // ---------------------------------------------------------------------------
+  // --------
   // Dono das partes do mundo que andam sozinhas: tempo e mar (frentes por região, funções puras do
   // módulo 02), e, nas etapas seguintes, facções com agenda, economia, boatos, recompensas, jornal,
   // metas e rotinas de NPC. Roda dentro de advanceDays (um dia por vez, na mesma transação) e é
@@ -11419,9 +11773,9 @@
    * @param {number} day dia que acabou de começar
    * @param {object|null} tx transação de advanceDays
    */
-  // ---------------------------------------------------------------------------
+  // --------
   // Facções com agenda (Pacote V, etapa 2; faccoes-e-bandos.md, seções 11.5 a 14)
-  // ---------------------------------------------------------------------------
+  // --------
   // Donos: state.factions (relógio, calor e passo de cada facção, com a ficha FACTION_SHEETS);
   // state.otherCrews e state.supernovaCrews (bandos, pela CREW_AGENDA); state.shichibukai e
   // state.yonkou (assentos, que só mudam por marco ou movimento); state.enginesV6.living (relações,
@@ -12295,9 +12649,9 @@
     return blockadesActive(day).filter(b => set.has(b.region)).length * FACTION_TUNING.blockade.extraVoyageDays;
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // Consequências, recompensa e jornal (Pacote V, etapa 4; jornal-e-cartazes.md e faccoes-e-bandos.md, 13)
-  // ---------------------------------------------------------------------------
+  // --------
   // Donos: state.morgansNews (lista única de notícias: só publishNews escreve, só deliverEdition entrega);
   // enginesV6.living (atos do bando, efeitos que esperam a facção saber, cartazes BNT, nota do bando com
   // cada facção, registro de edições). meta.totalBounty e worldSim.headlines são leituras
@@ -12638,9 +12992,14 @@
   function applyFeat(deed, steps, day, tx) {
     const L = ensureLiving();
     const a = arc1State();
-    if (a && a.status !== 'concluido') { L.pendingFeats += steps; return { held: true }; }
-    L.publicFeats += 1;
-    L.featKinds[deed.kind] = (Number(L.featKinds[deed.kind]) || 0) + 1;
+    const worth = WITNESS_RULES.poster[deed.watch] || 1;
+    // Sem quem conte, não há rosto para pôr no primeiro cartaz.
+    if ((a && a.status !== 'concluido') || (worth < 1 && !captainPoster(L))) { L.pendingFeats += steps; return { held: true }; }
+    if (worth >= 1) {
+      L.publicFeats += 1;
+      L.featKinds[deed.kind] = (Number(L.featKinds[deed.kind]) || 0) + 1;
+    }
+    const pace = worth === 1 ? null : (val, rank, roll) => floorBounty(val + (playerBountyAfterFeat(val, rank, roll) - val) * worth);
     const rnd = npcRng('cartaz|' + livingSeed() + '|' + deed.id);
     const rank = posterRankFor(deed);
     const base = { code: deed.code, region: deed.region, island: deed.island, rank: deed.rank, aboutPlayer: true, day };
@@ -12656,7 +13015,7 @@
       cp = issuePoster('crew:capitao', captainDisplayName(), val, rank, deed.region, day, tx);
       out.issued.push(cp.id);
       publishNews(Object.assign({}, base, { tipo: 'primeiro-cartaz', valor: cp.valor, cartazes: [cp.id], envolvidos: ['crew:capitao'], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island) }));
-    } else if (raisePoster(cp, steps, rank, rnd, day, capCeiling, tx)) {
+    } else if (raisePoster(cp, steps, rank, rnd, day, capCeiling, tx, pace)) {
       out.raised.push(cp.id);
       publishNews(Object.assign({}, base, { tipo: 'recompensa-sobe', valor: cp.valor, cartazes: [cp.id], envolvidos: ['crew:capitao'], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island) }));
     }
@@ -12673,7 +13032,7 @@
           out.issued.push(np.id);
           publishNews(Object.assign({}, base, { tipo: 'membro-em-destaque', valor: np.valor, cartazes: [np.id], envolvidos: [alvo], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island, { membro: member.name }) }));
         }
-      } else if (raisePoster(mp, steps, rank, rnd, day, ceiling, tx)) out.raised.push(mp.id);
+      } else if (raisePoster(mp, steps, rank, rnd, day, ceiling, tx, pace)) out.raised.push(mp.id);
     }
     // Alcunha do jornal pelo tipo de feito mais repetido (3 feitos públicos).
     if (!cp.alcunha && L.publicFeats >= DEED_TUNING.nicknameAtFeats) {
@@ -12696,7 +13055,8 @@
     arcsOnDeed(deed, def);
     // O Governo descobriu que o Corsário avisou quem devia caçar.
     if (deed.kind === 'avisar-procurado' && warlordSlice().status === 'pacto') breakWarlordPact('mentira', day, tx);
-    if (!def.discreto) {
+    const quiet = deed.watch === 0;
+    if (!def.discreto && !quiet) {
       if (def.povo && deed.code) {
         const soc = logSocialEvent({ kind: def.povo > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: deed.code, witnessed: true, weight: def.povo, note: deed.verdade });
         if (soc && soc.ok) propagateRumor(soc.record.id);
@@ -12713,7 +13073,7 @@
     });
     if (def.feat > 0) L.deedEffects.push({ deedId: deed.id, type: 'feat', steps: def.feat * DEED_TUNING.stepsPerFeat, dueDay: day + factionLearnDelay('fac-mar', deed.region) });
     if (def.econ && deed.code && islandByCode(deed.code)) applyEventShock(deed.code, def.econ, severityFromRank(deed.rank), deed.verdade);
-    if (def.tipo) {
+    if (def.tipo && !quiet) {
       const fields = playerNewsFields(deed.region, deed.island, { oficial: deed.oficial, numero: deed.numero, membro: deed.memberName });
       const base = { tipo: def.tipo, code: deed.code, region: deed.region, island: deed.island, rank: deed.rank, aboutPlayer: true, verdade: deed.verdade, fields, envolvidos: ['crew:capitao'] };
       if (def.marineDefeat) {
@@ -12750,6 +13110,8 @@
       oficial: p.oficial || null, numero: p.numero || null, memberId: member ? member.id : null, memberName: member ? member.name : null,
       verdade: p.verdade ? String(p.verdade) : cap(fillNewsTemplate(def.verdade, fields)), news: [], proof: p.witnessed === false && p.proof ? String(p.proof) : null
     };
+    // Quanta gente viu (WITNESS_RULES): pesa no cartaz e no que corre de boca em boca.
+    if (p.watch !== undefined) deed.watch = p.watch;
     L.deeds.unshift(deed);
     if (L.deeds.length > 80) L.deeds.length = 80;
     if (deed.witnessed) deedBecomesKnown(deed, tx);
@@ -12857,10 +13219,11 @@
     const atSea = Boolean(v && v.voyage && v.voyage.active);
     // Quem cai e sobrevive conta, e marinheiro de mercante também. Morte no mar aberto, sem ninguém por perto, fica
     // guardada: só vira culpa se sobrou prova.
-    const witnessed = p.witnessed !== undefined ? Boolean(p.witnessed) : !(p.lethal && atSea) || raidWith(defId);
+    const watch = watchOf(defId);
+    const witnessed = p.witnessed !== undefined ? Boolean(p.witnessed) : !(p.lethal && atSea) || raidWith(defId) || watch > 0;
     const rnd = npcRng('prova-no-mar|' + livingSeed() + '|' + defId + '|' + livingDay());
     const proof = !witnessed && rnd() * 100 < DEED_DISCOVERY.seaProofPct ? pickOne(DEED_DISCOVERY.seaProofs, rnd) : null;
-    return recordDeedBody({ kind, rank: defRank, oficial: who.name, witnessed, proof, key: String(defId).toUpperCase(), memberId: p.memberId || null }, tx);
+    return recordDeedBody({ kind, rank: defRank, oficial: who.name, witnessed, proof, key: String(defId).toUpperCase(), memberId: p.memberId || null, watch }, tx);
   }
 
   /** Visão do jornal e dos cartazes para painel e narrador (etapa 6). */
@@ -12880,9 +13243,9 @@
     };
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // O jogador no meio do mundo vivo (Pacote V, etapa 6; faccoes-e-bandos 14.3 e 14.5)
-  // ---------------------------------------------------------------------------
+  // --------
 
   /** Ator (facção ou bando) pelo id, no formato que stepActor usa. */
   function actorById(id) {
@@ -13053,6 +13416,7 @@
       const reward = prisonerReward({ bounty: pr.bounty || (known && known.bounty), rank: pr.rank || (known && known.rank), civil: Boolean(known && known.kind === 'civil') });
       if (!reward) return { ok: false, msg: pr.name + ' não tem cartaz: a Marinha não paga por quem não é procurado.' };
       list.splice(idx, 1);
+      if (known) rivalLeft(known.id, 'entregou');
       state.meta.berries = (Number(state.meta.berries) || 0) + reward;
       safeLedger('RECOMPENSA', pr.name + ' entregue à Marinha: +' + formatBerries(reward) + '.');
       const deed = recordDeedBody({ kind: 'entregar-procurado', oficial: pr.name, key: String(pr.id), rank: pr.rank || (known && known.rank) || 'E' }, tx);
@@ -13391,10 +13755,10 @@
     return { weather, factions, cultures, auctionsSold, crews600, arcs, deeds, edition };
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // CONSEQUÊNCIAS (ADR 0021): dívida, inimigo por palavra quebrada, saque no mar, prisão, perda do navio e luto.
   // Estado em enginesV6.living: collect, grudges, raid, alarm, prison, lostShip, bigDefeatDay, fallen, mourning.
-  // ---------------------------------------------------------------------------
+  // --------
 
   /** Cria um lutador para esta história e põe o ofício dele. null = ninguém aparece neste lugar. */
   function hireFighter(salt, ranks, role, extra) {

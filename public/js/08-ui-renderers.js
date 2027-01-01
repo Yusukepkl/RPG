@@ -333,7 +333,8 @@ function fightOrdersHtml(f, live) {
       <div class="flex flex-wrap gap-1.5">${btn('casco', 'Casco')}${btn('velas', 'Velas')}${btn('canhoes', 'Canhões')}</div>
     </div>` : '';
   const duel = ask.why ? '' : `<div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-300">${btn('duelo', 'Propor um duelo')}<span id="cena-luta-duelo">Força ${ask.force} de ${COMBAT_ROUND.needs}: ${ask.ok ? 'vai aceitar' : 'vai recusar'}.</span></div>`;
-  return seaHtml + duel;
+  const eyes = live.crowd === undefined ? '' : `<p id="cena-luta-olhares" class="text-xs text-slate-300">Quem olha: ${esc(WITNESS_RULES.labels[live.crowd])}.</p>`;
+  return eyes + seaHtml + duel;
 }
 
 /** O capitão responde ao golpe anunciado, manda nos canhões ou propõe o duelo: é a vez dele na rodada, como qualquer outra escolha. */

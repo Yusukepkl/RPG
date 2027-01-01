@@ -1,14 +1,14 @@
 // === UVP MODULE 01: ESTADO, CATÁLOGOS DE MUNDO, PERSISTÊNCIA & CAMPANHA LONGA ===
-// =========================================================================
+// ========
 // UMA VIDA DE PIRATA — MUNDO VIVO AUTÔNOMO (CAMPANHA DO 0, MULTICULTURAS)
 // Todas as fantasias (Naruto, Jujutsu, Black Clover, X-Men, Marvel/DC...)
 // são ILHAS E CULTURAS deste mesmo mundo One Piece (zero multiverso).
-// =========================================================================
-// -------------------------------------------------------------------------
+// ========
+// --------
 // CÓDEX ÚNICO: toda a lore do jogo (ilhas, personagens, itens, poderes, bestiário, mistérios,
 // facções, tripulações, eras e glossário) vem de docs/lore/codex, gerado em
 // public/js/00-codex-dados.js (npm run codex). O código guarda só regras e números.
-// -------------------------------------------------------------------------
+// --------
 /**
  * Pacotes do códex que não entram na abertura (scripts/codex/gerar-codex-json.mjs, PACOTES).
  * - mundo: texto longo das ilhas e dos bandos. Chega sozinho logo depois da primeira tela; toque dado antes espera.
@@ -2021,9 +2021,9 @@ function nextUniqueVoice(profileHint) {
   return found || { actor: `Dublador Único #${used.size + 1}`, timbre: 'Voz exclusiva reservada' };
 }
 
-// =========================================================================
+// ========
 // AUTONOMOUS LIVING WORLD ENGINE (runs with OR without the player!)
-// =========================================================================
+// ========
 
 const SEA_ECONOMY_MULTIPLIERS = {
   'Mar do Leste': 1.0,
