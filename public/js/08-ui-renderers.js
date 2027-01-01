@@ -398,6 +398,43 @@ function sendFightOrder(cmd) {
   });
 }
 
+/**
+ * O menu de golpes (ADR 0037): todos os golpes que o capitão aprendeu, por galho, com fôlego, acerto, elemento e efeito; a barra do
+ * especial e como cada ponta está (status e atributos). Sem limite de quantidade: cada galho dobra para caber no celular.
+ */
+function fightMovesHtml(f, live) {
+  if (!live || !f.active) return '';
+  const menu = window.UVP_COMBAT_RESOLVER.moveMenu(live.foeId);
+  const v = menu.view;
+  const sideText = (s) => s.fx.map(x => `${x.label} (${x.left})`).concat(s.st.map(x => `${x.label} ${x.step > 0 ? '+' : '−'}${Math.abs(x.step)}`)).join(', ');
+  const who = [[state.meta.captainName || 'Capitão', v.cap], [f.enemy, v.foe]].filter(x => sideText(x[1])).map(x => `<p class="text-xs text-slate-300"><strong class="text-slate-100">${esc(x[0])}:</strong> ${esc(sideText(x[1]))}</p>`).join('');
+  const pct = Math.round(v.gauge / Math.max(1, v.gaugeMax) * 100);
+  const gauge = `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-amber-200">Especial</strong><span class="tabular-nums text-slate-300">${v.gauge}/${v.gaugeMax}</span></div>
+    <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Barra do golpe especial" aria-valuemin="0" aria-valuemax="${v.gaugeMax}" aria-valuenow="${v.gauge}"><div class="h-full bg-amber-500" style="width:${pct}%"></div></div></div>`;
+  const detail = (m) => [`fôlego ${m.cost}`, m.acc === null ? '' : m.grazes ? `acerto ${m.acc}, vai roçar` : `acerto ${m.acc}`,
+    m.element ? ELEMENT_TABLE[m.element].label + (m.edge > 1 ? ', fere mais' : m.edge < 1 ? ', fere menos' : '') : '', m.status || '', m.stat || '', m.overexert ? 'passa do limite' : ''].filter(Boolean).join(' · ');
+  const btn = (m) => `<button type="button" data-fight-move="${esc(m.id)}" data-fight-tech="${m.tech ? '1' : ''}" data-fight-over="${m.overexert ? '1' : ''}" ${m.ready ? '' : 'disabled'} title="${esc(m.why || m.note || '')}"
+    class="${DESK_BTN} text-left bg-sky-500/20 border-sky-400/40 text-sky-200${m.ready ? '' : ' opacity-50'}"><strong class="block">${esc(m.name)}</strong><span class="block text-slate-300">${esc(m.ready ? detail(m) : m.why)}</span></button>`;
+  const groups = menu.groups.map((g, i) => `<details class="uvp-fold text-xs"${i === 0 ? ' open' : ''}><summary><span class="text-slate-100 font-semibold">${esc(g.label)} (${g.moves.length})</span></summary>
+    <div class="flex flex-wrap gap-1.5 pt-1">${g.moves.map(btn).join('')}</div></details>`).join('');
+  return `<div id="cena-luta-golpes" class="space-y-1.5">${gauge}${who}${groups}</div>`;
+}
+
+/** O capitão usa um golpe do menu: é a vez dele na rodada, pela mesma ação de golpe da lista de escolhas. */
+function sendFightMove(id, tech, over) {
+  const live = state.enginesV6.combat.fight;
+  const shown = state.currentScene;
+  if (!live || !shown) return;
+  const foe = (shown.combatState && shown.combatState.enemy) || 'o inimigo';
+  const num = state.meta.sceneNumber;
+  const all = window.UVP_COMBAT_RESOLVER.moveMenu(live.foeId).groups.flatMap(g => g.moves);
+  const m = all.find(x => x.id === id);
+  if (!m || !m.ready) return;
+  const cap = state.meta.captainName || 'O capitão';
+  const engineAction = Object.assign({ type: 'combat', defenderId: live.foeId, defenderName: foe, techniqueId: 'TEC-001' }, tech ? { powerTechniqueId: id, overexert: Boolean(over) } : { moveId: id });
+  playAndShowScene(`Usar ${m.name} em ${foe}`, `${cap} escolhe o momento e usa ${m.name}.`, { engineAction, expectedSceneNumber: num, idempotencyKey: 'ui-move-' + num + '-' + id });
+}
+
 /** Placar da luta: a vida dos dois lados, o que a última troca tirou de cada um e o que pesa na próxima (fightDetailsHtml). */
 function fightCardHtml(f) {
   const bar = (name, hp, max, lost, color) => {
@@ -419,6 +456,7 @@ function fightCardHtml(f) {
     ${chiefHtml(f, live)}
     ${fightDetailsHtml(f)}
     ${fightOrdersHtml(f, live)}
+    ${fightMovesHtml(f, live)}
   </div>`;
 }
 
@@ -1014,6 +1052,7 @@ function renderJogar() {
     btn.addEventListener('click', () => playOption(btn.dataset.opt, btn));
   });
   el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
+  el.querySelectorAll('[data-fight-move]').forEach(b => b.addEventListener('click', () => sendFightMove(b.dataset.fightMove, b.dataset.fightTech === '1', b.dataset.fightOver === '1')));
   document.getElementById('btn-submit-free-move').onclick = () => {
     const input = document.getElementById('free-move-input');
     const move = window.UVP_NARRATIVE_ENGINE.readFreeMove(input.value);
