@@ -55,7 +55,7 @@
   const _cache = {
     npcsLen: -1, npcById: {}, facLen: -1, facById: {}, trpLen: -1, trpById: {},
     marLen: -1, marById: {}, evLen: -1, evById: {}, mysLen: -1, mysById: {},
-    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}
+    itmLen: -1, itmById: {}, bstLen: -1, bstById: {}, tecLen: -1, tecById: {}, espLen: -1, espById: {}, sagLen: -1, sagById: {}, bndLen: -1, bndById: {}, crtLen: -1, crtById: {}
   };
 
   function indexOf(colName, lenKey, mapKey) {
@@ -908,6 +908,110 @@
     };
   }
 
+  // 9. Moldes de saga (CODEX_MOLDES_SAGA, pacote mundo), para o diretor da 0.22.0. Só leitura.
+
+  function copiaMolde(m) {
+    return m ? Object.assign({}, m, { stages: (m.stages || []).slice(), links: (m.links || []).slice() }) : null;
+  }
+
+  function sagaTemplateById(id) {
+    const key = String(id || '').trim().toUpperCase();
+    if (!key) return null;
+    const { map } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
+    return copiaMolde(map[key] || null);
+  }
+
+  /** filtro: {cultura, mar, gatilho, geral}; geral: true junta os moldes gerais aos da cultura. */
+  function sagaTemplates(filtro) {
+    const f = filtro || {};
+    const { list } = indexOf('CODEX_MOLDES_SAGA', 'sagLen', 'sagById');
+    const cult = norm(f.cultura);
+    const mar = norm(f.mar);
+    const gat = norm(f.gatilho);
+    return list.filter(m => {
+      if (!m) return false;
+      if (cult) {
+        const daCultura = norm(m.culture).startsWith(cult);
+        if (!daCultura && !(f.geral && m.kind === 'geral')) return false;
+      }
+      if (mar && norm(m.sea) !== mar) return false;
+      if (gat && norm(m.trigger) !== gat) return false;
+      return true;
+    }).map(copiaMolde);
+  }
+
+  // 10. Bando (CODEX_BANDO, pacote mundo): sonhos, passados e falas por classe. {n} = quem fala. Só leitura.
+
+  const MOMENTOS_DE_CLASSE = Object.freeze({
+    chegada: 'chegada ao porto', antesLuta: 'antes da luta', depoisLuta: 'depois da luta', ferido: 'ferido',
+    avariado: 'navio avariado', fome: 'fome', festa: 'festa', despedida: 'despedida',
+    ordemArriscada: 'ordem arriscada', confiancaBaixa: 'confianca baixa'
+  });
+
+  function bandoDe(kind) {
+    return indexOf('CODEX_BANDO', 'bndLen', 'bndById').list.filter(x => x && x.kind === kind);
+  }
+
+  /** Falas de um sonho (fogueira, ajuda, fins). Hoje as falas servem a toda cultura. */
+  function crewDreamLines(dreamId, cultura) {
+    const id = norm(dreamId);
+    const s = bandoDe('sonho').find(x => norm(x.dream) === id);
+    if (!s) return null;
+    return { dream: s.dream, of: s.of, label: s.label, culture: cultura || null, fire: s.fire.slice(), help: s.help.slice(), end: Object.assign({}, s.end) };
+  }
+
+  /** Passados de uma cultura, ou todos: três partes e um custo. */
+  function crewBackstories(cultura) {
+    const c = norm(cultura);
+    return bandoDe('passado')
+      .filter(p => !c || norm(p.culture).startsWith(c))
+      .map(p => ({ id: p.id, culture: p.culture, label: p.label, parts: p.parts.slice(), cost: p.cost }));
+  }
+
+  /** Falas de uma classe; com momento (chave ou nome), só a dele. */
+  function crewClassLines(classId, momento) {
+    const c = bandoDe('classe').find(x => norm(x.classId) === norm(classId));
+    if (!c) return null;
+    if (momento == null || momento === '') return Object.assign({}, c.lines);
+    const m = norm(momento);
+    const key = Object.keys(MOMENTOS_DE_CLASSE).find(k => norm(k) === m || MOMENTOS_DE_CLASSE[k] === m);
+    return key ? c.lines[key] || null : null;
+  }
+
+  // 11. Cartas do narrador (CODEX_CARTAS_NARRADOR, pacote lore), para o pedido da 0.23.0. Só leitura.
+
+  const MAX_CARTAS = 8;
+
+  /** Até 8 cartas, na ordem ilha, pessoas, facções (id ou nome), cultura (nome ou slug), mar. */
+  function narratorCardsFor(cena) {
+    const c = cena || {};
+    const { list, map } = indexOf('CODEX_CARTAS_NARRADOR', 'crtLen', 'crtById');
+    const out = [];
+    const seen = new Set();
+    const push = (card) => {
+      if (!card || seen.has(card.id) || out.length >= MAX_CARTAS) return;
+      seen.add(card.id);
+      out.push({ id: card.id, kind: card.kind, ref: card.ref, text: card.text });
+    };
+    const porId = (kind, ref) => map[('CARTA-' + kind + '-' + String(ref || '').trim()).toUpperCase()] || null;
+    const lista = (v) => (Array.isArray(v) ? v : (v ? [v] : []));
+    if (c.ilha) push(porId('ilha', c.ilha));
+    lista(c.pessoas).forEach(id => push(porId('pessoa', id)));
+    lista(c.faccoes).forEach(f => {
+      const card = porId('faccao', f) || (function () {
+        const fac = indexOf('CODEX_FACCOES', 'facLen', 'facById').list.find(x => x && norm(x.name) === norm(f));
+        return fac ? porId('faccao', fac.id) : null;
+      })();
+      push(card);
+    });
+    if (c.cultura) {
+      const alvo = norm(c.cultura);
+      push(list.find(x => x && x.kind === 'cultura' && (norm(x.ref) === alvo || (x.name && alvo.startsWith(norm(x.name))))));
+    }
+    if (c.mar) push(list.find(x => x && x.kind === 'mar' && norm(x.ref) === norm(c.mar)));
+    return out;
+  }
+
   function stats() {
     return {
       npcs: colecao('CODEX_NPCS').length,
@@ -919,7 +1023,10 @@
       items: colecao('CODEX_ITENS').length,
       creatures: colecao('CODEX_CRIATURAS').length,
       techniques: colecao('CODEX_TECNICAS').length,
-      specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length
+      specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length,
+      sagaTemplates: colecao('CODEX_MOLDES_SAGA').length,
+      crewLore: colecao('CODEX_BANDO').length,
+      narratorCards: colecao('CODEX_CARTAS_NARRADOR').length
     };
   }
 
@@ -968,6 +1075,15 @@
     cultureRuleBySystem,
     listSpecialRules,
     evaluateBearerRules,
-    evaluateCombatSpecialRules
+    evaluateCombatSpecialRules,
+    // Moldes de saga (campanha sem fim)
+    sagaTemplates,
+    sagaTemplateById,
+    // Bando: sonhos, passados e falas por classe
+    crewDreamLines,
+    crewBackstories,
+    crewClassLines,
+    // Cartas do narrador
+    narratorCardsFor
   });
 })();
