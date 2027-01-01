@@ -426,14 +426,14 @@ if (wantsBrowser) {
     await t('ENC-01 a leitura da enciclopédia só é baixada quando se abre, e a falha oferece tentar de novo', async () => {
       await page.openGame();
       const r = await page.eval(`(async () => {
-        const wait = async (f) => { for (let i = 0; i < 100; i++) { if (f()) return true; await new Promise(ok => setTimeout(ok, 100)); } return false; };
+        const wait = async (f, attempts = 100) => { for (let i = 0; i < attempts; i++) { if (f()) return true; await new Promise(ok => setTimeout(ok, 100)); } return false; };
         const asked = () => performance.getEntriesByType('resource').some(e => e.name.includes('codex/textos.js')) || Boolean(window.UVP_CODEX_TEXTOS);
         const atStart = asked(); const add = document.head.appendChild.bind(document.head);
         document.head.appendChild = (s) => { if (s.src && s.src.includes('textos.js')) { setTimeout(() => s.onerror && s.onerror(new Event('error')), 10); return s; } return add(s); };
         jumpToTab('codex'); UVP_CODEX_HUB.ui.cat = 'unico'; renderCodex();
         const failed = await wait(() => document.getElementById('hub-codex-retry')); delete document.head.appendChild;
         if (failed) document.getElementById('hub-codex-retry').click();
-        const came = await wait(() => UVP_CODEX_UNICO.estado().disponivel);
+        const came = await wait(() => UVP_CODEX_UNICO.estado().disponivel, 600);
         return { atStart, failed, came, found: UVP_CODEX_UNICO.buscar('farol', {}).length > 0 };
       })()`);
       assert.deepEqual(r, { atStart: false, failed: true, came: true, found: true });

@@ -7,6 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 const ONLY = (process.env.PC_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -49,20 +50,7 @@ function boot() {
 }
 const run = (sb, code) => JSON.parse(JSON.stringify(vm.runInContext(`(() => { const H = window.PC; ${code} })()`, sb)) ?? 'null');
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  try {
-    fn();
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 24).join('\n') : e);
-  }
-}
+const { t, finish } = createSequentialTestRunner({ filters: ONLY, stackLines: 24 });
 
 // ---- 1. Dados ----
 
@@ -374,5 +362,6 @@ t('PC-21: curar com o próprio poder adianta o ferimento e gasta energia; sem fe
   assert.deepEqual(r, { none: null, ok: true, less: true, spent: true });
 });
 
+const { passed, total } = await finish();
 console.log(`\nPoder por cultura: ${passed}/${total} testes passaram.`);
 process.exit(passed === total ? 0 : 1);

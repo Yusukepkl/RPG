@@ -2,12 +2,13 @@
  * Rotas da API do jogo (voz e narrador), separadas do servidor
  * para rodarem também como função na Vercel (api/index.ts).
  */
-import express, { type Express } from 'express';
+import express, { type Express, type RequestHandler } from 'express';
 import text2wav from 'text2wav';
 import {
   dailyLimit,
   generateAiNarration,
   isNarrationOn,
+  logLocalDailyFallback,
   narrationModel,
   takeDailyLocal,
   utcDay,
@@ -24,7 +25,15 @@ export function makeDailyTaker(env: NodeJS.ProcessEnv, fetchImpl: typeof fetch =
     if (limit <= 0) return false;
     const url = String(env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
     const key = String(env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
-    if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url) || key.length < 20) return takeDailyLocal(limit);
+    if (!url || !key) {
+      const missing = [!url && 'SUPABASE_URL', !key && 'SUPABASE_SERVICE_ROLE_KEY'].filter(Boolean).join(', ');
+      logLocalDailyFallback(`Supabase sem configuração: ${missing} ausente(s)`);
+      return takeDailyLocal(limit);
+    }
+    if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url) || key.length < 20) {
+      logLocalDailyFallback('configuração do Supabase inválida');
+      return takeDailyLocal(limit);
+    }
     try {
       const resp = await fetchImpl(`${url}/rest/v1/rpc/narracao_tirar`, {
         method: 'POST',
@@ -42,6 +51,8 @@ export function makeDailyTaker(env: NodeJS.ProcessEnv, fetchImpl: typeof fetch =
 
 const MAX_CACHE_ENTRIES = 160;
 const MAX_TEXT_LENGTH = 800;
+const TTS_RATE_WINDOW_MS = 60_000;
+const TTS_RATE_MAX_REQUESTS = 20;
 
 const ALLOWED_VARIANTS = new Set([
   'pt-br',
@@ -100,6 +111,42 @@ function setCachedWav(key: string, buf: Buffer): void {
   }
 }
 
+function createTtsRateLimit(): RequestHandler {
+  const buckets = new Map<string, { count: number; resetAt: number }>();
+  let requestCount = 0;
+
+  return (req, res, next) => {
+    const now = Date.now();
+    const ip = req.ip || req.socket.remoteAddress || 'local';
+    let bucket = buckets.get(ip);
+
+    if (!bucket || bucket.resetAt <= now) {
+      bucket = { count: 0, resetAt: now + TTS_RATE_WINDOW_MS };
+      buckets.set(ip, bucket);
+    }
+
+    if (bucket.count >= TTS_RATE_MAX_REQUESTS) {
+      const retryAfter = Math.max(1, Math.ceil((bucket.resetAt - now) / 1000));
+      res.setHeader('Retry-After', String(retryAfter));
+      res.status(429).json({ ok: false, error: 'Limite de síntese de voz excedido.' });
+      return;
+    }
+
+    bucket.count += 1;
+    requestCount += 1;
+    if (requestCount % 256 === 0) {
+      for (const [key, value] of buckets) {
+        if (value.resetAt <= now) buckets.delete(key);
+      }
+    }
+    if (buckets.size > 4096) {
+      const oldestKey = buckets.keys().next().value;
+      if (oldestKey !== undefined) buckets.delete(oldestKey);
+    }
+    next();
+  };
+}
+
 async function synthesizeWav(input: {
   text: unknown;
   variant: unknown;
@@ -149,7 +196,9 @@ async function synthesizeWav(input: {
 
 /** Rotas /api do jogo. O servidor local e a função da Vercel usam as mesmas. */
 export function createApiApp(app: Express = express()): Express {
+  app.set('trust proxy', 1);
   app.use(express.json({ limit: '128kb' }));
+  const ttsRateLimit = createTtsRateLimit();
 
   app.get('/api/tts/status', (_req, res) => {
     res.json({
@@ -163,7 +212,7 @@ export function createApiApp(app: Express = express()): Express {
     });
   });
 
-  app.post('/api/tts', async (req, res) => {
+  app.post('/api/tts', ttsRateLimit, async (req, res) => {
     try {
       const result = await synthesizeWav({
         text: req.body?.text,
@@ -184,7 +233,7 @@ export function createApiApp(app: Express = express()): Express {
     }
   });
 
-  app.get('/api/tts', async (req, res) => {
+  app.get('/api/tts', ttsRateLimit, async (req, res) => {
     try {
       const result = await synthesizeWav({
         text: req.query.text,

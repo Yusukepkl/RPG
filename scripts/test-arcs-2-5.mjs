@@ -7,6 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 import { installTxWriteGuard, summarizeWrites } from './lib/tx-write-guard.mjs';
 
@@ -20,20 +21,7 @@ function boot() {
 }
 const run = (sb, code) => JSON.parse(JSON.stringify(vm.runInContext(code, sb)) ?? 'null');
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  try {
-    fn();
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 12).join('\n') : e);
-  }
-}
+const { t, finish } = createSequentialTestRunner({ filters: ONLY, stackLines: 12 });
 
 t('COD-01: sem entradas da partida, o códex continua como antes', () => {
   const r = run(boot(), `(() => {
@@ -714,5 +702,6 @@ t('ARCS-34: telas: cartão do arco, Pior Geração e viagem pelo nome do porto',
   assert.doesNotMatch(r.sea, /rua do mercado|direção de o /);
 });
 
+const { passed, total } = await finish();
 console.log(`\n=== PACOTE A5 (ARCOS 2 A 5): ${passed}/${total} PASSARAM ===`);
 process.exit(passed === total && total > 0 ? 0 : 1);

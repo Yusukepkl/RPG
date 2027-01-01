@@ -7,6 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 import { installTxWriteGuard, summarizeWrites } from './lib/tx-write-guard.mjs';
 
@@ -41,20 +42,7 @@ function boot() {
 }
 const run = (sb, code) => JSON.parse(JSON.stringify(vm.runInContext(`(() => {${code}})()`, sb)) ?? 'null');
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  try {
-    fn();
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 14).join('\n') : e);
-  }
-}
+const { t, finish } = createSequentialTestRunner({ filters: ONLY, stackLines: 14 });
 
 // ---- 1. Dados e contas puras ----
 
@@ -409,5 +397,6 @@ t('CU-27: ato e passo do dia escrevem só dentro de transação, e ato que falha
   assert.equal(f.ok, false); assert.ok(f.msg); assert.equal(f.same, true);
 });
 
+const { passed, total } = await finish();
 console.log(`\nCulturas na história: ${passed}/${total} testes passaram.`);
 process.exit(passed === total ? 0 : 1);

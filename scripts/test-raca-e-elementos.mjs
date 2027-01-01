@@ -10,6 +10,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 import { FIGHT_SETUP } from './lib/fight-driver.mjs';
 import { openRealBrowser } from './lib/real-browser.mjs';
@@ -28,20 +29,7 @@ function run(code, start) {
   return JSON.parse(JSON.stringify(vm.runInContext(`(() => { const mean = (l) => l.reduce((s, n) => s + n, 0) / Math.max(1, l.length); const F = UVP_COMBAT_RESOLVER; const dealt = (o) => (o.result ? Number(o.result.totalDamage) || 0 : 0); const taken = (o) => (o.reply ? Number(o.reply.totalDamage) || 0 : 0); ${code} })()`, r.sandbox)) ?? 'null');
 }
 
-let passed = 0;
-let total = 0;
-async function t(name, fn) {
-  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
-  total += 1;
-  try {
-    await fn();
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 12).join('\n') : e);
-  }
-}
+const { t, finish } = createSequentialTestRunner({ filters: ONLY, stackLines: 12 });
 
 await t('RE-01 raças: todas as das culturas do códex, cada uma com corpo, uma vantagem e uma desvantagem', () => {
   const r = run(`return RACES.map(x => ({ id: x.id, name: x.name, culture: x.culture, look: x.look, good: x.good, bad: x.bad, body: x.body, world: x.world, lines: x.lines, rules: x.rules, neutral: x.neutral }));`);
@@ -337,5 +325,6 @@ await t('RE-N02 no celular: observar mostra o elemento e a tabela, e a técnica 
   await shoot('04-luta-golpe', `document.getElementById('cena-atual')`);
 }));
 
+const { passed, total } = await finish();
 console.log(`\n${passed}/${total} testes de raça e elementos passaram.`);
 process.exit(passed === total ? 0 : 1);

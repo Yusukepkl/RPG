@@ -9,6 +9,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { createSequentialTestRunner } from './lib/sequential-test-runner.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 
@@ -69,19 +70,7 @@ const PLAY = `(function play(input, budget, rivalPolicy) {
   };
 })`;
 
-let passed = 0;
-let total = 0;
-function t(name, fn) {
-  total += 1;
-  try {
-    fn();
-    passed += 1;
-    console.log('PASS:', name);
-  } catch (e) {
-    console.log('FAIL:', name);
-    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 5).join('\n') : e);
-  }
-}
+const { t, finish } = createSequentialTestRunner({ stackLines: 5 });
 
 t('ARC-01: maré pelo relógio (cheia às 6h do dia 1, janela de 90 min, próxima cheia calculada)', () => {
   const sb = boot();
@@ -392,5 +381,6 @@ t('ARC-11: classe na criação é obrigatória e Combatente exige subclasse', ()
   assert.equal(r.classes, 11);
 });
 
+const { passed, total } = await finish();
 console.log(`\n=== PACOTE A1 (ARCO 1): ${passed}/${total} PASSARAM ===`);
 process.exit(passed === total ? 0 : 1);

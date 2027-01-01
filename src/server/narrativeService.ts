@@ -123,6 +123,13 @@ export function utcDay(now = Date.now()): string {
 }
 
 const dailyCount = { day: '', used: 0 };
+let loggedLocalDailyFallback = false;
+
+export function logLocalDailyFallback(reason: string): void {
+  if (loggedLocalDailyFallback) return;
+  loggedLocalDailyFallback = true;
+  console.warn(`[narrative] ${reason}; usando contador diário local em memória (takeDailyLocal).`);
+}
 
 /**
  * Conta do dia neste servidor. Tira uma narração do saldo, ou responde false quando acabou.
