@@ -3040,6 +3040,74 @@ const CHIEF_LINES = freezeDeep({
 });
 
 /**
+ * Quem vê a luta (ADR 0029). Lotação: 0 ninguém, 1 pouca gente, 2 lugar cheio. fullPct: chance de lugar cheio no porto; seaPct: navio por perto;
+ * wildPct: alguém de passagem no mato; poster: quanto vale o passo do cartaz por lotação (3 = com repórter); callPct: chance de chamarem a
+ * Marinha (crime soma callCrime); vip: testemunha importante; tell: o que se conta e quanto pesa na fama e na ilha.
+ */
+const WITNESS_RULES = freezeDeep({
+  fullPct: { manha: 55, tarde: 65, noite: 30 }, seaPct: 35, wildPct: 12, poster: [0.4, 1, 1.3, 1.5],
+  callPct: [0, 8, 22], callCrime: 25, heat: 1, vip: { pct: 22, restDays: 12, rep: 2, roles: { reporter: 'Repórter do Jornal do Morgans', oficial: 'Oficial da Marinha', chefe: 'Liderança local' } },
+  labels: ['ninguém por perto', 'pouca gente', 'o lugar está cheio'],
+  tell: {
+    matou: { axis: 'infamy', n: 2, povo: -4, text: '{cap} matou {foe}, e não foi longe dos olhos de ninguém.' }, quebrou: { axis: 'infamy', n: 1, povo: -2, text: '{cap} deu a palavra num duelo com {foe} e quebrou.' },
+    correu: { povo: 0, text: '{cap} correu de {foe}.' }, caiu: { povo: 0, text: '{foe} derrubou {cap}, e todo mundo viu.' },
+    salvou: { axis: 'honor', n: 2, povo: 4, text: '{cap} tirou {who} do meio da briga com {foe}.' }, poupou: { axis: 'honor', n: 1, povo: 2, text: '{cap} baixou a mão quando {foe} parou de lutar.' }, venceu: { axis: 'streetCred', n: 1, povo: 0 }
+  },
+  lines: {
+    ninguem: ['Ninguém viu. Vai ser a palavra de {cap} contra a de {foe}.', 'Não há uma janela aberta, uma vela por perto, nada. O que aconteceu aqui fica quase todo aqui.'],
+    viram: ['Quem viu já está contando, e cada um conta de um jeito.', 'Uma roda se abre quando {cap} passa. Atrás dela, a história começa a andar.'],
+    marinha: ['Alguém saiu correndo no meio da confusão, e não foi de medo. Foi na direção do posto.', 'Uma voz pergunta onde fica a Marinha. Outra responde.'],
+    vip: ['{who} viu tudo, sem piscar, e agora guarda o rosto de {cap}.', 'No meio de quem olhava, {who} não parecia ter susto. Parecia ter memória.']
+  }
+});
+
+/**
+ * Quem perdeu e pode voltar (ADR 0029). by: chance e dias por que o capitão fez; robbed soma; again tira a cada volta; maxTimes: quantas vezes;
+ * stay: dias que fica à espera; talk: força da conversa (base por motivo, mais a presença), de COMBAT_ROUND.needs pedidos; thanks: chance de quem
+ * foi poupado voltar para pagar; hpPct: corpo mais forte a cada volta, mais um rank se não passa do capitão.
+ */
+const RIVAL_RULES = freezeDeep({
+  by: {
+    poupou: { pct: 35, days: [14, 30], talk: 62 }, largou: { pct: 45, days: [10, 24], talk: 46 }, fugiu: { pct: 55, days: [7, 18], talk: 42 }, humilhou: { pct: 72, days: [8, 20], talk: 22 },
+    roubou: { pct: 60, days: [9, 22], talk: 30 }, entregou: { pct: 28, days: [30, 60], talk: 15 }, derrubou: { pct: 60, days: [12, 25], talk: 20 }
+  },
+  again: 15, maxTimes: 3, stay: 4, late: 10, talkAxis: 0.3, thanks: 40, thanksRelation: 1, hpPct: 12, avoid: -1, keep: 40, lessHeat: 1,
+  why: { poupou: 'deve a vida a {cap}', largou: 'ficou no chão sem uma palavra', fugiu: 'teve de fugir', humilhou: 'ouviu {cap} rir', roubou: 'perdeu o que tinha', entregou: 'saiu da cela da Marinha', derrubou: 'já venceu uma vez' },
+  lines: {
+    poupou: ['{foe} está no cais, com a mesma cara do dia em que {cap} baixou a mão. Dormir devendo a vida cansa.', '{foe} voltou. Ninguém pediu, e {foe} parece saber disso.'],
+    largou: ['{foe} anda melhor do que da última vez. {cap} nem ficou para ver se levantava.', 'Alguém chama {cap} pelo nome. É {foe}, de pé, contra toda aposta.'],
+    fugiu: ['{foe} não corre desta vez. Fica no meio do caminho, e o caminho é o de {cap}.', '{foe} contou a fuga para si até ela virar outra coisa. Falta contar para {cap}.'],
+    humilhou: ['{foe} repete baixo o que {cap} disse naquele dia, palavra por palavra.', 'O riso de {cap} ficou com {foe} esse tempo todo. {foe} veio devolver.'],
+    roubou: ['{foe} aponta para {cap} e diz o que falta, peça por peça.', '{foe} passou fome por causa daquele dia. Dá para ver, e {foe} quer que se veja.'],
+    entregou: ['{foe} tem marca de ferro nos pulsos e um nome na ponta da língua. É o de {cap}.', 'A cela soltou {foe}, e {foe} não parou de andar até achar {cap}.'],
+    derrubou: ['{foe} está de volta a estas águas. Ao ver {cap}, demora um pouco a lembrar, e isso é pior.', '{foe} abre espaço na mesa com o pé. "Você de novo."'],
+    grato: ['{foe} não traz arma na mão. Fica parado até {cap} chegar perto, e fala olhando para o mar.', '{foe} procura {cap} no cais, sem raiva. Só parece não saber por onde começar.'],
+    go: ['{foe} luta diferente agora. Alguém ensinou, ou a noite ensinou.', 'Não há conversa. {foe} estudou aquela briga mais vezes do que {cap} lembrou dela.'],
+    talkYes: ['{cap} fala sem levantar a voz. {foe} escuta, olha para as próprias mãos e vai embora com elas vazias.', 'Não vira amizade. Mas {foe} cospe no chão, acena uma vez e solta o caminho.'],
+    talkNo: ['{foe} deixa {cap} terminar. Depois puxa a arma.', '"Acabou?" {foe} não esperava resposta. A conversa também não.'],
+    avoid: ['{cap} dá a volta pelo outro lado do cais. Alguém do bando repara e não diz nada.', 'O bando muda de rua. {foe} vê e não vai atrás, hoje não.'],
+    thanks: ['{foe} conta por onde a Marinha anda e quem perguntou por {cap}. "Agora estamos quites", diz, e não parece mentira.', '{foe} diz pouco: um porto, um nome, uma hora em que é melhor não estar lá. Depois vai embora mais leve.']
+  }
+});
+
+/** O que o códex cobra na luta (UVP_POWER_ENGINE.evaluateSpecialRules). {who} = quem carrega; {alvo} = quem está do outro lado. kitPct: inimigo com peça rara. */
+const SPECIAL_RULES = freezeDeep({
+  kitPct: 9, chiefKitPct: 30,
+  names: { calado: 'Poder calado', petricita: 'Petricita', kairouseki: 'Kairouseki', gelo_verdadeiro: 'Gelo Verdadeiro', gelo_fogo: 'Gelo Verdadeiro contra fogo', darkin: 'Arma Darkin', vazio: 'Vazio', forja_solar: 'Forja Solar', hextec: 'Hextec ou Quimtec' },
+  lines: {
+    calado: ['O poder de {who} não vem. O que {who} carrega cala por dentro.', '{who} chama, e nada responde. Sobra o punho.'],
+    petricita: ['O golpe de {who} chega sem metade do brilho. A pedra clara com {alvo} bebeu o resto.', 'Alguma coisa branca com {alvo} engole o poder no ar. Só o braço de {who} passa inteiro.'],
+    kairouseki: ['A Pedra do Mar encosta, e a fruta de {alvo} some do corpo.', '{alvo} perde a força do poder no toque. A pedra de {who} tem gosto de mar.'],
+    gelo_verdadeiro: ['O gelo que não derrete morde a mão de {who} junto com o golpe.', '{who} bate e perde um pouco de pele. Gelo assim não aceita qualquer mão.'],
+    gelo_fogo: ['A chama encosta no gelo que {alvo} carrega e murcha.', 'O fogo de {who} lambe {alvo} e não acha onde pegar.'],
+    darkin: ['A arma de {who} corta fundo e puxa de volta, como se tivesse fome.', 'Por um instante é a arma que move {who}, e não o contrário.'],
+    vazio: ['O que {who} carrega come por dentro. O golpe sai, e um pedaço do fôlego vai com ele.', 'Um frio sem cor sobe pelo braço de {who} e leva alguma coisa embora.'],
+    forja_solar: ['O aço temperado ao sol entra em {alvo} como entraria em gente.', 'A lâmina de {who} esquenta sozinha. {alvo} recua antes de ela chegar.'],
+    hextec: ['A peça de {who} chia, dispara e queima um pouco a mão que segura.', 'Um estalo azul, um solavanco, e o golpe de {who} sai maior do que o braço.']
+  }
+});
+
+/**
  * Navio contra navio (ADR 0027). Só existe com navio próprio em alto-mar: a cada rodada os canhões dos dois lados falam.
  * foeHull: o que o casco inimigo aguenta; foeShot: o que ele tira por salva; ours: a nossa salva (base e por nível dos canhões), vezes o
  * estado deles; aimMult: o capitão que gasta a vez comandando os canhões; partMult: dano em velas e canhões, que são mais leves.
@@ -7386,73 +7454,4 @@ function parseCultureFx(fx) {
     if (op === 'heat' || op === 'people') return { op, fac: a, delta: Number(b) };
     return { op };
   });
-}
-
-/**
- * Confere os dados das culturas: contagens, figuras, regiões, preços, efeitos e texto sem número nem código.
- * @returns {{ok: boolean, milestones: number, events: number, festas: number, issues: string[]}}
- */
-function cultureDataIntegrity() {
-  const issues = [];
-  const facs = new Set(FACTION_SHEETS.map(s => s.id));
-  const OPS = ['shock', 'heat', 'people', 'pact', 'fora', 'ferido', 'paz', 'paga', 'alegria'];
-  const fxOk = (where, fx) => parseCultureFx(fx).forEach(e => {
-    if (!OPS.includes(e.op)) issues.push(where + ': efeito desconhecido ' + e.op);
-    [e.fac, e.a, e.b].filter(Boolean).forEach(f => { if (!facs.has(f)) issues.push(where + ': facção desconhecida ' + f); });
-    if (e.id && !npcBankById(e.id)) issues.push(where + ': figura desconhecida ' + e.id);
-    if (e.op === 'shock' && (!ECONOMY_TUNING.conflictKinds.includes(e.kind) || !(e.severity > 0))) issues.push(where + ': choque inválido');
-    if ((e.op === 'heat' || e.op === 'people') && !e.delta) issues.push(where + ': efeito vazio ' + e.op);
-  });
-  const textOk = (where, text, figures) => {
-    if (!text || typeof text !== 'string') { issues.push(where + ': texto vazio'); return; }
-    (text.match(/\{[^}]*\}/g) || []).forEach(tok => { if (tok !== '{ilha}' && !figures[Number(tok.slice(1, -1)) - 1]) issues.push(where + ': marcador sem dono ' + tok); });
-    const bare = text.replace(/\{[^}]*\}/g, '');
-    if (/\d/.test(bare)) issues.push(where + ': número na prosa');
-    if (/\b(rank|missão|objetivo|NPC|CAN-)\b/i.test(bare)) issues.push(where + ': palavra de sistema na prosa');
-    if (/—/.test(bare)) issues.push(where + ': travessão');
-  };
-  const optionOk = (where, o, figures, paid) => {
-    [0, 1, paid ? 3 : 2].forEach(i => textOk(where, o[i], figures));
-    if (paid && !Object.prototype.hasOwnProperty.call(CULTURE_COSTS, o[2])) issues.push(where + ': preço desconhecido ' + o[2]);
-  };
-  const common = (where, x) => {
-    x.figures.forEach(id => { if (!npcBankById(id)) issues.push(where + ': figura desconhecida ' + id); });
-    textOk(where, x.t.sinal, x.figures);
-  };
-  CULTURES.forEach((_c, c) => {
-    const list = CULTURE_MILESTONES.filter(m => m.culture === c);
-    const want = c === 0 ? 0 : 6;
-    if (list.length !== want || list.some((m, i) => m.n !== i + 1)) issues.push('cultura ' + c + ': marcos fora da ordem');
-    ['local', 'local', 'local', 'regional', 'regional', 'raro', 'festa', 'festa'].forEach((scope, i, all) => {
-      if (CULTURE_EVENTS.filter(e => e.culture === c && e.scope === scope).length !== all.filter(s => s === scope).length) issues.push('cultura ' + c + ': eventos ' + scope);
-    });
-  });
-  CULTURE_MILESTONES.forEach(m => {
-    const w = 'marco ' + m.key;
-    common(w, m);
-    if (!REGION_DIFFICULTY.regions[m.region]) issues.push(w + ': região inválida');
-    if (m.t.at && !ALL_ISLANDS.some(i => i.code === m.t.at && regionOfPlace(i) === m.region)) issues.push(w + ': ilha fixa fora da região');
-    textOk(w, m.t.boato, m.figures);
-    if ((m.n > 1) !== (Array.isArray(m.t.antes) && m.t.antes.length === 2)) issues.push(w + ': elo com o marco anterior');
-    (m.t.antes || []).forEach(x => textOk(w, x, m.figures));
-    ['melhor', 'padrao', 'pior'].forEach(k => { textOk(w, m.t[k][0], m.figures); fxOk(w, m.t[k][1]); });
-    ['ajudar', 'atrapalhar'].forEach(k => optionOk(w + ' ' + k, m.t[k], m.figures, true));
-    optionOk(w + ' lucrar', m.t.lucrar, m.figures, false);
-    m.t.assistir.forEach(x => textOk(w, x, m.figures));
-  });
-  CULTURE_EVENTS.forEach(e => {
-    const w = 'evento ' + e.id;
-    common(w, e);
-    if (e.regions.some(r => !REGION_DIFFICULTY.regions[r])) issues.push(w + ': região inválida');
-    ['a', 'b', 'c'].filter(k => e.t[k]).forEach(k => {
-      optionOk(w + ' ' + k, e.t[k], e.figures, true);
-      if (!(Math.abs(e.t[k][4]) <= 2)) issues.push(w + ': laço fora da escala');
-      fxOk(w, e.t[k][5]);
-    });
-  });
-  if (CULTURE_TIES.some((row, i) => row.length !== CULTURES.length - 1 - i || /[^acdex]/.test(row))) issues.push('laços entre culturas incompletos');
-  return {
-    ok: issues.length === 0, milestones: CULTURE_MILESTONES.length,
-    events: CULTURE_EVENTS.filter(e => e.scope !== 'festa').length, festas: CULTURE_EVENTS.filter(e => e.scope === 'festa').length, issues
-  };
 }

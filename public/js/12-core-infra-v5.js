@@ -220,6 +220,8 @@
     COMBAT_ROUND_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'act', 'round', 'ended'], [], 'Uma rodada de luta acabou: capitão, bando e inimigo agiram juntos.'),
     STREET_DUEL_SETTLED: ev('UVP_COMBAT_RESOLVER', ['npcId', 'how', 'day'], [], 'Um duelo de rua foi aceito, recusado, honrado ou quebrado.'),
     CHIEF_MOVED: ev('UVP_COMBAT_RESOLVER', ['npcId', 'code', 'how', 'day'], [], 'Um chefão chegou, virou boato, foi encarado, venceu, caiu ou foi embora.'),
+    FIGHT_WITNESSED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'crowd', 'seen', 'called', 'witnessId', 'day'], [], 'Uma luta acabou e alguém viu: o que se conta, se chamaram a Marinha e quem vai lembrar.'),
+    RIVAL_MOVED: ev('UVP_COMBAT_RESOLVER', ['npcId', 'how', 'code', 'day'], [], 'Quem perdeu para o capitão voltou, foi encarado, acertou as contas ou foi embora.'),
     CHIEF_LESSON: ev('UVP_COMBAT_RESOLVER', ['kind', 'step', 'done', 'day'], [], 'O capitão tirou uma lição de um chefão ou avançou nela.'),
     FOE_FATE_DECIDED: ev('UVP_COMBAT_RESOLVER', ['npcId', 'how', 'day'], [], 'O capitão decidiu o que fazer com quem caiu.'),
     SPOILS_SHARED: ev('UVP_COMBAT_RESOLVER', ['pick', 'share', 'day'], [], 'O saque de um navio foi escolhido e dividido.'),
