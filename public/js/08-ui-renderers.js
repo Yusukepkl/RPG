@@ -3339,6 +3339,8 @@ function renderLocalV2() {
 
   // Relógio do lugar: o passo de facção que está para acontecer aqui.
   const step = isAtSea ? null : window.UVP_LIVING_WORLD.imminentAt(m.code)[0] || null;
+  // O problema da ilha, como está hoje (resolvido, pior ou em aberto).
+  const trouble = isAtSea ? null : window.UVP_LIVING_WORLD.troubleView();
   const clock = step ? `${step.name} está para ${FACTION_STEP_SCENE_TEXT[step.tipo] || 'mexer na ilha'}. Ainda dá para se meter.` : '';
 
   const options = (sc && sc.options) || [];
@@ -3398,7 +3400,8 @@ function renderLocalV2() {
         <span id="loc-presence-mode-badge" class="pill text-xs ${isAtSea ? 'bg-sky-500/20 text-sky-200 border-sky-400/40' : 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'}">${isAtSea ? 'Em mar aberto' : 'Atracado'} · ${esc(m.sea)}</span>
         <h2 class="uvp-page-title">${isAtSea ? 'No mar' : esc(m.name)}</h2>
         ${isAtSea ? '<p class="text-sm text-slate-300">A ilha ficou para trás. O que há para fazer agora é a bordo.</p>' : `
-        <p class="text-sm text-slate-300">${esc(m.currentConflict || m.dailyLife || '')}</p>
+        <p class="text-sm text-slate-300">${esc((trouble && trouble.text) || m.dailyLife || '')}</p>
+        ${trouble && trouble.clue ? `<p id="loc-problema" class="text-sm text-amber-200">${esc(trouble.clue)} <span class="text-slate-300">${trouble.points ? 'O bando já fez uma parte.' : 'Ninguém fez nada ainda.'}</span></p>` : ''}
         <div class="flex flex-wrap gap-1.5 text-xs">
           <span class="pill bg-slate-800 text-slate-200">Perigo ${m.danger} de 5</span>
           <span class="pill bg-slate-800 text-slate-200">Ilha: ${esc(m.posture)}</span>

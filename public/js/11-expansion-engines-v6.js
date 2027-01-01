@@ -4847,7 +4847,7 @@
         out.news = { kind: 'tempo', text: next ? next.label : '' };
       } else if (role === 'comercio') {
         const mult = Number(window.UVP_ECON_ENGINE.getIslandEconomy(ensureState().voyage.currentLocId).effectiveMult) || 1;
-        out.news = { kind: 'preco', level: mult > 1.1 ? 'caro' : mult < 0.95 ? 'barato' : 'comum', text: here.currentConflict || '' };
+        out.news = { kind: 'preco', level: mult > 1.1 ? 'caro' : mult < 0.95 ? 'barato' : 'comum', text: troubleText(here.code) };
       } else if (role === 'taverna') {
         const heard = window.UVP_LIVING_WORLD.rumorsHere()[0];
         out.news = { kind: 'boato', text: rec.visits % 2 && here.rumorHook ? here.rumorHook : heard ? heard.spreadVersion : here.rumorHook || '' };
@@ -8916,6 +8916,7 @@
     });
     releaseCandidates(day, tx);
     Object.values(cl.trials || {}).forEach(t => { if (t.kind === 'trabalho' && inPort && t.code === state.islandCode) t.days += 1; });
+    stepTroubles(day, tx);
     return notes.concat(stepAboard(day, tx), stepPort(day, tx), stepChief(day, tx), stepRivals(day, tx));
   }
 
@@ -11436,7 +11437,7 @@
       const step = mystery && window.UVP_MYSTERY_ENGINE.nextStep(mystery.id);
       add(first, 'bando', deed && deed.text);
       if ((Number(p.relationScore) || 0) >= 2) add(first, 'amizade', '-');
-      add(rest, 'problema', isl.currentConflict);
+      add(rest, 'problema', (ensureLiving().troubles[state.islandCode] || { status: 'aberto' }).status === 'aberto' ? isl.currentConflict : '');
       add(rest, 'misterio', step && step.clue && String(mystery.title).replace(/[.]+$/, ''));
       add(rest, 'cartaz', bounty > 0 && bounty.toLocaleString('pt-BR') + ' B$');
       const goal = p.goal && TALK_GOALS[p.goal.id];
@@ -11555,6 +11556,9 @@
         notes.push(fx.morale > 0 ? 'O bando respira melhor.' : 'O clima a bordo piora um pouco.');
       }
       if (fx.affinity) touchCrewRelation(captainDisplayName(), p.name, fx.affinity > 0 ? { affinity: fx.affinity, note: 'Conversou com o capitão.' } : { tension: -fx.affinity, note: 'Ouviu uma resposta atravessada do capitão.' });
+      // Quem se oferece para ajudar já sai sabendo por onde começar.
+      const trouble = re.fx === 'ajuda' && t.topic === 'problema' ? troubleOpen() : null;
+      if (trouble && !trouble.rec.asked) { trouble.rec.asked = true; extra = ' ' + trouble.kind.ways[trouble.rec.cause].clue; }
       t.used.push(re.id);
       t.scene = scene;
       t.say = line;
@@ -12665,7 +12669,7 @@
   // recrutada, pausas, notoriedade dos bandos, marcos do Chapéu de Palha e registro de movimentos).
 
   const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves', 'grudges', 'fallen'];
-  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600', 'islandLog', 'marks'];
+  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600', 'islandLog', 'marks', 'troubles'];
   const MOVE_LOG_MAX = 120;
   const _islandByCode = new Map();
 
@@ -12733,6 +12737,186 @@
     logSocialEvent({ kind: weight > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: code, witnessed: true, weight, note: text });
     if (weight > 0) markIsland(ensureLiving(), code, livingDay());
     writeIslandNote(ensureLiving(), code, { day: livingDay(), text, ref: ref || 'ajuda', by: 'bando' });
+  }
+
+  // ---- O problema de cada ilha (ADR 0036) ----
+
+  /** O problema desta ilha como está hoje, ou null se ela não tem um escrito. O registro só existe depois que o bando pisa lá. */
+  function troubleAt(code) {
+    const isl = islandByCode(code);
+    const kind = isl ? troubleKindOf(isl.currentConflict) : null;
+    return kind ? { isl, kind, rec: ensureLiving().troubles[code] || null } : null;
+  }
+  const troubleSay = (list, salt) => list[npcHash32(livingSeed() + '|' + salt) % list.length];
+  function troubleFill(text, more) {
+    const map = Object.assign({ cap: captainDisplayName(), ilha: (state.currentIsland || {}).name || 'aqui' }, more);
+    return text.replace(/\{(\w+)\}/g, (all, k) => (k in map ? map[k] : all)).replace(/(^|[.!?] )([a-zà-ú])/g, (all, a, b) => a + b.toUpperCase());
+  }
+
+  /** O que se fala do problema hoje: o texto da ilha enquanto está aberto, e depois como ficou. Só leitura. */
+  function troubleText(code) {
+    const t = troubleAt(code);
+    if (!t) return '';
+    return t.rec && t.kind[t.rec.status] ? t.kind[t.rec.status] : t.isl.currentConflict;
+  }
+
+  /** Quem do bando sabe fazer esta parte, e está de pé. */
+  function troubleHelper(way) { return arcsFreeCrew().find(m => memberWeight(m) > 0 && way.cls.includes(memberClass(m).classId)) || null; }
+
+  /** O capitão pode mexer no problema agora? */
+  function troubleOpen() {
+    const t = inPort() && quietDays() ? troubleAt(state.islandCode) : null;
+    return t && t.rec && t.rec.status === 'aberto' ? t : null;
+  }
+
+  /**
+   * O problema desta ilha para a tela e para a cena. Só leitura.
+   * @returns {{title: string, text: string, status: string, points: number, need: number, clue: string, left: number}|null}
+   */
+  function troubleView() {
+    const t = inPort() ? troubleAt(state.islandCode) : null;
+    if (!t) return null;
+    const r = t.rec || { status: 'aberto', points: 0, asked: false };
+    return { title: t.kind.title, text: troubleText(state.islandCode), status: r.status, points: r.points, need: TROUBLE_RULES.need, clue: r.asked && r.status === 'aberto' ? t.kind.ways[r.cause].clue : '', left: r.untilDay ? Math.max(0, r.untilDay - livingDay()) : 0 };
+  }
+
+  /** O que dá para fazer com o problema da ilha agora: perguntar; depois, três caminhos e um lucro. Só leitura. */
+  function troubleOffers() {
+    const t = troubleOpen();
+    if (!t) return [];
+    const { kind, rec, isl } = t;
+    const start = (line, key) => troubleFill(troubleSay(TROUBLE_LINES[line], line + '|' + key));
+    const op = (id, o) => Object.assign({ id, rumo: kind.title, engineAction: { type: 'island_trouble', choice: id } }, o);
+    if (!rec.asked) return [op('perguntar', { label: troubleSay(kind.ask, 'pergunta|' + isl.code), prioridade: 'Saber o que aperta ' + isl.name, risco: 'Quem pergunta é notado', preco: TROUBLE_RULES.ask.hours + ' horas', outcome: start('ask', isl.code) })];
+    const list = kind.ways.map((w, i) => ({ w, i })).filter(x => !rec.used.includes(x.i)).map(({ w, i }) => {
+      const who = troubleHelper(w);
+      return op('caminho-' + i, { label: w.label, prioridade: w.aim + (who ? `. ${who.name} sabe fazer isso` : ''), risco: w.foe ? 'Não vão deixar sem briga' : 'Não ser isso o que aperta',
+        preco: [w.hours + ' horas', w.supplies ? w.supplies + '% dos mantimentos' : ''].filter(Boolean).join(' e '), outcome: start('go', isl.code + '|' + i) });
+    });
+    return list.concat(rec.points ? [] : [op('lucro', { label: kind.gain.label, prioridade: getScaledPrice(TROUBLE_RULES.profit.berries).toLocaleString('pt-BR') + ' B$', risco: 'A ilha não esquece, e o problema piora', preco: 'O nome do bando aqui', outcome: start('count', isl.code) })]);
+  }
+
+  /** Fecha o problema com um fim: resolvido, piorou ou sozinho. Dentro de transação. */
+  function closeTrouble(code, status, day, tx) {
+    const t = troubleAt(code);
+    const rec = t.rec;
+    Object.assign(rec, { status, endDay: day, foeId: null });
+    if (status === 'worse') applyEventShock(code, 'crise', 3, t.kind.title);
+    if (status === 'done') applyEventShock(code, 'paz', 3, t.kind.title);
+    if (status !== 'done') writeIslandNote(ensureLiving(), code, { day, text: t.kind[status], ref: 'problema' });
+    if (tx) tx.queueEvent('ISLAND_TROUBLE_ENDED', { code, kind: t.kind.id, status, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+  }
+
+  /** O bando fez uma parte: soma os pontos e, se bastou, a ilha muda. @returns {{lines: string, note: string}} */
+  function troubleGain(t, way, i, tx) {
+    const R = TROUBLE_RULES;
+    const { rec, kind, isl } = t;
+    const who = troubleHelper(way);
+    const right = rec.cause === i;
+    const salt = isl.code + '|' + i;
+    rec.points += (right ? R.right : R.wrong) + (who ? R.craft : 0);
+    const lines = [troubleSay(way.ok, 'feito|' + salt)];
+    if (who) lines.push(troubleSay(TROUBLE_LINES.craft, 'oficio|' + salt));
+    if (rec.points >= R.need) {
+      closeTrouble(isl.code, 'done', livingDay(), tx);
+      noteIslandStanding(isl.code, R.solved.standing, `O bando resolveu: ${kind.title.toLowerCase()}.`, 'ajuda');
+      moveAxis('fame', R.solved.fame);
+      state.meta.supplies = clamp(Number(state.meta.supplies) + R.solved.supplies, 0, 100);
+      arcsJournal(livingDay(), `${isl.name}: ${kind.done}`);
+      lines.push(kind.done, troubleSay(TROUBLE_LINES.thanks, 'paga|' + isl.code));
+    } else if (rec.used.length >= kind.ways.length) {
+      closeTrouble(isl.code, 'alone', livingDay(), tx);
+      noteIslandStanding(isl.code, R.half.standing, `O bando ajudou no que pôde: ${kind.title.toLowerCase()}.`, 'ajuda');
+      lines.push(troubleSay(TROUBLE_LINES.half, 'metade|' + isl.code));
+    } else if (!right) lines.push(troubleSay(TROUBLE_LINES.weak, 'fraco|' + salt));
+    return { lines: troubleFill(lines.join(' '), { quem: who ? who.name : '', foe: rec.foe || '' }), note: `${kind.title} em ${isl.name}: ${Math.min(rec.points, R.need)} de ${R.need}.${rec.status === 'done' ? ` Resolvido. Mantimentos +${R.solved.supplies}%.` : ''}` };
+  }
+
+  /** Uma escolha sobre o problema da ilha. */
+  function troubleAct(choice) {
+    const t = troubleOpen();
+    if (!t || !troubleOffers().some(o => o.id === choice)) return { ok: false, msg: 'Isso já se resolveu de outro jeito.' };
+    const blocked = playerGate('island_trouble');
+    if (blocked) return blocked;
+    const R = TROUBLE_RULES;
+    const { kind, rec, isl } = t;
+    return runTx(kind.title + ' em ' + isl.name, ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE', 'UVP_PROCEDURAL_ENGINE'], (tx) => {
+      if (choice === 'perguntar') {
+        rec.asked = true;
+        return { ok: true, hours: R.ask.hours, prose: troubleFill(troubleSay(TROUBLE_LINES.lead, 'resposta|' + isl.code)) + ' "' + kind.ways[rec.cause].clue + '"', note: `${kind.title}: uma pista. Um dos caminhos combina com ela.` };
+      }
+      if (choice === 'lucro') {
+        const gain = getScaledPrice(R.profit.berries);
+        state.meta.berries = Number(state.meta.berries) + gain;
+        closeTrouble(isl.code, 'worse', livingDay(), tx);
+        noteIslandStanding(isl.code, R.profit.standing, `O bando ganhou dinheiro em cima do problema: ${kind.title.toLowerCase()}.`, 'quebra');
+        markIsland(ensureLiving(), isl.code, livingDay());
+        moodMove('morale', R.profit.morale);
+        return { ok: true, hours: R.profit.hours, prose: troubleFill(kind.gain.text) + ' ' + kind.worse, note: `+${formatBerries(gain)}. O povo de ${isl.name} não vai esquecer.` };
+      }
+      const i = Number(choice.split('-')[1]);
+      const way = kind.ways[i];
+      rec.used.push(i);
+      if (way.supplies) state.meta.supplies = Math.max(0, Number(state.meta.supplies) - way.supplies);
+      if (way.foe) {
+        const span = locationRankRange(currentLocId());
+        const mine = rankIndex(captainRankNow());
+        const rank = RANK_TIERS[clamp(mine, rankIndex(span.min), rankIndex(span.max))];
+        const made = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'problema-' + isl.code, forceKind: 'combatente', classId: 'combatente', rankMin: rank, rankMax: rank });
+        if (made && made.ok && made.npc) {
+          const npc = made.npc;
+          npc.role = way.foe;
+          adjustNpcRelation(npc.id, -2, 'O capitão foi tirar satisfação.');
+          Object.assign(rec, { foeId: npc.id, foe: npc.name, foeWay: i });
+          const vit = getActorVitals(npc.id);
+          return { ok: true, hours: way.hours, npc, vitals: { hp: vit.hp, maxHp: vit.maxHp }, prose: troubleFill(troubleSay(TROUBLE_LINES.foe, 'encontro|' + isl.code), { foe: npc.name }), note: `${kind.title}: no caminho está ${npc.name}, rank ${npc.rank}.` };
+        }
+      }
+      const r = troubleGain(t, way, i, tx);
+      return { ok: true, hours: way.hours, prose: r.lines, note: r.note };
+    });
+  }
+
+  /**
+   * Passo de cena: a ilha onde o bando pisa passa a contar o tempo do próprio problema, e quem caiu na luta conta como parte feita.
+   * @param {string|null} [facing] quem está lutando com o capitão nesta cena
+   * @returns {string} o que a cena conta, se algo mudou agora
+   */
+  function troubleSceneTick(facing) {
+    const t = inPort() ? troubleAt(state.islandCode) : null;
+    if (!t) return '';
+    const L = ensureLiving();
+    const code = t.isl.code;
+    if (!t.rec) {
+      runTx('O problema de ' + t.isl.name, ['UVP_LIVING_WORLD'], () => {
+        const R = TROUBLE_RULES;
+        const h = npcHash32('problema|' + livingSeed() + '|' + code);
+        L.troubles[code] = { status: 'aberto', day: livingDay(), untilDay: livingDay() + R.days[0] + h % R.days[1], cause: (h >>> 8) % t.kind.ways.length, asked: false, points: 0, used: [], foeId: null };
+        const old = Object.keys(L.troubles).filter(k => L.troubles[k].status !== 'aberto').sort((a, b) => L.troubles[a].day - L.troubles[b].day);
+        while (Object.keys(L.troubles).length > R.kept && old.length) delete L.troubles[old.shift()];
+        return { ok: true };
+      });
+      return '';
+    }
+    if (t.rec.status !== 'aberto' || !t.rec.foeId || String(facing || '').toUpperCase() === String(t.rec.foeId).toUpperCase()) return '';
+    return runTx('Depois da luta: ' + t.kind.title, ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE'], (tx) => {
+      const won = isBeaten(t.rec.foeId);
+      const way = t.kind.ways[t.rec.foeWay];
+      const out = won ? troubleGain(t, way, t.rec.foeWay, tx) : { lines: '', note: '' };
+      t.rec.foeId = null;
+      if (!won && t.rec.used.length >= t.kind.ways.length && t.rec.status === 'aberto') closeTrouble(code, 'alone', livingDay(), tx);
+      return { ok: true, text: out.lines };
+    }).text || '';
+  }
+
+  /** O tempo passa para todas: problema deixado para lá piora ou se ajeita sem o bando. Dentro de transação. */
+  function stepTroubles(day, tx) {
+    const L = ensureLiving();
+    Object.keys(L.troubles).forEach(code => {
+      const r = L.troubles[code];
+      if (r.status !== 'aberto' || day < r.untilDay || r.foeId || !troubleAt(code)) return;
+      closeTrouble(code, npcHash32('fim|' + livingSeed() + '|' + code) % 100 < TROUBLE_RULES.worsePct ? 'worse' : 'alone', day, tx);
+    });
   }
 
   /**
@@ -15204,6 +15388,11 @@
     version: '1.3.0',
     weatherHere,
     rumorsHere,
+    troubleView,
+    troubleText,
+    troubleOffers,
+    troubleAct,
+    troubleSceneTick,
     forecastHere,
     portClosedIn,
     ensure: ensureLivingWorld,
