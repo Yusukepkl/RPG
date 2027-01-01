@@ -4,10 +4,10 @@ Depois do arco 5, a história continua em sagas, uma atrás da outra, sem limite
 
 ## Como uma saga anda
 
-1. **Calma** (5 a 10 dias): o bando descansa, lê o jornal e espera.
-2. **Gancho** (8 a 14 dias): chega um boato de uma ilha do mesmo mar, perto do bando. Alguém do lugar está no centro (a figura). O convite de
+1. **Calma** (14 a 20 dias): o bando descansa, lê o jornal e espera.
+2. **Gancho** (10 a 16 dias): chega um boato de uma ilha do mesmo mar, perto do bando. Alguém do lugar está no centro (a figura). O convite de
    viagem passa a apontar para lá. Ir é escolha do jogador.
-3. **Crise** (3 a 6 dias): a situação piora. Quem está no mesmo mar fica sabendo na cena.
+3. **Crise** (5 a 8 dias): a situação piora. Quem está no mesmo mar fica sabendo na cena.
 4. **Desfecho:** a saga fecha no dia dela, com o bando ou sem ele, e entra no códex da partida.
 
 ## O que decide o fim
@@ -23,4 +23,5 @@ As dívidas compradas. A fama do bando pesa na escolha. Quando o Antigravity pus
 
 ## Fica para depois
 
-Opções próprias de saga na cena, mudança de dono das ilhas, rivais e mistérios no desfecho, e o relógio lento com o salto de tempo por escolha.
+Opções próprias de saga na cena, mudança de dono das ilhas, rivais e mistérios no desfecho. O relógio lento e o salto de tempo por escolha
+estão em `design/gdd/tempo-e-salto.md`.

@@ -1199,6 +1199,25 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Salto de tempo escolhido: primeiro o convite; na cena seguinte, só as durações. O jogo oferece e nunca pula. */
+  function buildTimeSkipOptions(beats, ctx) {
+    const { cap, sceneNumber } = ctx;
+    const x = beats.skipChoices || beats.skipOffer;
+    if (!x) return [];
+    const one = (key, o, extra) => Object.assign({ id: `opt-${sceneNumber}-tempo-${key}`, rumo: 'Tempo', engineAction: { type: 'time_skip', choice: key } }, o, extra);
+    if (!beats.skipChoices) return [one('pensar', {
+      label: `Passar um tempo em ${x.place} treinando`, prioridade: 'O bando inteiro, sem pressa', risco: 'O mundo não espera por ninguém', preco: 'Meses de vida',
+      outcome: `${cap} junta o bando em volta da mesa e diz o que está pensando: ficar.`
+    })];
+    return x.list.map(c => one(c.id, {
+      label: `Passar ${c.label} em ${x.place} treinando`, prioridade: 'Voltar melhor do que parou', risco: 'Quem está lá fora também não fica parado', preco: 'O tempo não volta, e a idade vem junto',
+      outcome: `${cap} manda desfazer as trouxas. Ninguém sai daqui tão cedo.`
+    }, { playerTimeOrder: true })).concat(one('depois', {
+      label: 'Deixar para outra hora e seguir', prioridade: 'O próximo porto', risco: 'Outra chance dessas demora', preco: 'Nenhum',
+      outcome: `${cap} olha a maré, olha o bando e balança a cabeça.`
+    }));
+  }
+
   /** Opções com gente do mundo: aparição rara, bando do chapéu de palha e o amigo que quer treinar. */
   function buildPeopleOptions(who, ctx) {
     const { cap, loc, sceneNumber } = ctx;
@@ -1622,6 +1641,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // A última rodada fecha com a cena de como tudo acabou e do que ficou. A IA não troca este parágrafo.
     if (fight && !fightOn && fight.closing) paragraphs.push({ speaker: 'Narrador', emotion: 'Cena final', text: fight.closing });
 
+    // A volta de um salto de tempo: o que mudou, contado uma vez, só nesta cena. A IA não troca estes parágrafos.
+    const skipReport = (arcsBeats && arcsBeats.skipReport) || null;
+    if (skipReport) skipReport.parts.forEach(p => paragraphs.push({ speaker: 'Narrador', emotion: p.emotion, text: p.text }));
+
     // Luto: enquanto dura, alguém repara no lugar vazio.
     if (calm && mourn.mourning) {
       const grief = fresh(GRIEF_LINES.map((text, i) => ({ key: `luto-${mourn.mourning.name}-${i}`, text: text.replace(/\{quem\}/g, mourn.mourning.name) })), { rest: 6 });
@@ -1702,7 +1725,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       if (dcLine) paragraphs.push({ speaker: 'Narrador', emotion: 'Coisa mal resolvida', text: dcLine });
     }
 
-    if (calm) {
+    if (calm && !skipReport) {
       // Cada manchete e cada boato chegam uma vez; o que o porto já leu não volta como novidade.
       // E notícia não vem em toda cena: o correio também dorme.
       const newsDay = Boolean(fresh([{ key: 'ritmo-noticia', text: 'noticia' }], { rest: 3 }));
@@ -1837,10 +1860,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const ownShip = place.ship;
     const offerRest = voyageActive || needsRespiro || (ownShip && hull < 90) || Boolean(fresh([{ key: 'opcao-preparo', text: 'preparo' }], { rest: 3 }));
     if (offerRest) {
+      // Na calma entre duas sagas ninguém tem pressa: parar em porto toma uns dias, não uma noite.
+      const slow = Boolean(arcsBeats && arcsBeats.calm);
       const care = !ownShip ? 'dormir em lugar seco' : hull < 100 ? `reforçar o casco (${hull}%)` : 'revisar o convés sem pressa';
       options.push({
         id: `opt-${sceneNumber}-b`,
-        label: fresh(needsRespiro
+        label: slow ? fresh([`Ficar uns dias em ${loc}, sem rumo marcado, e ${care}`, `Dar uns dias de folga ao bando em ${loc} e ${care}`, `Parar uns dias em ${loc}, dormir até tarde e ${care}`], { always: true }) : fresh(needsRespiro
           ? [{ key: 'respiro-1', text: `Dar um respiro ao grupo, tratar a fadiga e ${care}` }, { key: 'respiro-2', text: `Tirar o dia de respiro: curativo, sopa e ${care}` }, { key: 'respiro-3', text: `Parar para um respiro, trocar as ataduras e ${care}` }]
           : ownShip
             ? ['Consolidar provisões, reforçar o cordame e coordenar a vigília do grupo', 'Revisar amarras e velas antes que o tempo mude', 'Contar a despensa e remendar o que a viagem gastou', 'Baixar âncora por uma noite e pôr o navio em ordem']
@@ -1848,7 +1873,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         rumo: needsRespiro ? 'Respiro & Reparo' : ownShip ? 'Marinharia & Sobrevivência' : 'Preparo & Sobrevivência',
         prioridade: needsRespiro ? 'Recuperar fôlego sem apagar cicatrizes' : 'Preparo sem concessões',
         risco: 'O tempo passa enquanto rivais se movimentam nas outras ilhas',
-        preco: `${ownShip ? 'Consumo racionado de víveres' : 'Consumo racionado de víveres e um dia parado'}. ${part.id === 'noite' ? 'De noite o sono rende' : 'De dia o corpo descansa menos'}`,
+        preco: slow ? 'Uns dias no calendário, e comida da despensa' : `${ownShip ? 'Consumo racionado de víveres' : 'Consumo racionado de víveres e um dia parado'}. ${part.id === 'noite' ? 'De noite o sono rende' : 'De dia o corpo descansa menos'}`,
         outcome: fresh(ownShip
           ? ['A tripulação revisa as amarras, prega tábua nova onde o casco gemia e dorme em turnos, um olho aberto por vez.', 'O balde de breu passa de mão em mão, e no fim do dia o convés cheira a remendo novo.', 'Alguém costura vela, alguém costura gente, e a noite passa sem sino.', 'A despensa é contada duas vezes. A segunda conta sai menor, e ninguém confessa.']
           : ['A comida é dividida em partes quase iguais, e cada um dorme um pouco com um olho aberto.', 'As botas secam perto do fogo, e as lâminas ganham fio outra vez.', 'A noite passa devagar, com um acordado e o resto fingindo que dorme.', 'Alguém remenda a mochila com linha de pesca, e o ponto fica torto e firme.'], { always: true }),
@@ -1856,6 +1881,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         suppliesDelta: -4,
         engineAction: { type: 'rest_respiro' }
       });
+      if (slow) options[options.length - 1].hours = SAGA_TUNING.calmRestHours;
     }
 
     // Opção C: Investigação conectada ao UVP_MYSTERY_ENGINE (zero spoiler / apenas pista pública)
@@ -2024,6 +2050,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (arcMoment && arcsOptions.length) options.length = 0;
     options.push(...arcsOptions);
 
+    // O convite para passar um tempo some em poucos dias: vem na frente. Com a conversa aberta, a cena é só ela.
+    if (calm && arcsBeats) {
+      if (arcsBeats.skipChoices) options.length = 0;
+      options.unshift(...buildTimeSkipOptions(arcsBeats, { cap, sceneNumber }));
+    }
+
     if (calm && mourn.waiting) options.unshift({
       id: `opt-${sceneNumber}-funeral`,
       label: `Enterrar ${mourn.waiting.name}${voyageActive ? ' no mar' : ''}, com o bando inteiro`,
@@ -2066,7 +2098,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // O título diz o que o capitão acabou de fazer, e onde. Antes era um de cinco começos sorteados
     // ("Maré Agitada em", "Passos Firmes em"...) que não tinham nada a ver com a cena.
     const doneTitle = sceneTitleFromChoice(label, loc, (DAY_PARTS[part.id] || {}).label);
-    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : doneTitle;
+    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : skipReport ? skipReport.title : doneTitle;
 
     return {
       id: sceneNumber,
@@ -2488,6 +2520,14 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         : /\b(fug|fuj|escap|sair|saio|plan|estud|observ|grade|porta|chave|cav|serr|guarda)\w*/.test(said) ? (cell.ready ? 'fugir' : 'plano') : null;
       const go = way && options.find(o => typeOf(o) === 'jail_act' && o.engineAction.choice === way);
       return go ? viaOption(go) : { ok: false, ask: 'De dentro da cela dá para planejar a fuga, pagar o carcereiro ou esperar.' };
+    }
+    // Meses e anos só passam pela escolha da cena: a duração escrita vale se for uma das oferecidas.
+    const longTime = /\b(mes|meses|anos?)\b/.test(said) && /\b(pass|pul|fic|trein|esper|avanc|descans|sum)\w*/.test(said);
+    if (longTime || /\b(time ?skip|salto (de|no) tempo|pul\w* (o |no )?tempo)\b/.test(said)) {
+      const list = options.filter(o => typeOf(o) === 'time_skip');
+      const named = TIME_SKIP.choices.find((c, i) => new RegExp('\\b(' + plainText(c.label) + '|' + (i + 1) + ' mes(es)?)\\b').test(said));
+      const go = list.find(o => o.engineAction.choice === 'pensar') || (named && list.find(o => o.engineAction.choice === named.id));
+      return go ? viaOption(go) : { ok: false, ask: list.length ? 'Por quanto tempo? Um mês, dois meses ou três meses.' : 'O tempo aqui passa um dia de cada vez. Parar por meses só no fim de uma história, com o bando inteiro em porto e nada pegando fogo, e a chance aparece nas escolhas.' };
     }
     const intents = FREE_INTENTS.filter(i => i[1].test(said)).map(i => i[0]);
     if (intents.includes('saquear')) {
@@ -3255,7 +3295,8 @@ const ARCS_SCENE_ACTIONS = {
   arc_third: (A, ea) => A.chooseThird(ea.memberId),
   arc_escape: (A, ea) => A.escape(ea.toCode),
   arc_rescue: (A) => A.rescue(),
-  arc_truth: (A) => A.seekTruth()
+  arc_truth: (A) => A.seekTruth(),
+  time_skip: (A, ea) => A.timeSkip(ea.choice)
 };
 
 /** Tipo da ação de cena → o que o capitão faz na rodada (UVP_COMBAT_RESOLVER.exchange). */
@@ -3492,7 +3533,8 @@ function advanceScene(label, outcome, meta = {}) {
     // As culturas: evento de porto ou festa que começa ou termina.
     if (typeof window !== 'undefined' && window.UVP_CULTURE_ENGINE) window.UVP_CULTURE_ENGINE.sceneTick(nextScene);
     // O cartaz traz gente: caçador ou Marinha alcança o capitão, se a cena não foi já uma luta.
-    if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD && !actionCombatState) {
+    // Na cena da volta de um salto de tempo ninguém chega atirando: ela é para contar o que mudou.
+    if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD && !actionCombatState && eaType !== 'time_skip') {
       // Quem está preso: o bando chega, a pena acaba ou a crise abre a porta.
       const freed = window.UVP_LIVING_WORLD.jailTick();
       if (freed) {

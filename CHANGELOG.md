@@ -29,6 +29,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Relógio lento e salto de tempo escolhido (0.22.0, parte tempo): vinte sagas passam em perto de dois anos de história; no fim de uma saga, com o
+  bando inteiro em porto e tudo calmo, o capitão pode escolher passar um, dois ou três meses treinando numa ilha; nesse tempo o mundo anda, o
+  bando treina, as feridas saram e as pessoas fazem aniversário; a primeira cena da volta conta o que mudou. Fora desse salto, ninguém envelhece.
 - Luta no mundo e no mar, parte C (0.21.0), testemunhas, rival que volta e regras especiais: quem olha a luta muda o tamanho do cartaz, conta o bem e o
   mal, pode chamar a Marinha e às vezes guarda o rosto do capitão; quem perdeu pode voltar dias depois, mais forte e lembrando do que o capitão fez, e dá para
   encarar, conversar ou evitar; chefão que derrubou o capitão também pode voltar; e Petricita, Kairouseki, Gelo Verdadeiro, armas Darkin, Forja Solar e

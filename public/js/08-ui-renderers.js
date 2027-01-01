@@ -953,12 +953,16 @@ function renderJogar() {
       const opt = state.currentScene && Array.isArray(state.currentScene.options)
         ? state.currentScene.options.find(x => x.id === btn.dataset.opt)
         : null;
-      if (opt) {
-        playAndShowScene(opt.label, opt.outcome, Object.assign({}, opt, {
-          expectedSceneNumber: curNum,
-          idempotencyKey: 'ui-scene-' + curNum + '-' + String(opt.id || 'opt')
-        }));
-      }
+      if (!opt) return;
+      const play = () => playAndShowScene(opt.label, opt.outcome, Object.assign({}, opt, {
+        expectedSceneNumber: curNum,
+        idempotencyKey: 'ui-scene-' + curNum + '-' + String(opt.id || 'opt')
+      }));
+      if (!opt.playerTimeOrder) { play(); return; }
+      // Meses de mundo levam uns segundos no celular: a tela avisa antes de começar.
+      el.querySelectorAll('.opt-btn').forEach(b => { b.disabled = true; });
+      btn.querySelector('.uvp-choice-label').textContent = 'O tempo passa...';
+      setTimeout(() => { play(); if (state.meta.sceneNumber === curNum) renderAll(); }, 60);
     });
   });
   el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
