@@ -1682,9 +1682,69 @@
     return MOVE_RULES.weapons.lamina.test(name) ? 'lamina' : MOVE_RULES.weapons.disparo.test(name) ? 'disparo' : null;
   }
 
-  /** O golpe de rua ou de arma que o capitão sabe, pelo código. O especial entra sempre: quem libera é a barra. */
+  // --- Golpes da fruta (ADR 0039) ---
+
+  /** Golpes de cada fruta (GOLPES_FRUTAS, pacote mundo), pelo nome da fruta. O índice é refeito quando o pacote chega. */
+  let fruitMoveIdx = { len: -1, by: {} };
+  function fruitMoveList(name) {
+    const D = typeof window !== 'undefined' ? window.UVP_CODEX_DADOS : null;
+    const list = D && D.colecoes && Array.isArray(D.colecoes.GOLPES_FRUTAS) ? D.colecoes.GOLPES_FRUTAS : [];
+    if (fruitMoveIdx.len !== list.length) {
+      fruitMoveIdx = { len: list.length, by: {} };
+      list.forEach(x => { fruitMoveIdx.by[String(x.fruta).toLowerCase()] = x.golpes; });
+    }
+    return fruitMoveIdx.by[String(name || '').trim().toLowerCase()] || [];
+  }
+
+  /**
+   * Os golpes de uma fruta com o estágio de domínio de quem comeu: cada estágio abre um (ESTAGIOS em golpes-frutas.mjs).
+   * O golpe ganha o galho, a frase da cena (FRUIT_MOVE_LINES, 02) e `locked` quando ainda não abriu.
+   */
+  function fruitMovesFor(fruitName, stage) {
+    return fruitMoveList(fruitName).map(g => Object.assign({}, g, { branch: 'fruta', line: FRUIT_MOVE_LINES[g.kind].split('{golpe}').join(g.name), locked: g.stage > stage }));
+  }
+
+  /** Estágio de domínio da fruta do capitão (0 = não comeu). */
+  function captainFruitStage() {
+    const ps = state.captainCanon && state.captainCanon.powerSheet;
+    return ps && ps.fruit ? stageForXp(ps.mastery && ps.mastery.akuma_no_mi).stage : 0;
+  }
+
+  /** Os golpes da fruta do capitão, abertos e fechados. */
+  function captainFruitMoves() {
+    const ps = state.captainCanon && state.captainCanon.powerSheet;
+    return ps && ps.fruit ? fruitMovesFor(ps.fruit.name, captainFruitStage()) : [];
+  }
+
+  /** Como um golpe aparece numa ficha, fora da luta: nome, jeito, elemento, efeito e o estágio da fruta em que abre. */
+  function moveCard(m) {
+    return { id: m.id, name: m.name, kind: m.kind, element: m.element || null, status: m.status ? STATUS_EFFECTS[m.status].label : null,
+      stat: m.stat ? (m.stat.who === 'eu' ? '+' : '−') + STAT_LABELS[m.stat.id] : null, stage: m.stage || null, locked: Boolean(m.locked) };
+  }
+
+  /** Os golpes do capitão fora da luta, por galho (as técnicas de poder ficam na ficha de poder). Só leitura. */
+  function moveBook() {
+    const arm = armKind();
+    return [
+      { id: 'corpo', label: 'Corpo', moves: BASE_MOVES.filter(m => m.branch === 'corpo') },
+      { id: 'arma', label: 'Arma', moves: BASE_MOVES.filter(m => m.branch === 'arma' && m.weapon === arm) },
+      { id: 'fruta', label: 'Fruta do Diabo', moves: captainFruitMoves() },
+      { id: 'especial', label: 'Especial', moves: BASE_MOVES.filter(m => m.special) }
+    ].map(g => ({ id: g.id, label: g.label, moves: g.moves.map(moveCard) })).filter(g => g.moves.length);
+  }
+
+  /** Os golpes da fruta de um tripulante, abertos e fechados, pelo domínio dele na fruta. Só leitura. */
+  function crewMoveBook(memberId) {
+    const m = crewMemberById(memberId);
+    const g = m ? growthOf(m) : null;
+    return g && g.fruit && g.fruit.name ? fruitMovesFor(g.fruit.name, stageForXp(g.mastery && g.mastery.akuma_no_mi).stage).map(moveCard) : [];
+  }
+
+  /** O golpe de rua, de arma ou da fruta que o capitão sabe, pelo código. O especial entra sempre: quem libera é a barra. */
   function baseMove(id) {
-    const m = BASE_MOVES.find(x => x.id === String(id || '').toUpperCase());
+    const key = String(id || '').toUpperCase();
+    if (key.startsWith('FRT-')) return captainFruitMoves().find(x => x.id === key && !x.locked) || null;
+    const m = BASE_MOVES.find(x => x.id === key);
     return m && (!m.weapon || m.weapon === armKind()) ? m : null;
   }
 
@@ -1803,9 +1863,15 @@
         { tech: true, element: techElement(t), note: t.note || '', overexert: !ok, why: '' });
     });
     const esp = BASE_MOVES.filter(m => m.special).map(m => row(m, {}));
+    // Golpes da fruta: os abertos para usar; o próximo fechado aparece com o estágio que falta.
+    const fruitAll = captainFruitMoves();
+    const nextLocked = fruitAll.find(m => m.locked);
+    const fruta = fruitAll.filter(m => !m.locked || m === nextLocked)
+      .map(m => row(m, { element: m.element || null, fruit: true, why: m.locked ? 'Abre no estágio ' + m.stage + ' da fruta' : '' }));
     const groups = [
       { id: 'corpo', label: 'Corpo', moves: corpo },
       { id: 'arma', label: 'Arma', moves: arma },
+      { id: 'fruta', label: 'Fruta do Diabo', moves: fruta },
       { id: 'tecnica', label: 'Técnicas e poderes', moves: tecs },
       { id: 'especial', label: 'Especial', moves: esp }
     ].filter(g => g.moves.length);
@@ -2125,7 +2191,10 @@
           return null;
         }
         const aim = mv ? aimOf(mv, foeId, fight) : p.powerTechniqueId ? aimOf({ acc: MOVE_RULES.techAcc }, foeId, fight) : { force: 100, ok: true };
-        const fxMult = (mv ? mv.power : 1) * stageValue('forca', fight.st.cap.forca) / stageValue('defesa', fight.st.foe.defesa) * fxHit(fight, 'cap') * (aim.ok ? 1 : MOVE_RULES.grazeMult) * (mv && mv.special ? MOVE_RULES.gauge.mult : 1);
+        // Golpe da fruta com elemento (ADR 0039): a tabela de fraquezas vale no soco, como vale na técnica.
+        const fruitEl = mv && mv.element ? elementOf(mv.element) : null;
+        const fruitEdge = fruitEl ? elementEdge(fruitEl, foeElId) * (env.elements[fruitEl] || 1) * fxElem(fight, 'foe', fruitEl) * (TF.elem || 1) : 1;
+        const fxMult = fruitEdge * (mv ? mv.power : 1) * stageValue('forca', fight.st.cap.forca) / stageValue('defesa', fight.st.foe.defesa) * fxHit(fight, 'cap') * (aim.ok ? 1 : MOVE_RULES.grazeMult) * (mv && mv.special ? MOVE_RULES.gauge.mult : 1);
         const B = R.breath;
         const key = p.powerTechniqueId ? 'tecnica:' + p.powerTechniqueId : p.heavy ? 'forte' : mv && mv.id !== 'GLP-01' ? 'golpe:' + mv.id : 'golpe';
         const seen = fight.habit[key] || 0;
@@ -2139,7 +2208,8 @@
         const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: (env.elements[techEl] || 1) * fxElem(fight, 'foe', techEl) * (techEl ? TF.elem || 1 : 1), extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath + (mv ? mv.cost : 0) - (TF.breath || 0), extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
-        out.element = elementNote(p.powerTechniqueId, foeId, env, hit.result);
+        out.element = fruitEl ? (hit.result.totalDamage > 0 && foeElId ? { id: fruitEl, edge: elementEdge(fruitEl, foeElId), foe: foeElId, place: env.elements[fruitEl] || 1 } : null)
+          : elementNote(p.powerTechniqueId, foeId, env, hit.result);
         // A barra do especial: o que o golpe tirou e o elemento fraco acertado. O especial gasta a barra inteira.
         const G = MOVE_RULES.gauge;
         const weakHit = Boolean(out.element && out.element.edge > 1);
@@ -3446,6 +3516,8 @@
     chiefView,
     roundChoices,
     moveMenu,
+    moveBook,
+    crewMoveBook,
     talentView,
     learnTalent,
     crewTalentView,

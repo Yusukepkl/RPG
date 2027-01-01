@@ -3525,6 +3525,7 @@ function renderCrewGrowthHtml(member) {
         ${g.rankWall ? row('Falta um feito: vencer, ao lado do bando, alguém do mesmo rank ou mais forte.', 'text-amber-200') : ''}
         ${systems || row('Ainda não segue nenhum caminho de poder.', 'text-slate-400')}
         ${g.fruit ? row(`<strong class="text-rose-200">Fruta do Diabo:</strong> ${esc(g.fruit.name || g.fruit.type)}. Não nada, e não há como desfazer.`) : ''}
+        ${moveBookHtml([{ id: 'fruta', label: 'Golpes da fruta', moves: window.UVP_COMBAT_RESOLVER.crewMoveBook(m.id) }].filter(x => x.moves.length), 'ficha-golpes', 'Golpes')}
         ${g.haki.map(h => row(`<strong class="text-violet-200">Haki, ${esc(h.label)}:</strong> ${esc(h.effect)}`)).join('')}
         ${crewTalentsHtml(m)}
         ${g.school ? row(`<strong class="text-emerald-200">Escola:</strong> ${esc(g.school.label)}, ${g.school.days} de ${g.school.need} dias de aula. ${g.school.here ? 'Fora do serviço até acabar.' : 'Parada: só anda na ilha de quem ensina.'}`) : ''}
@@ -4768,10 +4769,30 @@ function showCaptainCard() {
     if (r.ok && typeof saveState === 'function') saveState();
     showCaptainCard();
   }));
+  const moves = document.createElement('div');
+  moves.className = 'card';
+  moves.innerHTML = moveBookHtml(window.UVP_COMBAT_RESOLVER.moveBook(), 'capitao-golpes', 'Golpes');
   root.innerHTML = '';
-  root.append(card, talents, book);
+  root.append(card, moves, talents, book);
   return window.UVP_POWER_REGISTRY.renderHub(inner);
 }
+/** Uma linha de golpe numa ficha: nome, elemento e efeito; o fechado diz em que estágio da fruta abre. */
+function moveLineHtml(m) {
+  const bits = [m.element ? ELEMENT_TABLE[m.element].label : '', m.status || '', m.stat || '', m.kind === 'reforco' ? 'reforço' : m.kind === 'status' ? 'sem dano' : ''].filter(Boolean);
+  return `<li class="text-xs leading-snug ${m.locked ? 'text-slate-500' : 'text-slate-200'}"><strong class="${m.locked ? 'text-slate-400' : 'text-slate-100'}">${esc(m.name)}</strong>${bits.length ? ' · ' + esc(bits.join(', ')) : ''}${m.locked ? ` · abre no estágio ${m.stage} da fruta` : ''}</li>`;
+}
+
+/**
+ * Os golpes de quem luta, fora da luta (ADR 0039), por galho, cada galho num bloco que abre.
+ * @param {Array<{id: string, label: string, moves: object[]}>} groups
+ */
+function moveBookHtml(groups, id, title) {
+  if (!groups.length) return '';
+  const fold = (g) => `<details class="uvp-fold text-xs"><summary><span class="text-slate-100 font-semibold">${esc(g.label)} (${g.moves.filter(m => !m.locked).length} de ${g.moves.length})</span></summary>
+    <ul class="space-y-0.5 pt-1">${g.moves.map(moveLineHtml).join('')}</ul></details>`;
+  return `<div id="${id}" class="space-y-1.5 text-xs"><strong class="text-slate-100">${esc(title)}</strong>${groups.map(fold).join('')}</div>`;
+}
+
 /**
  * A árvore de talentos do capitão (ADR 0038): os pontos, de onde vieram, e cada galho com o que já aprendeu, o que dá para aprender e o
  * que falta. Aprender é toque e não se desfaz.

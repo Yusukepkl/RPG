@@ -2745,6 +2745,16 @@ const BASE_MOVES = Object.freeze([
   Object.freeze({ id: 'GLP-ESP', name: 'Golpe Especial', branch: 'especial', kind: 'ataque', power: 1, cost: 0, acc: 100, special: true, line: '{cap} junta tudo o que guardou na luta num golpe só.' })
 ]);
 
+/**
+ * A frase da cena de um golpe de fruta, pelo jeito dele ({golpe} = o nome). Os golpes de cada fruta moram no códex (GOLPES_FRUTAS,
+ * feita por scripts/codex/golpes-frutas.mjs); cada estágio de domínio da fruta abre um (ADR 0039).
+ */
+const FRUIT_MOVE_LINES = Object.freeze({
+  ataque: '{cap} solta {golpe} em cima de {foe}.',
+  status: '{cap} usa {golpe} contra {foe}.',
+  reforco: '{cap} usa {golpe}, e o corpo responde.'
+});
+
 /** Quanto um degrau de atributo vale: multiplicador para força e defesa, pontos para velocidade e foco. Conta pura. */
 function stageValue(stat, step) {
   const S = MOVE_RULES.stages;

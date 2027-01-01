@@ -29,6 +29,8 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Árvore de talentos, parte 3, golpes das frutas: cinco golpes para cada uma das 376 frutas, um por estágio de domínio, com o elemento da fruta na
+  tabela de fraquezas; galho Fruta do Diabo no menu da luta, bloco Golpes na aba Capitão e golpes da fruta na ficha do tripulante.
 - Árvore de talentos, parte 2, talentos e passivas: pontos que vêm de subir de estágio, aprender com mestre, lição de chefão e vitória difícil;
   galhos de poder, classe e subclasse na aba Capitão, com a subclasse de Capitão escolhida pela árvore; o bando escolhe os talentos da classe sozinho,
   e a ficha de cada tripulante mostra os dele.
