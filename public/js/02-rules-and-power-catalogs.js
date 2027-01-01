@@ -7322,6 +7322,47 @@ const DIARY_RULES = freezeDeep({
   }
 });
 
+/**
+ * Moldes de saga do códex no jogo (0.22.0): os 30 moldes (docs/lore/codex/sagas, UVP_LORE_MOTOR.sagaTemplates) viram
+ * sagas. Cada um tem mar, gatilho, etapas, custo de ganhar, custo de perder e o que fica, ligados a facções,
+ * mistérios e ilhas do códex. A saga vem do mar onde o bando está; as etapas do meio chegam como notícia a quem
+ * está no mesmo mar; o desfecho mexe com as facções ligadas e, quando o bando agiu, deixa um pedaço do mistério.
+ */
+const SAGA_CODEX_RULES = freezeDeep({
+  /** Quanto o gatilho puxa cada fama do bando (a fama pesa na escolha, como nos moldes base). */
+  paths: {
+    'fama': { temido: 3, defensor: 1 }, 'facção': { colaborador: 2, discreto: 2 }, 'rival': { temido: 2, defensor: 1 },
+    'mistério': { discreto: 3, defensor: 1 }, 'dívida': { colaborador: 3 }, 'ferida': { defensor: 3 }, 'mar': { discreto: 1, defensor: 1 }
+  },
+  /**
+   * A saga vem do mar onde o bando está: moldes desse mar e os gerais (sem mar). Só quando sobram menos que minSameSea
+   * (sem repetir o da saga anterior) entram os de outros mares, e aí o do mesmo mar vale sameSeaWeight vezes mais.
+   */
+  minSameSea: 2,
+  sameSeaWeight: 4,
+  /** Atos do bando que ajudam quem sofre e que pioram, para todo molde do códex. */
+  help: ['salvamento', 'libertar-ilha', 'resgate-preso', 'feito-tripulante', 'avisar-procurado'],
+  harm: ['ataque-civis', 'entregar-procurado', 'saque-mercante', 'delatar-lacre'],
+  /** Quem está no centro da saga do códex. */
+  figure: { kind: 'civil', papel: 'gente do lugar' },
+  /** Tensão das facções ligadas no desfecho: cai quando o bando ajudou, sobe quando piorou ou ninguém segurou. */
+  heat: { ajudou: -2, piorou: 2, semA: -1, semB: 2 },
+  /**
+   * Quando o bando não agiu, outro bando do códex que navega naquele mar fica com a saga: resolve a crise (semA) ou
+   * tira proveito dela (semB). Sai no jornal e, para quem está no mesmo mar, na cena. O mundo não espera o bando.
+   */
+  rival: {
+    semA: 'O bando {bando}, do capitão {capitao}, resolveu a crise em {ilha} antes de todo mundo.',
+    semB: 'O bando {bando}, do capitão {capitao}, tirou proveito da crise em {ilha} e saiu de lá mais forte.'
+  },
+  /** Começo de cada texto (o resto vem do molde). */
+  lead: {
+    hook: 'Em {ilha}, {figura} traz a notícia: ', stage: 'De {ilha} chega mais: ', crisis: 'Em {ilha}, a coisa aperta: ',
+    ajudou: 'Em {ilha}, o bando pesou a favor de quem sofria. ', piorou: 'Em {ilha}, o bando ficou do lado de quem apertava. ',
+    semA: 'Em {ilha}, a coisa se acertou sem o bando. ', semB: 'Em {ilha}, ninguém segurou a situação. '
+  }
+});
+
 const SAGA_TUNING = freezeDeep({
   /** Calma entre duas sagas (melhoria 31): descanso, notícias e o próximo gancho. */
   calmDays: [14, 20],

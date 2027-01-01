@@ -16194,8 +16194,10 @@
     if (!Array.isArray(list)) return [];
     const pick = (m, ...keys) => { for (const k of keys) if (m[k] !== undefined && m[k] !== null && m[k] !== '') return m[k]; return null; };
     const deeds = (x) => (Array.isArray(x) ? x : []).map(String).filter(k => DEED_TYPES[k]);
-    return list.map(m => {
+    if (sagaCodexMolds.cache && sagaCodexMolds.cache.list === list) return sagaCodexMolds.cache.molds;
+    const molds = list.map(m => {
       if (!m || typeof m !== 'object') return null;
+      if (Array.isArray(m.stages)) return sagaFromCodex(m);
       const fig = pick(m, 'figure', 'figura') || {};
       const out = {
         id: String(pick(m, 'id') || ''), label: String(pick(m, 'label', 'nome', 'name') || ''),
@@ -16207,27 +16209,58 @@
       const ok = out.id && out.label && out.help.length && ['hook', 'crisis', 'ajudou', 'piorou', 'semA', 'semB'].every(k => typeof out[k] === 'string' && out[k].includes('{ilha}'));
       return ok ? out : null;
     }).filter(Boolean);
+    sagaCodexMolds.cache = { list, molds };
+    return molds;
+  }
+  /**
+   * Molde do códex no formato dos moldes de saga (SAGA_CODEX_RULES): a primeira etapa vira o gancho, a última a
+   * crise, as do meio notícias; o custo de ganhar e o de perder viram os fins com o bando, e o que fica, os fins sem ele.
+   */
+  function sagaFromCodex(t) {
+    const C = SAGA_CODEX_RULES;
+    const stages = (t.stages || []).map(x => String(x || '').trim()).filter(Boolean);
+    if (!t.id || !t.name || stages.length < 2 || !t.winCost || !t.loseCost || !t.aftermath) return null;
+    const low = (x) => x.charAt(0).toLowerCase() + x.slice(1);
+    const links = Array.isArray(t.links) ? t.links.map(String) : [];
+    const L = window.UVP_LORE_MOTOR;
+    return {
+      id: String(t.id), label: String(t.name), sea: t.kind === 'geral' ? null : (t.sea || null), trigger: t.trigger || '',
+      paths: C.paths[t.trigger] || {}, figure: { kind: C.figure.kind, papel: C.figure.papel }, help: C.help.slice(), harm: C.harm.slice(),
+      hook: C.lead.hook + low(stages[0]), crisis: C.lead.crisis + low(stages[stages.length - 1]),
+      steps: stages.slice(1, -1).map(x => C.lead.stage + low(x)),
+      ajudou: C.lead.ajudou + t.winCost, piorou: C.lead.piorou + t.loseCost, semA: C.lead.semA + t.aftermath, semB: C.lead.semB + t.aftermath,
+      facs: links.filter(id => L && L.factionById(id)), mys: links.filter(id => L && L.mysteryById(id)), places: links.filter(code => atlasIsland(code))
+    };
   }
   function sagaMolds() { const c = sagaCodexMolds(); return c.length >= 2 ? c : SAGA_MOLDS; }
   function sagaMold(id) { return sagaMolds().find(m => m.id === id) || SAGA_MOLDS.find(m => m.id === id) || null; }
 
-  /** Molde pela fama do bando, nunca o mesmo da saga anterior. */
-  function sagaPickMold(a, S) {
+  /** Molde pela fama do bando e pelo mar onde ele está, nunca o mesmo da saga anterior. */
+  function sagaPickMold(a, S, sea) {
     const last = S.history[0] ? S.history[0].moldId : null;
     const pathId = arcsPath(a).id;
-    const pool = sagaMolds().filter(m => m.id !== last);
-    const total = pool.reduce((n, m) => n + (Number(m.paths[pathId]) || 0) + 1, 0);
+    const all = sagaMolds().filter(m => m.id !== last);
+    // A saga vem do mar onde o bando está: moldes desse mar e os gerais. Outro mar só quando este não tem o bastante.
+    const here = all.filter(m => !m.sea || m.sea === sea);
+    const pool = here.length >= SAGA_CODEX_RULES.minSameSea ? here : all;
+    const weight = (m) => ((Number(m.paths[pathId]) || 0) + 1) * (!m.sea || m.sea === sea ? SAGA_CODEX_RULES.sameSeaWeight : 1);
+    const total = pool.reduce((n, m) => n + weight(m), 0);
     let r = arcsRoll(a, 'saga-molde|' + S.n) * total;
-    for (const m of pool) { r -= (Number(m.paths[pathId]) || 0) + 1; if (r < 0) return m; }
+    for (const m of pool) { r -= weight(m); if (r < 0) return m; }
     return pool[pool.length - 1];
   }
 
   /** Ilha do mesmo mar, perto do bando, fora das últimas ilhas de saga e do arquipélago de passagem. */
-  function sagaPickPlace(a, S) {
+  /** De onde o bando parte para a próxima saga: a ilha onde está, ou a da última saga. */
+  function sagaFrom(S) { return atlasIsland(state.islandCode) || (S.history[0] && atlasIsland(S.history[0].code)) || null; }
+  function sagaPickPlace(a, S, mold) {
     const recent = S.history.slice(0, SAGA_TUNING.recentPlaces).map(h => h.code);
-    const from = atlasIsland(state.islandCode) || (S.history[0] && atlasIsland(S.history[0].code)) || null;
+    const from = sagaFrom(S);
     const sea = from ? from.sea : null;
     const fits = (isl) => isl && !isl.rumorOnly && !isPassageIsland(isl) && !recent.includes(isl.code) && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl.code));
+    // A ilha que o molde do códex nomeia, quando é do mesmo mar e cabe.
+    const named = (mold && mold.places || []).map(code => atlasIsland(code)).find(isl => fits(isl) && isl.sea === sea);
+    if (named) return named;
     let pool = ALL_ISLANDS.filter(isl => isl.sea === sea && fits(isl));
     if (!pool.length) pool = ALL_ISLANDS.filter(fits);
     if (from) pool = pool.slice().sort((x, y) => Math.abs(atlasPos(x) - atlasPos(from)) - Math.abs(atlasPos(y) - atlasPos(from)) || String(x.code).localeCompare(String(y.code)));
@@ -16236,9 +16269,10 @@
   }
 
   function sagaOpen(a, S, day, tx) {
-    const isl = sagaPickPlace(a, S);
+    const from = sagaFrom(S);
+    const mold = sagaPickMold(a, S, from ? from.sea : null);
+    const isl = sagaPickPlace(a, S, mold);
     if (!isl) return null;
-    const mold = sagaPickMold(a, S);
     S.n += 1;
     const n = S.n;
     const region = regionOfPlace(isl);
@@ -16278,11 +16312,71 @@
     arcsLog(a, day, 'Termina a saga ' + s.n + ': ' + text);
     if (w.acted) arcsJournal(day, text);
     a.notes.push(text);
-    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending, ch: chapterPack(chapterOf(s.startedDay, day)) });
+    const clue = sagaAftermath(a, s, mold, ending, w, day);
+    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending, ch: chapterPack(chapterOf(s.startedDay, day)), mys: clue || undefined, rival: s.rival || undefined });
     if (S.history.length > SAGA_TUNING.historyKept) S.history.length = SAGA_TUNING.historyKept;
     S.current = null;
     S.nextDay = day + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|' + s.n);
     if (tx) tx.queueEvent('SAGA_ENDED', { n: s.n, moldId: s.moldId, code: s.code, ending, day }, { sourceEngine: 'UVP_ARCS' });
+  }
+
+  /**
+   * O que a saga do códex deixa no mundo (SAGA_CODEX_RULES): as facções ligadas esfriam ou esquentam pelo fim, e quando
+   * o bando agiu, ele guarda um pedaço do mistério ligado ao molde (a próxima pista pública, como numa investigação).
+   * Devolve o mistério que ganhou pedaço, ou null.
+   */
+  function sagaAftermath(a, s, mold, ending, w, day) {
+    const Lm = window.UVP_LORE_MOTOR;
+    if (!mold || !Lm) return null;
+    const L = ensureLiving();
+    if (L && Array.isArray(mold.facs) && mold.facs.length) {
+      if (!L.codexFactions || typeof L.codexFactions !== 'object') L.codexFactions = {};
+      const step = Number(SAGA_CODEX_RULES.heat[ending]) || 0;
+      mold.facs.forEach(id => {
+        const f = Lm.factionById(id);
+        if (!f) return;
+        const cur = L.codexFactions[f.id] || { sea: f.sea, heat: 0, status: 'ativa', lastDay: 0, clashes: 0 };
+        const heat = Math.max(0, Math.min(10, (Number(cur.heat) || 0) + step));
+        L.codexFactions[f.id] = Object.assign({}, cur, { heat, status: heat >= 5 ? 'alerta' : 'ativa', lastAction: f.name + (step > 0 ? ' saiu mais forte' : ' perdeu força') + ' depois da saga em ' + s.name + '.' });
+      });
+    }
+    if (!w.acted) sagaRival(a, s, ending, day);
+    const mysId = Array.isArray(mold.mys) ? mold.mys[0] : null;
+    if (!w.acted || !mysId) return null;
+    const v = ensureState();
+    if (!ensureCodexMysterySlot(v, mysId)) return null;
+    const ms = v.mysteries[mysId];
+    if (ms.status === 'Confirmado') return null;
+    const clue = Lm.nextPublicClue(mysId, v.mysteries);
+    if (!clue) return null;
+    ms.discoveredClues.push({ text: clue, source: 'Saga ' + s.n + ', em ' + s.name, day });
+    if (ms.status === 'Oculto') ms.status = 'Em andamento';
+    const m = Lm.mysteryById(mysId);
+    a.notes.push('No meio da saga, o bando guardou um pedaço de um mistério antigo: ' + (m && m.question ? m.question : m ? m.title : 'uma pergunta sem resposta') + '.');
+    return mysId;
+  }
+
+  /** Sem o bando, outro bando do códex daquele mar fica com a saga (SAGA_CODEX_RULES.rival): jornal, cena e o nome na saga. */
+  function sagaRival(a, s, ending, day) {
+    const Lm = window.UVP_LORE_MOTOR;
+    const tpl = SAGA_CODEX_RULES.rival[ending];
+    const isl = atlasIsland(s.code);
+    if (!Lm || typeof Lm.crewsView !== 'function' || !tpl || !isl) return null;
+    const L = ensureLiving();
+    const pool = Lm.crewsView(L, isl.sea).filter(c => c && c.name && c.captain).sort((x, y) => String(x.id).localeCompare(String(y.id)));
+    if (!pool.length) return null;
+    const c = pool[Math.floor(arcsRoll(a, 'saga-rival|' + s.n) * pool.length) % pool.length];
+    const text = arcText(tpl, { bando: c.name, capitao: c.captain, ilha: s.name });
+    if (L) {
+      if (!L.codexCrews || typeof L.codexCrews !== 'object') L.codexCrews = {};
+      const cur = L.codexCrews[c.id] || { sea: c.sea, lastDay: 0, status: 'navegando', clashes: 0 };
+      L.codexCrews[c.id] = Object.assign({}, cur, { sea: isl.sea, lastAction: text });
+    }
+    publishNews({ tipo: 'bando-famoso', code: s.code, headline: text, day, rank: 'B' });
+    const here = arcsHere();
+    if (here && here.sea === isl.sea) a.notes.push('Dizem no cais: ' + text.charAt(0).toLowerCase() + text.slice(1));
+    s.rival = c.name;
+    return c;
   }
 
   /** Passo das sagas, no dia e na cena: abre, vira crise e fecha pelo relógio. */
@@ -16295,6 +16389,16 @@
     if (S.nextDay === null) S.nextDay = (Number(a.arcs.arc5.completedDay) || day) + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|0');
     if (!S.current) { if (day >= S.nextDay) sagaOpen(a, S, day, tx); return; }
     const s = S.current;
+    const steps = (sagaMold(s.moldId) || {}).steps || [];
+    // As etapas do meio chegam como notícia, espalhadas entre o gancho e a crise, a quem está no mesmo mar.
+    while (s.phase === 'comeco' && (Number(s.step) || 0) < steps.length) {
+      const i = Number(s.step) || 0;
+      const at = s.startedDay + Math.round((i + 1) * (s.crisisDay - s.startedDay) / (steps.length + 1));
+      if (day < at) break;
+      s.step = i + 1;
+      const here = arcsHere();
+      if (here && here.sea === (atlasIsland(s.code) || {}).sea) a.notes.push(sagaText(steps[i], s));
+    }
     if (s.phase === 'comeco' && day >= s.crisisDay) {
       s.phase = 'crise';
       const here = arcsHere();
@@ -16387,7 +16491,7 @@
           if (lines[0] !== chapterLines(chapterUnpack({}))[0]) out.push({ id: 'calma-' + h.n, title: 'Depois da saga ' + h.n, place: '', from: h.endDay + 1, to: null, open: true, ending: '', lines });
         }
         out.push({ id: 'saga-' + h.n, title: 'Saga ' + h.n + ': ' + (mold.label || ''), place: h.name, from: h.startedDay, to: h.endDay, open: false,
-          ending: mold[h.ending] ? sagaText(mold[h.ending], { name: h.name, figure: h.figure, papel: (mold.figure || {}).papel }) : '', lines: chapterLines(c) });
+          ending: mold[h.ending] ? sagaText(mold[h.ending], { name: h.name, figure: h.figure, papel: (mold.figure || {}).papel }) : '', lines: (h.rival ? ['Quem ficou com a saga: ' + h.rival + '.'] : []).concat(chapterLines(c)) });
       });
     }
     if (a && a.arcs) {
@@ -16787,7 +16891,9 @@
     timeSkip,
     timeSkipReady,
     diary: captainDiary,
-    recap: openingRecap
+    recap: openingRecap,
+    /** Cópia do molde de uma saga (só leitura), para a tela e os testes. */
+    sagaMold: (id) => { const m = sagaMold(id); return m ? JSON.parse(JSON.stringify(m)) : null; }
   });
 
   // ---------------------------------------------------------------------------
