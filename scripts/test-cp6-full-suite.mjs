@@ -54,7 +54,7 @@ runCase(suite.unitTests, 'CP6-UNIT-01', 'Boot VM sem erros e 100% da auditoria d
   return `locks=${boot.locksCount}/${EXPECTED_CANON_LOCKS} · audit=${boot.auditScore}`;
 });
 
-runCase(suite.unitTests, 'CP6-UNIT-02', 'Pure-JS SHA-256 parity e sincronia de versão UVP_QUALITY_META (5.0.0)', () => {
+runCase(suite.unitTests, 'CP6-UNIT-02', 'Pure-JS SHA-256 parity, versão do app e metadados dos módulos', () => {
   const probe = vm.runInContext(`({
     sha: window.UVP_UPDATE_SYSTEM.sha256Hex('cp6-integrity-probe'),
     meta: window.UVP_QUALITY_META,
@@ -63,15 +63,22 @@ runCase(suite.unitTests, 'CP6-UNIT-02', 'Pure-JS SHA-256 parity e sincronia de v
     rulesV: window.UVP_RULES_AUTHORITY && window.UVP_RULES_AUTHORITY.version,
     sys5V: window.UVP_SYSTEMIC_ENGINES && window.UVP_SYSTEMIC_ENGINES.version
   })`, boot.sandbox);
+  const packageVersion = JSON.parse(fs.readFileSync(path.join(rootDir, 'package.json'), 'utf8')).version;
+  const changelog = fs.readFileSync(path.join(rootDir, 'CHANGELOG.md'), 'utf8');
+  const changelogVersion = changelog.match(/^## (\d+\.\d+\.\d+),/m)?.[1];
+  const runtimeModules = fs.readdirSync(path.join(rootDir, 'public/js'))
+    .filter(file => /^\d{2}-.+\.js$/.test(file) && file.slice(0, 2) !== '00');
   assert.equal(probe.sha, sha256('cp6-integrity-probe'));
+  assert.equal(packageVersion, changelogVersion);
+  assert.equal(reg.installedVersion, packageVersion);
+  assert.equal(reg.dataStore.collections._meta.externalModulesCount, runtimeModules.length);
   assert.equal(probe.meta.version, '5.0.0');
   assert.equal(probe.meta.engineVersion, '5.0.0');
   assert.equal(probe.archV, '5.0.0');
   assert.equal(probe.narV, '5.0.0');
   assert.equal(probe.rulesV, '5.0.0');
   assert.equal(probe.sys5V, '5.0.0');
-  assert.equal(reg.installedVersion, '5.0.0');
-  return `version=${probe.meta.version} · parity SHA-256 + 4 módulos núcleo OK`;
+  return `app=${packageVersion}, motores=${probe.meta.version} · ${runtimeModules.length} módulos runtime e hash SHA-256 OK`;
 });
 
 runCase(suite.unitTests, 'CP6-UNIT-03', 'UVP_SEC.sanitizeImportJson bloqueia prototype pollution e preserva travas canônicas', () => {

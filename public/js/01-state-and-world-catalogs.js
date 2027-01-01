@@ -263,17 +263,30 @@ const VOICE_STAGES = ['Neural PT-BR Local', 'Kitsune', 'Piper', 'Kokoro', 'Chatt
  * São culturas de ilhas e clãs deste oceano, nunca outros universos. A primeira é a cultura
  * comum do mar; as demais têm terra natal e presença por região (ISLAND_TRADITIONS, abaixo).
  */
-const CULTURES = ['Corsários (One Piece)', 'Clãs de Selos (Naruto)', 'Conventos de Barreiras (Jujutsu)', 'Reinos de Grimórios (Black Clover)', 'Dojôs da Lâmina Espiritual (Bleach)', 'Guildas de Caçadores (Hunter x Hunter)', 'Serras da Respiração (Demon Slayer)', 'Ilhas-Templo de Ki (Dragon Ball)', 'Fortalezas do Ferro Negro (Berserk)', 'Oficinas da Troca (Fullmetal Alchemist)', 'Atóis dos Despertos (X-Men / Marvel)', 'Portos de Detetives (DC / Vertigo)'];
+const CULTURES = ['Corsários', 'Clãs de Selos', 'Conventos de Barreiras', 'Reinos de Grimórios', 'Dojôs da Lâmina Espiritual', 'Guildas de Caçadores', 'Serras da Respiração', 'Ilhas-Templo de Ki', 'Fortalezas do Ferro Negro', 'Oficinas da Troca', 'Atóis dos Despertos', 'Portos de Detetives'];
 
 /** Nomes antigos de cultura (saves anteriores) → tradição atual. */
 const LEGACY_CULTURE_MAP = Object.freeze({
-  'One Piece (Clássica)': 'Corsários (One Piece)',
-  'Shinobi (Naruto)': 'Clãs de Selos (Naruto)',
-  'Feitiçaria/Maldições (Jujutsu)': 'Conventos de Barreiras (Jujutsu)',
-  'Grimório/Magia (Black Clover)': 'Reinos de Grimórios (Black Clover)',
-  'Mutante/Linhagem (X-Men)': 'Atóis dos Despertos (X-Men / Marvel)',
-  'Vigília/Heroica (Marvel/DC)': 'Portos de Detetives (DC / Vertigo)',
-  'Alquimia/Espada (Outras)': 'Oficinas da Troca (Fullmetal Alchemist)'
+  'One Piece (Clássica)': 'Corsários',
+  'Corsários (One Piece)': 'Corsários',
+  'Shinobi (Naruto)': 'Clãs de Selos',
+  'Clãs de Selos (Naruto)': 'Clãs de Selos',
+  'Feitiçaria/Maldições (Jujutsu)': 'Conventos de Barreiras',
+  'Conventos de Barreiras (Jujutsu)': 'Conventos de Barreiras',
+  'Grimório/Magia (Black Clover)': 'Reinos de Grimórios',
+  'Reinos de Grimórios (Black Clover)': 'Reinos de Grimórios',
+  'Dojôs da Lâmina Espiritual (Bleach)': 'Dojôs da Lâmina Espiritual',
+  'Guildas de Caçadores (Hunter x Hunter)': 'Guildas de Caçadores',
+  'Serras da Respiração (Demon Slayer)': 'Serras da Respiração',
+  'Ilhas-Templo de Ki (Dragon Ball)': 'Ilhas-Templo de Ki',
+  'Fortalezas do Ferro Negro (Berserk)': 'Fortalezas do Ferro Negro',
+  'Mutante/Linhagem (X-Men)': 'Atóis dos Despertos',
+  'Mutante/Linhagem (X-Men / Marvel)': 'Atóis dos Despertos',
+  'Atóis dos Despertos (X-Men / Marvel)': 'Atóis dos Despertos',
+  'Vigília/Heroica (Marvel/DC)': 'Portos de Detetives',
+  'Portos de Detetives (DC / Vertigo)': 'Portos de Detetives',
+  'Alquimia/Espada (Outras)': 'Oficinas da Troca',
+  'Oficinas da Troca (Fullmetal Alchemist)': 'Oficinas da Troca'
 });
 
 /**
@@ -412,10 +425,10 @@ function createEmptyState() {
       { term: 'Fruta do Diabo', def: 'Frutas raras que concedem poder ao custo de perder a capacidade de nadar e fraqueza à Pedra do Mar.' },
       { term: 'Ponteiro de Rota', def: 'Bússola magnética indispensável para navegar na Grande Linha e no Novo Mundo.' },
       { term: 'Pedra do Mar', def: 'Pedra que anula usuários de Fruta do Diabo em contato físico.' },
-      { term: 'Selo Shinobi (Naruto)', def: 'Ofício raro de certas ilhas deste mesmo mundo; exige aprendizado e fôlego.' },
-      { term: 'Voto Amaldiçoado (Jujutsu)', def: 'Pacto com restrição real em troca de desempenho maior.' },
-      { term: 'Grimório (Black Clover)', def: 'Livro antigo vinculado à cultura de arquipélagos isolados.' },
-      { term: 'Fator Mutante (X-Men)', def: 'Traço hereditário que sofre preconceito social e vigilância da Marinha.' }
+      { term: 'Selo dos Clãs', def: 'Ofício raro de certas ilhas deste mesmo mundo; exige aprendizado e fôlego.' },
+      { term: 'Voto dos Conventos', def: 'Pacto com restrição real em troca de desempenho maior.' },
+      { term: 'Grimório dos Reinos', def: 'Livro antigo vinculado à cultura de arquipélagos isolados.' },
+      { term: 'Dom dos Despertos', def: 'Traço hereditário que sofre preconceito social e vigilância da Marinha.' }
     ],
     bountyBoard: [
       { id: 'bnt-1', target: 'Capitão Bruma Negra', reward: 18000000, tier: 'B', sea: 'Mar do Leste', status: 'ativo', note: 'Cartaz do Morgans: saqueou comboios mercantes perto de Shells Town.' },
@@ -474,10 +487,10 @@ function createEmptyState() {
     // de faccoes-e-bandos.md (o Ruivo é o assento 1 dos Imperadores; a Esquadra do Casco Torto são das Ordens do Grimório).
     factions: [],
     otherCrews: [
-      { id: 'oc-2', name: 'Piratas do Coração (real)', origin: 'Real / Inspirada', captain: 'Lúcio Alencar (rumor)', sea: 'Grande Linha', culture: 'Corsários (One Piece)', tier: 'S', power: 78, members: 8, bounty: 500000000, clock: 1, maxClock: 5, status: 'Movimento discreto por rotas frias.' },
-      { id: 'oc-4', name: 'Lâminas da Maré Verde (original)', origin: 'Original', captain: 'Tobias Arn (original)', sea: 'Mar do Norte', culture: 'Fortalezas do Ferro Negro (Berserk)', tier: 'B', power: 54, members: 6, bounty: 120000000, clock: 2, maxClock: 5, status: 'Evitando bloqueios da Marinha.' },
-      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', origin: 'Mista / Original', captain: 'Capitã Vespera (original)', sea: 'Mar do Leste', culture: 'Conventos de Barreiras (Jujutsu)', tier: 'C', power: 40, members: 7, bounty: 32000000, clock: 1, maxClock: 5, status: 'Disputando rotas de contrabando.' },
-      { id: 'oc-6', name: 'Presas do Atol (original)', origin: 'Original', captain: 'Brann Holloway (original)', sea: 'Mar do Oeste', culture: 'Atóis dos Despertos (X-Men / Marvel)', tier: 'B', power: 50, members: 5, bounty: 64000000, clock: 0, maxClock: 5, status: 'Bando pequeno e perigoso perto de atóis.' }
+      { id: 'oc-2', name: 'Piratas do Coração (real)', origin: 'Real / Inspirada', captain: 'Lúcio Alencar (rumor)', sea: 'Grande Linha', culture: 'Corsários', tier: 'S', power: 78, members: 8, bounty: 500000000, clock: 1, maxClock: 5, status: 'Movimento discreto por rotas frias.' },
+      { id: 'oc-4', name: 'Lâminas da Maré Verde (original)', origin: 'Original', captain: 'Tobias Arn (original)', sea: 'Mar do Norte', culture: 'Fortalezas do Ferro Negro', tier: 'B', power: 54, members: 6, bounty: 120000000, clock: 2, maxClock: 5, status: 'Evitando bloqueios da Marinha.' },
+      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', origin: 'Mista / Original', captain: 'Capitã Vespera (original)', sea: 'Mar do Leste', culture: 'Conventos de Barreiras', tier: 'C', power: 40, members: 7, bounty: 32000000, clock: 1, maxClock: 5, status: 'Disputando rotas de contrabando.' },
+      { id: 'oc-6', name: 'Presas do Atol (original)', origin: 'Original', captain: 'Brann Holloway (original)', sea: 'Mar do Oeste', culture: 'Atóis dos Despertos', tier: 'B', power: 50, members: 5, bounty: 64000000, clock: 0, maxClock: 5, status: 'Bando pequeno e perigoso perto de atóis.' }
     ],
     shichibukai: [],
     yonkou: [],
@@ -578,9 +591,9 @@ const SEA_QUOTAS = [
   { sea: 'Grande Linha', count: 400, prefix: 'GL', danger: [6, 8] },
   { sea: 'Novo Mundo', count: 400, prefix: 'NM', danger: [7, 10] },
   { sea: 'Ilha dos Homens-Peixe', count: 1, prefix: 'HP', danger: [6, 6], fixedName: 'Ilha dos Homens-Peixe', islandType: 'neutra', specialZone: 'Submarina',
-    fixed: { culture: 'Corsários (One Piece)', authority: 'Reino dos homens-peixe e sereias sob a Linha Vermelha', economy: 'Corais, resina de revestimento e guia de descida submarina', conflict: 'O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.' } },
+    fixed: { culture: 'Corsários', authority: 'Reino dos homens-peixe e sereias sob a Linha Vermelha', economy: 'Corais, resina de revestimento e guia de descida submarina', conflict: 'O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.' } },
   { sea: 'Inferno', count: 1, prefix: 'IF', danger: [10, 10], fixedName: 'Inferno (Fenda Profunda)', islandType: 'hostil', specialZone: 'Inferno',
-    fixed: { culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Nenhuma lei conhecida; maldições, demônios e apóstolos nativos', economy: 'Nenhuma: só relíquias, almas presas e o preço de sair', conflict: 'Algo antigo empurra a fenda de baixo para cima.' } }
+    fixed: { culture: 'Fortalezas do Ferro Negro', authority: 'Nenhuma lei conhecida; maldições, demônios e apóstolos nativos', economy: 'Nenhuma: só relíquias, almas presas e o preço de sair', conflict: 'Algo antigo empurra a fenda de baixo para cima.' } }
 ];
 /**
  * Ilhas de marco: os 14 locais da campanha (LOC-001..014, lore em UVP_EXPANSAO_COLOSSAL.db) são

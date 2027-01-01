@@ -2196,7 +2196,7 @@
   const culturePicture = (name) => affinityPicture(POWER_SYSTEMS_12.find(s => illustrationPlainName(systemCultureName(s)) === illustrationPlainName(name))).data;
 
   const UNICO_CAT_LABELS = { todas: 'Todas as categorias', ilhas: 'Ilhas', personagens: 'Personagens', itens: 'Itens e relíquias', poderes: 'Poderes e técnicas', culturas: 'Culturas', bestiario: 'Bestiário', misterios: 'Mistérios', faccoes: 'Facções', tripulacoes: 'Tripulações', eventos: 'Eventos', mundo: 'Mundo' };
-  const UNICO_CULTURAS = ['Corsários (One Piece)', 'Clãs de Selos (Naruto)', 'Conventos de Barreiras (Jujutsu)', 'Reinos de Grimórios (Black Clover)', 'Dojôs da Lâmina Espiritual (Bleach)', 'Guildas de Caçadores (Hunter x Hunter)', 'Serras da Respiração (Demon Slayer)', 'Ilhas-Templo de Ki (Dragon Ball)', 'Fortalezas do Ferro Negro (Berserk)', 'Oficinas da Troca (Fullmetal Alchemist)', 'Atóis dos Despertos (X-Men / Marvel)', 'Portos de Detetives (DC / Vertigo)'];
+  const UNICO_CULTURAS = ['Corsários', 'Clãs de Selos', 'Conventos de Barreiras', 'Reinos de Grimórios', 'Dojôs da Lâmina Espiritual', 'Guildas de Caçadores', 'Serras da Respiração', 'Ilhas-Templo de Ki', 'Fortalezas do Ferro Negro', 'Oficinas da Troca', 'Atóis dos Despertos', 'Portos de Detetives'];
 
   /** Enquanto a leitura da enciclopédia não chega. @param {{carregando: boolean, erro: string}} st */
   function codexWaitHtml(st) {

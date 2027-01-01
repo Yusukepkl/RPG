@@ -88,7 +88,7 @@ export function montarFaccoesETripulacoes(d, pessoas = []) {
     if (vistosFac.has(t.id)) { problemas.push(`CODEX_FACCOES: id repetido ${t.id}`); continue; }
     vistosFac.add(t.id);
 
-    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
     const reg = normalizarRegiao(t.mar || doCab(t.cab, 'mar') || doCab(t.cab, 'região'));
     if (reg.mapeada) neutrosFac.marMapeado += 1;
 
@@ -159,7 +159,7 @@ export function montarFaccoesETripulacoes(d, pessoas = []) {
     if (vistosTrp.has(t.id)) { problemas.push(`CODEX_TRIPULACOES: id repetido ${t.id}`); continue; }
     vistosTrp.add(t.id);
 
-    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
     const reg = normalizarRegiao(t.mar || doCab(t.cab, 'mar') || doCab(t.cab, 'região'));
     if (reg.mapeada) neutrosTrp.marMapeado += 1;
 

@@ -12,9 +12,8 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
   - Sobe o último número quando é só correção ou ajuste pequeno.
 - **Nem toda PR vira versão.** Uma versão junta as PRs de um mesmo passo do jogo. As PRs de lore, arte,
   ferramentas e limpeza que entram no meio aparecem como **pequenos updates** da versão em que chegaram.
-- O primeiro app usava outra contagem (3.1.0 a 5.0.0). Ela aparece entre parênteses ao lado de cada versão
-  daquela época, porque ainda está em `updates/registry.json`, nos módulos e no teste `test-cp6-full-suite`, que
-  confere esse número. Esses números do código ficam como estão.
+- Os motores do primeiro app usavam outra contagem (3.1.0 a 5.0.0). Ela ainda identifica versões internas dos
+  motores e aparece nos módulos e no teste `test-cp6-full-suite`; não é a versão do app e permanece como está.
 - O PlayDrop também tem uma numeração própria, só para os envios de teste. Ela não é a versão do jogo.
 
 ## Como atualizar este arquivo

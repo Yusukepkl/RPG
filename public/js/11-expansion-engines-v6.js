@@ -12979,7 +12979,7 @@
       const o = oldS.get(s.seat);
       if (o && o.origin === 'Jogador') return o;
       const gone = s.leavesAt && done >= s.leavesAt;
-      return { seat: s.seat, name: s.name && !gone ? s.name : 'Vaga Aberta #' + s.seat, tier: s.name && !gone ? s.tier : '—', status: s.name && !gone ? 'ativo' : 'vago', origin: s.name && !gone ? 'Corsários (One Piece)' : 'Disponível', base: s.base, note: gone ? 'Assento vago desde o marco ' + s.leavesAt + ' do Chapéu de Palha.' : s.note, prevHolder: gone ? s.name : null };
+      return { seat: s.seat, name: s.name && !gone ? s.name : 'Vaga Aberta #' + s.seat, tier: s.name && !gone ? s.tier : '—', status: s.name && !gone ? 'ativo' : 'vago', origin: s.name && !gone ? 'Corsários' : 'Disponível', base: s.base, note: gone ? 'Assento vago desde o marco ' + s.leavesAt + ' do Chapéu de Palha.' : s.note, prevHolder: gone ? s.name : null };
     });
     const oldY = new Map((Array.isArray(state.yonkou) ? state.yonkou : []).map(y => [y.seat, y]));
     state.yonkou = YONKOU_SEATS.map(y => {
@@ -12996,9 +12996,9 @@
     if (L.crewRev !== 1) {
       state.otherCrews = state.otherCrews.filter(c => c && c.id !== 'oc-1' && c.id !== 'oc-3');
       const fix = {
-        'oc-4': { name: 'Lâminas da Maré Verde (original)', captain: 'Tobias Arn (original)', culture: 'Fortalezas do Ferro Negro (Berserk)', origin: 'Original' },
+        'oc-4': { name: 'Lâminas da Maré Verde (original)', captain: 'Tobias Arn (original)', culture: 'Fortalezas do Ferro Negro', origin: 'Original' },
         'oc-5': { tier: 'C', power: 40, bounty: 32000000, sea: 'Mar do Leste' },
-        'oc-6': { name: 'Presas do Atol (original)', captain: 'Brann Holloway (original)', culture: 'Atóis dos Despertos (X-Men / Marvel)', origin: 'Original', tier: 'B', power: 50, bounty: 64000000 }
+        'oc-6': { name: 'Presas do Atol (original)', captain: 'Brann Holloway (original)', culture: 'Atóis dos Despertos', origin: 'Original', tier: 'B', power: 50, bounty: 64000000 }
       };
       state.otherCrews.forEach(c => { if (fix[c.id]) Object.assign(c, fix[c.id]); });
       L.crewRev = 1;
