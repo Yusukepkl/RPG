@@ -10,12 +10,12 @@
       "size": 93105
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "5ea57002d19f545be3c3742d773b0f01d7721d987f9796b2c876e560afbeeab6",
-      "size": 175016
+      "sha256": "8ff5ffcbe328c114e1fb39e80c0b1423d21fe5a21477675bba9ff4d4cb532e0a",
+      "size": 175174
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "d7c5ba688bc344ddc0a92b7bdf4c1b0615ca6fdd4ed5a91fc3056b0dedffeebe",
-      "size": 496997
+      "sha256": "dacfe920c8d05506fefe6d59670bdd78a17447fcdbc24493c7a6aac66a1ccb27",
+      "size": 504821
     },
     "public/js/03-rules-authority.js": {
       "sha256": "8f87b48042235a972bb0e0648249600843ac61e561ae068f963170ce08e2a6f4",
@@ -38,8 +38,8 @@
       "size": 303500
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "aa454675a11bda9b78a15424b7748934775548de32c0ed43566fcff308b9a85c",
-      "size": 363760
+      "sha256": "bd675e7f8711a6548b150ff74265ece12e41d5854718ed926b94c31eab36cd51",
+      "size": 367540
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "ed8fde59b24821619a50abe00595753442491a0d74f8d2eeef1faf13be5c846f",
@@ -50,8 +50,8 @@
       "size": 8283
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "86d8dea7f0263517070cb656c6d3b2061ba5a985e4ca9d1adef174a365021bb4",
-      "size": 1039409
+      "sha256": "c415b73ca93445d290079defbdcb6b233b649d63620eb6c5e3d3d3fcf96eb8a6",
+      "size": 1054635
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "8448d3fba8ae3c1eb5e96d87bb47184bea7868f1184b489283b4925067855fd4",

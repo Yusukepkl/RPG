@@ -1586,12 +1586,12 @@
     const stance = p.act === 'falar' || p.act === 'guarda' || (p.act === 'tentar' && p.tryKind === 'esquiva') || (p.act === 'objetivo' && fight.goal.id === 'porta');
     const capAct = p.act === 'golpe' ? (p.powerTechniqueId ? 'tecnica' : p.heavy ? 'forte' : 'golpe') : p.act;
     const legs = getInjuryPenalty('Capitão', 'velocidade').multiplier;
-    const turns = [{ kind: 'capitao', who: captainDisplayName(), act: capAct, first: stance, speed: roundSpeed({ base: getActorAxes('PLAYER').scores.HT, act: capAct, legs, breath: v.combat.playerStamina }) }];
+    const turns = [{ kind: 'capitao', who: captainDisplayName(), act: capAct, first: stance, speed: roundSpeed({ base: getActorAxes('PLAYER').scores.HT, act: capAct, legs, breath: v.combat.playerStamina, extra: fight.st ? stageValue('velocidade', fight.st.cap.velocidade) : 0 }) }];
     plans.forEach(plan => {
       const extra = (plan.part === 'frente' ? S.front : 0) + (S.temperament[crewTemperament(plan.m).id] || 0);
       turns.push({ kind: 'bando', who: plan.m.name, act: plan.act, plan, first: plan.act === 'cobrir', speed: roundSpeed({ base: S.byRank[plan.rank] || S.byRank.D, act: plan.act, legs: fight.hurt.includes(plan.m.id) ? 0.8 : 1, breath: Number.isFinite(Number(plan.m.stamina)) ? Number(plan.m.stamina) : 100, extra }) });
     });
-    turns.push({ kind: 'inimigo', who: fighterName(fight.foeId), act: intent, first: false, speed: roundSpeed({ base: foe.scores.HT, act: intent, breath: fight.foeBreath, extra: (weak ? weak.speed || 0 : 0) + ((chiefMode(fight) || {}).speed || 0) }) });
+    turns.push({ kind: 'inimigo', who: fighterName(fight.foeId), act: intent, first: false, speed: roundSpeed({ base: foe.scores.HT, act: intent, breath: fight.foeBreath, extra: (weak ? weak.speed || 0 : 0) + ((chiefMode(fight) || {}).speed || 0) + (fight.st ? stageValue('velocidade', fight.st.foe.velocidade) : 0) }) });
     const rankOf = { capitao: 0, bando: 1, inimigo: 2 };
     return turns.sort((a, b) => Number(b.first) - Number(a.first) || b.speed - a.speed || rankOf[a.kind] - rankOf[b.kind]);
   }
@@ -1664,6 +1664,183 @@
     return { id: goal.id, won: false, who: goal.who, berries: 0 };
   }
 
+  // --- Golpes, status e atributos (ADR 0037) ---
+
+  /** Status, degraus e barra do especial desta luta; luta antiga ganha os campos vazios. */
+  function fightFx(fight) {
+    if (!fight.fx) fight.fx = { cap: {}, foe: {} };
+    if (!fight.st) fight.st = { cap: {}, foe: {} };
+    if (!Number.isFinite(fight.gauge)) fight.gauge = 0;
+    return fight;
+  }
+
+  /** Lâmina, disparo ou nada, pelo nome da peça da mão (MOVE_RULES.weapons). */
+  function armKind() {
+    const arm = getGearBoost().pieces.find(x => x.slot === 'arma');
+    const name = arm ? arm.name : '';
+    return MOVE_RULES.weapons.lamina.test(name) ? 'lamina' : MOVE_RULES.weapons.disparo.test(name) ? 'disparo' : null;
+  }
+
+  /** O golpe de rua ou de arma que o capitão sabe, pelo código. O especial entra sempre: quem libera é a barra. */
+  function baseMove(id) {
+    const m = BASE_MOVES.find(x => x.id === String(id || '').toUpperCase());
+    return m && (!m.weapon || m.weapon === armKind()) ? m : null;
+  }
+
+  /** Um status em curso numa das pontas, ou null. */
+  function fxOn(fight, side, id) {
+    const f = fight.fx[side][id];
+    return f && f.left > 0 ? f : null;
+  }
+
+  /** Alguém desta ponta perde a vez nesta rodada? */
+  function fxSkips(fight, side) {
+    return Object.keys(fight.fx[side]).some(id => STATUS_EFFECTS[id].skip && fxOn(fight, side, id));
+  }
+
+  /** Quanto os status de uma ponta mudam a força dos golpes dela e o elemento que entra nela. */
+  function fxHit(fight, side) {
+    return Object.keys(fight.fx[side]).reduce((m, id) => (fxOn(fight, side, id) && STATUS_EFFECTS[id].hit ? m * STATUS_EFFECTS[id].hit : m), 1);
+  }
+  function fxElem(fight, side, element) {
+    return Object.keys(fight.fx[side]).reduce((m, id) => { const E = STATUS_EFFECTS[id].elem; return fxOn(fight, side, id) && E && element && E[element] ? m * E[element] : m; }, 1);
+  }
+
+  /**
+   * Põe um status numa ponta. Quem é do elemento que imune não pega; o chefe fica com metade do tempo; quem acabou de perder a vez
+   * descansa antes de perder de novo. @returns {number} rodadas (0 = não pegou)
+   */
+  function putFx(fight, side, id, element, boss) {
+    const now = fight.fx[side][id];
+    if (STATUS_EFFECTS[id].skip && now && (now.left > 0 || now.rest > 0)) return 0;
+    const rounds = statusRounds(id, element, boss);
+    if (!rounds) return 0;
+    // new: pegou nesta rodada; só começa a contar (e a doer) na próxima.
+    fight.fx[side] = Object.assign({}, fight.fx[side], { [id]: { left: rounds, age: 0, rest: 0, new: true } });
+    return rounds;
+  }
+
+  /** Um degrau a mais ou a menos num atributo, no limite. @returns {number} o degrau que ficou */
+  function stepStat(fight, side, stat, step) {
+    const S = MOVE_RULES.stages;
+    const n = Math.max(S.min, Math.min(S.max, (Number(fight.st[side][stat]) || 0) + step));
+    fight.st[side] = Object.assign({}, fight.st[side], { [stat]: n });
+    return n;
+  }
+
+  /** O que dói no começo da rodada: queimado, sangrando, envenenado. Ninguém cai disso; fica em 1. */
+  function tickFx(fight, side, actorId) {
+    const vit = ensureState().combat.actorVitals[actorId];
+    if (!vit) return [];
+    return Object.keys(fight.fx[side]).filter(id => STATUS_EFFECTS[id].dotPct && fxOn(fight, side, id)).map(id => {
+      const S = STATUS_EFFECTS[id];
+      const f = fight.fx[side][id];
+      const dmg = Math.min(Math.max(0, vit.hp - 1), Math.max(1, Math.round(vit.maxHp * (S.dotPct + (S.grow || 0) * f.age) / 100)));
+      vit.hp -= dmg;
+      return { id, dmg };
+    }).filter(x => x.dmg > 0);
+  }
+
+  /** O fim da rodada: cada status anda uma rodada, e quem perdeu a vez descansa. */
+  function ageFx(fight) {
+    ['cap', 'foe'].forEach(side => {
+      const next = {};
+      Object.keys(fight.fx[side]).forEach(id => {
+        const f = Object.assign({}, fight.fx[side][id]);
+        if (f.new) { delete f.new; next[id] = f; return; }
+        if (f.left > 0) { f.left -= 1; f.age += 1; if (!f.left && STATUS_EFFECTS[id].skip) f.rest = STATUS_EFFECTS[id].rest || 0; } else if (f.rest > 0) f.rest -= 1;
+        if (f.left > 0 || f.rest > 0) next[id] = f;
+      });
+      fight.fx[side] = next;
+    });
+  }
+
+  /** Velocidade de cada ponta, como roundOrder usa, só para o acerto. */
+  function aimOf(move, foeId, fight) {
+    const mine = getActorAxes('PLAYER').scores.HT + stageValue('velocidade', fight.st.cap.velocidade);
+    const his = getActorAxes(foeId).scores.HT + stageValue('velocidade', fight.st.foe.velocidade);
+    return moveForce({ acc: move.acc, mySpeed: mine, foeSpeed: his, focus: fight.st.cap.foco, blind: Boolean(fxOn(fight, 'cap', 'cego')) });
+  }
+
+  /** Como cada ponta está: status, degraus e a barra, para a cena e para o placar. */
+  function fxView(fight) {
+    const side = (k) => ({
+      fx: Object.keys(fight.fx[k]).filter(id => fxOn(fight, k, id)).map(id => ({ id, label: STATUS_EFFECTS[id].label, left: fight.fx[k][id].left })),
+      st: Object.keys(fight.st[k]).filter(s => fight.st[k][s]).map(s => ({ id: s, label: STAT_LABELS[s], step: fight.st[k][s] }))
+    });
+    return { cap: side('cap'), foe: side('foe'), gauge: Math.round(fight.gauge), gaugeMax: MOVE_RULES.gauge.max };
+  }
+
+  /**
+   * Todos os golpes que o capitão já sabe, por galho, com custo, elemento, acerto e se dá para usar agora. Só leitura, para o placar.
+   * Técnicas de poder entram pela ficha (UVP_POWER_ENGINE.combatTechniques). Quem não leu o elemento do inimigo não sabe se fere mais.
+   * @returns {{groups: Array<{id: string, label: string, moves: object[]}>, view: object}}
+   */
+  function moveMenu(foeId) {
+    const id = String(foeId || '').toUpperCase();
+    const fight = fightFx(fightWith(id) || { fx: null, st: null, gauge: 0 });
+    const breath = Number(ensureState().combat.playerStamina);
+    const sight = foeSight(id, fightWith(id));
+    const foeEl = sight.element ? sight.element.id : null;
+    const env = fightMods(fightWith(id) ? fightWith(id).ground : battleSetting(id).ground);
+    const heavyOk = canHeavy(env);
+    const row = (m, extra) => {
+      const aim = aimOf(m, id, fight);
+      const edge = extra.element && foeEl ? elementEdge(extra.element, foeEl) : 1;
+      const cost = (m.heavy ? COMBAT_ROUND.breath.heavyExtra : 0) + (m.cost || 0) + 12;
+      const why = m.special && fight.gauge < MOVE_RULES.gauge.max ? 'Barra ainda não encheu' : m.heavy && !heavyOk ? 'Falta fôlego' : breath < cost ? 'Falta fôlego' : extra.why || '';
+      return Object.assign({ id: m.id, name: m.name, kind: m.kind, cost, acc: m.power || m.status ? aim.force : null, grazes: Boolean((m.power || m.status) && !aim.ok),
+        status: m.status ? STATUS_EFFECTS[m.status].label : null, stat: m.stat ? (m.stat.who === 'eu' ? '+' : '−') + STAT_LABELS[m.stat.id] : null,
+        element: null, edge, ready: !why, why }, extra);
+    };
+    const corpo = BASE_MOVES.filter(m => m.branch === 'corpo').map(m => row(m, {}));
+    const arma = BASE_MOVES.filter(m => m.branch === 'arma' && m.weapon === armKind()).map(m => row(m, {}));
+    const tecs = combatTechniques({ overexert: true }).map(t => {
+      const ok = checkTechnique(t.id).ok;
+      return row({ id: t.id, name: t.name, kind: t.kind === 'ataque' ? 'ataque' : 'tecnica', acc: MOVE_RULES.techAcc, power: t.kind === 'ataque' ? 1 : 0, cost: 0 },
+        { tech: true, element: techElement(t), note: t.note || '', overexert: !ok, why: '' });
+    });
+    const esp = BASE_MOVES.filter(m => m.special).map(m => row(m, {}));
+    const groups = [
+      { id: 'corpo', label: 'Corpo', moves: corpo },
+      { id: 'arma', label: 'Arma', moves: arma },
+      { id: 'tecnica', label: 'Técnicas e poderes', moves: tecs },
+      { id: 'especial', label: 'Especial', moves: esp }
+    ].filter(g => g.moves.length);
+    return { groups, view: fxView(fight) };
+  }
+
+  /** A frase de um status que dói no começo da rodada ({who}). */
+  const FX_TICK_LINES = Object.freeze({ queimado: 'A queimadura de {who} arde de novo.', sangrando: 'O corte de {who} não para de sangrar.', envenenado: 'O veneno pesa nas pernas de {who}.' });
+
+  /** O que um golpe deixa quando entra inteiro: status, degrau e fôlego tirado. Conta na cena pelo told. */
+  function moveOutcome(mv, aim, fight, foeId, boss, foeEl, told) {
+    const cap = captainDisplayName();
+    const foe = fighterName(foeId);
+    const rec = { id: mv.id, name: mv.name, force: aim.force, ok: aim.ok, status: null, stat: null, foeBreath: 0 };
+    told.push({ lines: [mv.line.split('{cap}').join(cap).split('{foe}').join(foe)], note: 'Golpe: ' + mv.name + (mv.kind === 'reforco' ? '' : ', acerto ' + aim.force + ' de ' + MOVE_RULES.needs + (aim.ok ? '' : ' (só roçou, sem efeito)')) + '.' });
+    if (!aim.ok) return rec;
+    if (mv.status) {
+      const label = STATUS_EFFECTS[mv.status].label.toLowerCase();
+      const n = putFx(fight, 'foe', mv.status, foeEl, boss);
+      if (n) rec.status = mv.status;
+      told.push(n ? { lines: [foe + ' fica ' + label + '.'], note: 'Status: ' + foe + ' ' + label + ' por ' + n + ' rodada' + (n > 1 ? 's' : '') + '.' }
+        : { lines: [foe + ' sacode a cabeça e segue.'], note: foe + ' não ficou ' + label + '.' });
+    }
+    if (mv.stat) {
+      const side = mv.stat.who === 'eu' ? 'cap' : 'foe';
+      const n = stepStat(fight, side, mv.stat.id, mv.stat.step);
+      const label = STAT_LABELS[mv.stat.id].toLowerCase();
+      rec.stat = { side, id: mv.stat.id, step: n };
+      told.push({ lines: [side === 'cap' ? cap + ' sente a ' + label + ' subir.' : foe + ' perde ' + label + '.'], note: 'Atributo: ' + label + ' de ' + (side === 'cap' ? cap : foe) + ' no degrau ' + (n > 0 ? '+' : '') + n + '.' });
+    }
+    if (mv.foeBreath) {
+      rec.foeBreath = Math.min(fight.foeBreath, mv.foeBreath);
+      fight.foeBreath = clamp(fight.foeBreath - mv.foeBreath, 0, 100);
+    }
+    return rec;
+  }
+
   /**
    * Uma rodada de luta. O jogador escolhe só pelo capitão; o bando e o inimigo decidem com a luta como ela
    * está no começo da rodada, e o motor resolve as vezes pela velocidade de cada um (roundOrder), numa transação. Quem cai antes de
@@ -1689,6 +1866,11 @@
       if (!c.canPay) return { ok: false, msg: fighterName(foeId) + ' quer ' + formatBerries(c.price) + ', e a bolsa tem ' + formatBerries(state.meta.berries) + '.' };
     }
     if (p.act === 'tentar' && !COMBAT_ROUND.tryOut.kinds[p.tryKind]) return { ok: false, msg: 'Tentativa desconhecida: ' + p.tryKind };
+    // Golpe do menu (ADR 0037): quem não sabe o golpe não usa; o especial pede a barra cheia.
+    const move = p.act === 'golpe' && p.moveId ? baseMove(p.moveId) : null;
+    if (p.act === 'golpe' && p.moveId && !move) return { ok: false, msg: 'O capitão não sabe esse golpe.' };
+    if (move && move.special && (Number((fightWith(foeId) || {}).gauge) || 0) < MOVE_RULES.gauge.max) return { ok: false, msg: 'A barra do golpe especial ainda não encheu.' };
+    if (move && move.heavy) p.heavy = true;
     const set = battleSetting(foeId);
     if (p.act === 'objetivo' && !liveGoal(set.goal)) return { ok: false, msg: 'Esta luta não tem outro jeito de ser vencida.' };
     if (p.act === 'objetivo' && !canPursue(set.goal)) return { ok: false, msg: 'O caminho já está aberto. Agora é com ' + fighterName(foeId) + '.' };
@@ -1706,7 +1888,7 @@
       if (oneOnOne(foeId)) p.lethal = false;
       const foe = getActorAxes(foeId);
       const foeRank = actorRankFromScores(foe.scores);
-      const fight = openFight(foeId);
+      const fight = fightFx(openFight(foeId));
       const vitals = v.combat.actorVitals;
       const day = v.worldSim.day;
       const rnd = npcRng('rodada|' + livingSeed() + '|' + foeId + '|' + day + '|' + fight.scene + '|' + fight.round + '|' + v.combat.turnCount);
@@ -1736,6 +1918,19 @@
 
       // O que a rodada tem para contar além dos golpes: a cena lê isto junto com o que mudou no bando.
       const told = [];
+      // Status da luta (ADR 0037): o que dói dói antes de todos, e quem está preso perde a vez.
+      const boss = isChief(foeId) || isPortBoss(foeId);
+      const foeElId = (defenderProfile(foeId) || {}).element || null;
+      const ticked = { cap: tickFx(fight, 'cap', 'PLAYER'), foe: tickFx(fight, 'foe', foeId) };
+      [['cap', captainDisplayName()], ['foe', fighterName(foeId)]].forEach(([side, who]) => ticked[side].forEach(x => told.push({ lines: [FX_TICK_LINES[x.id].split('{who}').join(who)], note: 'Status: ' + STATUS_EFFECTS[x.id].label.toLowerCase() + ' tirou ' + x.dmg + ' de ' + who + '.' })));
+      const capSkip = fxSkips(fight, 'cap');
+      const foeSkip = fxSkips(fight, 'foe');
+      const fxRnd = npcRng('efeito|' + livingSeed() + '|' + foeId + '|' + day + '|' + fight.scene + '|' + fight.round);
+      let breakMult = 1;
+      if (foeSkip) {
+        foeOpen = true;
+        told.push({ lines: [fighterName(foeId) + ' não consegue se mexer a tempo.'], note: fighterName(foeId) + ' perde a vez: ' + fxView(fight).foe.fx.filter(x => STATUS_EFFECTS[x.id].skip).map(x => x.label.toLowerCase()).join(', ') + '.' });
+      }
       const street = streetDuel(foeId);
       const chief = isChief(foeId);
       const mode = (chief && chiefMode(fight)) || { hit: 1, taken: 1 };
@@ -1773,7 +1968,7 @@
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
       const hitFoeGuard = (kind) => {
         if (intent !== 'guarda' || out.broke.foe || out.ended) return;
-        fight.foeGuard -= R.guard.onFoe[kind];
+        fight.foeGuard -= R.guard.onFoe[kind] * (kind === 'bando' ? 1 : breakMult);
         if (fight.foeGuard > 0) return;
         fight.foeGuard = R.guard.full;
         fight.breaks += 1;
@@ -1787,6 +1982,12 @@
       const leaderDown = () => goal && goal.id === 'lider' && goal.step >= goal.need && vitals[foeId].hp > 0 && hpPct(vitals[foeId]) <= BATTLE_GOALS.lider.leaderPct;
 
       const captainTurn = () => {
+        if (capSkip) {
+          out.stunned = true;
+          noteHabit(fight, null);
+          told.push({ lines: [captainDisplayName() + ' tenta se mexer, e o corpo não responde.'], note: captainDisplayName() + ' perdeu a vez.' });
+          return null;
+        }
         if (p.act === 'tentar') {
           const T = R.tryOut;
           const K = T.kinds[p.tryKind];
@@ -1822,18 +2023,40 @@
           if (goal.id !== 'lider' && goal.step >= goal.need) out.ended = 'objetivo';
         }
         if (p.act !== 'golpe' && !(out.attempt && out.attempt.ok && p.strike)) { if (p.act !== 'tentar') noteHabit(fight, null); return null; }
+        const mv = p.act === 'golpe' ? move : null;
+        if (mv && !mv.power) {
+          // Golpe que não bate: só status ou reforço, pelo fôlego dele.
+          const aim = mv.kind === 'reforco' ? { force: 100, ok: true } : aimOf(mv, foeId, fight);
+          v.combat.playerStamina = clamp(v.combat.playerStamina - mv.cost, 0, 100);
+          v.combat.playerFatigue = clamp(v.combat.playerFatigue + MOVE_RULES.reinforceFatigue, 0, 100);
+          noteHabit(fight, 'golpe:' + mv.id);
+          out.move = moveOutcome(mv, aim, fight, foeId, boss, foeElId, told);
+          return null;
+        }
+        const aim = mv ? aimOf(mv, foeId, fight) : p.powerTechniqueId ? aimOf({ acc: MOVE_RULES.techAcc }, foeId, fight) : { force: 100, ok: true };
+        const fxMult = (mv ? mv.power : 1) * stageValue('forca', fight.st.cap.forca) / stageValue('defesa', fight.st.foe.defesa) * fxHit(fight, 'cap') * (aim.ok ? 1 : MOVE_RULES.grazeMult) * (mv && mv.special ? MOVE_RULES.gauge.mult : 1);
         const B = R.breath;
-        const key = p.powerTechniqueId ? 'tecnica:' + p.powerTechniqueId : p.heavy ? 'forte' : 'golpe';
+        const key = p.powerTechniqueId ? 'tecnica:' + p.powerTechniqueId : p.heavy ? 'forte' : mv && mv.id !== 'GLP-01' ? 'golpe:' + mv.id : 'golpe';
         const seen = fight.habit[key] || 0;
         if (p.act === 'golpe') noteHabit(fight, key);
         out.habit = { key, seen, mult: habitMult(seen) };
         const short = breathMult(v.combat.playerStamina);
         out.shortBreath = short < 1;
-        const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * spent * (weak ? R.watch.weakMult : 1) * shut() * wall() * K.mine * mode.taken * (1 + CHIEF_RULES.train.strike * chiefPrep(foeId).train);
-        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: env.elements[techElement(p.powerTechniqueId)] || 1, extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath, extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
+        // O especial passa pela guarda (ADR 0037).
+        const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * spent * (weak ? R.watch.weakMult : 1) * (mv && mv.special ? 1 : shut()) * wall() * K.mine * mode.taken * (1 + CHIEF_RULES.train.strike * chiefPrep(foeId).train) * fxMult;
+        const techEl = techElement(p.powerTechniqueId);
+        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: (env.elements[techEl] || 1) * fxElem(fight, 'foe', techEl), extraBreath: (p.heavy ? B.heavyExtra + lessonGain('folego', 'heavyExtra') : 0) + env.breath + (mv ? mv.cost : 0), extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
         out.element = elementNote(p.powerTechniqueId, foeId, env, hit.result);
+        // A barra do especial: o que o golpe tirou e o elemento fraco acertado. O especial gasta a barra inteira.
+        const G = MOVE_RULES.gauge;
+        const weakHit = Boolean(out.element && out.element.edge > 1);
+        breakMult = weakHit ? MOVE_RULES.weakBreak : 1;
+        fight.gauge = Math.min(G.max, (mv && mv.special ? 0 : fight.gauge) + (Number(hit.result.totalDamage) || 0) / Math.max(1, vitals[foeId].maxHp) * 100 * G.perDealtPct + (weakHit ? G.weakHit : 0));
+        if (mv || p.powerTechniqueId) out.move = mv ? moveOutcome(mv, aim, fight, foeId, boss, foeElId, told) : { id: p.powerTechniqueId, force: aim.force, ok: aim.ok };
+        if (!mv && p.powerTechniqueId && !aim.ok) told.push({ lines: [fighterName(foeId) + ' sai de lado, e a técnica só pega de raspão.'], note: 'Técnica: acerto ' + aim.force + ' de ' + MOVE_RULES.needs + ' (só roçou).' });
+        if (mv && mv.selfHurtPct) { const me = vitals.PLAYER; me.hp = Math.max(1, me.hp - Math.max(1, Math.round(me.maxHp * mv.selfHurtPct / 100))); }
         out.loot = hit.result.gear.loot;
         specialTold(fight, hit.result, told);
         if (hit.result.openedGuard) { if (foeActed) nextOpening = v.combat.opening.mult; else foeOpen = true; }
@@ -1896,13 +2119,23 @@
           block = out.broke.captain || wasOpen ? R.guard.brokenMult : R.guard.blockMult;
         }
         const foeEl = (defenderProfile(foeId) || {}).element || null;
-        const mult = Math.min(R.foeTurn.maxMult, (big ? CHIEF_RULES.tell : R.foeTurn[intent]) * mode.hit * K.foe * foeElementMult(foeEl, env) * tired * (fight.helped ? R.foeTurn.helpedMult : 1) * env.foe * (weak && weak.hit ? weak.hit : 1) * (wasOpen ? R.guard.openMult : 1) * replyMult * (fleeing ? env.flee : 1)) * block;
+        const mult = Math.min(R.foeTurn.maxMult, (big ? CHIEF_RULES.tell : R.foeTurn[intent]) * mode.hit * K.foe * foeElementMult(foeEl, env) * tired * (fight.helped ? R.foeTurn.helpedMult : 1) * env.foe * (weak && weak.hit ? weak.hit : 1) * (wasOpen ? R.guard.openMult : 1) * replyMult * (fleeing ? env.flee : 1)) * block
+          * stageValue('forca', fight.st.foe.forca) / stageValue('defesa', fight.st.cap.defesa) * fxHit(fight, 'foe') * fxElem(fight, 'cap', foeEl);
         const ans = foeAnswers(fight, plans.filter(x => !fight.out[x.m.id]), out.crew, foeRank, { onlyCaptain, retreating: fleeing, mult }, rnd);
         out.reply = ans.reply;
         out.wounded = ans.wounded;
         if (out.reply) fight.taken += Number(out.reply.totalDamage) || 0;
         specialTold(fight, out.reply, told);
         if (out.reply && foeEl) out.foeElement = { id: foeEl, mult: foeElementMult(foeEl, env) };
+        const taken = out.reply ? Number(out.reply.totalDamage) || 0 : 0;
+        if (taken > 0) {
+          fight.gauge = Math.min(MOVE_RULES.gauge.max, fight.gauge + taken / Math.max(1, vitals.PLAYER.maxHp) * 100 * MOVE_RULES.gauge.perTakenPct);
+          // O golpe com elemento do inimigo pode deixar o status do elemento (o inimigo é sorteado; o capitão, nunca).
+          const fx = statusFromElement(foeEl);
+          if (fx && fxRnd() * 100 < (MOVE_RULES.foeFxPct[intent] || 0) && putFx(fight, 'cap', fx, elementOf(state.captainCanon && state.captainCanon.element), false)) {
+            told.push({ lines: [captainDisplayName() + ' fica ' + STATUS_EFFECTS[fx].label.toLowerCase() + '.'], note: 'Status: ' + captainDisplayName() + ' ' + STATUS_EFFECTS[fx].label.toLowerCase() + '.' });
+          }
+        }
         // O golpe que quebraria a guarda foi para outra pessoa: a guarda aguenta.
         if (out.broke.captain) { fight.guard = R.guard.afterBreak; fight.open = true; }
         if (out.reply && out.reply.defenderDefeated && !holdOn(fight, foeId, out.reply, told)) { out.ended = 'derrota'; out.fallen = captainFalls(foeId, tx); }
@@ -1915,6 +2148,9 @@
         if (!out.ended && leaderDown()) out.ended = 'objetivo';
       }
       out.clash = clash;
+      ageFx(fight);
+      out.fx = fxView(fight);
+      out.ticked = ticked;
       out.order = turns.map(t => ({ who: t.who, kind: t.kind, act: t.act, speed: t.speed, first: t.first, acted: Boolean(t.acted) }));
 
       // Com os dois navios lado a lado, os canhões também têm a vez deles.
@@ -3112,6 +3348,7 @@
     duelAsk,
     chiefView,
     roundChoices,
+    moveMenu,
     battleSetting,
     canFace,
     isBeaten,
