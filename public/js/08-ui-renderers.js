@@ -3859,6 +3859,18 @@ function gearFameHtml(entry) {
   return entry.title ? `<div class="text-[11px] font-normal text-amber-300">${esc(entry.item.name)} · ${esc(entry.fameLabel)}</div>` : '';
 }
 
+/** Botão de equipar com a escolha de quem usa a peça: o capitão ou alguém do bando. */
+function gearWhoPicker(entry, crew) {
+  const btnCls = 'px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700';
+  if (!crew.length) return `<button type="button" data-gear-act="equip" data-gear-id="${esc(entry.instId)}" class="${btnCls}">Equipar</button>`;
+  const held = entry.crewHolder ? entry.crewHolder.id : '';
+  return `<label class="sr-only" for="gear-who-${esc(entry.instId)}">Quem usa ${esc(entry.title || entry.item.name)}</label>
+    <select id="gear-who-${esc(entry.instId)}" data-gear-who-for="${esc(entry.instId)}" class="px-2 py-1 rounded-lg bg-slate-900 border border-slate-700 text-[11px] text-slate-200">
+      <option value="capitao">Capitão</option>${crew.map(m => `<option value="${esc(m.id)}"${m.id === held ? ' selected' : ''}>${esc(m.name)}</option>`).join('')}
+    </select>
+    <button type="button" data-gear-act="equip" data-gear-id="${esc(entry.instId)}" class="${btnCls}">${entry.crewHolder ? 'Passar' : 'Equipar'}</button>`;
+}
+
 /**
  * Painel "Equipamento do Capitão": slots equipados, baú com ações (equipar, usar, reparar, forjar,
  * vender) e a loja do porto atual. Toda ação passa pelo UVP_EQUIPMENT_ENGINE (transação).
@@ -3873,6 +3885,20 @@ function renderCaptainGearHtml() {
   const range = eq.locationRankRange(locId);
   const boost = eq.getGearBoost();
   const L = GEAR_UI_LABELS;
+  // A tripulação usa o mesmo baú: cada peça pode ir para o capitão ou para alguém do bando.
+  const crewNow = (state.crew || []).filter(m => m && m.alive !== false && !m.captured);
+  const crewGearHtml = crewNow.length ? `
+    <div class="space-y-2" id="gear-do-bando">
+      <h3 class="font-display text-sm font-bold text-slate-100">Equipamento do bando</h3>
+      <div class="text-[11px] text-slate-400">Arma aumenta o golpe de quem a leva; defesa segura o primeiro golpe feio. Escolha quem usa cada peça no baú.</div>
+      <div class="grid sm:grid-cols-2 gap-2">${crewNow.map(m => {
+        const mg = eq.memberGear ? eq.memberGear(m.id) : { pieces: [] };
+        return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1">
+          <div class="font-bold text-slate-100">${esc(m.name)}</div>
+          ${['arma', 'defesa', 'acessorio'].map(sl => { const pc = mg.pieces.find(x => x.slot === sl); return `<div class="flex items-center justify-between gap-2 text-[11px]"><span class="text-slate-400">${L.slot[sl]}</span>${pc ? `<span class="text-slate-200 min-w-0 truncate">${esc(pc.name)}${pc.condition !== 'inteiro' ? ` (${esc(L.condition[pc.condition] || pc.condition)})` : ''}</span><button type="button" data-gear-act="unequip" data-gear-id="${sl}" data-gear-who="${esc(m.id)}" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">Tirar</button>` : '<span class="text-slate-500">Vazio</span>'}</div>`; }).join('')}
+        </div>`;
+      }).join('')}</div>
+    </div>` : '';
   const rankPill = (r) => `<span class="pill bg-amber-500/20 text-amber-200 font-mono">${esc(r)}</span>`;
   const durBar = (entry) => {
     if (!entry.maxDurability) return '';
@@ -3918,7 +3944,8 @@ function renderCaptainGearHtml() {
       ${durBar(entry)}
       ${gearDetails(entry)}
       <div class="flex flex-wrap gap-1.5">
-        ${isCons ? actBtn('use', entry.instId, 'Usar') : actBtn('equip', entry.instId, 'Equipar')}
+        ${entry.crewHolder ? `<span class="text-[11px] text-sky-200 self-center">Com ${esc(entry.crewHolder.name)}</span>` : ''}
+        ${isCons ? actBtn('use', entry.instId, 'Usar') : gearWhoPicker(entry, crewNow)}
         ${repair > 0 ? actBtn('repair', entry.instId, `Reparar (${repair.toLocaleString('pt-BR')} B$)`) : ''}
         ${plan && plan.ok ? actBtn('forge', entry.instId, `Forjar → ${plan.next.tier} (${plan.cost.toLocaleString('pt-BR')} B$)`, plan.next.name) : ''}
         ${actBtn('sell', entry.instId, `Vender (${eq.sellValue(entry.instId).toLocaleString('pt-BR')} B$)`)}
@@ -3937,6 +3964,7 @@ function renderCaptainGearHtml() {
       <div class="font-mono text-slate-400">Agora: arma +${boost.weaponPower} · armadura ${boost.armor} · ${esc(eq.describeForNarration())}</div>
     </div>
     <div class="grid sm:grid-cols-3 gap-2.5">${['arma', 'defesa', 'acessorio'].map(slotCard).join('')}</div>
+    ${crewGearHtml}
     <div class="grid lg:grid-cols-2 gap-3">
       <div class="space-y-2">
         <h3 class="font-display text-sm font-bold text-slate-100">Baú do capitão (${bag.filter(b => !b.equipped).length})</h3>
@@ -3955,8 +3983,8 @@ function bindCaptainGearHandlers(el) {
   const eq = window.UVP_EQUIPMENT_ENGINE;
   if (!eq) return;
   const actions = {
-    equip: (id) => eq.equip(id),
-    unequip: (id) => eq.unequip(id),
+    equip: (id, btn) => { const pick = el.querySelector(`[data-gear-who-for="${CSS.escape(id)}"]`); return eq.equip(id, pick ? pick.value : undefined); },
+    unequip: (id, btn) => eq.unequip(id, btn.getAttribute('data-gear-who') || undefined),
     use: (id) => eq.useConsumable(id),
     repair: (id) => eq.repair(id),
     forge: (id) => eq.forgeUpgrade(id),
@@ -3966,7 +3994,7 @@ function bindCaptainGearHandlers(el) {
   const okText = { equip: 'Peça equipada.', unequip: 'Peça guardada no baú.', use: 'Consumível usado.', repair: 'Peça reparada.', forge: 'Forja concluída.', sell: 'Peça vendida.', buy: 'Compra feita.' };
   el.querySelectorAll('[data-gear-act]').forEach(btn => btn.addEventListener('click', () => {
     const act = btn.getAttribute('data-gear-act');
-    const res = actions[act] ? actions[act](btn.getAttribute('data-gear-id')) : null;
+    const res = actions[act] ? actions[act](btn.getAttribute('data-gear-id'), btn) : null;
     if (typeof showToast === 'function') showToast(res && res.ok ? okText[act] : ((res && res.msg) || 'Ação recusada.'), res && res.ok ? 'ok' : 'warn');
     if (typeof updateHeader === 'function') updateHeader();
     renderTripulacaoV2();
