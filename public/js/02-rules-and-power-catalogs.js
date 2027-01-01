@@ -16,12 +16,12 @@ const CREW_ACTIVITIES = [
   { id: 'descansar', order: true, where: 'Navio/Ilha', label: 'Descansar (trava até próxima cena/dia)', cost: -45, gain: '+45% estamina (não faz outra atividade neste dia)' }
 ];
 
-// =========================================================
+// ========
 // CLASSES DA TRIPULAÇÃO (Classe/Subclasse) — fonte: docs/lore/codex/mundo/doze-universos-e-tripulacao.md, seção 5
 // A classe é a função a bordo e é ela que pesa em viagem, reparo, comida, cura e moral.
 // A subclasse é a especialização ou uma segunda classe (ex.: Cozinheiro/Combatente).
 // A afinidade de poder é independente da classe. Não há teto de combatentes.
-// =========================================================
+// ========
 
 /**
  * Efeitos de cada classe nos motores. Todos os números ficam aqui (dados, não código).
@@ -93,11 +93,11 @@ const CREW_CLASS_TUNING = Object.freeze({
   minVoyageDays: 1
 });
 
-// =========================================================
+// ========
 // VONTADE PRÓPRIA DA TRIPULAÇÃO (ideias do jogo anterior): dados e contas puras.
 // Quem não recebeu tarefa escolhe o que fazer pela função, pela necessidade do navio e pelo gênio.
 // Todo ato custa e rende de verdade; quem grava é o UVP_CREW_ENGINE (11).
-// =========================================================
+// ========
 
 /** Gênios da tripulação: personalidade, vontade, limite, onde discorda e os atos que cada um puxa. */
 const CREW_TEMPERAMENTS = Object.freeze([
@@ -533,11 +533,11 @@ function itemOriginLabel(systemId) {
   return sys ? sys.universe : 'Mar comum';
 }
 
-// =========================================================
+// ========
 // PROCEDÊNCIA E FICHA DE PEÇA (ideias do jogo anterior): de onde veio, quem fez, de quem era,
 // quem procura, quanto custa usar, até onde vai e o que a vence. Só leitura; quem grava é o
 // UVP_EQUIPMENT_ENGINE (inst.origem, inst.registro e inst.provado).
-// =========================================================
+// ========
 const PROVENANCE_RULES = Object.freeze({
   /** Linhas do registro guardadas por peça. */
   registryKept: 8,
@@ -1097,9 +1097,9 @@ function applySupernovaLoreClasses(crews) {
   return n;
 }
 
-// =========================================================
+// ========
 // RETRATOS ÚNICOS (SVG DATA URI) + LORE GIGANTE + BATERIA 10 CENAS
-// =========================================================
+// ========
 const MASSIVE_WORLD_LORE = {
   era: 'Era Única do Oceano — tempo contínuo, sem datas',
   overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grande Linha e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
@@ -1185,10 +1185,10 @@ function stableHashNum(str) {
   return Math.abs(h >>> 0);
 }
 
-// =========================================================
+// ========
 // ILHA COM MEMÓRIA (ideias do jogo anterior): postura, quem sofreu, quem ganhou, o que ajuda e o que
 // atrapalha, tirados do que aconteceu lá. Histórico em enginesV6.living.islandLog (UVP_LIVING_WORLD).
-// =========================================================
+// ========
 const ISLAND_LOG_RULES = Object.freeze({ kept: 12, shown: 6 });
 
 /** Postura da ilha pela reputação do bando ali (a primeira faixa que serve vale). */
@@ -1710,9 +1710,9 @@ function ensureMythicFruits200() {
   }
 }
 
-// =========================================================
+// ========
 // CATÁLOGO EXPANDIDO: 140+ AKUMA NO MI CANÔNICAS DE ONE PIECE
-// =========================================================
+// ========
 const CANON_FRUITS_140 = FRUITS_CATALOG.filter(f => f.origin === 'Canônica (One Piece)');
 
 function ensureCanonFruits140() {
@@ -1752,9 +1752,9 @@ function capturePrisonerFromStory(info) {
   return rec;
 }
 
-// ============================================================================
+// ========
 // BANDO, PREÇOS E BOATOS: contas usadas pelas telas e pelos motores
-// ============================================================================
+// ========
 
 // 16-20: Economia & Comércio
 function pro50SeaInflationIndex(sea) {
@@ -1821,10 +1821,10 @@ function pro50InitKeyboardNav() {
 // Expansão estruturada (originais + variações táticas) para um acervo robusto (120 técnicas únicas)
 const JUJUTSU_CATALOG = codexColecao('JUJUTSU_CATALOG');
 
-// ============================================================================
+// ========
 // SISTEMAS UNIVERSAIS DE PODER: HAKI (ESTÁGIOS), RESPIRAÇÃO, NEN & KI
 // Somente leitura — progressão exclusiva em arcos da história (trava Mar do Leste).
-// ============================================================================
+// ========
 const UNIVERSAL_POWERS_4 = codexColecao('UNIVERSAL_POWERS_4');
 
 // Implementações (1-50)
@@ -2070,9 +2070,9 @@ function getCrewHealthSummary() {
   };
 }
 
-// ============================================================================
+// ========
 // ECONOMIA, MAPA, LEITURA E CRÔNICA: funções das telas
-// ============================================================================
+// ========
 
 // Bloco 6: Economia, Espólio, Runway 7 dias, Lista de Desejos & Resumo Econômico
 function splitLootFairly(totalBerries, crewCount) {
@@ -2366,9 +2366,9 @@ function speakPlaceBackground(placeObj) {
   return false;
 }
 
-// =========================================================
+// ========
 // SISTEMAS DE PODER DOS 12 UNIVERSOS (Mundo Único · v6.1)
-// =========================================================
+// ========
 // Dados puros consumidos por UVP_POWER_ENGINE (11-expansion-engines-v6.js).
 // Cada universo do mundo único traz UM sistema de poder (a "afinidade" do jogador).
 // A Fruta do Diabo é um sistema à parte, combinável com qualquer afinidade.
@@ -3221,10 +3221,10 @@ const SHIP_RULES = Object.freeze({
   names: Object.freeze(['Andorinha Torta', 'Maré Teimosa', 'Dona Ferrugem', 'Caranguejo Manco', 'Vela Remendada', 'Três Goteiras', 'Sal Grosso', 'Pato Bravo', 'Última Prestação', 'Boa Sorte de Segunda'])
 });
 
-// =========================================================
+// ========
 // NAVIO, FORJA E MERCADO (ADR 0025). Só dados: as contas ficam em UVP_CRAFT_ENGINE, UVP_ECON_ENGINE e
 // UVP_EQUIPMENT_ENGINE (módulo 11).
-// =========================================================
+// ========
 
 /**
  * Porte e obra do navio. Cada nível de uma parte multiplica um efeito que a viagem já usa (mod, per).
@@ -3349,13 +3349,13 @@ const TABLE_GAMES = Object.freeze({
   flaws: Object.freeze(['{n} protege um joelho quando acha que ninguém olha', '{n} chegou de braço enfaixado por baixo da manga', '{n} já está sem ar, e a luta nem começou'])
 });
 
-// =========================================================
+// ========
 // RANK ÚNICO E → SSS (Pacote R)
 // Uma escala só (RANK_TIERS, módulo 01) para itens, técnicas, habilidades e frutas.
 // O rank sai dos números de cada coisa por uma regra só (pontuação 0–100 → faixa) e
 // muda o jogo: preço dentro da faixa do rank, peso no loot e no sorteio, choque de
 // ranks no combate e ritmo de maestria da fruta.
-// =========================================================
+// ========
 
 /**
  * Regras do rank. Todas as faixas e pesos ficam aqui (dados, não código).
@@ -3644,11 +3644,11 @@ function _pw(id, name, stage, cost, kind, power, note, extra) {
  */
 const POWER_SYSTEMS_12 = codexCongelar(codexColecao('POWER_SYSTEMS_12'));
 
-// ---------------------------------------------------------
+// --------
 // Vias de poder (ADR 0012, GDD design/gdd/poder-por-cultura.md)
 // Texto e técnicas no códex (docs/lore/codex/poderes/vias.md, estagios-por-cultura.md, pactos.md);
 // pesos, viradas, talento e preço dos pactos aqui.
-// ---------------------------------------------------------
+// --------
 const POWER_PATHS = codexCongelar(codexColecao('POWER_PATHS'));
 const POWER_STAGE_LORE = codexCongelar(codexColecao('POWER_STAGE_LORE'));
 const POWER_PACTS = codexCongelar(codexColecao('POWER_PACTS'));
@@ -3961,7 +3961,7 @@ const AKUMA_POWER_SYSTEM = Object.freeze({
 // Rank da escala em todos os catálogos assim que os dados existem (Pacote R).
 applyRankScaleToCatalogs();
 
-// =========================================================
+// ========
 // NPCs DO MUNDO — Pacote N (modelo híbrido)
 // Fonte: docs/lore/codex/personagens/_catalogo-das-obras.md (seções 2 a 5) e
 // docs/lore/codex/mundo/doze-universos-e-tripulacao.md (seções 8.1 a 8.5).
@@ -3969,7 +3969,7 @@ applyRankScaleToCatalogs();
 // (rollProceduralNpc) cria o resto: cerca de 70% civis com profissão e 30% combatentes com
 // Classe/Subclasse, afinidade da tradição da ilha e rank da faixa da região. Tudo aqui é dado ou
 // função pura; quem grava NPC conhecido no save é o UVP_NPC_ENGINE (módulo 11), por transação.
-// =========================================================
+// ========
 
 /**
  * Regras do gerador e do banco de NPCs. Todos os números ficam aqui.
@@ -4344,9 +4344,9 @@ function rollCivilVessel(rnd, ctx) {
   return { vessel, crewCount, skipper };
 }
 
-// ---------------------------------------------------------------------------
+// --------
 // Aparições raras fora da região (personagens-das-obras.md, seção 3)
-// ---------------------------------------------------------------------------
+// --------
 
 /**
  * Regras: no máximo um evento por arco, nunca em dois arcos seguidos, de 1 a 3 cenas.
@@ -4389,9 +4389,9 @@ function rareAppearanceAllowed(log, arc) {
   return { ok: true, reason: '' };
 }
 
-// ---------------------------------------------------------------------------
+// --------
 // Bando do Chapéu de Palha (personagens-das-obras.md, seções 2.1.1 e 4)
-// ---------------------------------------------------------------------------
+// --------
 
 /** Os 24 marcos do bando, em ordem. A progressão pelo relógio do mundo é do mundo vivo (Pacote V). */
 const STRAW_HAT_MILESTONES = Object.freeze(codexColecao('STRAW_HAT_MILESTONES').map(m => Object.freeze(m)));
@@ -4909,13 +4909,13 @@ function migrateRetiredCrewClasses(st) {
   return n;
 }
 
-// =============================================================================
+// ========
 // ARCO 1 COM RESULTADO FIXO (Pacote A1)
 // O caminho, as pessoas e as escolhas variam; os marcos abaixo sempre acontecem.
 // Fonte: adendo A1 da auditoria; faccoes-e-bandos.md, seções 11.2 e 11.3.
 // O diretor (UVP_ARC1, módulo 11) só confere estes marcos no estado e oferece a cena;
 // quem muda o estado são os motores de sempre (tripulação, combate, ficha de poder, itens).
-// =============================================================================
+// ========
 
 /** Dados do arco 1: marcos, ritmo, antagonista, rival, horas por ação e maré. */
 const ARC1_RULES = Object.freeze({
@@ -5084,9 +5084,9 @@ function pickArc1Rival(crews, startingSea, player, rnd) {
   return top[Math.min(top.length - 1, Math.floor(r * top.length))];
 }
 
-// ============================================================================
+// ========
 // MUNDO VIVO (Pacote V) — CLIMA E MAR
-// ============================================================================
+// ========
 // O tempo de cada região é uma sequência de frentes (céu aberto, nevoeiro, tempestade...) que
 // duram de 1 a 3 dias. A sequência é função pura da semente da campanha, da região e do dia:
 // nada é guardado e a mesma semente dá o mesmo tempo. A chance de cada frente segue a região
@@ -5380,10 +5380,10 @@ function seaConditionFor(st) {
   return tideText + ', ' + swell;
 }
 
-// ---------------------------------------------------------------------------
+// --------
 // Mundo vivo (Pacote V), etapa 2: facções com agenda (docs/lore/codex/faccoes/faccoes-e-bandos.md, seções 1, 11.5, 12 a 14)
 // Dados e funções puras. O motor é o UVP_LIVING_WORLD (módulo 11); a IA só narra o resultado.
-// ---------------------------------------------------------------------------
+// --------
 
 /** Botões de ajuste do motor de facções (seção 14.9). */
 const FACTION_TUNING = Object.freeze({
@@ -5705,12 +5705,12 @@ function aRegiao(region) {
   return prep + ' ' + r;
 }
 
-// ============================================================================
+// ========
 // ECONOMIA VIVA (Pacote V, etapa 3): preço de cada ilha nasce do mar, do tempo do dia, do bloqueio,
 // dos choques (guerra, greve, destruição) e da falta de cada mercadoria. Funções puras: leem o
 // estado sem escrever nada (também rodam nos espelhos de state.economy e portEcology, ao salvar).
 // O dono do estoque e dos choques é UVP_ECON_ENGINE (state.enginesV6.econ, módulo 11).
-// ============================================================================
+// ========
 
 /** Mercadorias do porto: chave do estoque, nome no mercado e preço-base por unidade no Mar do Leste. */
 const ECONOMY_GOODS = Object.freeze([
@@ -5910,10 +5910,10 @@ function portEcologyViewFor(target, field) {
   return m[field === 'priceIndex' ? 'effectiveMult' : field];
 }
 
-// ============================================================================
+// ========
 // CONSEQUÊNCIAS, RECOMPENSA E JORNAL (Pacote V, etapa 4). Funções puras e dados; o motor é
 // UVP_LIVING_WORLD (módulo 11): recordDeed, cartazes BNT e edições do jornal numa lista só.
-// ============================================================================
+// ========
 
 /**
  * Modelos do jornal e do cartaz: vêm do códex único (docs/lore/codex/mundo/jornal-modelos.md)
@@ -6151,10 +6151,10 @@ function headlinesViewFor(target) {
     .map(n => ({ id: n.id || null, day: n.day, scope: n.originSea || 'mundo', source: n.source, text: n.headline, tipo: n.tipo || null, lugar: n.lugar || 'nota' }));
 }
 
-// ============================================================================
+// ========
 // PACOTE V, ETAPA 5: VIDA DAS PESSOAS (rotina por hora e maré, metas que terminam, agenda dos
 // agentes antigos, 600 bandos e frutas no leilão). Só dados e funções puras; o motor é o módulo 11.
-// ============================================================================
+// ========
 
 /**
  * Rotinas por hora. Cada bloco é [hora inicial, hora final (exclusiva), lugar]; o lugar é um papel de
@@ -6542,9 +6542,9 @@ function fruitForAuction(fruits, region, key, excludeNames) {
   return list.length ? list[npcHash32(String(key)) % list.length] : null;
 }
 
-// ============================================================================
+// ========
 // PACOTE V, ETAPA 6: O JOGADOR NO MEIO (faccoes-e-bandos 14.5) E PRESSÃO NOS ENCONTROS (14.3)
-// ============================================================================
+// ========
 
 /**
  * O que cada escolha faz quando um passo de facção ou bando vai acontecer na ilha do capitão.
@@ -6718,11 +6718,11 @@ function pressureEncounterTemplate(pick, facName, region, atSea) {
   return { title, role, threat, kind, facId: pick.facId, pressure: pick.kind };
 }
 
-// =========================================================
+// ========
 // ARCOS 2 A 5, CATÁSTROFE E SUPERNOVAS (Pacote A5)
 // docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md. Aqui ficam só dados e contas puras; quem lê e grava o
 // estado é o UVP_ARCS (módulo 11). Texto próprio do jogo: a prosa não leva número nem código.
-// =========================================================
+// ========
 
 /** Botões de ajuste dos arcos (seção 8.3) e do ritmo do diretor. */
 const ARC_TUNING = freezeDeep({
@@ -7228,9 +7228,9 @@ function climaxActsFor(typeId) {
 }
 
 
-// ============================================================================
+// ========
 // AS 12 CULTURAS NA HISTÓRIA (UVP_CULTURE_ENGINE, módulo 11; ADR 0010)
-// ============================================================================
+// ========
 // Dados e contas puras. One Piece (cultura 0) já tem os 24 marcos do Chapéu de Palha: aqui ela ganha
 // eventos e festas. As outras 11 têm seis marcos cada, que acontecem com ou sem o capitão. A semente,
 // o fim do marco anterior e o ato do capitão pesam no fim (melhor, padrão ou pior); nada é garantido.

@@ -171,7 +171,7 @@ await t('LR-13 usar item gasta a vez: o efeito vem, a peça some e o inimigo age
 });
 
 await t('LR-14 fugir encerra a luta, larga parte da bolsa e encolhe o cartaz', () => {
-  const r = run(`T.poster(3000000); T.scene({ type: 'combat' }); T.set('PLAYER', 90); const price = UVP_COMBAT_RESOLVER.roundChoices(T.foe.id).flight; const b0 = state.meta.berries;
+  const r = run(`T.poster(3000000); T.scene({ type: 'combat' }); T.fight({ crowd: 1 }); T.set('PLAYER', 90); const price = UVP_COMBAT_RESOLVER.roundChoices(T.foe.id).flight; const b0 = state.meta.berries;
     const said = state.currentScene.options.find(o => o.engineAction.type === 'combat_retreat').preco; const s = T.scene({ type: 'combat_retreat' });
     return { price, lost: b0 - state.meta.berries, said, res: s.combatState.result, valor: state.enginesV6.living.posters['BNT-900'].valor, prose: s.paragraphs[0].text, notes: s.mechanicalNotes, news: state.morgansNews[0].headline || state.morgansNews[0].title || '' };`, '[]');
   assert.equal(r.res, 'recuo');

@@ -29,7 +29,11 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
-- Luta no mundo e no mar, parte B (0.21.0), duelo contra chefão: o nome chega antes pelo boato e pelo cartaz, e a pessoa tem data para ir embora;
+- Luta no mundo e no mar, parte C (0.21.0), testemunhas, rival que volta e regras especiais: quem olha a luta muda o tamanho do cartaz, conta o bem e o
+  mal, pode chamar a Marinha e às vezes guarda o rosto do capitão; quem perdeu pode voltar dias depois, mais forte e lembrando do que o capitão fez, e dá para
+  encarar, conversar ou evitar; chefão que derrubou o capitão também pode voltar; e Petricita, Kairouseki, Gelo Verdadeiro, armas Darkin, Forja Solar e
+  Vazio valem a cada golpe, para o capitão, para o bando e para o inimigo.
+- Luta no mundo e no mar, parte B (0.21.0, PR 389), duelo contra chefão: o nome chega antes pelo boato e pelo cartaz, e a pessoa tem data para ir embora;
   dias de treino e de informação, e quem vai junto; um encontro antes da luta que o capitão pode perder; chefe que muda de jeito quando perde sangue;
   golpe forte avisado uma rodada antes; choque de golpes; aguentar um golpe a mais por um motivo forte, com preço; alguém do bando que entra na
   frente sem ninguém pedir; e uma lição lenta para quem sobrevive.

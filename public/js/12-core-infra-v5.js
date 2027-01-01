@@ -124,9 +124,9 @@
 
   const safeToast = UVP_UTIL.safeToast;
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 1. UVP_EVENT_BUS — Barramento Tipado, Idempotente e Protegido Contra Ciclos
-  // ---------------------------------------------------------------------------
+  // --------
   const listeners = new Map();
   const processedEventIds = new Set();
   const busQueue = [];
@@ -135,9 +135,9 @@
   let busErrors = 0;
   let busProcessed = 0;
 
-  // ---------------------------------------------------------------------------
+  // --------
   // CATÁLOGO DE EVENTOS (UVP_EVENT_TYPES, Pacote D)
-  // ---------------------------------------------------------------------------
+  // --------
   // Todo tipo que passa pelo barramento: quem emite, o que vem no payload e quem ouve.
   // Ouvinte vazio = evento informativo (fica no histórico do barramento e no diagnóstico).
   // Emitir ou ouvir tipo fora daqui gera aviso em UVP.diag (uma vez por tipo).
@@ -466,9 +466,9 @@
     });
   })();
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 2. UVP_TRANSACTION_ENGINE — Transações Atômicas, Rollback & Versionamento
-  // ---------------------------------------------------------------------------
+  // --------
   const activeTxKeys = new Set();
   const activeTxLockResources = new Set();
   const activeTxStack = [];
@@ -712,9 +712,9 @@
     getStats: getTxStats
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 3. UVP_CAUSALITY_ENGINE — Grafo Causal, Consistência Temporal & Fluxos Multi-Motor
-  // ---------------------------------------------------------------------------
+  // --------
   function wouldCreateCycle(graph, childId, parentId) {
     if (!parentId || !childId) return false;
     if (childId === parentId) return true;
@@ -1034,9 +1034,9 @@
     executeNavalAttack,
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 4. UVP_WORLD_CODEX — Fonte Única Unificada, Grafo Navegável & Anti-Spoiler
-  // ---------------------------------------------------------------------------
+  // --------
   let _codexIndexCache = null;
   let _codexIndexDbRef = null;
   let _codexIndexDynSig = '';
@@ -1332,9 +1332,9 @@
     }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 4B. UVP_WORLD_SYNC — Ponte Única de Verdade do Mundo & Event Bus Vivo
-  // ---------------------------------------------------------------------------
+  // --------
   let syncGuardDepth = 0;
   let busWired = false;
   let syncOpsCount = 0;
@@ -1671,9 +1671,9 @@
     reconcileAll,
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 4C. UVP_LOCATION_PRESENCE_ENGINE — Fonte Única da Verdade de Presença Viva
-  // ---------------------------------------------------------------------------
+  // --------
   function ensurePresenceState(st) {
     const s = st || (typeof state !== 'undefined' ? state : null);
     if (!s) return null;
@@ -2213,10 +2213,10 @@
     auditPresenceConsistency
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 4D. UVP_BACKGROUND_ENGINE — Background Vivo Multiculturas (Animes & HQs)
   //     Preserva 100% da lore existente · Único Oceano (sem multiverso) · Anti-Spoiler
-  // ---------------------------------------------------------------------------
+  // --------
   const POP_ARCHETYPES_12 = Object.freeze([
     Object.freeze({
       id: 'pirata_grand_sea',
@@ -2575,9 +2575,9 @@
     auditBackgroundIntegrity,
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 4E. UVP_PROCEDURAL_ENGINE — Motor de Geração Procedural Vivo & Contextual
-  // ---------------------------------------------------------------------------
+  // --------
   function hashProc32(str) {
     let h = 2166136261 >>> 0;
     const s = String(str || '');
@@ -3467,10 +3467,10 @@
     auditProceduralIntegrity
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 4F. UVP_VECTOR_MEMORY — Memória Vetorial Unificada (TF-IDF + 3-grams + BM25 + RRF)
   //     Anti-Spoiler (public vs gm_only) · Decaimento Temporal · Testemunha · Sync Event Bus
-  // ---------------------------------------------------------------------------
+  // --------
   const VEC_STOPWORDS = new Set([
     'a', 'o', 'e', 'de', 'da', 'do', 'das', 'dos', 'em', 'no', 'na', 'nos', 'nas',
     'um', 'uma', 'uns', 'umas', 'com', 'sem', 'por', 'para', 'que', 'se', 'ao', 'aos',
@@ -4338,18 +4338,18 @@
     auditIntegrity: auditVectorMemoryIntegrity,
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 5. PAINEL DE AUDITORIA CAUSAL & SAÚDE NA MESA DO MESTRE
 })();
 
-// =============================================================================
+// ========
 // CÓDEX ÚNICO (docs/lore/codex → public/js/00-codex-dados.js e public/js/codex/textos.js)
 // Toda a lore do jogo num lugar só: ilhas, personagens, itens, poderes, culturas,
 // bestiário, mistérios, facções, tripulações e mundo. Os catálogos do jogo (01, 02
 // e 09) já leem as coleções deste arquivo; aqui fica a busca por texto, a lista da
 // tela do códex e os trechos do narrador. O texto de mestre ([mestre], segredos e
 // verdades do autor) nunca chega ao jogador nem ao narrador público.
-// =============================================================================
+// ========
 (function () {
   'use strict';
   const STOP = new Set(['que', 'com', 'para', 'por', 'uma', 'dos', 'das', 'nos', 'nas', 'mas', 'sem', 'seu', 'sua', 'ele', 'ela', 'est', 'mais', 'como', 'quem', 'onde', 'tem', 'pelo', 'pela', 'num', 'numa', 'ser', 'foi', 'sao', 'nao', 'ate', 'entre', 'sobre', 'cada', 'este', 'esta', 'isso', 'jogo', 'fonte']);

@@ -3,9 +3,9 @@
   'use strict';
   if (typeof window === 'undefined' || window.UVP_ENGINES_V6) return;
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 0. UTILIDADES, DETERMINISMO & ACESSO SOMENTE-LEITURA A UVP_EXPANSAO_COLOSSAL
-  // ---------------------------------------------------------------------------
+  // --------
   const SEA_MULT = Object.freeze({
     'Mar do Leste': 1,
     'Mar do Oeste': 1.35,
@@ -193,9 +193,9 @@
     { id: 'CHAR-002', loc: 'LOC-012', goal: 'Ocultar o protótipo da Manopla 1/1 e orientar Mina Forja-Fina' }
   ]);
 
-  // ---------------------------------------------------------------------------
+  // --------
   // ESTADO MUTÁVEL ISOLADO: state.enginesV6
-  // ---------------------------------------------------------------------------
+  // --------
   function buildDefaultV6State() {
     const db = getDb();
     const locations = (db && Array.isArray(db.locations)) ? db.locations : [];
@@ -388,9 +388,9 @@
     return v;
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 1. UVP_WORLD_SIM (P0 — Relógio Mundial & Simulação Off-Screen)
-  // ---------------------------------------------------------------------------
+  // --------
   /**
    * Nome antigo de "pôr no jornal". Agora toda notícia vai para a lista única pelo mundo vivo
    * (publishNews: fonte, tipo, viés, peso e atraso do mar). `scope` é o lugar (código de ilha, local do
@@ -702,9 +702,9 @@
     getHeadlines: () => { const v = ensureState(); return v ? v.worldSim.headlines.slice() : []; },
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 2. UVP_COMBAT_RESOLVER (P0 — 5 Eixos PD/HT/EI/RV/IP & Matriz VOL05)
-  // ---------------------------------------------------------------------------
+  // --------
   function getActorAxes(actorId, extraBoost) {
     const id = String(actorId || 'PLAYER').toUpperCase();
     // Atores fixos do Códex primeiro; depois quem o capitão conhece ou o banco (nota pelo rank).
@@ -1319,12 +1319,21 @@
     return best;
   }
 
-  /** O elemento de quem do bando bate, contra o do inimigo e no lugar da luta. */
-  function crewElementMult(m, ctx) {
-    // Quem tem mais de um elemento usa o que serve melhor.
-    const all = growthElements(m).map(el => elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1)
-      * (ctx.foeItems.length ? window.UVP_POWER_ENGINE.evaluateSpecialRules({ defenderRules: ctx.foeItems, attackerElement: el, attackerSystem: growthSystem(m, el) }).damageMult : 1));
-    return all.length ? Math.max(...all) : 1;
+  /**
+   * O elemento de quem do bando bate e o que a peça que essa pessoa leva faz com o golpe (regras do códex).
+   * @returns {{mult: number, cost: number}} cost = fôlego a mais que a peça cobra
+   */
+  function crewElement(p, ctx) {
+    const arms = memberGear(p.m.id).pieces.filter(x => x.condition !== 'quebrado').map(x => catalogItem(x.itemId)).filter(x => (x.specialRules || []).length);
+    const ask = (more) => window.UVP_POWER_ENGINE.evaluateSpecialRules(Object.assign({ attackerRules: arms, attackerStage: NPC_TUNING.stageByRank[p.rank] || 1, defenderRules: ctx.foeItems, defenderBody: ctx.foeBody }, more));
+    const base = arms.length || ctx.foeItems.length ? ask({}) : null;
+    const plain = base ? base.damageMult : 1;
+    // Quem tem mais de um elemento usa o que serve melhor; poder calado deixa só o braço.
+    const all = growthElements(p.m).map(el => {
+      const r = base ? ask({ attackerElement: el, attackerSystem: growthSystem(p.m, el) }) : null;
+      return r && r.cancelsAttackerPower ? plain : elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1) * (r ? r.damageMult : 1);
+    });
+    return { mult: all.length ? Math.max(...all) : plain, cost: base ? base.attackerFatigue + base.attackerSelfDamage : 0 };
   }
 
   /**
@@ -1348,9 +1357,12 @@
     const line = picked.replace('{foe}', fighterName(fight.foeId)).replace('{cap}', captainDisplayName());
     if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) fight.fought[p.m.id] = (fight.fought[p.m.id] || 0) + 1;
     const rec = { memberId: p.m.id, who: p.m.name, act: p.act, line, why: p.why, defies: p.defies, damage: 0, healed: 0 };
+    let cost = C.stamina;
     if (p.act === 'golpe') {
+      const el = crewElement(p, ctx);
+      cost += el.cost;
       const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
-        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
+        * rankClashMult(p.rank, ctx.foeRank) * el.mult * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
         * memberGear(p.m.id).strikeMult; // arma e acessório que o tripulante leva do baú
       rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
       ctx.room -= rec.damage;
@@ -1362,7 +1374,7 @@
       fight.heals += 1;
     } else if (p.act === 'animar') fight.heart = Math.min(C.cheerMax, fight.heart + C.cheer);
     else if (p.act === 'fugir') fight.out[p.m.id] = 'fugiu';
-    if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) p.m.stamina = clamp((Number.isFinite(Number(p.m.stamina)) ? Number(p.m.stamina) : 100) - C.stamina, 0, 100);
+    if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) p.m.stamina = clamp((Number.isFinite(Number(p.m.stamina)) ? Number(p.m.stamina) : 100) - cost, 0, 100);
     return rec;
   }
 
@@ -1753,7 +1765,7 @@
       const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
       const turns = roundOrder(fight, p, plans, foe, foeRank, intent, weak);
       const duo = pairUp(fight, plans, rnd);
-      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements, foeItems: ruleItems(foeId) };
+      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, spent, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements, foeItems: ruleItems(foeId), foeBody: (defenderProfile(foeId) || {}).body || null };
 
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
       const hitFoeGuard = (kind) => {
@@ -3414,9 +3426,9 @@
     getAgent: (id) => { const v = ensureState(); return (v && v.npcs[id]) ? v.npcs[id] : null; }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 5. UVP_SOCIAL_MEMORY (P1 — Favores, Dívidas, Traições, Promessas & Rep Local/Global)
-  // ---------------------------------------------------------------------------
+  // --------
   function logSocialEvent(input) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
@@ -3502,9 +3514,9 @@
     }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 6. UVP_ECON_ENGINE (P2 — SEA_ECONOMY_MULTIPLIERS, ORG-001, ORG-003, ITEM-015)
-  // ---------------------------------------------------------------------------
+  // --------
   /**
    * Passo diário da economia: o porto volta aos poucos para o estoque de equilíbrio (a carga chega),
    * menos quando a região está bloqueada ou com tempestade e ciclone; choques vencidos saem; o calor do
@@ -3852,9 +3864,9 @@
     }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 7. UVP_CRAFT_ENGINE (P2 — Desgaste, Receitas Multiculturais & Manopla 1/1)
-  // ---------------------------------------------------------------------------
+  // --------
   /**
    * Desgasta uma parte do navio. Roda dentro de transação: chamada solta abre
    * a sua; chamada de dentro de outra (combate, viagem) entra na transação dela.
@@ -4019,9 +4031,9 @@
     getState: () => { const v = ensureState(); return v ? v.craft : null; }
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // 8. UVP_VOYAGE_ENGINE (P2 — Logística, Consumo Água/Comida, Fadiga & Rotas)
-  // ---------------------------------------------------------------------------
+  // --------
   /** Ilha do atlas por código, LOC-xxx, nome ou objeto (mapa único). */
   function atlasIsland(ref) {
     return window.UVP_SLICES ? window.UVP_SLICES.findIsland(ref) : null;
@@ -4972,11 +4984,11 @@
       '</div>';
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // UVP_POWER_ENGINE (Sistemas de poder dos 12 universos + Fruta do Diabo)
   // Ficha de poder do jogador, estágios de domínio, energia, técnicas e a regra
   // de interação por natureza de energia (quem afeta quem). Dados em 02.
-  // ---------------------------------------------------------------------------
+  // --------
   const AXIS_LETTERS = Object.freeze(['E', 'E+', 'D', 'D+', 'C', 'C+', 'B', 'B+', 'A', 'A+', 'S']);
   const LEGACY_AFFINITY_TO_SYSTEM = Object.freeze({
     'haki': 'haki', 'chakra': 'chakra', 'ki': 'ki', 'energia amaldiçoada': 'energia_amaldicoada',
@@ -5941,11 +5953,11 @@
     evaluateSpecialRules: (ctx) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.evaluateCombatSpecialRules(ctx) : null),
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // CRIAÇÃO RÁPIDA DE PERSONAGEM (UVP_CHARACTER_CREATION)
   // Nome, idade, descrição curta e poder (1 afinidade, ou 1 fruta + 1 afinidade).
   // Sem bando, navio, capítulo ou recrutas prontos: tudo isso vem da narração.
-  // ---------------------------------------------------------------------------
+  // --------
   function creationRules() {
     return (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : {
       nameMax: 40, ageMin: 14, ageMax: 60, ageDefault: 18, descriptionMax: 280, fruitDrawPerType: 3,
@@ -6167,12 +6179,12 @@
     }))
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // TRIPULAÇÃO: CLASSES, RECRUTAMENTO E EFEITOS (UVP_CREW_ENGINE)
   // Classe/Subclasse de cada tripulante (dados em CREW_CLASSES, módulo 02) e o efeito delas
   // na viagem, no reparo, na cura, no combate e no moral. Entrar no bando acontece pela cena
   // (engineAction 'recruit'), sempre dentro de uma transação.
-  // ---------------------------------------------------------------------------
+  // --------
   function crewClassData() {
     return {
       classes: (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : [],
@@ -8314,9 +8326,9 @@
     memberWeight
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // EQUIPAMENTO DO CAPITÃO (UVP_EQUIPMENT_ENGINE) — Pacote I
-  // ---------------------------------------------------------------------------
+  // --------
   // Cada peça é uma instância de um item do catálogo (ITEMS_CATALOG, módulo 02) com rank,
   // durabilidade e origem. Peças equipadas somam passos de letra nos eixos do capitão pela mesma
   // regra dos sistemas de poder; desgaste, estágio de domínio e afinidade mudam o quanto rendem.
@@ -8484,8 +8496,10 @@
     const carried = [];
     if (g && g.items) {
       const equippedIds = new Set(Object.values(g.equipped || {}).filter(Boolean));
+      const crewHeld = Object.values(crewGearMap(g)).flatMap(x => Object.values(x));
       Object.values(g.items).forEach(inst => {
-        if (!inst || !inst.itemId) return;
+        // O que está com alguém do bando pesa nessa pessoa, e não no capitão.
+        if (!inst || !inst.itemId || crewHeld.includes(inst.instId)) return;
         const item = catalogItem(inst.itemId);
         if (!item || !Array.isArray(item.specialRules) || !item.specialRules.length) return;
         // Petricita, Kairouseki e Vazio agem só de carregar; armas/materiais de uso agem quando equipados.
@@ -9080,12 +9094,12 @@
     return 'Equipamento do capitão: ' + parts.join('; ') + '.';
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // NAVIO, FORJA E MERCADO (ADR 0025): obra e troca de navio, encomenda na forja, arma com nome, tratos que
   // nascem na cena, carga entre ilhas, criaturas do bestiário e jogos de taverna. Dados no módulo 02.
   // Estado, todo opcional: craft.ships, craft.shipOffer, craft.shipOfferDay, craft.order, craft.beasts,
   // econ.hold, econ.dealTaken, econ.tables, gear.thief e, na peça, deeds, title, fame.
-  // ---------------------------------------------------------------------------
+  // --------
 
   function captainRankNow() { return actorRankFromScores(getActorAxes('PLAYER').scores); }
   function moveAxis(key, delta) { const r = state.reputationAxes; if (r) r[key] = clamp((Number(r[key]) || 0) + delta, 0, 100); }
@@ -10041,9 +10055,9 @@
     bearerSpecialEffects
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // NPCs CONHECIDOS (UVP_NPC_ENGINE) — Pacote N
-  // ---------------------------------------------------------------------------
+  // --------
   // state.npcs é o único registro de pessoas que o capitão conhece (encontro ou boato). Os
   // perfis vêm do banco (NPC_BANK) ou do gerador (rollProceduralNpc), ambos no módulo 02. Todo
   // NPC encontrado fica salvo e pode voltar; nada é descartado por teto. Escrita só via runTx.
@@ -10380,11 +10394,11 @@
   }
 
 
-  // ---------------------------------------------------------------------------
+  // --------
   // VIDA DAS PESSOAS (Pacote V, etapa 5): meta que anda por dia e termina, rotina por hora e maré,
   // lembrança do que viram o bando fazer. Regras e tabelas no módulo 02 (NPC_ROUTINES, NPC_GOALS).
   // Só pessoas conhecidas (state.npcs, vivas, fora de boato). Tudo pela semente e pelo dia.
-  // ---------------------------------------------------------------------------
+  // --------
   const _placesByIsland = new Map();
 
   /** A pessoa vive no mundo (não morreu e já foi encontrada)? */
@@ -11055,14 +11069,14 @@
     pickSceneNpc: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.pickSceneNpc(Object.assign({ sea: hereRegion(), islandCode: state.islandCode, seed: livingSeed(), day: livingDay() }, opts || {})) : null)
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // ARCO 1 COM RESULTADO FIXO (UVP_ARC1) — Pacote A1
   // Os marcos de ARC1_RULES (módulo 02) são os mesmos em toda partida; o caminho, as pessoas, a ordem e
   // a forma de cada um saem das escolhas. Nada prende o bando: quem vai embora leva o arco consigo, e
   // quem deixa o antagonista para lá vê a rival resolver. O diretor confere os marcos no estado,
   // oferece a cena e chama os motores de sempre (tripulação, combate, ficha de poder, itens, relógio). Estado em enginesV6.arc1; a rival fica em state.rivalCrew
   // (vale depois do arco, faccoes-e-bandos.md 15.2).
-  // ---------------------------------------------------------------------------
+  // --------
   function arc1Rules() {
     return (typeof ARC1_RULES !== 'undefined') ? ARC1_RULES : null;
   }
@@ -11677,9 +11691,9 @@
     describeForNarration: arc1DescribeForNarration
   });
 
-  // ---------------------------------------------------------------------------
+  // --------
   // MUNDO VIVO (UVP_LIVING_WORLD) — Pacote V
-  // ---------------------------------------------------------------------------
+  // --------
   // Dono das partes do mundo que andam sozinhas: tempo e mar (frentes por região, funções puras do
   // módulo 02), e, nas etapas seguintes, facções com agenda, economia, boatos, recompensas, jornal,
   // metas e rotinas de NPC. Roda dentro de advanceDays (um dia por vez, na mesma transação) e é
@@ -11759,9 +11773,9 @@
    * @param {number} day dia que acabou de começar
    * @param {object|null} tx transação de advanceDays
    */
-  // ---------------------------------------------------------------------------
+  // --------
   // Facções com agenda (Pacote V, etapa 2; faccoes-e-bandos.md, seções 11.5 a 14)
-  // ---------------------------------------------------------------------------
+  // --------
   // Donos: state.factions (relógio, calor e passo de cada facção, com a ficha FACTION_SHEETS);
   // state.otherCrews e state.supernovaCrews (bandos, pela CREW_AGENDA); state.shichibukai e
   // state.yonkou (assentos, que só mudam por marco ou movimento); state.enginesV6.living (relações,
@@ -12635,9 +12649,9 @@
     return blockadesActive(day).filter(b => set.has(b.region)).length * FACTION_TUNING.blockade.extraVoyageDays;
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // Consequências, recompensa e jornal (Pacote V, etapa 4; jornal-e-cartazes.md e faccoes-e-bandos.md, 13)
-  // ---------------------------------------------------------------------------
+  // --------
   // Donos: state.morgansNews (lista única de notícias: só publishNews escreve, só deliverEdition entrega);
   // enginesV6.living (atos do bando, efeitos que esperam a facção saber, cartazes BNT, nota do bando com
   // cada facção, registro de edições). meta.totalBounty e worldSim.headlines são leituras
@@ -13229,9 +13243,9 @@
     };
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // O jogador no meio do mundo vivo (Pacote V, etapa 6; faccoes-e-bandos 14.3 e 14.5)
-  // ---------------------------------------------------------------------------
+  // --------
 
   /** Ator (facção ou bando) pelo id, no formato que stepActor usa. */
   function actorById(id) {
@@ -13741,10 +13755,10 @@
     return { weather, factions, cultures, auctionsSold, crews600, arcs, deeds, edition };
   }
 
-  // ---------------------------------------------------------------------------
+  // --------
   // CONSEQUÊNCIAS (ADR 0021): dívida, inimigo por palavra quebrada, saque no mar, prisão, perda do navio e luto.
   // Estado em enginesV6.living: collect, grudges, raid, alarm, prison, lostShip, bigDefeatDay, fallen, mourning.
-  // ---------------------------------------------------------------------------
+  // --------
 
   /** Cria um lutador para esta história e põe o ofício dele. null = ninguém aparece neste lugar. */
   function hireFighter(salt, ranks, role, extra) {

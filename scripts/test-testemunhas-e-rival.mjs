@@ -205,6 +205,13 @@ await t('TR-21 sem peça especial de nenhum lado, a conta do golpe é a mesma de
   assert.deepEqual(r, [null, true]);
 });
 
+await t('TR-24 a peça que alguém do bando leva pesa nessa pessoa: bate mais, cansa mais, e não cala o poder do capitão', () => {
+  const r = run(boot(), `const m = state.crew[0]; const pet = UVP_EQUIPMENT_ENGINE.codexItems({ specialRule: 'petricita', limit: 400 }).find(x => x.slot === 'defesa'); const a = UVP_EQUIPMENT_ENGINE.acquire(pet.id, { source: 'achado' }); const own = UVP_EQUIPMENT_ENGINE.bearerSpecialEffects().suppressedSystems.length; UVP_EQUIPMENT_ENGINE.equip(a.instId, m.id); const held = UVP_EQUIPMENT_ENGINE.bearerSpecialEffects().suppressedSystems.length;
+    const mean = (l) => l.reduce((x, y) => x + y, 0) / l.length; const swing = () => { T.set(T.foe.id, 5000); const hits = T.many({ act: 'guarda' }, 80).flatMap(o => o.crew.filter(c => c.memberId === m.id && c.act === 'golpe').map(c => c.damage)); let spent = 0; for (let i = 0; i < 40 && !spent; i++) { fresh(); fit(); T.set(T.foe.id, 5000); const o = T.go({ act: 'guarda' }); if (o.crew.some(c => c.memberId === m.id && c.act === 'golpe')) spent = 100 - state.crew[0].stamina; } return [mean(hits), spent]; };
+    const weapon = UVP_EQUIPMENT_ENGINE.codexItems({ specialRule: 'darkin', limit: 400 }).find(x => x.slot === 'arma'); const bare = swing(); const w = UVP_EQUIPMENT_ENGINE.acquire(weapon.id, { source: 'achado' }); UVP_EQUIPMENT_ENGINE.equip(w.instId, m.id); return { own, held, bare, armed: swing() };`);
+  assert.ok(r.own > 0 && r.held === 0 && r.armed[0] > r.bare[0] && r.armed[1] > r.bare[1] && r.bare[1] > 0, JSON.stringify(r));
+});
+
 // ---- Save antigo e tela ----
 
 await t('TR-22 save antigo, sem nada de testemunha nem de rival, abre no meio de uma luta e segue sem perder nada', () => {
@@ -236,9 +243,9 @@ await t('TR-23 no celular: quem olha aparece no cartão da luta, e quem volta ap
     const b = await page.eval(`(async () => { ${DRIVER} T.scene({ type: 'port_act', act: 'rival', choice: 'encarar' }); fit(); T.set(T.foe.id, 200); T.tx(() => { if (v6().combat.fight) Object.assign(v6().combat.fight, { crowd: 2, kit: kitOf('vazio') }); }); T.scene({ type: 'combat_guard' }); fit(); T.tx(() => { Object.assign(v6().combat.fight, { ground: 'porto', crowd: 2 }); }); renderJogar(); jumpToTab('jogar'); ${wait} const el = document.getElementById('cena-luta'); return { eyes: (document.getElementById('cena-luta-olhares') || {}).innerText, wide: document.documentElement.scrollWidth, small: el ? [...el.querySelectorAll('*')].filter(x => !x.children.length && x.textContent.trim() && x.checkVisibility() && parseFloat(getComputedStyle(x).fontSize) < 11).length : -1 }; })()`);
     assert.ok(b.eyes === 'Quem olha: o lugar está cheio.' && b.wide <= 390 && b.small === 0, JSON.stringify(b));
     await shoot('quem-olha', "document.getElementById('cena-luta')");
-    const c = await page.eval(`(async () => { ${DRIVER} T.tx(() => { v6().combat.fight.crowd = 2; }); T.set(T.foe.id, 1); fit(); T.scene({ type: 'combat' }); renderJogar(); jumpToTab('jogar'); ${wait} const t = document.getElementById('tab-jogar').innerText; return { scene: /Quem viu/.test(JSON.stringify(state.currentScene)), seen: /Quem viu/.test(t), fight: Boolean(v6().combat.fight), wide: document.documentElement.scrollWidth }; })()`);
+    const c = await page.eval(`(async () => { ${DRIVER} T.tx(() => { v6().combat.fight.crowd = 2; }); T.set(T.foe.id, 1); fit(); T.scene({ type: 'combat' }); renderJogar(); jumpToTab('jogar'); ${wait} const t = document.getElementById('tab-jogar').innerText; return { scene: /Quem viu/.test(JSON.stringify(state.currentScene)), seen: /Quem viu já|história começa a andar|na direção do posto|onde fica a Marinha|viu tudo, sem piscar|parecia ter memória/.test(t), fight: Boolean(v6().combat.fight), wide: document.documentElement.scrollWidth }; })()`);
     assert.ok(c.scene && c.seen && c.wide <= 390, JSON.stringify(c));
-    await shoot('quem-viu', "[...document.querySelectorAll('#tab-jogar *')].reverse().find(x => x.checkVisibility() && /Quem viu/.test(x.textContent))");
+    await shoot('quem-viu', "[...document.querySelectorAll('#tab-jogar *')].reverse().find(x => x.checkVisibility() && /Quem viu já|história começa a andar|na direção do posto|onde fica a Marinha|viu tudo, sem piscar|parecia ter memória/.test(x.textContent))");
     assert.deepEqual(page.exceptions, []);
   } finally { await browser.close(); }
 });
