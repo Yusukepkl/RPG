@@ -6701,7 +6701,7 @@
       const member = {
         id: rc.id, name: rc.name, role: rc.role, classId: cls.classId, subclass: cls.subclass || '',
         affinityId: rc.affinityId || (lore ? lore.affinityId : null), age, lockedAge: age, combatant: Boolean(rc.combatant),
-        gender: rc.gender || (findKnownNpc(rc.id) || {}).gender || 'x',
+        gender: rc.gender || (findKnownNpc(rc.id) || {}).gender || 'x', rare: Boolean(rc.rare),
         voiceActor: rc.voiceActor, timbre: rc.timbre, culture: rc.culture || '', popInspiration: rc.popInspiration || '',
         joinedDay: (state.worldDay || 1), stamina: 100
       };
@@ -6766,6 +6766,92 @@
     const here = v ? String(v.voyage.currentLocId || '').toUpperCase() : '';
     const islandCode = (state.currentIsland && (state.currentIsland.code || state.currentIsland.locId)) || '';
     return (state.recruitCandidates || []).filter(c => c && !candidateRefused(c.id) && (!c.islandCode || String(c.islandCode).toUpperCase() === here || String(c.islandCode) === String(islandCode)));
+  }
+
+  // ---- Gente nova: devagar e por um motivo (CREW_MEET, ADR 0033) ----
+  // Estado opcional em crewLife.meet: { lastDay, since (pessoas desde a última rara), misses, seeks: { ilha: dia } }.
+
+  function meetState() {
+    const cl = crewLifeState();
+    return (cl && cl.meet) || { lastDay: null, since: 0, misses: 0, seeks: {} };
+  }
+
+  /** Já passou o tempo entre uma pessoa que se oferece e a próxima? No arco 1, os companheiros vêm pela história dele. */
+  function meetReady() {
+    if (arc1CompanionWanted()) return false;
+    const last = meetState().lastDay;
+    return last === null || livingDay() - last >= CREW_MEET.restDays;
+  }
+
+  /** O sorteio de gente rara: nunca nos primeiros dias do capitão, e certo depois de muita gente comum. */
+  function rollRare(rng) {
+    const a = arc1State();
+    if (!a || a.status !== 'concluido') return false;
+    return rng() * 100 < CREW_MEET.rare.pct || meetState().since >= CREW_MEET.rare.pity;
+  }
+
+  /** Alguém apareceu (dentro da transação de quem gerou a pessoa). */
+  function noteMeeting(rare) {
+    const m = meetState();
+    crewLifeState().meet = { lastDay: livingDay(), since: rare ? 0 : m.since + 1, misses: 0, seeks: m.seeks };
+  }
+
+  /** A função de quem morreu ou saiu e que ninguém a bordo cobre: o médico primeiro, depois a perda mais recente. @returns {{classId: string, name: string, day: number, died: boolean}|null} */
+  function lostRole() {
+    const L = ensureLiving();
+    const cl = crewLifeState() || {};
+    const aboard = new Set(crewRoster().map(r => r.classId));
+    const gone = (L.fallen || []).map(x => ({ x, died: true })).concat((cl.left || []).map(x => ({ x, died: false })))
+      .map(({ x, died }) => ({ classId: classifyRole(x.role).classId, name: x.name, day: Number(x.day) || 1, died }))
+      .filter(x => x.classId && !aboard.has(x.classId))
+      .sort((p, q) => Number(q.classId === 'medico') - Number(p.classId === 'medico') || q.day - p.day);
+    return gone[0] || null;
+  }
+
+  /** A função que a próxima pessoa deve ter: a que ficou vazia, depois do luto. undefined = qualquer uma que falte. */
+  function wantedClass(salt) {
+    const R = CREW_MEET.lost;
+    const lost = lostRole();
+    const gap = lost ? livingDay() - lost.day : 0;
+    if (!lost || gap < R.waitDays || !openClassSlots().some(s => s.classId === lost.classId)) return undefined;
+    return gap >= R.sureDays || detRand('vaga|' + salt + '|' + livingDay()) * 100 < R.pct ? lost.classId : undefined;
+  }
+
+  /** Dá para procurar gente nesta ilha hoje? A mesma ilha não traz rosto novo todo dia. */
+  function seekReady() {
+    const day = meetState().seeks[String(state.islandCode || '')];
+    return !day || livingDay() - day >= CREW_MEET.seek.days;
+  }
+
+  /** O capitão procura gente pelo porto. Nem sempre acha. @returns {{ok: boolean, candidate?: object, tired?: boolean, reason?: string}} */
+  function seekCompanion(salt) {
+    const want = arc1CompanionWanted();
+    const classId = (want && want.classId) || wantedClass(salt);
+    const S = CREW_MEET.seek;
+    if (!openClassSlots().length || (state.crew || []).length >= 11) return { ok: false, reason: 'Não cabe mais ninguém no bando.' };
+    if (!seekReady()) return { ok: false, tired: true, reason: 'O capitão já procurou nesta ilha. Gente nova leva dias para chegar.' };
+    return runTx('Procurar gente pelo porto', ['UVP_CREW_ENGINE', 'UVP_PROCEDURAL_ENGINE'], () => {
+      const m = meetState();
+      const code = String(state.islandCode || '');
+      const day = livingDay();
+      const small = crewRoster().filter(r => !r.isCaptain).length < S.small.under;
+      const found = m.misses >= (small ? S.small.maxMisses : S.maxMisses) || detRand('procura|' + salt + '|' + code + '|' + day) * 100 < S.pct + (lostRole() ? S.lostPct : small ? S.small.pct : 0);
+      const seeks = Object.assign({}, m.seeks, { [code]: day });
+      Object.keys(seeks).forEach(k => { if (day - seeks[k] > S.days) delete seeks[k]; });
+      crewLifeState().meet = Object.assign({}, m, { misses: m.misses + 1, seeks });
+      if (!found) return { ok: true, candidate: null };
+      const g = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ salt, classId, free: Boolean(want && want.free) });
+      return g.ok ? { ok: true, candidate: g.candidate } : { ok: true, candidate: null };
+    });
+  }
+
+  /** Quem não foi chamado segue a vida: sai da lista de convites, mas continua no mundo. Quem espera uma prova fica. */
+  function releaseCandidates(day, tx) {
+    const gone = (state.recruitCandidates || []).filter(c => c && c.procedural && c.source !== 'derrotado' && Number.isFinite(c.generatedDay)
+      && day - c.generatedDay >= CREW_MEET.stayDays && !(trialOf(c.id) && trialOf(c.id).kind !== 'recusa'));
+    if (!gone.length) return;
+    state.recruitCandidates = state.recruitCandidates.filter(c => !gone.includes(c));
+    if (tx) tx.queueEvent('CREW_CANDIDATE_LEFT', { ids: gone.map(c => c.id), day }, { sourceEngine: 'UVP_CREW_ENGINE' });
   }
 
   /** Resumo curto para a narração e para o prompt (só texto; não muda estado). */
@@ -7009,7 +7095,7 @@
     if (fruit) mastery.akuma_no_mi = affinityId ? 0 : POWER_STAGES[clamp(stage, 1, POWER_STAGES.length) - 1].xp;
     const haki = {};
     Object.keys(HAKI_KINDS).forEach(k => { haki[k] = { marks: 0, lastDay: null, day: path && HAKI_KINDS[k].via.includes(path.id) ? Number(m.joinedDay) || 1 : null }; });
-    return { v: 1, rank, rankXp: 0, rankFeat: false, affinityId, path: path ? path.id : null, second: null, mastery, feats: {}, fruit, haki, school: null, lastTrainDay: null, lastFightDay: null };
+    return { v: 1, rank, rare: Boolean(m.rare), rankXp: 0, rankFeat: false, affinityId, path: path ? path.id : null, second: null, mastery, feats: {}, fruit, haki, school: null, lastTrainDay: null, lastFightDay: null };
   }
 
   /** Ficha de crescimento de um tripulante (a guardada ou a que ele teria). Só leitura. */
@@ -7070,7 +7156,7 @@
     if (!need) return null;
     const full = g.rankXp >= need;
     if (full && feat) g.rankFeat = true;
-    g.rankXp = Math.min(need, g.rankXp + points * paceRule().xpMult);
+    g.rankXp = Math.min(need, g.rankXp + points * paceRule().xpMult * (g.rare ? CREW_MEET.rare.growth : 1));
     if (!full || !g.rankFeat) return null;
     const next = RANK_TIERS[rankIndex(g.rank) + 1];
     if (rankIndex(clampRankToRegion(next, hereRegion())) < rankIndex(next)) return null;
@@ -8560,6 +8646,7 @@
       }
       mirrorGrowth(m, g);
     });
+    releaseCandidates(day, tx);
     Object.values(cl.trials || {}).forEach(t => { if (t.kind === 'trabalho' && inPort && t.code === state.islandCode) t.days += 1; });
     return notes.concat(stepAboard(day, tx), stepPort(day, tx), stepChief(day, tx), stepRivals(day, tx));
   }
@@ -8639,6 +8726,13 @@
     setMemberClass,
     openSlots: openClassSlotsFor,
     candidatesHere,
+    meetReady,
+    wantedClass,
+    seekReady,
+    seekCompanion,
+    rollRare,
+    noteMeeting,
+    lostRole,
     describeForNarration,
     stepDay: stepCrewDay,
     sceneOffers,
@@ -11275,7 +11369,7 @@
         state.promises.unshift(p);
         findKnownNpc(npcId).wordDay = day;
         logSocialEvent({ kind: 'promessa', actorId: npcId, locationId: isl.code, note: 'O capitão prometeu ' + title + '.' });
-        return { ok: true, promise: p, prose: name + ' estende a mão. O capitão aperta, e agora é palavra dada.', note: 'Promessa: ' + title + ', em até ' + PROMISE_RULES.dueDays + ' dias.' };
+        return { ok: true, promise: p, prose: [name + ' estende a mão. O capitão aperta, e agora é palavra dada.', 'O capitão diz que sim antes de ' + name + ' terminar a frase. Dito no cais, na frente de todo mundo, vale como assinatura.', name + ' conta nos dedos quantos já prometeram a mesma coisa. O capitão mostra a própria mão.'][state.promises.length % 3], note: 'Promessa: ' + title + ', em até ' + PROMISE_RULES.dueDays + ' dias.' };
       });
     }
     if (choice === 'ajuda' && here.help) {
@@ -11519,14 +11613,15 @@
     return arc1State();
   }
 
-  /** Tripulante novo: o primeiro Combatente é o braço direito; o primeiro Navegador fecha o marco. */
+  /** Tripulante novo: o primeiro companheiro é o braço direito, qualquer que seja a função; o primeiro Navegador fecha o marco. */
   function arc1OnRecruit(member, tx) {
     const a = arc1State();
     if (!a || a.status !== 'ativo' || !member) return;
-    if (member.classId === 'combatente' && !a.milestones.bracoDireito) {
+    if (!a.milestones.bracoDireito) {
       member.title = 'Braço direito';
       arc1Mark(a, 'bracoDireito', { memberId: member.id, name: member.name, text: member.name }, tx);
-    } else if (member.classId === 'navegador' && !a.milestones.navegador) {
+    }
+    if (member.classId === 'navegador' && !a.milestones.navegador) {
       arc1Mark(a, 'navegador', { memberId: member.id, name: member.name, text: member.name }, tx);
     }
   }
@@ -11756,6 +11851,7 @@
     } else if (step.previous === 'inimiga' && step.state === 'rival') {
       arc1Journal(rc.name + ' baixa as armas: volta a ser só rival.');
     }
+    rc.actedDay = arc1Day();
     if (tx) tx.queueEvent('RIVAL_RELATION_CHANGED', { crewId: rc.id, from: step.previous, to: step.state, score: step.score, act: actId }, { sourceEngine: 'UVP_ARC1' });
     return { ok: true, estado: rc.estado, nota: rc.nota, previous: step.previous, declared: step.declared, allied: step.allied, act: act.label };
   }
@@ -11890,13 +11986,13 @@
   function arc1CompanionWanted() {
     const a = arc1State();
     if (!a || a.status !== 'ativo') return null;
-    if (!a.milestones.bracoDireito) return { classId: 'combatente', free: arc1Provoked(a) };
+    if (!a.milestones.bracoDireito) return { classId: null, free: arc1Provoked(a) };
     return a.milestones.navegador ? null : { classId: 'navegador', free: true };
   }
 
-  /** Candidato já conhecido, aqui, da classe que o marco pede. */
+  /** Candidato já conhecido, aqui, da classe que o marco pede (sem classe, qualquer pessoa serve). */
   function arc1CandidateHere(classId) {
-    return candidatesHere().find(c => c && c.classId === classId) || null;
+    return candidatesHere().find(c => c && (!classId || c.classId === classId)) || null;
   }
 
   /**
@@ -11930,13 +12026,17 @@
       if (r && r.ok && !r.existing) notes.push('No cais, todo mundo baixa a voz quando passa ' + r.antagonist.name + ': ' + r.antagonist.villainy + '.');
     }
     const want = arc1CompanionWanted();
-    if (want && want.free && !(a.offered || {})[want.classId] && !arc1CandidateHere(want.classId)) {
-      const g = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ classId: want.classId, free: true, salt: 'arc1-' + want.classId + '-' + sceneNumber });
+    const slot = want ? want.classId || 'combatente' : '';
+    const rested = a.milestones.bracoDireito ? arc1Day() - (Number(a.milestones.bracoDireito.day) || 1) >= CREW_MEET.arcDays : arc1Day() - (Number(a.startedDay) || 1) >= CREW_MEET.firstDays;
+    if (want && want.free && rested && !(a.offered || {})[slot] && !arc1CandidateHere(want.classId)) {
+      const g = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ classId: want.classId, free: true, rare: false, salt: 'arc1-' + slot + '-' + sceneNumber });
       if (g && g.ok && g.candidate) {
-        a.offered = Object.assign({}, a.offered, { [want.classId]: arc1Day() });
-        notes.push(want.classId === 'combatente'
-          ? g.candidate.name + (a.antagonist ? ' viu o que o capitão fez com ' + a.antagonist.name + '.' : ' ouviu falar do bando novo no cais.') + ' Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.'
-          : g.candidate.name + ' risca correntes num pedaço de lona, acerta a hora da chuva antes de qualquer pescador e quer saber quem é o bando de que o porto fala.');
+        a.offered = Object.assign({}, a.offered, { [slot]: arc1Day() });
+        const fighter = g.candidate.classId === 'combatente';
+        notes.push(want.classId === 'navegador'
+          ? g.candidate.name + ' risca correntes num pedaço de lona, acerta a hora da chuva antes de qualquer pescador e quer saber quem é o bando de que o porto fala.'
+          : g.candidate.name + (a.antagonist ? ' viu o que o capitão fez com ' + a.antagonist.name + '.' : ' ouviu falar do bando novo no cais.')
+            + (fighter ? ' Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.' : ' Termina o serviço do dia sem pressa, limpa as mãos e só então pergunta para onde o navio vai.'));
       }
     }
     return notes;
@@ -11954,7 +12054,8 @@
     const antagonistAlive = arc1AntagonistHere(a);
     const ways = R.antagonist.ways;
     let rivalAct = null;
-    if (rc && rc.met) {
+    // Um gesto por dia com a rival: feito o de hoje, a opção só volta amanhã.
+    if (rc && rc.met && rc.actedDay !== arc1Day()) {
       if (antagonistAlive && rc.estado !== 'inimiga' && !rc.pactDone) rivalAct = 'cumprirPacto';
       else {
         const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : ['honrarDuelo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
@@ -15234,7 +15335,7 @@
       const cp = captainPoster(L);
       if (!cp || cp.estado !== 'ativo' || L.publicFeats <= (Number(a.inviteFeats) || 0)) return;
       const P = window.UVP_PROCEDURAL_ENGINE;
-      let g = P.generateCrewCandidate({ classId: 'combatente', free: true, salt: 'arcos-' + sceneNumber });
+      let g = P.generateCrewCandidate({ classId: wantedClass('arcos'), free: true, salt: 'arcos-' + sceneNumber });
       if (!g || !g.ok) g = P.generateCrewCandidate({ free: true, salt: 'arcos-b-' + sceneNumber });
       if (!g || !g.ok || !g.candidate) return;
       a.inviteFeats = L.publicFeats;
