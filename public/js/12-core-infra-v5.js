@@ -1721,7 +1721,7 @@
 
     const fallbackIsl = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) && ALL_ISLANDS[0])
       ? ALL_ISLANDS[0]
-      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'Mar do Leste', culture: 'Corsários (One Piece)' };
+      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'Mar do Leste', culture: 'Corsários' };
     const rawIsl = overrideIsland || (s && s.currentIsland) || fallbackIsl;
     const islandCode = String(rawIsl.code || '').toUpperCase();
     const islandName = String(rawIsl.name || (s && s.meta && s.meta.location) || fallbackIsl.name).trim();
@@ -2222,7 +2222,7 @@
   const POP_ARCHETYPES_12 = Object.freeze([
     Object.freeze({
       id: 'pirata_grand_sea',
-      label: 'Corsários dos Mares Indomáveis (Espírito One Piece)',
+      label: 'Corsários dos Mares Indomáveis',
       cultureMatch: /one piece|cl[aá]ssica|pirata|marinha|porto|Mar do Leste|Grande Linha/i,
       origin: 'Tradição náutica da Era Única forjada em rotas de sal, bandeiras livres e pactos de cais.',
       trait: 'Estética de velame remendado, cicatrizes de tempestade e promessas gravadas no convés.',
@@ -2232,7 +2232,7 @@
     }),
     Object.freeze({
       id: 'shinobi_selos',
-      label: 'Clãs de Selos & Névoa Costeira (Tradição Shinobi / Naruto)',
+      label: 'Clãs de Selos & Névoa Costeira',
       cultureMatch: /shinobi|naruto|selo|chakra|ninja|folha|n[eé]voa/i,
       origin: 'Linhagem de arquipélagos de névoa onde mestres gravam selos em tinta vulcânica e aço fino.',
       trait: 'Pergaminhos selados a cera escura, passo silencioso sobre telhados úmidos e disciplina de chakra real.',
@@ -2242,7 +2242,7 @@
     }),
     Object.freeze({
       id: 'feiticaria_maldicoes',
-      label: 'Conventos de Barreiras & Votos (Tradição Jujutsu)',
+      label: 'Conventos de Barreiras & Votos',
       cultureMatch: /jujutsu|maldi[cç]|feiti[cç]|barreira|voto|energia amaldi/i,
       origin: 'Ordem costeira nascida para conter resíduos emocionais e relíquias seladas sob portos antigos.',
       trait: 'Talismãs de papel queimado, correntes de ferro negro e votos restritivos com custo físico real.',
@@ -2252,7 +2252,7 @@
     }),
     Object.freeze({
       id: 'grimorio_arcano',
-      label: 'Reinos de Grimórios & Torres (Tradição Black Clover)',
+      label: 'Reinos de Grimórios & Torres',
       cultureMatch: /grim[oó]rio|black clover|magia|trevo|arcano|anti-magia/i,
       origin: 'Arquipélagos de torres de pedra onde grimórios se vinculam à ilha de origem de seus portadores.',
       trait: 'Encadernações gastas de couro marinho, selos elementais e aço raro capaz de dissipar fluxo.',
@@ -2262,7 +2262,7 @@
     }),
     Object.freeze({
       id: 'laminas_almas',
-      label: 'Dojôs da Lâmina Espiritual (Tradição Bleach / Espadachins)',
+      label: 'Dojôs da Lâmina Espiritual',
       cultureMatch: /espadachim|katana|l[aâ]mina|samurai|dojo|bleach|meit/i,
       origin: 'Escolas isoladas de esgrima onde cada lâmina carrega linhagem de forja e honra severa.',
       trait: 'Guardas trabalhadas em bronze enegrecido, cortes precisos sem desperdício e silêncio antes do golpe.',
@@ -2272,7 +2272,7 @@
     }),
     Object.freeze({
       id: 'cacadores_nen',
-      label: 'Guildas de Caçadores & Contratos (Tradição Hunter x Hunter)',
+      label: 'Guildas de Caçadores & Contratos',
       cultureMatch: /ca[cç]ador|nen|aura|recompensa|contrato|leil[aã]o|guilda/i,
       origin: 'Associações pragmáticas de rastreadores que negociam acesso a ilhas raras e alvos de alto risco.',
       trait: 'Credenciais metálicas, juramentos de restrição e leitura tática fria antes de cada emboscada.',
@@ -2282,7 +2282,7 @@
     }),
     Object.freeze({
       id: 'respiracao_forja',
-      label: 'Serras da Respiração & Forja Solar (Tradição Demon Slayer)',
+      label: 'Serras da Respiração & Forja Solar',
       cultureMatch: /respira[cç][aã]o|forja|ferreiro|sol|vulc|serra|demon/i,
       origin: 'Vilarejos de montanha costeira dedicados ao controle de fôlego extremo e minério de escarpa.',
       trait: 'Lâminas temperadas com brilho mineral distinto, postura firme e ritmo respiratório disciplinado.',
@@ -2292,7 +2292,7 @@
     }),
     Object.freeze({
       id: 'artes_marciais_ki',
-      label: 'Ilhas-Templo de Disciplina & Energia Vital (Tradição Dragon Ball)',
+      label: 'Ilhas-Templo de Disciplina & Energia Vital',
       cultureMatch: /ki|arte marcial|brawler|punho|torneio|templo|ermit/i,
       origin: 'Escolas marciais de cais e penhascos que rejeitam atalhos e treinam impacto físico puro.',
       trait: 'Faixas surradas de linho, treino sob maré pesada e leitura instintiva de intenção em combate.',
@@ -2302,7 +2302,7 @@
     }),
     Object.freeze({
       id: 'ferro_cicatriz',
-      label: 'Fortalezas do Ferro Negro & Sobrevivência (Tradição Berserk)',
+      label: 'Fortalezas do Ferro Negro & Sobrevivência',
       cultureMatch: /ferro negro|mercenario|cicatriz|guerra|inferno|gl-013|brutal/i,
       origin: 'Bastiões de mercenários e sobreviventes de cercos que confiam apenas em aço pesado e resistência.',
       trait: 'Armaduras remendadas por batalhas reais, espadas largas de liga escura e moral forjada na dor.',
@@ -2312,7 +2312,7 @@
     }),
     Object.freeze({
       id: 'alquimia_troca',
-      label: 'Oficinas da Troca Equivalente (Tradição Fullmetal Alchemist)',
+      label: 'Oficinas da Troca Equivalente',
       cultureMatch: /alquimia|invent|manopla|oficina|engenharia|mec[aâ]nic|liga|crista/i,
       origin: 'Centros técnicos onde artesãos combinam metalurgia naval, cristais e regras estritas de custo material.',
       trait: 'Círculos gravados em latão, próteses mecânicas de precisão e respeito absoluto ao preço da matéria.',
@@ -2322,7 +2322,7 @@
     }),
     Object.freeze({
       id: 'linhagem_mutante',
-      label: 'Atóis dos Despertos & Linhagem Rara (Tradição X-Men / Marvel)',
+      label: 'Atóis dos Despertos & Linhagem Rara',
       cultureMatch: /mutante|x-men|marvel|desperto|heredit|wolverine|logan/i,
       origin: 'Comunidades insulares de portadores de traços biológicos incomuns que vivem sob vigilância constante.',
       trait: 'Refúgios camuflados em recifes, solidariedade discreta e resistência contra perseguição institucional.',
@@ -2332,7 +2332,7 @@
     }),
     Object.freeze({
       id: 'vigilantes_sombras',
-      label: 'Portos de Detetives & Cartéis Sombrios (Tradição DC / Vertigo)',
+      label: 'Portos de Detetives & Cartéis Sombrios',
       cultureMatch: /dc|vertigo|detetive|submundo|cartel|anel zero|contrabando|sindicato|espi/i,
       origin: 'Metrópoles portuárias de névoa onde sindicatos, auditores e investigadores travam guerras silenciosas.',
       trait: 'Sobretudos gastos pela chuva salina, dossiês codificados e preparo meticuloso sem poderes mágicos.',
@@ -2517,7 +2517,7 @@
       id: 'world-overview-' + sea,
       name: 'Oceano Único — ' + sea,
       sea,
-      culture: (s && s.currentIsland && s.currentIsland.culture) || 'Corsários (One Piece)',
+      culture: (s && s.currentIsland && s.currentIsland.culture) || 'Corsários',
       background: baseOverview
     }, o);
     return Object.assign({}, bg, {
@@ -2648,12 +2648,12 @@
   function getProceduralContextSnapshot(opts) {
     const o = opts || {};
     const s = o.state || (typeof state !== 'undefined' ? state : null);
-    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'Mar do Leste', tier: 'E', culture: 'Corsários (One Piece)' };
+    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'Mar do Leste', tier: 'E', culture: 'Corsários' };
     const sea = String(o.sea || isl.sea || (s && s.meta && s.meta.startingSea) || 'Mar do Leste');
     const islandCode = String(o.islandCode || isl.code || 'EB-001');
     const islandName = String(o.islandName || isl.name || (s && s.meta && s.meta.location) || 'Ilha Inicial');
     const islandTier = String(isl.tier || 'E');
-    const islandCulture = String(isl.culture || 'Corsários (One Piece)');
+    const islandCulture = String(isl.culture || 'Corsários');
     const v6 = (s && s.enginesV6) || {};
     const isAtSea = Boolean(v6.voyage && v6.voyage.active);
     const worldDay = Number((s && s.worldDay) || 1);
@@ -2813,7 +2813,7 @@
           name: 'Mina Forja-Fina', kind: 'combatente', gender: 'f', age: 19, ageGroup: 'jovem',
           classId: lore ? lore.classId : 'inventor', subclass: lore ? lore.subclass : 'Alquimista',
           crewClass: 'Inventor/' + (lore ? lore.subclass : 'Alquimista'), affinityId: lore ? lore.affinityId : 'alquimia',
-          rank: 'D', stage: 1, culture: 'Oficinas da Troca (Fullmetal Alchemist)', region: ctx.sea
+          rank: 'D', stage: 1, culture: 'Oficinas da Troca', region: ctx.sea
         }, { id: 'proc-mina-forja-fina', island: ctx.islandName, islandCode: ctx.islandCode, sea: ctx.sea, subPlaceName: ctx.subPlaceName || 'Cais Principal' });
         if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Mina não pôde ser encontrada.' };
         npc = met.npc;
@@ -4418,6 +4418,12 @@
     e._len = t.length || 1;
   }
 
+  function nomeCulturaCodex(value) {
+    const label = String(value || '');
+    if (typeof LEGACY_CULTURE_MAP !== 'undefined' && LEGACY_CULTURE_MAP[label]) return LEGACY_CULTURE_MAP[label];
+    return label;
+  }
+
   /** Monta as entradas (uma vez): objetos dos catálogos, textos do códex e a lore livre de cada ID. */
   function montar() {
     if (store.entradas) return store.entradas;
@@ -4491,7 +4497,7 @@
         sc += idf * ((tf * (k1 + 1)) / (tf + k1 * (1 - b + b * (e._len / store.avgLen))));
       }
       if (sc <= 0) continue;
-      if (o.cultura && e.cultura === o.cultura) sc *= 1.25;
+      if (o.cultura && nomeCulturaCodex(e.cultura) === nomeCulturaCodex(o.cultura)) sc *= 1.25;
       if (o.mar && e.mar === o.mar) sc *= 1.2;
       if (e.nota) sc *= 0.8;
       out.push({ e, sc });
@@ -4527,12 +4533,12 @@
       base = buscar(o.texto, { cats: o.cat && o.cat !== 'todas' ? [o.cat] : null, cultura: o.cultura, mar: o.mar, topK: 400 })
         .map(h => store.porId.get(h.id));
     } else {
-      base = todas.filter(e => e.texto && (!o.cat || o.cat === 'todas' || e.cat === o.cat) && (!o.cultura || e.cultura === o.cultura) && (!o.mar || !e.mar || e.mar === o.mar));
+      base = todas.filter(e => e.texto && (!o.cat || o.cat === 'todas' || e.cat === o.cat) && (!o.cultura || nomeCulturaCodex(e.cultura) === nomeCulturaCodex(o.cultura)) && (!o.mar || !e.mar || e.mar === o.mar));
     }
     const total = base.length;
     const pagina = Math.max(1, Number(o.pagina || 1));
     const itens = base.slice((pagina - 1) * porPagina, pagina * porPagina)
-      .map(e => ({ id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura, mar: e.mar, rank: e.rank, texto: e.texto }));
+      .map(e => ({ id: e.id, nome: e.nome, cat: e.cat, cultura: nomeCulturaCodex(e.cultura), mar: e.mar, rank: e.rank, texto: e.texto }));
     return { total, pagina, paginas: Math.max(1, Math.ceil(total / porPagina)), itens };
   }
 

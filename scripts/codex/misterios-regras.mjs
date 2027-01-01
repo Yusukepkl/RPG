@@ -51,7 +51,7 @@ export function montarMisterios(d) {
     if (vistos.has(t.id)) { problemas.push(`CODEX_MISTERIOS: id repetido ${t.id}`); continue; }
     vistos.add(t.id);
 
-    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
     const reg = normalizarRegiao(t.mar || doCab(t.cab, 'mar') || doCab(t.cab, 'região'));
     if (reg.mapeada) neutros.marMapeado += 1;
 

@@ -117,6 +117,9 @@ await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de c
   const lista = g(`UVP_CODEX_UNICO.listar({ cat: 'ilhas', mar: 'Mar do Leste', pagina: 2, porPagina: 10 })`);
   assert.equal(lista.itens.length, 10);
   assert.ok(lista.total >= 352);
+  const culturaCanonica = g(`UVP_CODEX_UNICO.listar({ cultura: 'Corsários', porPagina: 1 })`);
+  assert.ok(culturaCanonica.total > 0, 'filtro canônico encontra registros legados do códex');
+  assert.equal(culturaCanonica.itens[0].cultura, 'Corsários', 'a listagem não expõe o rótulo externo antigo');
   const est = g('UVP_CODEX_UNICO.estado()');
   assert.equal(est.disponivel, true);
   assert.equal(est.colecoes, COLECOES.length + 28, 'as coleções do códex, ATLAS_NOVAS, RACAS, técnicas das 12 culturas, as 10 coleções de lore no motor, os moldes de saga, o bando, as cartas do narrador e os golpes das frutas');

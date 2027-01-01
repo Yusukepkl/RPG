@@ -26,7 +26,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'petricita',
     name: 'Petricita',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Mar do Oeste',
     kind: 'material',
     sourceArq: 'culturas/runeterra/codex.md',
@@ -43,7 +43,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'gelo_verdadeiro',
     name: 'Gelo Verdadeiro',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Mar do Norte',
     kind: 'material',
     sourceArq: 'culturas/runeterra/codex.md',
@@ -59,7 +59,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'vazio',
     name: 'Corrupção do Vazio',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Novo Mundo',
     kind: 'fenomeno',
     sourceArq: 'culturas/runeterra/codex.md',
@@ -74,7 +74,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'darkin',
     name: 'Armas Darkin',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Grande Linha',
     kind: 'arma_maldita',
     sourceArq: 'culturas/runeterra/codex.md',
@@ -91,7 +91,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'nevoa_negra',
     name: 'Névoa Negra',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Grande Linha',
     kind: 'fenomeno',
     sourceArq: 'culturas/runeterra/codex.md',
@@ -105,7 +105,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'hextec',
     name: 'Engenharia Hextec',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Mar do Oeste',
     kind: 'oficio',
     sourceArq: 'culturas/runeterra/poder-em-cena.md',
@@ -119,7 +119,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'quimtec',
     name: 'Alquimia Quimtec',
-    culture: 'Runeterra (League of Legends)',
+    culture: 'Runeterra',
     sea: 'Mar do Oeste',
     kind: 'oficio',
     sourceArq: 'culturas/runeterra/poder-em-cena.md',
@@ -133,7 +133,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'kairouseki',
     name: 'Kairouseki (Pedra do Mar)',
-    culture: 'Corsários (One Piece)',
+    culture: 'Corsários',
     sea: 'Mar do Leste',
     kind: 'material',
     sourceArq: 'culturas/corsarios/poder-em-cena.md',
@@ -148,7 +148,7 @@ const ESPECIAIS_BASE = [
   {
     id: 'forja_solar',
     name: 'Forja Solar (Aço Nichirin)',
-    culture: 'Serras da Respiração (Demon Slayer)',
+    culture: 'Serras da Respiração',
     sea: 'Mar do Sul',
     kind: 'material',
     sourceArq: 'culturas/serras-da-respiracao/codex.md',

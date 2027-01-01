@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
+import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 
 function makeEl(tag = 'div', id = '') {
   const el = {
@@ -50,7 +51,25 @@ function makeEl(tag = 'div', id = '') {
     setAttribute(k, v) { if (k === 'id') this.id = String(v); },
     getAttribute() { return ''; },
     addEventListener() {},
+    focus() {},
     querySelector(sel) {
+      if (sel === '#uni-cbt-run') {
+        const match = /<button\b([^>]*)\bid="uni-cbt-run"([^>]*)>([\s\S]*?)<\/button>/i.exec(this.innerHTML);
+        if (!match) return null;
+        const markup = match[0];
+        if (this._uniCbtMarkup !== markup) {
+          const attrs = match[1] + match[2];
+          this._uniCbtMarkup = markup;
+          this._uniCbtButton = {
+            disabled: /\sdisabled(?:\s|$)/.test(attrs),
+            title: (attrs.match(/\btitle="([^"]*)"/i) || [])[1] || '',
+            textContent: match[3],
+            onclick: null,
+            click() { return this.disabled ? undefined : this.onclick && this.onclick(); }
+          };
+        }
+        return this._uniCbtButton;
+      }
       if (typeof sel === 'string' && sel.startsWith('#')) {
         const target = sel.slice(1);
         for (const c of this.children) {
@@ -120,6 +139,7 @@ const files = [
 for (const f of files) {
   vm.runInContext(fs.readFileSync(f, 'utf8'), sb, { filename: f });
 }
+vm.runInContext(ARCS_DRIVER, sb);
 
 vm.runInContext(`
   state = createEmptyState();
@@ -221,6 +241,7 @@ t('04. renderMesa renderiza todos os 4 segmentos', () => {
       assert.match(host.innerHTML, /Nota Histórica de Cronologia/);
       assert.match(host.innerHTML, /1522 CM/);
       assert.match(host.innerHTML, /agesLocked: true/);
+      assert.match(host.innerHTML, /idades s[oó] mudam no salto escolhido pelo jogador/i);
       assert.match(host.innerHTML, /13\/13/);
     } else {
       assert.equal(/\b1522\b/.test(host.innerHTML), false, `nota histórica não deve vazar fora da aba saude (${seg})`);
@@ -234,4 +255,36 @@ t('05. renderMecanicas() e renderMesa() globais delegam para UVP_UNIFIED_PANELS'
   assert.match(uiSrc, /UVP_UNIFIED_PANELS\.renderMesa/);
 });
 
-console.log(`\nRESULTADO UNIFIED UI: ${passed.length}/5 APROVADOS`);
+t('06. Resolver turno exige luta ativa e usa o combate da cena atual', () => {
+  const container = makeEl('div', 'combat-root');
+  sb.window.UVP_UNIFIED_PANELS.setSegment('mecanicas', 'combate');
+  vm.runInContext('state.currentScene = { combatState: { active: false } }; state.enginesV6.combat.fight = null;', sb);
+  sb.window.UVP_UNIFIED_PANELS.renderMecanicas(container);
+  let host = container.querySelector('#uvp-unified-mecanicas-host');
+  let button = host.querySelector('#uni-cbt-run');
+  assert.ok(button.disabled, 'sem luta, não pode resolver turno');
+  assert.match(button.title, /combate ativo/i);
+
+  vm.runInContext(`
+    renderAll = function () {};
+    H.start('ui-combat');
+    const foe = UVP_EXPANSAO_COLOSSAL.db.npcs[0];
+    const sceneNumber = state.meta.sceneNumber;
+    advanceScene('Enfrentar ' + foe.name, '', {
+      engineAction: { type: 'combat', defenderId: foe.id, defenderName: foe.name, techniqueId: 'TEC-001' },
+      expectedSceneNumber: sceneNumber
+    });
+  `, sb);
+  const before = JSON.parse(vm.runInContext('JSON.stringify({ scene: state.meta.sceneNumber, foe: state.enginesV6.combat.fight.foeId, round: state.enginesV6.combat.fight.round })', sb));
+  sb.window.UVP_UNIFIED_PANELS.renderMecanicas(container);
+  host = container.querySelector('#uvp-unified-mecanicas-host');
+  button = host.querySelector('#uni-cbt-run');
+  assert.equal(button.disabled, false, 'com luta atual, o turno fica disponível');
+  button.click();
+  const after = JSON.parse(vm.runInContext('JSON.stringify({ scene: state.meta.sceneNumber, foe: state.enginesV6.combat.fight.foeId, round: state.enginesV6.combat.fight.round })', sb));
+  assert.equal(after.scene, before.scene + 1, 'o clique avança pela cena real de combate');
+  assert.equal(after.foe, before.foe, 'o turno continua contra o defensor da luta atual');
+  assert.equal(after.round, before.round + 1, 'o motor real resolve a próxima rodada');
+});
+
+console.log(`\nRESULTADO UNIFIED UI: ${passed.length}/6 APROVADOS`);

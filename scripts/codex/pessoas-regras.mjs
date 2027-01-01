@@ -59,7 +59,7 @@ export function montarPessoas(d) {
     if (vistos.has(t.id)) { problemas.push(`CODEX_NPCS: id repetido ${t.id}`); continue; }
     vistos.add(t.id);
 
-    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
     const marBruto = t.mar || doCab(t.cab, 'mar') || doCab(t.cab, 'região');
     const reg = normalizarRegiao(marBruto);
     if (reg.neutra) neutros.mar += 1;

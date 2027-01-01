@@ -131,6 +131,21 @@
     if (!container || !window.UVP_ENGINES_V6) return;
     const v = window.UVP_ENGINES_V6.ensureState();
     if (!v) return;
+    const renderedSceneNumber = Number(state.meta && state.meta.sceneNumber) || 0;
+    const activeSceneFight = (expectedSceneNumber) => {
+      const scene = state.currentScene;
+      const combatState = scene && scene.combatState;
+      const fight = state.enginesV6 && state.enginesV6.combat && state.enginesV6.combat.fight;
+      const sceneNumber = Number(state.meta && state.meta.sceneNumber);
+      const fightScene = Number(fight && fight.scene);
+      const defenderId = String(combatState && combatState.defenderId || '').toUpperCase();
+      const foeId = String(fight && fight.foeId || '').toUpperCase();
+      if (!scene || !combatState || combatState.active !== true || !fight || !defenderId || defenderId !== foeId) return null;
+      if (!Number.isFinite(sceneNumber) || sceneNumber !== expectedSceneNumber || !Number.isFinite(fightScene) || sceneNumber < fightScene || sceneNumber - fightScene > 1) return null;
+      return { scene, combatState, defenderId, sceneNumber };
+    };
+    const fight = activeSceneFight(renderedSceneNumber);
+    const fightButtonTitle = fight ? 'Resolver um turno do combate ativo.' : 'Nenhum combate ativo nesta cena.';
 
     let host = container.querySelector('#uvp-unified-mecanicas-host');
     if (!host) {
@@ -151,7 +166,7 @@
             '<div class="text-[11px] text-slate-300 tabular-nums">Vigor ' + v.combat.playerStamina + '% · Fadiga ' + v.combat.playerFatigue + '% · Mental ' + v.combat.playerMental + '% · Ferimentos fixos: ' + v.combat.permanentInjuries.length + '</div>' +
             '<div class="text-[11px] text-slate-400">Quem afeta quem segue a natureza de cada energia. Cortar um poder interrompe só a energia ativa: o dano físico já causado não volta.</div>' +
             '<div class="flex flex-wrap gap-2 pt-1">' +
-              '<button type="button" id="uni-cbt-run" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Resolver turno</button>' +
+              '<button type="button" id="uni-cbt-run" title="' + escHtml(fightButtonTitle) + '" aria-disabled="' + (!fight) + '"' + (!fight ? ' disabled' : '') + ' class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Resolver turno</button>' +
             '</div>' +
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
@@ -220,9 +235,29 @@
     const bRun = host.querySelector('#uni-cbt-run');
 
     if (bRun) bRun.onclick = () => {
-      const r = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: 'anti_magia' });
-      safeToast(r.ok ? 'Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.' : r.msg, r.ok ? 'ok' : 'err');
-      renderUnifiedMecanicas(container);
+      const currentFight = activeSceneFight(renderedSceneNumber);
+      if (!currentFight || typeof playAndShowScene !== 'function') {
+        safeToast('Nenhum combate ativo nesta cena.', 'info');
+        return;
+      }
+      const action = (currentFight.scene.options || []).find(option => {
+        const ea = option && option.engineAction;
+        return ea && ea.type === 'combat' && String(ea.defenderId || '').toUpperCase() === currentFight.defenderId && !ea.powerTechniqueId && !ea.heavy;
+      }) || {
+        label: 'Atacar ' + String(currentFight.combatState.enemy || currentFight.defenderId),
+        outcome: '',
+        engineAction: {
+          type: 'combat',
+          defenderId: currentFight.defenderId,
+          defenderName: String(currentFight.combatState.enemy || currentFight.defenderId),
+          techniqueId: 'TEC-001'
+        }
+      };
+      playAndShowScene(action.label, action.outcome, Object.assign({}, action, {
+        engineAction: Object.assign({}, action.engineAction, { type: 'combat', defenderId: currentFight.defenderId }),
+        expectedSceneNumber: currentFight.sceneNumber,
+        idempotencyKey: 'ui-cbt-' + currentFight.sceneNumber
+      }));
     };
     host.querySelectorAll('[data-uni-clue]').forEach(btn => {
       btn.onclick = () => {
@@ -410,6 +445,7 @@
                 '<span class="text-[11px] text-emerald-300">Decisão oficial vigente · 2026-12-19</span>' +
               '</div>' +
               '<div class="text-[11px] text-slate-300">Regra única oficial: <strong>Era Única sem datas</strong> (<span class="font-mono">TIMELESS_SINGLE_ERA</span> / <span class="font-mono">EXCL-CM-DATES</span>), com avanço apenas por dias relativos e <strong>idades travadas</strong> (<span class="font-mono">agesLocked: ' + (tc.agesLocked === true ? 'true' : 'false') + '</span> · <span class="font-mono">EXCL-AGE-PROGRESSION</span>).</div>' +
+              '<div class="text-[11px] text-slate-400">As idades só mudam no salto escolhido pelo jogador; fora dele, o envelhecimento permanece bloqueado.</div>' +
               '<div class="text-[11px] text-slate-400">Registro legado arquivado: documentos antigos citavam 6 eras até 1522 CM; essa contagem foi oficialmente substituída sem perda de lore (o passado segue preservado como memória e lenda) e permanece bloqueada nas abas públicas e nos catálogos.</div>' +
             '</div>' +
           '</div>'

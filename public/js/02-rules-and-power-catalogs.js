@@ -1615,7 +1615,26 @@ function crewMemberSkills(m) {
 }
 
 /** A cultura de um sistema de poder, com o nome que ela tem no mundo (o nome da obra não vai para a tela). */
-function systemCultureName(sys) { return cultureName(CULTURES.findIndex(c => c.includes('(' + String(sys.universe).split(' ')[0]))); }
+function systemCultureName(sys) {
+  const byTradition = ['pirata_grand_sea', 'shinobi_selos', 'feiticaria_maldicoes', 'grimorio_arcano', 'laminas_almas', 'cacadores_nen', 'respiracao_forja', 'artes_marciais_ki', 'ferro_cicatriz', 'alquimia_troca', 'linhagem_mutante', 'vigilantes_sombras'];
+  let index = byTradition.indexOf(String(sys && sys.tradition || ''));
+  if (index < 0) {
+    const universe = String(sys && sys.universe || '').toLowerCase();
+    if (/one piece|pirata/.test(universe)) index = 0;
+    else if (/naruto|shinobi/.test(universe)) index = 1;
+    else if (/jujutsu/.test(universe)) index = 2;
+    else if (/black clover|grim/.test(universe)) index = 3;
+    else if (/bleach|lâmina/.test(universe)) index = 4;
+    else if (/hunter|nen/.test(universe)) index = 5;
+    else if (/demon|respira/.test(universe)) index = 6;
+    else if (/dragon ball|ki/.test(universe)) index = 7;
+    else if (/berserk|ferro/.test(universe)) index = 8;
+    else if (/fullmetal|alquimia/.test(universe)) index = 9;
+    else if (/x-men|marvel|mutante/.test(universe)) index = 10;
+    else if (/dc|vertigo|detetive/.test(universe)) index = 11;
+  }
+  return cultureName(index >= 0 ? index : 0);
+}
 
 function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;

@@ -131,12 +131,8 @@ await test('B2-01: 12 tradições Anime/HQ registradas, congeladas e livres de t
       forbiddenInArchs: /\\b(1522|timeskip|multiverso|multiverse)\\b|\\bCM\\b/i.test(blob),
       forbiddenInOverview: /\\b(1522|timeskip|multiverso|multiverse)\\b|\\bCM\\b/i.test(overviewBlob),
       labels: archs.map(a => a.label),
-      hasOnePiece: archs.some(a => /One Piece/i.test(a.label)),
-      hasNaruto: archs.some(a => /Naruto/i.test(a.label)),
-      hasJujutsu: archs.some(a => /Jujutsu/i.test(a.label)),
-      hasBlackClover: archs.some(a => /Black Clover/i.test(a.label)),
-      hasMarvelOrXmen: archs.some(a => /X-Men|Marvel/i.test(a.label)),
-      hasDc: archs.some(a => /DC/i.test(a.label)),
+      hasExternalWorkName: /One Piece|Naruto|Jujutsu|Black Clover|Bleach|Hunter x Hunter|Demon Slayer|Dragon Ball|Berserk|Fullmetal Alchemist|X-Men|Marvel|DC|Vertigo/i.test(blob),
+      hasCanonicalLabel: archs.some(a => /Corsários dos Mares Indomáveis/.test(a.label)),
       overviewHasSingleOcean: /único oceano|mesmo oceano|Era Única/i.test(overview.loreSummary + ' ' + overview.origin),
       overviewArchetypesTotal: overview.archetypesTotal
     };
@@ -147,12 +143,8 @@ await test('B2-01: 12 tradições Anime/HQ registradas, congeladas e livres de t
   assert.equal(res.frozen, true, 'Lista de 12 tradições deve estar congelada');
   assert.equal(res.forbiddenInArchs, false, 'Nenhum termo proibido nas 12 tradições');
   assert.equal(res.forbiddenInOverview, false, 'Nenhum termo proibido no panorama do mundo');
-  assert.equal(res.hasOnePiece, true);
-  assert.equal(res.hasNaruto, true);
-  assert.equal(res.hasJujutsu, true);
-  assert.equal(res.hasBlackClover, true);
-  assert.equal(res.hasMarvelOrXmen, true);
-  assert.equal(res.hasDc, true);
+  assert.equal(res.hasExternalWorkName, false, 'Rótulos exibidos não incluem nomes das obras');
+  assert.equal(res.hasCanonicalLabel, true, 'As tradições usam nomes próprios do jogo');
   assert.equal(res.overviewHasSingleOcean, true);
   assert.equal(res.overviewArchetypesTotal, 12);
 });
@@ -358,7 +350,8 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
 
       if (typeof jumpToTab === 'function') jumpToTab('dossie');
       const dossieText = document.getElementById('tab-dossie')?.textContent || '';
-      const dossieHasLineage = /Linhagem|Tradição|Gancho|Multiculturas|One Piece|Naruto|Jujutsu|X-Men|DC|Bleach|Hunter/i.test(dossieText);
+      const dossieHasCanonicalCulture = /Linhagem|Tradição|Gancho|Multiculturas|Corsários|Clãs de Selos|Conventos de Barreiras|Reinos de Grimórios|Dojôs da Lâmina Espiritual|Guildas de Caçadores|Serras da Respiração|Ilhas-Templo|Fortalezas do Ferro Negro|Oficinas da Troca|Atóis dos Despertos|Portos de Detetives/i.test(dossieText);
+      const dossieLeaksExternalWork = /One Piece|Naruto|Jujutsu|Black Clover|Bleach|Hunter x Hunter|Demon Slayer|Dragon Ball|Berserk|Fullmetal Alchemist|X-Men|Marvel|DC|Vertigo/i.test(dossieText);
 
       // Zero vazamento de secretLayer/authorTruth nas abas de jogador
       const playerTabsText = startText + ' ' + localText + ' ' + codexOverviewText + ' ' + codexItemsText + ' ' + dossieText;
@@ -378,7 +371,8 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
         localHasLineage,
         codexOverviewHasBg,
         codexItemsHasLineage,
-        dossieHasLineage,
+        dossieHasCanonicalCulture,
+        dossieLeaksExternalWork,
         playerLeaksSecret,
         mesaShowsBgAudit
       };
@@ -401,7 +395,8 @@ await test('B2-05: [Chromium Real] Banner inicial, Local, Códex Unificado (vis�
     assert.equal(desktopCheck.localHasLineage, true, 'Aba Local deve exibir linhagem/background cultural vivo');
     assert.equal(desktopCheck.codexOverviewHasBg, true, 'A enciclopédia abre sem falar do sistema de backgrounds');
     assert.equal(desktopCheck.codexItemsHasLineage, true, 'Aba Códex Unificado (itens/armas) deve exibir Linhagem e Gancho');
-    assert.equal(desktopCheck.dossieHasLineage, true, 'Aba Dossiê deve exibir backgrounds enriquecidos');
+    assert.equal(desktopCheck.dossieHasCanonicalCulture, true, 'Aba Dossiê deve exibir tradições por nomes canônicos');
+    assert.equal(desktopCheck.dossieLeaksExternalWork, false, 'Aba Dossiê não deve exibir nomes de obras externas');
     assert.equal(desktopCheck.playerLeaksSecret, false, 'Zero vazamento de secretLayer/authorTruth nas abas do jogador');
     assert.equal(desktopCheck.mesaShowsBgAudit, true, 'Mesa Mestre deve exibir auditoria do Background Vivo Multiculturas');
     assert.equal(mobileCheck.ovJogar, false, 'Sem overflow horizontal em Mobile (390px) na aba Jogar');

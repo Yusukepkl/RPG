@@ -4961,8 +4961,26 @@ const CODE_ANY_RX = new RegExp(CODE_RX.source, 'g');
 const CODE_IN_PARENS_RX = new RegExp('\\s*\\((' + CODE_RX.source + ')\\)', 'g');
 const CODE_THEN_PARENS_RX = new RegExp('(' + CODE_RX.source + ') \\(([^()]+)\\)', 'g');
 const CODE_LABEL_RX = new RegExp('(^\\s*|\\s*·\\s*)(' + CODE_RX.source + ')(\\s*[·:—]\\s*|\\s*$)', 'g');
-/** O nome da obra entre parênteses no fim de uma cultura: "Guildas de Caçadores (Hunter x Hunter)". */
+/** Rótulos legados de fontes externas podem aparecer em saves antigos; a tela usa nomes próprios. */
 const WORK_NAMES = 'One Piece|Naruto|Jujutsu(?: Kaisen)?|Black Clover|Bleach|Hunter x Hunter|Demon Slayer|Dragon Ball|Berserk|Fullmetal Alchemist|X-Men(?: \\/ Marvel)?|Marvel|DC(?: \\/ Vertigo)?';
+const WORK_TO_CULTURE = Object.freeze({
+  'One Piece': 'Corsários',
+  'Naruto': 'Clãs de Selos',
+  'Jujutsu': 'Conventos de Barreiras',
+  'Jujutsu Kaisen': 'Conventos de Barreiras',
+  'Black Clover': 'Reinos de Grimórios',
+  'Bleach': 'Dojôs da Lâmina Espiritual',
+  'Hunter x Hunter': 'Guildas de Caçadores',
+  'Demon Slayer': 'Serras da Respiração',
+  'Dragon Ball': 'Ilhas-Templo de Ki',
+  'Berserk': 'Fortalezas do Ferro Negro',
+  'Fullmetal Alchemist': 'Oficinas da Troca',
+  'X-Men': 'Atóis dos Despertos',
+  'X-Men / Marvel': 'Atóis dos Despertos',
+  'Marvel': 'Atóis dos Despertos',
+  'DC': 'Portos de Detetives',
+  'DC / Vertigo': 'Portos de Detetives'
+});
 const WORK_TAG_RX = new RegExp('\\s*\\((?:(?:Espírito|Tradição) [^)]*|' + WORK_NAMES + ')\\)', 'g');
 const WORK_ALONE_RX = new RegExp('(^\\s*|· )(' + WORK_NAMES + ')(?=\\s*(?:·|$))', 'g');
 /** Etiquetas de catálogo (bst-01, HK-03, CAN-NOME) soltas no começo, no meio ou no fim de uma linha de ficha. */
@@ -4997,8 +5015,8 @@ function nameOfCode(code) {
 function textForPlayer(text, near = '') {
   let out = String(text).replace(WORK_TAG_RX, '');
   out = out.replace(WORK_ALONE_RX, (all, before, work) => {
-    const culture = CULTURES.find(c => c.includes('(' + work));
-    return culture ? before + culture.replace(WORK_TAG_RX, '') : all;
+    const culture = WORK_TO_CULTURE[work];
+    return culture ? before + culture : all;
   });
   if (CODE_RX.test(out)) {
     // Etiqueta de ficha ("LOC-002 · Mar do Oeste"): some se o nome já está à vista, vira o nome se não está.

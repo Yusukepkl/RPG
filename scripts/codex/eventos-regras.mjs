@@ -91,7 +91,7 @@ export function montarEventosEMarcos(d) {
 
       // marcos-no-jogo.md está em SO_MESTRE, então as linhas ficam em t.mestre.
       const corpo = t.mestre || t.texto || '';
-      const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+      const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
       const reg = normalizarRegiao(t.mar || doCab(t.cab, 'região') || doCab(t.cab, 'mar'));
       if (reg.mapeada) neutrosMarcos.marMapeado += 1;
       const figs = figurasDe(t.cab);
@@ -128,7 +128,7 @@ export function montarEventosEMarcos(d) {
       vistosE.add(t.id);
 
       const corpo = t.mestre || t.texto || '';
-      const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+      const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
       const reg = normalizarRegiao(t.mar || doCab(t.cab, 'região') || doCab(t.cab, 'mar'));
       if (reg.mapeada) neutrosEventos.marMapeado += 1;
       const tipo = doCab(t.cab, 'tipo') || 'encontro';

@@ -303,11 +303,20 @@ t('TS-11 save antigo abre sem mudança; marca de salto presa no save some; idade
     const torn = JSON.parse(JSON.stringify(old)); torn.timeControl.agesLocked = false; torn.timeControl.skip = { choice: 'um-mes' };
     const fixed = migrateStateSchema(torn); const tc = (fixed.state || fixed.data || fixed).timeControl;
     T.untilOffer(); T.choose('pensar'); T.choose('tres-meses');
-    const after = T.ages(); const saved = JSON.parse(JSON.stringify(state));
-    state = saved; enforceLockedAges();
-    return { same, tc: { locked: tc.agesLocked, skip: tc.skip || null }, andou: T.diff(ages, after).length, voltou: T.diff(after, T.ages()) };
+    const after = T.ages();
+    const saveOk = saveState();
+    const saved = localStorage.getItem(STORAGE_KEY);
+    const savedSnapshot = saved ? JSON.parse(saved).timeControl.ageSnapshot : null;
+    state = loadState();
+    hydrateGameState();
+    return {
+      same, saveOk, snapshotMatches: Object.keys(savedSnapshot || {}).every(k => String(savedSnapshot[k]) === String(after[k])),
+      tc: { locked: tc.agesLocked, skip: tc.skip || null }, andou: T.diff(ages, after).length, voltou: T.diff(after, T.ages())
+    };
   `);
   assert.equal(r.same, true, 'o save antigo não muda');
+  assert.equal(r.saveOk, true, 'o estado novo fica salvo pelo caminho normal');
+  assert.equal(r.snapshotMatches, true, 'o save contém as idades atualizadas no snapshot');
   assert.deepEqual(r.tc, { locked: true, skip: null });
   assert.ok(r.andou > 0);
   assert.deepEqual(r.voltou, [], 'as idades do save valem ao abrir');

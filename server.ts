@@ -9,7 +9,7 @@ import {
 } from './src/server/viteDevShim';
 import { createApiApp } from './src/server/apiApp';
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 async function startServer() {
   const app = createApiApp();

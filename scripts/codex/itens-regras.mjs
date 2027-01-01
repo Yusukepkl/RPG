@@ -28,19 +28,19 @@ const SISTEMAS_VALIDOS = new Set([
 ]);
 
 const MAR_POR_CULTURA = {
-  'Corsários (One Piece)': 'Mar do Leste',
-  'Clãs de Selos (Naruto)': 'Mar do Norte',
-  'Conventos de Barreiras (Jujutsu)': 'Mar do Oeste',
-  'Reinos de Grimórios (Black Clover)': 'Mar do Sul',
-  'Dojôs da Lâmina Espiritual (Bleach)': 'Grande Linha',
-  'Guildas de Caçadores (Hunter x Hunter)': 'Mar do Oeste',
-  'Serras da Respiração (Demon Slayer)': 'Mar do Sul',
-  'Ilhas-Templo de Ki (Dragon Ball)': 'Mar do Leste',
-  'Fortalezas do Ferro Negro (Berserk)': 'Mar do Norte',
-  'Oficinas da Troca (Fullmetal Alchemist)': 'Mar do Sul',
-  'Atóis dos Despertos (X-Men / Marvel)': 'Mar do Norte',
-  'Portos de Detetives (DC / Vertigo)': 'Mar do Oeste',
-  'Runeterra (League of Legends)': 'Mar do Oeste'
+  'Corsários': 'Mar do Leste',
+  'Clãs de Selos': 'Mar do Norte',
+  'Conventos de Barreiras': 'Mar do Oeste',
+  'Reinos de Grimórios': 'Mar do Sul',
+  'Dojôs da Lâmina Espiritual': 'Grande Linha',
+  'Guildas de Caçadores': 'Mar do Oeste',
+  'Serras da Respiração': 'Mar do Sul',
+  'Ilhas-Templo de Ki': 'Mar do Leste',
+  'Fortalezas do Ferro Negro': 'Mar do Norte',
+  'Oficinas da Troca': 'Mar do Sul',
+  'Atóis dos Despertos': 'Mar do Norte',
+  'Portos de Detetives': 'Mar do Oeste',
+  'Terras do Portal': 'Mar do Oeste'
 };
 
 function hash32(str) {
@@ -165,7 +165,7 @@ export function montarItens(d) {
     }
     vistos.add(t.id);
 
-    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários (One Piece)';
+    const cultura = t.cultura || doCab(t.cab, 'cultura') || 'Corsários';
     const ficha = linha(t.texto, 'Ficha');
     let tipoBruto = doCab(t.cab, 'tipo') || linha(t.texto, 'Tipo');
     let rankBruto = doCab(t.cab, 'rank') || t.rank || '';

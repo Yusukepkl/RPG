@@ -9,7 +9,7 @@ function getCurrentIslandInfo() {
     code: 'LOCAL',
     name: loc,
     sea: (fromVisited && fromVisited.sea) || state.meta.startingSea || 'Mar do Leste',
-    culture: (fromVisited && fromVisited.culture) || 'Corsários (One Piece)',
+    culture: (fromVisited && fromVisited.culture) || 'Corsários',
     danger: (fromVisited && fromVisited.danger) || 1,
     stance: (fromVisited && fromVisited.stance) || 'neutra'
   };

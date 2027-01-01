@@ -18,8 +18,9 @@ export const FAIXAS = {
 };
 const PREFIXO = { 'Mar do Leste': 'EB', 'Mar do Oeste': 'WB', 'Mar do Norte': 'NB', 'Mar do Sul': 'SB', 'Grande Linha': 'GL', 'Novo Mundo': 'NM', 'Ilha dos Homens-Peixe': 'HP', Inferno: 'IF' };
 const ZONA = { 'Ilhas do Céu': 'Ilha do Céu', 'Ilha dos Homens-Peixe': 'Submarina', 'Portal do Inferno': 'Portal do Inferno', Inferno: 'Inferno' };
-const RUNETERRA = 'Runeterra (League of Legends)';
-/** Runeterra não é uma das 12 culturas do motor: cada região dela usa as regras da cultura mais parecida. */
+const TERRAS_DO_PORTAL = 'Terras do Portal';
+const RUNETERRA_LEGACY = 'Runeterra (League of Legends)';
+/** As Terras do Portal não são uma das 12 culturas do motor: cada região usa as regras da cultura mais parecida. */
 const PARENTE = {
   Ionia: 'ilhas-templo-ki', 'Monte Targon': 'ilhas-templo-ki', Demacia: 'reinos-de-grimorios', Ixtal: 'reinos-de-grimorios', Shurima: 'reinos-de-grimorios',
   Freljord: 'fortalezas-ferro-negro', Noxus: 'fortalezas-ferro-negro', Piltover: 'oficinas-da-troca', Zaun: 'oficinas-da-troca',
@@ -83,7 +84,7 @@ function lerIlha(t, tradicoes) {
   const regiao = regiaoDe(MAR_DO_LUGAR[mar] || mar);
   if (!regiao) return { erro: 'mar desconhecido: ' + mar };
   const zona = /-ZNP-/.test(t.id);
-  const deRuneterra = culturaTxt === RUNETERRA;
+  const deRuneterra = culturaTxt === TERRAS_DO_PORTAL || culturaTxt === RUNETERRA_LEGACY;
   const cult = deRuneterra ? PARENTE[sub] || PARENTE[(t.cab.match(/subcultura: ([^·`]+)/) || [])[1]?.trim()] : culturaSlug(culturaTxt) || (/converg/i.test(culturaTxt) ? 'conventos-de-barreiras' : '');
   if (!cult) return { erro: 'cultura desconhecida: ' + culturaTxt + ' / ' + sub };
   const culture = nomeDaCultura(cult);
@@ -104,7 +105,7 @@ function lerIlha(t, tradicoes) {
     islandType, stance, authority: autoridade, economy: linha(t.texto, 'Economia') || trad.economy || '', currentConflict: conflito, background: fundo, rumorHook: boato || ''
   };
   if (sub && !doAtlas) out.sub = sub;
-  if (deRuneterra) out.people = RUNETERRA;
+  if (deRuneterra) out.people = TERRAS_DO_PORTAL;
   const vazio = ['authority', 'economy', 'currentConflict', 'background', 'rumorHook'].find(k => !out[k]);
   return vazio ? { erro: 'sem texto para ' + vazio } : { ilha: out };
 }

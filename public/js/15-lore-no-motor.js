@@ -117,7 +117,7 @@
       aliases: [],
       gender: 'x',
       origin: raw.original ? 'Original' : 'Canônico',
-      culture: raw.culture || 'Corsários (One Piece)',
+      culture: raw.culture || 'Corsários',
       kind: combatant ? 'combatente' : 'civil',
       combatant,
       classId: combatant ? 'combatente' : null,
