@@ -57,6 +57,8 @@ export const PACOTES = {
   lore: { janela: 'UVP_CODEX_LORE', lore: true },
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
 };
+/** Coleções que ficam inteiras na abertura, mas em colunas: o nome de cada campo entra uma vez só, e a primeira tela fica mais leve. */
+const EM_COLUNAS = ['JUJUTSU_CATALOG', 'BESTIARY_CATALOG_60', 'CULTURE_EVENTS', 'UNIVERSAL_POWERS_4', 'CULTURE_MILESTONES', 'RELIC_CHRONICLES_40'];
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 // O jornal e os cartazes são a especificação do motor (modelos com {bando}, formato dos dados): o jogador lê as notícias, não a receita.
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/, /^mundo\/doze-universos/, /^ilhas\/mapa-e-ilhas/];
@@ -240,6 +242,10 @@ export function separar({ colecoes, lore }) {
       abertura.colecoes[col] = [];
     }
     if (regra.lore) { p.lore = lore; abertura.lore = {}; }
+  }
+  for (const col of EM_COLUNAS) {
+    abertura.colunas[col] = emColunas(col, colecoes[col], []);
+    delete abertura.colecoes[col];
   }
   return { abertura, pacotes };
 }

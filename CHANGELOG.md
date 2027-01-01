@@ -29,6 +29,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Relógio lento e salto de tempo escolhido (0.22.0, parte tempo): vinte sagas passam em perto de dois anos de história; no fim de uma saga, com o
+  bando inteiro em porto e tudo calmo, o capitão pode escolher passar um, dois ou três meses treinando numa ilha; nesse tempo o mundo anda, o
+  bando treina, as feridas saram e as pessoas fazem aniversário; a primeira cena da volta conta o que mudou. Fora desse salto, ninguém envelhece.
 - Luta no mundo e no mar, parte B (0.21.0), duelo contra chefão: o nome chega antes pelo boato e pelo cartaz, e a pessoa tem data para ir embora;
   dias de treino e de informação, e quem vai junto; um encontro antes da luta que o capitão pode perder; chefe que muda de jeito quando perde sangue;
   golpe forte avisado uma rodada antes; choque de golpes; aguentar um golpe a mais por um motivo forte, com preço; alguém do bando que entra na

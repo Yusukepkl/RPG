@@ -1655,7 +1655,7 @@
     bar.className = 'card p-3 mb-3 border-slate-700 flex flex-wrap items-center justify-between gap-2 text-xs';
     bar.innerHTML =
       '<div><strong class="text-slate-100">Era Única · Tempo vivo contínuo</strong>' +
-      '<div class="uvp-exp-meta">' + (tc.manualOnly ? 'Pausado manualmente' : 'Avança a cada cena') + ' · Idades travadas (' + Object.keys(tc.ageSnapshot || {}).length + ' protegidos) · Sem time skip</div></div>' +
+      '<div class="uvp-exp-meta">' + (tc.manualOnly ? 'Pausado manualmente' : 'Avança a cada cena') + ' · Idades travadas (' + Object.keys(tc.ageSnapshot || {}).length + ' protegidos) · Salto de tempo só por escolha do jogador</div></div>' +
       '<div class="flex flex-wrap gap-2">' +
         '<button data-tc-advance="1" class="uvp-exp-subtab">Avançar +1 ciclo</button>' +
         '<button data-tc-autotick="1" class="uvp-exp-subtab ' + (state && state.autoTickEnabled ? 'active' : '') + '">' + (state && state.autoTickEnabled ? 'Pulso auto: ON' : 'Pulso auto: OFF') + '</button>' +

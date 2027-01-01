@@ -771,6 +771,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   arc_depart: { label: 'Zarpar do mar inicial', outside: true },
   antagonist_deal: { label: 'Lidar com quem manda no cais', port: true },
   arc_act: { label: 'Agir no arco', outside: true },
+  time_skip: { label: 'Passar um tempo numa ilha', port: true },
   // Procedural
   procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
   procedural_event: { label: 'Provocar um encontro ou achado' },
@@ -788,7 +789,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   culture_act: 'culture_act', culture_event: 'culture_event',
   crew_act: 'crew_act', port_act: 'port_act', explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
-  arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
+  time_skip: 'time_skip', arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
 
 /**
@@ -1137,7 +1138,7 @@ const ADVENTURE_RULES_33 = [
   { id: 23, title: 'Impacto não é a fruta', tag: 'regra registrada', where: 'ficha do capitão · cena', desc: 'Técnica de combate corpo a corpo do capitão é separada da Fruta do Diabo; não cobra o custo da fruta.' },
   { id: 24, title: 'Item/poder com custo e limite', tag: 'regra registrada', where: 'ficha · itens · habilidades', desc: 'Manopla de energia tem superaquecimento, falha e limite. Nada vira poder grátis.' },
   { id: 25, title: 'Correções de continuidade travadas', tag: 'regra registrada', where: 'brief · relações · cena', desc: 'Recusa é limite do momento, nunca reset; intimidade fica implícita; pactos e escolhas já feitos nunca são desfeitos retroativamente.' },
-  { id: 26, title: 'Idades e traços oficiais', tag: 'regra registrada', where: 'ficha · cartazes · imagens', desc: 'A idade do capitão é escolhida na criação e fica fixa; a de cada tripulante fica fixa quando ele entra no bando.' },
+  { id: 26, title: 'Idades e traços oficiais', tag: 'regra registrada', where: 'ficha · cartazes · imagens', desc: 'A idade do capitão é escolhida na criação e fica fixa; a de cada tripulante fica fixa quando ele entra no bando. As duas só andam no salto de tempo que o jogador escolher.' },
   { id: 27, title: 'Sem time skip sem ordem; recuperação custa', tag: 'brief/validação', where: 'cena · status · mundo', desc: 'Dia normal passa cena a cena; salto de tempo só com ordem expressa. Recuperar em ilha segura custa tempo, trabalho, berries e mundo andando.' },
   { id: 28, title: 'Bateria prova sistema em uso real', tag: 'trava no código', where: 'Conferência · bateria completa', desc: 'A cada 10 cenas e no fim do arco, a bateria exige os sistemas funcionando em cena/uso real, não só registro. Erro se corrige e se reporta.' },
   { id: 29, title: 'Encontro raro curto e protegido', tag: 'trava no código', where: 'encontros raros · publishScene', desc: 'Encontro raro dura 2–3 cenas, tem recarga/garantia, pausa e volta ao mesmo ponto, protege o clima e não vira missão infinita nem overpower.' },
@@ -6953,22 +6954,90 @@ const WORST_GENERATION_CANON = freezeDeep([
 /**
  * Sagas sem fim (0.22.0): depois do arco 5, uma saga atrás da outra, sem limite. Cada saga tem começo,
  * crise e desfecho, numa ilha do mesmo mar do bando, e acontece com ou sem ele: o mundo não espera.
- * Dias em faixas [mínimo, máximo]; a semente da partida escolhe dentro delas. Com estas faixas, 20 sagas
- * somam perto de um ano e meio de história.
+ * Dias em faixas [mínimo, máximo]; a semente da partida escolhe dentro delas.
+ * Relógio lento (pedido do Jhon): uma campanha longa é de uns dois anos de história. O meio das três faixas
+ * soma 36 a 37 dias por saga, e 20 sagas dão perto de 730 dias. Antes davam uns 450.
  */
 const SAGA_TUNING = freezeDeep({
   /** Calma entre duas sagas (melhoria 31): descanso, notícias e o próximo gancho. */
-  calmDays: [5, 10],
+  calmDays: [14, 20],
   /** Do gancho até a crise: o bando pode ir ou não. */
-  hookDays: [8, 14],
+  hookDays: [10, 16],
   /** Da crise até o desfecho. */
-  crisisDays: [3, 6],
+  crisisDays: [5, 8],
+  /** Na calma, em porto, o descanso da cena toma dias: a calma maior passa em poucas cenas, não em dezenas. */
+  calmRestHours: 60,
   /** Uma saga nova não cai nas últimas ilhas de outras sagas. */
   recentPlaces: 3,
   /** Ilhas do mesmo mar, as mais perto do bando, que podem receber a saga. */
   nearIslands: 10,
   /** Sagas guardadas no save (as mais velhas saem; o códex da partida guarda todas). */
   historyKept: 24
+});
+
+/**
+ * Salto de tempo escolhido (0.22.0). Só o jogador pula, e pouco: o jogo oferece no fim de uma saga, com o
+ * bando inteiro em porto e nada pegando fogo, e a oferta passa se ele não quiser.
+ */
+const TIME_SKIP = freezeDeep({
+  /**
+   * Sagas fechadas entre um salto e o próximo. Dez sagas são um ano de história: numa campanha de 20 cabem
+   * dois saltos, e cada um pesa. Com menos que isso, pular viraria o jeito normal de treinar.
+   */
+  sagasBetween: 10,
+  /** O primeiro só depois de três sagas: antes disso o bando ainda não tem vida para deixar para trás. */
+  firstAfterSagas: 3,
+  /** A oferta vale nos primeiros dias depois do desfecho; depois a vida segue. */
+  offerDays: 6,
+  /** Meses, nunca anos. O teto de 90 dias também é o que um celular roda de uma vez sem parecer travado. */
+  choices: [
+    { id: 'um-mes', label: 'um mês', after: 'Um mês depois', days: 30 },
+    { id: 'dois-meses', label: 'dois meses', after: 'Dois meses depois', days: 60 },
+    { id: 'tres-meses', label: 'três meses', after: 'Três meses depois', days: 90 }
+  ],
+  /** O mundo anda em passos curtos: um motim que comece no meio interrompe a estada antes do prazo dele acabar. */
+  stepDays: 3,
+  /** Um treino sério a cada tantos dias: o resto é ofício, comida e consertar o navio. */
+  trainEveryDays: 6,
+  /** Casco que o bando conserta em cada uma dessas folgas (o mesmo de um descanso na cena). */
+  hullPerBreak: 4,
+  /** Dias de salto que fazem um ano. Cada pessoa faz aniversário num dia próprio. */
+  yearDays: 365,
+  /** Linhas do resumo por assunto. */
+  report: { learned: 4, islands: 2 }
+});
+
+/** A cena da volta. {ilha}, {quem}, {cap}. Sem número de sistema. */
+const TIME_SKIP_LINES = freezeDeep({
+  work: [
+    'Em {ilha}, o bando acordou cedo, carregou saco, apanhou no treino e dormiu cedo. No primeiro domingo ninguém sabia o que fazer com a folga.',
+    'O navio ficou de lado na areia de {ilha}, com o casco raspado e a vela estendida no varal de alguém. O bando treinou na praia até a praia cansar.',
+    'A gente de {ilha} se acostumou com o barulho do bando treinando antes do sol. Na última semana, já reclamava quando ele atrasava.'
+  ],
+  cut: 'A estada acabou antes do combinado: a bordo, a conversa azedou.',
+  older: 'Teve aniversário a bordo: {quem}. O bolo saiu torto e acabou rápido.',
+  noBirthday: 'Ninguém fez aniversário nesse tempo, mas a roupa de uns apertou e a barba de outros cresceu.',
+  learned: {
+    forca: ['{quem} bate mais forte do que batia, e já não ri quando alguém duvida.', '{quem} voltou a desafiar quem sempre ganhava, e desta vez ganhou.'],
+    estagio: ['{quem} passou de um ponto que vinha travado fazia tempo: {poder}.', 'Numa manhã qualquer, {quem} acertou o que errava desde sempre: {poder}.'],
+    novo: ['{quem} voltou com uma coisa que não tinha: {poder}.'],
+    treino: ['{quem} repetiu o mesmo movimento até ele sair sem pensar.', '{quem} treinou {poder} sem falar com ninguém, todo dia, na mesma pedra.', '{quem} ainda erra, mas agora sabe onde erra.', '{quem} ganhou fôlego e perdeu a pressa.'],
+    capitao: '{quem} treinou junto com todo mundo, apanhou também, e não pediu para pararem.'
+  },
+  same: 'Ninguém virou outra pessoa em tão pouco tempo. Os calos engrossaram, e só.',
+  left: '{quem} não está mais na mesa. Foi embora no meio da estada.',
+  islandOne: ['{ilha} trocou de bandeira: a de agora é {dono}.', 'Em {ilha}, quem cobra a taxa do porto mudou. Agora a mão é {dono}.'],
+  worldStill: 'Nos portos de perto, as bandeiras são as mesmas. Os preços, não.',
+  posterUp: 'O cartaz de {quem} voltou ao muro com um valor maior, e a tinta ainda é nova.',
+  posterSame: 'O cartaz do capitão desbotou no sol, mas ninguém arrancou.',
+  noPoster: 'No muro do porto há caras novas nos cartazes. A do capitão ainda não está lá.',
+  rival: {
+    rival: '{rival} seguiu no mar esse tempo todo. Quem cruzou com ele conta que perguntou pelo bando.',
+    inimiga: '{rival} não esqueceu. Passou por dois portos daqui perguntando onde o bando dormia.',
+    aliada: '{rival} deixou recado no cais: segue vivo, segue no mar, e quer saber quem ainda está de pé.'
+  },
+  rivalNews: 'De {rival}, o jornal contou: "{texto}".',
+  news: 'Do jornal velho que embrulhou peixe esse tempo todo, sobrou uma manchete: "{texto}".'
 });
 
 /**

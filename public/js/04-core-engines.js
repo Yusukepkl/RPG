@@ -599,8 +599,8 @@ function fullRereadIntegration() {
   const STORE_KEY = 'uvp_update_system_v1';
   const EXCLUSIONS = Object.freeze([
     { id: 'EXCL-CM-DATES', desc: 'Datas antigas / CM / 1522 / Calendário Marítimo', re: /\b1522\b|\bCalendário Marítimo\b|\bCM\b/ },
-    { id: 'EXCL-FORCED-TIMESKIP', desc: 'Time skips forçados / prazos Semana ou Mês', re: /\bSemana\s+\d+|\bMês\s+\d+|forcedTimeSkip\s*:\s*true/i },
-    { id: 'EXCL-AGE-PROGRESSION', desc: 'Envelhecimento automático (idades devem seguir travadas)', re: /agesLocked\s*:\s*false|ageProgression\s*:\s*true/i },
+    { id: 'EXCL-FORCED-TIMESKIP', desc: 'Time skips forçados / prazos Semana ou Mês (o salto escolhido na cena, UVP_ARCS.timeSkip, não passa por pacote)', re: /\bSemana\s+\d+|\bMês\s+\d+|forcedTimeSkip\s*:\s*true/i },
+    { id: 'EXCL-AGE-PROGRESSION', desc: 'Envelhecimento automático (idades só andam no salto escolhido pelo jogador, openTimeSkip)', re: /agesLocked\s*:\s*false|ageProgression\s*:\s*true/i },
     { id: 'EXCL-SPOILER-LEAK', desc: 'Exposição de Verdade do Autor fora da Mesa Mestre', re: /exposeAuthorTruthInCodex\s*:\s*true/i },
     { id: 'EXCL-DUP-CODEX-PANELS', desc: 'Remoção do Códex Unificado', re: /removeCodexHubUnified\s*:\s*true/i }
   ]);
