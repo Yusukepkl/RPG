@@ -1330,7 +1330,8 @@
     const rec = { memberId: p.m.id, who: p.m.name, act: p.act, line, why: p.why, defies: p.defies, damage: 0, healed: 0 };
     if (p.act === 'golpe') {
       const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
-        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult;
+        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * growthStrikeMult(p.m, fight.ground) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult
+        * memberGear(p.m.id).strikeMult; // arma e acessório que o tripulante leva do baú
       rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
       ctx.room -= rec.damage;
       foe.hp -= rec.damage;
@@ -1349,7 +1350,10 @@
   function woundMember(fight, m, foeRank, rnd) {
     const again = fight.hurt.includes(m.id);
     // Quem sente o golpe chegando não leva a primeira pancada em cheio.
-    const bad = again || (rankIndex(foeRank) > rankIndex(arcsMemberRank(m)) && !hasHaki(m, 'observacao'));
+    let bad = again || (rankIndex(foeRank) > rankIndex(arcsMemberRank(m)) && !hasHaki(m, 'observacao'));
+    // Defesa do baú segura o primeiro golpe feio: quanto mais armadura, mais vezes ele vira só um corte.
+    const armor = memberGear(m.id).armor;
+    if (bad && !again && armor > 0 && rnd() < 1 - armorDamageMult(armor)) bad = false;
     const wound = addInjury(m.name, bad ? 'Golpe feio na briga' : 'Corte de briga', { part: pickOne(['braço', 'costelas', 'perna'], rnd), severity: bad ? 'grave' : 'moderada', cause: 'COMBAT_CREW_HIT' });
     if (!again) fight.hurt.push(m.id);
     if (bad) fight.out[m.id] = 'caido';
@@ -7766,39 +7770,116 @@
     });
   }
 
-  /** Equipa uma peça do baú no slot dela (a que estava no slot volta para o baú). */
-  function equipItem(instId) {
+  /** Quem do bando pode usar peça: vivo, livre e ainda no bando. */
+  function gearMember(memberId) {
+    const m = crewMemberById(memberId);
+    return m && m.alive !== false && !m.captured && !npcIsDead(m.id) ? m : null;
+  }
+
+  /** O que cada tripulante tem equipado (só quem ainda está no bando; o resto volta a ser peça livre do baú). */
+  function crewGearMap(g) {
+    const out = {};
+    Object.entries((g && g.crewEquipped) || {}).forEach(([id, slots]) => {
+      if (!gearMember(id) || !slots) return;
+      const mine = {};
+      ['arma', 'defesa', 'acessorio'].forEach(sl => { if (slots[sl] && g.items[slots[sl]]) mine[sl] = slots[sl]; });
+      if (Object.keys(mine).length) out[id] = mine;
+    });
+    return out;
+  }
+
+  /** Quem está com a peça agora: 'capitao', o id do tripulante, ou null (no baú). */
+  function gearHolder(g, instId) {
+    if (!g || !instId) return null;
+    if (Object.values(g.equipped || {}).includes(instId)) return 'capitao';
+    const map = crewGearMap(g);
+    return Object.keys(map).find(id => Object.values(map[id]).includes(instId)) || null;
+  }
+
+  /** Tira a peça de quem estiver com ela (capitão ou tripulante). Só dentro de transação. */
+  function releaseGear(g, instId) {
+    Object.keys(g.equipped || {}).forEach(sl => { if (g.equipped[sl] === instId) g.equipped[sl] = null; });
+    Object.values(g.crewEquipped || {}).forEach(slots => { if (slots) Object.keys(slots).forEach(sl => { if (slots[sl] === instId) slots[sl] = null; }); });
+  }
+
+  /**
+   * Equipa uma peça do baú no slot dela. Sem `memberId`, no capitão; com ele, no tripulante (a tripulação
+   * usa o mesmo baú). A peça sai de quem estava com ela, e a que estava no slot volta para o baú.
+   */
+  function equipItem(instId, memberId) {
     const g0 = ensureGear();
     const inst = g0 && g0.items[instId];
     const item = inst ? catalogItem(inst.itemId) : null;
     if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
     if (item.slot === 'consumivel') return { ok: false, msg: 'Consumível não se equipa: use-o.' };
+    const toCrew = memberId && memberId !== 'capitao';
+    const m = toCrew ? gearMember(memberId) : null;
+    if (toCrew && !m) return { ok: false, msg: 'Essa pessoa não está no bando para usar a peça.' };
     const blocked = playerGate('equip_item');
     if (blocked) return blocked;
     return runTx('Equipar ' + item.name, ['UVP_EQUIPMENT_ENGINE'], (tx) => {
       const g = ensureGear();
-      const previous = g.equipped[item.slot];
-      g.equipped[item.slot] = instId;
-      gearLog(g, item.name + ' equipado (' + item.slot + ').');
-      if (tx) tx.queueEvent('GEAR_EQUIPPED', { instId, itemId: item.id, slot: item.slot, previous }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
-      return { ok: true, slot: item.slot, instId, previous };
+      releaseGear(g, instId);
+      let previous;
+      if (m) {
+        if (!g.crewEquipped || typeof g.crewEquipped !== 'object') g.crewEquipped = {};
+        const slots = g.crewEquipped[m.id] || (g.crewEquipped[m.id] = { arma: null, defesa: null, acessorio: null });
+        previous = slots[item.slot] || null;
+        slots[item.slot] = instId;
+        gearLog(g, item.name + ' com ' + m.name + ' (' + item.slot + ').');
+      } else {
+        previous = g.equipped[item.slot];
+        g.equipped[item.slot] = instId;
+        gearLog(g, item.name + ' equipado (' + item.slot + ').');
+      }
+      if (tx) tx.queueEvent('GEAR_EQUIPPED', { instId, itemId: item.id, slot: item.slot, previous, memberId: m ? m.id : null }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, slot: item.slot, instId, previous, memberId: m ? m.id : null };
     });
   }
 
-  /** Tira a peça de um slot (ela continua no baú). */
-  function unequipSlot(slot) {
+  /** Tira a peça de um slot (ela continua no baú). Sem `memberId`, do capitão. */
+  function unequipSlot(slot, memberId) {
     const g0 = ensureGear();
     if (!g0 || !(slot in g0.equipped)) return { ok: false, msg: 'Slot inválido.' };
-    if (!g0.equipped[slot]) return { ok: false, msg: 'Nada equipado em ' + slot + '.' };
+    const toCrew = memberId && memberId !== 'capitao';
+    const current = toCrew ? ((crewGearMap(g0)[memberId] || {})[slot] || null) : g0.equipped[slot];
+    if (!current) return { ok: false, msg: 'Nada equipado em ' + slot + '.' };
     const blocked = playerGate('unequip_item');
     if (blocked) return blocked;
     return runTx('Desequipar ' + slot, ['UVP_EQUIPMENT_ENGINE'], (tx) => {
       const g = ensureGear();
-      const instId = g.equipped[slot];
-      g.equipped[slot] = null;
-      if (tx) tx.queueEvent('GEAR_UNEQUIPPED', { instId, slot }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
-      return { ok: true, slot, instId };
+      if (toCrew) g.crewEquipped[memberId][slot] = null;
+      else g.equipped[slot] = null;
+      if (tx) tx.queueEvent('GEAR_UNEQUIPPED', { instId: current, slot, memberId: toCrew ? memberId : null }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, slot, instId: current, memberId: toCrew ? memberId : null };
     });
+  }
+
+  /**
+   * O que as peças de um tripulante dão na luta: arma aumenta o golpe, defesa segura golpe feio,
+   * acessório ajuda um pouco no golpe. Peça gasta rende metade; quebrada não rende.
+   * @returns {{strikeMult: number, armor: number, pieces: Array<{slot: string, instId: string, name: string, condition: string}>}}
+   */
+  function memberGear(memberId) {
+    const g = ensureGear();
+    const slots = crewGearMap(g)[memberId] || {};
+    const t = gearTuning();
+    let power = 0, armor = 0, steps = 0;
+    const pieces = [];
+    Object.entries(slots).forEach(([slot, instId]) => {
+      const inst = g.items[instId];
+      const item = inst ? catalogItem(inst.itemId) : null;
+      if (!item) return;
+      const max = Math.max(1, Number(inst.maxDurability) || item.maxDurability || 1);
+      const dur = Math.max(0, Number(inst.durability) || 0);
+      const mult = dur <= 0 ? 0 : t && dur / max < t.wornAt ? 0.5 : 1;
+      power += (item.power || 0) * mult;
+      armor += (item.armor || 0) * mult;
+      steps += Math.floor((item.steps || 0) * mult);
+      pieces.push({ slot, instId, itemId: inst.itemId, name: pieceName(inst, item), condition: mult === 0 ? 'quebrado' : mult < 1 ? 'gasto' : 'inteiro' });
+    });
+    const strikeMult = 1 + 0.8 * power / (power + 20) + Math.min(0.15, 0.05 * steps);
+    return { strikeMult: Math.round(strikeMult * 100) / 100, armor: Math.round(armor), pieces };
   }
 
   /**
@@ -7980,7 +8061,7 @@
     const value = sellValue(instId, loc);
     return runTx('Venda de ' + item.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       const g = ensureGear();
-      Object.keys(g.equipped).forEach(s => { if (g.equipped[s] === instId) g.equipped[s] = null; });
+      releaseGear(g, instId);
       delete g.items[instId];
       state.meta.berries = (state.meta.berries || 0) + value;
       gearLog(g, item.name + ' vendido por ' + value.toLocaleString('pt-BR') + ' B$.');
@@ -8199,13 +8280,17 @@
     const v = ensureState();
     const g = (v && v.gear) || emptyGearState();
     const equippedIds = Object.values(g.equipped || {});
+    const crewIds = {};
+    Object.entries(crewGearMap(g)).forEach(([id, slots]) => Object.values(slots).forEach(instId => { crewIds[instId] = id; }));
     return Object.values(g.items || {}).map(inst => {
       const eff = instanceEffect(inst);
       return Object.assign({}, inst, {
         item: eff.item,
         fameLabel: inst.title ? weaponFame(inst).label : '',
         effect: { power: eff.power, armor: eff.armor, steps: eff.steps, axis: eff.axis, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity },
-        equipped: equippedIds.includes(inst.instId)
+        equipped: equippedIds.includes(inst.instId),
+        // Com quem do bando a peça está (a tripulação usa o mesmo baú); null = no baú ou com o capitão.
+        crewHolder: (() => { const id = crewIds[inst.instId]; const m = id ? crewMemberById(id) : null; return m ? { id: m.id, name: m.name } : null; })()
       });
     }).sort((a, b) => a.instId.localeCompare(b.instId));
   }
@@ -9152,6 +9237,8 @@
     acquire: acquireItem,
     equip: equipItem,
     unequip: unequipSlot,
+    memberGear,
+    holderOf: (instId) => gearHolder(ensureGear(), instId),
     useConsumable,
     shopStock,
     buy: buyItem,
@@ -10717,7 +10804,7 @@
       if (g && g.ok && g.candidate) {
         a.offered = Object.assign({}, a.offered, { [want.classId]: arc1Day() });
         notes.push(want.classId === 'combatente'
-          ? g.candidate.name + (a.antagonist && !arc1AntagonistHere(a) ? ' viu o que o capitão fez com ' + a.antagonist.name + '.' : ' ouviu falar do bando novo no cais.') + ' Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.'
+          ? g.candidate.name + (a.antagonist ? ' viu o que o capitão fez com ' + a.antagonist.name + '.' : ' ouviu falar do bando novo no cais.') + ' Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.'
           : g.candidate.name + ' risca correntes num pedaço de lona, acerta a hora da chuva antes de qualquer pescador e quer saber quem é o bando de que o porto fala.');
       }
     }

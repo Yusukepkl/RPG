@@ -1667,7 +1667,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
       // Só aparece quando a pessoa entra em cena; quem já está ali não ganha um gesto novo a cada cena.
       const seen = doing && introduce ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
-      if (seen) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine()].filter(Boolean).join(' ') });
+      // Como a ilha recebe o bando volta de tempos em tempos, mesmo sem gente nova no cais.
+      const welcome = seen ? repLine() : fresh([{ key: 'ritmo-recepcao', text: 'recepcao' }], { rest: 6 }) ? repLine() : '';
+      if (seen || welcome) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, welcome].filter(Boolean).join(' ') });
     }
 
     // O porto repara no corpo do capitão (raça), de vez em quando. As falas moram no códex de regras (RACES[].lines).

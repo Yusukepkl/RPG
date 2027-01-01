@@ -24,7 +24,7 @@ function play(seed, n) {
     for (let i = 0; i < ${n}; i++) {
       const sc = state.currentScene, opts = sc.options || [];
       log.push({ n: state.meta.sceneNumber, day: state.worldDay, island: state.currentIsland && state.currentIsland.code, voyage: Boolean(state.enginesV6.voyage.active), title: sc.title,
-        prose: (sc.paragraphs || []).map(p => p.text).join(' '), opts: opts.map(o => ({ id: o.id, label: o.label })) });
+        prose: (sc.paragraphs || []).map(p => p.text).join(' '), premise: String(sc.premise || ''), opts: opts.map(o => ({ id: o.id, label: o.label })) });
       if (!opts.length) break;
       const o = opts[Math.floor(R() * opts.length)], before = state.meta.sceneNumber;
       log[log.length - 1].picked = o.id;
@@ -82,11 +82,13 @@ t('REP-05 fora da luta, o dono do cais tem no máximo duas opções de briga (en
   assert.deepEqual(bad.map(s => s.n), []);
 });
 
-t('REP-06 nenhuma frase da prosa aparece mais de 4 vezes em 50 cenas', () => {
+t('REP-06 fora da luta, nenhuma frase da prosa aparece mais de 4 vezes em 50 cenas', () => {
   const bad = [];
   runs.forEach(log => {
     const c = new Map();
-    log.filter(s => s.n).forEach(s => s.prose.split(/(?<=[.!?"])\s+/).map(x => x.trim()).filter(x => x.length > 30).forEach(x => c.set(x, (c.get(x) || 0) + 1)));
+    // O que o capitão escolheu fazer volta com a mesma frase quando ele repete a escolha: isso não conta.
+    // Dentro da luta o golpe escolhido conta o que o capitão fez (e a luta tem a regra dela de não repetir); aqui vale o resto.
+    log.filter(s => s.n && !/^(Frente a frente com|Longe de)/.test(s.title)).forEach(s => s.prose.split(/(?<=[.!?"])\s+/).map(x => x.trim()).filter(x => x.length > 30 && !s.premise.includes(x)).forEach(x => c.set(x, (c.get(x) || 0) + 1)));
     c.forEach((v, k) => { if (v > 4) bad.push(v + 'x ' + k); });
   });
   assert.deepEqual(bad, []);
