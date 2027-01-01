@@ -265,6 +265,8 @@ t('CC-09: procurar companhia pela cena traz candidato com classe; Mina vem com a
   const r = run(sb, `(() => {
     state.crew = [];
     state.recruitCandidates = [];
+    // Procurar nem sempre acha (ADR 0033): a busca seguinte à última falha permitida sempre traz alguém.
+    state.enginesV6.crewLife.meet = { lastDay: null, since: 0, misses: CREW_MEET.seek.maxMisses, seeks: {} };
     advanceScene('Procurar companhia', 'O capitão procura gente capaz.', { engineAction: { type: 'seek_companion' } });
     const found = state.recruitCandidates.slice();
     const ids = CREW_CLASSES.filter(c => !c.captainOnly).map(c => c.id);

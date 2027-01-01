@@ -199,7 +199,7 @@ t('ST-11: arco 1 fecha longe de casa quando o último marco se cumpre, e o arco 
   const r = run(boot(), `
     H.start1('t11'); H.toAntagonist(); UVP_ARC1.dealWithAntagonist('povo'); H.go('GL-010'); H.scene1(); const a = H.a1(); const st0 = a.status;
     H.days(3); H.scene1(); for (let i = 0; i < 3; i++) UVP_ARC1.dealWithAntagonist('povo'); UVP_ARC1.claimTreasure();
-    for (let k = 0; k < 20 && a.status === 'ativo'; k++) { H.scene1(); const id = H.b1() && H.b1().companionId; if (id) UVP_CREW_ENGINE.recruitCandidate(id, {}); }
+    for (let k = 0; k < 20 && a.status === 'ativo'; k++) { H.days(1); H.scene1(); const id = H.b1() && H.b1().companionId; if (id) UVP_CREW_ENGINE.recruitCandidate(id, {}); }
     H.scene(); return { st0, st: a.status, miss: UVP_ARC1.status().milestones.filter(m => !m.done).map(m => m.id), cur: H.A().current, seq: Object.keys(H.A().arcs) };`);
   assert.deepEqual([r.st0, r.st, r.miss, r.cur], ['ativo', 'concluido', [], 'arc3']);
   assert.deepEqual(r.seq, ['arc2', 'arc3']);

@@ -48,7 +48,8 @@ const DRIVER = `
   /** Anda cenas até o convite aparecer. */
   T.untilOffer = (max) => { for (let i = 0; i < (max || 12); i++) { T.pass(); if (T.skips().length) return true; } return false; };
   T.ages = () => { const out = {}; walkAges((k, o, f) => { out[k] = o[f]; }); return out; };
-  T.diff = (a, b) => Object.keys(a).filter(k => String(a[k]) !== String(b[k]));
+  // Quem se ofereceu no cais e foi embora sai da lista: não envelheceu.
+  T.diff = (a, b) => Object.keys(a).filter(k => k in b && String(a[k]) !== String(b[k]));
   T.seed = 'ts';
   window.T = T;
 `;
