@@ -9,7 +9,7 @@
     const unlockOnce = () => {
       window.UVP_AUDIO.unlock();
     };
-    ['pointerdown', 'keydown'].forEach(ev => {
+    ['pointerdown', 'touchend', 'keydown'].forEach(ev => {
       document.addEventListener(ev, unlockOnce, { once: true, passive: true });
     });
 

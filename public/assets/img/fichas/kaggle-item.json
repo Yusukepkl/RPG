@@ -3214,5 +3214,13 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/itens/algema-de-kairouseki-curto.webp"
+  },
+  {
+    "id": "ICONE-panela-de-ferro-indestrutivel-meme",
+    "nome": "Panela de Ferro Indestrutível (MEME)",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/panela-de-ferro-indestrutivel-icone-panela-de-ferro-indestrutivel-meme.webp"
   }
 ]

@@ -55,7 +55,8 @@ export function buildAcervoIndex(publicDir: string, warn: (msg: string) => void 
       if (raw.arquivo && !src) warn(`[acervo] ${file}: imagem de "${name}" não encontrada (${raw.arquivo})`);
       if (!src) continue;
       const id = String(raw.id ?? '').trim();
-      out.push({ kind, ...(id && KINDS_BY_ID.has(kind) ? { id } : {}), name, src });
+      const keepId = Boolean(id && (KINDS_BY_ID.has(kind) || /^(LOC-\d+|ICONE-)/.test(id)));
+      out.push({ kind, ...(keepId ? { id } : {}), name, src });
     }
   }
   return out;
