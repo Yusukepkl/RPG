@@ -53,13 +53,23 @@ function regiaoDe(mar) {
   return Object.keys(FAIXAS).find(r => String(mar).startsWith(r)) || null;
 }
 
-function rankDe(faixa, regiao, id) {
-  const [min, max] = FAIXAS[regiao].map(r => RANKS.indexOf(r));
-  const partes = String(faixa || '').split(/\s*[–-]\s*/).map(r => RANKS.indexOf(r)).filter(i => i >= 0);
+function rankDe(faixa, regiao, id, semClampe) {
+  const [min, max] = semClampe ? [0, RANKS.length - 1] : FAIXAS[regiao].map(r => RANKS.indexOf(r));
+  const partes = String(faixa || '').split(/\s*[–-]\s*/).map(r => RANKS.indexOf(r.trim().toUpperCase())).filter(i => i >= 0);
   const presa = (i) => Math.min(max, Math.max(min, i));
   const lo = presa(partes.length ? Math.min(...partes) : min);
   const hi = presa(partes.length ? Math.max(...partes) : max);
-  return RANKS[lo + semente('rank|' + id) % (hi - lo + 1)];
+  const picked = RANKS[lo + semente('rank|' + id) % (hi - lo + 1)];
+  return { tier: picked, minRank: RANKS[lo], maxRank: RANKS[hi] };
+}
+
+function contencaoBaseDe(autoridade, maxRank, ehPortalVazio, id) {
+  const semGuarda = /nenhuma autoridade|nenhuma coroa|guarda nenhuma|nenhuma lei/i.test(String(autoridade || ''));
+  let base = ehPortalVazio ? (semGuarda ? 22 : 54) : (semGuarda ? 28 : 58);
+  if (maxRank === 'SSS') base -= 12;
+  else if (maxRank === 'SS') base -= 6;
+  const variacao = (semente('contencao|' + id) % 13) - 6;
+  return Math.max(10, Math.min(85, base + variacao));
 }
 
 function tipoDe(autoridade, regiao, id) {
@@ -84,11 +94,14 @@ function lerIlha(t, tradicoes) {
   const regiao = regiaoDe(MAR_DO_LUGAR[mar] || mar);
   if (!regiao) return { erro: 'mar desconhecido: ' + mar };
   const zona = /-ZNP-/.test(t.id);
+  const portalVazio = /^RUN-VZ-/.test(t.id);
+  const altoRisco = zona || portalVazio;
   const deRuneterra = culturaTxt === TERRAS_DO_PORTAL || culturaTxt === RUNETERRA_LEGACY;
   const cult = deRuneterra ? PARENTE[sub] || PARENTE[(t.cab.match(/subcultura: ([^·`]+)/) || [])[1]?.trim()] : culturaSlug(culturaTxt) || (/converg/i.test(culturaTxt) ? 'conventos-de-barreiras' : '');
   if (!cult) return { erro: 'cultura desconhecida: ' + culturaTxt + ' / ' + sub };
   const culture = nomeDaCultura(cult);
-  const tier = rankDe(faixa, regiao, t.id);
+  const rk = rankDe(faixa, regiao, t.id, altoRisco);
+  const tier = rk.tier;
   let sea = regiao;
   if (regiao === 'Ilhas do Céu') sea = RANKS.indexOf(tier) >= RANKS.indexOf('S') ? 'Novo Mundo' : 'Grande Linha';
   if (regiao === 'Portal do Inferno') sea = 'Grande Linha';
@@ -99,11 +112,19 @@ function lerIlha(t, tradicoes) {
   const trad = tradicoes.find(x => x.culture === culture || culturaSlug(x.culture) === cult) || {};
   const fundo = doAtlas ? aparencia : deRuneterra ? [aparencia, historia.slice(0, -1).join(' ')].filter(Boolean).join(' ') : historia.join(' ');
   const boato = doAtlas ? linha(t.texto, 'Boato no porto') : deRuneterra ? historia[historia.length - 1] : zona ? frases(linha(t.texto, 'Criaturas e eventos')).slice(-1)[0] : linha(t.texto, 'Rivalidades');
-  const [islandType, stance] = zona ? ['hostil', 'hostil'] : tipoDe(autoridade, regiao, t.id);
+  const [islandType, stance] = altoRisco ? ['hostil', 'hostil'] : tipoDe(autoridade, regiao, t.id);
+  const specialZone = portalVazio ? 'Portal do Vazio' : (ZONA[regiao] || (zona ? 'Zona Perigosa' : 'Superfície'));
   const out = {
-    ref: t.id, name: zona && /\(([^)]+)\)\s*$/.test(t.nome) ? t.nome.match(/\(([^)]+)\)\s*$/)[1] : t.nome, sea, culture, danger: PERIGO[tier], tier, region: regiao, specialZone: ZONA[regiao] || 'Superfície', rumorOnly: false,
+    ref: t.id, name: zona && /\(([^)]+)\)\s*$/.test(t.nome) ? t.nome.match(/\(([^)]+)\)\s*$/)[1] : t.nome, sea, culture, danger: PERIGO[tier], tier, region: regiao, specialZone, rumorOnly: false,
     islandType, stance, authority: autoridade, economy: linha(t.texto, 'Economia') || trad.economy || '', currentConflict: conflito, background: fundo, rumorHook: boato || ''
   };
+  if (altoRisco) {
+    out.zoneKind = portalVazio ? 'portal_vazio' : 'zona_perigosa';
+    out.minRank = rk.minRank;
+    out.maxRank = rk.maxRank;
+    out.originZone = portalVazio ? (mar || 'Cratera da Areia Roxa') : regiao;
+    out.containmentBase = contencaoBaseDe(autoridade, rk.maxRank, portalVazio, t.id);
+  }
   if (sub && !doAtlas) out.sub = sub;
   if (deRuneterra) out.people = TERRAS_DO_PORTAL;
   const vazio = ['authority', 'economy', 'currentConflict', 'background', 'rumorHook'].find(k => !out[k]);

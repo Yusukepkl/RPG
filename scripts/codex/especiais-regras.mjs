@@ -86,6 +86,9 @@ const ESPECIAIS_BASE = [
     weaponPowerMult: 1.25,
     corruptionFatiguePerTurn: 5,
     corruptionSelfDamage: 8,
+    corruptionGainLowStage: 18,
+    corruptionGainHighStage: 6,
+    takeoverThresholds: { sussurro: 30, disputa: 60, tomada: 85 },
     counteredByNatures: ['VITAL', 'ESPIRITO'],
     combatHook: 'UVP_EQUIPMENT_ENGINE.bearerSpecialEffects / UVP_POWER_ENGINE.evaluateSpecialRules'
   },
@@ -113,9 +116,12 @@ const ESPECIAIS_BASE = [
     pattern: /\*\*Sobrecarga Hextec \/ Quimtec:\*\*([^\n]+)/i,
     failurePattern: /\*\*Sobrecarga Hextec \/ Quimtec:\*\*([^\n]+)/i,
     weaponPowerMult: 1.15,
+    echoPowerMult: 1.2,
+    echoInstabilityGain: 15,
+    echoOverloadAt: 60,
     overloadWearExtra: 2,
     overloadFatigue: 4,
-    combatHook: 'UVP_EQUIPMENT_ENGINE.bearerSpecialEffects'
+    combatHook: 'UVP_EQUIPMENT_ENGINE.bearerSpecialEffects / UVP_POWER_ENGINE.evaluateSpecialRules'
   },
   {
     id: 'quimtec',
@@ -164,19 +170,64 @@ const ESPECIAIS_BASE = [
 
 // Parâmetros mecânicos das regras próprias de cada uma das 12 culturas (extraídos de poder-em-cena.md -> Quando falha).
 const MECANICA_CULTURA = {
-  corsarios: { overexertFatigue: 6, suppressesInSeaWater: true, energyZeroPenalty: 'desmaio_haki' },
-  'clas-de-selos': { overexertFatigue: 8, energyZeroPenalty: 'colapso_chakra', sealNullifies: ['chakra', 'energia_amaldicoada'] },
-  'conventos-de-barreiras': { overexertFatigue: 6, brokenVowLockDays: 7, cursedBacklash: true },
-  'reinos-de-grimorios': { overexertFatigue: 6, energyZeroPenalty: 'grimorio_fechado', antiMagicNullifies: ['mana'] },
-  'dojos-lamina-espiritual': { overexertFatigue: 5, pressureLeakMoralePenalty: 2, spiritPressure: true },
-  'guildas-de-cacadores': { overexertFatigue: 7, vowPowerMult: 1.2, vowBreakPenalty: 'perda_nen' },
-  'serras-da-respiracao': { overexertFatigue: 8, brokenBreathCooldown: 1, solarForgeBonus: true },
-  'ilhas-templo-ki': { overexertFatigue: 9, multiplySelfDamage: 8, highOutputDrain: true },
-  'fortalezas-ferro-negro': { overexertFatigue: 5, gearFailureWearExtra: 3, armorFurySelfDamage: 6 },
-  'oficinas-da-troca': { overexertFatigue: 5, requiresCircleOrCatalyst: true, brokenCircleSelfDamage: 4 },
-  'atois-dos-despertos': { overexertFatigue: 6, overloadWearExtra: 2, mutationStrain: true },
-  'portos-de-detetives': { overexertFatigue: 3, prepBonusMult: 1.15, toolJamWearExtra: 2 },
-  runeterra: { overexertFatigue: 6, petriciteDampensMana: true, voidDrainsEnergy: true, hextecOverloadWear: 2 }
+  corsarios: {
+    overexertFatigue: 6, suppressesInSeaWater: true, energyZeroPenalty: 'desmaio_haki',
+    dials: { defaultCharges: 3, impactoMult: 1.25, impactoRecoil: 6, rejeicaoMult: 1.5, rejeicaoRecoil: 15 }
+  },
+  'clas-de-selos': {
+    overexertFatigue: 8, energyZeroPenalty: 'colapso_chakra', sealNullifies: ['chakra', 'energia_amaldicoada'],
+    senjutsu: { minBalance: 40, maxBalance: 70, balancedMult: 1.3, overloadSelfDamage: 12, overloadFatigue: 10 }
+  },
+  'conventos-de-barreiras': {
+    overexertFatigue: 6, brokenVowLockDays: 7, cursedBacklash: true,
+    reverseEnergyCostMult: 2.0, reverseEnergyHealMult: 1.5, reverseEnergyVsCursedMult: 1.4,
+    curtainCostMult: 1.15, domainCostMult: 1.85, domainDamageMult: 1.35, domainHitBonus: 25,
+    heavenlyRestrictionPhysicalMult: 1.45, heavenlyRestrictionSpeedBonus: 25, heavenlyRestrictionDefenseBonus: 20
+  },
+  'reinos-de-grimorios': {
+    overexertFatigue: 6, energyZeroPenalty: 'grimorio_fechado', antiMagicNullifies: ['mana'],
+    elementalSpirits: { salamandra: 'fogo', ondina: 'agua', silfide: 'vento', gnomo: 'terra', alignedMult: 1.25, highBondMult: 1.35, costMult: 0.85 }
+  },
+  'dojos-lamina-espiritual': {
+    overexertFatigue: 5, pressureLeakMoralePenalty: 2, spiritPressure: true,
+    bankaiBrokenMult: 0.65, bankaiBrokenCostMult: 1.35, bankaiBrokenSelfDamage: 10,
+    kidoFullIncantationMult: 1.15, kidoOmittedLowStageMult: 0.72, kidoOmittedHighStageMult: 0.85
+  },
+  'guildas-de-cacadores': {
+    overexertFatigue: 7, vowPowerMult: 1.2, vowBreakPenalty: 'perda_nen',
+    vowBrokenDamageMult: 0.25, vowBrokenCostMult: 1.5, vowBrokenSelfDamage: 18, vowBrokenLockDays: 7,
+    zetsuStealthBonus: 40, zetsuDefenseMult: 0.45, zetsuIncomingDamageMult: 1.65,
+    enBaseRadiusM: 15, enRadiusPerStageM: 10, enCostMult: 1.25
+  },
+  'serras-da-respiracao': {
+    overexertFatigue: 8, brokenBreathCooldown: 1, solarForgeBonus: true,
+    wisteriaDemonMult: 1.3, wisteriaPoisonDamage: 10,
+    solarMarkDamageMult: 1.35, solarMarkSpeedBonus: 20, solarMarkSelfDamage: 10, solarMarkFatigue: 12
+  },
+  'ilhas-templo-ki': {
+    overexertFatigue: 9, multiplySelfDamage: 8, highOutputDrain: true,
+    greenSeedDefaultStock: 2, greenSeedHealPct: 100, greenSeedEnergyRestorePct: 100
+  },
+  'fortalezas-ferro-negro': {
+    overexertFatigue: 5, gearFailureWearExtra: 3, armorFurySelfDamage: 6
+  },
+  'oficinas-da-troca': {
+    overexertFatigue: 5, requiresCircleOrCatalyst: true, brokenCircleSelfDamage: 4,
+    flameRainDamageMult: 0.35, flameSubmergedDamageMult: 0.15, flameRainCostMult: 1.35,
+    automailExtremeWearExtra: 4, automailExtremeDamageMult: 0.85,
+    alcahestryHealMult: 1.25, alcahestryCostMult: 0.9, alcahestryRangeBonus: 2
+  },
+  'atois-dos-despertos': {
+    overexertFatigue: 6, overloadWearExtra: 2, mutationStrain: true,
+    omegaScaleDamageMult: 1.45, omegaScaleSelfDamage: 12, omegaScaleFatigue: 11, omegaCollateralRiskPct: 35
+  },
+  'portos-de-detetives': {
+    overexertFatigue: 3, prepBonusMult: 1.15, toolJamWearExtra: 2
+  },
+  runeterra: {
+    overexertFatigue: 6, petriciteDampensMana: true, voidDrainsEnergy: true, hextecOverloadWear: 2,
+    hextecEchoPowerMult: 1.2, hextecEchoInstabilityGain: 15, hextecEchoOverloadAt: 60
+  }
 };
 
 function curto(txt, max = 200) {

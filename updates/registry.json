@@ -10,8 +10,8 @@
       "size": 93768
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "6f8b379eb82f38e7be4431d920b91659ffaeb4664fcf63a7dc6aac6ddea4d586",
-      "size": 178054
+      "sha256": "a4510a47ee946e9db14540d7fa06f3d9dbaf5dd7470117d04ae71f6f68478a14",
+      "size": 178667
     },
     "public/js/02-rules-and-power-catalogs.js": {
       "sha256": "35e40ba2f259d0764552c2f9d5b605f62657d1b650f798066573f924a15f34c6",
@@ -50,8 +50,8 @@
       "size": 8611
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "96cad5d744448808ee5998a46537fbca184e7637a541dadf2082e3da01d4f8a4",
-      "size": 1096848
+      "sha256": "8d71968f437a7c7cab327d38ca419c9d384705d973c967e18e5da9924fdf6dfd",
+      "size": 1107144
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "3ee7c4f1afbfc0fa713778aaca80dbe70a4935ef392a40572f37aa5aa6546d9d",
@@ -66,8 +66,8 @@
       "size": 7641
     },
     "public/js/15-lore-no-motor.js": {
-      "sha256": "6fb6c7ac304dbbc7f4fc957c23f266ab0a399561ad4aa591eb540d8dbb826da1",
-      "size": 48209
+      "sha256": "4f4d2682b244877eb792ca29c88af34fe336cde324a0ee1d3bd678043e20eb7b",
+      "size": 82035
     }
   },
   "intentionalExclusions": [

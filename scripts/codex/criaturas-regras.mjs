@@ -127,7 +127,7 @@ export function montarCriaturas(d) {
       fracasPorMarInicial[reg.regiao] += 1;
     }
 
-    criaturas.push({
+    const entry = {
       id: t.id,
       codexBeast: true,
       name: t.nome,
@@ -145,7 +145,11 @@ export function montarCriaturas(d) {
       confirmedLore,
       warningSigns,
       weakness: weakness || 'Cansa em perseguição longa e cede a golpes coordenados.'
-    });
+    };
+    if (reg.mapeada || reg.regiao === 'Portal do Inferno' || reg.regiao === 'Inferno') {
+      entry.originZone = reg.mapeada || reg.regiao;
+    }
+    criaturas.push(entry);
   }
 
   return {

@@ -279,7 +279,8 @@
     }
 
     if (L.codexMoves.length > 60) L.codexMoves.length = 60;
-    return { factionsMoved, crewsMoved };
+    const zonesStep = stepHighRiskZones(L, day, seed, h);
+    return { factionsMoved, crewsMoved, zonesChecked: zonesStep.checked, zoneInvasions: zonesStep.invasions };
   }
 
   function factionsView(L, sea) {
@@ -857,9 +858,443 @@
     };
   }
 
+  const SPIRIT_ELEMENTS = Object.freeze({
+    salamandra: 'fogo',
+    ondina: 'agua',
+    silfide: 'vento',
+    gnomo: 'terra'
+  });
+
+  function darkinTakeoverState(corruption) {
+    const c = Math.max(0, Math.min(100, Number(corruption) || 0));
+    if (c >= 85) return { state: 'tomada', takeoverRiskPct: 100, takeoverActive: true, lossOfControl: true, extraPowerMult: 1.16, extraSelfDamage: 14, extraFatigue: 9 };
+    if (c >= 60) return { state: 'disputa', takeoverRiskPct: 55, takeoverActive: false, lossOfControl: false, extraPowerMult: 1.08, extraSelfDamage: 8, extraFatigue: 5 };
+    if (c >= 30) return { state: 'sussurro', takeoverRiskPct: 20, takeoverActive: false, lossOfControl: false, extraPowerMult: 1.04, extraSelfDamage: 0, extraFatigue: 3 };
+    return { state: 'controlada', takeoverRiskPct: 0, takeoverActive: false, lossOfControl: false, extraPowerMult: 1, extraSelfDamage: 0, extraFatigue: 0 };
+  }
+
+  /**
+   * Avalia modificadores numéricos e de estado reais das 12 culturas + Runeterra.
+   * Lei inviolável: nunca produz anulação absoluta entre sistemas distintos.
+   */
+  function evaluateCultureMechanics(ctx, cultureState) {
+    const c = ctx || {};
+    const cs = cultureState || {};
+    const sys = String(c.attackerSystem || c.systemId || '').toLowerCase();
+    const elem = norm(c.attackerElement || c.element || '');
+    const stage = Math.max(1, Number(c.attackerStage || c.stage) || 1);
+    const weather = norm(c.weather || '');
+    const climate = norm(c.climate || '');
+    const defBody = norm(c.defenderBody || '');
+    const defTag = norm(c.defenderTag || '');
+    const atkRules = collectRuleIdsFromItems(c.attackerRules || []);
+
+    let damageMult = 1;
+    let costMult = 1;
+    let healingMult = 1;
+    let defenseMult = 1;
+    let incomingDamageMult = 1;
+    let attackerSelfDamage = 0;
+    let attackerFatigue = 0;
+    let gearWearExtra = 0;
+    let speedBonus = 0;
+    let defenseBonus = 0;
+    let hitBonus = 0;
+    let stealthBonus = 0;
+    let sensesBonus = 0;
+    let detectionRadiusM = 0;
+    let ambushAvoidBonus = 0;
+    let poisonDamage = 0;
+    let rangeBonus = 0;
+    let collateralRiskPct = 0;
+    let tempoPenalty = 0;
+    let blocked = false;
+    let blockedByRule = null;
+    const flags = {};
+    const reasons = [];
+
+    // 1. Alquimia de chama sob chuva ou submersão (Oficinas da Troca)
+    const isFlameAlchemy = (sys === 'alquimia' && (Boolean(c.flameAlchemy) || elem === 'fogo')) || Boolean(c.flameAlchemy);
+    const isSubmerged = Boolean(c.submerged) || weather === 'submerso' || weather === 'agua';
+    const isWet = Boolean(c.wet) || weather === 'chuva' || weather === 'tempestade';
+    if (isFlameAlchemy && (isSubmerged || isWet)) {
+      if (isSubmerged) {
+        damageMult *= 0.15;
+        costMult *= 1.5;
+        attackerFatigue += 6;
+        blocked = true;
+        blockedByRule = 'ALQUIMIA-CHAMA-SUBMERSA';
+        flags.flameAlchemyBlocked = true;
+        reasons.push('Submersão apaga a faísca e bloqueia a alquimia de chama.');
+      } else {
+        damageMult *= 0.35;
+        costMult *= 1.35;
+        attackerFatigue += 4;
+        flags.flameAlchemyPenalized = true;
+        reasons.push('Chuva encharca o catalisador e penaliza severamente a alquimia de chama.');
+      }
+    }
+
+    // 2. Energia Reversa com custo dobrado (Conventos de Barreiras)
+    if (c.reverseEnergy) {
+      costMult *= 2.0;
+      healingMult *= 1.5;
+      flags.reverseEnergy = true;
+      if (defBody === 'maldito' || defTag === 'maldicao') {
+        damageMult *= 1.4;
+        reasons.push('Energia Reversa dobra o custo de energia amaldiçoada e fere fortemente corpos malditos.');
+      } else {
+        reasons.push('Energia Reversa exige o dobro de energia amaldiçoada para regeneração positiva.');
+      }
+    }
+
+    // 3. Quebra de voto/restrição de Nen (Guildas de Caçadores)
+    const nenState = cs.nen || {};
+    const nenVowBroken = Boolean(c.vowBroken !== undefined ? c.vowBroken : nenState.vowBroken);
+    const nenVowActive = Boolean(c.vowActive !== undefined ? c.vowActive : nenState.vowActive);
+    if (sys === 'nen' || c.vowBroken !== undefined || c.vowActive !== undefined) {
+      if (nenVowBroken) {
+        damageMult *= 0.25;
+        costMult *= 1.5;
+        attackerSelfDamage += 18;
+        attackerFatigue += 15;
+        flags.vowBroken = true;
+        flags.vowLockDays = 7;
+        reasons.push('Voto de Nen quebrado: choque imediato, Hatsu travado por 7 dias e aura reduzida a 25%.');
+      } else if (nenVowActive) {
+        damageMult *= 1.2;
+        flags.vowActive = true;
+        reasons.push('Restrição de Nen respeitada: ganho de 20% na potência da aura.');
+      }
+    }
+
+    // 4. Risco e estado mecânico de tomada de corpo Darkin (Runeterra)
+    const hasDarkin = atkRules.includes('darkin') || Boolean(c.darkin) || c.darkinCorruption !== undefined;
+    if (hasDarkin) {
+      const darkinState = cs.darkin || {};
+      const curCor = Math.max(0, Math.min(100, Number(c.darkinCorruption !== undefined ? c.darkinCorruption : darkinState.corruption) || 0));
+      const rawGain = stage < 3 ? 18 : 6;
+      const gain = (c.attackerNature === 'VITAL' || c.attackerNature === 'ESPIRITO') ? Math.round(rawGain * 0.5) : rawGain;
+      const nextCor = Math.min(100, curCor + gain);
+      const dk = darkinTakeoverState(curCor);
+      damageMult *= dk.extraPowerMult;
+      attackerSelfDamage += dk.extraSelfDamage;
+      attackerFatigue += dk.extraFatigue;
+      flags.darkinState = {
+        corruption: curCor,
+        nextCorruption: nextCor,
+        state: dk.state,
+        takeoverRiskPct: dk.takeoverRiskPct,
+        takeoverActive: dk.takeoverActive,
+        lossOfControl: dk.lossOfControl
+      };
+      if (dk.takeoverActive) {
+        reasons.push('Tomada de corpo Darkin ativa: a lâmina assume o controle do portador.');
+      } else if (dk.takeoverRiskPct > 0) {
+        reasons.push('Corrupção Darkin em estado ' + dk.state + ' (' + curCor + '%, risco de tomada ' + dk.takeoverRiskPct + '%).');
+      }
+    }
+
+    // 5. Dano/desgaste permanente de Bankai quebrada em Reiatsu (Dojôs da Lâmina Espiritual)
+    const reiatsuState = cs.reiatsu || {};
+    const bankaiBroken = Boolean(c.bankaiBroken !== undefined ? c.bankaiBroken : reiatsuState.bankaiBroken);
+    if ((sys === 'reiatsu' || c.bankaiBroken !== undefined) && bankaiBroken) {
+      damageMult *= 0.65;
+      costMult *= 1.35;
+      attackerSelfDamage += 10;
+      attackerFatigue += 8;
+      flags.bankaiBroken = true;
+      flags.permanentBankaiWear = true;
+      flags.bankaiPowerCapMult = 0.65;
+      reasons.push('Bankai quebrada: desgaste permanente reduz o teto de poder para 65% e aumenta o custo de reiatsu.');
+    }
+
+    // 6. Dials: recuo e cargas (Corsários)
+    if (c.dialType) {
+      const dType = norm(c.dialType);
+      const dialState = (cs.haki && cs.haki.dials) || {};
+      const charges = c.dialCharges !== undefined ? Number(c.dialCharges) : (Number.isFinite(Number(dialState[dType])) ? Number(dialState[dType]) : 3);
+      if (charges <= 0) {
+        flags.dialDepleted = true;
+        flags.dialChargesRemaining = 0;
+        reasons.push('Dial de ' + dType + ' sem cargas restantes.');
+      } else {
+        flags.dialType = dType;
+        flags.dialChargesRemaining = charges - 1;
+        if (dType === 'rejeicao') {
+          damageMult *= 1.5;
+          attackerSelfDamage += 15;
+          attackerFatigue += 10;
+          reasons.push('Dial de Rejeição dispara com recuo severo no braço do usuário.');
+        } else if (dType === 'impacto') {
+          damageMult *= 1.25;
+          attackerSelfDamage += 6;
+          attackerFatigue += 4;
+          reasons.push('Dial de Impacto devolve choque cinético com recuo moderado.');
+        } else {
+          damageMult *= 1.15;
+          attackerFatigue += 3;
+          reasons.push('Dial (' + dType + ') consome 1 carga em combate.');
+        }
+      }
+    }
+
+    // 7. Senjutsu: equilíbrio vs. risco de sobrecarga pétrea (Clãs de Selos)
+    if (c.senjutsu) {
+      const chakraState = cs.chakra || {};
+      const bal = c.natureBalance !== undefined ? Number(c.natureBalance) : (Number.isFinite(Number(chakraState.natureBalance)) ? Number(chakraState.natureBalance) : 55);
+      if (c.senjutsuOverload || bal > 70) {
+        const risk = Math.max(15, Math.min(90, Math.round((Math.max(bal, 75) - 65) * 2)));
+        attackerSelfDamage += 12;
+        attackerFatigue += 10;
+        flags.senjutsuState = 'sobrecarga_petrea';
+        flags.petrificationRiskPct = risk;
+        reasons.push('Senjutsu sobrecarregado: energia natural desequilibrada traz risco de petrificação (' + risk + '%).');
+      } else if (bal >= 40) {
+        damageMult *= 1.3;
+        defenseBonus += 15;
+        costMult *= 0.85;
+        flags.senjutsuState = 'equilibrado';
+        flags.petrificationRiskPct = 0;
+        reasons.push('Senjutsu equilibrado eleva dano, defesa e eficiência de chakra.');
+      } else {
+        damageMult *= 1.05;
+        flags.senjutsuState = 'insuficiente';
+        flags.petrificationRiskPct = 0;
+        reasons.push('Pouca energia natural acumulada: ganho discreto de Senjutsu.');
+      }
+    }
+
+    // 8. Cortinas e Domínios (Conventos de Barreiras)
+    if (c.curtainActive) {
+      costMult *= 1.15;
+      attackerFatigue += 3;
+      flags.curtainActive = true;
+      flags.witnessSuppression = true;
+      reasons.push('Cortina fechada: oculta o combate de testemunhas externas com custo contínuo.');
+    }
+    if (c.domainActive) {
+      costMult *= 1.85;
+      attackerFatigue += 12;
+      flags.domainActive = true;
+      if (c.defenderDomain) {
+        flags.domainClash = true;
+        flags.territorialBonus = false;
+        reasons.push('Choque de Domínios anula o bônus territorial de ambos sem cancelar golpes físicos.');
+      } else {
+        damageMult *= 1.35;
+        hitBonus += 25;
+        flags.territorialBonus = true;
+        reasons.push('Domínio aberto: custo crítico de energia amaldiçoada em troca de bônus territorial e precisão.');
+      }
+    }
+
+    // 9. Restrição Celeste (Conventos de Barreiras)
+    const hrActive = Boolean(c.heavenlyRestriction !== undefined ? c.heavenlyRestriction : (cs.energia_amaldicoada && cs.energia_amaldicoada.heavenlyRestriction));
+    if (hrActive) {
+      flags.heavenlyRestriction = true;
+      flags.energyPoolMult = 0;
+      flags.cursedCastingBlocked = true;
+      flags.physicalPowerMult = 1.45;
+      speedBonus += 25;
+      defenseBonus += 20;
+      sensesBonus += 20;
+      if (sys === 'energia_amaldicoada') {
+        blocked = true;
+        blockedByRule = 'RESTRICAO-CELESTE';
+        damageMult = 0;
+        reasons.push('Restrição Celeste zera a energia amaldiçoada própria em troca de atributos físicos extremos.');
+      } else {
+        damageMult *= 1.45;
+        reasons.push('Restrição Celeste converte ausência de energia amaldiçoada em força física, velocidade e sentidos.');
+      }
+    }
+
+    // 10. Espíritos Elementais: vínculo/afinidade de mana (Reinos de Grimórios)
+    const spirit = norm(c.elementalSpirit || (cs.mana && cs.mana.elementalSpirit) || '');
+    if (spirit && SPIRIT_ELEMENTS[spirit]) {
+      const bond = c.spiritBond !== undefined ? Number(c.spiritBond) : (Number.isFinite(Number(cs.mana && cs.mana.spiritBond)) ? Number(cs.mana.spiritBond) : 50);
+      const wantElem = SPIRIT_ELEMENTS[spirit];
+      const aligned = elem === wantElem;
+      flags.elementalSpirit = spirit;
+      flags.spiritBond = bond;
+      flags.spiritAligned = aligned;
+      if (aligned) {
+        damageMult *= bond >= 70 ? 1.35 : 1.25;
+        costMult *= 0.85;
+        reasons.push('Vínculo com espírito elemental (' + spirit + ') amplifica mana de ' + wantElem + ' e reduz o custo.');
+      }
+      if (bond < 25) {
+        attackerFatigue += 3;
+        reasons.push('Vínculo instável com o espírito elemental cobra fadiga extra.');
+      }
+    }
+
+    // 11. Kidō: custo + penalidade sem encantamento completo (Dojôs da Lâmina Espiritual)
+    if (c.kido) {
+      const full = Boolean(c.fullIncantation);
+      flags.kido = true;
+      flags.fullIncantation = full;
+      if (full) {
+        damageMult *= 1.15;
+        costMult *= 1.1;
+        tempoPenalty += 1;
+        flags.kidoReduced = false;
+        reasons.push('Kidō com encantamento completo entrega potência máxima ao preço de tempo e reiatsu.');
+      } else {
+        damageMult *= stage >= 4 ? 0.85 : 0.72;
+        costMult *= 1.05;
+        attackerFatigue += 4;
+        flags.kidoReduced = true;
+        reasons.push('Kidō sem encantamento sai mais rápido, mas perde potência e desgasta o controle.');
+      }
+    }
+
+    // 12. Zetsu / En: ocultação vs. detecção em raio (Guildas de Caçadores)
+    const nenMode = norm(c.nenMode || (cs.nen && cs.nen.mode) || '');
+    if (nenMode === 'zetsu') {
+      stealthBonus += 40;
+      defenseMult *= 0.45;
+      incomingDamageMult *= 1.65;
+      flags.nenMode = 'zetsu';
+      flags.auraHidden = true;
+      reasons.push('Zetsu oculta a aura, mas deixa o corpo sem defesa de Nen contra golpes diretos.');
+    } else if (nenMode === 'en') {
+      detectionRadiusM = 15 + stage * 10;
+      ambushAvoidBonus += 35;
+      costMult *= 1.25;
+      attackerFatigue += 6;
+      flags.nenMode = 'en';
+      flags.detectionRadiusM = detectionRadiusM;
+      reasons.push('En expande detecção em raio de ' + detectionRadiusM + 'm com desgaste contínuo de aura.');
+    }
+
+    // 13. Glicínia e Marca Solar (Serras da Respiração)
+    if (c.wisteriaPoison) {
+      flags.wisteriaPoison = true;
+      if (defBody === 'maldito' || defTag === 'oni' || defTag === 'demonio') {
+        damageMult *= 1.3;
+        poisonDamage += 10;
+        flags.regenReduced = true;
+        reasons.push('Veneno de glicínia corrói demônios/malditos e trava regeneração.');
+      } else {
+        reasons.push('Glicínia não tem efeito tóxico especial contra humanos comuns.');
+      }
+    }
+    if (c.solarMark) {
+      damageMult *= 1.35;
+      speedBonus += 20;
+      attackerSelfDamage += 10;
+      attackerFatigue += 12;
+      flags.solarMark = true;
+      flags.vitalCost = true;
+      flags.lifespanStrain = 1;
+      reasons.push('Marca Solar eleva corte e velocidade ao limite, cobrando custo vital severo.');
+    }
+
+    // 14. Semente Verde: recuperação de emergência com estoque finito (Ilhas-Templo de Ki)
+    if (c.greenSeed) {
+      const seeds = c.greenSeeds !== undefined ? Number(c.greenSeeds) : (Number.isFinite(Number(cs.ki && cs.ki.greenSeeds)) ? Number(cs.ki.greenSeeds) : 2);
+      if (seeds > 0) {
+        flags.greenSeedUsed = true;
+        flags.greenSeedsRemaining = seeds - 1;
+        flags.healPct = 100;
+        flags.energyRestorePct = 100;
+        flags.fatigueCleared = true;
+        reasons.push('Semente Verde consumida: recuperação emergencial completa (' + (seeds - 1) + ' restante(s)).');
+      } else {
+        flags.greenSeedUsed = false;
+        flags.greenSeedDepleted = true;
+        flags.greenSeedsRemaining = 0;
+        reasons.push('Estoque de Semente Verde esgotado.');
+      }
+    }
+
+    // 15. Manutenção de Automail e Alcahestria (Oficinas da Troca)
+    if (c.automail) {
+      const maint = c.automailMaintenance !== undefined ? Number(c.automailMaintenance) : (Number.isFinite(Number(cs.alquimia && cs.alquimia.automailMaintenance)) ? Number(cs.alquimia.automailMaintenance) : 60);
+      const harsh = climate === 'frio' || climate === 'calor_extremo' || climate === 'calor';
+      flags.automail = true;
+      flags.automailMaintenance = maint;
+      if (harsh && maint < 75) {
+        gearWearExtra += 4;
+        damageMult *= 0.85;
+        attackerFatigue += 5;
+        flags.automailStrain = true;
+        reasons.push('Clima extremo (' + climate + ') trava e desgasta o Automail sem manutenção adequada.');
+      } else {
+        flags.automailStrain = false;
+      }
+    }
+    if (c.alcahestry) {
+      healingMult *= 1.25;
+      costMult *= 0.9;
+      rangeBonus += 2;
+      flags.alcahestry = true;
+      flags.rangedHeal = true;
+      reasons.push('Alcahestria canaliza pulso de terra para cura e transmutação à distância.');
+    }
+
+    // 16. Escala Ômega (Atóis dos Despertos) e Ecos Hextec (Runeterra)
+    if (c.omegaScale) {
+      damageMult *= 1.45;
+      attackerSelfDamage += 12;
+      attackerFatigue += 11;
+      collateralRiskPct += 35;
+      flags.omegaScale = true;
+      flags.mutationStrain = true;
+      reasons.push('Escala Ômega amplia o poder mutante com risco colateral e desgaste biológico severo.');
+    }
+    if (c.hextecEcho || (atkRules.includes('hextec') && c.hextecInstability !== undefined)) {
+      const inst = Math.max(0, Math.min(100, Number(c.hextecInstability !== undefined ? c.hextecInstability : (cs.hextec && cs.hextec.instability)) || 0));
+      const nextInst = Math.min(100, inst + 15);
+      damageMult *= 1.2;
+      flags.hextecEcho = true;
+      flags.hextecInstability = inst;
+      flags.hextecNextInstability = nextInst;
+      if (nextInst >= 60) {
+        gearWearExtra += 4;
+        attackerSelfDamage += 7;
+        attackerFatigue += 8;
+        flags.hextecOverload = true;
+        reasons.push('Eco Hextec entra em sobrecarga (' + nextInst + '/100): válvula estoura e fere o operador.');
+      } else {
+        flags.hextecOverload = false;
+        reasons.push('Eco Hextec amplifica o disparo e eleva a instabilidade para ' + nextInst + '/100.');
+      }
+    }
+
+    return {
+      damageMult: Math.round(damageMult * 100) / 100,
+      costMult: Math.round(costMult * 100) / 100,
+      healingMult: Math.round(healingMult * 100) / 100,
+      defenseMult: Math.round(defenseMult * 100) / 100,
+      incomingDamageMult: Math.round(incomingDamageMult * 100) / 100,
+      attackerSelfDamage,
+      attackerFatigue,
+      gearWearExtra,
+      speedBonus,
+      defenseBonus,
+      hitBonus,
+      stealthBonus,
+      sensesBonus,
+      detectionRadiusM,
+      ambushAvoidBonus,
+      poisonDamage,
+      rangeBonus,
+      collateralRiskPct,
+      tempoPenalty,
+      blocked,
+      blockedByRule,
+      absoluteNullification: false,
+      flags,
+      reasons
+    };
+  }
+
   /**
    * Função pronta para a luta (UVP_COMBAT_RESOLVER em 0.21.0) consultar regras especiais
-   * entre atacante e defensor sem precisar alterar o resolvedor de combate neste PR.
+   * entre atacante e defensor, integrando materiais/fenômenos e mecânicas das 12 culturas.
    */
   function evaluateCombatSpecialRules(ctx) {
     const c = ctx || {};
@@ -903,15 +1338,38 @@
       reasons.push('Corrupção do Vazio drena reserva energética no embate.');
     }
     const cultRule = atkSys ? cultureRuleBySystem(atkSys) : null;
+    const cm = evaluateCultureMechanics(c, c.cultureState);
+    damageMult *= cm.damageMult;
+    for (let i = 0; i < cm.reasons.length; i++) reasons.push(cm.reasons[i]);
 
     return {
       damageMult: Math.round(damageMult * 100) / 100,
+      costMult: cm.costMult,
+      healingMult: cm.healingMult,
+      defenseMult: cm.defenseMult,
+      incomingDamageMult: cm.incomingDamageMult,
       cancelsAttackerPower,
       cancelsDefenderPower,
-      attackerFatigue: atkEff.fatiguePerTurn,
-      attackerSelfDamage: atkEff.selfDamagePerTurn,
+      blocked: cm.blocked,
+      blockedByRule: cm.blockedByRule,
+      attackerFatigue: atkEff.fatiguePerTurn + cm.attackerFatigue,
+      attackerSelfDamage: atkEff.selfDamagePerTurn + cm.attackerSelfDamage,
+      gearWearExtra: atkEff.overloadWearExtra + cm.gearWearExtra,
       energyDrain: atkEff.energyDrainPerTurn + defEff.energyDrainPerTurn,
       hullWear: Math.max(atkEff.hullWearPerExposure, defEff.hullWearPerExposure),
+      speedBonus: cm.speedBonus,
+      defenseBonus: cm.defenseBonus,
+      hitBonus: cm.hitBonus,
+      stealthBonus: cm.stealthBonus,
+      sensesBonus: cm.sensesBonus,
+      detectionRadiusM: cm.detectionRadiusM,
+      ambushAvoidBonus: cm.ambushAvoidBonus,
+      poisonDamage: cm.poisonDamage,
+      rangeBonus: cm.rangeBonus,
+      collateralRiskPct: cm.collateralRiskPct,
+      tempoPenalty: cm.tempoPenalty,
+      flags: cm.flags,
+      cultureMechanics: cm,
       cultureRule: cultRule ? { id: cultRule.id, name: cultRule.name, mechanics: cultRule.mechanics } : null,
       attackerEffects: atkEff,
       defenderEffects: defEff,
@@ -1023,7 +1481,334 @@
     return out;
   }
 
+  // ---------------------------------------------------------------------------
+  // 12. ZONAS DE ALTO RISCO / FENDAS (Portal do Inferno + 36 ZNPs + 9 Portal do Vazio)
+  // ---------------------------------------------------------------------------
+
+  const _hrzCache = { islandsLen: -1, list: [], byKey: {} };
+
+  function cleanCultureBase(name) {
+    return String(name || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+  }
+
+  function containmentStatus(level) {
+    const n = Number(level) || 0;
+    if (n >= 70) return 'estavel';
+    if (n >= 40) return 'tensao';
+    if (n >= 15) return 'brecha';
+    return 'colapso';
+  }
+
+  function buildHighRiskCatalog() {
+    const all = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS)) ? ALL_ISLANDS : [];
+    if (_hrzCache.islandsLen === all.length && _hrzCache.list.length) return _hrzCache;
+    const list = [];
+    const byKey = {};
+    for (let i = 0; i < all.length; i++) {
+      const isl = all[i];
+      if (!isl) continue;
+      const code = String(isl.code || '').toUpperCase();
+      const ref = String(isl.ref || code);
+      const isHell = code === 'GL-013' || code === 'IF-001';
+      const isVoid = isl.zoneKind === 'portal_vazio' || /^RUN-VZ-/i.test(ref) || isl.specialZone === 'Portal do Vazio';
+      const isZnp = isl.zoneKind === 'zona_perigosa' || /-ZNP-/i.test(ref) || isl.specialZone === 'Zona Perigosa';
+      if (!isHell && !isVoid && !isZnp) continue;
+
+      const kind = isVoid ? 'portal_vazio' : isHell ? 'portal_inferno' : 'zona_perigosa';
+      const minRank = isHell
+        ? (code === 'IF-001' ? 'SS' : 'S')
+        : (isl.minRank || isl.tier || 'S');
+      const maxRank = isHell
+        ? (code === 'IF-001' ? 'SSS' : 'SS')
+        : (isl.maxRank || isl.tier || 'SSS');
+      const originZone = isVoid
+        ? (isl.originZone || 'Cratera da Areia Roxa')
+        : isHell
+          ? (code === 'IF-001' ? 'Inferno' : 'Portal do Inferno')
+          : (isl.originZone || isl.region || isl.sea);
+      const containmentBase = isHell
+        ? (code === 'IF-001' ? 18 : 55)
+        : (Number.isFinite(Number(isl.containmentBase)) ? Number(isl.containmentBase) : (maxRank === 'SSS' ? 30 : 48));
+      const cadenceDays = isVoid ? 7 : isHell ? 8 : (maxRank === 'SSS' ? 8 : maxRank === 'SS' ? 9 : 10);
+      const culture = isVoid ? 'Runeterra' : cleanCultureBase(isl.culture || 'Corsários');
+      const parentCulture = cleanCultureBase(isl.culture || culture);
+
+      const zone = {
+        id: ref,
+        code,
+        name: isl.name,
+        kind,
+        culture,
+        parentCulture,
+        sea: isl.sea,
+        region: isl.region || isl.sea,
+        specialZone: isl.specialZone || (isVoid ? 'Portal do Vazio' : isHell ? originZone : 'Zona Perigosa'),
+        originZone,
+        minRank,
+        maxRank,
+        tier: isl.tier || maxRank,
+        danger: Number(isl.danger) || (maxRank === 'SSS' ? 10 : maxRank === 'SS' ? 9 : 8),
+        authority: isl.authority || '',
+        containmentBase,
+        cadenceDays,
+        fallbackToNovoMundo: false
+      };
+      list.push(zone);
+      byKey[ref.toUpperCase()] = zone;
+      byKey[code] = zone;
+    }
+    _hrzCache.islandsLen = all.length;
+    _hrzCache.list = list;
+    _hrzCache.byKey = byKey;
+    return _hrzCache;
+  }
+
+  function ensureHighRiskState(L) {
+    if (!L || typeof L !== 'object') return null;
+    if (!L.highRiskZones || typeof L.highRiskZones !== 'object') L.highRiskZones = {};
+    return L.highRiskZones;
+  }
+
+  function getZoneDef(idOrCode) {
+    const key = String(idOrCode || '').trim().toUpperCase();
+    if (!key) return null;
+    return buildHighRiskCatalog().byKey[key] || null;
+  }
+
+  function isHighRiskZone(placeOrId) {
+    if (!placeOrId) return false;
+    if (typeof placeOrId === 'string') return Boolean(getZoneDef(placeOrId));
+    return Boolean(getZoneDef(placeOrId.ref || placeOrId.code || placeOrId.id));
+  }
+
+  function zoneContainment(zone, L) {
+    const store = L && L.highRiskZones && L.highRiskZones[zone.id];
+    const level = store && Number.isFinite(Number(store.level)) ? Number(store.level) : zone.containmentBase;
+    return {
+      level,
+      base: zone.containmentBase,
+      status: containmentStatus(level),
+      lastUpdatedDay: store ? (Number(store.lastDay) || 0) : 0,
+      breaches: store ? (Number(store.breaches) || 0) : 0,
+      lastInvasionDay: store ? (Number(store.lastInvasionDay) || 0) : 0,
+      lastEvent: store ? (store.lastEvent || '') : ''
+    };
+  }
+
+  /**
+   * Seleciona o bestiário nativo da própria zona/cultura, respeitando o teto de rank da zona
+   * (até SSS onde canônico) e sem nunca cair em fallback genérico para Novo Mundo.
+   */
+  function nativeBestiaryForZone(idOrCode, opts) {
+    const zone = typeof idOrCode === 'object' && idOrCode && idOrCode.kind ? idOrCode : getZoneDef(idOrCode);
+    if (!zone) return [];
+    const o = opts || {};
+    const maxRv = rankValue(o.maxRank || zone.maxRank || 'SSS');
+    const minRv = o.minRank ? rankValue(o.minRank) : 0;
+    const { list: codexBeasts } = indexOf('CODEX_CRIATURAS', 'bstLen', 'bstById');
+    const base60 = (typeof window !== 'undefined' && window.UVP_CODEX_DADOS && window.UVP_CODEX_DADOS.colecoes && Array.isArray(window.UVP_CODEX_DADOS.colecoes.BESTIARY_CATALOG_60))
+      ? window.UVP_CODEX_DADOS.colecoes.BESTIARY_CATALOG_60
+      : [];
+    const withinCap = (b) => b && rankValue(b.tier) <= maxRv && rankValue(b.tier) >= minRv;
+    let pool = [];
+
+    if (zone.kind === 'portal_vazio') {
+      const isVoidOrigin = (b) => b && (
+        b.originZone === 'Cratera da Areia Roxa' ||
+        b.originZone === 'O Vazio' ||
+        /vazio|cratera|icathia|xersai|xerxareth|nashor|arauto|vastilarva|voidling/i.test(String(b.id || '') + ' ' + String(b.name || '') + ' ' + String(b.island || ''))
+      );
+      pool = codexBeasts.filter(b => withinCap(b) && norm(b.culture) === 'runeterra' && isVoidOrigin(b));
+      if (!pool.length) {
+        pool = codexBeasts.filter(b => withinCap(b) && norm(b.culture) === 'runeterra' && b.family === 'Entidades da Fenda Rubra');
+      }
+    } else if (zone.kind === 'portal_inferno') {
+      pool = codexBeasts.filter(b => withinCap(b) && (
+        b.originZone === 'Inferno' || b.originZone === 'Portal do Inferno' ||
+        b.sea === 'Inferno' || b.sea === 'Portal do Inferno' ||
+        b.family === 'Entidades da Fenda Rubra'
+      ));
+      const baseHell = base60.filter(b => withinCap(b) && (b.sea === 'Inferno' || b.sea === 'Portal do Inferno' || b.family === 'Entidades da Fenda Rubra'));
+      const seen = new Set(pool.map(b => b.id));
+      baseHell.forEach(b => { if (!seen.has(b.id)) pool.push(b); });
+    } else {
+      const cNorm = norm(zone.culture);
+      const cultPool = codexBeasts.filter(b => withinCap(b) && norm(cleanCultureBase(b.culture)) === cNorm);
+      const highTier = cultPool.filter(b => rankValue(b.tier) >= rankValue('A'));
+      const sameSeaHigh = highTier.filter(b => b.sea === zone.sea || b.sea === zone.region);
+      pool = sameSeaHigh.length >= 2 ? sameSeaHigh : (highTier.length ? highTier : cultPool);
+    }
+
+    if (o.biome) {
+      const byBiome = pool.filter(b => b.biome === o.biome);
+      if (byBiome.length) pool = byBiome;
+    }
+    const limit = Number(o.limit) > 0 ? Number(o.limit) : pool.length;
+    return pool.slice(0, limit);
+  }
+
+  /**
+   * Avalia deterministicamente se um gatilho periódico de evento/invasão dispara nesta zona no dia dado.
+   */
+  function evaluateZoneInvasion(idOrCode, day, seed, L) {
+    const zone = typeof idOrCode === 'object' && idOrCode && idOrCode.kind ? idOrCode : getZoneDef(idOrCode);
+    if (!zone) return null;
+    const d = Math.max(1, Math.floor(Number(day) || 1));
+    const s = String(seed || 'uvp');
+    const cont = zoneContainment(zone, L);
+    const slot = hash32('hrz-slot|' + zone.id) % zone.cadenceDays;
+    const isPeriodicTick = (d % zone.cadenceDays) === slot;
+    const roll = hash32('hrz-inv|' + s + '|' + zone.id + '|' + d) % 100;
+    const rankPressure = zone.maxRank === 'SSS' ? 15 : zone.maxRank === 'SS' ? 8 : 0;
+    const threshold = Math.max(15, Math.min(95, (100 - cont.level) + rankPressure));
+    const triggered = isPeriodicTick && (roll < threshold);
+    const beasts = nativeBestiaryForZone(zone);
+    const threat = beasts.length ? beasts[hash32('hrz-beast|' + s + '|' + zone.id + '|' + d) % beasts.length] : null;
+    const kindLabel = zone.kind === 'portal_vazio' ? 'Invasão do Vazio' : zone.kind === 'portal_inferno' ? 'Brecha da Fenda Rubra' : 'Surto da Zona Perigosa';
+    const summary = triggered
+      ? kindLabel + ' em ' + zone.name + ' (' + zone.originZone + '): ' + (threat ? threat.name + ' [' + threat.tier + ']' : 'ameaça nativa') + ' furou a contenção.'
+      : 'Contenção de ' + zone.name + ' em estado ' + cont.status + ' (' + cont.level + '/100).';
+    return {
+      triggered,
+      isPeriodicTick,
+      zoneId: zone.id,
+      code: zone.code,
+      name: zone.name,
+      kind: zone.kind,
+      culture: zone.culture,
+      sea: zone.sea,
+      region: zone.region,
+      originZone: zone.originZone,
+      maxRank: zone.maxRank,
+      containmentLevel: cont.level,
+      containmentStatus: cont.status,
+      cadenceDays: zone.cadenceDays,
+      day: d,
+      roll,
+      threshold,
+      threat: threat ? { id: threat.id, name: threat.name, tier: threat.tier, culture: threat.culture, family: threat.family, originZone: threat.originZone || '' } : null,
+      fallbackToNovoMundo: false,
+      summary
+    };
+  }
+
+  function adjustZoneContainment(L, idOrCode, delta, reason, day) {
+    const zone = getZoneDef(idOrCode);
+    if (!zone) return { ok: false, msg: 'Zona de alto risco desconhecida: ' + idOrCode };
+    const store = ensureHighRiskState(L);
+    const cur = zoneContainment(zone, L);
+    const nextLevel = Math.max(0, Math.min(100, Math.round(cur.level + (Number(delta) || 0))));
+    const nextStatus = containmentStatus(nextLevel);
+    const rec = {
+      level: nextLevel,
+      base: zone.containmentBase,
+      status: nextStatus,
+      lastDay: Number(day) || cur.lastUpdatedDay || 1,
+      breaches: cur.breaches + (delta < 0 && nextStatus === 'colapso' ? 1 : 0),
+      lastInvasionDay: cur.lastInvasionDay,
+      lastEvent: String(reason || (delta >= 0 ? 'Contenção reforçada.' : 'Contenção abalada.'))
+    };
+    if (store) store[zone.id] = rec;
+    return { ok: true, zoneId: zone.id, code: zone.code, containment: rec };
+  }
+
+  function stepHighRiskZones(L, day, seed, helpers) {
+    const store = ensureHighRiskState(L);
+    if (!store) return { checked: 0, invasions: [] };
+    const { list } = buildHighRiskCatalog();
+    const h = helpers || {};
+    const invasions = [];
+    for (let i = 0; i < list.length; i++) {
+      const zone = list[i];
+      const cur = zoneContainment(zone, L);
+      if (cur.lastUpdatedDay >= day) continue;
+      const ev = evaluateZoneInvasion(zone, day, seed, L);
+      if (!ev || !ev.isPeriodicTick) continue;
+      if (ev.triggered) {
+        const wear = zone.maxRank === 'SSS' ? 7 : zone.maxRank === 'SS' ? 5 : 4;
+        const nextLevel = Math.max(0, cur.level - wear);
+        store[zone.id] = {
+          level: nextLevel,
+          base: zone.containmentBase,
+          status: containmentStatus(nextLevel),
+          lastDay: day,
+          breaches: cur.breaches + 1,
+          lastInvasionDay: day,
+          lastEvent: ev.summary
+        };
+        invasions.push(ev);
+        if (Array.isArray(L.codexMoves)) {
+          L.codexMoves.unshift({ day, kind: zone.kind, id: zone.id, name: zone.name, sea: zone.sea, text: ev.summary });
+          if (L.codexMoves.length > 60) L.codexMoves.length = 60;
+        }
+        if (typeof h.writeIslandNote === 'function') {
+          h.writeIslandNote(L, zone.code, { day, text: ev.summary, ref: zone.id });
+        }
+      } else {
+        const recover = cur.level < zone.containmentBase ? Math.min(zone.containmentBase, cur.level + 2) : cur.level;
+        store[zone.id] = {
+          level: recover,
+          base: zone.containmentBase,
+          status: containmentStatus(recover),
+          lastDay: day,
+          breaches: cur.breaches,
+          lastInvasionDay: cur.lastInvasionDay,
+          lastEvent: cur.lastEvent || ev.summary
+        };
+      }
+    }
+    return { checked: list.length, invasions };
+  }
+
+  function getZoneRuntime(idOrCode, L) {
+    const zone = getZoneDef(idOrCode);
+    if (!zone) return null;
+    const beasts = nativeBestiaryForZone(zone);
+    return Object.assign({}, zone, {
+      containment: zoneContainment(zone, L),
+      nativeBestiaryCount: beasts.length,
+      nativeBestiarySample: beasts.slice(0, 5).map(b => ({ id: b.id, name: b.name, tier: b.tier, culture: b.culture }))
+    });
+  }
+
+  function listHighRiskZones(filter, L) {
+    const f = filter || {};
+    const { list } = buildHighRiskCatalog();
+    const cNorm = f.culture ? norm(f.culture) : '';
+    return list
+      .filter(z => {
+        if (f.kind && z.kind !== f.kind) return false;
+        if (f.sea && z.sea !== f.sea) return false;
+        if (f.region && z.region !== f.region) return false;
+        if (cNorm && !norm(z.culture).includes(cNorm) && !norm(z.parentCulture).includes(cNorm)) return false;
+        if (f.maxRank && z.maxRank !== f.maxRank) return false;
+        return true;
+      })
+      .map(z => getZoneRuntime(z.id, L));
+  }
+
+  window.UVP_HIGH_RISK_ZONES = Object.freeze({
+    version: '1.0.0',
+    listZones: (filter, L) => listHighRiskZones(filter, L),
+    getZone: (idOrCode, L) => getZoneRuntime(idOrCode, L),
+    isHighRiskZone,
+    nativeBestiary: (idOrCode, opts) => nativeBestiaryForZone(idOrCode, opts),
+    evaluateInvasion: (idOrCode, day, seed, L) => evaluateZoneInvasion(idOrCode, day, seed, L),
+    adjustContainment: (L, idOrCode, delta, reason, day) => adjustZoneContainment(L, idOrCode, delta, reason, day),
+    stepZones: (L, day, seed, helpers) => stepHighRiskZones(L, day, seed, helpers),
+    stats: () => {
+      const { list } = buildHighRiskCatalog();
+      return {
+        total: list.length,
+        zonasPerigosas: list.filter(z => z.kind === 'zona_perigosa').length,
+        portalVazio: list.filter(z => z.kind === 'portal_vazio').length,
+        portalInferno: list.filter(z => z.kind === 'portal_inferno').length
+      };
+    }
+  });
+
   function stats() {
+    const hrz = window.UVP_HIGH_RISK_ZONES.stats();
     return {
       npcs: colecao('CODEX_NPCS').length,
       factions: colecao('CODEX_FACCOES').length,
@@ -1037,12 +1822,13 @@
       specialRules: colecao('CODEX_REGRAS_ESPECIAIS').length,
       sagaTemplates: colecao('CODEX_MOLDES_SAGA').length,
       crewLore: colecao('CODEX_BANDO').length,
-      narratorCards: colecao('CODEX_CARTAS_NARRADOR').length
+      narratorCards: colecao('CODEX_CARTAS_NARRADOR').length,
+      highRiskZones: hrz.total
     };
   }
 
   window.UVP_LORE_MOTOR = Object.freeze({
-    version: '2.0.0',
+    version: '2.1.0',
     stats,
     // Pessoas
     findCodexNpc,
@@ -1087,6 +1873,10 @@
     listSpecialRules,
     evaluateBearerRules,
     evaluateCombatSpecialRules,
+    evaluateCultureMechanics,
+    darkinTakeoverState,
+    // Zonas de Alto Risco / Fendas
+    highRiskZones: window.UVP_HIGH_RISK_ZONES,
     // Moldes de saga (campanha sem fim)
     sagaTemplates,
     sagaTemplateById,
