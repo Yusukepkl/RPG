@@ -969,7 +969,7 @@ function renderJogar() {
       </div>
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
           ${rumoCard}
-          <details id="jogar-mais" class="uvp-fold uvp-play-more"${playMoreOpen ? ' open' : ''}>
+          <details id="jogar-mais" class="uvp-fold uvp-play-more" data-no-fold="1"${playMoreOpen ? ' open' : ''}>
           <summary id="jogar-mais-abrir"><span class="text-sm font-bold">Mais desta cena: bando, arco, imagens e voz</span></summary>
           ${sheetHtml('jogar-mais', 'Mais desta cena', `
           ${crewActsCardHtml(s)}

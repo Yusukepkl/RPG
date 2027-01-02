@@ -6,19 +6,18 @@
 
 ## Decisões
 
-1. **Casca:** até 640 px de largura, cabeçalho, conteúdo e rodapé se medem por `100dvh`. `--uvp-dock-h` é o espaço do rodapé e `--uvp-sheet-max`
-   é a altura máxima de folha e janela. Quem rola continua sendo a página (`window`), porque o botão de voltar ao alto, o cabeçalho e o `jumpToTab` contam com isso.
-2. **Folha é uma dobra:** o `<details>` continua no HTML. `sheetHtml` monta o recheio com `data-sheet` e `bindSheet` liga (01). No celular em pé, o CSS
-   põe o recheio fixo embaixo e `bindSheet` o registra como janela; deitado e na tela larga, é a dobra de sempre.
-3. **Fecha com:** toque na alça, arrasto da alça para baixo (mais de 72 px), Esc ou toque fora. O foco volta para quem abriu.
-4. **Estar aberta é da tela, não da partida:** fica numa variável (ADR 0007). O redesenho mantém a folha; cena nova, troca de aba e aparelho virado fecham.
-5. **Camadas:** com folha aberta, o `main` sobe para 72, acima do rodapé (70) e abaixo dos avisos (75) e das janelas (80).
-6. **Antes de o mundo chegar,** o que está dentro da folha espera como o resto da tela (`holdTapsUntilWorldArrives`, 10); só fechar funciona.
+1. **Casca (`100dvh` em retrato móvel):** em `(max-width: 640px) and (orientation: portrait)`, `body` monta `header`, `main` e `MOB_DOCK` em coluna com `min-height: 100dvh`. `--uvp-dock-h` reserva o rodapé e `--uvp-sheet-max` limita a altura da folha. Quem rola continua sendo a página (`window`), e em paisagem o cabeçalho rola junto.
+2. **Folha é uma dobra interna:** o `<details>` continua no HTML dentro do respetivo `#tab-*`. `sheetHtml` monta o recheio com `data-sheet` e `data-no-fold="1"` (sem `.card`, protegido contra `foldTab`/`groupWorldTab`) e `bindSheet` liga (01). Só ativa no retrato móvel; deitado (mesmo até 640 px) e na tela larga, continua a dobra de sempre.
+3. **Animação da aba e abertura:** `_afterTabTransform` espera a animação `transform` (`0,28 s`, `uvpTabReveal`) da aba terminar antes de abrir a folha com `openDialog`, evitando que `position: fixed` fique preso no containing block da aba.
+4. **Fecha com:** toque na alça, arrasto da alça para baixo (mais de 72 px; arrasto curto devolve com suavidade), Esc ou toque fora. O foco volta para quem abriu.
+5. **Estar aberta é da tela, não da partida:** fica numa variável de tela (ADR 0007). No redesenho da aba, a entrada antiga desconectada é limpa e a folha é reconstruída; cena nova, troca de aba e aparelho virado fecham.
+6. **Camadas:** com folha aberta, `main` e `.uvp-sheet` sobem para `z-index: 76`, acima do `MOB_DOCK` (`70`) e dos avisos (`#toast-box`, `75`), e abaixo das janelas (`#modal-overlay`, `80`).
+7. **Antes de o mundo chegar,** `[data-sheet]` fica fora da isenção de `holdTapsUntilWorldArrives` (10): o que está dentro da folha espera o mundo como o resto da tela; só fechar funciona.
 
 ## Como usar numa tela nova
 
-`<details id="x"><summary id="x-abrir">…</summary>${sheetHtml('x', 'Título', corpo)}</details>` e, depois de desenhar, `bindSheet(el, aberta => { … })`.
+`<details id="x" data-no-fold="1"><summary id="x-abrir">…</summary>${sheetHtml('x', 'Título', corpo)}</details>` e, depois de desenhar, `bindSheet(el, aberta => { … })`.
 
 ## Testes
 
-`scripts/test-tela-unica.mjs` (TU-01 a TU-06). Imagens: `production/qa/evidence/2027-01-01-tela-unica-ui-1/`.
+`scripts/test-tela-unica.mjs` (TU-01 a TU-07). Imagens: `production/qa/evidence/`.

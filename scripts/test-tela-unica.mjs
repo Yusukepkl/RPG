@@ -45,7 +45,7 @@ try {
   await page.eval(`${ARCS_DRIVER}; H.start('tela-unica', { crew: ['combatente', 'navegador', 'medico'] }); H.scene(); H.scene(); renderAll(); jumpToTab('jogar'); 1`);
   await pause(500);
 
-  await t('TU-01 abre por cima do rodapé, cabe na tela e a página não cresce; partida e save ficam iguais', async () => {
+  await t('TU-01 abre por cima do rodapé e dos avisos, cabe na tela e a página não cresce; partida e save ficam iguais', async () => {
     const snap = () => page.eval(`JSON.stringify(state) + JSON.stringify({ ...localStorage })`);
     const before = await snap();
     const shut = await look();
@@ -54,6 +54,21 @@ try {
     assert.equal(o.page, shut.page, 'a folha não empurra a página');
     assert.equal(o.focus, 'uvp-sheet-grip', 'o foco começa na alça');
     assert.equal(await page.eval(`Boolean(document.elementFromPoint(innerWidth / 2, innerHeight - 20).closest('.uvp-sheet'))`), true, 'o rodapé fica por baixo');
+    const layers = await page.eval(`(() => {
+      const f = document.getElementById('jogar-mais');
+      const s = f.querySelector('[data-sheet]');
+      const p = f.querySelector('.uvp-sheet-panel');
+      return {
+        mainZ: Number(getComputedStyle(document.querySelector('main')).zIndex) || 0,
+        dockZ: Number(getComputedStyle(document.getElementById('mob-thumb-bar')).zIndex) || 0,
+        toastZ: Number(getComputedStyle(document.getElementById('toast-box')).zIndex) || 0,
+        noFold: f.dataset.noFold === '1' && s.dataset.noFold === '1' && p.dataset.noFold === '1',
+        hasCard: f.classList.contains('card') || s.classList.contains('card') || p.classList.contains('card')
+      };
+    })()`);
+    assert.ok(layers.mainZ > layers.dockZ && layers.mainZ > layers.toastZ, 'folha aberta acima do rodapé e dos avisos: ' + JSON.stringify(layers));
+    assert.equal(layers.noFold, true, 'folha marcada com data-no-fold');
+    assert.equal(layers.hasCard, false, 'folha não usa .card');
     await page.press('Escape', 'Escape', 27);
     const end = await closed('Esc fecha');
     assert.deepEqual([end.focus, end.y], ['jogar-mais-abrir', o.y], 'foco e rolagem voltam');
@@ -63,7 +78,7 @@ try {
   await t('TU-02 toque fora, toque na alça e arrasto para baixo fecham; arrasto curto devolve a folha', async () => {
     await openSheet(); await tap(195, 15); await closed('toque fora');
     await openSheet(); await page.eval(`document.querySelector('.uvp-sheet-grip').click()`); await closed('toque na alça');
-    await openSheet(); await drag(40); await pause(150);
+    await openSheet(); await drag(40); await pause(220);
     assert.equal((await look()).open, true, 'arrasto curto não fecha');
     await drag(160); await closed('arrasto longo');
   });
@@ -81,11 +96,11 @@ try {
     await openSheet(); await page.size(844, 390, true); await closed('aparelho virado');
   });
 
-  await t('TU-04 deitado e na tela larga continua dobra no lugar, sem alça e sem janela', async () => {
-    for (const [w, h] of [[844, 390], [1440, 900]]) {
+  await t('TU-04 deitado (mesmo até 640 px) e na tela larga continua dobra no lugar, sem alça e sem janela', async () => {
+    for (const [w, h] of [[640, 360], [844, 390], [1440, 900]]) {
       await page.size(w, h, w < 1000);
       await page.eval(`(document.getElementById('jogar-mais').open = true, 1)`); await pause(200);
-      assert.deepEqual(await page.eval(`[_uvpDialogs.length, getComputedStyle(document.querySelector('.uvp-sheet')).position, getComputedStyle(document.querySelector('.uvp-sheet-head')).display]`), [0, 'static', 'none'], w + 'px');
+      assert.deepEqual(await page.eval(`[_uvpDialogs.length, getComputedStyle(document.querySelector('.uvp-sheet')).position, getComputedStyle(document.querySelector('.uvp-sheet-head')).display]`), [0, 'static', 'none'], w + 'x' + h);
       await page.eval(`(document.getElementById('jogar-mais').open = false, 1)`); await pause(100);
     }
   });
@@ -103,6 +118,18 @@ try {
     const boot = fs.readFileSync('public/js/10-app-bootstrap.js', 'utf8');
     assert.match(boot, /\[aria-modal="true"\]:not\(\[data-sheet\]\)/);
     assert.match(boot, /\.uvp-sheet-head/);
+  });
+
+  await t('TU-07 abrir logo após trocar de aba espera a animação transform (0,28 s) e fixa na viewport', async () => {
+    await page.size(390, 844, true);
+    await page.eval(`(jumpToTab('mundo'), 1)`); await pause(100);
+    await page.eval(`(jumpToTab('jogar'), document.getElementById('jogar-mais-abrir').click(), 1)`);
+    await pause(450);
+    const o = await look();
+    assert.deepEqual([o.open, o.dialogs], [true, 1], 'abriu depois da animação da aba');
+    assert.ok(o.top >= 40 && Math.round(o.bottom) === o.high, 'fixada na viewport: ' + JSON.stringify(o));
+    await page.press('Escape', 'Escape', 27);
+    await closed('Esc fecha após abertura pós-animação');
   });
   assert.deepEqual(page.exceptions, [], 'nenhum erro na página');
 } finally { await close(); }
