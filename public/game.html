@@ -37,7 +37,6 @@ if (typeof document !== 'undefined' && document.addEventListener) {
   --uvp-muted: #9FB3C8;        /* rótulos e apoio */
   --uvp-tide: #3AA3A8;         /* Maré — mundo, navegação, risco baixo */
   --uvp-blood: #C2453A;        /* Sangue — perigo (fundos e ícones) */
-  --uvp-blood: #C2453A;        /* Sangue — perigo (fundos e ícones) */
   --uvp-blood-text: #E0705F;   /* Sangue como texto sobre fundo escuro */
   --uvp-ember: #3A1A14;        /* Brasa — fundo de combate e do Inferno */
   --uvp-ink: #2A1D0E;          /* tinta sobre pergaminho (cartaz, jornal) */
@@ -477,17 +476,15 @@ html body.uvp-left-handed #adb50-top-btn { left: 18px; right: auto; }
 .uvp-colorblind :is([class^="bg-rose-"], [class*=" bg-rose-"])[class*="/"]:not(.bg-rose-400):not(.bg-rose-500) { background-color: rgba(240, 138, 60, 0.24); }
 
 @media (max-width: 768px) {
-  .uvp-touch-target, button.uvp-btn { min-height: 44px; min-width: 44px; }
+  button.uvp-btn { min-height: 44px; min-width: 44px; }
 }
 
 /* === /UVP_BLOCK06_A11Y_CSS === */
 /* === UVP_BLOCK07_DESIGN_CSS === */
 :root {
-  --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
   --radius-pill: 9999px;
-  --uvp-hairline-brass: rgba(212, 162, 76, 0.28);
 }
 /* B07-I010: Scrollbar fina unificada */
 .scroll-thin { scrollbar-width: thin; scrollbar-color: var(--uvp-brass) #0f172a; }
@@ -496,12 +493,7 @@ html body.uvp-left-handed #adb50-top-btn { left: 18px; right: auto; }
 .scroll-thin::-webkit-scrollbar-thumb { background: var(--uvp-brass); border-radius: var(--radius-pill); }
 /* B07-I028 / B07-I034: Vinheta cinematográfica e sombra interna sutil */
 .cine-reading-mode { box-shadow: inset 0 0 90px rgba(0, 0, 0, 0.55); }
-
-/* B07-I044: Tooltip CSS leve */
-[data-uvp-tip] { position: relative; }
-[data-uvp-tip]:hover::after { content: attr(data-uvp-tip); position: absolute; bottom: 115%; left: 50%; transform: translateX(-50%); background: #0a0d14; color: #e2e8f0; border: 1px solid var(--uvp-hairline-brass); border-radius: var(--radius-sm); padding: 0.2rem 0.45rem; font-size: 0.75rem; white-space: nowrap; z-index: 60; pointer-events: none; }
-/* B07-I047 / B07-I049: details/summary e foco */
-
+/* B07-I049: foco visível em summary e SVG interativo */
 summary:focus-visible, svg [tabindex]:focus-visible { outline: 2px solid var(--uvp-brass); outline-offset: 2px; }
 /* === /UVP_BLOCK07_DESIGN_CSS === */
 /* === UVP_BLOCK08_MOBILE_CSS === */
@@ -510,9 +502,9 @@ html, body { max-width: 100vw; overflow-x: clip; }
 /* Item de grade pode encolher: um texto cortado com reticências não alarga mais o cartão para fora da tela. */
 .grid > * { min-width: 0; }
 select { max-width: 100%; }
-/* B08-I009: Overscroll contain em modais/drawers */
-.uvp-modal, .uvp-drawer, [role="dialog"] { overscroll-behavior: contain; }
-/* B08-I008 / B08-I026 / B08-I039: Bottom sheet e leitura mobile */
+/* B08-I009: Overscroll contain em diálogos */
+[role="dialog"] { overscroll-behavior: contain; }
+/* B08-I026: leitura mobile */
 @media (max-width: 640px) {
   .prose-narrative { font-size: 0.9375rem; }
 }
@@ -1174,26 +1166,31 @@ html body.mob-thumb-on { padding-bottom: var(--uvp-dock-h); }
 /* Casca do celular em pé: cabeçalho, conteúdo e rodapé cabem em 100dvh; quem rola continua sendo a página. */
 html body { --uvp-dock-h: calc(84px + env(safe-area-inset-bottom, 0px)); --uvp-sheet-max: calc(100dvh - 4rem - env(safe-area-inset-top, 0px)); }
 .uvp-sheet-head { display: none; }
-@media (max-width: 640px) {
-  html body.min-h-screen { min-height: 100dvh; }
-  /* A folha aberta sobe por cima do rodapé (70) e fica abaixo dos avisos (75) e das janelas (80). */
-  body:has(.tab-panel:not(.hidden) details[open] > .uvp-sheet) main { z-index: 72; }
-  html:has(.tab-panel:not(.hidden) details[open] > .uvp-sheet) { overflow: hidden; }
-  .uvp-sheet { position: fixed; inset: 0; display: flex; align-items: flex-end; background: rgba(0, 0, 0, 0.65); }
-  .uvp-sheet-panel { display: flex; flex-direction: column; width: 100%; max-height: var(--uvp-sheet-max); border-radius: 24px 24px 0 0; background: var(--cv-deep); box-shadow: 0 -2px 0 var(--cv-line); animation: uvpSheetUp 0.24s cubic-bezier(0.22, 1, 0.36, 1); }
+@media (max-width: 640px) and (orientation: portrait) {
+  html body, html body.min-h-screen { display: flex; flex-direction: column; min-height: 100dvh; }
+  html body > header.app-header { flex-shrink: 0; }
+  html body > main { flex: 1 0 auto; width: 100%; }
+  /* A folha aberta vive dentro do #tab-* e sobe acima do rodapé (70) e dos avisos (75), abaixo das janelas (80). */
+  body:has(.tab-panel:not(.hidden) details[open] > .uvp-sheet:not([data-sheet-pending])) main { z-index: 76; }
+  html:has(.tab-panel:not(.hidden) details[open] > .uvp-sheet:not([data-sheet-pending])) { overflow: hidden; }
+  .uvp-sheet[data-sheet-pending] { visibility: hidden; pointer-events: none; }
+  .uvp-sheet { position: fixed; inset: 0; z-index: 76; display: flex; align-items: flex-end; background: rgba(4, 14, 24, 0.72); backdrop-filter: blur(2px); }
+  .uvp-sheet-panel { display: flex; flex-direction: column; width: 100%; max-height: var(--uvp-sheet-max); border-radius: 24px 24px 0 0; background: var(--cv-deep); border-top: 1px solid var(--cv-line); box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.55); animation: uvpSheetUp 0.24s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
   .uvp-sheet[data-kept] > .uvp-sheet-panel { animation: none; }
-  .uvp-sheet-head { display: block; flex-shrink: 0; padding: 0 1rem 0.5rem; }
-  .uvp-sheet-grip { display: flex; align-items: center; justify-content: center; width: 100%; height: 2.75rem; border: 0; background: transparent; touch-action: none; }
+  .uvp-sheet-panel[data-sheet-snap] { transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1); }
+  .uvp-sheet-head { display: flex; flex-direction: column; flex-shrink: 0; padding: 0 1rem 0.625rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .uvp-sheet-grip { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.75rem; border: 0; background: transparent; touch-action: none; cursor: grab; }
   .uvp-sheet-grip::before { content: ''; width: 3rem; height: 0.3125rem; border-radius: 999px; background: var(--cv-muted); }
   .uvp-sheet-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.25rem; color: var(--cv-text); }
-  .uvp-sheet-body { overflow-y: auto; overscroll-behavior: contain; padding: 0 1rem calc(1rem + env(safe-area-inset-bottom, 0px)); }
+  .uvp-sheet-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0.75rem 1rem calc(1.25rem + env(safe-area-inset-bottom, 0px)); }
 }
 @keyframes uvpSheetUp { from { transform: translateY(100%); } }
+@media (prefers-reduced-motion: reduce) { .uvp-sheet-panel { animation: none; transition: none; } }
 
 /* Janela (modal): no celular vira gaveta que sobe de baixo. */
 html body #modal-overlay > .card { border-radius: 24px; background: var(--cv-surface); }
 html body #modal-title { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-text); font-size: 1.25rem; }
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait) {
   html body #modal-overlay { align-items: flex-end; padding: 0; }
   html body #modal-overlay > .card { border-radius: 24px 24px 0 0; max-height: var(--uvp-sheet-max); padding-bottom: env(safe-area-inset-bottom, 0px); }
 }

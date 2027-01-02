@@ -28,8 +28,7 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
-- Tela única, parte 1 (UI-1): no celular em pé, "Mais desta cena" abre numa folha que sobe de baixo e fecha com a alça, Esc ou toque fora, sem
-  empurrar a página; cabeçalho, conteúdo e rodapé se medem pela altura real da tela (ADR 0044).
+- Tela única, parte 1 (UI-1): no celular em pé (`orientation: portrait`), casca em `100dvh` com scroll na página, folha única interna (`data-sheet`, `data-no-fold`, `z-index: 76` acima do rodapé e dos avisos, abertura após a animação `transform` de 0,28 s da aba) aplicada a "Mais desta cena" e limpeza de CSS legado (ADR 0044).
 - Zonas de alto risco (PR 417): 36 zonas perigosas das culturas, 9 pontos do Portal do Vazio, o Portal do Inferno e o Inferno têm contenção
   que cai e sobe com os dias, invasões que entram no histórico da ilha e criaturas da própria cultura, com rank até SSS (ADR 0042).
 - Regras próprias das culturas no motor (PR 417): alquimia de chama na chuva, voto de Nen quebrado, Bankai partida, Dials, Senjutsu, Domínios, Kidō,

@@ -1371,18 +1371,37 @@ function handleDialogKeys(ev) {
 }
 
 // --- Folha de baixo: no celular em pé, a dobra (<details>) marcada com data-sheet abre como janela que sobe ---
-const SHEET_SCREEN = typeof window !== 'undefined' && window.matchMedia ? window.matchMedia('(max-width: 640px)') : null;
+const SHEET_SCREEN = typeof window !== 'undefined' && window.matchMedia ? window.matchMedia('(max-width: 640px) and (orientation: portrait)') : null;
 function usesSheets() { return Boolean(SHEET_SCREEN && SHEET_SCREEN.matches); }
-function closeSheets() { _uvpDialogs.filter(d => d.el.dataset.sheet).forEach(d => closeDialog(d.el)); }
+function closeSheets() { _uvpDialogs.filter(d => d.el && d.el.dataset && d.el.dataset.sheet).forEach(d => closeDialog(d.el)); }
 // Virou o aparelho: folha e dobra são a mesma peça em telas diferentes; ela recomeça fechada.
 if (SHEET_SCREEN && SHEET_SCREEN.addEventListener) SHEET_SCREEN.addEventListener('change', () => {
   closeSheets();
   document.querySelectorAll('details[open] > [data-sheet]').forEach(el => { /** @type {HTMLDetailsElement} */ (el.parentElement).open = false; });
 });
 
-/** O recheio da folha: alça e título só aparecem no celular em pé; fora dele sobra a dobra de sempre. */
+/** Só abre a folha depois da animação transform (0,28 s) da aba, para position:fixed não ficar preso nela. */
+function _afterTabTransform(el, run) {
+  const tab = el && el.closest ? el.closest('.tab-panel') : null;
+  const running = tab && typeof tab.getAnimations === 'function'
+    ? tab.getAnimations().filter(a => a.playState === 'running')
+    : [];
+  if (!running.length) { run(); return; }
+  el.setAttribute('data-sheet-pending', '1');
+  let done = false;
+  const finish = () => {
+    if (done) return;
+    done = true;
+    el.removeAttribute('data-sheet-pending');
+    run();
+  };
+  Promise.allSettled(running.map(a => a.finished)).then(finish);
+  setTimeout(finish, 320);
+}
+
+/** O recheio da folha: usa data-sheet e data-no-fold (nunca .card); alça e título só aparecem no celular em pé. */
 function sheetHtml(id, title, body) {
-  return `<div class="uvp-sheet" data-sheet="${id}"><div class="uvp-sheet-panel">
+  return `<div class="uvp-sheet" data-sheet="${esc(id)}" data-no-fold="1"><div class="uvp-sheet-panel" data-no-fold="1">
     <div class="uvp-sheet-head"><button type="button" class="uvp-sheet-grip" aria-label="Fechar"></button><h2 class="uvp-sheet-title">${esc(title)}</h2></div>
     <div class="uvp-sheet-body space-y-4 pt-3">${body}</div>
   </div></div>`;
@@ -1397,32 +1416,59 @@ function bindSheet(fold, onToggle) {
   const el = /** @type {HTMLElement} */ (fold.querySelector('[data-sheet]'));
   if (!el) return;
   const panel = /** @type {HTMLElement} */ (el.firstElementChild);
-  const opts = { label: panel.querySelector('.uvp-sheet-title').textContent, hide: () => { fold.open = false; onToggle(false); } };
-  // O redesenho trocou a folha aberta por esta: a janela continua a mesma, sem subir de novo nem tirar o foco do lugar.
-  const kept = _uvpDialogs.findIndex(d => d.el.dataset.sheet === el.dataset.sheet && d.el !== el);
-  if (kept >= 0 && fold.open) {
+  const titleEl = panel.querySelector('.uvp-sheet-title');
+  const opts = { label: titleEl ? titleEl.textContent : 'Detalhes', hide: () => { fold.open = false; onToggle(false); } };
+  // Redesenho da aba: remove a folha antiga desconectada e reconstrói a nova se continuar aberta no retrato.
+  const kept = _uvpDialogs.findIndex(d => d.el && d.el.dataset && d.el.dataset.sheet === el.dataset.sheet && d.el !== el);
+  if (kept >= 0 && fold.open && usesSheets()) {
     _uvpDialogs[kept].el = el;
     el.dataset.kept = '1';
     openDialog(el, { ...opts, focus: null });
-  } else if (kept >= 0) _uvpDialogs.splice(kept, 1);
+  } else if (kept >= 0) {
+    _uvpDialogs.splice(kept, 1);
+  }
   fold.addEventListener('toggle', () => {
     onToggle(fold.open);
-    if (!fold.open) closeDialog(el);
-    else if (usesSheets() && el.isConnected && !_uvpDialogs.some(d => d.el === el)) openDialog(el, opts);
+    if (!fold.open) {
+      el.removeAttribute('data-sheet-pending');
+      closeDialog(el);
+    } else if (usesSheets() && el.isConnected && !_uvpDialogs.some(d => d.el === el)) {
+      _afterTabTransform(el, () => {
+        if (fold.open && usesSheets() && el.isConnected && !_uvpDialogs.some(d => d.el === el)) openDialog(el, opts);
+      });
+    }
   });
-  // Alça: um toque fecha; arrastar para baixo também. Soltar no meio do caminho devolve a folha ao lugar.
+  // Alça: um toque fecha; arrastar para baixo (> 72 px) também. Arrasto curto devolve a folha com suavidade.
   let from = null;
   let moved = 0;
   const grip = /** @type {HTMLElement} */ (panel.querySelector('.uvp-sheet-grip'));
-  const release = () => { from = null; panel.style.transform = ''; };
-  grip.addEventListener('pointerdown', (e) => { from = e.clientY; moved = 0; grip.setPointerCapture(e.pointerId); });
+  const release = (snap) => {
+    from = null;
+    if (snap) {
+      panel.setAttribute('data-sheet-snap', '1');
+      setTimeout(() => panel.removeAttribute('data-sheet-snap'), 200);
+    } else {
+      panel.removeAttribute('data-sheet-snap');
+    }
+    panel.style.transform = '';
+  };
+  grip.addEventListener('pointerdown', (e) => {
+    from = e.clientY;
+    moved = 0;
+    panel.removeAttribute('data-sheet-snap');
+    if (grip.setPointerCapture) grip.setPointerCapture(e.pointerId);
+  });
   grip.addEventListener('pointermove', (e) => {
     if (from === null) return;
     moved = Math.max(0, e.clientY - from);
     panel.style.transform = `translateY(${moved}px)`;
   });
-  grip.addEventListener('pointerup', () => { release(); if (moved > 72) closeDialog(el); });
-  grip.addEventListener('pointercancel', () => { moved = 0; release(); });
+  grip.addEventListener('pointerup', () => {
+    const closeNow = moved > 72;
+    release(!closeNow && moved > 0);
+    if (closeNow) closeDialog(el);
+  });
+  grip.addEventListener('pointercancel', () => { moved = 0; release(true); });
   grip.addEventListener('click', () => { if (moved < 8) closeDialog(el); moved = 0; });
 }
 
