@@ -17702,5 +17702,93 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/ilhas/vila-da-calmaria-sagrada.webp"
+  },
+  {
+    "id": "LOC-001",
+    "nome": "Ilha de Sal-Frio",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/ilha-de-sal-frio-loc-001.webp"
+  },
+  {
+    "id": "LOC-003",
+    "nome": "Arquipélago de Névoa-Tinta",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/arquipelago-de-nevoa-tinta-loc-003.webp"
+  },
+  {
+    "id": "LOC-004",
+    "nome": "Cidadela da Forja Salgada",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cidadela-da-forja-salgada-loc-004.webp"
+  },
+  {
+    "id": "LOC-005",
+    "nome": "Escarpa das Três Bibliotecas",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/escarpa-das-tres-bibliotecas-loc-005.webp"
+  },
+  {
+    "id": "LOC-006",
+    "nome": "Atol de Cinza-Branca",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/atol-de-cinza-branca-loc-006.webp"
+  },
+  {
+    "id": "LOC-007",
+    "nome": "Cidadela da Fenda Rubra",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/cidadela-da-fenda-rubra-loc-007.webp"
+  },
+  {
+    "id": "LOC-008",
+    "nome": "Refúgio de Raiz-Dura",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/refugio-de-raiz-dura-loc-008.webp"
+  },
+  {
+    "id": "LOC-009",
+    "nome": "Nuvem-de-Âmbar",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/nuvem-de-ambar-loc-009.webp"
+  },
+  {
+    "id": "LOC-010",
+    "nome": "Bastilha de Escória",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/bastilha-de-escoria-loc-010.webp"
+  },
+  {
+    "id": "LOC-011",
+    "nome": "Oásis de Marfim",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/oasis-de-marfim-loc-011.webp"
+  },
+  {
+    "id": "LOC-012",
+    "nome": "Baía dos Cascos Mortos",
+    "tipo": "ilha",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/ilhas/baia-dos-cascos-mortos-loc-012.webp"
   }
 ]

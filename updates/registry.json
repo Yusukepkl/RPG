@@ -18,8 +18,8 @@
       "size": 566743
     },
     "public/js/03-rules-authority.js": {
-      "sha256": "a24c4e26bcb03e8c13dd0c271ad8d4f36b90ba48970970e892497719a023b788",
-      "size": 91741
+      "sha256": "4a6e7b20a248c15a90526c77c18ad20fcbe87d9e79f95fa391952f2618f6207a",
+      "size": 91967
     },
     "public/js/04-core-engines.js": {
       "sha256": "bd1004ec4129c5b05eb1e1078f15f7499192a0347ecffbea38e23dfadef227c7",
@@ -30,8 +30,8 @@
       "size": 11917
     },
     "public/js/06-voice-audio-engine.js": {
-      "sha256": "84726fe311ee78456f1796c0b9a0b5c2b12d5b87a1efb81c391dbb3f0d98115a",
-      "size": 87684
+      "sha256": "6fb825540596876052068cdbb7b9a37f1ee719f1dd9a62271a2ff7ebb0288dc1",
+      "size": 98245
     },
     "public/js/07-narrative-engine.js": {
       "sha256": "e8331b632779eb627ddd6c2a6f6689a030d40169f73d1a735a697b97ff6d6847",
@@ -46,8 +46,8 @@
       "size": 198966
     },
     "public/js/10-app-bootstrap.js": {
-      "sha256": "b40b80c071f4588ad2d1a14a09a58345c442491784da89e13803b03cb4a6eabe",
-      "size": 8611
+      "sha256": "a181643c28ba493f93928dbdc2055462482490e53cdd5fb66f0116e00d1619b9",
+      "size": 8623
     },
     "public/js/11-expansion-engines-v6.js": {
       "sha256": "8d71968f437a7c7cab327d38ca419c9d384705d973c967e18e5da9924fdf6dfd",

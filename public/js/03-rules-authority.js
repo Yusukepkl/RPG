@@ -1275,6 +1275,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   UVP.actions.register('ui:toggleEcon', flipPref('econ', window.UVP_A11Y.setEconMode));
   UVP.actions.register('ui:toggleGmMode', () => { window.UVP_A11Y.setMasterMode(!window.UVP_STORE.loadPrefs().gmMode); renderAll(); return done(); });
   UVP.actions.register('ui:toggleSound', () => done({ on: window.UVP_AUDIO.toggleMute() }));
+  UVP.actions.register('ui:toggleMusic', () => done({ musicOn: window.UVP_AUDIO.toggleMusicMute() }));
   // O volume vem como "barramento:passo", por exemplo "ambience:-1".
   UVP.actions.register('ui:volume', (v) => {
     const [bus, step] = String(v || '').split(':');
@@ -1332,8 +1333,8 @@ function run10SceneAuditBattery(reason = 'manual') {
             btn('Espaço para dislexia', 'ui:toggleDyslexia', '', prefs.dyslexiaFont) + btn('Cores para daltonismo', 'ui:toggleColorblind', '', prefs.colorblind),
             btn('Canhoto', 'ui:setHand', 'left', prefs.handedness === 'left') + btn('Destro', 'ui:setHand', 'right', prefs.handedness !== 'left') + btn('Modo econômico', 'ui:toggleEcon', '', prefs.econ))}
           ${group('Som',
-            btn(snd.on ? 'Som ligado' : 'Som desligado', 'ui:toggleSound', '', snd.on) + '<span class="self-center text-[11px] text-slate-400">Alt+M</span>',
-            volume('Geral', 'master'), volume('Voz', 'voice'), volume('Ambiente', 'ambience'), volume('Efeitos', 'effects'))}
+            btn(snd.on ? 'Som ligado' : 'Som desligado', 'ui:toggleSound', '', snd.on) + btn(snd.musicOn ? 'Música ligada' : 'Música desligada', 'ui:toggleMusic', '', snd.musicOn) + '<span class="self-center text-[11px] text-slate-400">Alt+M</span>',
+            volume('Geral', 'master'), volume('Voz', 'voice'), volume('Música', 'music'), volume('Ambiente', 'ambience'), volume('Efeitos', 'effects'))}
           ${group('Modo mestre',
             btn(prefs.gmMode ? 'Modo mestre ligado' : 'Modo mestre desligado', 'ui:toggleGmMode', '', prefs.gmMode) + (prefs.gmMode ? btn('Exportar diagnóstico', 'diag:exportTxt') : ''),
             '<span class="self-center text-[11px] text-slate-400">Mostra a Mesa Mestre, o Banco, as Regras e os comandos que mexem no mundo por fora da história. Conta segredos do jogo.</span>')}

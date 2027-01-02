@@ -339,7 +339,7 @@ await t('SND-04 o jogo inteiro usa um contexto de áudio só', () => {
 await t('SND-05 som ligado por padrão a 60%, volumes guardados e dentro do limite', () => {
   const sb = boot();
   const r = run(sb, `(() => { const first = UVP_AUDIO.getSettings(); UVP.actions.dispatch('ui:volume', 'ambience:-1'); const amb = UVP_AUDIO.getSettings().ambience; const top = UVP_AUDIO.setMasterVolume(9); const bad = UVP_AUDIO.setBusVolume('nada', 1); UVP_STORE.savePrefs({ sound: { on: 'x', master: 'lixo' } }); return { first, amb, top, bad, junk: UVP_AUDIO.getSettings() }; })()`);
-  assert.deepEqual(r.first, { on: true, master: 0.6, voice: 1, ambience: 1, effects: 1 });
+  assert.deepEqual(r.first, { on: true, master: 0.6, voice: 1, music: 1, musicOn: true, ambience: 1, effects: 1 });
   assert.ok(Math.abs(r.amb - 0.9) < 1e-9);
   assert.equal(r.top, 1);
   assert.equal(r.bad, null);

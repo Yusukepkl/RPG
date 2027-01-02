@@ -22,24 +22,24 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
   hashChainedLedgerEvents: true
 });
 
-// === UVP_AUDIO (som do jogo: um contexto só, voz, ambiente e efeitos · docs/audio/trilha-e-efeitos-sonoros.md) ===
+// === UVP_AUDIO (som do jogo: um contexto só, voz, música procedural, ambiente e efeitos · docs/audio/trilha-e-efeitos-sonoros.md) ===
 // O áudio só escuta o barramento e lê o estado; nunca escreve nele. As escolhas do jogador ficam no
-// aparelho (UVP_STORE), não no save. Ambiente e efeitos são sintetizados aqui (ruído filtrado e batidas
-// curtas): o repositório não traz arquivo de som, então ainda não existe barramento de música.
+// aparelho (UVP_STORE), não no save. Ambiente, efeitos e música ambiental náutica são sintetizados
+// localmente via Web Audio API (zero MP3s pesados, limpeza determinística de nós).
 (function initUvpAudio() {
   'use strict';
   if (typeof window === 'undefined' || !window.UVP || window.UVP_AUDIO) return;
   const UVP = window.UVP;
 
-  const BUSES = Object.freeze(['voice', 'ambience', 'effects']);
+  const BUSES = Object.freeze(['voice', 'music', 'ambience', 'effects']);
   const CHANNELS = Object.freeze(['ondas', 'vento', 'chuva', 'madeira', 'porto']);
   /** Som ligado para quem nunca escolheu (decisão do Jhon, 2026-12-20). */
-  const DEFAULTS = Object.freeze({ on: true, master: 0.6, voice: 1, ambience: 1, effects: 1 });
+  const DEFAULTS = Object.freeze({ on: true, master: 0.6, voice: 1, music: 1, musicOn: true, ambience: 1, effects: 1 });
   const TUNING = Object.freeze({
     /** Nível alvo de cada barramento, em dB (guia de áudio, seção 3). */
-    busDb: Object.freeze({ voice: 0, ambience: -18, effects: -10 }),
+    busDb: Object.freeze({ voice: 0, music: -14, ambience: -18, effects: -10 }),
     /** Quanto cada barramento abaixa enquanto alguém fala. */
-    duckDb: Object.freeze({ voice: 0, ambience: -6, effects: -3 }),
+    duckDb: Object.freeze({ voice: 0, music: -9, ambience: -6, effects: -3 }),
     duckReturnMs: 600, crossfadeMs: 2000, accentSec: Object.freeze([20, 60]), effectGapMs: 1500, volumeStep: 0.1,
     dayFilterHz: 8500, nightFilterHz: 1400
   });
@@ -139,11 +139,55 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
     GEAR_FORGED: 'bigorna', CRAFT_RECIPE_DONE: 'bigorna', GEAR_REPAIRED: 'bigorna', COMBAT_TURN_RESOLVED: 'golpe_seco',
     POWER_STAGE_UP: 'selo_cera', CREW_RECRUITED: 'selo_cera', CREW_MEMBER_CAPTURED: 'corrente', CATASTROPHE_TRIGGERED: 'sino_boia'
   });
-  /** Eventos que podem mudar lugar, tempo ou hora: o ambiente é refeito. */
+  /** Eventos que podem mudar lugar, tempo, hora ou combate: ambiente e música são atualizados. */
   const SYNC_EVENTS = Object.freeze([
     'CAMPAIGN_STARTED', 'SAVE_RESTORED', 'SAVE_IMPORTED', 'SCENE_ADVANCED', 'WORLD_DAYS_ADVANCED', 'WEATHER_FRONT_CHANGED',
-    'ISLAND_CHANGED', 'VOYAGE_DEPARTED', 'VOYAGE_ARRIVED', 'WORLD_EVENT_PROPAGATED'
+    'ISLAND_CHANGED', 'VOYAGE_DEPARTED', 'VOYAGE_ARRIVED', 'WORLD_EVENT_PROPAGATED',
+    'COMBAT_ROUND_RESOLVED', 'COMBAT_TURN_RESOLVED', 'CAPTAIN_FLED', 'CAPTAIN_DEFEATED', 'FOE_FATE_DECIDED'
   ]);
+
+  // Perfis de música ambiental náutica procedural (acordes/pads sutis em Hz, sem MP3).
+  const musicProfile = (chords, stepMs, filterHz, wave = 'triangle', pulse = false) => Object.freeze({
+    chords: Object.freeze(chords.map(c => Object.freeze(c))), stepMs, filterHz, wave, pulse
+  });
+  const MUSIC_PROFILES = Object.freeze({
+    porto: musicProfile([[130.81, 164.81, 196.0, 246.94], [110.0, 164.81, 196.0, 261.63], [174.61, 220.0, 261.63, 329.63], [196.0, 246.94, 293.66, 329.63]], 4400, 1100, 'triangle', false),
+    mar_aberto: musicProfile([[146.83, 220.0, 261.63, 329.63], [196.0, 246.94, 293.66, 349.23], [130.81, 196.0, 246.94, 293.66], [146.83, 174.61, 220.0, 293.66]], 4000, 1300, 'triangle', false),
+    noite: musicProfile([[146.83, 174.61, 220.0, 261.63], [110.0, 164.81, 196.0, 246.94], [174.61, 220.0, 261.63, 329.63]], 5400, 760, 'sine', false),
+    tempestade: musicProfile([[130.81, 155.56, 196.0], [103.83, 155.56, 196.0, 246.94], [174.61, 207.65, 261.63], [196.0, 261.63, 293.66]], 3200, 920, 'triangle', true),
+    gelo: musicProfile([[164.81, 196.0, 246.94, 329.63], [130.81, 196.0, 246.94, 329.63], [123.47, 185.0, 220.0, 293.66]], 5000, 1450, 'sine', false),
+    forja: musicProfile([[146.83, 220.0, 293.66], [130.81, 196.0, 261.63], [116.54, 174.61, 220.0, 293.66], [110.0, 164.81, 220.0]], 3600, 1020, 'triangle', true),
+    floresta: musicProfile([[174.61, 220.0, 261.63, 369.99], [196.0, 246.94, 293.66, 329.63], [164.81, 196.0, 246.94, 293.66]], 4800, 1380, 'sine', false),
+    abismo: musicProfile([[110.0, 164.81, 196.0, 246.94], [87.31, 130.81, 164.81, 220.0], [146.83, 174.61, 220.0]], 5400, 660, 'sine', false),
+    inferno: musicProfile([[73.42, 110.0, 116.54], [65.41, 98.0, 103.83], [82.41, 110.0, 123.47]], 5800, 520, 'triangle', false),
+    combate: musicProfile([[146.83, 174.61, 220.0], [116.54, 174.61, 233.08], [130.81, 196.0, 261.63], [110.0, 164.81, 220.0]], 2200, 1400, 'triangle', true)
+  });
+
+  /** Estado musical para um bioma, clima, hora e situação de combate. Pura. */
+  function musicStateFor({ presetId = 'porto', combat = false, war = false, night = false, region = '' } = {}) {
+    if (combat) return 'combate';
+    if (region === 'Inferno' || region === 'Portal do Inferno' || presetId === 'inferno') return 'inferno';
+    if (presetId === 'tempestade') return 'tempestade';
+    if (war) return 'combate';
+    if (presetId === 'abismo' || presetId === 'subterraneo') return 'abismo';
+    if (presetId === 'gelo') return 'gelo';
+    if (presetId === 'forja') return 'forja';
+    if (presetId === 'floresta' || presetId === 'ceu') return 'floresta';
+    if (night || presetId === 'noite_porto') return 'noite';
+    if (presetId === 'mar_aberto' || presetId === 'mar_parado' || presetId === 'ventania' || presetId === 'chuva_conves') return 'mar_aberto';
+    return 'porto';
+  }
+
+  /** Perfil musical derivado do estado atual do jogo. Só lê, nunca escreve. */
+  function musicFor(s) {
+    const mix = mixFor(s || {});
+    const combatState = s && s.currentScene && s.currentScene.combatState;
+    const fight = s && s.enginesV6 && s.enginesV6.combat && s.enginesV6.combat.fight;
+    const combat = Boolean((combatState && combatState.active === true) || (fight && fight.active !== false && !fight.ended && fight.foeId));
+    const w = weatherViewFor(s || {});
+    const id = musicStateFor({ presetId: mix.id, combat, war: mix.war, night: mix.night, region: w.region });
+    return { id, combat, war: mix.war, night: mix.night, profile: MUSIC_PROFILES[id] };
+  }
 
   const dbToGain = (db) => Math.pow(10, db / 20);
   const unit = (v, fallback) => UVP.utils.clamp(Number.isFinite(Number(v)) ? Number(v) : fallback, 0, 1);
@@ -157,6 +201,9 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
   let accentIndex = 0;
   let listening = false;
   const lastPlayed = {};
+  const activeMusicVoices = new Set();
+  let musicTimer = null;
+  const musicState = { playing: false, paused: false, profileId: null, chordIndex: 0 };
 
   function getSettings() {
     const saved = window.UVP_STORE.loadPrefs().sound;
@@ -165,6 +212,8 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
       on: typeof s.on === 'boolean' ? s.on : DEFAULTS.on,
       master: unit(s.master ?? DEFAULTS.master, DEFAULTS.master),
       voice: unit(s.voice ?? DEFAULTS.voice, DEFAULTS.voice),
+      music: unit(s.music ?? DEFAULTS.music, DEFAULTS.music),
+      musicOn: typeof s.musicOn === 'boolean' ? s.musicOn : DEFAULTS.musicOn,
       ambience: unit(s.ambience ?? DEFAULTS.ambience, DEFAULTS.ambience),
       effects: unit(s.effects ?? DEFAULTS.effects, DEFAULTS.effects)
     };
@@ -172,7 +221,10 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
   /** Ganho final de cada barramento com as escolhas do jogador e a fala em curso. Pura sobre settings. */
   function gainsFor(settings, isDucking) {
     const out = { master: settings.on ? settings.master : 0 };
-    BUSES.forEach(b => { out[b] = settings[b] * dbToGain(TUNING.busDb[b] + (isDucking ? TUNING.duckDb[b] : 0)); });
+    BUSES.forEach(b => {
+      const enabled = b === 'music' ? (settings.musicOn !== false) : true;
+      out[b] = enabled ? settings[b] * dbToGain(TUNING.busDb[b] + (isDucking ? TUNING.duckDb[b] : 0)) : 0;
+    });
     return out;
   }
   function ramp(param, value, ms) {
@@ -216,6 +268,9 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
     master.connect(limiter); limiter.connect(ctx.destination);
     const buses = {};
     BUSES.forEach(b => { buses[b] = ctx.createGain(); buses[b].gain.value = 0; buses[b].connect(master); });
+    const musicFilter = ctx.createBiquadFilter();
+    musicFilter.type = 'lowpass'; musicFilter.frequency.value = MUSIC_PROFILES.porto.filterHz; musicFilter.Q.value = 0.7;
+    musicFilter.connect(buses.music);
     const tone = ctx.createBiquadFilter();
     tone.type = 'lowpass'; tone.frequency.value = TUNING.dayFilterHz;
     tone.connect(buses.ambience);
@@ -234,7 +289,132 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
       src.start(0, i * 0.9); lfo.start();
       channels[ch] = level;
     });
-    return { master, buses, tone, noise, channels };
+    return { master, buses, musicFilter, tone, noise, channels };
+  }
+
+  /** Desliga e desconecta uma voz musical com segurança (zero osciladores órfãos). */
+  function disposeMusicVoice(voice) {
+    if (!voice || voice.stopped) return;
+    voice.stopped = true;
+    voice.oscs.forEach(osc => {
+      osc.onended = null;
+      try { osc.stop(); } catch (_) {}
+      try { if (typeof osc.disconnect === 'function') osc.disconnect(); } catch (_) {}
+    });
+    try { if (voice.gain && typeof voice.gain.disconnect === 'function') voice.gain.disconnect(); } catch (_) {}
+    activeMusicVoices.delete(voice);
+  }
+
+  function clearMusicNodes() {
+    if (musicTimer !== null) {
+      clearTimeout(musicTimer);
+      musicTimer = null;
+    }
+    Array.from(activeMusicVoices).forEach(disposeMusicVoice);
+  }
+
+  function scheduleMusicChord() {
+    if (!graph || !ctx || ctx.state !== 'running' || !musicState.playing || musicState.paused) {
+      clearMusicNodes();
+      return;
+    }
+    const settings = getSettings();
+    if (!settings.on || !settings.musicOn) {
+      musicState.playing = false;
+      clearMusicNodes();
+      return;
+    }
+    const profile = MUSIC_PROFILES[musicState.profileId] || MUSIC_PROFILES.porto;
+    // Limpa vozes anteriores antes de abrir o próximo acorde (garante teto fixo de nós).
+    clearMusicNodes();
+    const chord = profile.chords[musicState.chordIndex % profile.chords.length];
+    const now = ctx.currentTime;
+    const durSec = profile.stepMs / 1000;
+    const env = ctx.createGain();
+    const peak = (profile.pulse ? 0.28 : 0.22) / Math.max(1, chord.length);
+    const attack = Math.min(0.6, durSec * 0.25);
+    const release = Math.min(0.7, durSec * 0.28);
+    env.gain.setValueAtTime(0.0001, now);
+    env.gain.linearRampToValueAtTime(peak, now + attack);
+    env.gain.setValueAtTime(peak * (profile.pulse ? 0.78 : 0.9), now + Math.max(attack, durSec - release));
+    env.gain.exponentialRampToValueAtTime(0.0001, now + durSec);
+    env.connect(graph.musicFilter);
+
+    const oscs = chord.map((hz, idx) => {
+      const osc = ctx.createOscillator();
+      osc.type = idx === 0 ? 'sine' : profile.wave;
+      // Leve abertura de cor (chorus sutil) sem depender de detune.
+      osc.frequency.setValueAtTime(hz * (idx % 2 === 0 ? 1 : 1.0015), now);
+      osc.connect(env);
+      osc.start(now);
+      osc.stop(now + durSec + 0.05);
+      return osc;
+    });
+    const voice = { oscs, gain: env, stopped: false };
+    activeMusicVoices.add(voice);
+    if (oscs[0]) oscs[0].onended = () => disposeMusicVoice(voice);
+
+    musicState.chordIndex = (musicState.chordIndex + 1) % profile.chords.length;
+    musicTimer = setTimeout(() => {
+      musicTimer = null;
+      scheduleMusicChord();
+    }, profile.stepMs);
+    if (musicTimer && typeof musicTimer.unref === 'function') musicTimer.unref();
+  }
+
+  /** Inicia ou troca o perfil da música ambiental procedural. */
+  function playMusic(profileId) {
+    const nextId = MUSIC_PROFILES[profileId] ? profileId : (musicState.profileId && MUSIC_PROFILES[musicState.profileId] ? musicState.profileId : musicFor(state).id);
+    const settings = getSettings();
+    musicState.paused = false;
+    if (!settings.on || !settings.musicOn) {
+      musicState.profileId = nextId;
+      musicState.playing = false;
+      clearMusicNodes();
+      return false;
+    }
+    if (!getContext()) {
+      musicState.profileId = nextId;
+      musicState.playing = false;
+      return false;
+    }
+    if (musicState.playing && musicState.profileId === nextId && activeMusicVoices.size > 0) return true;
+    clearMusicNodes();
+    musicState.profileId = nextId;
+    musicState.chordIndex = 0;
+    musicState.playing = true;
+    if (graph && graph.musicFilter) {
+      ramp(graph.musicFilter.frequency, MUSIC_PROFILES[nextId].filterHz, Math.min(TUNING.crossfadeMs, 1200));
+    }
+    if (ctx.state === 'running') scheduleMusicChord();
+    return true;
+  }
+
+  /** Pausa a música e libera imediatamente todos os osciladores e timers ativos. */
+  function pauseMusic() {
+    musicState.paused = true;
+    musicState.playing = false;
+    clearMusicNodes();
+    return true;
+  }
+
+  /** Para a música, limpa nós Web Audio e zera a posição do ciclo de acordes. */
+  function stopMusic() {
+    musicState.paused = false;
+    musicState.playing = false;
+    musicState.chordIndex = 0;
+    clearMusicNodes();
+    return true;
+  }
+
+  function getMusicState() {
+    return {
+      playing: musicState.playing,
+      paused: musicState.paused,
+      profileId: musicState.profileId,
+      chordIndex: musicState.chordIndex,
+      activeNodes: activeMusicVoices.size
+    };
   }
 
   /** O contexto único do jogo. Nulo quando o navegador não tem Web Audio. */
@@ -248,10 +428,18 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
     } catch (e) { say(e, 'contexto'); ctx = null; graph = null; }
     return ctx;
   }
-  /** Primeiro toque do jogador: o navegador libera o som e o ambiente começa. */
+  /** Primeiro toque do jogador (inclui Safari iOS): libera o som, ambiente e música procedural. */
   function unlock() {
     if (!getContext()) return false;
-    if (ctx.state === 'suspended') ctx.resume().catch(e => say(e, 'resume'));
+    if (ctx.state === 'suspended') {
+      const p = ctx.resume();
+      if (p && typeof p.then === 'function') {
+        p.then(() => {
+          applyGains(TUNING.crossfadeMs);
+          syncFromWorld();
+        }).catch(e => say(e, 'resume'));
+      }
+    }
     applyGains(TUNING.crossfadeMs);
     syncFromWorld();
     scheduleAccent();
@@ -268,9 +456,20 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
 
   function syncFromWorld() {
     current = mixFor(state);
+    const nextMusic = musicFor(state);
     if (graph) {
       CHANNELS.forEach(ch => ramp(graph.channels[ch].gain, current.channels[ch], TUNING.crossfadeMs));
       ramp(graph.tone.frequency, current.filterHz, TUNING.crossfadeMs);
+      const settings = getSettings();
+      if (settings.on && settings.musicOn && !musicState.paused && ctx && ctx.state === 'running') {
+        if (!musicState.playing || musicState.profileId !== nextMusic.id || activeMusicVoices.size === 0) {
+          playMusic(nextMusic.id);
+        }
+      } else {
+        musicState.profileId = nextMusic.id;
+      }
+    } else {
+      musicState.profileId = nextMusic.id;
     }
     return current;
   }
@@ -325,18 +524,28 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
     applyGains(80);
     return next;
   }
-  /** Liga ou desliga tudo, inclusive a voz que estiver falando. A escolha fica guardada. */
+  /** Liga ou desliga tudo, inclusive a voz e a música. A escolha fica guardada. */
   function setEnabled(on) {
     const next = saveSettings({ on: Boolean(on) });
-    if (!next.on) { stopVoice(); stopSceneAudioQueue(); }
+    if (!next.on) { stopVoice(); stopSceneAudioQueue(); stopMusic(); }
     else unlock();
     window.UVP_A11Y.announce(next.on ? 'Som ligado' : 'Som desligado');
     paintSoundButton();
     return next.on;
   }
+  /** Liga ou desliga apenas a música de fundo de forma independente. */
+  function setMusicEnabled(on) {
+    const next = saveSettings({ musicOn: Boolean(on) });
+    if (!next.musicOn) stopMusic();
+    else if (next.on && ctx && ctx.state === 'running' && !musicState.paused) playMusic(musicFor(state).id);
+    window.UVP_A11Y.announce(next.musicOn ? 'Música ligada' : 'Música desligada');
+    return next.musicOn;
+  }
   const toggleMute = () => setEnabled(!getSettings().on);
+  const toggleMusicMute = () => setMusicEnabled(!getSettings().musicOn);
   const setMasterVolume = (v) => saveSettings({ master: unit(v, DEFAULTS.master) }).master;
   const setBusVolume = (bus, v) => (BUSES.includes(bus) ? saveSettings({ [bus]: unit(v, 1) })[bus] : null);
+  const setMusicVolume = (v) => setBusVolume('music', v);
 
   function paintSoundButton() {
     const b = typeof document !== 'undefined' ? document.getElementById('btn-sound-top') : null;
@@ -356,10 +565,18 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
     document.addEventListener('keydown', (ev) => {
       if (ev.altKey && String(ev.key).toLowerCase() === 'm') { ev.preventDefault(); toggleMute(); window.UVP_HUB.renderUvpHub(); }
     });
-    // Fora da aba o som para e volta de onde estava.
+    // Fora da aba o som para (limpando nós de música) e volta de onde estava.
     document.addEventListener('visibilitychange', () => {
       if (!ctx) return;
-      (document.hidden ? ctx.suspend() : ctx.resume()).catch(e => say(e, 'visibilidade'));
+      if (document.hidden) {
+        clearMusicNodes();
+        ctx.suspend().catch(e => say(e, 'visibilidade'));
+      } else {
+        ctx.resume().then(() => {
+          const settings = getSettings();
+          if (settings.on && settings.musicOn && !musicState.paused) playMusic(musicFor(state).id);
+        }).catch(e => say(e, 'visibilidade'));
+      }
     });
     const top = document.getElementById('btn-sound-top');
     if (top) top.addEventListener('click', () => { toggleMute(); window.UVP_HUB.renderUvpHub(); });
@@ -368,9 +585,10 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
   }
 
   window.UVP_AUDIO = Object.freeze({
-    DEFAULTS, TUNING, PRESETS, EFFECTS, EVENT_EFFECT,
-    presetFor, mixFor, gainsFor, getSettings, getContext, unlock, voiceDestination, setDucking,
-    syncFromWorld, playEffect, toggleMute, setMasterVolume, setBusVolume, listen,
+    DEFAULTS, TUNING, PRESETS, EFFECTS, EVENT_EFFECT, MUSIC_PROFILES,
+    presetFor, mixFor, musicStateFor, musicFor, gainsFor, getSettings, getContext, unlock, voiceDestination, setDucking,
+    syncFromWorld, playEffect, playMusic, pauseMusic, stopMusic, getMusicState,
+    toggleMute, setEnabled, toggleMusicMute, setMusicEnabled, setMasterVolume, setBusVolume, setMusicVolume, listen,
     isDucking: () => ducking
   });
 })();
