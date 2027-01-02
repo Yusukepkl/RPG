@@ -116,7 +116,18 @@ function crewActsForScene(sceneNumber) {
 
 /** A mesma coisa numa frase, para a voz do narrador ('' se ninguém agiu). */
 function crewActionLine(sceneNumber) {
-  return crewActsForScene(sceneNumber).map(a => a.who + ': ' + a.action).join(' ');
+  const base = crewActsForScene(sceneNumber).map(a => a.who + ': ' + a.action).join(' ');
+  if (base) return base;
+  const side = Array.isArray(state && state.crew) && state.crew.length > 1 ? state.crew[(Math.abs(Number(sceneNumber) || 0) % (state.crew.length - 1)) + 1] : null;
+  if (side && typeof window !== 'undefined' && window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.crewClassLines === 'function') {
+    const lines = window.UVP_LORE_MOTOR.crewClassLines(side.classId || side.role || '', 'porto');
+    if (Array.isArray(lines) && lines.length) {
+      const picked = lines[Math.abs(Number(sceneNumber) || 0) % lines.length];
+      const text = typeof picked === 'string' ? picked : (picked && (picked.text || picked.line)) || '';
+      if (text) return `${side.name}: "${text}"`;
+    }
+  }
+  return '';
 }
 
 /**
@@ -1382,6 +1393,93 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Opções de Zonas de Alto Risco (Portal do Vazio, Zonas Perigosas e Portal do Inferno): contenção e combate contra brecha. */
+  function buildHighRiskZoneOptions(ctx) {
+    const { cap, sceneNumber } = ctx;
+    if (typeof window === 'undefined' || !window.UVP_HIGH_RISK_ZONES || !window.UVP_LIVING_WORLD) return [];
+    const curCode = state && state.currentIsland && (state.currentIsland.code || state.currentIsland);
+    if (!curCode) return [];
+    const zone = window.UVP_LIVING_WORLD.highRiskZone(curCode);
+    if (!zone) return [];
+    const out = [];
+    const cont = zone.containment || { level: 50, status: 'tensao' };
+    const inv = window.UVP_LIVING_WORLD.evaluateZoneInvasion(zone.code);
+    const kindName = zone.kind === 'portal_vazio' ? 'Portal do Vazio' : zone.kind === 'portal_inferno' ? 'Fenda Rubra' : 'Zona Perigosa';
+    if (cont.level < 95) {
+      out.push({
+        id: `opt-${sceneNumber}-zona-contencao`,
+        label: `Reforçar a contenção em ${zone.name} (${kindName})`,
+        rumo: kindName,
+        prioridade: `Contenção em ${cont.status}`,
+        risco: 'Fenda instável e exaustão do bando',
+        preco: 'Meio dia de vigília sob pressão',
+        outcome: `${cap} organiza o bando na borda de ${zone.name} para firmar os selos antes que a rachadura abra mais.`,
+        engineAction: { type: 'zone_containment', zoneCode: zone.code, delta: 12 }
+      });
+    }
+    if (cont.status !== 'estavel' || (inv && inv.triggered)) {
+      const threatName = (inv && inv.threat && inv.threat.name) || 'ameaça da fenda';
+      out.push({
+        id: `opt-${sceneNumber}-zona-brecha`,
+        label: `Enfrentar a brecha em ${zone.name}: ${threatName}`,
+        rumo: 'Invasão de Fenda',
+        prioridade: `Conter ${threatName} antes que avance`,
+        risco: 'Combate de alto risco',
+        preco: 'Sangue e fôlego',
+        outcome: `${cap} avança contra a brecha aberta em ${zone.name} antes que ${threatName} ganhe o cais.`,
+        engineAction: { type: 'zone_breach_fight', zoneCode: zone.code, threatName }
+      });
+    }
+    return out;
+  }
+
+  /** Opções táticas das mecânicas de cultura (Ondas 1 e 2: Semente Verde, Dial, Voto de Aura, Darkin, Bankai). */
+  function buildCultureMechanicOptions(ctx, fightOn) {
+    const { cap, sceneNumber } = ctx;
+    if (typeof window === 'undefined' || !window.UVP_POWER_ENGINE || typeof window.UVP_POWER_ENGINE.getCultureState !== 'function') return [];
+    const cs = window.UVP_POWER_ENGINE.getCultureState();
+    const sheet = window.UVP_POWER_ENGINE.getPowerSheet ? window.UVP_POWER_ENGINE.getPowerSheet() : null;
+    const aff = sheet && sheet.affinityId ? String(sheet.affinityId) : '';
+    const out = [];
+    if (cs && cs.ki && Number(cs.ki.greenSeeds) > 0 && (fightOn || (state.injuries && state.injuries.length))) {
+      out.push({
+        id: `opt-${sceneNumber}-cult-semente`,
+        label: `Mastigar uma Semente Verde (${cs.ki.greenSeeds} restante${cs.ki.greenSeeds === 1 ? '' : 's'})`,
+        rumo: 'Mecânica de Cultura',
+        prioridade: 'Recuperar o fôlego na hora',
+        risco: 'Estoque finito',
+        preco: '1 Semente Verde',
+        outcome: `${cap} tira uma semente verde do bolso, mastiga depressa e sente o fôlego voltar aos braços.`,
+        engineAction: { type: 'culture_mechanic', action: 'green_seed' }
+      });
+    }
+    if (fightOn && cs && cs.haki && cs.haki.dials && Number(cs.haki.dials.impacto) > 0) {
+      out.push({
+        id: `opt-${sceneNumber}-cult-dial`,
+        label: `Disparar Dial de Impacto (${cs.haki.dials.impacto} carga${cs.haki.dials.impacto === 1 ? '' : 's'})`,
+        rumo: 'Mecânica de Cultura',
+        prioridade: 'Devolver o golpe com recuo pesado',
+        risco: 'Recuo machuca o próprio pulso',
+        preco: '1 carga de Dial',
+        outcome: `${cap} encaixa a concha na palma e solta a pressão guardada de uma vez.`,
+        engineAction: { type: 'culture_mechanic', action: 'dial', dialType: 'impacto' }
+      });
+    }
+    if (fightOn && aff === 'nen' && cs && cs.nen && !cs.nen.vowBroken) {
+      out.push({
+        id: `opt-${sceneNumber}-cult-voto-nen`,
+        label: 'Forçar além do Voto de Aura para virar o combate',
+        rumo: 'Mecânica de Cultura',
+        prioridade: 'Romper a própria regra em aperto',
+        risco: 'Trava técnica severa depois do golpe',
+        preco: 'Quebra do voto de Aura',
+        outcome: `${cap} cruza a linha que prometeu não cruzar e paga o preço no mesmo instante.`,
+        engineAction: { type: 'culture_mechanic', action: 'nen_vow' }
+      });
+    }
+    return out;
+  }
+
   /** O Governo no cais: resposta ao convite dos Corsários ou à ordem do pacto. */
   function buildWarlordOptions(gov, ctx) {
     const { cap, sceneNumber } = ctx;
@@ -2212,6 +2310,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (people) options.push(...buildNavOptions({ cap, loc, sceneNumber }));
     if (people) options.push(...buildPeopleOptions({ rare, seat: bedridden ? null : window.UVP_LIVING_WORLD.seatHere(), hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
     options.push(...buildCultureOptions({ mark: cultMark, event: cultEvent, ahead: cultAhead }, { cap, loc, sceneNumber }));
+    if (!voyageActive && calm) options.push(...buildHighRiskZoneOptions({ cap, loc, sceneNumber }));
+    options.push(...buildCultureMechanicOptions({ cap, loc, sceneNumber }, fightOn));
 
     // O problema da ilha: enquanto ninguém perguntou, aparece de vez em quando; depois da pista, fica à mão.
     if (trouble && trouble.status === 'aberto' && (trouble.clue || (!talk && fresh([{ key: 'opcao-problema', text: 'problema' }], { rest: 2 })))) {
@@ -2440,7 +2540,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     let codexLore = [];
     if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) {
       try { codexLore = window.UVP_CODEX_UNICO.trechosParaCena(state, 4).map(sanitizeNarrativeOutput).filter(Boolean); }
-      catch (err) { codexLore = []; }
+      catch (err) { console.warn('[UVP] Falha ao ler trechosParaCena:', err && err.message ? err.message : err); codexLore = []; }
+    }
+    if (typeof window !== 'undefined' && window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.narratorCardsFor === 'function') {
+      const cards = window.UVP_LORE_MOTOR.narratorCardsFor({
+        sea: liveCtx.sea || (state.meta && state.meta.startingSea) || '',
+        region: regionForProse(state),
+        culture: (state.currentIsland && state.currentIsland.culture) || '',
+        beat: liveCtx.director ? liveCtx.director.beat : 'exploracao'
+      });
+      if (Array.isArray(cards) && cards.length) {
+        const cardLine = sanitizeNarrativeOutput(cards.slice(0, 2).map(c => (c && (c.text || c.note || c.title)) || '').filter(Boolean).join(' ')).slice(0, 600);
+        if (cardLine) codexLore = [cardLine, ...codexLore].slice(0, 4);
+      }
     }
 
     // A técnica da cultura que entrou nesta cena vai na frente, com o que se vê e o que ela faz.
@@ -3516,6 +3628,61 @@ const WORLD_SCENE_ACTIONS = {
   island_trouble: (ea) => {
     const r = window.UVP_LIVING_WORLD.troubleAct(ea.choice);
     return r.ok && r.npc ? Object.assign({}, r, { combatState: faceOff(r.npc, r.vitals) }) : r;
+  },
+  zone_containment: (ea) => {
+    if (!window.UVP_LIVING_WORLD || typeof window.UVP_LIVING_WORLD.adjustZoneContainment !== 'function') return { ok: false, msg: 'Sem controle de contenção nesta zona.' };
+    const r = window.UVP_LIVING_WORLD.adjustZoneContainment(ea.zoneCode, Number(ea.delta) || 12, 'Contenção reforçada pelo bando em cena.');
+    const res = r && r.value ? r.value : r;
+    if (!res || !res.ok) return { ok: false, msg: (res && res.msg) || 'Não foi possível reforçar a contenção.' };
+    const lv = res.containment ? res.containment.level : 0;
+    const st = res.containment ? res.containment.status : 'estavel';
+    return {
+      ok: true,
+      hours: 4,
+      prose: 'Os selos voltam a segurar a borda da fenda. O ar ainda vibra, mas ninguém precisa recuar do cais hoje.',
+      note: `Contenção reforçada: ${lv}/100 (${st}).`
+    };
+  },
+  zone_breach_fight: (ea) => {
+    if (!window.UVP_HIGH_RISK_ZONES || !window.UVP_LIVING_WORLD) return { ok: false, msg: 'Fenda indisponível agora.' };
+    const zone = window.UVP_LIVING_WORLD.highRiskZone(ea.zoneCode);
+    if (!zone) return { ok: false, msg: 'Zona de alto risco não encontrada.' };
+    const beasts = window.UVP_HIGH_RISK_ZONES.nativeBestiary(zone.id || zone.code);
+    const foeDef = beasts && beasts.length ? beasts[0] : { id: 'FOE-FENDA-' + zone.code, name: ea.threatName || 'Ameaça da Fenda', tier: zone.minRank || 'S', culture: zone.culture };
+    window.UVP_LIVING_WORLD.adjustZoneContainment(zone.code, 8, 'Bando enfrentou a brecha diretamente.');
+    const npc = { id: foeDef.id, name: foeDef.name, role: zone.specialZone || 'Ameaça da Fenda', rank: foeDef.tier || zone.minRank || 'S', culture: foeDef.culture || zone.culture };
+    return {
+      ok: true,
+      hours: 2,
+      prose: `${npc.name} atravessa a rachadura e cai de frente para o bando. Não sobra espaço para conversa.`,
+      note: `Brecha enfrentada em ${zone.name}: ${npc.name} (rank ${npc.rank}). Contenção +8.`,
+      combatState: faceOff(npc, { hp: 100, maxHp: 100 })
+    };
+  },
+  culture_mechanic: (ea) => {
+    const PE = window.UVP_POWER_ENGINE;
+    if (!PE) return { ok: false, msg: 'Motor de poderes indisponível.' };
+    if (ea.action === 'green_seed') {
+      const r = PE.useGreenSeed();
+      return r && r.ok ? { ok: true, prose: 'O gosto amargo some antes do fôlego voltar inteiro aos pulmões.', note: `Semente Verde usada (${r.remaining} restante${r.remaining === 1 ? '' : 's'}).` } : { ok: false, msg: (r && r.msg) || 'Sem Semente Verde disponível.' };
+    }
+    if (ea.action === 'dial') {
+      const r = PE.useDial(ea.dialType || 'impacto');
+      return r && r.ok ? { ok: true, prose: 'O estalo da concha ecoa no cais e o recuo castiga o pulso na mesma medida.', note: `Dial ${ea.dialType || 'impacto'} disparado (${r.remaining} carga${r.remaining === 1 ? '' : 's'} restante${r.remaining === 1 ? '' : 's'}).` } : { ok: false, msg: (r && r.msg) || 'Dial sem cargas.' };
+    }
+    if (ea.action === 'nen_vow') {
+      const r = PE.breakNenVow('Quebra em aperto durante a cena.');
+      return r && r.ok ? { ok: true, prose: 'A aura explode fora da medida combinada e, no segundo seguinte, cobra caro no peito.', note: 'Voto de Aura quebrado: trava técnica ativa.' } : { ok: false, msg: (r && r.msg) || 'Não foi possível alterar o voto.' };
+    }
+    if (ea.action === 'bankai_break') {
+      const r = PE.breakBankai('Quebra em combate.');
+      return r && r.ok ? { ok: true, prose: 'Um estalo seco corre pela lâmina espiritual; nada volta exatamente ao que era.', note: 'Bankai partida registrada.' } : { ok: false, msg: (r && r.msg) || 'Sem Bankai ativa.' };
+    }
+    if (ea.action === 'darkin_push') {
+      const r = PE.advanceDarkinCorruption(Number(ea.delta) || 20, 'Pressão da arma em cena.');
+      return r && r.ok ? { ok: true, prose: 'A empunhadura pulsa quente contra os dedos e uma voz baixa mede o fôlego do capitão.', note: `Pressão Darkin: ${r.level}/100 (${r.state}).` } : { ok: false, msg: (r && r.msg) || 'Sem arma Darkin.' };
+    }
+    return { ok: false, msg: 'Ação de mecânica de cultura desconhecida.' };
   },
   warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
   second_path: (ea) => {

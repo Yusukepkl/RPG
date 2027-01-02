@@ -6825,8 +6825,18 @@
     if (!knowsTechnique(ps, found.systemId, found.tech)) return { ok: false, msg: found.tech.name + ' ainda não sai: falta treino.', blockedByRule: 'POWER-LEARNING' };
     const elem = techElement(found.tech);
     const cs = readCultureState(ps);
+    const weatherNow = String((state && state.meta && state.meta.weather) || '');
+    const techLabel = String((found.tech && found.tech.name) || '');
     const cultEval = (window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.evaluateCultureMechanics === 'function')
-      ? window.UVP_LORE_MOTOR.evaluateCultureMechanics(Object.assign({}, o, {
+      ? window.UVP_LORE_MOTOR.evaluateCultureMechanics(Object.assign({
+          raining: /chuva|tempestade|garoa|temporal|borrasca/i.test(weatherNow),
+          submerged: Boolean(o.inWater || o.submerged),
+          isDomain: /dom[ií]nio|cortina/i.test(techLabel),
+          kidoIncantation: /kid[oō]|hado|bakudo|encantamento/i.test(techLabel) ? 'completo' : '',
+          senjutsu: /senjutsu|s[aá]bio|eremita/i.test(techLabel),
+          reverseEnergy: /reversa/i.test(techLabel),
+          wisteria: /glic[ií]nia/i.test(techLabel)
+        }, o, {
           attackerSystem: found.systemId,
           attackerElement: o.attackerElement || elem || '',
           attackerStage: st.stage
@@ -10548,6 +10558,11 @@
     const minIdx = Math.min(cap, rankIndex(range.min));
     let n = 0;
     const rank = rollRank(() => detHash('saque-rank|' + defenderId + '|' + salt + '|' + (n++)), RANK_TIERS[cap], RANK_TIERS[minIdx]);
+    const curIsl = islandByCode(currentLocId());
+    if (window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.pickCodexLoot === 'function' && detHash('saque-codex|' + defenderId + '|' + salt) < 0.35) {
+      const codexItem = window.UVP_LORE_MOTOR.pickCodexLoot(defenderId, rank, curIsl ? curIsl.sea : '', salt);
+      if (codexItem && codexItem.id) return codexItem;
+    }
     const basePool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
     const codexPool = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexItemsPool({ rank, excludeCurated: true }) : [];
     const pool = basePool.concat(codexPool);
@@ -16328,8 +16343,15 @@
     codexCrews: (sea) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.crewsView(ensureLiving(), sea) : []),
     highRiskZones: (filter) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.listZones(filter, ensureLiving()) : []),
     highRiskZone: (idOrCode) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.getZone(idOrCode, ensureLiving()) : null),
-    adjustZoneContainment: (idOrCode, delta, reason) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.adjustContainment(ensureLiving(), idOrCode, delta, reason, livingDay()) : { ok: false }),
-    evaluateZoneInvasion: (idOrCode, day) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.evaluateInvasion(idOrCode, day || livingDay(), livingSeed(), ensureLiving()) : null)
+    adjustZoneContainment: (idOrCode, delta, reason) => runTx('Contenção da zona ' + idOrCode, ['UVP_LIVING_WORLD'], () => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.adjustContainment(ensureLiving(), idOrCode, delta, reason, livingDay()) : { ok: false }), { persist: false }),
+    evaluateZoneInvasion: (idOrCode, day) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.evaluateInvasion(idOrCode, day || livingDay(), livingSeed(), ensureLiving()) : null),
+    recentInvasions: (limit = 10) => {
+      const L = ensureLiving();
+      const moves = Array.isArray(L && L.codexMoves) ? L.codexMoves.filter(m => m && (m.kind === 'portal_vazio' || m.kind === 'zona_perigosa' || m.kind === 'portal_inferno')) : [];
+      const zones = window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.listZones({}, L) : [];
+      const breaches = zones.filter(z => z && z.containment && (z.containment.status === 'brecha' || z.containment.status === 'colapso'));
+      return { moves: moves.slice(0, Math.max(1, Number(limit) || 10)), breaches, totalZones: zones.length };
+    }
   });
 
   // ---------------------------------------------------------------------------

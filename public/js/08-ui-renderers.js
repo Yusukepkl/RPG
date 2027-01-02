@@ -1255,7 +1255,7 @@ function renderJogar() {
 
 let missoesFilter = { status: 'Todas', q: '' };
 
-let missoesConseqOpen = false, missoesFiosOpen = false;
+let missoesConseqOpen = false, missoesFiosOpen = false, missoesInvasoesOpen = false;
 function renderMissoes() {
   const el = document.getElementById('tab-missoes');
   if (!el) return;
@@ -1448,12 +1448,44 @@ function renderMissoes() {
         </div>
       `)}
     </details>
+
+    ${(() => {
+      const invData = (window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.recentInvasions === 'function')
+        ? window.UVP_LIVING_WORLD.recentInvasions(10)
+        : { moves: [], breaches: [], totalZones: 0 };
+      const invCount = invData.moves.length + invData.breaches.length;
+      return `
+      <details id="missoes-invasoes-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${missoesInvasoesOpen ? ' open' : ''}>
+        <summary id="missoes-invasoes-btn"><span class="text-sm font-bold text-violet-200">Invasões e Alertas das Fendas (${invCount})</span></summary>
+        ${sheetHtml('missoes-invasoes', 'Invasões e Alertas das Fendas', `
+          <p class="text-xs text-slate-400">Portal do Vazio, Zonas Perigosas e Fenda Rubra (${invData.totalZones} zonas vigiadas).</p>
+          <div class="space-y-2 text-xs">
+            ${invData.moves.length ? invData.moves.map(mv => `
+              <div class="p-2.5 rounded-lg bg-slate-950/80 border border-violet-500/35 space-y-1">
+                <div class="flex items-center justify-between gap-2">
+                  <strong class="text-violet-200">${esc(mv.name || mv.id)}</strong>
+                  <span class="pill !py-0 !px-1.5 text-xs bg-rose-500/20 text-rose-200 border-rose-400/40">Dia ${mv.day} · ${esc(mv.sea || '')}</span>
+                </div>
+                <p class="text-slate-300">${esc(mv.text)}</p>
+              </div>
+            `).join('') : '<div class="text-slate-400">Nenhuma invasão recente registrada nos mares.</div>'}
+            ${invData.breaches.length ? `
+              <div class="pt-1 space-y-1">
+                <h3 class="font-bold uppercase text-rose-300 text-xs">Zonas em Brecha ou Colapso (${invData.breaches.length})</h3>
+                ${invData.breaches.slice(0, 6).map(z => `<div class="p-2 rounded bg-slate-950/80 border border-rose-500/35 flex items-center justify-between gap-2"><span class="truncate"><strong>${esc(z.name)}</strong> · ${esc(z.specialZone)} (${esc(z.sea)})</span><span class="text-rose-200 shrink-0 tabular-nums">${z.containment.level}/100 · ${esc(z.containment.status)}</span></div>`).join('')}
+              </div>` : ''}
+          </div>
+        `)}
+      </details>`;
+    })()}
   `;
 
   const cFold = el.querySelector('#missoes-conseq-fold');
   if (cFold) bindSheet(cFold, (open) => { missoesConseqOpen = open; });
   const fFold = el.querySelector('#missoes-fios-fold');
   if (fFold) bindSheet(fFold, (open) => { missoesFiosOpen = open; });
+  const iFold = el.querySelector('#missoes-invasoes-fold');
+  if (iFold) bindSheet(iFold, (open) => { missoesInvasoesOpen = open; });
   el.querySelectorAll('.ms-filter-btn').forEach(b => b.onclick = () => { missoesFilter.status = b.dataset.mst; renderMissoes(); });
   el.querySelectorAll('.ms-track-btn').forEach(b => b.onclick = () => {
     state.trackedQuestId = b.dataset.trackQid;
@@ -3563,7 +3595,22 @@ function renderLocalV2() {
           <span class="pill bg-slate-800 text-slate-200">Perigo ${m.danger} de 5</span>
           <span class="pill bg-slate-800 text-slate-200">Ilha: ${esc(m.posture)}</span>
           <span class="pill bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
-        </div>`}
+        </div>
+        ${(() => {
+          const hrz = window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.highRiskZone === 'function' ? window.UVP_LIVING_WORLD.highRiskZone(m.code) : null;
+          if (!hrz) return '';
+          const cont = hrz.containment || { level: 50, status: 'tensao', lastEvent: '' };
+          const tone = cont.status === 'colapso' || cont.status === 'brecha' ? 'border-rose-500/50 bg-rose-950/35 text-rose-100' : 'border-violet-500/45 bg-violet-950/30 text-violet-100';
+          return `
+          <div id="loc-high-risk-zone" class="p-3 rounded-lg border ${tone} space-y-2 text-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <strong>${esc(hrz.specialZone)} · Rank ${esc(hrz.minRank)}–${esc(hrz.maxRank)}</strong>
+              <span class="pill !py-0 !px-2 bg-slate-950/70 border-slate-700 tabular-nums">Contenção ${cont.level}/100 · ${esc(cont.status)}</span>
+            </div>
+            <p class="text-slate-300">Origem: ${esc(hrz.originZone)} · Bestiário nativo: ${hrz.nativeBestiaryCount || 0} ameaça(s).${cont.lastEvent ? ' ' + esc(cont.lastEvent) : ''}</p>
+            ${held ? '' : `<button type="button" id="loc-btn-containment" data-zcode="${esc(hrz.code)}" class="${DESK_BTN} bg-violet-500/25 border-violet-400/50 text-violet-100">Reforçar contenção (+10)</button>`}
+          </div>`;
+        })()}`}
         ${clock ? `<p class="text-xs text-amber-200" data-local-clock="passo">${esc(clock)}</p>` : '<p class="text-xs text-amber-200 hidden" data-local-clock="calmo"></p>'}
       </div>
 
@@ -3645,6 +3692,14 @@ function renderLocalV2() {
   wireDesks(el, renderLocalV2);
   const localMoreFold = el.querySelector('#local-mais');
   if (localMoreFold) bindSheet(localMoreFold, (open) => { localMoreOpen = open; });
+  const btnCont = el.querySelector('#loc-btn-containment');
+  if (btnCont) btnCont.addEventListener('click', () => {
+    const r = window.UVP_LIVING_WORLD && window.UVP_LIVING_WORLD.adjustZoneContainment(btnCont.dataset.zcode, 10, 'Contenção reforçada no cais.');
+    const res = r && r.value ? r.value : r;
+    if (typeof showToast === 'function') showToast(res && res.ok ? `Contenção reforçada: ${res.containment.level}/100 (${res.containment.status}).` : ((res && res.msg) || 'Não foi possível reforçar a contenção.'), res && res.ok ? 'ok' : 'err');
+    if (res && res.ok && typeof saveState === 'function') saveState();
+    renderLocalV2();
+  });
   el.querySelectorAll('.loc-opt-play').forEach(b => b.addEventListener('click', () => { playOption(b.dataset.opt); jumpToTab('jogar'); }));
   el.querySelectorAll('[data-visit]').forEach(b => b.addEventListener('click', () => {
     const p = places.all.find(x => x.id === b.dataset.visit);
@@ -3770,11 +3825,18 @@ function renderCrewStoryHtml(member) {
   if (!s) return '';
   const row = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
   const d = s.dream;
+  const lm = window.UVP_LORE_MOTOR;
+  const extraBack = (!s.past && lm && typeof lm.crewBackstories === 'function')
+    ? (lm.crewBackstories(m.culture || '') || [])[0] : null;
+  const extraDream = (d && lm && typeof lm.crewDreamLines === 'function')
+    ? (lm.crewDreamLines(d.id || '', m.culture || '') || [])[0] : null;
+  const pastText = s.past || (extraBack && (extraBack.text || extraBack.note || extraBack)) || '';
+  const dreamQuote = (extraDream && (extraDream.text || extraDream.line || extraDream)) || '';
   return `<div id="ficha-historia" class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2 text-xs">
         <strong class="text-slate-100">O que você sabe de ${esc(m.name)}</strong>
-        ${s.open ? row(esc(s.past)) : row('Ainda quase nada. De noite, quem senta perto escuta.', 'text-slate-400')}
+        ${s.open && pastText ? row(esc(pastText)) : row('Ainda quase nada. De noite, quem senta perto escuta.', 'text-slate-400')}
         ${s.secret ? row(esc(s.secret)) : ''}
-        ${d ? row(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(d.label)}`) + renderProgressBarHtml('Com a sua ajuda', d.helped, d.steps, 'bg-amber-400') : ''}
+        ${d ? row(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(d.label)}${dreamQuote ? ` — "${esc(dreamQuote)}"` : ''}`) + renderProgressBarHtml('Com a sua ajuda', d.helped, d.steps, 'bg-amber-400') : ''}
         ${d && d.helped < d.steps ? row(d.missing ? `Para ajudar de novo, falta: ${esc(d.missing)}.` : 'Hoje dá para ajudar. A escolha aparece na cena.', 'text-slate-400') : ''}
         ${d && d.clash ? row('O que essa pessoa quer não cabe no que você disse querer.', 'text-rose-200') : ''}
         ${s.love ? row(`<strong class="text-violet-200">Com ${esc(s.love.name)}:</strong> ${esc(s.love.text)}`) : ''}
@@ -4751,7 +4813,7 @@ function atlasRouteHtml(isl) {
     : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na Aventura.</p>'}`;
 }
 
-let mapIslandOpen = false;
+let mapIslandOpen = false, mapZonesOpen = false;
 function renderAtlasInteractiveSvgMap(container) {
   if (!container || !container.insertBefore) return false;
   const old = container.querySelector('#atlas-svg-map-card');
@@ -4859,12 +4921,15 @@ function renderAtlasInteractiveSvgMap(container) {
         <p class="uvp-map-note">No mar, de ${esc(active.fromName || '')} para ${esc(active.toName || '')}. ${Math.ceil(active.daysRemaining) === 1 ? 'Falta 1 dia' : 'Faltam ' + Math.ceil(active.daysRemaining) + ' dias'}.</p>
         <button type="button" id="map-sea-day" class="uvp-btn-main w-full">Navegar mais um dia</button>
       </div>` : ''}
-    ${selMeta ? `
+    ${selMeta ? (() => {
+      const selHrz = window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.highRiskZone === 'function' ? window.UVP_LIVING_WORLD.highRiskZone(selMeta.code) : null;
+      const selCont = selHrz && selHrz.containment ? selHrz.containment : null;
+      return `
       <div class="uvp-map-drawer uvp-map-dock">
         <div class="uvp-map-dock-head">
           <div class="min-w-0">
             <h4 class="uvp-map-isle">${esc(selMeta.name)}</h4>
-            <p class="uvp-map-sub">Rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')}</p>
+            <p class="uvp-map-sub">Rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')}${selHrz ? ` · ${esc(selHrz.specialZone)} (${selCont ? selCont.level + '/100 ' + selCont.status : ''})` : ''}</p>
           </div>
           ${here && selected.code === here.code ? '<button type="button" data-go-local class="uvp-btn-line shrink-0">Ver a ilha</button>' : ''}
         </div>
@@ -4875,6 +4940,7 @@ function renderAtlasInteractiveSvgMap(container) {
             <div id="map-island" class="space-y-3 text-sm">
               <p class="uvp-map-sub">Ilha rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')} manda no porto</p>
               <p class="uvp-map-note">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
+              ${selHrz ? `<div class="p-2.5 rounded-lg bg-violet-950/35 border border-violet-500/40 text-xs space-y-1"><strong class="text-violet-200">${esc(selHrz.specialZone)} · Rank ${esc(selHrz.minRank)}–${esc(selHrz.maxRank)}</strong><p class="text-slate-300">Origem: ${esc(selHrz.originZone)} · Contenção: ${selCont ? selCont.level + '/100 (' + esc(selCont.status) + ')' : '—'} · Bestiário: ${selHrz.nativeBestiaryCount || 0}</p></div>` : ''}
               <div class="uvp-map-marks" role="group" aria-label="Marcar ${esc(selMeta.name)}">
                 ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
                   const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
@@ -4885,9 +4951,34 @@ function renderAtlasInteractiveSvgMap(container) {
             </div>
           `)}
         </details>
-      </div>
-    ` : ''}
+      </div>`;
+    })() : ''}
     ${atlasRegionCardHtml(region)}
+    ${(() => {
+      const allHrz = window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.highRiskZones === 'function' ? window.UVP_LIVING_WORLD.highRiskZones() : [];
+      if (!allHrz.length) return '';
+      const vzList = allHrz.filter(z => z.kind === 'portal_vazio');
+      const znpList = allHrz.filter(z => z.kind === 'zona_perigosa');
+      const hotList = allHrz.filter(z => z.containment && (z.containment.status === 'brecha' || z.containment.status === 'colapso'));
+      return `
+      <details id="map-zones-fold" class="uvp-fold uvp-map-sheet" data-no-fold="1"${mapZonesOpen ? ' open' : ''}>
+        <summary id="map-zones-btn"><span>Fendas e Zonas de Alto Risco (${allHrz.length})${hotList.length ? ` · ${hotList.length} em brecha` : ''}</span></summary>
+        ${sheetHtml('map-zones', 'Fendas e Zonas de Alto Risco', `
+          <div id="map-high-risk-zones" class="space-y-2.5 text-xs">
+            <p class="text-slate-300">${vzList.length} Portal do Vazio · ${znpList.length} Zonas Perigosas · ${allHrz.length - vzList.length - znpList.length} Fenda Rubra.</p>
+            <div class="space-y-1">
+              <strong class="text-violet-200 uppercase text-[11px]">Portal do Vazio (${vzList.length})</strong>
+              ${vzList.map(z => `<div class="p-2 rounded bg-slate-950/80 border border-violet-500/35 flex items-center justify-between gap-2"><span class="min-w-0 truncate"><strong>${esc(z.name)}</strong> · ${esc(z.sea)} (${esc(z.originZone)})</span><span class="shrink-0 tabular-nums text-violet-200">${z.containment ? z.containment.level + '/100 · ' + esc(z.containment.status) : ''}</span></div>`).join('')}
+            </div>
+            ${hotList.length ? `
+            <div class="space-y-1">
+              <strong class="text-rose-200 uppercase text-[11px]">Em brecha ou colapso agora (${hotList.length})</strong>
+              ${hotList.slice(0, 8).map(z => `<div class="p-2 rounded bg-slate-950/80 border border-rose-500/35 flex items-center justify-between gap-2"><span class="min-w-0 truncate"><strong>${esc(z.name)}</strong> · ${esc(z.specialZone)} (${esc(z.sea)})</span><span class="shrink-0 tabular-nums text-rose-200">${z.containment.level}/100</span></div>`).join('')}
+            </div>` : ''}
+          </div>
+        `)}
+      </details>`;
+    })()}
     ${!active && data.destinations.length ? `
       <label class="uvp-map-dest">Para onde ir
         <select id="map-dest" class="uvp-input">
@@ -4902,6 +4993,8 @@ function renderAtlasInteractiveSvgMap(container) {
 
   const islandFold = card.querySelector('#map-island-fold');
   if (islandFold) bindSheet(islandFold, (open) => { mapIslandOpen = open; });
+  const zonesFold = card.querySelector('#map-zones-fold');
+  if (zonesFold) bindSheet(zonesFold, (open) => { mapZonesOpen = open; });
 
   // Redesenha só o mapa e devolve o foco a quem foi tocado.
   const again = (focus) => {
@@ -4986,7 +5079,54 @@ function foldTab(tab) {
  * Ficha do capitão no alto da aba Capitão (redesign de 30/12): quem ele é e o que o poder dele já faz.
  * Lê a mesma ficha da tripulação (captainSheetSkills); não muda nada no jogo.
  */
-let capMovesOpen = false, capTalentsOpen = false;
+let capMovesOpen = false, capTalentsOpen = false, capCultureOpen = false;
+function captainCultureMechanicsHtml() {
+  const PE = window.UVP_POWER_ENGINE;
+  if (!PE || typeof PE.getCultureState !== 'function') return '<p class="text-xs text-slate-400">Mecânicas de cultura indisponíveis.</p>';
+  const cs = PE.getCultureState();
+  const sheet = PE.getPowerSheet ? PE.getPowerSheet() : null;
+  const weatherNow = String((state && state.meta && state.meta.weather) || 'Tempo aberto');
+  const isRaining = /chuva|tempestade|garoa|temporal|borrasca/i.test(weatherNow);
+  const evalNow = typeof PE.evaluateCultureMechanics === 'function'
+    ? PE.evaluateCultureMechanics({ attackerSystem: (sheet && sheet.affinityId) || 'haki', raining: isRaining }, cs)
+    : null;
+  const dials = (cs && cs.haki && cs.haki.dials) || {};
+  const dialImpact = Number(dials.impacto || 0);
+  const seeds = Number((cs && cs.ki && cs.ki.greenSeeds) || 0);
+  const vowBroken = Boolean(cs && cs.nen && cs.nen.vowBroken);
+  const bankaiBroken = Boolean(cs && cs.reiatsu && cs.reiatsu.bankaiBroken);
+  const darkinLevel = Number((cs && cs.darkin && cs.darkin.corruption) || 0);
+  const darkinState = String((cs && cs.darkin && cs.darkin.state) || 'controlada');
+  return `<div id="capitao-cultura" class="space-y-2.5 text-xs">
+    <p class="text-slate-300">Clima atual: <strong>${esc(weatherNow)}</strong>${isRaining ? ' (chuva ativa: Alquimia de chama sofre penalidade).' : '.'}</p>
+    <div class="grid sm:grid-cols-2 gap-2">
+      <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
+        <div class="font-semibold text-amber-200">Voto de Aura</div>
+        <div class="text-slate-300">${vowBroken ? 'Voto quebrado (trava técnica ativa)' : 'Voto intacto'}</div>
+        ${vowBroken ? '' : `<button type="button" data-cult-act="nen_vow" class="${DESK_BTN} bg-rose-500/20 border-rose-400/40 text-rose-200">Quebrar voto em aperto</button>`}
+      </div>
+      <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
+        <div class="font-semibold text-emerald-200">Semente Verde (${seeds})</div>
+        <div class="text-slate-300">Estoque finito para recuperar o fôlego.</div>
+        <button type="button" data-cult-act="green_seed" ${seeds > 0 ? '' : 'disabled'} class="${DESK_BTN} bg-emerald-500/20 border-emerald-400/40 text-emerald-200">Usar Semente Verde</button>
+      </div>
+      <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
+        <div class="font-semibold text-sky-200">Dial de Impacto (${dialImpact} carga${dialImpact === 1 ? '' : 's'})</div>
+        <div class="text-slate-300">Devolve impacto pesado com recuo no pulso.</div>
+        <button type="button" data-cult-act="dial" ${dialImpact > 0 ? '' : 'disabled'} class="${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">Disparar Dial</button>
+      </div>
+      <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
+        <div class="font-semibold text-violet-200">Lâmina Espiritual &amp; Darkin</div>
+        <div class="text-slate-300">Bankai: ${bankaiBroken ? 'partida (desgaste permanente)' : 'íntegra'} · Darkin: ${darkinLevel}/100 (${esc(darkinState)})</div>
+        <div class="flex flex-wrap gap-1.5">
+          ${bankaiBroken ? '' : `<button type="button" data-cult-act="bankai_break" class="${DESK_BTN} bg-amber-500/20 border-amber-400/40 text-amber-200">Registrar Bankai partida</button>`}
+          <button type="button" data-cult-act="darkin_push" class="${DESK_BTN} bg-violet-500/20 border-violet-400/40 text-violet-200">Forçar arma Darkin</button>
+        </div>
+      </div>
+    </div>
+    ${evalNow && evalNow.reasons && evalNow.reasons.length ? `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${evalNow.reasons.map(r => `<div>• ${esc(r)}</div>`).join('')}</div>` : ''}
+  </div>`;
+}
 function showCaptainCard() {
   const root = document.getElementById('tab-poderes');
   if (!root) return;
@@ -5039,9 +5179,23 @@ function showCaptainCard() {
     if (r.ok && typeof saveState === 'function') saveState();
     showCaptainCard();
   }));
+  const cultureSheet = makeSheet('capitao-cultura', 'Mecânicas de Cultura', 'Mecânicas de Cultura', captainCultureMechanicsHtml(), capCultureOpen, o => { capCultureOpen = o; });
+  cultureSheet.querySelectorAll('[data-cult-act]').forEach(b => b.addEventListener('click', () => {
+    const act = b.dataset.cultAct;
+    const PE = window.UVP_POWER_ENGINE;
+    let r = { ok: false, msg: 'Ação indisponível.' };
+    if (act === 'green_seed') r = PE.useGreenSeed();
+    else if (act === 'dial') r = PE.useDial('impacto');
+    else if (act === 'nen_vow') r = PE.breakNenVow('Quebra acionada na ficha do capitão.');
+    else if (act === 'bankai_break') r = PE.breakBankai('Desgaste registrado na ficha do capitão.');
+    else if (act === 'darkin_push') r = PE.advanceDarkinCorruption(20, 'Pressão Darkin na ficha do capitão.');
+    if (typeof showToast === 'function') showToast(r && r.ok ? (r.msg || 'Estado de cultura atualizado.') : ((r && r.msg) || 'Não foi possível executar agora.'), r && r.ok ? 'ok' : 'err');
+    if (r && r.ok && typeof saveState === 'function') saveState();
+    showCaptainCard();
+  }));
   const book = makeSheet('capitao-poderes', 'Todos os poderes do mundo', 'Todos os poderes do mundo', '<div class="uvp-power-book-body"></div>', powerBookOpen, o => { powerBookOpen = o; });
   root.innerHTML = '';
-  root.append(card, injuriesCard, moves, talents, book);
+  root.append(card, injuriesCard, moves, talents, cultureSheet, book);
   return window.UVP_POWER_REGISTRY.renderHub(book.querySelector('.uvp-power-book-body'));
 }
 /** Uma linha de golpe numa ficha: nome, elemento e efeito; o fechado diz o que falta (estágio da fruta ou talento). */
