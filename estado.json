@@ -1,7 +1,12 @@
 {
  "ativo": true,
- "parte": 10,
- "atual": null,
+ "parte": 11,
+ "atual": {
+  "nome": "parte-011",
+  "inicio": "2027-01-02T05:54Z",
+  "qtd": 2400,
+  "teste": false
+ },
  "feitos": [
   "ANT-01",
   "ANT-01~2",
