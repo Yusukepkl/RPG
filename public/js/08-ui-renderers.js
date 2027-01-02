@@ -1554,22 +1554,16 @@ function renderMundo() {
 
     ${renderWorstGenerationCard()}
 
-    <div class="grid lg:grid-cols-2 gap-4 text-xs">
-      <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-rose-300">Ferimentos (${(state.injuries || []).length})</h3>
-        ${(state.injuries || []).length ? state.injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}
-      </div>
-      <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-sky-300">Navio do bando</h3>
-        ${hasOwnShip() ? '' : '<div class="text-[11px] text-slate-400">O bando ainda não tem navio.</div>'}
-        <div class="grid grid-cols-3 gap-2 text-center"${hasOwnShip() ? '' : ' hidden'}>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Casco</div><div class="font-bold text-sky-200">${(state.shipParts || {}).casco ?? state.meta.hull}%</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mastro</div><div class="font-bold text-sky-200">${(state.shipParts || {}).mastro ?? 100}%</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Leme</div><div class="font-bold text-sky-200">${(state.shipParts || {}).leme ?? 100}%</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Canhões</div><div class="font-bold text-amber-200">${(state.shipParts || {}).canhoes ?? 100}%</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Pólvora</div><div class="font-bold text-rose-200">${(state.shipParts || {}).polvora ?? 20}</div></div>
-          <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Madeira</div><div class="font-bold text-emerald-200">${(state.shipParts || {}).madeira ?? 10}</div></div>
-        </div>
+    <div class="card p-4 space-y-2 text-xs">
+      <h3 class="font-bold uppercase tracking-wider text-sky-300">Navio do bando</h3>
+      ${hasOwnShip() ? '' : '<div class="text-[11px] text-slate-400">O bando ainda não tem navio.</div>'}
+      <div class="grid grid-cols-3 gap-2 text-center"${hasOwnShip() ? '' : ' hidden'}>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Casco</div><div class="font-bold text-sky-200">${(state.shipParts || {}).casco ?? state.meta.hull}%</div></div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mastro</div><div class="font-bold text-sky-200">${(state.shipParts || {}).mastro ?? 100}%</div></div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Leme</div><div class="font-bold text-sky-200">${(state.shipParts || {}).leme ?? 100}%</div></div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Canhões</div><div class="font-bold text-amber-200">${(state.shipParts || {}).canhoes ?? 100}%</div></div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Pólvora</div><div class="font-bold text-rose-200">${(state.shipParts || {}).polvora ?? 20}</div></div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Madeira</div><div class="font-bold text-emerald-200">${(state.shipParts || {}).madeira ?? 10}</div></div>
       </div>
     </div>
 
@@ -3242,6 +3236,7 @@ function renderIslandDeepBackgroundHtml(m, opts) {
   `;
 }
 
+let atlasFiltersOpen = false;
 function renderMundoAtlasSection() {
   const islands = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS : [];
   const seas = MAP_SEAS.slice();
@@ -3266,6 +3261,12 @@ function renderMundoAtlasSection() {
     return true;
   });
 
+  const activeFilters = [
+    atlasFilter.status !== 'todas', atlasFilter.region !== 'todas', atlasFilter.danger !== 'todos',
+    atlasFilter.posture !== 'todas', atlasFilter.marine !== 'todas', atlasFilter.gov !== 'todos',
+    atlasFilter.corruption !== 'todas', atlasFilter.prosperity !== 'todas'
+  ].filter(Boolean).length;
+
   const perPage = 12;
   const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
   if (atlasFilter.page > totalPages) atlasFilter.page = totalPages;
@@ -3273,51 +3274,56 @@ function renderMundoAtlasSection() {
 
   const chip = (grp, val, label) => {
     const active = String(atlasFilter[grp]) === String(val);
-    return `<button data-afg="${grp}" data-afv="${esc(val)}" class="atlas-f-btn px-2.5 py-1 rounded-full text-[11px] border ${active ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
+    return `<button type="button" data-afg="${grp}" data-afv="${esc(val)}" class="atlas-f-btn px-2.5 py-1 rounded-full text-xs border ${active ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
   };
+  const grp = (title, html) => `<div class="space-y-1"><div class="text-xs font-bold text-slate-300">${title}</div><div class="flex flex-wrap gap-1.5">${html}</div></div>`;
+  const filtersBody = `
+    ${grp('Situação', ['todas', 'Visitadas', 'Conhecidas', 'Rumores', 'No horizonte', 'Bloqueadas', 'Marcadas'].map(v => chip('status', v, v === 'todas' ? 'Todas' : v)).join(''))}
+    ${grp('Região', ['todas', ...seas].map(v => chip('region', v, v === 'todas' ? 'Todas as regiões' : v)).join(''))}
+    ${grp('Perigo', ['todos', '1', '2', '3', '4', '5'].map(v => chip('danger', v, v === 'todos' ? 'Qualquer' : `Perigo ${v}`)).join(''))}
+    ${grp('Postura', ['todas', ...ATLAS_POSTURES].map(v => chip('posture', v, v === 'todas' ? 'Todas' : v)).join(''))}
+    ${grp('Marinha', ['todas', ...ATLAS_MARINE_STANCES].map(v => chip('marine', v, v === 'todas' ? 'Todas' : v)).join(''))}
+    ${grp('Governo', ['todos', ...ATLAS_GOVERNMENTS].map(v => chip('gov', v, v === 'todos' ? 'Todos' : v)).join(''))}
+    ${grp('Corrupção', chip('corruption', 'todas', 'Todas') + chip('corruption', 'baixa', 'Baixa') + chip('corruption', 'media', 'Média') + chip('corruption', 'alta', 'Alta'))}
+    ${grp('Prosperidade', chip('prosperity', 'todas', 'Todas') + chip('prosperity', 'pobres', 'Pobres') + chip('prosperity', 'remediadas', 'Remediadas') + chip('prosperity', 'prosperas', 'Prósperas'))}
+    ${activeFilters ? '<button type="button" id="atlas-filters-clear" class="uvp-btn-line w-full">Limpar filtros</button>' : ''}
+  `;
 
   return `
-    <div class="card p-4 space-y-3 border-amber-500/35">
-      <div class="space-y-1">
+    <div class="card p-4 space-y-2.5 border-amber-500/35">
+      <div class="space-y-0.5">
         <h2 class="font-display text-base font-bold text-amber-200 uppercase tracking-wide">Atlas de ilhas (${islands.length.toLocaleString('pt-BR')})</h2>
-        <p class="text-[11px] text-slate-400">Procure uma ilha pelo mar, pelo perigo ou por quem manda nela.</p>
+        <p class="text-xs text-slate-400">Mostrando <strong>${pageItems.length}</strong> de <strong>${filtered.length.toLocaleString('pt-BR')}</strong> ilhas. Toque para abrir a ficha.</p>
       </div>
-      <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center text-xs">
-        ${seas.map(s => `<div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-sm font-bold text-amber-200 tabular-nums">${seaCounts[s] || 0}</div><div class="text-[10px] text-slate-400">${esc(s)}</div></div>`).join('')}
+      <div class="uvp-atlas-seas">
+        ${seas.map(s => `<div class="uvp-atlas-sea-pill"><strong class="text-amber-200 tabular-nums">${seaCounts[s] || 0}</strong> <span>${esc(s)}</span></div>`).join('')}
       </div>
-      <input id="atlas-search-q" type="text" value="${esc(atlasFilter.q)}" aria-label="Buscar nome, cultura, quem manda, ilha" placeholder="Buscar nome, cultura, quem manda, ilha..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
-      <div class="space-y-1.5">
-        <div class="flex flex-wrap gap-1">${['todas','Visitadas','Conhecidas','Rumores','No horizonte','Bloqueadas','Marcadas'].map(v => chip('status', v, v === 'todas' ? 'Todas' : v)).join('')}</div>
-        <div class="flex flex-wrap gap-1">${['todas', ...seas].map(v => chip('region', v, v === 'todas' ? 'Todas as regiões' : v)).join('')}</div>
-        <div class="flex flex-wrap gap-1">${['todos','1','2','3','4','5'].map(v => chip('danger', v, v === 'todos' ? 'Qualquer perigo' : `Perigo ${v}`)).join('')}</div>
-        <div class="flex flex-wrap gap-1">${['todas', ...ATLAS_POSTURES].map(v => chip('posture', v, v === 'todas' ? 'Postura: todas' : v)).join('')}</div>
-        <div class="flex flex-wrap gap-1">${['todas', ...ATLAS_MARINE_STANCES].map(v => chip('marine', v, v === 'todas' ? 'Marinha: todas' : v)).join('')}</div>
-        <div class="flex flex-wrap gap-1">${['todos', ...ATLAS_GOVERNMENTS].map(v => chip('gov', v, v === 'todos' ? 'Governo: todos' : v)).join('')}</div>
-        <div class="flex flex-wrap gap-1">
-          ${chip('corruption','todas','Corrupção: todas')}${chip('corruption','baixa','Baixa')}${chip('corruption','media','Média')}${chip('corruption','alta','Alta')}
-          ${chip('prosperity','todas','Prosperidade: todas')}${chip('prosperity','pobres','Pobres')}${chip('prosperity','remediadas','Remediadas')}${chip('prosperity','prosperas','Prósperas')}
-        </div>
+      <div class="uvp-atlas-bar">
+        <input id="atlas-search-q" type="text" value="${esc(atlasFilter.q)}" aria-label="Buscar nome, cultura, quem manda, ilha" placeholder="Buscar ilha, cultura ou mar..." class="flex-1 min-w-0 px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
+        <details id="atlas-filters-fold" class="uvp-fold uvp-atlas-filters" data-no-fold="1"${atlasFiltersOpen ? ' open' : ''}>
+          <summary id="atlas-filters-btn" class="uvp-filter-btn${activeFilters ? ' is-on' : ''}"><span>Filtros${activeFilters ? ` (${activeFilters})` : ''}</span></summary>
+          ${sheetHtml('atlas-filtros', 'Filtros de ilhas', filtersBody)}
+        </details>
       </div>
-      <div class="text-[11px] text-slate-400">Mostrando <strong>${pageItems.length}</strong> de <strong>${filtered.length.toLocaleString('pt-BR')}</strong> ilhas. Toque para abrir a ficha.</div>
       <div class="grid sm:grid-cols-2 gap-2.5">
         ${pageItems.map(m => `
           <details class="p-3 rounded-xl bg-slate-900/90 border ${m.visited ? 'border-amber-500/40' : 'border-slate-800'} space-y-1.5">
             <summary class="cursor-pointer list-none space-y-1">
-              <div class="flex flex-wrap items-center gap-1 text-[10px]">
+              <div class="flex flex-wrap items-center gap-1 text-xs">
                 <span class="pill !py-0 !px-1.5 ${m.visited ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-800 text-slate-300'}">${esc(m.statusTag)}</span>
                 <span class="pill !py-0 !px-1.5 bg-slate-800 text-amber-200">Perigo ${m.danger}/5</span>
                 <span class="pill !py-0 !px-1.5 bg-slate-800 text-sky-200">Rank ${esc(m.tier || 'E')}</span>
                 <span class="pill !py-0 !px-1.5 bg-sky-500/15 text-sky-200">${esc(m.posture)}</span>
               </div>
               <div class="font-bold text-slate-100 text-sm">${islandMarkerHtml(m.code)}${esc(m.name)}</div>
-              <div class="text-[11px] text-slate-400">${esc(m.sea)} · ${esc(m.people || m.culture || 'Cultura própria')} · corrupção ${m.corruption} · prosperidade ${m.prosperity}</div>
+              <div class="text-xs text-slate-400">${esc(m.sea)} · ${esc(m.people || m.culture || 'Cultura própria')} · corrupção ${m.corruption} · prosperidade ${m.prosperity}</div>
             </summary>
             ${m.code === state.islandCode ? '' : `<button type="button" data-chart="${esc(m.code)}" class="${DESK_BTN} mt-2 bg-amber-500/20 border-amber-400/50 text-amber-200">Traçar rota no mapa</button>`}
             ${renderIslandDeepBackgroundHtml(m)}
           </details>
         `).join('')}
       </div>
-      <div class="flex items-center justify-between text-[11px] text-slate-400 pt-1">
+      <div class="flex items-center justify-between text-xs text-slate-400 pt-1">
         <button id="atlas-prev" class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 disabled:opacity-40" ${atlasFilter.page <= 1 ? 'disabled' : ''}>Anterior</button>
         <span>Página ${atlasFilter.page} de ${totalPages}</span>
         <button id="atlas-next" class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 disabled:opacity-40" ${atlasFilter.page >= totalPages ? 'disabled' : ''}>Próxima</button>
@@ -3333,6 +3339,13 @@ function islandMarkerHtml(code) {
 }
 
 function wireMundoAtlasEvents(el) {
+  const filtersFold = el.querySelector('#atlas-filters-fold');
+  if (filtersFold) bindSheet(filtersFold, (open) => { atlasFiltersOpen = open; });
+  const clearBtn = el.querySelector('#atlas-filters-clear');
+  if (clearBtn) clearBtn.addEventListener('click', () => {
+    Object.assign(atlasFilter, { status: 'todas', region: 'todas', danger: 'todos', posture: 'todas', marine: 'todas', gov: 'todos', corruption: 'todas', prosperity: 'todas', page: 1 });
+    renderMundo();
+  });
   el.querySelectorAll('[data-chart]').forEach(b => b.addEventListener('click', () => {
     pickOnMap(b.dataset.chart);
     // O mapa abre mesmo que o jogador o tenha fechado.
@@ -3364,6 +3377,7 @@ function wireMundoAtlasEvents(el) {
 // LOCAIS DISTINTOS POR ILHA — DESCOBERTA PROGRESSIVA & BACKGROUND INDIVIDUAL
 // ============================================================================
 
+let localMoreOpen = false;
 /** Aba A ilha: o que dá para fazer aqui, os lugares, a gente e os serviços do porto. O que gasta tempo vira cena. */
 function renderLocalV2() {
   const el = document.getElementById('tab-local');
@@ -3439,8 +3453,8 @@ function renderLocalV2() {
           </div>`;
 
   el.innerHTML = `
-    <div class="space-y-4">
-      <div class="card p-4 space-y-2" data-no-fold="1">
+    <div class="uvp-local-wrap space-y-3">
+      <div class="card uvp-local-head p-4 space-y-2" data-no-fold="1">
         <span id="loc-presence-mode-badge" class="pill text-xs ${isAtSea ? 'bg-sky-500/20 text-sky-200 border-sky-400/40' : 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'}">${isAtSea ? 'Em mar aberto' : 'Atracado'} · ${esc(m.sea)}</span>
         <h2 class="uvp-page-title">${isAtSea ? 'No mar' : esc(m.name)}</h2>
         ${isAtSea ? '<p class="text-sm text-slate-300">A ilha ficou para trás. O que há para fazer agora é a bordo.</p>' : `
@@ -3451,21 +3465,21 @@ function renderLocalV2() {
           <span class="pill bg-slate-800 text-slate-200">Ilha: ${esc(m.posture)}</span>
           <span class="pill bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
         </div>`}
-        <p class="text-xs text-amber-200" data-local-clock="${step ? 'passo' : 'calmo'}">${esc(clock)}</p>
+        ${clock ? `<p class="text-xs text-amber-200" data-local-clock="passo">${esc(clock)}</p>` : '<p class="text-xs text-amber-200 hidden" data-local-clock="calmo"></p>'}
       </div>
 
-      <div id="local-fazer" class="card p-4 space-y-3" data-no-fold="1">
+      <div id="local-fazer" class="card p-4 space-y-2.5" data-no-fold="1">
         <h3 class="text-sm font-bold text-amber-200">O que dá para fazer agora</h3>
         ${doHtml}
       </div>
 
       ${isAtSea ? '' : `
-      <div id="local-lugares" class="card p-4 space-y-3" data-no-fold="1">
+      <div id="local-lugares" class="card p-4 space-y-2.5" data-no-fold="1">
         <h3 class="text-sm font-bold text-amber-200">Lugares da ilha (${seen.length} de ${places.all.length})</h3>
-        <ul class="space-y-2">${places.all.map(placeRow).join('')}</ul>
+        <ul class="space-y-1.5">${places.all.map(placeRow).join('')}</ul>
       </div>`}
 
-      <div id="loc-presence-panel" class="card p-4 space-y-3" data-no-fold="1">
+      <div id="loc-presence-panel" class="card p-4 space-y-2.5" data-no-fold="1">
         <h3 class="text-sm font-bold text-amber-200">${isAtSea ? 'Quem está por perto' : 'Gente que você conhece aqui'}</h3>
         ${isAtSea ? people('sea-encounters', 'Ao alcance da vista', pres.seaEncounters.map(e => personCard(e, e.status || 'em mar aberto')), 'Nenhum outro navio à vista.') : `
         ${people('subplace', 'Em ' + esc(activeSub.name), pres.presentInSubPlace.map(n => personCard(n, '')), 'Ninguém conhecido neste lugar agora.')}
@@ -3477,7 +3491,7 @@ function renderLocalV2() {
         </details>
       </div>
 
-      <div class="grid lg:grid-cols-2 gap-4">
+      <div class="grid lg:grid-cols-2 gap-3">
         ${provisionsDeskHtml()}
         ${islandPartsDeskHtml()}
         ${navigationDeskHtml()}
@@ -3489,14 +3503,14 @@ function renderLocalV2() {
         const words = (state.promises || []).filter(p => p && !p.done && p.npcId);
         const wordsHtml = words.length ? `
           <div id="local-palavra" class="card p-3 space-y-1.5 text-xs">
-            <h3 class="font-bold uppercase tracking-wider text-amber-300 text-[11px]">Palavra dada</h3>
+            <h3 class="font-bold uppercase tracking-wider text-amber-300 text-xs">Palavra dada</h3>
             ${words.map(p => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(p.title.charAt(0).toUpperCase() + p.title.slice(1))}. <span class="${p.dueDay < state.worldDay ? 'text-rose-300' : 'text-slate-400'} tabular-nums">Até o dia ${p.dueDay}</span></div>`).join('')}
           </div>` : '';
         const hooks = ((state.proceduralWorld && state.proceduralWorld.islandHooks) || []).filter(h => h.islandCode === m.code).slice(0, 4);
         return wordsHtml + (hooks.length ? `
           <div id="local-historias" class="card p-3 space-y-1.5 text-xs">
-            <h3 class="font-bold uppercase tracking-wider text-amber-300 text-[11px]">O que o bando descobriu andando por aqui</h3>
-            ${hooks.map(h => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(h.text)} <span class="text-[10px] text-slate-500 tabular-nums">Dia ${h.generatedDay}</span></div>`).join('')}
+            <h3 class="font-bold uppercase tracking-wider text-amber-300 text-xs">O que o bando descobriu andando por aqui</h3>
+            ${hooks.map(h => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(h.text)} <span class="text-xs text-slate-500 tabular-nums">Dia ${h.generatedDay}</span></div>`).join('')}
           </div>` : '');
       })()}
 
@@ -3508,26 +3522,30 @@ function renderLocalV2() {
           <div id="loc-vector-memories" class="card gm-only p-4 space-y-2 text-xs border-violet-500/30">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h3 class="text-xs font-bold uppercase tracking-wider text-violet-200">Memórias relevantes deste local (Vetorial · Anti-Spoiler)</h3>
-              <span class="text-[10px] text-slate-400 tabular-nums">${vecHits.length} registro(s) recuperado(s)</span>
+              <span class="text-xs text-slate-400 tabular-nums">${vecHits.length} registro(s) recuperado(s)</span>
             </div>
             ${vecHits.length
-              ? `<div class="grid sm:grid-cols-3 gap-2">${vecHits.map(h => `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-slate-800 space-y-0.5"><div class="flex items-center justify-between gap-1 text-[10px] text-violet-300"><span>${esc(h.kind)}</span><span class="tabular-nums">${h.score.toFixed(2)}</span></div><div class="font-semibold text-slate-100 truncate">${esc(h.title)}</div><div class="text-[10px] text-slate-400 line-clamp-2">${esc(h.text)}</div></div>`).join('')}</div>`
-              : '<div class="text-[11px] text-slate-400">Nenhuma memória local indexada ainda para este setor.</div>'}
+              ? `<div class="grid sm:grid-cols-3 gap-2">${vecHits.map(h => `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-slate-800 space-y-0.5"><div class="flex items-center justify-between gap-1 text-xs text-violet-300"><span>${esc(h.kind)}</span><span class="tabular-nums">${h.score.toFixed(2)}</span></div><div class="font-semibold text-slate-100 truncate">${esc(h.title)}</div><div class="text-xs text-slate-400 line-clamp-2">${esc(h.text)}</div></div>`).join('')}</div>`
+              : '<div class="text-xs text-slate-400">Nenhuma memória local indexada ainda para este setor.</div>'}
           </div>
         `;
       })()}
 
-      <details id="local-mais" class="uvp-fold card p-4">
-        <summary><span class="text-sm font-bold text-amber-200">Mais sobre ${isAtSea ? 'este mar' : 'a ilha'}</span></summary>
-        <div id="local-mais-corpo" class="space-y-4 pt-3">
-          ${renderIslandHistoryHtml(m)}
-          ${renderIslandDeepBackgroundHtml(m, { history: false })}
-        </div>
+      <details id="local-mais" class="uvp-fold uvp-play-more" data-no-fold="1"${localMoreOpen ? ' open' : ''}>
+        <summary id="local-mais-abrir"><span class="text-sm font-bold text-amber-200">Mais sobre ${isAtSea ? 'este mar' : 'a ilha'}</span></summary>
+        ${sheetHtml('local-mais', isAtSea ? 'Sobre este mar' : 'Mais sobre ' + m.name, `
+          <div id="local-mais-corpo" class="space-y-4">
+            ${renderIslandHistoryHtml(m)}
+            ${renderIslandDeepBackgroundHtml(m, { history: false })}
+          </div>
+        `)}
       </details>
     </div>
   `;
 
   wireDesks(el, renderLocalV2);
+  const localMoreFold = el.querySelector('#local-mais');
+  if (localMoreFold) bindSheet(localMoreFold, (open) => { localMoreOpen = open; });
   el.querySelectorAll('.loc-opt-play').forEach(b => b.addEventListener('click', () => { playOption(b.dataset.opt); jumpToTab('jogar'); }));
   el.querySelectorAll('[data-visit]').forEach(b => b.addEventListener('click', () => {
     const p = places.all.find(x => x.id === b.dataset.visit);
@@ -4624,6 +4642,7 @@ function atlasRouteHtml(isl) {
     : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na Aventura.</p>'}`;
 }
 
+let mapIslandOpen = false;
 function renderAtlasInteractiveSvgMap(container) {
   if (!container || !container.insertBefore) return false;
   const old = container.querySelector('#atlas-svg-map-card');
@@ -4732,21 +4751,31 @@ function renderAtlasInteractiveSvgMap(container) {
         <button type="button" id="map-sea-day" class="uvp-btn-main w-full">Navegar mais um dia</button>
       </div>` : ''}
     ${selMeta ? `
-      <div id="map-island" class="uvp-map-drawer">
-        <span class="uvp-map-grip" aria-hidden="true"></span>
-        <div>
-          <h4 class="uvp-map-isle">${esc(selMeta.name)}</h4>
-          <p class="uvp-map-sub">Ilha rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')} manda no porto</p>
-          <p class="uvp-map-note">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
+      <div class="uvp-map-drawer uvp-map-dock">
+        <div class="uvp-map-dock-head">
+          <div class="min-w-0">
+            <h4 class="uvp-map-isle">${esc(selMeta.name)}</h4>
+            <p class="uvp-map-sub">Rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')}</p>
+          </div>
+          ${here && selected.code === here.code ? '<button type="button" data-go-local class="uvp-btn-line shrink-0">Ver a ilha</button>' : ''}
         </div>
         ${active || (here && selected.code === here.code) ? '' : atlasRouteHtml(selected)}
-        <div class="uvp-map-marks" role="group" aria-label="Marcar ${esc(selMeta.name)}">
-          ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
-            const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
-            return `<button type="button" data-mapmark="${id}" aria-pressed="${on}" class="uvp-sea-chip${on ? ' is-on' : ''}">${mk.icon} ${esc(mk.label)}</button>`;
-          }).join('')}
-          ${here && selected.code === here.code ? '<button type="button" data-go-local class="uvp-btn-line">Ver a ilha</button>' : ''}
-        </div>
+        <details id="map-island-fold" class="uvp-fold uvp-map-sheet" data-no-fold="1"${mapIslandOpen ? ' open' : ''}>
+          <summary id="map-island-btn"><span>Detalhes e marcas de ${esc(selMeta.name)}</span></summary>
+          ${sheetHtml('map-island', selMeta.name, `
+            <div id="map-island" class="space-y-3 text-sm">
+              <p class="uvp-map-sub">Ilha rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')} manda no porto</p>
+              <p class="uvp-map-note">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
+              <div class="uvp-map-marks" role="group" aria-label="Marcar ${esc(selMeta.name)}">
+                ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
+                  const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
+                  return `<button type="button" data-mapmark="${id}" aria-pressed="${on}" class="uvp-sea-chip${on ? ' is-on' : ''}">${mk.icon} ${esc(mk.label)}</button>`;
+                }).join('')}
+              </div>
+              ${here && selected.code === here.code ? '<button type="button" data-go-local class="uvp-btn-line w-full">Ver a ilha</button>' : ''}
+            </div>
+          `)}
+        </details>
       </div>
     ` : ''}
     ${atlasRegionCardHtml(region)}
@@ -4761,6 +4790,9 @@ function renderAtlasInteractiveSvgMap(container) {
 
   if (container.firstChild) container.insertBefore(card, container.firstChild);
   else container.appendChild(card);
+
+  const islandFold = card.querySelector('#map-island-fold');
+  if (islandFold) bindSheet(islandFold, (open) => { mapIslandOpen = open; });
 
   // Redesenha só o mapa e devolve o foco a quem foi tocado.
   const again = (focus) => {
@@ -4888,11 +4920,18 @@ function showCaptainCard() {
     if (r.ok && typeof saveState === 'function') saveState();
     showCaptainCard();
   }));
+  const injuries = state.injuries || [];
+  const injuriesCard = document.createElement('div');
+  injuriesCard.id = 'capitao-ferimentos';
+  injuriesCard.className = 'card p-4 space-y-2 text-xs';
+  injuriesCard.innerHTML = `
+    <h3 class="font-bold uppercase tracking-wider text-rose-300">Ferimentos (${injuries.length})</h3>
+    ${injuries.length ? injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}`;
   const moves = document.createElement('div');
   moves.className = 'card';
   moves.innerHTML = moveBookHtml(window.UVP_COMBAT_RESOLVER.moveBook(), 'capitao-golpes', 'Golpes');
   root.innerHTML = '';
-  root.append(card, moves, talents, book);
+  root.append(card, injuriesCard, moves, talents, book);
   return window.UVP_POWER_REGISTRY.renderHub(inner);
 }
 /** Uma linha de golpe numa ficha: nome, elemento e efeito; o fechado diz o que falta (estágio da fruta ou talento). */
