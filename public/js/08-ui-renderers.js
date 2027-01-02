@@ -941,6 +941,7 @@ function renderJogar() {
     document.body.classList.toggle('uvp-in-combat', Boolean(fight && fight.active));
   }
   el.innerHTML = `
+    ${recapHtml}
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
       ${sceneIsland ? illustrationButton('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI, box: 'uvp-hero-art' }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
       <div class="uvp-hero-shade" aria-hidden="true"></div>
@@ -968,7 +969,7 @@ function renderJogar() {
           <div class="uvp-reading-bar">
             <button type="button" id="btn-modo-leitura" class="uvp-reading-toggle" aria-pressed="${reading ? 'true' : 'false'}">${reading ? 'Modo leitura ligado' : 'Modo leitura'}</button>
           </div>
-          ${s.arcMoment ? arcCard : ''}${recapHtml}
+          ${s.arcMoment ? arcCard : ''}
           ${fight ? `<div class="uvp-fight">${fightCardHtml(fight)}</div>` : ''}
           ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
           <div class="uvp-paper-text">
@@ -1159,6 +1160,7 @@ function renderJogar() {
 
 let missoesFilter = { status: 'Todas', q: '' };
 
+let missoesConseqOpen = false, missoesFiosOpen = false;
 function renderMissoes() {
   const el = document.getElementById('tab-missoes');
   if (!el) return;
@@ -1309,52 +1311,54 @@ function renderMissoes() {
         </div>
       </div>
 
-      <!-- Coluna 3: Consequências Atrasadas (Read-Only) -->
-      <div class="card p-4 space-y-3 border-rose-500/30">
-        <div class="flex items-center justify-between">
-          <h3 class="font-display text-base font-bold text-rose-200">Consequências da História</h3>
-        </div>
-        <p class="text-[10px] text-slate-400">O que o bando fez e ainda não voltou para cobrar.</p>
-        <div class="space-y-2 max-h-[320px] overflow-y-auto scroll-thin">
-          ${state.delayedConsequences.length ? state.delayedConsequences.map(dc => `
-            <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
-              <div class="flex items-start justify-between gap-2">
-                <strong class="text-slate-100 leading-snug">${esc(dc.title)}</strong>
-                <span class="pill shrink-0 !py-0 !px-1.5 !text-[9px] ${dc.status === 'ativa' ? 'bg-rose-500/25 text-rose-100 border-rose-400/50' : 'bg-amber-500/20 text-amber-200 border-amber-400/40'}">${dc.status === 'ativa' ? 'ATIVA' : `em ${dc.turnsLeft}d`}</span>
+      <!-- Coluna 3: Consequências Atrasadas (Read-Only) em folha -->
+      <details id="missoes-conseq-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${missoesConseqOpen ? ' open' : ''}>
+        <summary id="missoes-conseq-btn"><span class="text-sm font-bold text-rose-200">Consequências da História (${state.delayedConsequences.length})</span></summary>
+        ${sheetHtml('missoes-conseq', 'Consequências da História', `
+          <p class="text-xs text-slate-400">O que o bando fez e ainda não voltou para cobrar.</p>
+          <div class="space-y-2 text-xs">
+            ${state.delayedConsequences.length ? state.delayedConsequences.map(dc => `
+              <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-1">
+                <div class="flex items-start justify-between gap-2">
+                  <strong class="text-slate-100 leading-snug">${esc(dc.title)}</strong>
+                  <span class="pill shrink-0 !py-0 !px-1.5 text-xs ${dc.status === 'ativa' ? 'bg-rose-500/25 text-rose-100 border-rose-400/50' : 'bg-amber-500/20 text-amber-200 border-amber-400/40'}">${dc.status === 'ativa' ? 'ATIVA' : `em ${dc.turnsLeft}d`}</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-400">
+                  <span class="pill !py-0 !px-1 text-xs ${sevBadge(dc.severity || 'Média')}">${esc(dc.severity || 'Média')}</span>
+                  <span>${esc(dc.origin || dc.linkedSystem || 'Evento do mundo vivo')}</span>
+                </div>
               </div>
-              <div class="flex flex-wrap items-center gap-1.5 text-[10px] text-slate-400">
-                <span class="pill !py-0 !px-1 !text-[9px] ${sevBadge(dc.severity || 'Média')}">${esc(dc.severity || 'Média')}</span>
-                <span>${esc(dc.origin || dc.linkedSystem || 'Evento do mundo vivo')}</span>
-              </div>
-            </div>
-          `).join('') : '<div class="text-slate-400">Nada a caminho, que se saiba.</div>'}
-        </div>
-      </div>
+            `).join('') : '<div class="text-slate-400">Nada a caminho, que se saiba.</div>'}
+          </div>
+        `)}
+      </details>
     </div>
 
-    <!-- Fios Vivos Interligados ao Resto do App -->
-    <div class="grid md:grid-cols-3 gap-4 text-xs">
-      <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase text-amber-300 text-[11px]">Cartazes de Recompensa (${activeBounties.length} ativos)</h3>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Cartazes de recompensa">
-          ${activeBounties.length ? activeBounties.map(b => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800 flex justify-between gap-2"><span class="truncate"><strong>${esc(b.target)}</strong> · ${esc(b.sea)}</span><span class="text-amber-300 shrink-0">${esc(b.status)}</span></div>`).join('') : '<div class="text-slate-400">Nenhum cartaz ativo.</div>'}
+    <details id="missoes-fios-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${missoesFiosOpen ? ' open' : ''}>
+      <summary id="missoes-fios-btn"><span class="text-sm font-bold text-amber-200">Cartazes (${activeBounties.length}), dívidas (${activeDebts.length}) e rumores (${recentRumors.length})</span></summary>
+      ${sheetHtml('missoes-fios', 'Cartazes, dívidas e rumores', `
+        <div class="grid md:grid-cols-3 gap-3 text-xs">
+          <div class="space-y-1.5">
+            <h3 class="font-bold uppercase text-amber-300 text-xs">Cartazes de Recompensa (${activeBounties.length})</h3>
+            ${activeBounties.length ? activeBounties.map(b => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800 flex justify-between gap-2"><span class="truncate"><strong>${esc(b.target)}</strong> · ${esc(b.sea)}</span><span class="text-amber-300 shrink-0">${esc(b.status)}</span></div>`).join('') : '<div class="text-slate-400">Nenhum cartaz ativo.</div>'}
+          </div>
+          <div class="space-y-1.5">
+            <h3 class="font-bold uppercase text-rose-300 text-xs">Dívidas (${activeDebts.length})</h3>
+            ${activeDebts.length ? activeDebts.map(d => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800 flex justify-between gap-2"><span class="truncate">${esc(d.title)}</span><strong class="text-rose-200 shrink-0">${fmtBerries(d.amount)}</strong></div>`).join('') : '<div class="text-slate-400">Nenhuma dívida em aberto.</div>'}
+          </div>
+          <div class="space-y-1.5">
+            <h3 class="font-bold uppercase text-sky-300 text-xs">Rumores Recentes (${recentRumors.length})</h3>
+            ${recentRumors.length ? recentRumors.map(r => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800"><div class="text-xs text-sky-300 font-semibold">${esc(r.source)} · Dia ${r.day}</div><div class="text-xs text-slate-300">${esc(r.spreadVersion || r.trueVersion)}</div></div>`).join('') : '<div class="text-slate-400">Sem rumores em circulação.</div>'}
+          </div>
         </div>
-      </div>
-      <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase text-rose-300 text-[11px]">Dívidas & Pressão Financeira (${activeDebts.length})</h3>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Dívidas">
-          ${activeDebts.length ? activeDebts.map(d => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800 flex justify-between gap-2"><span class="truncate">${esc(d.title)}</span><strong class="text-rose-200 shrink-0">${fmtBerries(d.amount)}</strong></div>`).join('') : '<div class="text-slate-400">Nenhuma dívida em aberto.</div>'}
-        </div>
-      </div>
-      <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase text-sky-300 text-[11px]">Rumores Recentes (${recentRumors.length})</h3>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Rumores recentes">
-          ${recentRumors.length ? recentRumors.map(r => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800"><div class="text-[10px] text-sky-300 font-semibold">${esc(r.source)} · Dia ${r.day}</div><div class="text-[11px] text-slate-300">${esc(r.spreadVersion || r.trueVersion)}</div></div>`).join('') : '<div class="text-slate-400">Sem rumores em circulação.</div>'}
-        </div>
-      </div>
-    </div>
+      `)}
+    </details>
   `;
 
+  const cFold = el.querySelector('#missoes-conseq-fold');
+  if (cFold) bindSheet(cFold, (open) => { missoesConseqOpen = open; });
+  const fFold = el.querySelector('#missoes-fios-fold');
+  if (fFold) bindSheet(fFold, (open) => { missoesFiosOpen = open; });
   el.querySelectorAll('.ms-filter-btn').forEach(b => b.onclick = () => { missoesFilter.status = b.dataset.mst; renderMissoes(); });
   el.querySelectorAll('.ms-track-btn').forEach(b => b.onclick = () => {
     state.trackedQuestId = b.dataset.trackQid;
@@ -4146,6 +4150,7 @@ function renderCrewMemorialHtml() {
     </div>`;
 }
 
+let tripRolesOpen = false, tripVidaLogOpen = false, tripOficinaOpen = false, tripPresosOpen = false;
 function renderTripulacaoV2() {
   const el = document.getElementById('tab-tripulacao');
   if (!el) return;
@@ -4154,6 +4159,13 @@ function renderTripulacaoV2() {
   const allInv = [...(state.shipInventory || []), ...(state.groupInventory || [])];
 
   const subBtn = (id, label) => `<button type="button" data-tsub="${id}" class="tsub-btn uvp-chip${tripSubTab === id ? ' is-on' : ''}" aria-pressed="${tripSubTab === id}">${esc(label)}</button>`;
+  const crewCardHtml = (m, picked) => `
+          <button type="button" data-pickcrew="${esc(m.name)}" class="pick-crew-btn uvp-crew-card${picked && picked.name === m.name ? ' is-on' : ''}${m.role === 'Capitão' || !m.bond ? ' is-captain' : ''}">
+            ${illustrationImg('pessoa', m, 'uvp-crew-face')}
+            <div class="uvp-crew-name">${esc(m.name)}</div>
+            <div class="uvp-crew-role">${esc(m.role)} · ${m.age}a</div>
+            <div class="uvp-crew-bond">${m.rare ? '<strong class="text-amber-200">Raro</strong> · ' : ''}${esc(m.bond || 'Comanda o bando')}</div>
+          </button>`;
   // Três partes grandes (redesign de 30/12): a gente, o navio e o porão. Cada uma abre na primeira das suas.
   const CREW_PARTS = [
     { id: 'gente', label: 'Tripulação', subs: ['fichas', 'recap', 'relacoes', 'treinos', 'vida'] },
@@ -4168,34 +4180,30 @@ function renderTripulacaoV2() {
     const picked = selectedCrewSheetName ? members.find(m => m.name === selectedCrewSheetName) : null;
     bodyHtml = `
       ${members.length > 4 ? `<input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" aria-label="Buscar por nome, função, estado" placeholder="Buscar por nome, função, estado..." class="uvp-input">` : ''}
-      ${picked ? renderCrewFullSheetHtml(picked) : ''}
+      ${picked ? `<details id="trip-ficha-fold" class="uvp-fold uvp-play-more" data-no-fold="1" open>
+        <summary id="trip-ficha-btn"><span class="text-sm font-bold text-amber-200">Ficha de ${esc(picked.name)}</span></summary>
+        ${sheetHtml('trip-ficha', picked.name, renderCrewFullSheetHtml(picked))}
+      </details>` : ''}
       <div id="trip-fichas-grid" class="uvp-crew-grid">
-        ${shown.map(m => `
-          <button type="button" data-pickcrew="${esc(m.name)}" class="pick-crew-btn uvp-crew-card${picked && picked.name === m.name ? ' is-on' : ''}${m.role === 'Capitão' || !m.bond ? ' is-captain' : ''}">
-            ${illustrationImg('pessoa', m, 'uvp-crew-face')}
-            <div class="uvp-crew-name">${esc(m.name)}</div>
-            <div class="uvp-crew-role">${esc(m.role)} · ${m.age}a</div>
-            <div class="uvp-crew-bond">${m.rare ? '<strong class="text-amber-200">Raro</strong> · ' : ''}${esc(m.bond || 'Comanda o bando')}</div>
-          </button>
-        `).join('')}
+        ${shown.map(m => crewCardHtml(m, picked)).join('')}
         ${tripSearchQ ? '' : crewVacancyCardsHtml()}
       </div>
       ${crewVacancyHintHtml()}
       ${renderCrewMemorialHtml()}
       <p class="uvp-hint">Gente nova entra pela história. Toque numa vaga para ver o que ela dá ao bando.</p>
-      <details class="uvp-fold"><summary><span class="text-sm font-bold">Funções a bordo e troca de função</span></summary><div class="space-y-3 pt-2">
-      ${renderCrewClassesPanelHtml()}
-      ${renderCrewClassFormHtml()}
-      </div></details>
+      <details id="trip-roles-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${tripRolesOpen ? ' open' : ''}>
+        <summary><span class="text-sm font-bold">Funções a bordo e troca de função</span></summary>
+        ${sheetHtml('trip-funcoes', 'Funções a bordo', renderCrewClassesPanelHtml() + renderCrewClassFormHtml())}
+      </details>
     `;
   } else if (tripSubTab === 'recap') {
     bodyHtml = `
       <div class="grid sm:grid-cols-2 gap-2.5 text-xs">
         ${members.map(m => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
-            <div class="flex items-center gap-2">${illustrationImg('pessoa', m, 'w-12 h-12 rounded-lg object-cover border border-amber-400/35')}<div><strong class="text-amber-200">${esc(m.name)}</strong><div class="text-[10px] text-slate-400">${esc(m.role)} · ${m.age}a · ${fmtBerries(m.bounty)}</div></div></div>
-            <div class="text-[11px] text-slate-300">${esc(m.personality)}</div>
-            <div class="text-[10px] text-emerald-300">Habilidades: ${m.skills.length ? m.skills.map(s => esc(s.name)).join(', ') : 'a revelar em cena'}</div>
+            <div class="flex items-center gap-2">${illustrationImg('pessoa', m, 'w-12 h-12 rounded-lg object-cover border border-amber-400/35')}<div><strong class="text-amber-200">${esc(m.name)}</strong><div class="text-xs text-slate-400">${esc(m.role)} · ${m.age}a · ${fmtBerries(m.bounty)}</div></div></div>
+            <div class="text-xs text-slate-300">${esc(m.personality)}</div>
+            <div class="text-xs text-emerald-300">Habilidades: ${m.skills.length ? m.skills.map(s => esc(s.name)).join(', ') : 'a revelar em cena'}</div>
           </div>
         `).join('')}
       </div>
@@ -4205,14 +4213,14 @@ function renderTripulacaoV2() {
     const filteredRels = relEntries.filter(([k]) => tripRelFilterPerson === 'todas' || k.split(' | ').includes(tripRelFilterPerson));
     bodyHtml = `
       <div class="flex flex-wrap gap-1.5">
-        <button data-rperson="todas" class="rperson-btn px-2.5 py-1 rounded-full text-[11px] border ${tripRelFilterPerson === 'todas' ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Todas as pessoas</button>
-        ${names.map(nm => `<button data-rperson="${esc(nm)}" class="rperson-btn px-2.5 py-1 rounded-full text-[11px] border ${tripRelFilterPerson === nm ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(nm)}</button>`).join('')}
+        <button data-rperson="todas" class="rperson-btn px-2.5 py-1 rounded-full text-xs border ${tripRelFilterPerson === 'todas' ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Todas as pessoas</button>
+        ${names.map(nm => `<button data-rperson="${esc(nm)}" class="rperson-btn px-2.5 py-1 rounded-full text-xs border ${tripRelFilterPerson === nm ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(nm)}</button>`).join('')}
       </div>
       <div class="space-y-2 text-xs">
         ${filteredRels.length ? filteredRels.map(([k, r]) => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
             <div class="flex flex-wrap justify-between gap-2"><strong class="text-slate-100">${esc(k.replace(' | ', ' × '))}</strong>${renderRelDotsHtml(Math.round((r.affinity - 50) / 10))}</div>
-            <div class="text-[11px] text-slate-400">${r.note ? esc(r.note) + ' ' : ''}Afinidade ${r.affinity}/100 · Tensão ${r.tension}/100</div>
+            <div class="text-xs text-slate-400">${r.note ? esc(r.note) + ' ' : ''}Afinidade ${r.affinity}/100 · Tensão ${r.tension}/100</div>
           </div>
         `).join('') : '<div class="text-slate-400 text-xs">Quem se entende, quem se estranha: aparece aqui conforme a história anda.</div>'}
       </div>
@@ -4220,12 +4228,12 @@ function renderTripulacaoV2() {
   } else if (tripSubTab === 'treinos') {
     bodyHtml = `
       <div class="space-y-2 text-xs">
-        ${(state.crewTrainings || []).length ? `<div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1"><strong class="text-emerald-200">Treinos feitos</strong>${state.crewTrainings.slice(0, 8).map(t => `<div class="text-[11px] text-slate-300">Dia ${t.day} · <strong>${esc(t.who)}</strong>: ${esc(t.text)}</div>`).join('')}</div>` : ''}
-        <div class="text-[11px] text-slate-400">O que falta para cada um crescer. Treino de tripulante acontece por conta própria e melhora o que a função dele rende.</div>
+        ${(state.crewTrainings || []).length ? `<div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1"><strong class="text-emerald-200">Treinos feitos</strong>${state.crewTrainings.slice(0, 8).map(t => `<div class="text-xs text-slate-300">Dia ${t.day} · <strong>${esc(t.who)}</strong>: ${esc(t.text)}</div>`).join('')}</div>` : ''}
+        <div class="text-xs text-slate-400">O que falta para cada um crescer. Treino de tripulante acontece por conta própria e melhora o que a função dele rende.</div>
         ${members.map(m => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1.5">
             <strong class="text-amber-200">${esc(m.name)}</strong>
-            ${m.skills.length ? m.skills.map(s => `<div class="text-[11px] text-slate-300">• <strong>${esc(s.name)}</strong> (${esc(s.status)}): ${esc(s.toEvolve || 'Em evolução contínua')}</div>`).join('') : '<div class="text-[11px] text-slate-400">Nenhum treino registrado ainda.</div>'}
+            ${m.skills.length ? m.skills.map(s => `<div class="text-xs text-slate-300">• <strong>${esc(s.name)}</strong> (${esc(s.status)}): ${esc(s.toEvolve || 'Em evolução contínua')}</div>`).join('') : '<div class="text-xs text-slate-400">Nenhum treino registrado ainda.</div>'}
           </div>
         `).join('')}
       </div>
@@ -4235,28 +4243,33 @@ function renderTripulacaoV2() {
     const shownVida = (state.crewLifeEvents || []).filter(e => tripVidaCat === 'Todos' || e.cat === tripVidaCat);
     bodyHtml = `
       ${renderAboardHtml()}
-      <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-500/30 space-y-1 text-xs">
-        <div class="font-bold text-amber-200 text-[11px]">Entre uma cena e outra</div>
-        <div class="text-[11px] text-slate-300">Quem está sem tarefa convive: conversa, compete, cuida. Cada momento mexe na relação dos dois.</div>
-      </div>
-      ${nightDeckHtml()}
-      <div class="flex flex-wrap gap-1">${cats.map(c => `<button data-vcat="${c}" class="vcat-btn px-2.5 py-1 rounded-full text-[11px] border ${tripVidaCat === c ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}</div>
-      <div class="space-y-2 text-xs">
-        ${shownVida.length ? shownVida.map(e => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><strong>${esc(e.pair)}</strong> · <span class="text-amber-300">${esc(e.cat)}</span> · <span class="text-slate-400">Dia ${e.day}</span><div class="text-[11px] text-slate-300 mt-0.5">${esc(e.text)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum registro nesta categoria ainda. Precisa de pelo menos duas pessoas a bordo sem tarefa.</div>'}
-      </div>
+      <details id="trip-vida-log-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${tripVidaLogOpen ? ' open' : ''}>
+        <summary><span class="text-sm font-bold text-amber-200">Convés à noite e convivência (${shownVida.length})</span></summary>
+        ${sheetHtml('trip-vida-log', 'Convés e convivência', `
+          <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-500/30 space-y-1 text-xs">
+            <div class="font-bold text-amber-200">Entre uma cena e outra</div>
+            <div class="text-slate-300">Quem está sem tarefa convive: conversa, compete, cuida. Cada momento mexe na relação dos dois.</div>
+          </div>
+          ${nightDeckHtml()}
+          <div class="flex flex-wrap gap-1">${cats.map(c => `<button data-vcat="${c}" class="vcat-btn px-2.5 py-1 rounded-full text-xs border ${tripVidaCat === c ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}</div>
+          <div class="space-y-2 text-xs">
+            ${shownVida.length ? shownVida.map(e => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><strong>${esc(e.pair)}</strong> · <span class="text-amber-300">${esc(e.cat)}</span> · <span class="text-slate-400">Dia ${e.day}</span><div class="text-slate-300 mt-0.5">${esc(e.text)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum registro nesta categoria ainda. Precisa de pelo menos duas pessoas a bordo sem tarefa.</div>'}
+          </div>
+        `)}
+      </details>
     `;
   } else if (tripSubTab === 'inventario') {
     const shownInv = allInv.filter(it => !tripInvOnlyInUse || it.inUse);
     bodyHtml = `
       <div class="flex gap-2">
-        <button id="inv-all" class="px-2.5 py-1 rounded-full text-[11px] border ${!tripInvOnlyInUse ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Todos (${allInv.length})</button>
-        <button id="inv-use" class="px-2.5 py-1 rounded-full text-[11px] border ${tripInvOnlyInUse ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Em uso</button>
+        <button id="inv-all" class="px-2.5 py-1 rounded-full text-xs border ${!tripInvOnlyInUse ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Todos (${allInv.length})</button>
+        <button id="inv-use" class="px-2.5 py-1 rounded-full text-xs border ${tripInvOnlyInUse ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Em uso</button>
       </div>
       <div class="space-y-2 text-xs">
         ${shownInv.length ? shownInv.map(it => `
           <details class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
-            <summary class="cursor-pointer font-bold text-slate-100">${esc(it.item || it.name)} <span class="text-[10px] text-slate-400 font-normal">· Qtd. ${it.qty || 1}</span></summary>
-            <div class="mt-2 space-y-1 text-[11px] text-slate-400">
+            <summary class="cursor-pointer font-bold text-slate-100">${esc(it.item || it.name)} <span class="text-xs text-slate-400 font-normal">· Qtd. ${it.qty || 1}</span></summary>
+            <div class="mt-2 space-y-1 text-xs text-slate-400">
               ${illustrationThumb('item', { name: it.item || it.name, bg: it.background })}
               ${sheetRowsHtml([['Dono atual', it.owner || shipDisplayName()], ['Procedência', it.source || it.background || 'Ninguém anotou como chegou ao navio.'], ['Uso', 'Carga do porão. Só rende em luta o que está no baú do capitão, em Equipamento do Capitão.']])}
             </div>
@@ -4270,20 +4283,26 @@ function renderTripulacaoV2() {
     const sysList = Object.values(state.shipSystems);
     bodyHtml = `
       <div class="flex flex-wrap gap-1.5">
-        ${['estado','porao','itens','vinculos'].map(s => `<button data-ssub="${s}" class="ssub-btn px-2.5 py-1 rounded-full text-[11px] border ${tripShipSub === s ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${s === 'estado' ? 'Estado' : s === 'porao' ? 'Porão' : s === 'itens' ? 'Itens do grupo' : 'Vínculos'}</button>`).join('')}
+        ${['estado','porao','itens','vinculos'].map(s => `<button data-ssub="${s}" class="ssub-btn px-2.5 py-1 rounded-full text-xs border ${tripShipSub === s ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${s === 'estado' ? 'Estado' : s === 'porao' ? 'Porão' : s === 'itens' ? 'Itens do grupo' : 'Vínculos'}</button>`).join('')}
       </div>
       <div class="grid sm:grid-cols-2 gap-2.5 text-xs">
         ${sysList.map(sy => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1.5">
             ${renderProgressBarHtml(sy.label, sy.val, 100, sy.val >= 70 ? 'bg-emerald-400' : sy.val >= 45 ? 'bg-amber-400' : 'bg-rose-500')}
-            <div class="text-[11px] text-slate-300">${esc(sy.note)}</div>
-            <div class="text-[10px] text-amber-300/90"><strong>Próximo passo:</strong> ${esc(sy.next)}</div>
+            <div class="text-xs text-slate-300">${esc(sy.note)}</div>
+            <div class="text-xs text-amber-300/90"><strong>Próximo passo:</strong> ${esc(sy.next)}</div>
           </div>
         `).join('')}
       </div>
-      ${workshopDeskHtml()}
       ${portDeskHtml()}
-      ${prisonersDeskHtml()}
+      <details id="trip-oficina-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${tripOficinaOpen ? ' open' : ''}>
+        <summary><span class="text-sm font-bold text-amber-200">Oficina e consertos a bordo</span></summary>
+        ${sheetHtml('trip-oficina', 'Oficina e consertos', workshopDeskHtml())}
+      </details>
+      <details id="trip-presos-fold" class="uvp-fold uvp-play-more" data-no-fold="1"${tripPresosOpen ? ' open' : ''}>
+        <summary><span class="text-sm font-bold text-sky-200">Presos a bordo (${(state.prisonersList || []).length})</span></summary>
+        ${sheetHtml('trip-presos', 'Presos a bordo', prisonersDeskHtml())}
+      </details>
     `;
   }
 
@@ -4319,6 +4338,12 @@ function renderTripulacaoV2() {
     </div>
   `;
 
+  const bindS = (id, fn) => { const f = el.querySelector(id); if (f) bindSheet(f, fn); };
+  bindS('#trip-ficha-fold', (open) => { if (!open && selectedCrewSheetName) { selectedCrewSheetName = null; renderTripulacaoV2(); } });
+  bindS('#trip-roles-fold', (open) => { tripRolesOpen = open; });
+  bindS('#trip-vida-log-fold', (open) => { tripVidaLogOpen = open; });
+  bindS('#trip-oficina-fold', (open) => { tripOficinaOpen = open; });
+  bindS('#trip-presos-fold', (open) => { tripPresosOpen = open; });
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
   el.querySelectorAll('[data-vaga]').forEach(b => b.addEventListener('click', () => { crewVacancyPick = crewVacancyPick === b.dataset.vaga ? '' : b.dataset.vaga; renderTripulacaoV2(); const h = document.getElementById('trip-vacancy-hint'); if (h && h.scrollIntoView) h.scrollIntoView({ block: 'nearest' }); }));
   const crewNameBtn = el.querySelector('#btn-crew-name');
@@ -4354,19 +4379,7 @@ function renderTripulacaoV2() {
       const allM = getAllSheetMembers();
       const pickedNow = selectedCrewSheetName ? allM.find(m => m.name === selectedCrewSheetName) : null;
       const shown = allM.filter(m => !qL || `${m.name} ${m.role} ${m.epithet}`.toLowerCase().includes(qL));
-      grid.innerHTML = shown.map(m => `
-        <button data-pickcrew="${esc(m.name)}" class="pick-crew-btn text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border ${pickedNow && pickedNow.name === m.name ? 'border-amber-400' : 'border-slate-800'} space-y-1.5 transition">
-          <div class="flex items-center gap-2.5">
-            ${illustrationImg('pessoa', m, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover shrink-0')}
-            <div class="min-w-0">
-              <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
-              <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
-              <div class="text-[10px] text-emerald-300">${esc(m.bond || 'Comanda o bando')}</div>
-            </div>
-          </div>
-          <div class="text-[11px] text-slate-400 line-clamp-2">${esc(m.personality)}</div>
-        </button>
-      `).join('');
+      grid.innerHTML = shown.map(m => crewCardHtml(m, pickedNow)).join('');
       grid.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));
     } else {
       renderTripulacaoV2();
@@ -4877,6 +4890,7 @@ function foldTab(tab) {
  * Ficha do capitão no alto da aba Capitão (redesign de 30/12): quem ele é e o que o poder dele já faz.
  * Lê a mesma ficha da tripulação (captainSheetSkills); não muda nada no jogo.
  */
+let capMovesOpen = false, capTalentsOpen = false;
 function showCaptainCard() {
   const root = document.getElementById('tab-poderes');
   if (!root) return;
@@ -4887,6 +4901,7 @@ function showCaptainCard() {
   const facts = [cc.crewClass, cc.age ? cc.age + ' anos' : '', state.meta.totalBounty > 0 ? 'Cartaz ' + fmtBerries(state.meta.totalBounty) : 'Sem cartaz'].filter(Boolean);
   const card = document.createElement('div');
   card.className = 'card uvp-captain';
+  card.dataset.noFold = '1';
   card.innerHTML = `
     <div class="uvp-captain-head">
       <span class="uvp-captain-badge" aria-hidden="true">${esc(String(name).trim().charAt(0).toUpperCase())}</span>
@@ -4901,38 +4916,37 @@ function showCaptainCard() {
         <div class="uvp-captain-power-stage">${esc(sk.kind)} · ${esc(sk.status)}</div>
         <div class="uvp-captain-power-next">${esc(sk.toEvolve)}</div>
       </div>`).join('')}</div>` : ''}`;
-  // O livro de todos os poderes do mundo fica num bloco que abre: a aba abre na ficha, não numa enciclopédia.
-  // O livro desenha num lugar só dele, assim os filtros do livro não apagam a ficha.
-  const book = document.createElement('details');
-  book.className = 'uvp-fold uvp-power-book';
-  book.open = powerBookOpen;
-  book.innerHTML = '<summary><h3 class="text-sm font-bold">Todos os poderes do mundo</h3></summary>';
-  const inner = document.createElement('div');
-  inner.className = 'uvp-power-book-body';
-  book.appendChild(inner);
-  book.addEventListener('toggle', () => { powerBookOpen = book.open; });
-  const talents = document.createElement('div');
-  talents.className = 'card';
-  talents.innerHTML = captainTalentsHtml();
+  const injuries = state.injuries || [];
+  const injuriesCard = document.createElement('div');
+  injuriesCard.id = 'capitao-ferimentos';
+  injuriesCard.className = 'card p-4 space-y-2 text-xs';
+  injuriesCard.dataset.noFold = '1';
+  injuriesCard.innerHTML = `
+    <h3 class="font-bold uppercase tracking-wider text-rose-300">Ferimentos (${injuries.length})</h3>
+    ${injuries.length ? injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}`;
+  const makeSheet = (id, title, label, body, isOpen, onToggle) => {
+    const f = document.createElement('details');
+    f.id = id + '-fold';
+    f.className = 'uvp-fold uvp-play-more';
+    f.dataset.noFold = '1';
+    f.open = isOpen;
+    f.innerHTML = `<summary id="${id}-btn"><span class="text-sm font-bold">${esc(label)}</span></summary>${sheetHtml(id, title, body)}`;
+    bindSheet(f, onToggle);
+    return f;
+  };
+  const moves = makeSheet('capitao-golpes', 'Golpes do capitão', 'Golpes', moveBookHtml(window.UVP_COMBAT_RESOLVER.moveBook(), 'capitao-golpes', 'Golpes'), capMovesOpen, o => { capMovesOpen = o; });
+  const tLeft = window.UVP_COMBAT_RESOLVER.talentView().left;
+  const talents = makeSheet('capitao-talentos', 'Árvore de talentos', `Árvore de talentos${tLeft ? ` (${tLeft} livre${tLeft === 1 ? '' : 's'})` : ''}`, captainTalentsHtml(), capTalentsOpen, o => { capTalentsOpen = o; });
   talents.querySelectorAll('[data-talent]').forEach(b => b.addEventListener('click', () => {
     const r = window.UVP_COMBAT_RESOLVER.learnTalent(b.dataset.talent);
     if (typeof showToast === 'function') showToast(r.ok ? 'Talento aprendido: ' + r.name + '.' : r.msg, r.ok ? 'ok' : 'err');
     if (r.ok && typeof saveState === 'function') saveState();
     showCaptainCard();
   }));
-  const injuries = state.injuries || [];
-  const injuriesCard = document.createElement('div');
-  injuriesCard.id = 'capitao-ferimentos';
-  injuriesCard.className = 'card p-4 space-y-2 text-xs';
-  injuriesCard.innerHTML = `
-    <h3 class="font-bold uppercase tracking-wider text-rose-300">Ferimentos (${injuries.length})</h3>
-    ${injuries.length ? injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}`;
-  const moves = document.createElement('div');
-  moves.className = 'card';
-  moves.innerHTML = moveBookHtml(window.UVP_COMBAT_RESOLVER.moveBook(), 'capitao-golpes', 'Golpes');
+  const book = makeSheet('capitao-poderes', 'Todos os poderes do mundo', 'Todos os poderes do mundo', '<div class="uvp-power-book-body"></div>', powerBookOpen, o => { powerBookOpen = o; });
   root.innerHTML = '';
   root.append(card, injuriesCard, moves, talents, book);
-  return window.UVP_POWER_REGISTRY.renderHub(inner);
+  return window.UVP_POWER_REGISTRY.renderHub(book.querySelector('.uvp-power-book-body'));
 }
 /** Uma linha de golpe numa ficha: nome, elemento e efeito; o fechado diz o que falta (estágio da fruta ou talento). */
 function moveLineHtml(m) {
