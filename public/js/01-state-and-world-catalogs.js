@@ -910,17 +910,24 @@ function regionOfPlace(place) {
   if (sea === 'Inferno' || sea === 'Ilha dos Homens-Peixe') return sea;
   const meta = String(place.meta || '');
   if (place.specialZone === 'Ilha do Céu' || /Ilha do Céu/.test(meta)) return 'Ilhas do Céu';
+  if (place.zoneKind && place.region && REGION_DIFFICULTY.regions[place.region]) return place.region;
   return REGION_DIFFICULTY.regions[sea] ? sea : 'Mar do Leste';
 }
 
 /**
- * Faixa de rank de um lugar, com o teto ampliado de Ilha Secreta (+1) e Lendária (+2).
+ * Faixa de rank de um lugar, com o teto ampliado de Ilha Secreta (+1), Lendária (+2)
+ * e faixa canônica própria (até SSS) para Zonas Perigosas e Portal do Vazio.
  * @param {object|string} place
  * @returns {{region:string, min:string, max:string}}
  */
 function regionRankRange(place) {
   const region = regionOfPlace(place);
   const r = REGION_DIFFICULTY.regions[region];
+  if (place && typeof place === 'object' && (place.zoneKind === 'zona_perigosa' || place.zoneKind === 'portal_vazio' || place.specialZone === 'Zona Perigosa' || place.specialZone === 'Portal do Vazio')) {
+    const min = (place.minRank && RANK_TIERS.includes(place.minRank)) ? place.minRank : r.min;
+    const max = (place.maxRank && RANK_TIERS.includes(place.maxRank)) ? place.maxRank : 'SSS';
+    return { region, min, max };
+  }
   let zone = (place && typeof place === 'object') ? place.specialZone : null;
   if (!zone && place && typeof place === 'object' && place.meta) {
     zone = /Ilha Lendária/.test(place.meta) ? 'Ilha Lendária' : /Ilha Secreta/.test(place.meta) ? 'Ilha Secreta' : null;

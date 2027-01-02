@@ -6146,12 +6146,30 @@
       return { ok: false, msg: found.tech.name + ' exige estágio ' + found.tech.stage + '; o capitão está no estágio ' + st.stage + ' (' + st.label + ').', blockedByRule: 'POWER-STAGE' };
     }
     if (!knowsTechnique(ps, found.systemId, found.tech)) return { ok: false, msg: found.tech.name + ' ainda não sai: falta treino.', blockedByRule: 'POWER-LEARNING' };
-    const energy = Number(ps.energy[found.systemId] || 0);
-    const overexert = energy < found.tech.cost;
-    if (overexert && !o.overexert) {
-      return { ok: false, msg: 'Energia insuficiente para ' + found.tech.name + ' (' + energy + '/' + found.tech.cost + '). Forçar além do limite causa uma lesão de alguns dias.', blockedByRule: 'POWER-ENERGY' };
+    const elem = techElement(found.tech);
+    const cs = ensureCultureState(ps);
+    const cultEval = (window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.evaluateCultureMechanics === 'function')
+      ? window.UVP_LORE_MOTOR.evaluateCultureMechanics(Object.assign({}, o, {
+          attackerSystem: found.systemId,
+          attackerElement: o.attackerElement || elem || '',
+          attackerStage: st.stage
+        }), cs)
+      : null;
+    if (cultEval && cultEval.blocked) {
+      return {
+        ok: false,
+        msg: (cultEval.reasons && cultEval.reasons[0]) || 'Técnica bloqueada pela condição atual.',
+        blockedByRule: cultEval.blockedByRule || 'CULTURE-RULE',
+        cultureMechanics: cultEval
+      };
     }
-    return { ok: true, found, ps, energy, overexert };
+    const effectiveCost = Math.round(found.tech.cost * (cultEval && Number.isFinite(cultEval.costMult) ? cultEval.costMult : 1));
+    const energy = Number(ps.energy[found.systemId] || 0);
+    const overexert = energy < effectiveCost;
+    if (overexert && !o.overexert) {
+      return { ok: false, msg: 'Energia insuficiente para ' + found.tech.name + ' (' + energy + '/' + effectiveCost + '). Forçar além do limite causa uma lesão de alguns dias.', blockedByRule: 'POWER-ENERGY', effectiveCost, cultureMechanics: cultEval };
+    }
+    return { ok: true, found, ps, energy, overexert, effectiveCost, cultureMechanics: cultEval };
   }
 
   /**
@@ -6162,29 +6180,32 @@
   function useTechnique(techId, opts) {
     const chk = checkTechnique(techId, opts);
     if (!chk.ok) return chk;
-    const { found, ps, energy, overexert } = chk;
+    const { found, ps, energy, overexert, effectiveCost, cultureMechanics } = chk;
+    const costPaid = Number.isFinite(effectiveCost) ? effectiveCost : found.tech.cost;
     const gate = rulesGateCheck('Usar técnica ' + found.tech.name, { actionType: 'POWER_USE', techniqueId: found.tech.id, systemId: found.systemId, fruitSuppressed: Boolean(opts && opts.fruitSuppressed), overexert: Boolean(opts && opts.overexert) });
     if (gate && gate.allowed === false) return { ok: false, msg: gate.reason || 'Bloqueado pela Autoridade de Regras.', blockedByRule: gate.blockedByRule || 'RULES_GATE' };
     return runTx('Técnica: ' + found.tech.name, ['UVP_POWER_ENGINE'], (tx) => {
-      ps.energy[found.systemId] = Math.max(0, energy - found.tech.cost);
+      ps.energy[found.systemId] = Math.max(0, energy - costPaid);
       const ovr = powerData().tuning.overexertion || {};
       const part = (ovr.partByKind && ovr.partByKind[found.tech.kind]) || 'corpo';
       let injury = null;
+      const totalSelfDmg = (found.tech.selfDamage || 0) + (cultureMechanics ? (cultureMechanics.attackerSelfDamage || 0) : 0);
       if (typeof addInjury === 'function') {
         if (overexert) {
           injury = addInjury('Capitão', 'Esforço além do limite: ' + found.tech.name, { part, severity: ovr.severity || 'moderada', cause: 'POWER_OVEREXERT' });
-        } else if ((found.tech.selfDamage || 0) >= (ovr.selfInjuryAt || 10)) {
+        } else if (totalSelfDmg >= (ovr.selfInjuryAt || 10)) {
           injury = addInjury('Capitão', 'Custo de ' + found.tech.name, { part, severity: ovr.selfInjurySeverity || 'leve', cause: 'POWER_SELF_DAMAGE' });
         }
       }
       gainMastery(ps, found.systemId, powerData().tuning.xpPerTechniqueUse, tx);
       const stage = stageForXp(ps.mastery[found.systemId]).stage;
       ps.lastTechnique = { id: found.tech.id, name: found.tech.name, systemId: found.systemId, day: (state && state.worldDay) || 1 };
-      if (found.tech.selfDamage && window.UVP_ENGINES_V6) {
+      const extraFatigue = (found.tech.selfDamage || 0) + (cultureMechanics ? (cultureMechanics.attackerFatigue || 0) : 0);
+      if (extraFatigue && window.UVP_ENGINES_V6) {
         const v = ensureState();
-        if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + found.tech.selfDamage, 0, 100);
+        if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + extraFatigue, 0, 100);
       }
-      if (tx) tx.queueEvent('POWER_TECHNIQUE_USED', { techniqueId: found.tech.id, systemId: found.systemId, cost: found.tech.cost, stage }, { sourceEngine: 'UVP_POWER_ENGINE' });
+      if (tx) tx.queueEvent('POWER_TECHNIQUE_USED', { techniqueId: found.tech.id, systemId: found.systemId, cost: costPaid, stage }, { sourceEngine: 'UVP_POWER_ENGINE' });
       else safeSave();
       return {
         ok: true,
@@ -6193,8 +6214,10 @@
         nature: found.tech.natureOverride || systemNature(found.systemId, ps.fruit),
         element: techElement(found.tech.id),
         stage,
+        costPaid,
         energyLeft: ps.energy[found.systemId],
         overexert: Boolean(overexert),
+        cultureMechanics: cultureMechanics || null,
         injury
       };
     });
@@ -6508,6 +6531,174 @@
     };
   }
 
+  function defaultCultureState() {
+    return {
+      nen: { vowActive: false, vowBroken: false, vowLockUntilDay: 0, mode: '' },
+      reiatsu: { bankaiBroken: false, bankaiPowerCapMult: 1, brokenReason: '' },
+      darkin: { corruption: 0, state: 'controlada', takeoverActive: false, lastReason: '' },
+      ki: { greenSeeds: 2 },
+      haki: { dials: { impacto: 3, rejeicao: 1, vento: 3, chama: 3 } },
+      chakra: { natureBalance: 55 },
+      energia_amaldicoada: { heavenlyRestriction: false },
+      mana: { elementalSpirit: '', spiritBond: 50 },
+      alquimia: { automailMaintenance: 60 },
+      hextec: { instability: 0 }
+    };
+  }
+
+  function ensureCultureState(ps) {
+    const target = ps || ensurePowerSheet();
+    if (!target) return defaultCultureState();
+    const def = defaultCultureState();
+    if (!target.cultureState || typeof target.cultureState !== 'object') target.cultureState = def;
+    Object.keys(def).forEach(k => {
+      if (!target.cultureState[k] || typeof target.cultureState[k] !== 'object') target.cultureState[k] = def[k];
+    });
+    if (!target.cultureState.haki.dials || typeof target.cultureState.haki.dials !== 'object') {
+      target.cultureState.haki.dials = Object.assign({}, def.haki.dials);
+    }
+    return target.cultureState;
+  }
+
+  function getCultureState() {
+    const cs = ensureCultureState(ensurePowerSheet());
+    return JSON.parse(JSON.stringify(cs));
+  }
+
+  function setCultureState(section, patch) {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.' };
+    const key = String(section || '').trim();
+    if (!key) return { ok: false, msg: 'Seção de cultura obrigatória.' };
+    return sheetWrite('Estado de cultura (' + key + ')', () => {
+      const cs = ensureCultureState(ps);
+      cs[key] = Object.assign({}, cs[key] || {}, patch || {});
+      return { ok: true, section: key, state: Object.assign({}, cs[key]) };
+    });
+  }
+
+  function breakNenVow(reason) {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.' };
+    return sheetWrite('Voto de Nen quebrado', () => {
+      const cs = ensureCultureState(ps);
+      const day = (state && state.worldDay) || 1;
+      cs.nen.vowBroken = true;
+      cs.nen.vowActive = false;
+      cs.nen.vowLockUntilDay = day + 7;
+      cs.nen.brokenReason = String(reason || 'Voto ou restrição de Nen violado.');
+      if (Number.isFinite(Number(ps.energy.nen))) {
+        ps.energy.nen = Math.max(0, Math.round(ps.energy.nen * 0.4));
+      }
+      if (window.UVP_ENGINES_V6) {
+        const v = ensureState();
+        if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + 15, 0, 100);
+      }
+      if (typeof addInjury === 'function') {
+        addInjury('Capitão', 'Choque de voto de Nen quebrado', { part: 'peito', severity: 'grave', cause: 'NEN_VOW_BROKEN' });
+      }
+      return { ok: true, vowBroken: true, vowLockDays: 7, damageMult: 0.25, energyLeft: ps.energy.nen };
+    });
+  }
+
+  function breakBankai(reason) {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.' };
+    return sheetWrite('Bankai quebrada', () => {
+      const cs = ensureCultureState(ps);
+      cs.reiatsu.bankaiBroken = true;
+      cs.reiatsu.bankaiPowerCapMult = 0.65;
+      cs.reiatsu.permanentWear = true;
+      cs.reiatsu.brokenReason = String(reason || 'Bankai partida em combate.');
+      if (window.UVP_ENGINES_V6) {
+        const v = ensureState();
+        if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + 12, 0, 100);
+      }
+      if (typeof addInjury === 'function') {
+        addInjury('Capitão', 'Choque espiritual de Bankai quebrada', { part: 'peito', severity: 'grave', cause: 'BANKAI_BROKEN' });
+      }
+      return { ok: true, bankaiBroken: true, permanentWear: true, bankaiPowerCapMult: 0.65 };
+    });
+  }
+
+  function advanceDarkinCorruption(delta, reason) {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.' };
+    return sheetWrite('Corrupção Darkin', () => {
+      const cs = ensureCultureState(ps);
+      const cur = Number(cs.darkin.corruption) || 0;
+      const next = clamp(cur + (Number(delta) || 0), 0, 100);
+      const dk = (window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.darkinTakeoverState === 'function')
+        ? window.UVP_LORE_MOTOR.darkinTakeoverState(next)
+        : { state: next >= 85 ? 'tomada' : next >= 60 ? 'disputa' : next >= 30 ? 'sussurro' : 'controlada', takeoverRiskPct: next >= 85 ? 100 : next >= 60 ? 55 : next >= 30 ? 20 : 0, takeoverActive: next >= 85, lossOfControl: next >= 85 };
+      cs.darkin.corruption = next;
+      cs.darkin.state = dk.state;
+      cs.darkin.takeoverActive = dk.takeoverActive;
+      cs.darkin.lossOfControl = dk.lossOfControl;
+      cs.darkin.takeoverRiskPct = dk.takeoverRiskPct;
+      cs.darkin.lastReason = String(reason || '');
+      return Object.assign({ ok: true, corruption: next }, dk);
+    });
+  }
+
+  function useGreenSeed() {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.', blockedByRule: 'POWER-NO-SHEET' };
+    const cs = ensureCultureState(ps);
+    const cur = Number(cs.ki.greenSeeds) || 0;
+    if (cur <= 0) {
+      return { ok: false, msg: 'Estoque de Semente Verde esgotado.', blockedByRule: 'KI-NO-SEEDS', remaining: 0 };
+    }
+    return sheetWrite('Semente Verde consumida', () => {
+      cs.ki.greenSeeds = cur - 1;
+      activeSystemIds(ps).forEach(sysId => {
+        ps.energy[sysId] = maxEnergyFor(ps, sysId);
+      });
+      if (window.UVP_ENGINES_V6) {
+        const v = ensureState();
+        if (v) v.combat.playerFatigue = 0;
+      }
+      return { ok: true, remaining: cs.ki.greenSeeds, healPct: 100, fatigueCleared: true, energyRestored: true };
+    });
+  }
+
+  function useDial(dialType) {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.', blockedByRule: 'POWER-NO-SHEET' };
+    const cs = ensureCultureState(ps);
+    const key = String(dialType || 'impacto').toLowerCase();
+    const cur = Number(cs.haki.dials[key]) || 0;
+    if (cur <= 0) {
+      return { ok: false, msg: 'Dial de ' + key + ' sem cargas restantes.', blockedByRule: 'CORSARIOS-DIAL-EMPTY', dialType: key, remaining: 0 };
+    }
+    const evalRes = (window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.evaluateCultureMechanics === 'function')
+      ? window.UVP_LORE_MOTOR.evaluateCultureMechanics({ attackerSystem: 'haki', dialType: key, dialCharges: cur }, cs)
+      : { damageMult: 1.25, attackerSelfDamage: 6, attackerFatigue: 4 };
+    return sheetWrite('Dial (' + key + ')', () => {
+      cs.haki.dials[key] = cur - 1;
+      if (window.UVP_ENGINES_V6 && evalRes.attackerFatigue) {
+        const v = ensureState();
+        if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + evalRes.attackerFatigue, 0, 100);
+      }
+      return {
+        ok: true,
+        dialType: key,
+        remaining: cs.haki.dials[key],
+        damageMult: evalRes.damageMult,
+        recoilDamage: evalRes.attackerSelfDamage,
+        fatigue: evalRes.attackerFatigue
+      };
+    });
+  }
+
+  function evaluateCultureMechanicsApi(ctx) {
+    const ps = ensurePowerSheet();
+    const cs = ensureCultureState(ps);
+    return window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.evaluateCultureMechanics === 'function'
+      ? window.UVP_LORE_MOTOR.evaluateCultureMechanics(ctx || {}, (ctx && ctx.cultureState) || cs)
+      : null;
+  }
+
   if (typeof window !== 'undefined' && window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
     window.UVP_EVENT_BUS.on('WORLD_DAYS_ADVANCED', (evt) => {
       const days = Math.max(1, Number((evt && evt.payload && evt.payload.days) || 1));
@@ -6519,7 +6710,7 @@
   }
 
   window.UVP_POWER_ENGINE = Object.freeze({
-    version: '1.0.0',
+    version: '1.1.0',
     getSystem,
     setupPowerSheet,
     eatPendingFruit,
@@ -6541,14 +6732,26 @@
     birthSigns,
     defenderProfile,
     regenEnergy,
-    checkTechnique: (techId, opts) => { const r = checkTechnique(techId, opts); return r.ok ? { ok: true, techniqueId: r.found.tech.id, systemId: r.found.systemId } : r; },
+    checkTechnique: (techId, opts) => { const r = checkTechnique(techId, opts); return r.ok ? { ok: true, techniqueId: r.found.tech.id, systemId: r.found.systemId, effectiveCost: r.effectiveCost, cultureMechanics: r.cultureMechanics || null } : r; },
     getNarrativeSummary,
     techniqueLore,
     describeInteractionRules,
     codexTechniquesForPath: (pathId, late) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexTechsForPath(typeof pathId === 'string' ? powerPathById(pathId) : pathId, late) : []),
     specialRuleById: (id) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.specialRuleById(id) : null),
     cultureRuleFor: (sysId) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.cultureRuleBySystem(sysId) : null),
-    evaluateSpecialRules: (ctx) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.evaluateCombatSpecialRules(ctx) : null),
+    evaluateSpecialRules: (ctx) => {
+      if (!window.UVP_LORE_MOTOR) return null;
+      const merged = Object.assign({ cultureState: ensureCultureState(ensurePowerSheet()) }, ctx || {});
+      return window.UVP_LORE_MOTOR.evaluateCombatSpecialRules(merged);
+    },
+    evaluateCultureMechanics: evaluateCultureMechanicsApi,
+    getCultureState,
+    setCultureState,
+    breakNenVow,
+    breakBankai,
+    advanceDarkinCorruption,
+    useGreenSeed,
+    useDial
   });
 
   // --------
@@ -10385,14 +10588,18 @@
     const vg = v.voyage.active;
     if (vg && vg.passage) return null;
     const day = livingDay();
-    const sea = vg ? voyageRegionNow(vg) : (islandByCode(state.islandCode) || {}).sea;
+    const isl = vg ? null : islandByCode(state.islandCode);
+    const sea = vg ? voyageRegionNow(vg) : (isl || {}).sea;
     const rnd = npcRng('fera|' + livingSeed() + '|' + (vg ? 'mar|' + sea : state.islandCode) + '|' + Math.floor(day / R.everyDays));
     if (rnd() * 100 >= (vg ? R.seaPct : R.landPct)) return null;
-    const list = beastsOf(sea).filter(b => (b.biome === 'oceano') === Boolean(vg));
+    const zoneNative = (!vg && isl && window.UVP_HIGH_RISK_ZONES && window.UVP_HIGH_RISK_ZONES.isHighRiskZone(isl))
+      ? window.UVP_HIGH_RISK_ZONES.nativeBestiary(isl.ref || isl.code).filter(b => b && BEAST_MATERIALS[b.family])
+      : [];
+    const list = zoneNative.length ? zoneNative : beastsOf(sea).filter(b => (b.biome === 'oceano') === Boolean(vg));
     if (!list.length) return null;
-    const total = list.reduce((n, b) => n + 8 - rankIndex(b.tier), 0);
+    const total = list.reduce((n, b) => n + Math.max(1, 9 - rankIndex(b.tier)), 0);
     let at = rnd() * total;
-    const b = list.find(x => (at -= 8 - rankIndex(x.tier)) < 0) || list[0];
+    const b = list.find(x => (at -= Math.max(1, 9 - rankIndex(x.tier))) < 0) || list[0];
     const rec = beastRecord(b.id);
     return rec.day === day || (rec.hunted && day - rec.hunted < R.restDays) ? null : { beast: b, rec, atSea: Boolean(vg) };
   }
@@ -15438,7 +15645,11 @@
     answerWarlord,
     narratorSummary,
     codexFactions: (sea) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.factionsView(ensureLiving(), sea) : []),
-    codexCrews: (sea) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.crewsView(ensureLiving(), sea) : [])
+    codexCrews: (sea) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.crewsView(ensureLiving(), sea) : []),
+    highRiskZones: (filter) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.listZones(filter, ensureLiving()) : []),
+    highRiskZone: (idOrCode) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.getZone(idOrCode, ensureLiving()) : null),
+    adjustZoneContainment: (idOrCode, delta, reason) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.adjustContainment(ensureLiving(), idOrCode, delta, reason, livingDay()) : { ok: false }),
+    evaluateZoneInvasion: (idOrCode, day) => (window.UVP_HIGH_RISK_ZONES ? window.UVP_HIGH_RISK_ZONES.evaluateInvasion(idOrCode, day || livingDay(), livingSeed(), ensureLiving()) : null)
   });
 
   // ---------------------------------------------------------------------------
