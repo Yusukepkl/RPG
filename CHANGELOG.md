@@ -28,6 +28,13 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Zonas de alto risco (PR 417): 36 zonas perigosas das culturas, 9 pontos do Portal do Vazio, o Portal do Inferno e o Inferno têm contenção
+  que cai e sobe com os dias, invasões que entram no histórico da ilha e criaturas da própria cultura, com rank até SSS (ADR 0042).
+- Regras próprias das culturas no motor (PR 417): alquimia de chama na chuva, voto de Nen quebrado, Bankai partida, Dials, Senjutsu, Domínios, Kidō,
+  Semente Verde, armas Darkin e outras. Têm teste, mas quase nenhuma aparece na partida ainda: falta a cena e a luta chamarem (ADR 0042).
+- Música (PR 418): dez climas tocados pelo próprio aparelho, sem baixar arquivo, conforme lugar, tempo, hora e luta; abaixa quando alguém fala e tem
+  volume e botão só dela em Opções (ADR 0043).
+- Runeterra nas tabelas de cultura do códex, 41 festas e costumes de porto que viraram eventos do jogo, e os 12 laços com Runeterra sem repetição (PR 416).
 - O problema de cada ilha: o que aperta a ilha agora tem pergunta, pista, três caminhos e um jeito de tirar lucro; o fim muda o texto da ilha, a reputação e o preço, e quem demora encontra a ilha pior ou já resolvida sem o bando (ADR 0036).
 - Conversa de verdade: gente do porto e do bando puxa assunto do que está acontecendo ali, o botão é a fala do capitão e a pessoa responde do jeito dela; a cena tem no máximo dois parágrafos de ambiente, e as escolhas do lugar vêm antes das de sempre (ADR 0035).
 - Porta da Grande Linha: a primeira entrada pede navegador, quatro pessoas a bordo, casco firme, Ponteiro de Rota e três ilhas que lembrem do bando. A lista do que falta fica na aba "A ilha" e no mapa (ADR 0034).
@@ -114,12 +121,23 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Mesa de taverna: braço de ferro, cartas e aposta, que se ganham lendo quem está na frente.
 
 **Saiu**
+- O nome da obra no nome das 12 culturas e no glossário (PR 414). Os nomes antigos de saves seguem reconhecidos.
+- A Petricita não segura mais Fruta do Diabo, só mana; fruta continua sendo com o Kairouseki (PR 411).
+- React, lucide-react e o Tailwind 4 solto das dependências: nada mais os usava (PR 414).
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.
 - Talento sorteado e dom de nascença em campanha nova.
 - Prazo de cenas no arco 1, convites automáticos para o bando pequeno e a regra que punha o cartaz do capitão sempre acima.
 - Culpa que aparecia sem prova.
 
 **Pequenos updates**
+- Sem rede, os botões de opções, som e fechar janela voltam a responder, e o jogo avisa que o resto do mundo não chegou (PR 411).
+- Servidor: limite de 20 pedidos de voz por minuto por pessoa, aviso no registro quando o limite diário do narrador conta só na memória, e as
+  variáveis do narrador em `.env.example` (PR 412).
+- Celular: manifesto do app, altura certa da tela e tela acesa permitida dentro do quadro do jogo; cache revisto para ícones e lista de imagens (PR 412).
+- Imagem pedida antes de a lista do acervo chegar não fica mais presa na silhueta, e a cena acha também as ilhas novas do atlas (PR 413).
+- Idade que muda no salto de tempo fica no save; "Resolver turno" em Mecânicas joga a luta da cena e fica apagado sem luta (PR 414).
+- Acervo: 12 imagens sem ficha ligadas e `node scripts/auditar-acervo-imagens.mjs`, que mostra o que falta (PR 418).
+- Testes: suítes pesadas soltam a memória entre um caso e outro, TypeScript em modo estrito e conferência dos assets a cada PR (PRs 412 e 413).
 - O jogo no iPhone podia juntar um arquivo novo com outro antigo guardado no aparelho e quebrar a cena ("Can't find
   variable: DEAL_RULES"). Agora cada arquivo do jogo publicado leva a versão do próprio conteúdo, a página não fica guardada, e
   um teste abre o jogo montado no motor do Safari a cada PR.

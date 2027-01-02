@@ -69,6 +69,10 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
 
+> **Estado em 2027-01-01:** a lista abaixo é da época da entrega dos textos. Já feito: a cultura `runeterra` nas tabelas e os 12 laços
+> unificados (PR 416); contenção, rank até SSS e invasões do Portal do Vazio e das 36 zonas perigosas (PR 417, ADR 0042). As mecânicas de técnicas
+> têm regra no motor, mas quase todas ainda esperam a cena e a luta chamarem (ADR 0042, "O que falta ligar"). A Petricita segura só mana (PR 411).
+
 - **Nova cultura em `scripts/codex/comum.mjs` e `src/data`:** adicionar `runeterra` em `CULTURAS`, `ISLAND_TRADITIONS` e pesos por mar quando os comentários `<!-- dados: ... -->` forem gerados.
 - **Comentários `<!-- dados: ... -->`:** todas as entradas `RUN-*` nascem sem `<!-- dados: ... -->`, prontas para o Claude injetar nas coleções (`ALL_ISLANDS`, `NPC_BANK`, `BESTIARY_CATALOG_60`, `ITEMS_CATALOG`, `RELIC_CHRONICLES_40`, `POWER_PATHS`, `POWER_STAGE_LORE`, `DB.organizations`, `LIVING_CREWS_600`, `CULTURE_MILESTONES`, `CULTURE_EVENTS`, `LEGENDS_MYTHS_30`, `MYSTERIES_SEED_18`, etc.).
 - **Portal do Vazio (`RUN-VZ-001`..`RUN-VZ-009`):** espelhar a regra do Portal do Inferno (`GL-013` / `IF-001`) com faixa `SSS`, ilhas de contenção e eventos periódicos de invasão.
@@ -116,6 +120,10 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 13 | Conferência final (12 culturas × inventário = 0 lacunas) e PR | 2.040 / 2.040 | 1.080 / 1.080 | Concluído |
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
+
+> **Estado em 2027-01-01:** a lista abaixo é da época da entrega dos textos. Já feito: a cultura `runeterra` nas tabelas e os 12 laços
+> unificados (PR 416); contenção, rank até SSS e invasões do Portal do Vazio e das 36 zonas perigosas (PR 417, ADR 0042). As mecânicas de técnicas
+> têm regra no motor, mas quase todas ainda esperam a cena e a luta chamarem (ADR 0042, "O que falta ligar"). A Petricita segura só mana (PR 411).
 
 - **Comentários `<!-- dados: ... -->`:** todas as novas entradas `COR-*`..`DET-*` nascem sem comentário de dados para o Claude ligar às coleções do jogo.
 - **Zonas perigosas (`*-ZNP-*`):** implementar suporte de mapa, dificuldade até `SSS`, criaturas nativas e eventos de crise espelhando `GL-013`/`IF-001` (Portal do Inferno) para as `36` zonas (`3` por cultura).

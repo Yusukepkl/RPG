@@ -1,6 +1,9 @@
 # Áudio: trilha, ambiente e efeitos sonoros
 
-> **Status:** proposta para revisão do Jhon (2026-12-20). Nada aqui está ligado ao jogo ainda.
+> **Status:** direção de 2026-12-20, ligada em parte. Ambiente, efeitos e música tocam por `UVP_AUDIO` (06), todos
+> sintetizados no aparelho (PRs 38 e 418). Nenhum arquivo de som entrou no repositório.
+> **Diferença em aberto:** a música do PR 418 é sintetizada, e este guia pede faixas de bibliotecas livres e deixa o
+> sintetizador de fora (seções 1, 10 e 14). O Jhon decide qual fica. O que toca hoje: ADR 0043.
 > **Decisões do Jhon (2026-12-20):** som **ligado** por padrão; músicas e efeitos
 > de **bibliotecas livres**; o tema do bando **ganha um instrumento a cada
 > tripulante**. Ver seção 14.
@@ -415,8 +418,8 @@ nome. Os novos seguem o mesmo padrão (minúsculas, sem acento, `_`).
 
 ## 11. O que o código tem hoje (para a auditoria)
 
-Diagnóstico de 2026-12-20, sem nenhuma mudança feita no código. A auditoria (PR 7)
-decide quando e como mexer.
+Diagnóstico de 2026-12-20, guardado como registro: o código mudou depois (ADR 0006 e ADR 0043), e a tabela abaixo
+descreve como era antes.
 
 | Peça | Onde | Estado |
 |---|---|---|

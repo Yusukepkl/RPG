@@ -16,6 +16,13 @@ nada é sorteado na hora da tela. Implementação: ADR-0003.
 - **Gente:** cada conhecido tem rotina por hora e maré e uma meta que termina com efeito (quita,
   foge, abre banca, muda de ilha, vira pirata, treina). Lembra do que viu o bando fazer.
 
+### Zonas de alto risco (PR 417, ADR-0042)
+
+São 47: 36 zonas perigosas (3 por cultura), 9 pontos do Portal do Vazio, o Portal do Inferno e o Inferno. Cada uma tem contenção de 0 a 100:
+estável (70 ou mais), tensão (40), brecha (15) e colapso. A cada 7 a 10 dias o mundo confere a zona. Quanto menor a contenção, maior a
+chance de invasão, que a derruba mais 4 a 7 pontos e fica no histórico da ilha; sem invasão ela sobe 2, até o valor de origem. Quem
+pisa numa zona encontra criaturas da cultura dela. O capitão ainda não tem como reforçar a contenção.
+
 ## O capitão no meio
 - **Passo de facção na ilha:** ajudar (nota +5, passo sai agora), atrapalhar (nota −10, calor +1,
   relógio −1) ou lucrar (berries pela faixa do mar, nota −3). Ficar de fora: o passo cai no dia dele.
