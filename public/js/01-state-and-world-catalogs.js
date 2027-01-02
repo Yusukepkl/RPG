@@ -1324,6 +1324,10 @@ function hasOpenDialog() { return _uvpDialogs.length > 0; }
  * @param {{label: string, hide: () => void, focus?: HTMLElement|null}} opts nome lido em voz alta, como sumir com ela e onde o foco começa (null: fica onde está)
  */
 function openDialog(el, opts) {
+  for (let i = _uvpDialogs.length - 1; i >= 0; i--) {
+    const d = _uvpDialogs[i];
+    if (!d || !d.el || !d.el.isConnected) _uvpDialogs.splice(i, 1);
+  }
   el.setAttribute('role', 'dialog');
   el.setAttribute('aria-modal', 'true');
   el.setAttribute('aria-label', opts.label);
