@@ -513,6 +513,7 @@ function playOption(id, btn) {
 
 /** O bloco "Mais desta cena" da Aventura fica aberto se o jogador abriu (só tela). */
 let playMoreOpen = false;
+let playMoreScene = null;
 /** Resumo ao abrir (0.22.0): aparece uma vez por abertura do jogo, na primeira cena de uma campanha que já andou. */
 let openingRecapShown = false;
 /** Modo leitura: a última cena lida em voz alta, para não ler de novo quando a tela só se redesenha. */
@@ -910,6 +911,9 @@ function renderJogar() {
       ${recap.paragraphs.map(p => `<p class="uvp-narration">${esc(p)}</p>`).join('')}
       <button id="resumo-seguir" type="button" class="uvp-btn-line">Seguir</button>
     </section>` : '';
+  // Cena nova no celular começa sem a folha por cima; na tela larga a dobra segue como o jogador deixou.
+  if (playMoreScene !== s.id && usesSheets()) playMoreOpen = false;
+  playMoreScene = s.id;
   el.innerHTML = `${s.arcMoment ? arcCard : ''}${recapHtml}
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
       ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
@@ -966,8 +970,8 @@ function renderJogar() {
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
           ${rumoCard}
           <details id="jogar-mais" class="uvp-fold uvp-play-more"${playMoreOpen ? ' open' : ''}>
-          <summary><span class="text-sm font-bold">Mais desta cena: bando, arco, imagens e voz</span></summary>
-          <div class="space-y-4 pt-3">
+          <summary id="jogar-mais-abrir"><span class="text-sm font-bold">Mais desta cena: bando, arco, imagens e voz</span></summary>
+          ${sheetHtml('jogar-mais', 'Mais desta cena', `
           ${crewActsCardHtml(s)}
           ${s.arcMoment ? '' : arcCard}
           ${castStrip}
@@ -989,8 +993,7 @@ function renderJogar() {
               </div>
             </details>
           </div>
-          ${crewCard}
-          </div>
+          ${crewCard}`)}
           </details>
           <div id="jogar-tempo" class="gm-only"></div>
         </div>
@@ -1081,10 +1084,9 @@ function renderJogar() {
       idempotencyKey: 'ui-free-' + curNum + '-' + move.label.slice(0, 32)
     }));
   };
-  const support = document.getElementById('jogar-apoio');
   const timeHost = document.getElementById('jogar-tempo');
   const playMore = document.getElementById('jogar-mais');
-  if (playMore) playMore.addEventListener('toggle', () => { playMoreOpen = playMore.open; });
+  if (playMore) bindSheet(playMore, (open) => { playMoreOpen = open; });
   const recapGo = document.getElementById('resumo-seguir');
   if (recapGo) recapGo.onclick = () => { const box = document.getElementById('resumo-ao-abrir'); if (box && box.remove) box.remove(); };
   const readBtn = document.getElementById('btn-modo-leitura');
@@ -1101,7 +1103,7 @@ function renderJogar() {
     readingSpokenScene = s.id;
     try { playSceneAudioQueue(); } catch (err) { /* sem voz no aparelho: a leitura segue só com a letra maior */ }
   }
-  renderJogarExperienceOverlay(playMore ? playMore.querySelector(':scope > div') : support);
+  renderJogarExperienceOverlay(playMore && playMore.querySelector('.uvp-sheet-body'));
   if (typeof window !== 'undefined' && state.started) {
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
       window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(timeHost, 'uvp-time-control-jogar');
@@ -2890,6 +2892,7 @@ function jumpToTab(tabId) {
     ? window.UVP_ARCH_CORE.resolveRoute(tabId).tab
     : tabId;
   if (tabNeedsGm(resolved)) return showToast('Esta parte é de quem mestra. Ligue o modo mestre em Opções para abrir.', 'info');
+  closeSheets();
   if (typeof _uvpActivateTab === 'function') {
     _uvpActivateTab(resolved);
   } else {
@@ -4402,6 +4405,7 @@ function renderJogarExperienceOverlay(el) {
   const cn = bar.querySelector('#jg-cine-toggle');
   if (cn) cn.onclick = () => {
     const on = toggleCinematicReadingMode();
+    closeSheets();
     if (typeof showToast === 'function') showToast(on ? 'Leitura em tela cheia. Para sair, toque no mesmo botão.' : 'Leitura normal.', 'info');
     renderJogar();
   };

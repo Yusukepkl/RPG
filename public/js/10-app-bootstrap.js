@@ -131,8 +131,9 @@
     document.addEventListener('click', (ev) => {
       const at = ev.target instanceof Element ? ev.target : null;
       if (!at) return;
-      if (at.closest('#btn-options, #modal-close, #btn-audit-top, #btn-top-qf, .uvp-sound-btn, #import-json-file')) return;
-      const dialog = at.closest('[role="dialog"][aria-modal="true"]');
+      if (at.closest('#btn-options, #modal-close, #btn-audit-top, #btn-top-qf, .uvp-sound-btn, #import-json-file, .uvp-sheet-head') || at.matches('[data-sheet]')) return;
+      // A folha é parte da tela: o que ela tem dentro espera o mundo como o resto.
+      const dialog = at.closest('[role="dialog"][aria-modal="true"]:not([data-sheet])');
       if (dialog && !dialog.classList.contains('hidden') && getComputedStyle(dialog).display !== 'none') return;
       if (P.pronto(...neededPackages())) return;
       if (!at || at.closest('input, select, textarea, label, summary')) return;

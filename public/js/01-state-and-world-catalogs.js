@@ -1321,7 +1321,7 @@ function hasOpenDialog() { return _uvpDialogs.length > 0; }
 /**
  * Trata `el` (o fundo escuro com a janela dentro) como diálogo.
  * @param {HTMLElement} el elemento já na tela
- * @param {{label: string, hide: () => void, focus?: HTMLElement}} opts nome lido em voz alta, como sumir com ela e onde o foco começa
+ * @param {{label: string, hide: () => void, focus?: HTMLElement|null}} opts nome lido em voz alta, como sumir com ela e onde o foco começa (null: fica onde está)
  */
 function openDialog(el, opts) {
   el.setAttribute('role', 'dialog');
@@ -1342,7 +1342,7 @@ function openDialog(el, opts) {
     _uvpDialogBound.add(el);
     el.addEventListener('click', (e) => { if (e.target === el) closeDialog(el); });
   }
-  (opts.focus || dialogFocusables(el)[0] || el).focus({ preventScroll: true });
+  if (opts.focus !== null) (opts.focus || dialogFocusables(el)[0] || el).focus({ preventScroll: true });
 }
 
 function closeDialog(el) {
@@ -1368,6 +1368,62 @@ function handleDialogKeys(ev) {
     ev.preventDefault();
     list[ev.shiftKey ? list.length - 1 : 0].focus();
   }
+}
+
+// --- Folha de baixo: no celular em pé, a dobra (<details>) marcada com data-sheet abre como janela que sobe ---
+const SHEET_SCREEN = typeof window !== 'undefined' && window.matchMedia ? window.matchMedia('(max-width: 640px)') : null;
+function usesSheets() { return Boolean(SHEET_SCREEN && SHEET_SCREEN.matches); }
+function closeSheets() { _uvpDialogs.filter(d => d.el.dataset.sheet).forEach(d => closeDialog(d.el)); }
+// Virou o aparelho: folha e dobra são a mesma peça em telas diferentes; ela recomeça fechada.
+if (SHEET_SCREEN && SHEET_SCREEN.addEventListener) SHEET_SCREEN.addEventListener('change', () => {
+  closeSheets();
+  document.querySelectorAll('details[open] > [data-sheet]').forEach(el => { /** @type {HTMLDetailsElement} */ (el.parentElement).open = false; });
+});
+
+/** O recheio da folha: alça e título só aparecem no celular em pé; fora dele sobra a dobra de sempre. */
+function sheetHtml(id, title, body) {
+  return `<div class="uvp-sheet" data-sheet="${id}"><div class="uvp-sheet-panel">
+    <div class="uvp-sheet-head"><button type="button" class="uvp-sheet-grip" aria-label="Fechar"></button><h2 class="uvp-sheet-title">${esc(title)}</h2></div>
+    <div class="uvp-sheet-body space-y-4 pt-3">${body}</div>
+  </div></div>`;
+}
+
+/**
+ * Liga a folha de uma dobra já desenhada. Estar aberta é só da tela: `onToggle` guarda numa variável, nunca na partida.
+ * @param {HTMLDetailsElement} fold dobra cujo recheio veio de sheetHtml
+ * @param {(open: boolean) => void} onToggle
+ */
+function bindSheet(fold, onToggle) {
+  const el = /** @type {HTMLElement} */ (fold.querySelector('[data-sheet]'));
+  if (!el) return;
+  const panel = /** @type {HTMLElement} */ (el.firstElementChild);
+  const opts = { label: panel.querySelector('.uvp-sheet-title').textContent, hide: () => { fold.open = false; onToggle(false); } };
+  // O redesenho trocou a folha aberta por esta: a janela continua a mesma, sem subir de novo nem tirar o foco do lugar.
+  const kept = _uvpDialogs.findIndex(d => d.el.dataset.sheet === el.dataset.sheet && d.el !== el);
+  if (kept >= 0 && fold.open) {
+    _uvpDialogs[kept].el = el;
+    el.dataset.kept = '1';
+    openDialog(el, { ...opts, focus: null });
+  } else if (kept >= 0) _uvpDialogs.splice(kept, 1);
+  fold.addEventListener('toggle', () => {
+    onToggle(fold.open);
+    if (!fold.open) closeDialog(el);
+    else if (usesSheets() && el.isConnected && !_uvpDialogs.some(d => d.el === el)) openDialog(el, opts);
+  });
+  // Alça: um toque fecha; arrastar para baixo também. Soltar no meio do caminho devolve a folha ao lugar.
+  let from = null;
+  let moved = 0;
+  const grip = /** @type {HTMLElement} */ (panel.querySelector('.uvp-sheet-grip'));
+  const release = () => { from = null; panel.style.transform = ''; };
+  grip.addEventListener('pointerdown', (e) => { from = e.clientY; moved = 0; grip.setPointerCapture(e.pointerId); });
+  grip.addEventListener('pointermove', (e) => {
+    if (from === null) return;
+    moved = Math.max(0, e.clientY - from);
+    panel.style.transform = `translateY(${moved}px)`;
+  });
+  grip.addEventListener('pointerup', () => { release(); if (moved > 72) closeDialog(el); });
+  grip.addEventListener('pointercancel', () => { moved = 0; release(); });
+  grip.addEventListener('click', () => { if (moved < 8) closeDialog(el); moved = 0; });
 }
 
 function openModal(title, html) {
