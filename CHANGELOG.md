@@ -28,6 +28,8 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Tela única, parte 1 (UI-1): no celular em pé, "Mais desta cena" abre numa folha que sobe de baixo e fecha com a alça, Esc ou toque fora, sem
+  empurrar a página; cabeçalho, conteúdo e rodapé se medem pela altura real da tela (ADR 0044).
 - Zonas de alto risco (PR 417): 36 zonas perigosas das culturas, 9 pontos do Portal do Vazio, o Portal do Inferno e o Inferno têm contenção
   que cai e sobe com os dias, invasões que entram no histórico da ilha e criaturas da própria cultura, com rank até SSS (ADR 0042).
 - Regras próprias das culturas no motor (PR 417): alquimia de chama na chuva, voto de Nen quebrado, Bankai partida, Dials, Senjutsu, Domínios, Kidō,
@@ -121,6 +123,7 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Mesa de taverna: braço de ferro, cartas e aposta, que se ganham lendo quem está na frente.
 
 **Saiu**
+- Cerca de 100 regras de estilo sem uso em `game.html`; a abertura ficou 8,5 KB mais leve.
 - O nome da obra no nome das 12 culturas e no glossário (PR 414). Os nomes antigos de saves seguem reconhecidos.
 - A Petricita não segura mais Fruta do Diabo, só mana; fruta continua sendo com o Kairouseki (PR 411).
 - React, lucide-react e o Tailwind 4 solto das dependências: nada mais os usava (PR 414).
