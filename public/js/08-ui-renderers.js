@@ -5264,8 +5264,8 @@ function groupWorldTab(root) {
   cards.forEach(card => {
     card.hidden = card.dataset.worldGroup !== worldGroup;
     // Num grupo pequeno, tudo já vem aberto: o toque no atalho é o pedido para ver.
-    const fold = card.querySelector(':scope > details.uvp-fold');
-    if (fold && !card.hidden && worldGroup !== 'mais') fold.open = true;
+    const fold = card.querySelector(':scope > details.uvp-fold:not(.uvp-map-sheet)');
+    if (fold && !card.hidden && worldGroup !== 'mais' && !fold.querySelector('[data-sheet]')) fold.open = true;
   });
   let bar = root.querySelector(':scope > .uvp-world-chips');
   if (!bar) {
