@@ -11,6 +11,7 @@ import { execFileSync } from 'node:child_process';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
 import { COLECOES } from './codex/formato.mjs';
 import { lerCodex } from './codex/gerar-codex-json.mjs';
+import { semObraNaCultura } from './codex/comum.mjs';
 import { porElementos } from './codex/elementos-regras.mjs';
 
 const ROOT = process.cwd();
@@ -57,8 +58,9 @@ await t('CU-02 cada catálogo de lore do jogo é exatamente o que está no códe
   for (const c of COLECOES) {
     let l = g(c.expr);
     if (!Array.isArray(l)) l = Object.entries(l).map(([k, v]) => ({ _k: k, _v: v }));
+    // A cultura chega ao jogo sem o nome da obra: é a única troca que o gerador faz no texto.
     // A ordem dos campos dentro de uma ficha não conta: coleção que vem em colunas volta com os campos na ordem das colunas.
-    if (canon(l) !== canon(D.colecoes[c.nomeColecao])) dif.push(c.nomeColecao);
+    if (canon(l) !== canon(semObraNaCultura(D.colecoes[c.nomeColecao]))) dif.push(c.nomeColecao);
   }
   assert.deepEqual(dif, []);
 });

@@ -1368,7 +1368,7 @@ const PLACE_KINDS = Object.freeze({ porto: 'o cais', comercio: 'o mercado', tave
  */
 function islandPlaceSkeleton(m) {
   const key = m.code || m.name || 'ISL';
-  let seed = _hashPlaceSeed(key + '|' + (m.sea || '') + '|' + (m.culture || ''));
+  let seed = _hashPlaceSeed(key + '|' + (m.sea || '') + '|' + (m.culture ? cultureSeedLabel(m.culture) : ''));
   const next = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed; };
   const totalCount = 6 + (next() % 2); // 6 ou 7 locais distintos por ilha
   const out = [];

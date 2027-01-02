@@ -60,7 +60,7 @@ await t('B6-POW-02 [Onda 1] Energia Reversa cobra exatamente o dobro de energia 
   assert.equal(res.vsCursedMult, 1.4);
 });
 
-await t('B6-POW-03 [Onda 1] Quebra de voto/restrição de Nen aplica penalidade severa e trava Hatsu', () => {
+await t('B6-POW-03 [Onda 1] Quebra de voto/restrição de Aura aplica penalidade severa e trava Hatsu', () => {
   const res = run(`
     UVP_CHARACTER_CREATION.startCampaign({ name: 'Luan Caçador', age: 20, description: 'Olhar frio.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'nen', seed: 'b6-p3' });
     state.captainCanon.powerSheet.energy.nen = 100;
@@ -72,7 +72,7 @@ await t('B6-POW-03 [Onda 1] Quebra de voto/restrição de Nen aplica penalidade 
   assert.equal(res.intactMult, 1.2, 'voto respeitado dá +20%');
   assert.equal(res.brk.ok, true);
   assert.equal(res.brk.vowBroken, true);
-  assert.equal(res.afterMult, 0.25, 'voto quebrado derruba dano de Nen para 25%');
+  assert.equal(res.afterMult, 0.25, 'voto quebrado derruba dano de Aura para 25%');
   assert.equal(res.afterCost, 1.5);
   assert.ok(res.afterSelf >= 18, 'voto quebrado causa auto-dano severo');
   assert.equal(res.lockDays, 7);
@@ -99,7 +99,7 @@ await t('B6-POW-04 [Onda 1] Risco e estado mecânico de tomada de corpo Darkin p
   assert.ok(res.tomadaSelf >= 14);
 });
 
-await t('B6-POW-05 [Onda 1] Bankai quebrada em Reiatsu gera desgaste permanente', () => {
+await t('B6-POW-05 [Onda 1] Bankai quebrada em Pressão Espiritual gera desgaste permanente', () => {
   const res = run(`
     UVP_CHARACTER_CREATION.startCampaign({ name: 'Kenji Dojô', age: 23, description: 'Lâmina trincada.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'reiatsu', seed: 'b6-p5' });
     const brk = UVP_POWER_ENGINE.breakBankai('Partida por capitão rival.');
@@ -174,7 +174,7 @@ await t('B6-POW-07 [Onda 2] Restrição Celeste, Espíritos Elementais, Kidō e 
 
 await t('B6-POW-08 [Onda 2] Glicínia, Marca Solar, Semente Verde, Automail/Alcahestria, Escala Ômega e Ecos Hextec', () => {
   const res = run(`
-    UVP_CHARACTER_CREATION.startCampaign({ name: 'Davi Ki', age: 21, description: 'Bolsa de sementes.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'ki', seed: 'b6-p8' });
+    UVP_CHARACTER_CREATION.startCampaign({ name: 'Davi', age: 21, description: 'Bolsa de sementes.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'ki', seed: 'b6-p8' });
     state.captainCanon.powerSheet.energy.ki = 10;
     const g1 = UVP_POWER_ENGINE.useGreenSeed();
     const g2 = UVP_POWER_ENGINE.useGreenSeed();

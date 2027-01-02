@@ -130,6 +130,8 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Culpa que aparecia sem prova.
 
 **Pequenos updates**
+- Os testes voltam a passar na main: as ilhas, as facções e as pessoas do códex usam o mesmo nome de cultura do resto do jogo, sem o nome da obra,
+  e cada ilha continua com os mesmos lugares de antes; usar uma técnica não mexe mais na ficha do capitão sem passar pelas regras.
 - Sem rede, os botões de opções, som e fechar janela voltam a responder, e o jogo avisa que o resto do mundo não chegou (PR 411).
 - Servidor: limite de 20 pedidos de voz por minuto por pessoa, aviso no registro quando o limite diário do narrador conta só na memória, e as
   variáveis do narrador em `.env.example` (PR 412).

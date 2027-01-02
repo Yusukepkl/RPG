@@ -298,10 +298,10 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
     voice.stopped = true;
     voice.oscs.forEach(osc => {
       osc.onended = null;
-      try { osc.stop(); } catch (_) {}
-      try { if (typeof osc.disconnect === 'function') osc.disconnect(); } catch (_) {}
+      try { osc.stop(); } catch { /* já tinha parado */ }
+      try { if (typeof osc.disconnect === 'function') osc.disconnect(); } catch { /* já estava solta */ }
     });
-    try { if (voice.gain && typeof voice.gain.disconnect === 'function') voice.gain.disconnect(); } catch (_) {}
+    try { if (voice.gain && typeof voice.gain.disconnect === 'function') voice.gain.disconnect(); } catch { /* já estava solto */ }
     activeMusicVoices.delete(voice);
   }
 

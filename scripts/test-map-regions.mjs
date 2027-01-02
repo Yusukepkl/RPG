@@ -85,7 +85,7 @@ t('MAP-04 Ilha dos Homens-Peixe, Portal GL-013 e Inferno existem como lugares', 
   assert.match(r.hp.background, /Linha Vermelha/);
   assert.equal(r.gate.region, 'Portal do Inferno');
   assert.ok(['S', 'SS'].includes(r.gate.tier));
-  assert.equal(r.gate.culture, 'Fortalezas do Ferro Negro (Berserk)');
+  assert.equal(r.gate.culture, 'Fortalezas do Ferro Negro');
   assert.equal(r.inf.region, 'Inferno');
   assert.ok(['SS', 'SSS'].includes(r.inf.tier));
 });
@@ -106,9 +106,9 @@ t('MAP-05 ilhas das 12 tradições, com peso por região, e só Secreta/Lendári
   assert.equal(r.rumorWrong, 0);
   const top = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]).map(e => e[0]);
   // A terra natal aparece logo depois dos Corsários (seção 2 do mapa-e-ilhas.md).
-  assert.ok(top(r.north).slice(0, 3).includes('Clãs de Selos (Naruto)'), 'Mar do Norte: selos');
-  assert.ok(top(r.south).slice(0, 3).includes('Oficinas da Troca (Fullmetal Alchemist)'), 'Mar do Sul: alquimia');
-  assert.equal(top(r.east)[0], 'Corsários (One Piece)');
+  assert.ok(top(r.north).slice(0, 3).includes('Clãs de Selos'), 'Mar do Norte: selos');
+  assert.ok(top(r.south).slice(0, 3).includes('Oficinas da Troca'), 'Mar do Sul: alquimia');
+  assert.equal(top(r.east)[0], 'Corsários');
   assert.equal(r.gl, 12, 'Grande Linha tem as 12 tradições');
 });
 
@@ -143,9 +143,9 @@ t('MAP-07 linhagem do background vem da tradição declarada do local', () => {
     const eng = window.UVP_BACKGROUND_ENGINE;
     return ['LOC-002', 'LOC-010', 'LOC-013'].map(id => eng.enrichEntity('island', db.locations.find(l => l.id === id), { forGm: false }).popInspiration);
   })()`);
-  assert.match(r[0], /DC/);
-  assert.match(r[1], /Hunter/);
-  assert.match(r[2], /One Piece/);
+  assert.match(r[0], /Portos de Detetives/);
+  assert.match(r[1], /Guildas de Ca[cç]adores/);
+  assert.match(r[2], /Corsários/);
 });
 
 t('MAP-08 saves antigos: nomes das 7 culturas viram as 12 tradições', () => {
@@ -155,12 +155,22 @@ t('MAP-08 saves antigos: nomes das 7 culturas viram as 12 tradições', () => {
     return { n, st, norm: normalizeCulture('Mutante/Linhagem (X-Men)') };
   })()`);
   assert.equal(r.n, 4);
-  assert.equal(r.st.factions[0].culture, 'Clãs de Selos (Naruto)');
-  assert.equal(r.st.npcs[0].culture, 'Oficinas da Troca (Fullmetal Alchemist)');
+  assert.equal(r.st.factions[0].culture, 'Clãs de Selos');
+  assert.equal(r.st.npcs[0].culture, 'Oficinas da Troca');
   assert.equal(r.st.npcs[0].origin, 'Original');
-  assert.equal(r.st.shichibukai[0].origin, 'Corsários (One Piece)');
-  assert.equal(r.st.currentIsland.culture, 'Portos de Detetives (DC / Vertigo)');
-  assert.equal(r.norm, 'Atóis dos Despertos (X-Men / Marvel)');
+  assert.equal(r.st.shichibukai[0].origin, 'Corsários');
+  assert.equal(r.st.currentIsland.culture, 'Portos de Detetives');
+  assert.equal(r.norm, 'Atóis dos Despertos');
+});
+
+t('MAP-08b a cultura perdeu o nome da obra, e os lugares das ilhas seguem os mesmos', () => {
+  const r = run(sb, `(() => {
+    const i = ALL_ISLANDS.find(x => x.code === 'EB-002');
+    const names = (culture) => generateDistinctIslandPlaces(Object.assign({}, i, { culture })).map(p => p.name);
+    return CULTURES.map(c => [cultureSeedLabel(c), names(c).join('|') === names(cultureSeedLabel(c)).join('|')]);
+  })()`);
+  assert.equal(r.length, 12);
+  r.forEach(([label, same]) => { assert.ok(label.endsWith(")"), label); assert.ok(same, label); });
 });
 
 t('MAP-09 outros bandos ficam no rank da região onde atuam', () => {

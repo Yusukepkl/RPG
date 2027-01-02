@@ -6147,7 +6147,7 @@
     }
     if (!knowsTechnique(ps, found.systemId, found.tech)) return { ok: false, msg: found.tech.name + ' ainda não sai: falta treino.', blockedByRule: 'POWER-LEARNING' };
     const elem = techElement(found.tech);
-    const cs = ensureCultureState(ps);
+    const cs = readCultureState(ps);
     const cultEval = (window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.evaluateCultureMechanics === 'function')
       ? window.UVP_LORE_MOTOR.evaluateCultureMechanics(Object.assign({}, o, {
           attackerSystem: found.systemId,
@@ -6546,23 +6546,23 @@
     };
   }
 
-  function ensureCultureState(ps) {
-    const target = ps || ensurePowerSheet();
-    if (!target) return defaultCultureState();
+  /** Estado de cultura completo para leitura: preenche o que falta numa cópia, sem escrever na ficha. */
+  function readCultureState(ps) {
     const def = defaultCultureState();
-    if (!target.cultureState || typeof target.cultureState !== 'object') target.cultureState = def;
-    Object.keys(def).forEach(k => {
-      if (!target.cultureState[k] || typeof target.cultureState[k] !== 'object') target.cultureState[k] = def[k];
-    });
-    if (!target.cultureState.haki.dials || typeof target.cultureState.haki.dials !== 'object') {
-      target.cultureState.haki.dials = Object.assign({}, def.haki.dials);
-    }
-    return target.cultureState;
+    const saved = ps && ps.cultureState && typeof ps.cultureState === 'object' ? JSON.parse(JSON.stringify(ps.cultureState)) : {};
+    Object.keys(def).forEach(k => { if (!saved[k] || typeof saved[k] !== 'object') saved[k] = def[k]; });
+    if (!saved.haki.dials || typeof saved.haki.dials !== 'object') saved.haki.dials = def.haki.dials;
+    return saved;
+  }
+
+  /** Estado de cultura guardado na ficha, para mudar. Só dentro de sheetWrite. */
+  function ensureCultureState(ps) {
+    ps.cultureState = readCultureState(ps);
+    return ps.cultureState;
   }
 
   function getCultureState() {
-    const cs = ensureCultureState(ensurePowerSheet());
-    return JSON.parse(JSON.stringify(cs));
+    return readCultureState(ensurePowerSheet());
   }
 
   function setCultureState(section, patch) {
@@ -6580,13 +6580,13 @@
   function breakNenVow(reason) {
     const ps = ensurePowerSheet();
     if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.' };
-    return sheetWrite('Voto de Nen quebrado', () => {
+    return sheetWrite('Voto de Aura quebrado', () => {
       const cs = ensureCultureState(ps);
       const day = (state && state.worldDay) || 1;
       cs.nen.vowBroken = true;
       cs.nen.vowActive = false;
       cs.nen.vowLockUntilDay = day + 7;
-      cs.nen.brokenReason = String(reason || 'Voto ou restrição de Nen violado.');
+      cs.nen.brokenReason = String(reason || 'Voto ou restrição de Aura violado.');
       if (Number.isFinite(Number(ps.energy.nen))) {
         ps.energy.nen = Math.max(0, Math.round(ps.energy.nen * 0.4));
       }
@@ -6595,7 +6595,7 @@
         if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + 15, 0, 100);
       }
       if (typeof addInjury === 'function') {
-        addInjury('Capitão', 'Choque de voto de Nen quebrado', { part: 'peito', severity: 'grave', cause: 'NEN_VOW_BROKEN' });
+        addInjury('Capitão', 'Choque de voto de Aura quebrado', { part: 'peito', severity: 'grave', cause: 'NEN_VOW_BROKEN' });
       }
       return { ok: true, vowBroken: true, vowLockDays: 7, damageMult: 0.25, energyLeft: ps.energy.nen };
     });
@@ -6644,12 +6644,12 @@
   function useGreenSeed() {
     const ps = ensurePowerSheet();
     if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.', blockedByRule: 'POWER-NO-SHEET' };
-    const cs = ensureCultureState(ps);
-    const cur = Number(cs.ki.greenSeeds) || 0;
+    const cur = Number(readCultureState(ps).ki.greenSeeds) || 0;
     if (cur <= 0) {
       return { ok: false, msg: 'Estoque de Semente Verde esgotado.', blockedByRule: 'KI-NO-SEEDS', remaining: 0 };
     }
     return sheetWrite('Semente Verde consumida', () => {
+      const cs = ensureCultureState(ps);
       cs.ki.greenSeeds = cur - 1;
       activeSystemIds(ps).forEach(sysId => {
         ps.energy[sysId] = maxEnergyFor(ps, sysId);
@@ -6665,7 +6665,7 @@
   function useDial(dialType) {
     const ps = ensurePowerSheet();
     if (!ps) return { ok: false, msg: 'Ficha de poder não iniciada.', blockedByRule: 'POWER-NO-SHEET' };
-    const cs = ensureCultureState(ps);
+    const cs = readCultureState(ps);
     const key = String(dialType || 'impacto').toLowerCase();
     const cur = Number(cs.haki.dials[key]) || 0;
     if (cur <= 0) {
@@ -6675,7 +6675,8 @@
       ? window.UVP_LORE_MOTOR.evaluateCultureMechanics({ attackerSystem: 'haki', dialType: key, dialCharges: cur }, cs)
       : { damageMult: 1.25, attackerSelfDamage: 6, attackerFatigue: 4 };
     return sheetWrite('Dial (' + key + ')', () => {
-      cs.haki.dials[key] = cur - 1;
+      const dials = ensureCultureState(ps).haki.dials;
+      dials[key] = cur - 1;
       if (window.UVP_ENGINES_V6 && evalRes.attackerFatigue) {
         const v = ensureState();
         if (v) v.combat.playerFatigue = clamp(v.combat.playerFatigue + evalRes.attackerFatigue, 0, 100);
@@ -6683,7 +6684,7 @@
       return {
         ok: true,
         dialType: key,
-        remaining: cs.haki.dials[key],
+        remaining: dials[key],
         damageMult: evalRes.damageMult,
         recoilDamage: evalRes.attackerSelfDamage,
         fatigue: evalRes.attackerFatigue
@@ -6692,8 +6693,7 @@
   }
 
   function evaluateCultureMechanicsApi(ctx) {
-    const ps = ensurePowerSheet();
-    const cs = ensureCultureState(ps);
+    const cs = readCultureState(ensurePowerSheet());
     return window.UVP_LORE_MOTOR && typeof window.UVP_LORE_MOTOR.evaluateCultureMechanics === 'function'
       ? window.UVP_LORE_MOTOR.evaluateCultureMechanics(ctx || {}, (ctx && ctx.cultureState) || cs)
       : null;
@@ -6741,7 +6741,7 @@
     cultureRuleFor: (sysId) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.cultureRuleBySystem(sysId) : null),
     evaluateSpecialRules: (ctx) => {
       if (!window.UVP_LORE_MOTOR) return null;
-      const merged = Object.assign({ cultureState: ensureCultureState(ensurePowerSheet()) }, ctx || {});
+      const merged = Object.assign({ cultureState: readCultureState(ensurePowerSheet()) }, ctx || {});
       return window.UVP_LORE_MOTOR.evaluateCombatSpecialRules(merged);
     },
     evaluateCultureMechanics: evaluateCultureMechanicsApi,
