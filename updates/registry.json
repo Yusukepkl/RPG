@@ -6,16 +6,16 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "e9b27bb38b628f52cbaa6187890bd30e902e340bf2d05548f8a7d6aacfc010ee",
-      "size": 86798
+      "sha256": "920edea7a50f7b7e3559b9e5b115e161a0cc7d67b0a11f0696a0616dd98e5e0f",
+      "size": 88663
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "ea01994a8831e0bb6af0884ea72b8ced510da23ef998683ad1ce660326d47bd4",
       "size": 183939
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "c9c3f9119b3e46748d569eb1b5f6065bffd12d637c2079c47bc4da25dd3ac9ea",
-      "size": 566772
+      "sha256": "05e388f951ae2486582ac5364b02c624866fc1b6ea7373131c500814d06684d0",
+      "size": 571571
     },
     "public/js/03-rules-authority.js": {
       "sha256": "4a6e7b20a248c15a90526c77c18ad20fcbe87d9e79f95fa391952f2618f6207a",
@@ -34,12 +34,12 @@
       "size": 98305
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "e8331b632779eb627ddd6c2a6f6689a030d40169f73d1a735a697b97ff6d6847",
-      "size": 316978
+      "sha256": "d512b4aef55127029cc4817915f56dfa9e78937d26b9c63fab205b0b86300d93",
+      "size": 324067
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "02d4310bd7718cd007166f20d7cf411b01dd8267c56546aebabecf0ef2ae2fd4",
-      "size": 382342
+      "sha256": "7a155a30de5a27c6e76aab6f770abf4790221e5c9950780bae5a389bb5d53adc",
+      "size": 388531
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "eaa0318af2efb904b1b28df2e94796490dd6d0c263145a227a47102ceb740bcc",
@@ -50,12 +50,12 @@
       "size": 8773
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "b6dd8bb9146a4ab64ac79c61a31dcbab037469e6fd662d2be3f8bb14fa3fe0c3",
-      "size": 1107230
+      "sha256": "e0f385fbc78ef6faa6094a86ef34116003b535639d462d5d1f35e7b89177cbcc",
+      "size": 1143472
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "3ee7c4f1afbfc0fa713778aaca80dbe70a4935ef392a40572f37aa5aa6546d9d",
-      "size": 221930
+      "sha256": "eb9e95bbae294d50a09da162b9f38f183b7a9ffc648eed2c9f99371e4e7058e8",
+      "size": 222356
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "4163d5f99e91db7961367bdd20d80fd9b837e5cd05bc9d9f37d6b9482193e37b",

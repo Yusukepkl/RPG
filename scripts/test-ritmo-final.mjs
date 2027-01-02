@@ -190,7 +190,7 @@ t('RF-14 saque de mercante abre luta de verdade no mar, e quem vence leva o porÃ
   const r = run(boot(), `${RAID}
     const land = playerGate('raid_merchant'); toSea(); const m = prey(); const s0 = scene({ engineAction: { type: 'raid_merchant' } });
     const id = s0.combatState.defenderId; const labels = s0.options.map(o => o.engineAction && o.engineAction.type); const purse = state.meta.berries; const food = state.meta.supplies;
-    T.set(id, 1); const w = T.go({ defenderId: id });
+    const w = T.finish(id);
     return { land: land && land.blockedByRule, on: s0.combatState.active, title: s0.title, ground: s0.combatState.ground, labels, ended: w.ended, raid: w.accounts.raid, up: state.meta.berries - purse, food: state.meta.supplies - food, twice: L.merchantAhead(), home: m.homeCode };`);
   assert.equal(r.land, 'NEEDS_SEA'); assert.ok(r.on); assert.match(r.title, /Frente a frente/); assert.equal(r.ground, 'conves');
   assert.ok(r.labels.includes('combat') && !r.labels.includes('voyage_day'), r.labels.join());
@@ -240,7 +240,7 @@ t('RF-18 navio perdido no mar: a viagem segue de carona, e vencer quem levou tra
   const r = run(boot(), `${BIG}
     toSea(); const name = state.meta.shipName; prey(); const s = scene({ engineAction: { type: 'raid_merchant' } }); const id = s.combatState.defenderId; const f = fall('navio', id);
     const vg = state.enginesV6.voyage.active; const own = hasOwnShip(); let g = 0; T.tx(() => { state.injuries = []; }); while (state.enginesV6.voyage.active && g++ < 60) UVP_VOYAGE_ENGINE.advanceVoyageDay();
-    T.set('PLAYER', 100); T.set(id, 1); T.tx(() => { state.injuries = []; }); const w = T.go({ defenderId: id });
+    T.tx(() => { state.injuries = []; }); const w = T.finish(id);
     return { big: f.fallen.big, own, ride: vg.passage, arrived: !state.enginesV6.voyage.active, ended: w.ended, ship: w.accounts.ship, back: state.meta.shipName === name };`);
   assert.equal(r.big.kind, 'navio'); assert.equal(r.own, false); assert.ok(r.ride && r.ride.work); assert.ok(r.arrived); assert.equal(r.ended, 'vitoria'); assert.ok(r.back, JSON.stringify(r));
 });
