@@ -76,19 +76,14 @@ export interface LegacySceneBridgePayload {
 const REGION_ALIASES: Readonly<Record<string, SeaRegion>> = Object.freeze({
   east_blue: 'east_blue',
   'mar do leste': 'east_blue',
-  'east blue': 'east_blue',
   west_blue: 'west_blue',
   'mar do oeste': 'west_blue',
-  'west blue': 'west_blue',
   north_blue: 'north_blue',
   'mar do norte': 'north_blue',
-  'north blue': 'north_blue',
   south_blue: 'south_blue',
   'mar do sul': 'south_blue',
-  'south blue': 'south_blue',
   grand_line: 'grand_line',
   'grande linha': 'grand_line',
-  'grand line': 'grand_line',
   new_world: 'new_world',
   'novo mundo': 'new_world',
   'new world': 'new_world',
@@ -118,7 +113,8 @@ export function normalizeStage(raw: number | undefined): PowerStage {
 
 export function normalizeSeaRegion(raw: string | undefined): SeaRegion {
   const key = String(raw ?? '').trim().toLowerCase();
-  return REGION_ALIASES[key] ?? 'east_blue';
+  // O nome antigo de um mar, com espaço, é o próprio código da região.
+  return REGION_ALIASES[key] ?? REGION_ALIASES[key.replace(/\s+/g, '_')] ?? 'east_blue';
 }
 
 export function normalizeDirectorBeat(raw: string | undefined): DirectorBeat {

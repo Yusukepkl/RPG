@@ -16,9 +16,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  testes:
+  # As suítes em sequência passaram de 45 minutos e eram cortadas no fim. Três partes ao mesmo tempo cobrem todas, cada uma uma vez.
+  parte:
+    name: testes (parte ${{ matrix.parte }} de 3)
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,5 +56,14 @@ jobs:
       - name: Montar o jogo
         run: npx vite build
 
-      - name: Todas as suítes
-        run: npm test
+      - name: Suítes desta parte
+        run: npm test -- --parte=${{ matrix.parte }}/3
+
+  # Um resultado só: verde quando as três partes passaram.
+  testes:
+    needs: parte
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: As três partes passaram
+        run: test "${{ needs.parte.result }}" = "success"

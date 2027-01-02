@@ -5,6 +5,7 @@
 //
 // Uso: npm test                 (todas)
 //      npm test -- block4 evo   (só as suítes cujo nome contém algum dos filtros)
+//      npm test -- --parte=2/4  (uma de quatro partes; juntas, elas cobrem todas as suítes, cada uma uma vez)
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,7 +19,8 @@ const SUITE_TIMEOUT_MS = 600000;
 const SUITE_TIMEOUTS_MS = Object.freeze({
   'test-raca-e-elementos.mjs': 20 * 60 * 1000
 });
-const filters = process.argv.slice(2).filter(Boolean);
+const part = (process.argv.find(a => a.startsWith('--parte=')) || '').slice(8).split('/').map(Number);
+const filters = process.argv.slice(2).filter(a => a && !a.startsWith('--parte='));
 const TEST_ENV = {
   ...process.env,
   NODE_OPTIONS: [process.env.NODE_OPTIONS, '--expose-gc'].filter(Boolean).join(' ')
@@ -98,9 +100,13 @@ async function main() {
     .sort()
     .forEach(f => suites.push({ label: f, cmd: process.execPath, args: [path.join('scripts', f), ...(SUITE_ARGS[f] || [])] }));
 
-  const selected = filters.length ? suites.filter(s => filters.some(fl => s.label.includes(fl))) : suites;
+  const wanted = filters.length ? suites.filter(s => filters.some(fl => s.label.includes(fl))) : suites;
+  const [nth, of] = part;
+  if (part.length > 1 && !(Number.isInteger(nth) && Number.isInteger(of) && nth >= 1 && nth <= of)) { console.error('Use --parte=1/4, com a primeira parte valendo 1.'); process.exit(2); }
+  const selected = of ? wanted.filter((_, i) => i % of === nth - 1) : wanted;
   const results = [];
   try {
+    if (of) console.log('[run-all-tests] Parte ' + nth + ' de ' + of + ': ' + selected.length + ' de ' + wanted.length + ' suítes.');
     for (const s of selected) {
       process.stdout.write('[run-all-tests] ' + s.label + ' ... ');
       const r = await runProcess(s.cmd, s.args, s.label, SUITE_TIMEOUTS_MS[s.label] || SUITE_TIMEOUT_MS);
