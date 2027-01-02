@@ -2,8 +2,8 @@
 
 > **Status:** direção de 2026-12-20, ligada em parte. Ambiente, efeitos e música tocam por `UVP_AUDIO` (06), todos
 > sintetizados no aparelho (PRs 38 e 418). Nenhum arquivo de som entrou no repositório.
-> **Diferença em aberto:** a música do PR 418 é sintetizada, e este guia pede faixas de bibliotecas livres e deixa o
-> sintetizador de fora (seções 1, 10 e 14). O Jhon decide qual fica. O que toca hoje: ADR 0043.
+> **Música:** a do PR 418 é sintetizada e provisória (ADR 0043). O Jhon confirmou em 2027-01-01 as faixas de bibliotecas
+> livres deste guia (seções 1, 10 e 14); elas entram no lugar dela.
 > **Decisões do Jhon (2026-12-20):** som **ligado** por padrão; músicas e efeitos
 > de **bibliotecas livres**; o tema do bando **ganha um instrumento a cada
 > tripulante**. Ver seção 14.
