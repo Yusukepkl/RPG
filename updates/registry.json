@@ -6,8 +6,8 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "6f1dfafd01dd79f6918239066f05965a074fb7c2cab77a91ed958a577c4a3e77",
-      "size": 81630
+      "sha256": "e444853fb663cc386115086bf8b6f94586a7050008e9f8a73b1f49bd86eb7f7a",
+      "size": 81655
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "876f9683d458ed62495aa031d7f284f10b2bd1962020b824b9426421f1c9e2f4",
