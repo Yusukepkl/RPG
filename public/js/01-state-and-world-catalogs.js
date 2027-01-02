@@ -300,6 +300,17 @@ function normalizeCulture(name) {
   return LEGACY_CULTURE_MAP[n] || CULTURES[0];
 }
 
+/**
+ * Nome com que a cultura entrava nas sementes antes de perder o nome da obra. Os lugares de cada ilha saem
+ * desta semente: com o nome novo, a ilha de um save antigo mudaria de taberna, de beco e até de número de lugares.
+ * @param {string} name
+ * @returns {string}
+ */
+function cultureSeedLabel(name) {
+  const c = String(name || '');
+  return Object.keys(LEGACY_CULTURE_MAP).find(k => k.startsWith(c + ' (')) || c;
+}
+
 const VOICE_POOL = [
   { actor: 'Rafael Nogueira', timbre: 'Masculina jovem firme' },
   { actor: 'Camila Duarte', timbre: 'Feminina média vibrante' },

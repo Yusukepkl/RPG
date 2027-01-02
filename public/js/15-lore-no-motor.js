@@ -948,7 +948,7 @@
       }
     }
 
-    // 3. Quebra de voto/restrição de Nen (Guildas de Caçadores)
+    // 3. Quebra de voto/restrição de Aura (Guildas de Caçadores)
     const nenState = cs.nen || {};
     const nenVowBroken = Boolean(c.vowBroken !== undefined ? c.vowBroken : nenState.vowBroken);
     const nenVowActive = Boolean(c.vowActive !== undefined ? c.vowActive : nenState.vowActive);
@@ -960,11 +960,11 @@
         attackerFatigue += 15;
         flags.vowBroken = true;
         flags.vowLockDays = 7;
-        reasons.push('Voto de Nen quebrado: choque imediato, Hatsu travado por 7 dias e aura reduzida a 25%.');
+        reasons.push('Voto de Aura quebrado: choque imediato, Hatsu travado por 7 dias e aura reduzida a 25%.');
       } else if (nenVowActive) {
         damageMult *= 1.2;
         flags.vowActive = true;
-        reasons.push('Restrição de Nen respeitada: ganho de 20% na potência da aura.');
+        reasons.push('Restrição de Aura respeitada: ganho de 20% na potência da aura.');
       }
     }
 
@@ -995,7 +995,7 @@
       }
     }
 
-    // 5. Dano/desgaste permanente de Bankai quebrada em Reiatsu (Dojôs da Lâmina Espiritual)
+    // 5. Dano/desgaste permanente de Bankai quebrada em Pressão Espiritual (Dojôs da Lâmina Espiritual)
     const reiatsuState = cs.reiatsu || {};
     const bankaiBroken = Boolean(c.bankaiBroken !== undefined ? c.bankaiBroken : reiatsuState.bankaiBroken);
     if ((sys === 'reiatsu' || c.bankaiBroken !== undefined) && bankaiBroken) {
@@ -1158,7 +1158,7 @@
       incomingDamageMult *= 1.65;
       flags.nenMode = 'zetsu';
       flags.auraHidden = true;
-      reasons.push('Zetsu oculta a aura, mas deixa o corpo sem defesa de Nen contra golpes diretos.');
+      reasons.push('Zetsu oculta a aura, mas deixa o corpo sem defesa de Aura contra golpes diretos.');
     } else if (nenMode === 'en') {
       detectionRadiusM = 15 + stage * 10;
       ambushAvoidBonus += 35;

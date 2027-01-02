@@ -883,6 +883,7 @@ const ENGINE_PROOF = {
   UVP_WORLD_STEP_V3: `!!UVP_WORLD_STEP_V3.ensureV3State()`,
   UVP_LORE_MOTOR: `UVP_LORE_MOTOR.stats().npcs > 2000 && UVP_LORE_MOTOR.stats().mysteries === 195`,
   UVP_TECNICAS_MESTRE: `UVP_TECNICAS_MESTRE.all().length === 3205 && UVP_TECNICAS_MESTRE.list('energia_amaldicoada').every(t => t.systemId === 'energia_amaldicoada')`,
+  UVP_HIGH_RISK_ZONES: `UVP_HIGH_RISK_ZONES.stats().total === 47 && UVP_HIGH_RISK_ZONES.isHighRiskZone('GL-013')`,
   UVP_WORLD_SYNC: `(() => { UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: 'NPC-006', cause: 'prova' }); return UVP_WORLD_SYNC.isActorDead('NPC-006'); })()`
 };
 /** Só fila de registro antes do barramento existir; some quando ele assume (12). */
@@ -914,7 +915,8 @@ const READ_ONLY_API = {
   UVP_NPC_BRAIN: { getAllAgents: 'leitura dos agentes', getAgent: 'leitura dos agentes' },
   UVP_ECON_ENGINE: { market: 'leitura do preço', priceOfGood: 'leitura do preço', codexItemPrice: 'preço portuário de item do códex (lore no motor parte 2)' },
   UVP_CRAFT_ENGINE: { codexBeasts: 'consulta criaturas do bestiário do códex por mar/bioma (lore no motor parte 2)' },
-  UVP_POWER_ENGINE: { codexTechniquesForPath: 'lista técnicas 025..174 ensinadas por um caminho (lore no motor parte 2)', cultureRuleFor: 'regras próprias de cada uma das 12 culturas para combate e cena (lore no motor parte 2)', evaluateSpecialRules: 'avalia Petricita, Gelo Verdadeiro, Vazio e armas Darkin para a luta 0.21.0 (lore no motor parte 2)' },
+  UVP_HIGH_RISK_ZONES: { stepZones: 'o passo do dia chama por dentro (15); exposto para prova isolada' },
+  UVP_POWER_ENGINE: { getCultureState: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', setCultureState: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', breakNenVow: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', breakBankai: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', advanceDarkinCorruption: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', useGreenSeed: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', useDial: 'mecânica das culturas (Bloco 6, ADR 0042) à espera de ligação com a cena e a luta', codexTechniquesForPath: 'lista técnicas 025..174 ensinadas por um caminho (lore no motor parte 2)', cultureRuleFor: 'regras próprias de cada uma das 12 culturas para combate e cena (lore no motor parte 2)', evaluateSpecialRules: 'avalia Petricita, Gelo Verdadeiro, Vazio e armas Darkin para a luta 0.21.0 (lore no motor parte 2)' },
   UVP_EQUIPMENT_ENGINE: { codexItems: 'consulta itens do códex por mar/cultura/raridade/regra (lore no motor parte 2)', holderOf: 'quem está com a peça (capitão ou tripulante), para prova isolada do equipamento do bando' },
   UVP_NPC_ENGINE: { agendaOf: 'leitura da rotina', strawHatRelation: 'leitura da relação', codexPool: 'pessoas do códex disponíveis no mar/ilha (lore no motor)' },
   UVP_CULTURE_ENGINE: { schedule: 'agenda dos marcos, segredo do mundo que nenhuma tela mostra', codexMilestones: 'marcos de expansão das culturas/Runeterra elegíveis', codexEvents: 'eventos de expansão das culturas/Runeterra elegíveis', codexEventHere: 'evento do códex ativo no porto', actOnCodexEvent: 'executa escolha de evento do códex com custo e consequência' },
@@ -922,7 +924,7 @@ const READ_ONLY_API = {
   UVP_LORE_MOTOR: { stats: 'contagem das coleções de lore no motor', narratorCardsFor: 'cartas do códex para o pedido do narrador por IA (0.23.0), que segue desligado', crewDreamLines: 'falas de um sonho do bando, para o motor do bando (Vida a bordo) ler depois', crewBackstories: 'passados do códex por cultura, para o motor do bando ler depois', crewClassLines: 'falas de cena por classe, para o motor do bando ler depois', sagaTemplateById: 'molde de saga por id, para o diretor da campanha sem fim (0.22.0) ler depois', crewById: 'consulta tripulação do códex por ID', pickCodexLoot: 'sorteia saque/recompensa do códex por mar e rank (lore no motor parte 2)', listSpecialRules: 'lista regras especiais do códex (lore no motor parte 2)' },
   UVP_TECNICAS_MESTRE: { classify: 'monta a ficha de uma técnica de mestre; usada por all() e exposta para prova', describe: 'classificação no cartão do livro de poderes (chamada pelo 04)', list: 'lista por sistema para prova e livro' },
   UVP_ARC1: { meetRival: 'marco chamado por dentro do arco; exposto para prova isolada', introduceAntagonist: 'marco chamado por dentro do arco; exposto para prova isolada' },
-  UVP_LIVING_WORLD: { milestoneGuardedIslands: 'leitura das ilhas de marco', adjustPlayerRep: 'muda a reputação numa prova isolada', crewClash: 'briga de bandos numa prova isolada' },
+  UVP_LIVING_WORLD: { highRiskZone: 'leitura de uma zona de alto risco', milestoneGuardedIslands: 'leitura das ilhas de marco', adjustPlayerRep: 'muda a reputação numa prova isolada', crewClash: 'briga de bandos numa prova isolada' },
   UVP_ENGINES_V6: { selfAudit: 'conferência dos motores V6' },
   UVP_ALIASES: { resolveEngine: 'confere os nomes', resolvePillar: 'confere os nomes' },
   UVP_UNIFIED_PANELS: { getActiveSegments: 'leitura da aba aberta', setSegment: 'troca de aba nas suítes' },

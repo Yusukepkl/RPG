@@ -25,7 +25,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
+import { culturaSlug, semObraNaCultura, slug, CULTURAS, MARES } from './comum.mjs';
 import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilhas-do-mapa.mjs';
 import { montarTecnicas, montarTecnicasCodex, VIAS } from './tecnicas-regras.mjs';
 import { montarRacas } from './racas-regras.mjs';
@@ -310,6 +310,8 @@ export function gerar({ darCodigos = false } = {}) {
     ...elementos, ...golpesFrutas.problemas
   );
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
+  // Depois de tudo montado: as regras acima ainda leem a cultura como o códex a escreve.
+  for (const parte of ['colecoes', 'lore', 'loreMestre', 'textos', 'entradas']) d[parte] = semObraNaCultura(d[parte]);
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
   // O hash é do códex inteiro e vai em todos os arquivos: o jogo recusa pacote de outra versão.
   const hash = crypto.createHash('sha256').update(JSON.stringify(corpo)).digest('hex').slice(0, 16);
