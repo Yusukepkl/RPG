@@ -1513,12 +1513,16 @@
     const back = (ensureState().combat.rivais || {})[id];
     const again = Boolean(back && back.here);
     const foeRank = rankIndex(actorRankFromScores(getActorAxes(id).scores));
-    const stepped = arcsFreeCrew().filter(m => memberWeight(m) > 0 && trustInCaptain(m) >= V.minTrust && (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) >= COMBAT_ROUND.crew.restBelow).map(m => {
+    const willing = arcsFreeCrew().filter(m => memberWeight(m) > 0 && trustInCaptain(m) >= V.minTrust && (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) >= COMBAT_ROUND.crew.restBelow).map(m => {
       const rnd = npcRng('oferta|' + livingSeed() + '|' + id + '|' + livingDay() + '|' + m.id);
       const pct = V.base[crewTemperament(m).id] + (trustInCaptain(m) - V.trustFrom) * V.perTrust + (memberPart(m) === 'frente' ? V.front : 0) + (again ? V.again : 0)
         + (memberWeight(m) < 1 ? V.hurt : 0) + V.perRank * Math.max(0, foeRank - rankIndex(arcsMemberRank(m)));
-      return { m, by: Math.min(V.cap, pct) - rnd() * 100, pick: rnd() };
-    }).filter(x => x.by > 0).sort((a, b) => b.by - a.by).slice(0, V.max);
+      const roll = rnd() * 100;
+      const pick = rnd();
+      return { m, pct, keen: roll < Math.min(V.cap, pct), by: pct + rnd() * V.swing, pick };
+    }).sort((a, b) => b.by - a.by);
+    const spoke = willing.length > 0 && npcRng('oferta|' + livingSeed() + '|' + id + '|' + livingDay())() * 100 < clamp(V.someone + Math.max(...willing.map(x => x.pct)), V.least, V.cap);
+    const stepped = spoke ? willing.filter((x, i) => i === 0 || x.keen).slice(0, V.max) : [];
     const o = offersToday();
     const open = stepped.filter(x => !o.said.includes(id + '|' + x.m.id));
     if (!open.length) return [];

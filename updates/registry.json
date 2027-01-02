@@ -14,8 +14,8 @@
       "size": 183939
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "86c49c0f14f92f35df75dbc300e61cfd8b94b01343c9a6fa5c617d8bf02d889a",
-      "size": 573966
+      "sha256": "06cdf883c1e60a624a423ea82875df089ad126e6ab96786f25b73d8199249e15",
+      "size": 574279
     },
     "public/js/03-rules-authority.js": {
       "sha256": "4a6e7b20a248c15a90526c77c18ad20fcbe87d9e79f95fa391952f2618f6207a",
@@ -34,8 +34,8 @@
       "size": 98305
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "780b023f043cfbf86672ab6771a436bb1619627e6cd9d38d80447a4eed4edfb2",
-      "size": 325654
+      "sha256": "40e046ffd712e1e250e91507725c6bb63bebedc91ea85f70a684658608a1db85",
+      "size": 325820
     },
     "public/js/08-ui-renderers.js": {
       "sha256": "d6cc98343cbaa0d2c4199a3e8bff7fd87c77915f649d8ce602d810e69f28f069",
@@ -50,8 +50,8 @@
       "size": 8773
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "53989fdd76522e0b0e828812f5ccea8b4a41f8c7c732696d1dff20a76e58a4cb",
-      "size": 1150396
+      "sha256": "cf4067d626ee73d39c40d925c377b1fb70c915b6c8f95e4bb191ee45ac71508c",
+      "size": 1150717
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "7d51ab0412ba8447f668e06c06c78301e1475202323705f771c63c487c95b983",

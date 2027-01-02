@@ -1586,20 +1586,24 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   /** Quantos são de cada lado, para o risco de encarar um grupo. */
   function headCount(many, withMe, cap) { return `São ${COUNT_WORDS[many]}. Do lado de ${cap}, ${withMe ? `contando com ${cap}, ${COUNT_WORDS[withMe + 1]}` : 'mais ninguém'}`; }
 
+  /** Uma transação da cena que devolve a resposta do motor (com o recado dele), e não o recibo da transação. */
+  function sceneMove(name, execute) {
+    let out = null;
+    const tx = window.UVP_TRANSACTION_ENGINE.run({ name, engines: ['UVP_NARRATIVE_ENGINE', 'UVP_COMBAT_RESOLVER'], execute: () => { out = execute(); return out; } });
+    return tx.ok || (out && !out.ok) ? out : { ok: false, msg: tx.error || 'Nada mudou.' };
+  }
+
   /** Muda o grupo do capitão (`change` é a chamada do motor) e refaz a conta que a escolha de encarar mostra na mesma cena. */
   function changeParty(change) {
-    return window.UVP_TRANSACTION_ENGINE.run({
-      name: 'Grupo de luta na cena', engines: ['UVP_NARRATIVE_ENGINE', 'UVP_COMBAT_RESOLVER'],
-      execute: () => {
-        const r = change(window.UVP_COMBAT_RESOLVER);
-        if (!r.ok) return r;
-        const o = ((state.currentScene || {}).options || []).find(x => x.soloRisk && x.engineAction && x.engineAction.type === 'combat');
-        if (o) {
-          const many = window.UVP_COMBAT_RESOLVER.groupView(o.engineAction.defenderId).length;
-          o.risco = many > 1 ? headCount(many, r.members.length, state.meta.captainName || 'O capitão') : o.soloRisk;
-        }
-        return r;
+    return sceneMove('Grupo de luta na cena', () => {
+      const r = change(window.UVP_COMBAT_RESOLVER);
+      if (!r.ok) return r;
+      const o = ((state.currentScene || {}).options || []).find(x => x.soloRisk && x.engineAction && x.engineAction.type === 'combat');
+      if (o) {
+        const many = window.UVP_COMBAT_RESOLVER.groupView(o.engineAction.defenderId).length;
+        o.risco = many > 1 ? headCount(many, r.members.length, state.meta.captainName || 'O capitão') : o.soloRisk;
       }
+      return r;
     });
   }
 
@@ -1611,20 +1615,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const scene = state.currentScene;
     const fight = scene && scene.combatState;
     if (!fight || !fight.active || !fight.enemies) return { ok: false, msg: 'Não há outro alvo nesta luta.' };
-    return window.UVP_TRANSACTION_ENGINE.run({
-      name: 'Troca de alvo na cena', engines: ['UVP_NARRATIVE_ENGINE', 'UVP_COMBAT_RESOLVER'],
-      execute: () => {
-        const r = window.UVP_COMBAT_RESOLVER.setTarget(foeId);
-        if (!r.ok) return r;
-        const c = window.UVP_COMBAT_RESOLVER.roundChoices(r.foeId);
-        Object.assign(fight, { defenderId: r.foeId, enemy: r.name, foeHp: r.vitals.hp, foeMaxHp: r.vitals.maxHp, sight: Object.assign({}, c.sight), openedGuard: false,
-          enemies: fight.enemies.map(x => Object.assign({}, x, { target: x.id === r.foeId })) });
-        // Pagar o chefe do cais é com ele, seja quem for o alvo: essa escolha fica.
-        const kept = (scene.options || []).find(o => o.engineAction && o.engineAction.type === 'arc_antagonist');
-        const list = buildFightOptions(fight, { cap: state.meta.captainName || 'O capitão', sceneNumber: scene.id, bribe: null });
-        scene.options = kept ? list.slice(0, -1).concat(kept, list.slice(-1)) : list;
-        return r;
-      }
+    return sceneMove('Troca de alvo na cena', () => {
+      const r = window.UVP_COMBAT_RESOLVER.setTarget(foeId);
+      if (!r.ok) return r;
+      const c = window.UVP_COMBAT_RESOLVER.roundChoices(r.foeId);
+      Object.assign(fight, { defenderId: r.foeId, enemy: r.name, foeHp: r.vitals.hp, foeMaxHp: r.vitals.maxHp, sight: Object.assign({}, c.sight), openedGuard: false,
+        enemies: fight.enemies.map(x => Object.assign({}, x, { target: x.id === r.foeId })) });
+      // Pagar o chefe do cais é com ele, seja quem for o alvo: essa escolha fica.
+      const kept = (scene.options || []).find(o => o.engineAction && o.engineAction.type === 'arc_antagonist');
+      const list = buildFightOptions(fight, { cap: state.meta.captainName || 'O capitão', sceneNumber: scene.id, bribe: null });
+      scene.options = kept ? list.slice(0, -1).concat(kept, list.slice(-1)) : list;
+      return r;
     });
   }
 

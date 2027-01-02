@@ -32,7 +32,8 @@ Até cinco, escolhidos na Aventura (antes do primeiro golpe) ou em Bando. Sem es
 
 Antes do primeiro golpe, até dois do bando podem dar um passo à frente, um por vez na tela. Não é todo dia. Números: `VOLUNTEER_RULES` (02).
 
-- A chance sai do gênio (impulsivo 24%, prudente 5%), da confiança no capitão, do ofício e da diferença de rank. Sobe se o inimigo é alguém que voltou e cai com ferida. Com menos de 35 de confiança, ninguém se oferece.
+- A vontade de cada um sai do gênio (impulsivo 24, prudente 5), da confiança no capitão, do ofício e da diferença de rank. Sobe se o inimigo é alguém que voltou e cai com ferida.
+- A chance de alguém falar é 45% mais a maior vontade a bordo, entre 25% e 80%. Não depende do tamanho do bando: com uma pessoa só a oferta também acontece. Com menos de 35 de confiança, ninguém se oferece.
 - **Vem comigo:** a pessoa entra. Com o grupo cheio, a tela diz quem cede o lugar. Na luta ela tem 12 pontos a menos de medo e perde 25% menos firmeza, e a confiança sobe 1.
 - **Hoje você fica:** a pessoa não vai nesta luta. Impulsivo e orgulhoso levam a mal (1 de tensão). Quem estava com ferida entende e confia mais.
 - Vale para a próxima luta do dia. O grupo fixo do capitão volta depois, e ele ainda pode mudar tudo na folha.

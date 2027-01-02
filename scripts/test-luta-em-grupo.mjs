@@ -232,9 +232,12 @@ await t('LG-21 alguém do bando pode se oferecer: nem todo dia, no máximo dois,
     const text = until(v => v.length).map(v => v.line).join(' '); T.tx(() => { state.crew.forEach(m => touchCrewRelation(captainDisplayName(), m.name, { affinity: 0, tension: 90 })); }); let cold = 0; for (let d = 0; d < 60; d++) { cold += offers().length; day(); }
     return { n, same, text, cold };`, SIX);
   const some = r.n.filter(Boolean).length;
-  assert.ok(r.same && some >= 15 && some <= 50 && Math.max(...r.n) === 2, JSON.stringify(r.n));
+  assert.ok(r.same && some >= 30 && some <= 54 && Math.max(...r.n) === 2, JSON.stringify(r.n));
   assert.ok(r.text.length > 5 && !/[{}\d]|undefined/.test(r.text), r.text);
   assert.equal(r.cold, 0);
+  // O bando do começo do jogo é pequeno: com uma pessoa só a oferta também precisa acontecer.
+  const few = run(`${OFFER} let n = 0; for (let d = 0; d < 60; d++) { n += offers().length; day(); } return n;`, "['navegador']");
+  assert.ok(few >= 24 && few <= 54, `uma pessoa a bordo se ofereceu em ${few} de 60 dias`);
 });
 
 await t('LG-22 aceitar põe a pessoa no grupo, no lugar de quem a tela disse; ela vai com mais vontade, e o grupo de sempre volta depois', () => {
@@ -250,8 +253,8 @@ await t('LG-22 aceitar põe a pessoa no grupo, no lugar de quem a tela disse; el
 
 await t('LG-23 dizer não deixa a pessoa de fora desta luta, a oferta não volta no mesmo dia, e o capitão ainda pode mudar na folha', () => {
   const r = run(`${OFFER} const v = until(l => l.some(x => x.goes)).find(x => x.goes); const a = F.answerVolunteer(v.id, id, false); const now = going(); const gone = !offers().some(x => x.id === v.id); const back = F.setParty(v.id, true); const fixed = going();
-    return { id: v.id, a: a.ok, now, gone, back: back.ok, fixed, bad: F.answerVolunteer('ninguem', id, true).ok };`);
-  assert.ok(r.a && r.gone && r.back && !r.bad && !r.now.includes(r.id) && r.fixed.includes(r.id), JSON.stringify(r));
+    return { id: v.id, a: a.ok, now, gone, back: back.ok, fixed, bad: UVP_NARRATIVE_ENGINE.changeParty(K => K.answerVolunteer('ninguem', id, true)) };`);
+  assert.ok(r.a && r.gone && r.back && r.bad.msg === 'Essa oferta já passou.' && !r.now.includes(r.id) && r.fixed.includes(r.id), JSON.stringify(r));
 });
 
 await t('LG-24 com o inimigo já na frente, mudar o grupo não muda quantos ele trouxe; sem ele ali, a escolha de encarar refaz a conta', () => {
@@ -303,8 +306,9 @@ await t('LG-26 no celular: escolher aliados, ver os seis, mirar em outro com um 
       const box = document.getElementById('cena-voluntarios'); const v = F.volunteers(id)[0]; const btns = [...box.querySelectorAll('button')]; return { id: v.id, said: box.innerText.includes(v.line), swap: box.innerText.includes(v.swap), one: btns.length === 2, tall: btns.every(b => b.getBoundingClientRect().height >= 44), wide: document.documentElement.scrollWidth }; })()`);
     assert.deepEqual([o.said, o.swap, o.one, o.tall, o.wide], [true, true, true, true, 390], JSON.stringify(o));
     await shoot('voluntario', "document.getElementById('cena-voluntarios')");
-    const yes = await page.eval(`(async () => { document.querySelector('[data-offer-member="${o.id}"][data-offer-yes]').click(); ${wait} const row = document.querySelector('[data-party-member="${o.id}"]'); return { on: row.getAttribute('aria-checked'), text: row.textContent.includes('Se ofereceu'), gone: !document.querySelector('[data-offer-member="${o.id}"]'), focus: document.activeElement !== document.body }; })()`);
-    assert.deepEqual(yes, { on: 'true', text: true, gone: true, focus: true });
+    const yes = await page.eval(`(async () => { document.querySelector('[data-offer-member="${o.id}"][data-offer-yes]').click(); ${wait} const row = document.querySelector('[data-party-member="${o.id}"]'); return { on: row.getAttribute('aria-checked'), text: row.textContent.includes('Se ofereceu'), gone: !document.querySelector('[data-offer-member="${o.id}"]'), focus: document.activeElement !== document.body, toast: document.getElementById('toast-box').innerText }; })()`);
+    assert.ok(yes.toast.includes('vai com você, no lugar de ') && !yes.toast.includes('undefined'), yes.toast);
+    assert.deepEqual([yes.on, yes.text, yes.gone, yes.focus], ['true', true, true, true]);
     // No meio da luta: seis no placar, um toque muda o alvo e as escolhas, sem passar a rodada.
     const c = await page.eval(`(async () => { ${DRIVER} T.scene({ type: 'combat', techniqueId: 'TEC-001' }); full(); T.scene({ type: 'combat_guard' }); renderJogar(); ${wait} const n = state.meta.sceneNumber; const btns = [...document.querySelectorAll('[data-foe-target]')]; const to = btns.find(x => x.getAttribute('aria-pressed') !== 'true');
       const name = state.currentScene.combatState.enemies.find(e => e.id === to.dataset.foeTarget).name; const tall = btns.every(x => x.getBoundingClientRect().height >= 44); to.click(); ${wait}
