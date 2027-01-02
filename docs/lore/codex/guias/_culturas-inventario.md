@@ -40,7 +40,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `COR-EV-01`, `COR-EV-02`, `COR-EV-03`, `COR-EV-04`, `COR-EV-05`, `COR-EV-06`, `COR-EV-07`, `COR-EV-08`
 - **Lendas / Arcos (5):** `COR-LND-01`, `COR-LND-02`, `COR-LND-03`, `COR-LND-04`, `COR-LND-05`
 - **Mistérios (5):** `COR-MYS-01`, `COR-MYS-02`, `COR-MYS-03`, `COR-MYS-04`, `COR-MYS-05`
-- **Laço Runeterra (1):** `COR-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-01`
 
 ## 2. Clãs de Selos (Naruto) — `clas-de-selos` (`SEL`)
 
@@ -72,7 +72,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `SEL-EV-01`, `SEL-EV-02`, `SEL-EV-03`, `SEL-EV-04`, `SEL-EV-05`, `SEL-EV-06`, `SEL-EV-07`, `SEL-EV-08`
 - **Lendas / Arcos (5):** `SEL-LND-01`, `SEL-LND-02`, `SEL-LND-03`, `SEL-LND-04`, `SEL-LND-05`
 - **Mistérios (5):** `SEL-MYS-01`, `SEL-MYS-02`, `SEL-MYS-03`, `SEL-MYS-04`, `SEL-MYS-05`
-- **Laço Runeterra (1):** `SEL-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-02`
 
 ## 3. Conventos de Barreiras (Jujutsu) — `conventos-de-barreiras` (`CON`)
 
@@ -104,7 +104,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `CON-EV-01`, `CON-EV-02`, `CON-EV-03`, `CON-EV-04`, `CON-EV-05`, `CON-EV-06`, `CON-EV-07`, `CON-EV-08`
 - **Lendas / Arcos (5):** `CON-LND-01`, `CON-LND-02`, `CON-LND-03`, `CON-LND-04`, `CON-LND-05`
 - **Mistérios (5):** `CON-MYS-01`, `CON-MYS-02`, `CON-MYS-03`, `CON-MYS-04`, `CON-MYS-05`
-- **Laço Runeterra (1):** `CON-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-03`
 
 ## 4. Reinos de Grimórios (Black Clover) — `reinos-de-grimorios` (`GRI`)
 
@@ -136,7 +136,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `GRI-EV-01`, `GRI-EV-02`, `GRI-EV-03`, `GRI-EV-04`, `GRI-EV-05`, `GRI-EV-06`, `GRI-EV-07`, `GRI-EV-08`
 - **Lendas / Arcos (5):** `GRI-LND-01`, `GRI-LND-02`, `GRI-LND-03`, `GRI-LND-04`, `GRI-LND-05`
 - **Mistérios (5):** `GRI-MYS-01`, `GRI-MYS-02`, `GRI-MYS-03`, `GRI-MYS-04`, `GRI-MYS-05`
-- **Laço Runeterra (1):** `GRI-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-04`
 
 ## 5. Dojôs da Lâmina Espiritual (Bleach) — `dojos-lamina-espiritual` (`DOJ`)
 
@@ -168,7 +168,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `DOJ-EV-01`, `DOJ-EV-02`, `DOJ-EV-03`, `DOJ-EV-04`, `DOJ-EV-05`, `DOJ-EV-06`, `DOJ-EV-07`, `DOJ-EV-08`
 - **Lendas / Arcos (5):** `DOJ-LND-01`, `DOJ-LND-02`, `DOJ-LND-03`, `DOJ-LND-04`, `DOJ-LND-05`
 - **Mistérios (5):** `DOJ-MYS-01`, `DOJ-MYS-02`, `DOJ-MYS-03`, `DOJ-MYS-04`, `DOJ-MYS-05`
-- **Laço Runeterra (1):** `DOJ-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-05`
 
 ## 6. Guildas de Caçadores (Hunter x Hunter) — `guildas-de-cacadores` (`CAC`)
 
@@ -200,7 +200,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `CAC-EV-01`, `CAC-EV-02`, `CAC-EV-03`, `CAC-EV-04`, `CAC-EV-05`, `CAC-EV-06`, `CAC-EV-07`, `CAC-EV-08`
 - **Lendas / Arcos (5):** `CAC-LND-01`, `CAC-LND-02`, `CAC-LND-03`, `CAC-LND-04`, `CAC-LND-05`
 - **Mistérios (5):** `CAC-MYS-01`, `CAC-MYS-02`, `CAC-MYS-03`, `CAC-MYS-04`, `CAC-MYS-05`
-- **Laço Runeterra (1):** `CAC-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-06`
 
 ## 7. Serras da Respiração (Demon Slayer) — `serras-da-respiracao` (`SER`)
 
@@ -232,7 +232,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `SER-EV-01`, `SER-EV-02`, `SER-EV-03`, `SER-EV-04`, `SER-EV-05`, `SER-EV-06`, `SER-EV-07`, `SER-EV-08`
 - **Lendas / Arcos (5):** `SER-LND-01`, `SER-LND-02`, `SER-LND-03`, `SER-LND-04`, `SER-LND-05`
 - **Mistérios (5):** `SER-MYS-01`, `SER-MYS-02`, `SER-MYS-03`, `SER-MYS-04`, `SER-MYS-05`
-- **Laço Runeterra (1):** `SER-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-07`
 
 ## 8. Ilhas-Templo de Ki (Dragon Ball) — `ilhas-templo-ki` (`TKI`)
 
@@ -264,7 +264,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `TKI-EV-01`, `TKI-EV-02`, `TKI-EV-03`, `TKI-EV-04`, `TKI-EV-05`, `TKI-EV-06`, `TKI-EV-07`, `TKI-EV-08`
 - **Lendas / Arcos (5):** `TKI-LND-01`, `TKI-LND-02`, `TKI-LND-03`, `TKI-LND-04`, `TKI-LND-05`
 - **Mistérios (5):** `TKI-MYS-01`, `TKI-MYS-02`, `TKI-MYS-03`, `TKI-MYS-04`, `TKI-MYS-05`
-- **Laço Runeterra (1):** `TKI-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-08`
 
 ## 9. Fortalezas do Ferro Negro (Berserk) — `fortalezas-ferro-negro` (`FER`)
 
@@ -296,7 +296,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `FER-EV-01`, `FER-EV-02`, `FER-EV-03`, `FER-EV-04`, `FER-EV-05`, `FER-EV-06`, `FER-EV-07`, `FER-EV-08`
 - **Lendas / Arcos (5):** `FER-LND-01`, `FER-LND-02`, `FER-LND-03`, `FER-LND-04`, `FER-LND-05`
 - **Mistérios (5):** `FER-MYS-01`, `FER-MYS-02`, `FER-MYS-03`, `FER-MYS-04`, `FER-MYS-05`
-- **Laço Runeterra (1):** `FER-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-09`
 
 ## 10. Oficinas da Troca (Fullmetal Alchemist) — `oficinas-da-troca` (`OFI`)
 
@@ -328,7 +328,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `OFI-EV-01`, `OFI-EV-02`, `OFI-EV-03`, `OFI-EV-04`, `OFI-EV-05`, `OFI-EV-06`, `OFI-EV-07`, `OFI-EV-08`
 - **Lendas / Arcos (5):** `OFI-LND-01`, `OFI-LND-02`, `OFI-LND-03`, `OFI-LND-04`, `OFI-LND-05`
 - **Mistérios (5):** `OFI-MYS-01`, `OFI-MYS-02`, `OFI-MYS-03`, `OFI-MYS-04`, `OFI-MYS-05`
-- **Laço Runeterra (1):** `OFI-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-10`
 
 ## 11. Atóis dos Despertos (X-Men / Marvel) — `atois-dos-despertos` (`ATO`)
 
@@ -360,7 +360,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `ATO-EV-01`, `ATO-EV-02`, `ATO-EV-03`, `ATO-EV-04`, `ATO-EV-05`, `ATO-EV-06`, `ATO-EV-07`, `ATO-EV-08`
 - **Lendas / Arcos (5):** `ATO-LND-01`, `ATO-LND-02`, `ATO-LND-03`, `ATO-LND-04`, `ATO-LND-05`
 - **Mistérios (5):** `ATO-MYS-01`, `ATO-MYS-02`, `ATO-MYS-03`, `ATO-MYS-04`, `ATO-MYS-05`
-- **Laço Runeterra (1):** `ATO-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-11`
 
 ## 12. Portos de Detetives (DC / Vertigo) — `portos-de-detetives` (`DET`)
 
@@ -392,7 +392,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Eventos no jogo (8):** `DET-EV-01`, `DET-EV-02`, `DET-EV-03`, `DET-EV-04`, `DET-EV-05`, `DET-EV-06`, `DET-EV-07`, `DET-EV-08`
 - **Lendas / Arcos (5):** `DET-LND-01`, `DET-LND-02`, `DET-LND-03`, `DET-LND-04`, `DET-LND-05`
 - **Mistérios (5):** `DET-MYS-01`, `DET-MYS-02`, `DET-MYS-03`, `DET-MYS-04`, `DET-MYS-05`
-- **Laço Runeterra (1):** `DET-LAC-runeterra`
+- **Laço Runeterra (1):** `RUN-LAC-12`
 
 ## Resumo Total Planejado
 

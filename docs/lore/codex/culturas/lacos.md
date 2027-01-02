@@ -546,22 +546,25 @@
 **Troca:** Corsários trocam mapas de correntes e pólvora seca por arpões Buhru e conserto rápido nas docas do matadouro.
 **Pelas costas:** "Marujo de Sentina chama corsário de 'garoto de bandeira nova'; corsário chama Sentina de 'barril de pólvora com música'."
 **Cena de porto:** Na Baía da Areia Oca, um piloto corsário e uma capitã de Sentina apostam quem cruza o canal mais rápido sem acordar a serpente.
+**História do laço:** A primeira escuna a cruzar o canal até Sentina trouxe laranjas do Mar do Leste e voltou com ferro pesado e histórias de serpentes.
 
 ## RUN-LAC-02 — Runeterra × Clãs de Selos
 `cultura: Runeterra (League of Legends) · par: Clãs de Selos · coleção: RUNETERRA_LACOS`
 **Tom:** respeito
-**Motivo:** A Mosteiro-do-Prumo e a Pacto-do-Breu de Ionia reconhecem nos clãs de selos a mesma disciplina silenciosa de guarda.
+**Motivo:** O Mosteiro-do-Prumo e o Pacto-do-Breu de Ionia reconhecem nos clãs de selos a mesma disciplina silenciosa de guarda.
 **Troca:** Trocam tintas resistentes à maré, pergaminhos de vedação e sinais discretos de patrulha na névoa.
 **Pelas costas:** "Guerreiros dos selos acham Ionia sonhadora demais; mestres de Ionia acham os clãs apressados para selar o que mal ouviram."
-**Cena de porto:** No cais de Porto das Barcas Pintadas, um batedor de névoa compara nós de papel com um discípulo Kinkou enquanto a chuva engrossa.
+**Cena de porto:** No cais de Porto das Barcas Pintadas, um batedor de névoa compara nós de papel com um discípulo do Mosteiro-do-Prumo enquanto a chuva engrossa.
+**História do laço:** O primeiro pacto de troca nasceu quando um bote de Ionia salvou aprendizes perdidos no nevoeiro fechado.
 
 ## RUN-LAC-03 — Runeterra × Conventos de Barreiras
 `cultura: Runeterra (League of Legends) · par: Conventos de Barreiras · coleção: RUNETERRA_LACOS`
 **Tom:** aliança
-**Motivo:** Os Patrulha-da-Lanterna-Branca e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
+**Motivo:** A Patrulha-da-Lanterna-Branca e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
 **Troca:** Conventos oferecem sinos de contenção e talismãs; os Sentinelas fornecem lanternas claras e rondas em alto-mar.
 **Pelas costas:** "Freiras dizem que caçador de Sentinela só aparece depois do estrago; Sentinelas dizem que convento tranca a porta cedo demais."
 **Cena de porto:** Nas docas frias da costa, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes do anoitecer.
+**História do laço:** A aliança começou quando uma neblina negra subiu ao Mar do Oeste e só recuou com cortina e lanterna juntas.
 
 ## RUN-LAC-04 — Runeterra × Reinos de Grimórios
 `cultura: Runeterra (League of Legends) · par: Reinos de Grimórios · coleção: RUNETERRA_LACOS`
@@ -570,6 +573,7 @@
 **Troca:** Apesar do atrito, estudiosos ainda trocam tomos de história e lentes astronômicas no mercado cinzento.
 **Pelas costas:** "Magos de torre riem das muralhas de pedra branca; guardas demacianos juram que torre alta cai mais rápido no vento."
 **Cena de porto:** Diante de Bacia da Vela Alva, um fiscal exige revista num baú de livros enquanto o mensageiro de torre ergue o nariz.
+**História do laço:** Um navio carregado de grimórios foi barrado em Demacia décadas atrás, acendendo o orgulho ferido dos esquadrões.
 
 ## RUN-LAC-05 — Runeterra × Dojôs da Lâmina Espiritual
 `cultura: Runeterra (League of Legends) · par: Dojôs da Lâmina Espiritual · coleção: RUNETERRA_LACOS`
@@ -578,6 +582,7 @@
 **Troca:** Partilham técnicas de afiação, cuidado de bainhas e ritos fúnebres para marinheiros afogados.
 **Pelas costas:** "Dojôs acham a espada de Ionia leve demais; discípulos de Ionia dizem que o aço do norte nunca descansa."
 **Cena de porto:** No pátio de um mosteiro costeiro, um espadachim de Wuju e um veterano de quimono limpam as lâminas lado a lado sem trocar palavra.
+**História do laço:** Uma escolta conjunta para guiar afogados após tempestade selou confiança duradoura entre os dois povos.
 
 ## RUN-LAC-06 — Runeterra × Guildas de Caçadores
 `cultura: Runeterra (League of Legends) · par: Guildas de Caçadores · coleção: RUNETERRA_LACOS`
@@ -586,6 +591,7 @@
 **Troca:** Trocam informações sobre monstros marinhos, licenças de passagem e serviços de busca em ilhas perigosas.
 **Pelas costas:** "Guildas chamam Sentina de 'mercado sem recibo'; gente de Sentina diz que guilda cobra caro até pelo vento."
 **Cena de porto:** No balcão da Bastilha de Escória, um caçador de recompensas compara o cartaz de um tubarão gigante com a balança do corretor.
+**História do laço:** Um acordo de troca livre de mapas após uma tempestade salvou frotas mercantes dos dois lados.
 
 ## RUN-LAC-07 — Runeterra × Serras da Respiração
 `cultura: Runeterra (League of Legends) · par: Serras da Respiração · coleção: RUNETERRA_LACOS`
@@ -594,6 +600,7 @@
 **Troca:** Trocam aço bem temperado, ervas de serra e técnicas de passo firme contra inimigos de névoa.
 **Pelas costas:** "Ferreiros de glicínia resmungam que o aço de Ionia canta alto; espadachins de Ionia elogiam o silêncio da têmpera da serra."
 **Cena de porto:** Numa taverna de porto quente, um caçador de fôlego divide uma garrafa de chá amargo com um discípulo do vento.
+**História do laço:** Uma defesa conjunta contra feras da noite salvou duas vilas pesqueiras na mesma madrugada.
 
 ## RUN-LAC-08 — Runeterra × Ilhas-Templo de Ki
 `cultura: Runeterra (League of Legends) · par: Ilhas-Templo de Ki · coleção: RUNETERRA_LACOS`
@@ -602,6 +609,7 @@
 **Troca:** Promovem lutas amistosas nos festivais e trocam pomadas de recuperação e relatos de escalada.
 **Pelas costas:** "Gente da arena acha templo alto calmo demais; monges dizem que campeão de Noxus esquece de respirar antes do golpe."
 **Cena de porto:** Sob o sol de meio-dia nas Ilhas do Céu, um monge de Shojin observa o passo curto de um novato do templo e faz um aceno de respeito.
+**História do laço:** Um torneio amistoso num verão calmo selou laço de admiração sincera entre os dois povos.
 
 ## RUN-LAC-09 — Runeterra × Fortalezas do Ferro Negro
 `cultura: Runeterra (League of Legends) · par: Fortalezas do Ferro Negro · coleção: RUNETERRA_LACOS`
@@ -610,6 +618,7 @@
 **Troca:** Ferro Negro fornece correntes pesadas contra entidades ruins; Noxus entrega provisões e rotas de transporte.
 **Pelas costas:** "Mercenários dizem que general noxiano paga tarde; oficiais noxianos dizem que companhia sem bandeira troca de lado na chuva."
 **Cena de porto:** Nos portões de uma cidadela de pedra escura, um sargento de Noxus testa a corrente recém-chegada com uma marreta pesada.
+**História do laço:** Um contrato quebrado numa ponte antiga deixou ambas as frotas desconfiando até de recados simples.
 
 ## RUN-LAC-10 — Runeterra × Oficinas da Troca
 `cultura: Runeterra (League of Legends) · par: Oficinas da Troca · coleção: RUNETERRA_LACOS`
@@ -618,6 +627,7 @@
 **Troca:** Trocam tornos de precisão, giz de oficina, moldes de cobre e tratados de mecânica naval.
 **Pelas costas:** "Alquimistas acham Hextec brilhante demais para durar; engenheiros de Piltover dizem que oficina de mina não entende cristal."
 **Cena de porto:** Num galpão do Mar do Oeste, uma ferreira de próteses compara uma dobradiça de latão com o braço articulado de um viajante de Piltover.
+**História do laço:** Uma feira técnica conjunta salvou rotas mercantes no inverno ao padronizar peças de leme.
 
 ## RUN-LAC-11 — Runeterra × Atóis dos Despertos
 `cultura: Runeterra (League of Legends) · par: Atóis dos Despertos · coleção: RUNETERRA_LACOS`
@@ -626,6 +636,7 @@
 **Troca:** Ajudam a esconder viajantes perseguidos em ilhas remotas e trocam remédios de erva e guias de corrente.
 **Pelas costas:** "Despertos temem que a guerra entre Demacia e rebeldes traga patrulhas até o atol; rebeldes acham o refúgio quieto demais."
 **Cena de porto:** Numa praia escondida atrás de mangues, uma guia vastaya entrega um saco de mantimentos a dois jovens de capuz e desaparece entre os galhos.
+**História do laço:** Um mal-entendido num posto costeiro quase virou prisão injusta até diplomatas de Ionia intercederem.
 
 ## RUN-LAC-12 — Runeterra × Portos de Detetives
 `cultura: Runeterra (League of Legends) · par: Portos de Detetives · coleção: RUNETERRA_LACOS`
@@ -634,113 +645,4 @@
 **Troca:** Compartilham métodos de perícia, lentes de aumento, cofres de cera e rotas noturnas sem patrulha.
 **Pelas costas:** "Detetives dizem que guarda de Piltover só enxerga quem anda na parte alta; guardas respondem que beco de neblina esconde mais que porto livre."
 **Cena de porto:** Num cais chuvoso, um inspetor de sobretudo confere um relógio de bolso roubado enquanto um investigador de Piltover anota a marca na capa.
-
-**História do laço:** Detetives discretos ajudam a esconder famílias perseguidas nos becos escuros das docas.
-
-## COR-LAC-runeterra — Corsários × Runeterra
-`cultura: Corsários (One Piece) · par: Runeterra · coleção: CORSARIOS_LACOS`
-**Tom:** comércio
-**Motivo:** Águas de Sentina divide tavernas, apostas de dado e gosto por docas rápidas com qualquer bando corsário.
-**Troca:** Corsários compram arpões Buhru, conserto veloz e peças Hextec simples; Runeterra leva sal, pólvora seca e cartas náuticas.
-**Pelas costas:** "Capitão de Sentina jura paz no primeiro gole e vende a âncora no segundo."
-**Cena de porto:** Num trapiche de Loguetown, um artilheiro corsário compara pistolas de latão com uma piloto de Sentina sob chuva fina.
-**História do laço:** A primeira escuna a cruzar o canal até Sentina trouxe laranjas do Mar do Leste e voltou com ferro pesado e histórias de serpentes.
-
-## SEL-LAC-runeterra — Clãs de Selos × Runeterra
-`cultura: Clãs de Selos (Naruto) · par: Runeterra · coleção: SELOS_LACOS`
-**Tom:** respeito
-**Motivo:** A disciplina silenciosa de Ionia e da Mosteiro-do-Prumo lembra diretamente o código antigo dos clãs de selos.
-**Troca:** Trocando papel impermeável, tinta fria e sinais de patrulha entre os arquipélagos da névoa e Porto das Barcas Pintadas.
-**Pelas costas:** "Os mestres de Ionia demoram demais ouvindo árvore, mas nunca furam palavra em ronda."
-**Cena de porto:** Num píer úmido do norte, um batedor dos selos testa a dobra de um papel de selo ao lado de um vigia Kinkou.
-**História do laço:** O primeiro pacto de troca nasceu quando um bote de Ionia salvou aprendizes perdidos no nevoeiro fechado.
-
-## CON-LAC-runeterra — Conventos de Barreiras × Runeterra
-`cultura: Conventos de Barreiras (Jujutsu) · par: Runeterra · coleção: CONVENTOS_LACOS`
-**Tom:** aliança
-**Motivo:** Os Patrulha-da-Lanterna-Branca e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
-**Troca:** Conventos fornecem sinos de contenção e talismãs; os Sentinelas entregam lanternas claras e rondas em alto-mar.
-**Pelas costas:** "Sentinelas chegam depois do estrago, mas pelo menos nunca viram as costas na hora da bruma."
-**Cena de porto:** Num píer frio ao entardecer, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes da saída.
-**História do laço:** A aliança começou quando uma neblina negra subiu ao Mar do Oeste e só recuou com cortina e lanterna juntas.
-
-## GRI-LAC-runeterra — Reinos de Grimórios × Runeterra
-`cultura: Reinos de Grimórios (Black Clover) · par: Runeterra · coleção: GRIMORIOS_LACOS`
-**Tom:** rixa
-**Motivo:** A nobreza maga das torres despreza a desconfiança de Demacia contra magia e disputa o comércio rúnico com Ixtal.
-**Troca:** Apesar do atrito aberto, estudiosos trocam tomos velhos e lentes de observação no mercado cinza.
-**Pelas costas:** "Guardas de pedra branca têm medo até de acender vela; vamos ver se seguram uma tempestade de verdade."
-**Cena de porto:** No cais de Bacia da Vela Alva, um fiscal demaciano abre um baú de livros enquanto um mensageiro de torre ergue o queixo irritado.
-**História do laço:** Um navio carregado de grimórios foi barrado em Demacia décadas atrás, acendendo o orgulho ferido dos esquadrões.
-
-## DOJ-LAC-runeterra — Dojôs da Lâmina Espiritual × Runeterra
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · par: Runeterra · coleção: DOJOS_LACOS`
-**Tom:** respeito
-**Motivo:** Mestres de esgrima reconhecem nas ordens antigas de Ionia a mesma disciplina austera da espada e do luto.
-**Troca:** Intercâmbio discreto de técnicas de respiração, chá verde fino e pedras de amolar raras.
-**Pelas costas:** "Os monges de lá falam em versos compridos, mas seguram a lâmina sem tremer."
-**Cena de porto:** Num cais coberto de neblina, um veterano de quimono preto divide bule de chá com um espadachim viajante de Ionia.
-**História do laço:** Uma escolta conjunta para guiar afogados após tempestade selou confiança duradoura entre os dois povos.
-
-## CAC-LAC-runeterra — Guildas de Caçadores × Runeterra
-`cultura: Guildas de Caçadores (Hunter x Hunter) · par: Runeterra · coleção: CACADORES_LACOS`
-**Tom:** comércio
-**Motivo:** Corretores de Yorknew e mercadores de Bilgewater negociam cartas de monstros, contratos e mapas do leste.
-**Troca:** Peles raras, venenos catalogados, bússolas finas e escolta de navios pesados.
-**Pelas costas:** "Os piratas de lá cobram caro demais, mas pelo menos nunca mentem sobre o risco."
-**Cena de porto:** Num galpão úmido de cais, um caçador com mochila selada pesa amostras ao lado de um corretor tatuado de Bilgewater.
-**História do laço:** Um acordo de troca livre de mapas após uma tempestade salvou frotas mercantes dos dois lados.
-
-## SER-LAC-runeterra — Serras da Respiração × Runeterra
-`cultura: Serras da Respiração (Demon Slayer) · par: Runeterra · coleção: SERRAS_LACOS`
-**Tom:** aliança
-**Motivo:** As ordens de vigilância contra monstros noturnos cooperam com sentinelas de Demacia e Ionia em patrulhas costeiras.
-**Troca:** Chás medicinais, aço refinado, flores de glicínia e treinamento conjunto de esgrima.
-**Pelas costas:** "Os soldados de lá falam alto nas rondas, mas seguram a linha até o sol nascer."
-**Cena de porto:** Ao lado de lanternas roxas no cais, um espadachim de haori xadrez divide pêssego seco com uma patrulheira de Ionia.
-**História do laço:** Uma defesa conjunta contra feras da noite salvou duas vilas pesqueiras na mesma madrugada.
-
-## TKI-LAC-runeterra — Ilhas-Templo de Ki × Runeterra
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · par: Runeterra · coleção: KI_LACOS`
-**Tom:** respeito
-**Motivo:** Lutadores de Ionia e da Capital do Oeste admiram a coragem aberta e o treino incessante dos templos de Energia Vital.
-**Troca:** Intercâmbio de ligas leves, cartas náuticas altas, técnicas de equilíbrio e receitas fartas de porto.
-**Pelas costas:** "Os mestres de lá comem por três, mas levantam de qualquer queda sorrindo."
-**Cena de porto:** Num pátio aberto sob sol firme, um aluno de quimono laranja cumpre saudações diante de um viajante de Ionia.
-**História do laço:** Um torneio amistoso num verão calmo selou laço de admiração sincera entre os dois povos.
-
-## FER-LAC-runeterra — Fortalezas do Ferro Negro × Runeterra
-`cultura: Fortalezas do Ferro Negro (Berserk) · par: Runeterra · coleção: FERRO_LACOS`
-**Tom:** desconfiança
-**Motivo:** Mercenários das fortalezas veem o orgulho de Noxus e a pompa de Demacia como duas caras da mesma ambição nobre.
-**Troca:** Comércio discreto de aço frio, lanças pesadas e remédios de serra em portos neutros.
-**Pelas costas:** "Os nobres de bandeira brilhante sempre deixam a conta do cerco para quem segura o escudo."
-**Cena de porto:** Na doca fria de pedra, um ferreiro de avental escuro pesa minério enquanto um emissário de Noxus observa sem sorrir.
-**História do laço:** Um contrato quebrado numa ponte antiga deixou ambas as frotas desconfiando até de recados simples.
-
-## OFI-LAC-runeterra — Oficinas da Troca × Runeterra
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · par: Runeterra · coleção: OFICINAS_LACOS`
-**Tom:** comércio
-**Motivo:** Engenheiros de Rush Valley e inventores de Piltover compartilham paixão por engrenagens limpas e próteses úteis.
-**Troca:** Molas finas de latão, vidros de precisão, relógios, óleo para frio e cadernos de cálculo.
-**Pelas costas:** "Os inventores de lá exageram no brilho dourado, mas fazem parafuso que não solta em tempestade."
-**Cena de porto:** Numa bancada aberta perto do guindaste, uma mecânica de bandana compara molas finas com uma aprendiz de Piltover.
-**História do laço:** Uma feira técnica conjunta salvou rotas mercantes no inverno ao padronizar peças de leme.
-
-## ATO-LAC-runeterra — Atóis dos Despertos × Runeterra
-`cultura: Atóis dos Despertos (X-Men / Marvel) · par: Runeterra · coleção: DESPERTOS_LACOS`
-**Tom:** desconfiança
-**Motivo:** A lembrança de perseguições oficiais faz os despertos olharem com cautela para os fiscais rígidos de Demacia.
-**Troca:** Seiva medicinal, tecidos leves de fibra e cartas sobre correntes isoladas.
-**Pelas costas:** "Quem promete segurança trancando gente diferente nunca para na primeira porta."
-**Cena de porto:** Num cais silencioso de pedra, um vigia de luvas amarelas acompanha de longe a ronda organizada de sentinelas.
-**História do laço:** Um mal-entendido num posto costeiro quase virou prisão injusta até diplomatas de Ionia intercederem.
-
-## DET-LAC-runeterra — Portos de Detetives × Runeterra
-`cultura: Portos de Detetives (DC / Vertigo) · par: Runeterra · coleção: DETETIVES_LACOS`
-**Tom:** comércio
-**Motivo:** Investigadores de Gotham e inspetores de Piltover trocam lupas, cadernos cifrados e contratos contra contrabando.
-**Troca:** Óptica de precisão, mapas de beco, antídotos rápidos e remessas seladas de tinta seca.
-**Pelas costas:** "Os policiais de lá gostam demais de uniforme brilhante, mas pelo menos conferem recibo."
-**Cena de porto:** Sob chuva fina no trapiche, um inspetor de gabardina compara recibos de carga com uma agente atenta de Piltover.
 **História do laço:** Uma apreensão conjunta num armazém antigo rendeu acordo duradouro contra contrabandistas de ambos os mares.

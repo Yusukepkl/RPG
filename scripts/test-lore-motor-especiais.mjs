@@ -22,15 +22,15 @@ async function t(name, fn) {
   catch (e) { console.log('FAIL:', name, '\n  ->', e && e.stack ? e.stack.split('\n').slice(0, 6).join('\n') : e); process.exitCode = 1; }
 }
 
-await t('LME-01 todas as regras especiais (materiais/fenômenos + 12 culturas) estão carregadas no motor', () => {
+await t('LME-01 todas as regras especiais (materiais/fenômenos + 13 culturas) estão carregadas no motor', () => {
   const res = run(`
     const st = UVP_LORE_MOTOR.stats();
-    const required = ['petricita', 'gelo_verdadeiro', 'vazio', 'darkin', 'nevoa_negra', 'hextec', 'quimtec', 'kairouseki', 'forja_solar'];
+    const required = ['petricita', 'gelo_verdadeiro', 'vazio', 'darkin', 'nevoa_negra', 'hextec', 'quimtec', 'kairouseki', 'forja_solar', 'cultura_runeterra'];
     const missing = required.filter(id => !UVP_POWER_ENGINE.specialRuleById(id));
     const missingCults = POWER_SYSTEMS_12.filter(s => !UVP_POWER_ENGINE.cultureRuleFor(s.id)).map(s => s.id);
     return { total: st.specialRules, missing, missingCults };
   `);
-  assert.equal(res.total, 21, 'esperava 9 especiais + 12 culturas = 21');
+  assert.equal(res.total, 22, 'esperava 9 especiais + 13 culturas = 22');
   assert.deepEqual(res.missing, []);
   assert.deepEqual(res.missingCults, []);
 });

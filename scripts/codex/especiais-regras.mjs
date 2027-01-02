@@ -17,7 +17,8 @@ const SISTEMA_POR_CULTURA = {
   'fortalezas-ferro-negro': 'ferro_negro',
   'oficinas-da-troca': 'alquimia',
   'atois-dos-despertos': 'fator_mutante',
-  'portos-de-detetives': 'arsenal_vigilante'
+  'portos-de-detetives': 'arsenal_vigilante',
+  runeterra: 'mana'
 };
 
 // Definição estruturada das regras especiais nomeadas no códex (Runeterra + Corsários + Serras).
@@ -174,7 +175,8 @@ const MECANICA_CULTURA = {
   'fortalezas-ferro-negro': { overexertFatigue: 5, gearFailureWearExtra: 3, armorFurySelfDamage: 6 },
   'oficinas-da-troca': { overexertFatigue: 5, requiresCircleOrCatalyst: true, brokenCircleSelfDamage: 4 },
   'atois-dos-despertos': { overexertFatigue: 6, overloadWearExtra: 2, mutationStrain: true },
-  'portos-de-detetives': { overexertFatigue: 3, prepBonusMult: 1.15, toolJamWearExtra: 2 }
+  'portos-de-detetives': { overexertFatigue: 3, prepBonusMult: 1.15, toolJamWearExtra: 2 },
+  runeterra: { overexertFatigue: 6, petriciteDampensMana: true, voidDrainsEnergy: true, hextecOverloadWear: 2 }
 };
 
 function curto(txt, max = 200) {
@@ -226,7 +228,7 @@ export function montarRegrasEspeciais(d) {
     const blocosCodex = porArq.get(arqCodex) || [];
     const blocosCena = porArq.get(arqCena) || [];
     const blocoFalha = blocosCena.find(b => /quando falha/i.test(b.nome));
-    const blocoQuem = blocosCodex.find(b => /quem afeta quem/i.test(b.nome));
+    const blocoQuem = blocosCodex.find(b => /quem afeta quem|anula[çc][õo]es nomeadas/i.test(b.nome));
 
     const falhas = [];
     if (blocoFalha) {

@@ -129,7 +129,7 @@
 **Tribos e grupos:** Conselho dos Yordles, guardiões de portais, batedores de cogumelo e inventores brincalhões.
 **Cidades e portos:** Figueira das Oficinas, Clareira dos Portais e o Cais Oriental.
 **Festas:** Festa dos Portais Abertos, competição de tortas saltitantes e troca de mapas malucos.
-**Conflitos:** Portais abertos na hora errada, curiosidade de forasteiros e contaminação sombria perto de raízes velhas.
+**Conflitos:** Portais abertos na hora errada, curiosidade de forasteiros e mancha roxa de névoa perto de raízes velhas.
 **Fonte:** universe/pt_BR/region/bandle-city
 
 ## RUN-SUB-o-vazio — O Vazio

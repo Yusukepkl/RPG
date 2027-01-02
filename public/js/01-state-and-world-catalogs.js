@@ -986,8 +986,12 @@ const ISLAND_TRADITIONS = codexCongelar(codexColecao('ISLAND_TRADITIONS'));
 
 /** Tradição (registro de ISLAND_TRADITIONS) de um nome de cultura. */
 function traditionOf(culture) {
+  const raw = String(culture || '').trim();
+  if (/^runeterra\b|^terras do portal$/i.test(raw)) {
+    return ISLAND_TRADITIONS.find(t => /^runeterra\b/i.test(t.culture)) || ISLAND_TRADITIONS[0];
+  }
   const c = normalizeCulture(culture);
-  return ISLAND_TRADITIONS.find(t => t.culture === c) || ISLAND_TRADITIONS[0];
+  return ISLAND_TRADITIONS.find(t => t.culture === c || normalizeCulture(t.culture) === c) || ISLAND_TRADITIONS[0];
 }
 
 /**

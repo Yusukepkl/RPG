@@ -49,8 +49,8 @@ for (const match of cultureList.matchAll(/['"`]([^'"`]*)['"`]/g)) {
 }
 
 const hubsSource = fs.readFileSync(path.join(root, 'public/js/09-hubs-and-architecture.js'), 'utf8');
-const cultureList = hubsSource.match(/const UNICO_CULTURAS = \[([^\]]*)\]/)?.[1] || '';
-for (const match of cultureList.matchAll(/['"`]([^'"`]*)['"`]/g)) {
+const unicoCultureList = hubsSource.match(/const UNICO_CULTURAS = \[([^\]]*)\]/)?.[1] || '';
+for (const match of unicoCultureList.matchAll(/['"`]([^'"`]*)['"`]/g)) {
   const value = match[1];
   if (franchiseNames.test(value)) violations.push(`public/js/09-hubs-and-architecture.js: UNICO_CULTURAS: ${value}`);
 }
