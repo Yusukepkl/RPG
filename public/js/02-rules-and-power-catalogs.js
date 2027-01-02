@@ -3220,6 +3220,35 @@ const GROUP_RULES = freezeDeep({
   purse: { E: 40, D: 75, C: 200, B: 600, A: 2000, S: 7500, SS: 25000, SSS: 100000 }
 });
 
+/**
+ * Quem se oferece para a luta antes do primeiro golpe. A chance de cada um (em %) sai do gênio, da confiança no capitão, do ofício e de
+ * quem está do outro lado; quem confia menos que minTrust não se oferece. max = quantos dão um passo à frente na mesma luta.
+ * Quem foi por vontade própria tem menos medo (courage) e perde menos firmeza (grit). refused: gênios que levam o não a mal.
+ */
+const VOLUNTEER_RULES = freezeDeep({
+  max: 2, minTrust: 35, trustFrom: 50, perTrust: 0.3, front: 6, again: 25, hurt: -12, perRank: -4, cap: 75,
+  base: { impulsivo: 24, leal: 22, orgulhoso: 18, generoso: 18, brincalhao: 12, curioso: 12, reservado: 6, prudente: 5 },
+  courage: 12, grit: 0.75, bond: 1, refused: ['impulsivo', 'orgulhoso']
+});
+
+/** O que a pessoa diz ao se oferecer, pelo motivo mais forte; sem motivo de fora, fala o gênio dela. {foe} = quem puxou a briga. */
+const VOLUNTEER_LINES = freezeDeep({
+  again: ['De novo {foe}? Dessa vez eu vou junto.', 'Eu lembro de {foe}. Me deixa ir, que ficou conta aberta.'],
+  hurt: ['Tá doendo, sim. Eu vou assim mesmo.', 'Com um braço bom eu ainda ajudo. Me leva.'],
+  many: ['É gente demais para tão pouco de nós. Eu vou.', 'Você contou quantos são? Eu contei. Vou junto.'],
+  impulsivo: ['Eu vou. Já tô indo, aliás.', 'Me põe nessa. Ficar olhando me dá coceira.'],
+  leal: ['Sozinho você não vai. Eu fico do seu lado.', 'Onde você for, eu vou. Hoje também.'],
+  orgulhoso: ['Deixa {foe} comigo e repara como se faz.', 'Você vai querer alguém bom do lado. Tô aqui.'],
+  generoso: ['Deixa que eu levo uns no seu lugar.', 'Se alguém vai apanhar hoje, que divida comigo.'],
+  brincalhao: ['Eu vou, mas quero uma janta boa depois.', 'Posso ir? Prometo apanhar com estilo.'],
+  curioso: ['Quero ver de perto como {foe} luta. Me leva?', 'Nunca vi {foe} brigar. Vou junto e te conto o que reparei.'],
+  reservado: ['Hoje eu vou.', 'Me dá um lugar nessa. Depois a gente conversa.'],
+  prudente: ['Fiz as contas. Comigo lá, a chance é melhor.', 'Não gosto disso. Por isso é melhor eu ir.']
+});
+
+/** A cena mostra que alguém quer ir ({who}) antes de o capitão responder. */
+const VOLUNTEER_STEPS = Object.freeze(['{who} dá um passo à frente antes que alguém peça.', '{who} já está arregaçando a manga e olha para {cap}, esperando um sim.', '{who} se põe ao lado de {cap} e não diz nada. Nem precisa.']);
+
 /** Quantos são, por extenso. */
 const COUNT_WORDS = Object.freeze({ 2: 'dois', 3: 'três', 4: 'quatro', 5: 'cinco', 6: 'seis' });
 

@@ -1583,6 +1583,26 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Quantos são de cada lado, para o risco de encarar um grupo. */
+  function headCount(many, withMe, cap) { return `São ${COUNT_WORDS[many]}. Do lado de ${cap}, ${withMe ? `contando com ${cap}, ${COUNT_WORDS[withMe + 1]}` : 'mais ninguém'}`; }
+
+  /** Muda o grupo do capitão (`change` é a chamada do motor) e refaz a conta que a escolha de encarar mostra na mesma cena. */
+  function changeParty(change) {
+    return window.UVP_TRANSACTION_ENGINE.run({
+      name: 'Grupo de luta na cena', engines: ['UVP_NARRATIVE_ENGINE', 'UVP_COMBAT_RESOLVER'],
+      execute: () => {
+        const r = change(window.UVP_COMBAT_RESOLVER);
+        if (!r.ok) return r;
+        const o = ((state.currentScene || {}).options || []).find(x => x.soloRisk && x.engineAction && x.engineAction.type === 'combat');
+        if (o) {
+          const many = window.UVP_COMBAT_RESOLVER.groupView(o.engineAction.defenderId).length;
+          o.risco = many > 1 ? headCount(many, r.members.length, state.meta.captainName || 'O capitão') : o.soloRisk;
+        }
+        return r;
+      }
+    });
+  }
+
   /**
    * O capitão passa a mirar em outro inimigo da luta de grupo. Não gasta a vez: muda quem está de frente no placar e refaz as escolhas da
    * mesma cena.
@@ -1963,7 +1983,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         label: `Encarar ${fightNpc.name} ${{ porto: `em confronto direto nas docas de ${loc}`, conves: 'no convés do próprio navio', mata: 'na trilha da mata, longe do cais', ruina: `nas ruínas de ${loc}` }[set.ground]}`,
         rumo: 'Combate Real',
         prioridade: goalLine || `Confronto com ${fightNpc.name}`,
-        risco: many > 1 ? `São ${COUNT_WORDS[many]}. Do lado de ${cap}, ${withMe ? `contando com ${cap}, ${COUNT_WORDS[withMe + 1]}` : 'mais ninguém'}` : goalLine ? `${goalLine}: a luta não é só bater` : power.steelTouches ? 'Fadiga física, dano real e escalada de reputação local' : STEEL_FAILS,
+        soloRisk: goalLine ? `${goalLine}: a luta não é só bater` : power.steelTouches ? 'Fadiga física, dano real e escalada de reputação local' : STEEL_FAILS,
+        risco: many > 1 ? headCount(many, withMe, cap) : goalLine ? `${goalLine}: a luta não é só bater` : power.steelTouches ? 'Fadiga física, dano real e escalada de reputação local' : STEEL_FAILS,
         preco: 'Desgaste corporal e atenção da guarnição',
         outcome: set.ground === 'porto' ? `${cap} avança contra ${fightNpc.name} sem recuar, e o cais inteiro para pra olhar.` : `${cap} acha ${fightNpc.name} ${BATTLE_GROUNDS[set.ground].at} e avança sem recuar.`,
         suppliesDelta: -1,
@@ -2821,6 +2842,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     mysteryTalk,
     readFreeMove,
     retarget,
+    changeParty,
     generateScene,
     requestAiEnrichment,
     narrationContext: Object.freeze({ storyCardsForNarration, sagaSummaryForNarration, pastChoicesForNarration, memoriesForNarration, narratorPausedToday })
@@ -3328,7 +3350,7 @@ function tellPursuit(arrival, scene) {
   const door = fight.goal && fight.goal.id === 'porta'
     ? ' ' + say([`Atrás de ${cap}, o bando procura a saída. Alguém precisa segurar a passagem.`, `A saída é estreita, e o bando ainda não passou. ${cap} fica na frente dela.`], 'cartaz-porta|') : '';
   return {
-    prose: ' ' + prose + comesWith(fight, foe, say) + door,
+    prose: ' ' + prose + comesWith(fight, foe, say) + door + stepsUp(fight, say),
     note: `Atrás do cartaz de ${cap} (bando vale ${arrival.total.toLocaleString('pt-BR')} B$): ${foe}, ${role}, rank ${arrival.npc.rank}.`,
     combatState: fight
   };
@@ -3338,6 +3360,12 @@ function tellPursuit(arrival, scene) {
 function comesWith(fight, foe, say) {
   const n = (fight.enemies || []).length;
   return n > 1 ? ' ' + say(GROUP_LINES.open.map(x => x.split('{foe}').join(foe).split('{n}').join(COUNT_WORDS[n] || String(n))), 'chega-grupo|') : '';
+}
+
+/** Alguém do bando quer ir: a cena mostra antes de o capitão responder ('' quando ninguém se ofereceu). */
+function stepsUp(fight, say) {
+  const v = window.UVP_COMBAT_RESOLVER.volunteers(fight.defenderId)[0];
+  return v ? ' ' + say(VOLUNTEER_STEPS.map(x => x.split('{who}').join(v.name).split('{cap}').join(state.meta.captainName || 'O capitão')), 'voluntario|') : '';
 }
 
 /** Alguém vem cobrar a dívida vencida ou a palavra quebrada: a cena abre a luta, e pagar ainda resolve. */
@@ -3353,7 +3381,7 @@ function tellCollector(arrival, scene) {
       : say([`${foe} confere um nome num papel e olha para ${cap}. Quem pagou foi ${owner}, que ficou esperando uma promessa.`, `${foe} não tem nada contra ${cap}, e diz isso. ${owner} tem, e pagou adiantado.`], 'cobra-palavra|');
   const fight = faceOff(arrival.npc, arrival.vitals);
   return {
-    prose: ' ' + prose + comesWith(fight, foe, say),
+    prose: ' ' + prose + comesWith(fight, foe, say) + stepsUp(fight, say),
     note: arrival.kind === 'divida' ? `Cobrança de ${owner}: ${arrival.amount.toLocaleString('pt-BR')} B$. ${foe}, rank ${arrival.npc.rank}. Pagar na conversa fecha a dívida.` : `Promessa quebrada com ${owner}: ${foe}, rank ${arrival.npc.rank}.`,
     combatState: fight
   };

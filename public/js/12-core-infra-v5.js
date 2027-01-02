@@ -220,6 +220,7 @@
     COMBAT_ROUND_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'act', 'round', 'ended'], [], 'Uma rodada de luta acabou: capitão, bando e inimigo agiram juntos.'),
     COMBAT_FOE_LEFT: ev('UVP_COMBAT_RESOLVER', ['foeId', 'lead', 'how', 'by', 'left'], [], 'Numa luta de grupo, um dos inimigos caiu, se rendeu ou fugiu, e a luta segue.'),
     COMBAT_TARGET_CHANGED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'lead'], [], 'O capitão escolheu outro alvo numa luta de grupo.'),
+    FIGHT_VOLUNTEER_ANSWERED: ev('UVP_COMBAT_RESOLVER', ['memberId', 'foeId', 'goes'], [], 'O capitão respondeu a quem do bando se ofereceu para a luta.'),
     FIGHT_PARTY_CHANGED: ev('UVP_COMBAT_RESOLVER', ['members'], [], 'O capitão mudou quem do bando luta ao lado dele.'),
     STREET_DUEL_SETTLED: ev('UVP_COMBAT_RESOLVER', ['npcId', 'how', 'day'], [], 'Um duelo de rua foi aceito, recusado, honrado ou quebrado.'),
     CHIEF_MOVED: ev('UVP_COMBAT_RESOLVER', ['npcId', 'code', 'how', 'day'], [], 'Um chefão chegou, virou boato, foi encarado, venceu, caiu ou foi embora.'),

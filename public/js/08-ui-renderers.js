@@ -488,7 +488,7 @@ function fightPartyHtml(id) {
   const go = v.members.filter(m => m.goes);
   const rows = v.members.map(m => `<button type="button" role="checkbox" aria-checked="${m.goes ? 'true' : 'false'}" data-party-member="${esc(m.id)}" data-party-goes="${m.goes ? '' : '1'}" ${v.locked || (!m.goes && (!m.able || go.length >= v.max)) ? 'disabled' : ''} class="uvp-party-row${m.goes ? ' is-on' : ''}">
       <span class="uvp-party-mark" aria-hidden="true">${m.goes ? '✓' : ''}</span>
-      <span class="min-w-0"><strong class="block">${esc(m.name)}</strong><span class="block">${esc(m.role)}, rank ${esc(m.rank)}${!m.able ? '. Sem condição de lutar' : m.hurt ? '. Com ferida' : ''}</span></span>
+      <span class="min-w-0"><strong class="block">${esc(m.name)}</strong><span class="block">${esc(m.role)}, rank ${esc(m.rank)}${!m.able ? '. Sem condição de lutar' : m.hurt ? '. Com ferida' : ''}${m.offered ? '. Se ofereceu' : ''}</span></span>
     </button>`).join('');
   return `<details id="${id}" class="uvp-fold uvp-party" data-no-fold="1"${fightPartyOpen ? ' open' : ''}>
     <summary><span><strong>Ao seu lado na luta (${go.length} de ${v.max})</strong><span class="block text-xs">${go.length ? esc(go.map(m => m.name).join(', ')) : 'Ninguém. O capitão vai só.'}</span></span></summary>
@@ -497,13 +497,38 @@ function fightPartyHtml(id) {
       ${v.auto || v.locked ? '' : '<button type="button" data-party-auto="1" class="uvp-btn-line">Deixar o bando se organizar</button>'}`)}
   </details>`;
 }
+/** Quem do bando se ofereceu para esta luta, uma pessoa por vez, para as escolhas não saírem da tela ('' quando ninguém). */
+function volunteersHtml(foeId) {
+  const list = foeId ? window.UVP_COMBAT_RESOLVER.volunteers(foeId).slice(0, 1) : [];
+  if (!list.length) return '';
+  return `<section id="cena-voluntarios" class="uvp-offers" aria-label="Quem se ofereceu para a luta" data-offer-foe="${esc(foeId)}">${list.map(v => `<div class="uvp-offer">
+      <p><strong>${esc(v.name)}</strong> quer ir: “${esc(v.line)}”</p>
+      <p class="uvp-offer-note">${esc(v.role)}${v.hurt ? '. Com ferida' : ''}${v.swap ? `. Vai no lugar de ${esc(v.swap)}` : ''}</p>
+      <div class="uvp-offer-btns"><button type="button" class="uvp-btn-line" data-offer-member="${esc(v.id)}" data-offer-yes="1" aria-label="Levar ${esc(v.name)}">Vem comigo</button><button type="button" class="uvp-btn-line" data-offer-member="${esc(v.id)}" aria-label="Deixar ${esc(v.name)} de fora hoje">Hoje você fica</button></div>
+    </div>`).join('')}</section>`;
+}
+/** Liga as respostas a quem se ofereceu. */
+function bindVolunteers(el) {
+  const box = el.querySelector('#cena-voluntarios');
+  if (!box) return;
+  box.querySelectorAll('[data-offer-member]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_NARRATIVE_ENGINE.changeParty(F => F.answerVolunteer(b.dataset.offerMember, box.dataset.offerFoe, b.dataset.offerYes === '1'));
+    if (!r.ok) { showToast(r.msg || r.blockedByRule || 'Não deu para responder agora.', 'warn'); return; }
+    renderJogar();
+    if (window.lucide) lucide.createIcons();
+    showToast(r.note, 'ok');
+    const next = /** @type {HTMLElement|null} */ (document.querySelector('[data-offer-member], #jogar-grupo > summary'));
+    if (next) next.focus({ preventScroll: true });
+  }));
+}
+
 /** Liga a folha do grupo já desenhada em `el`; `redraw` refaz a aba depois de cada mudança. */
 function bindFightParty(el, id, redraw) {
   const fold = el.querySelector('#' + id);
   if (!fold) return;
   bindSheet(fold, (open) => { fightPartyOpen = open; });
   const set = (memberId, goes) => {
-    const r = window.UVP_COMBAT_RESOLVER.setParty(memberId, goes);
+    const r = window.UVP_NARRATIVE_ENGINE.changeParty(F => F.setParty(memberId, goes));
     if (!r.ok) { showToast(r.msg || r.blockedByRule || 'O grupo não mudou.', 'warn'); return; }
     redraw();
     if (window.lucide) lucide.createIcons();
@@ -1047,7 +1072,7 @@ function renderJogar() {
 
       <div id="cena-decisao" class="uvp-decide">
         <h2 class="uvp-decide-title">${fight && fight.active ? 'Sua jogada' : 'O que você faz?'}</h2>
-        ${(fight && fight.active ? !fight.round : s.options.some(o => o.engineAction && o.engineAction.type === 'combat')) ? fightPartyHtml('jogar-grupo') : ''}
+        ${(fight && fight.active ? !fight.round : s.options.some(o => o.engineAction && o.engineAction.type === 'combat')) ? volunteersHtml(fight && fight.active ? fight.defenderId : s.options.find(o => o.engineAction && o.engineAction.type === 'combat').engineAction.defenderId) + fightPartyHtml('jogar-grupo') : ''}
         <div class="uvp-choices">
           ${shownOptions.map(optionHtml).join('')}
           ${moreOptions.length ? `<details class="uvp-fold uvp-more-choices"><summary><span>Mais escolhas (${moreOptions.length})</span></summary><div class="uvp-choices">${moreOptions.map(optionHtml).join('')}</div></details>` : ''}
@@ -1163,6 +1188,7 @@ function renderJogar() {
     btn.addEventListener('click', () => playOption(btn.dataset.opt, btn));
   });
   el.querySelectorAll('[data-foe-target]').forEach(b => b.addEventListener('click', () => { if (b.getAttribute('aria-pressed') !== 'true') aimAtFoe(b.dataset.foeTarget); }));
+  bindVolunteers(el);
   bindFightParty(el, 'jogar-grupo', renderJogar);
   el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
   el.querySelectorAll('[data-fight-move]').forEach(b => b.addEventListener('click', () => sendFightMove(b.dataset.fightMove, b.dataset.fightTech === '1', b.dataset.fightOver === '1')));

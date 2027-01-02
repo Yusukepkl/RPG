@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Luta de grupo (ADR 0045): até 6 inimigos contra o capitão e até 5 aliados. 6 é teto: quantos vêm sai do bando e da gente do lugar.
-// LG-01 a LG-20 rodam em VM; LG-21, no Chromium real com o servidor na porta 3000.
-// LG_ONLY=ID[,ID] roda só os testes com esses prefixos. LG_SHOTS=pasta grava as telas do LG-21.
+// LG-01 a LG-25 rodam em VM; LG-26, no Chromium real com o servidor na porta 3000.
+// LG_ONLY=ID[,ID] roda só os testes com esses prefixos. LG_SHOTS=pasta grava as telas do LG-26.
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -223,9 +223,55 @@ await t('LG-20 o save no meio da luta de grupo volta igual, e luta aberta em sav
   assert.equal(r.oldFoes, 0);
 });
 
+// ---- Quem se oferece ----
+
+const OFFER = `const offers = () => F.volunteers(id); const until = (good) => { for (let d = 0; d < 400; d++) { const v = offers(); if (good(v)) return v; day(); } throw new Error('ninguém serviu'); }; const going = () => F.partyView().members.filter(m => m.goes).map(m => m.id);`;
+
+await t('LG-21 alguém do bando pode se oferecer: nem todo dia, no máximo dois, olhar não muda nada, e quem não confia no capitão não se oferece', () => {
+  const r = run(`${OFFER} const n = []; let same = true; for (let d = 0; d < 60; d++) { const a = JSON.stringify(offers()); same = same && a === JSON.stringify(offers()); n.push(JSON.parse(a).length); day(); }
+    const text = until(v => v.length).map(v => v.line).join(' '); T.tx(() => { state.crew.forEach(m => touchCrewRelation(captainDisplayName(), m.name, { affinity: 0, tension: 90 })); }); let cold = 0; for (let d = 0; d < 60; d++) { cold += offers().length; day(); }
+    return { n, same, text, cold };`, SIX);
+  const some = r.n.filter(Boolean).length;
+  assert.ok(r.same && some >= 15 && some <= 50 && Math.max(...r.n) === 2, JSON.stringify(r.n));
+  assert.ok(r.text.length > 5 && !/[{}\d]|undefined/.test(r.text), r.text);
+  assert.equal(r.cold, 0);
+});
+
+await t('LG-22 aceitar põe a pessoa no grupo, no lugar de quem a tela disse; ela vai com mais vontade, e o grupo de sempre volta depois', () => {
+  const r = run(`${OFFER} F.setParty(going()[0], true); const v = until(l => l.some(x => x.swap)).find(x => x.swap); const before = going(); const a = F.answerVolunteer(v.id, id, true); const now = going(); const again = F.answerVolunteer(v.id, id, true); const shown = F.partyView().members.find(m => m.id === v.id).offered;
+    const m = state.crew.find(k => k.id === v.id); const trust = () => crewRelationOf(captainDisplayName(), m.name).affinity; const t0 = trust();
+    const o = open({ act: 'guarda' }); return { swap: v.swapId, id: v.id, before, a: a.ok, note: a.note, name: v.swap, now, again: again.ok, shown, ok: o.ok, brio: fight().brio, team: fight().team, t0, t1: trust(), locked: F.volunteers(id).length, after: going() };`, SIX);
+  assert.ok(r.a && !r.again && r.shown && r.ok && r.note.includes(r.name), JSON.stringify(r));
+  assert.ok(r.before.includes(r.swap) && !r.before.includes(r.id) && r.now.includes(r.id) && !r.now.includes(r.swap) && r.now.length === 5, JSON.stringify(r));
+  assert.deepEqual([r.brio, r.team.includes(r.id), r.team.includes(r.swap), r.locked], [[r.id], true, false, 0]);
+  assert.ok(r.t1 > r.t0 || r.t0 >= 100, `confiança ${r.t0} para ${r.t1}`);
+  assert.deepEqual(r.after, r.before, 'o grupo de sempre volta');
+});
+
+await t('LG-23 dizer não deixa a pessoa de fora desta luta, a oferta não volta no mesmo dia, e o capitão ainda pode mudar na folha', () => {
+  const r = run(`${OFFER} const v = until(l => l.some(x => x.goes)).find(x => x.goes); const a = F.answerVolunteer(v.id, id, false); const now = going(); const gone = !offers().some(x => x.id === v.id); const back = F.setParty(v.id, true); const fixed = going();
+    return { id: v.id, a: a.ok, now, gone, back: back.ok, fixed, bad: F.answerVolunteer('ninguem', id, true).ok };`);
+  assert.ok(r.a && r.gone && r.back && !r.bad && !r.now.includes(r.id) && r.fixed.includes(r.id), JSON.stringify(r));
+});
+
+await t('LG-24 com o inimigo já na frente, mudar o grupo não muda quantos ele trouxe; sem ele ali, a escolha de encarar refaz a conta', () => {
+  const r = run(`want(n => n >= 4); T.tx(() => { state.currentScene.combatState = faceOff(state.npcs.find(n => n.id === id), F.getActorVitals(id)); }); const names = () => view().map(x => x.name).join(); const a = names(); going().slice(0, 3).forEach(x => F.setParty(x, false)); const b = names(); const o = open({ act: 'guarda' });
+    return { a, b, foes: o.foes.map(x => x.name).join() };`.replace('want(', OFFER + ' want('), SIX);
+  assert.deepEqual([r.b, r.foes], [r.a, r.a]);
+  const q = run(`${OFFER} want(n => n >= 4); T.tx(() => { state.currentScene.combatState = null; state.currentScene.options = [{ id: 'x', label: 'Encarar', risco: 'velho', soloRisk: 'sozinho', engineAction: { type: 'combat', defenderId: id } }]; });
+    const r = []; going().forEach(x => { UVP_NARRATIVE_ENGINE.changeParty(K => K.setParty(x, false)); r.push(state.currentScene.options[0].risco); }); return r;`, SIX);
+  assert.ok(/contando com .+, cinco$/.test(q[0]) && q[4] === 'sozinho', JSON.stringify(q));
+});
+
+await t('LG-25 quem se ofereceu tem menos medo e perde menos firmeza que a mesma pessoa chamada', () => {
+  const r = run(`want(n => n >= 4); open({ act: 'guarda' }); const ids = fight().team || state.crew.map(m => m.id); const sum = (brio) => { let lost = 0; let fear = 0; T.tx(() => { fight().brio = brio; }); for (let k = 0; k < 60; k++) { let o = null; UVP_TRANSACTION_ENGINE.run({ name: 'Sonda', engines: ['TESTE'], persist: false, throwOnResultFalse: true, execute: () => { C().turnCount = 2000 + k; o = go({ act: 'guarda' }); lost += o.crewState.reduce((a, c) => a + 100 - c.grit, 0); fear += o.crew.filter(x => x.act === 'hesitar' || x.act === 'fugir').length; return { ok: false, msg: 'sonda' }; } }); } return { lost, fear }; };
+    return { a: sum([]), b: sum(ids) };`, SIX);
+  assert.ok(r.b.lost < r.a.lost && r.b.fear < r.a.fear, JSON.stringify(r));
+});
+
 // ---- Tela ----
 
-await t('LG-21 no celular: escolher aliados, ver os seis, mirar em outro com um toque, e nada passa da largura', async () => {
+await t('LG-26 no celular: escolher aliados, ver os seis, mirar em outro com um toque, e nada passa da largura', async () => {
   const browser = await openRealBrowser();
   try {
     const { page } = browser;
@@ -252,6 +298,13 @@ await t('LG-21 no celular: escolher aliados, ver os seis, mirar em outro com um 
       const now = rows().find(x => x.dataset.partyMember === first).getAttribute('aria-checked'); const open = document.getElementById('jogar-grupo').open; rows().find(x => x.dataset.partyMember === first).click(); ${wait} const back = rows().find(x => x.dataset.partyMember === first).getAttribute('aria-checked'); closeSheets(); ${wait} return { now, open, back }; })()`);
     assert.deepEqual(b, { now: 'false', open: true, back: 'true' });
     await shoot('encontro', "document.getElementById('cena-luta')");
+    // Alguém se oferece: a resposta é um toque, e o grupo muda na hora.
+    const o = await page.eval(`(async () => { ${DRIVER} T.tx(() => { state.currentScene.combatState = null; }); for (let d = 0; d < 1500 && !(size() === 6 && (F.volunteers(id)[0] || {}).swap); d++) day(); T.tx(() => { state.currentScene.combatState = faceOff(state.npcs.find(n => n.id === id), F.getActorVitals(id)); }); renderJogar(); lucide.createIcons(); ${wait}
+      const box = document.getElementById('cena-voluntarios'); const v = F.volunteers(id)[0]; const btns = [...box.querySelectorAll('button')]; return { id: v.id, said: box.innerText.includes(v.line), swap: box.innerText.includes(v.swap), one: btns.length === 2, tall: btns.every(b => b.getBoundingClientRect().height >= 44), wide: document.documentElement.scrollWidth }; })()`);
+    assert.deepEqual([o.said, o.swap, o.one, o.tall, o.wide], [true, true, true, true, 390], JSON.stringify(o));
+    await shoot('voluntario', "document.getElementById('cena-voluntarios')");
+    const yes = await page.eval(`(async () => { document.querySelector('[data-offer-member="${o.id}"][data-offer-yes]').click(); ${wait} const row = document.querySelector('[data-party-member="${o.id}"]'); return { on: row.getAttribute('aria-checked'), text: row.textContent.includes('Se ofereceu'), gone: !document.querySelector('[data-offer-member="${o.id}"]'), focus: document.activeElement !== document.body }; })()`);
+    assert.deepEqual(yes, { on: 'true', text: true, gone: true, focus: true });
     // No meio da luta: seis no placar, um toque muda o alvo e as escolhas, sem passar a rodada.
     const c = await page.eval(`(async () => { ${DRIVER} T.scene({ type: 'combat', techniqueId: 'TEC-001' }); full(); T.scene({ type: 'combat_guard' }); renderJogar(); ${wait} const n = state.meta.sceneNumber; const btns = [...document.querySelectorAll('[data-foe-target]')]; const to = btns.find(x => x.getAttribute('aria-pressed') !== 'true');
       const name = state.currentScene.combatState.enemies.find(e => e.id === to.dataset.foeTarget).name; const tall = btns.every(x => x.getBoundingClientRect().height >= 44); to.click(); ${wait}

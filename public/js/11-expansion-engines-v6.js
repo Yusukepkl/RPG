@@ -1288,6 +1288,9 @@
     const over = kind === 'chefe' ? G.over.chefe : !arcOneOver() ? G.over.arc1 : isPursuer(id) ? G.over.chase : G.over.normal;
     const cap = Math.min(G.maxFoes, mine + over, mine > 1 ? G.maxFoes : isPursuer(id) ? G.soloChase : G.soloMax);
     n = clamp(n, 0, cap - 1);
+    // Quem já está na frente do capitão não aumenta nem diminui porque o grupo dele mudou.
+    const seen = state.currentScene && state.currentScene.combatState;
+    if (seen && seen.active && !seen.round && String(seen.leadId || seen.defenderId || '').toUpperCase() === id) n = Math.min(G.maxFoes, (seen.enemies || [0]).length) - 1;
     if (!n) return [];
     const top = rankIndex(actorRankFromScores(getActorAxes(id).scores));
     const locals = ['patrulha', 'escolta', 'cerco', 'chefe'].includes(kind) ? [] : localMates(id, side, top).slice(0, n);
@@ -1353,7 +1356,7 @@
     const G = GROUP_RULES.grit;
     const before = Number.isFinite(fight.grit[m.id]) ? fight.grit[m.id] : Math.round(G.full * memberWeight(m));
     const gap = rankIndex(foeRank) - rankIndex(arcsMemberRank(m));
-    const loss = G.hit * Math.pow(G.perRank, gap) * mult * (1 - G.swing + 2 * G.swing * rnd()) * armorDamageMult(memberGear(m.id).armor) * (hasHaki(m, 'observacao') ? G.haki : 1);
+    const loss = G.hit * Math.pow(G.perRank, gap) * mult * (1 - G.swing + 2 * G.swing * rnd()) * armorDamageMult(memberGear(m.id).armor) * (hasHaki(m, 'observacao') ? G.haki : 1) * ((fight.brio || []).includes(m.id) ? VOLUNTEER_RULES.grit : 1);
     const now = Math.max(0, Math.round(before - loss));
     fight.grit[m.id] = now;
     const down = now <= 0;
@@ -1426,16 +1429,34 @@
 
   function memberPart(m) { const c = memberClass(m); const sub = findCrewClass(c.subclass); return crewRoundPart(c.classId, sub ? sub.id : ''); }
 
-  /** Quem luta ao lado do capitão agora: no máximo GROUP_RULES.maxAllies, na ordem do bando. */
+  /** O quanto alguém serve para a vaga, quando o capitão não escolheu. */
+  function partyWorth(m) { return (memberPart(m) === 'frente' ? 10 : 0) + rankIndex(arcsMemberRank(m)) * 3 + trustInCaptain(m) / 50 + (memberWeight(m) < 1 ? -8 : 0); }
+
+  /** O que o capitão respondeu hoje a quem se ofereceu: yes = vai, no = fica, out = quem cedeu o lugar, said = 'inimigo|pessoa' já respondido. */
+  function offersToday() {
+    const o = ensureState().combat.oferta;
+    return o && o.day === livingDay() ? o : { day: livingDay(), yes: [], no: [], out: [], said: [] };
+  }
+
+  /** Quem luta ao lado do capitão agora: no máximo GROUP_RULES.maxAllies, na ordem do bando, já com quem se ofereceu hoje. */
   function partyMembers() {
+    const base = standingParty();
+    const o = offersToday();
+    if (!o.yes.length && !o.no.length) return base;
+    const yes = arcsFreeCrew().filter(m => memberWeight(m) > 0 && o.yes.includes(m.id));
+    const rest = base.filter(m => ![...o.yes, ...o.no, ...o.out].includes(m.id)).slice(0, GROUP_RULES.maxAllies - yes.length);
+    return arcsFreeCrew().filter(m => yes.includes(m) || rest.includes(m));
+  }
+
+  /** O grupo de sempre: o que o capitão fixou, completado por quem mais serve. */
+  function standingParty() {
     const max = GROUP_RULES.maxAllies;
     const want = ensureState().combat.grupo || {};
     const able = arcsFreeCrew().filter(m => memberWeight(m) > 0);
     const yes = able.filter(m => want[m.id] === true).slice(0, max);
     const open = able.filter(m => want[m.id] === undefined);
     if (yes.length + open.length <= max) return able.filter(m => yes.includes(m) || open.includes(m));
-    const worth = (m) => (memberPart(m) === 'frente' ? 10 : 0) + rankIndex(arcsMemberRank(m)) * 3 + trustInCaptain(m) / 50 + (memberWeight(m) < 1 ? -8 : 0);
-    const best = open.slice().sort((a, b) => worth(b) - worth(a));
+    const best = open.slice().sort((a, b) => partyWorth(b) - partyWorth(a));
     // Um médico vale a vaga, se ninguém que já vai sabe tratar.
     const medic = yes.some(m => memberPart(m) === 'cura') ? null : best.find(m => memberPart(m) === 'cura');
     const pick = yes.concat(medic && yes.length < max ? [medic] : [], best.filter(m => m !== medic)).slice(0, max);
@@ -1450,10 +1471,10 @@
   /** O grupo de luta para a tela. Só leitura. */
   function partyView() {
     const go = partyMembers().map(m => m.id);
-    return { max: GROUP_RULES.maxAllies, locked: Boolean(liveFight()), auto: !Object.keys(ensureState().combat.grupo || {}).length,
+    return { max: GROUP_RULES.maxAllies, locked: Boolean(liveFight()), auto: !Object.keys(ensureState().combat.grupo || {}).length && !offersToday().yes.length && !offersToday().no.length,
       members: arcsFreeCrew().map(m => {
         const w = memberWeight(m);
-        return { id: m.id, name: m.name, role: window.UVP_CREW_ENGINE.crewClassText(m), rank: arcsMemberRank(m), goes: go.includes(m.id), able: w > 0, hurt: w > 0 && w < 1 };
+        return { id: m.id, name: m.name, role: window.UVP_CREW_ENGINE.crewClassText(m), rank: arcsMemberRank(m), goes: go.includes(m.id), able: w > 0, hurt: w > 0 && w < 1, offered: go.includes(m.id) && offersToday().yes.includes(m.id) };
       }) };
   }
 
@@ -1471,10 +1492,83 @@
       const C = ensureState().combat;
       // A primeira escolha fixa o grupo de hoje: tirar um não chama outro no lugar sem o capitão pedir.
       C.grupo = m ? Object.assign({}, C.grupo, Object.fromEntries(v.members.filter(x => x.able).map(x => [x.id, x.goes])), { [m.id]: Boolean(goes) }) : {};
+      // O que o capitão arrumou com a mão vale mais que a resposta de antes; quem se ofereceu e continua no grupo segue com a mesma vontade.
+      if (C.oferta) C.oferta = Object.assign({}, offersToday(), { yes: m ? offersToday().yes.filter(x => x !== m.id) : [], no: [], out: [] });
       const ids = partyMembers().map(x => x.id);
       if (tx) tx.queueEvent('FIGHT_PARTY_CHANGED', { members: ids }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
       return { ok: true, members: ids };
     });
+  }
+
+  /**
+   * Quem do bando se oferece para esta luta e ainda espera resposta. A semente do dia decide: olhar de novo não muda nada. Só leitura.
+   * swap = quem cede o lugar se o grupo já estiver cheio ('' = há vaga).
+   * @returns {Array<{id: string, name: string, role: string, line: string, goes: boolean, hurt: boolean, swapId: string, swap: string}>}
+   */
+  function volunteers(foeId) {
+    const id = String(foeId || '').toUpperCase();
+    const rec = findKnownNpc(id);
+    if (liveFight() || !rec || oneOnOne(id) || bandKind(id, rec) === 'chefe') return [];
+    const V = VOLUNTEER_RULES;
+    const back = (ensureState().combat.rivais || {})[id];
+    const again = Boolean(back && back.here);
+    const foeRank = rankIndex(actorRankFromScores(getActorAxes(id).scores));
+    const stepped = arcsFreeCrew().filter(m => memberWeight(m) > 0 && trustInCaptain(m) >= V.minTrust && (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) >= COMBAT_ROUND.crew.restBelow).map(m => {
+      const rnd = npcRng('oferta|' + livingSeed() + '|' + id + '|' + livingDay() + '|' + m.id);
+      const pct = V.base[crewTemperament(m).id] + (trustInCaptain(m) - V.trustFrom) * V.perTrust + (memberPart(m) === 'frente' ? V.front : 0) + (again ? V.again : 0)
+        + (memberWeight(m) < 1 ? V.hurt : 0) + V.perRank * Math.max(0, foeRank - rankIndex(arcsMemberRank(m)));
+      return { m, by: Math.min(V.cap, pct) - rnd() * 100, pick: rnd() };
+    }).filter(x => x.by > 0).sort((a, b) => b.by - a.by).slice(0, V.max);
+    const o = offersToday();
+    const open = stepped.filter(x => !o.said.includes(id + '|' + x.m.id));
+    if (!open.length) return [];
+    const go = partyMembers();
+    const many = groupView(id).length > go.length + 1;
+    const spare = go.filter(m => !o.yes.includes(m.id) && !stepped.some(x => x.m === m)).sort((a, b) => partyWorth(a) - partyWorth(b));
+    // Quem trata não cede o lugar, a não ser que não sobre mais ninguém.
+    const out = spare.find(m => memberPart(m) !== 'cura') || spare[0];
+    return open.map(({ m, pick }) => {
+      const goes = go.includes(m);
+      const hurt = memberWeight(m) < 1;
+      const lines = VOLUNTEER_LINES[again ? 'again' : hurt ? 'hurt' : many ? 'many' : crewTemperament(m).id];
+      const swap = !goes && go.length >= GROUP_RULES.maxAllies ? out : null;
+      return { id: m.id, name: m.name, role: window.UVP_CREW_ENGINE.crewClassText(m), line: lines[Math.floor(pick * lines.length)].split('{foe}').join(fighterName(id)), goes, hurt, swapId: swap ? swap.id : '', swap: swap ? swap.name : '' };
+    });
+  }
+
+  /** O capitão responde a quem se ofereceu. Vale para a próxima luta de hoje; o grupo de sempre não muda. */
+  function answerVolunteer(memberId, foeId, yes) {
+    const id = String(foeId || '').toUpperCase();
+    const x = volunteers(id).find(v => v.id === memberId);
+    if (!x) return { ok: false, msg: 'Essa oferta já passou.' };
+    const blocked = playerGate('fight_party');
+    if (blocked) return blocked;
+    return runTx('Voluntário da luta', ['UVP_COMBAT_RESOLVER'], (tx) => {
+      const m = arcsFreeCrew().find(k => k.id === memberId);
+      const o = offersToday();
+      const drop = (list) => list.filter(k => k !== memberId);
+      ensureState().combat.oferta = { day: o.day, said: o.said.concat(id + '|' + memberId), yes: drop(o.yes).concat(yes ? [memberId] : []), no: drop(o.no).concat(yes ? [] : [memberId]), out: drop(o.out).concat(yes && x.swapId ? [x.swapId] : []) };
+      let note = yes ? `${x.name} vai com você${x.swap ? `, no lugar de ${x.swap}` : ''}.` : `${x.name} fica.`;
+      if (!yes && x.hurt) {
+        touchCrewRelation(captainDisplayName(), x.name, { affinity: VOLUNTEER_RULES.bond, tension: 0, note: 'Não deixou ir para a luta com ferida.' });
+        note = `${x.name} fica, e entende: você reparou na ferida.`;
+      } else if (!yes && VOLUNTEER_RULES.refused.includes(crewTemperament(m).id)) {
+        touchCrewRelation(captainDisplayName(), x.name, { affinity: 0, tension: VOLUNTEER_RULES.bond, note: 'Quis lutar e ouviu não.' });
+        note = `${x.name} fica, e não gostou.`;
+      }
+      if (tx) tx.queueEvent('FIGHT_VOLUNTEER_ANSWERED', { memberId, foeId: id, goes: Boolean(yes) }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      return { ok: true, note, members: partyMembers().map(k => k.id) };
+    });
+  }
+
+  /** O primeiro golpe: quem se ofereceu e foi leva a vontade para a luta, e a palavra do dia acaba ali. */
+  function volunteersGo(f) {
+    const o = ensureState().combat.oferta;
+    if (!o) return;
+    const went = offersToday().yes.filter(x => !f.team || f.team.includes(x));
+    if (went.length) f.brio = went;
+    arcsFreeCrew().filter(m => went.includes(m.id)).forEach(m => touchCrewRelation(captainDisplayName(), m.name, { affinity: VOLUNTEER_RULES.bond, tension: 0, note: 'Se ofereceu para a luta, e o capitão levou.' }));
+    ensureState().combat.oferta = Object.assign({}, offersToday(), { yes: [], no: [], out: [] });
   }
 
   /** Quem veio atrás do cartaz é este? */
@@ -1542,6 +1636,7 @@
       if (back && back.here && back.habit) f.habit = { [back.habit]: 1 };
       if (!Array.isArray(f.team)) f.team = partyTeam();
       muster(f);
+      if (!oneOnOne(foeId)) volunteersGo(f);
     }
     f.scene = Number(state.meta.sceneNumber) || 0;
     f.round += 1;
@@ -1609,7 +1704,7 @@
       const plan = (act, why) => ({ m, act, why, defies: Boolean(deaf && fight.order), rank, part });
       const rolls = [rnd(), rnd(), rnd()];
       if ((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) < C.restBelow) return plan('hesitar', 'Não sobrou fôlego.');
-      const dread = Math.max(0, crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order, trust }) * king - (talentFx().crewFear || 0) - (crewTalentFx(m).fear || 0));
+      const dread = Math.max(0, crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order, trust }) * king - (talentFx().crewFear || 0) - (crewTalentFx(m).fear || 0) - ((fight.brio || []).includes(m.id) ? VOLUNTEER_RULES.courage : 0));
       if (order === 'recuar') return plan('recuar', 'O capitão mandou.');
       if (rolls[0] * 100 < dread) return dread >= C.fear.runAt && rolls[1] * 100 < C.fear.runPct ? plan('fugir', 'O medo ganhou.') : plan('hesitar', 'Medo.');
       if (order === 'proteger') return plan('cobrir', 'O capitão mandou.');
@@ -4166,6 +4261,8 @@
     setTarget,
     partyView,
     setParty,
+    volunteers,
+    answerVolunteer,
     moveMenu,
     moveBook,
     crewMoveBook,

@@ -13,6 +13,8 @@
 6. **Quem vai é o capitão que escolhe, antes (`combat.grupo`, `setParty`).** São até cinco. Sem escolha, o bando se organiza. Depois do primeiro golpe o grupo está fechado. Na luta cada tripulante age sozinho, como sempre.
 7. **O bando segura gente.** Cada um que bate pega um inimigo livre e apanha dele: a firmeza (0 a 100) cai, vira ferida e, no zero, a pessoa sai da luta. Com a ordem de avançar, todos vão no alvo. Além do alvo, só dois inimigos acham espaço no capitão por rodada.
 8. **Mirar não gasta a vez.** Um toque no placar (`setTarget` no motor, `retarget` na cena) muda o alvo e refaz as escolhas; o nome escrito na ação livre também escolhe.
+9. **Alguém pode se oferecer (`volunteers`, `answerVolunteer`).** Pedido do Jhon em 2027-01-02. A oferta sai da semente do dia e do que a pessoa sente, sem mudar nada ao ser lida. A resposta mora em `combat.oferta`, separada de `combat.grupo`, e acaba no primeiro golpe; quem foi por vontade própria entra em `fight.brio`.
+10. **Quem já está na frente não muda de número.** `bandFor` respeita o placar da cena antes do primeiro golpe, mesmo que o capitão mexa no grupo.
 
 ## Alternativas descartadas
 
@@ -22,8 +24,8 @@
 ## Consequências
 
 - Campo novo de inimigo precisa entrar em `FOE_FRESH`; sem isso, ele vaza de um para o outro na troca de foco.
-- Eventos novos: `COMBAT_FOE_LEFT`, `COMBAT_TARGET_CHANGED`, `FIGHT_PARTY_CHANGED`.
+- Eventos novos: `COMBAT_FOE_LEFT`, `COMBAT_TARGET_CHANGED`, `FIGHT_PARTY_CHANGED`, `FIGHT_VOLUNTEER_ANSWERED`.
 
 ## Testes
 
-`scripts/test-luta-em-grupo.mjs` (LG-01 a LG-21). As suítes de luta antigas usam gente com `sozinho: true`. Regras e números: `design/gdd/luta-em-grupo.md`.
+`scripts/test-luta-em-grupo.mjs` (LG-01 a LG-26). As suítes de luta antigas usam gente com `sozinho: true`. Regras e números: `design/gdd/luta-em-grupo.md`.

@@ -28,6 +28,17 @@ Seis é teto, não regra. O número sai de quem puxou a briga, do lugar, da hora
 
 Até cinco, escolhidos na Aventura (antes do primeiro golpe) ou em Bando. Sem escolha, vai quem é de briga, mais forte e mais leal, com vaga para um médico. Levar menos gente também traz menos gente do outro lado.
 
+## Quem se oferece
+
+Antes do primeiro golpe, até dois do bando podem dar um passo à frente, um por vez na tela. Não é todo dia. Números: `VOLUNTEER_RULES` (02).
+
+- A chance sai do gênio (impulsivo 24%, prudente 5%), da confiança no capitão, do ofício e da diferença de rank. Sobe se o inimigo é alguém que voltou e cai com ferida. Com menos de 35 de confiança, ninguém se oferece.
+- **Vem comigo:** a pessoa entra. Com o grupo cheio, a tela diz quem cede o lugar. Na luta ela tem 12 pontos a menos de medo e perde 25% menos firmeza, e a confiança sobe 1.
+- **Hoje você fica:** a pessoa não vai nesta luta. Impulsivo e orgulhoso levam a mal (1 de tensão). Quem estava com ferida entende e confia mais.
+- Vale para a próxima luta do dia. O grupo fixo do capitão volta depois, e ele ainda pode mudar tudo na folha.
+- Duelo combinado e chefão ficam fora: no duelo ninguém entra, e o grupo do chefão se escolhe no preparo.
+- Com o inimigo já na frente, mudar o grupo não muda quantos ele trouxe.
+
 ## A rodada
 
 - O capitão bate no alvo. Tocar em outro inimigo troca o alvo e não gasta a vez.
