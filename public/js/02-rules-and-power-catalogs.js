@@ -3221,12 +3221,14 @@ const GROUP_RULES = freezeDeep({
 });
 
 /**
- * Quem se oferece para a luta antes do primeiro golpe. A chance de cada um (em %) sai do gênio, da confiança no capitão, do ofício e de
- * quem está do outro lado; quem confia menos que minTrust não se oferece. max = quantos dão um passo à frente na mesma luta.
+ * Quem se oferece para a luta antes do primeiro golpe. A vontade de cada um (em %) sai do gênio, da confiança no capitão, do ofício e de
+ * quem está do outro lado; quem confia menos que minTrust não se oferece. A chance de alguém falar é someone mais a maior vontade a bordo,
+ * entre least e cap, e por isso não depende do tamanho do bando: com uma pessoa só a oferta também acontece. Fala primeiro quem tem mais
+ * vontade, com swing de sorte; o segundo só vem pela vontade dele. max = quantos dão um passo à frente na mesma luta.
  * Quem foi por vontade própria tem menos medo (courage) e perde menos firmeza (grit). refused: gênios que levam o não a mal.
  */
 const VOLUNTEER_RULES = freezeDeep({
-  max: 2, minTrust: 35, trustFrom: 50, perTrust: 0.3, front: 6, again: 25, hurt: -12, perRank: -4, cap: 75,
+  max: 2, minTrust: 35, trustFrom: 50, perTrust: 0.3, front: 6, again: 25, hurt: -12, perRank: -4, someone: 45, least: 25, cap: 80, swing: 30,
   base: { impulsivo: 24, leal: 22, orgulhoso: 18, generoso: 18, brincalhao: 12, curioso: 12, reservado: 6, prudente: 5 },
   courage: 12, grit: 0.75, bond: 1, refused: ['impulsivo', 'orgulhoso']
 });
