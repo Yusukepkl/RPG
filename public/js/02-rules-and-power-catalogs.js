@@ -712,6 +712,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   // Capitão, equipamento e bando
   combat_turn: { label: 'Lutar' },
   combat_retreat: { label: 'Recuar de uma luta' },
+  fight_party: { label: 'Escolher quem luta ao lado do capitão' },
   rest: { label: 'Descansar', outside: true },
   train_power: { label: 'Treinar poder', outside: true, once: 'dia' },
   eat_fruit: { label: 'Comer a Fruta do Diabo' },
@@ -2751,6 +2752,7 @@ const STATUS_EFFECTS = Object.freeze({
  * Golpes que qualquer um aprende na rua (galho corpo) e com a arma na mão (galho arma). O especial vem da barra.
  * power: força do golpe (0 = não bate: só status ou reforço). cost: fôlego a mais. acc: acerto de base. heavy: é o golpe forte de
  * sempre (COMBAT_ROUND.breath). status: o que deixa no alvo, se entrar inteiro. stat: degrau que muda ({who: 'eu' | 'alvo'}).
+ * wide: pega também quem está em volta do alvo (GROUP_RULES.wide); só existe com dois ou mais inimigos de pé.
  * foeBreath: fôlego que tira do alvo. selfHurtPct: parte da vida do capitão que o golpe cobra. special: só com a barra cheia.
  * line: a frase do golpe na cena ({cap} e {foe}).
  */
@@ -2765,6 +2767,7 @@ const BASE_MOVES = Object.freeze([
   Object.freeze({ id: 'GLP-08', name: 'Postura Firme', branch: 'corpo', kind: 'reforco', power: 0, cost: 6, acc: 100, stat: Object.freeze({ who: 'eu', id: 'defesa', step: 1 }), line: '{cap} planta os pés e fecha a guarda, sem pressa.' }),
   Object.freeze({ id: 'GLP-09', name: 'Corte Fundo', branch: 'arma', weapon: 'lamina', kind: 'ataque', power: 0.9, cost: 6, acc: 80, status: 'sangrando', line: '{cap} abre um corte comprido no braço de {foe}.' }),
   Object.freeze({ id: 'GLP-10', name: 'Tiro na Perna', branch: 'arma', weapon: 'disparo', kind: 'ataque', power: 0.7, cost: 6, acc: 85, stat: Object.freeze({ who: 'alvo', id: 'velocidade', step: -1 }), line: '{cap} mira baixo e acerta a coxa de {foe}.' }),
+  Object.freeze({ id: 'GLP-11', name: 'Giro Largo', branch: 'corpo', kind: 'ataque', power: 0.7, cost: 10, acc: 75, wide: true, line: '{cap} gira com o braço aberto, e quem estava perto de {foe} também leva.' }),
   Object.freeze({ id: 'GLP-ESP', name: 'Golpe Especial', branch: 'especial', kind: 'ataque', power: 1, cost: 0, acc: 100, special: true, line: '{cap} junta tudo o que guardou na luta num golpe só.' })
 ]);
 
@@ -3184,6 +3187,83 @@ const BATTLE_GOALS = Object.freeze({
   lider: Object.freeze({ weight: 11, need: 1, limit: 0, title: 'Derrubar {foe}, e o resto larga tudo', act: 'Abrir caminho entre a gente de {foe}', risk: 'É muita mão para pouco espaço', lose: '', wallMult: 0.6, leaderPct: 40 }),
   /** Quem vem atrás do cartaz e encontra o capitão com o bando: peso de segurar a passagem. */
   pursuitDoor: 35
+});
+
+/**
+ * Luta de grupo (ADR 0045): até maxFoes inimigos contra o capitão e até maxAllies aliados. 6 é teto, não regra: quantos vêm sai de
+ * quem puxou a briga (size), do lugar, da hora e de quanta gente o capitão tem.
+ * - size: por tipo de gente, alonePct = chance de vir sozinho; mates = quantos vêm junto, de um número a outro. outro: briga de rua.
+ * - wildLess: a menos no mato e na ruína. portGuard: Marinha a mais no porto, de dia. over: quantos o outro lado pode ter a mais que o do
+ *   capitão (arc1 = antes de o arco 1 acabar; chase = quem veio atrás do cartaz). soloMax: inimigos no máximo contra um capitão sozinho; soloChase: o mesmo, com gente atrás do cartaz.
+ * - locals: gente conhecida da ilha, do mesmo lado e de mal com o capitão, que entra antes dos capangas.
+ * - rankBelow: degraus abaixo de quem manda. hpPct: vida do capanga. strikeMult: golpe de tripulante no inimigo que ele segura; roomPct: teto
+ *   dele por rodada, em % da vida do alvo.
+ * - flankers: quantos inimigos, além do alvo, acham espaço no capitão por rodada; flankMult e leadMult: força desses golpes; coverCost: guarda que eles gastam.
+ * - grit: quanto um golpe tira da firmeza (0 a 100) de quem do bando segura um inimigo; woundAt = vira ferida; no zero, sai da luta.
+ * - leaderFall: quanto o ânimo do resto cai sem quem manda; perFoe: ânimo por companheiro de pé. priceOther: parte do preço de cada um no acordo.
+ * - talkPerFoe: conversa de rendição com gente em volta. wide: golpe largo {targets, mult}. purse: bolso de quem caiu, por rank.
+ */
+const GROUP_RULES = freezeDeep({
+  maxFoes: 6, maxAllies: 5,
+  size: {
+    patrulha: { alonePct: 0, mates: [2, 4] }, marinha: { alonePct: 25, mates: [1, 2] }, cacador: { alonePct: 45, mates: [1, 2] }, cobrador: { alonePct: 40, mates: [1, 2] },
+    escolta: { alonePct: 0, mates: [1, 3] }, cerco: { alonePct: 0, mates: [1, 4] }, chefe: { alonePct: 0, mates: [5, 5] }, porto: { alonePct: 20, mates: [1, 2] },
+    rival: { alonePct: 50, mates: [1, 2] }, outro: { alonePct: 45, mates: [1, 2] }
+  },
+  wildLess: 1, portGuard: 1, over: { arc1: 0, normal: 1, chase: 2, chefe: 0 }, soloMax: 1, soloChase: 2,
+  locals: 2, rankBelow: [1, 2], hpPct: 45,
+  strikeMult: 3, roomPct: 30,
+  flankers: 2, flankMult: 0.45, leadMult: 0.9, coverCost: 0.4,
+  grit: { full: 100, woundAt: 40, hit: 12, perRank: 1.35, swing: 0.25, forte: 1.4, haki: 0.7 },
+  leaderFall: 25, perFoe: 3, priceOther: 0.4, talkPerFoe: 5,
+  wide: { targets: 2, mult: 0.6 },
+  purse: { E: 40, D: 75, C: 200, B: 600, A: 2000, S: 7500, SS: 25000, SSS: 100000 }
+});
+
+/**
+ * Quem se oferece para a luta antes do primeiro golpe. A chance de cada um (em %) sai do gênio, da confiança no capitão, do ofício e de
+ * quem está do outro lado; quem confia menos que minTrust não se oferece. max = quantos dão um passo à frente na mesma luta.
+ * Quem foi por vontade própria tem menos medo (courage) e perde menos firmeza (grit). refused: gênios que levam o não a mal.
+ */
+const VOLUNTEER_RULES = freezeDeep({
+  max: 2, minTrust: 35, trustFrom: 50, perTrust: 0.3, front: 6, again: 25, hurt: -12, perRank: -4, cap: 75,
+  base: { impulsivo: 24, leal: 22, orgulhoso: 18, generoso: 18, brincalhao: 12, curioso: 12, reservado: 6, prudente: 5 },
+  courage: 12, grit: 0.75, bond: 1, refused: ['impulsivo', 'orgulhoso']
+});
+
+/** O que a pessoa diz ao se oferecer, pelo motivo mais forte; sem motivo de fora, fala o gênio dela. {foe} = quem puxou a briga. */
+const VOLUNTEER_LINES = freezeDeep({
+  again: ['De novo {foe}? Dessa vez eu vou junto.', 'Eu lembro de {foe}. Me deixa ir, que ficou conta aberta.'],
+  hurt: ['Tá doendo, sim. Eu vou assim mesmo.', 'Com um braço bom eu ainda ajudo. Me leva.'],
+  many: ['É gente demais para tão pouco de nós. Eu vou.', 'Você contou quantos são? Eu contei. Vou junto.'],
+  impulsivo: ['Eu vou. Já tô indo, aliás.', 'Me põe nessa. Ficar olhando me dá coceira.'],
+  leal: ['Sozinho você não vai. Eu fico do seu lado.', 'Onde você for, eu vou. Hoje também.'],
+  orgulhoso: ['Deixa {foe} comigo e repara como se faz.', 'Você vai querer alguém bom do lado. Tô aqui.'],
+  generoso: ['Deixa que eu levo uns no seu lugar.', 'Se alguém vai apanhar hoje, que divida comigo.'],
+  brincalhao: ['Eu vou, mas quero uma janta boa depois.', 'Posso ir? Prometo apanhar com estilo.'],
+  curioso: ['Quero ver de perto como {foe} luta. Me leva?', 'Nunca vi {foe} brigar. Vou junto e te conto o que reparei.'],
+  reservado: ['Hoje eu vou.', 'Me dá um lugar nessa. Depois a gente conversa.'],
+  prudente: ['Fiz as contas. Comigo lá, a chance é melhor.', 'Não gosto disso. Por isso é melhor eu ir.']
+});
+
+/** A cena mostra que alguém quer ir ({who}) antes de o capitão responder. */
+const VOLUNTEER_STEPS = Object.freeze(['{who} dá um passo à frente antes que alguém peça.', '{who} já está arregaçando a manga e olha para {cap}, esperando um sim.', '{who} se põe ao lado de {cap} e não diz nada. Nem precisa.']);
+
+/** Quantos são, por extenso. */
+const COUNT_WORDS = Object.freeze({ 2: 'dois', 3: 'três', 4: 'quatro', 5: 'cinco', 6: 'seis' });
+
+/** O que a luta de grupo conta. {foe} = um deles, {lead} = quem manda, {who} = alguém do bando, {cap} = capitão, {n} = quantos são. */
+const GROUP_LINES = freezeDeep({
+  open: ['{foe} não veio só. São {n}, e já estão se espalhando.', 'Atrás de {foe} aparece mais gente: {n} ao todo.', '{foe} levanta a mão, e a gente que parecia só estar por ali se junta. São {n}, contando quem levantou a mão.'],
+  flank: ['{foe} entra pelo lado e acerta {cap}.', 'Enquanto {cap} olha para a frente, {foe} bate por trás.', '{foe} acha um espaço aberto e usa.', '{cap} vê {foe} tarde demais.'],
+  miss: ['{foe} tenta entrar pelo lado e encontra a guarda fechada.', '{foe} bate, e {cap} já não estava ali.'],
+  hurt: ['{who} sangra e não larga {foe}.', '{foe} pega {who} em cheio. {who} cospe e volta.', '{who} leva a pior numa troca com {foe} e continua de pé.'],
+  out: ['{who} cai diante de {foe} e não levanta.', '{foe} derruba {who}. Alguém puxa o corpo para fora do caminho.'],
+  vitoria: ['{foe} cai e fica no chão.', '{foe} dá dois passos sem rumo e desaba.', '{foe} não levanta mais. Falta gente, mas falta menos.'],
+  rendicao: ['{foe} solta a arma e sai do caminho com as mãos à vista.', '{foe} larga tudo no chão e senta. Para essa pessoa, acabou.'],
+  fuga_inimigo: ['{foe} olha em volta, faz a conta e corre.', '{foe} vai recuando devagar, e depois não vai mais devagar.'],
+  leader: ['Sem {lead} na briga, o resto se olha. Ninguém quer ser o próximo.', 'Alguém grita o nome de {lead} e ninguém responde. O resto hesita.'],
+  joins: ['Mais alguém chega correndo: {foe}.', '{foe} aparece na esquina, sem fôlego, e entra na briga assim mesmo.']
 });
 
 /** O que se vê cada tripulante fazer na rodada. {foe} = inimigo, {cap} = capitão. */

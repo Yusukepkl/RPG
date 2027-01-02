@@ -332,7 +332,8 @@ function fightDetailsHtml(f) {
   const hereText = [up.length ? 'mais força para ' + elementNames(up) : '', down.length ? 'menos força para ' + elementNames(down) : ''].filter(Boolean).join('; ');
   const skies = (f.skies || []).map(id => BATTLE_SKIES[id]).filter(Boolean);
   const place = `<details class="uvp-fold text-xs"><summary><span id="cena-luta-lugar" class="text-slate-300">Lugar: <strong class="text-slate-100">${esc([ground.label].concat(skies.map(x => x.label.toLowerCase())).join(', '))}</strong></span></summary><ul class="space-y-0.5 pt-1 text-slate-300">${[ground].concat(skies).map(x => `<li><strong class="text-slate-100">${esc(x.label)}.</strong> ${esc(x.hint.charAt(0).toUpperCase() + x.hint.slice(1))}.</li>`).join('')}${hereText ? `<li id="cena-luta-lugar-elementos"><strong class="text-slate-100">Elementos aqui.</strong> ${esc(upFirst(hereText))}.</li>` : ''}</ul></details>`;
-  const order = Array.isArray(f.order) && f.order.length ? `<div class="text-xs text-slate-300">Ordem desta rodada, pela velocidade:<ol id="cena-luta-ordem" class="flex flex-wrap gap-1.5">${f.order.map((t, i) => `<li class="${t.acted ? 'text-slate-200' : 'text-slate-400'}">${i + 1}. ${esc(t.who)} <strong class="tabular-nums">${t.first ? 'na frente' : Number(t.speed)}</strong>${t.acted ? '' : ' (não agiu)'}${i < f.order.length - 1 ? ',' : ''}</li>`).join('')}</ol></div>` : '';
+  const many = Array.isArray(f.order) && f.order.length > 6;
+  const order = Array.isArray(f.order) && f.order.length ? `${many ? '<details class="uvp-fold text-xs"><summary><span class="text-slate-300">Ordem desta rodada, pela velocidade</span></summary>' : '<div class="text-xs text-slate-300">Ordem desta rodada, pela velocidade:'}<ol id="cena-luta-ordem" class="flex flex-wrap gap-1.5">${f.order.map((t, i) => `<li class="${t.acted ? 'text-slate-200' : 'text-slate-400'}">${i + 1}. ${esc(t.who)} <strong class="tabular-nums">${t.first ? 'na frente' : Number(t.speed)}</strong>${t.acted ? '' : ' (não agiu)'}${i < f.order.length - 1 ? ',' : ''}</li>`).join('')}</ol>${many ? '</details>' : '</div>'}` : '';
   return `<div class="uvp-arena-meta">${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${foeElement}${order}${place}</div>`;
 }
 
@@ -449,6 +450,95 @@ function sendFightMove(id, tech, over) {
   playAndShowScene(`Usar ${m.name} em ${foe}`, `${cap} escolhe o momento e usa ${m.name}.`, { engineAction, expectedSceneNumber: num, idempotencyKey: 'ui-move-' + num + '-' + id });
 }
 
+/** Inimigo que saiu da luta: o que aparece no lugar da vida dele. */
+const FOE_OUT = Object.freeze({ vitoria: 'caiu', rendicao: 'largou a arma', fuga_inimigo: 'fugiu', acordo: 'foi embora', objetivo: 'ficou para trás' });
+
+/** Os inimigos do placar. Com a luta de grupo em andamento, cada um é um botão: tocar escolhe em quem o capitão vai bater. */
+function fightFoesHtml(f, foes, live, bar) {
+  const aims = Boolean(live && live.band && f.active && f.round);
+  const rows = foes.map(x => {
+    if (x.how) return `<div class="uvp-arena-foe is-out"><div class="uvp-arena-bar-row"><span>${esc(x.name)}</span><span>${FOE_OUT[x.how] || 'saiu'}</span></div></div>`;
+    const on = x.id && x.id === f.defenderId;
+    // Antes do primeiro golpe ninguém sabe quanto cada um aguenta: dá para ver quem é e de que porte.
+    if (x.id && f.active && !f.round) return `<div class="uvp-arena-foe is-ahead"><div class="uvp-arena-bar-row"><strong class="text-slate-100">${esc(x.name)}</strong><span class="text-slate-300">rank ${esc(x.rank)}</span></div>${x.lead ? '<span class="uvp-arena-foe-tag">Quem manda</span>' : ''}</div>`;
+    if (!aims) return `<div class="uvp-arena-foe">${bar(x.name, x.hp, x.maxHp, x.lost, 'bg-rose-500')}</div>`;
+    return `<button type="button" data-foe-target="${esc(x.id)}" aria-pressed="${on ? 'true' : 'false'}" class="uvp-arena-foe is-aim${on ? ' is-on' : ''}">${bar(x.name, x.hp, x.maxHp, x.lost, 'bg-rose-500')}${on || x.lead ? `<span class="uvp-arena-foe-tag">${[on ? 'Na mira' : '', x.lead ? 'Quem manda' : ''].filter(Boolean).join(' · ')}</span>` : ''}</button>`;
+  }).join('');
+  const hint = aims && foes.filter(x => !x.how).length > 1 ? '<p class="text-xs text-slate-300">Toque em quem o capitão vai atacar.</p>' : '';
+  return `${hint}<div class="uvp-arena-foes" data-foes="${foes.length}"${aims ? ' role="group" aria-label="Em quem o capitão bate"' : ''}>${rows}</div>`;
+}
+
+/** O capitão muda de alvo: não gasta a vez, e as escolhas da cena passam a falar da pessoa certa. */
+function aimAtFoe(id) {
+  const r = window.UVP_NARRATIVE_ENGINE.retarget(id);
+  if (!r.ok) { showToast(r.msg || r.blockedByRule || 'Não dá para mirar nessa pessoa agora.', 'warn'); return; }
+  renderJogar();
+  if (window.lucide) lucide.createIcons();
+  const btn = /** @type {HTMLElement|null} */ (document.querySelector(`[data-foe-target="${id}"]`));
+  if (btn) btn.focus({ preventScroll: true });
+}
+
+/** A folha de quem luta ao lado do capitão está aberta? (só tela) */
+let fightPartyOpen = false;
+
+/** Quem vai com o capitão: escolhido antes da luta, até cinco. Cada lugar da tela em que aparece usa um id. '' sem bando. */
+function fightPartyHtml(id) {
+  const v = window.UVP_COMBAT_RESOLVER.partyView();
+  if (!v.members.length) return '';
+  const go = v.members.filter(m => m.goes);
+  const rows = v.members.map(m => `<button type="button" role="checkbox" aria-checked="${m.goes ? 'true' : 'false'}" data-party-member="${esc(m.id)}" data-party-goes="${m.goes ? '' : '1'}" ${v.locked || (!m.goes && (!m.able || go.length >= v.max)) ? 'disabled' : ''} class="uvp-party-row${m.goes ? ' is-on' : ''}">
+      <span class="uvp-party-mark" aria-hidden="true">${m.goes ? '✓' : ''}</span>
+      <span class="min-w-0"><strong class="block">${esc(m.name)}</strong><span class="block">${esc(m.role)}, rank ${esc(m.rank)}${!m.able ? '. Sem condição de lutar' : m.hurt ? '. Com ferida' : ''}${m.offered ? '. Se ofereceu' : ''}</span></span>
+    </button>`).join('');
+  return `<details id="${id}" class="uvp-fold uvp-party" data-no-fold="1"${fightPartyOpen ? ' open' : ''}>
+    <summary><span><strong>Ao seu lado na luta (${go.length} de ${v.max})</strong><span class="block text-xs">${go.length ? esc(go.map(m => m.name).join(', ')) : 'Ninguém. O capitão vai só.'}</span></span></summary>
+    ${sheetHtml(id, 'Quem luta com o capitão', `<p class="text-xs">${v.locked ? 'A luta já começou: o grupo de hoje está fechado.' : `Até ${v.max} pessoas. Na luta, cada uma decide sozinha o que fazer. Quanto maior o grupo, mais gente o outro lado traz.`}</p>
+      <div class="uvp-party-list">${rows}</div>
+      ${v.auto || v.locked ? '' : '<button type="button" data-party-auto="1" class="uvp-btn-line">Deixar o bando se organizar</button>'}`)}
+  </details>`;
+}
+/** Quem do bando se ofereceu para esta luta, uma pessoa por vez, para as escolhas não saírem da tela ('' quando ninguém). */
+function volunteersHtml(foeId) {
+  const list = foeId ? window.UVP_COMBAT_RESOLVER.volunteers(foeId).slice(0, 1) : [];
+  if (!list.length) return '';
+  return `<section id="cena-voluntarios" class="uvp-offers" aria-label="Quem se ofereceu para a luta" data-offer-foe="${esc(foeId)}">${list.map(v => `<div class="uvp-offer">
+      <p><strong>${esc(v.name)}</strong> quer ir: “${esc(v.line)}”</p>
+      <p class="uvp-offer-note">${esc(v.role)}${v.hurt ? '. Com ferida' : ''}${v.swap ? `. Vai no lugar de ${esc(v.swap)}` : ''}</p>
+      <div class="uvp-offer-btns"><button type="button" class="uvp-btn-line" data-offer-member="${esc(v.id)}" data-offer-yes="1" aria-label="Levar ${esc(v.name)}">Vem comigo</button><button type="button" class="uvp-btn-line" data-offer-member="${esc(v.id)}" aria-label="Deixar ${esc(v.name)} de fora hoje">Hoje você fica</button></div>
+    </div>`).join('')}</section>`;
+}
+/** Liga as respostas a quem se ofereceu. */
+function bindVolunteers(el) {
+  const box = el.querySelector('#cena-voluntarios');
+  if (!box) return;
+  box.querySelectorAll('[data-offer-member]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_NARRATIVE_ENGINE.changeParty(F => F.answerVolunteer(b.dataset.offerMember, box.dataset.offerFoe, b.dataset.offerYes === '1'));
+    if (!r.ok) { showToast(r.msg || r.blockedByRule || 'Não deu para responder agora.', 'warn'); return; }
+    renderJogar();
+    if (window.lucide) lucide.createIcons();
+    showToast(r.note, 'ok');
+    const next = /** @type {HTMLElement|null} */ (document.querySelector('[data-offer-member], #jogar-grupo > summary'));
+    if (next) next.focus({ preventScroll: true });
+  }));
+}
+
+/** Liga a folha do grupo já desenhada em `el`; `redraw` refaz a aba depois de cada mudança. */
+function bindFightParty(el, id, redraw) {
+  const fold = el.querySelector('#' + id);
+  if (!fold) return;
+  bindSheet(fold, (open) => { fightPartyOpen = open; });
+  const set = (memberId, goes) => {
+    const r = window.UVP_NARRATIVE_ENGINE.changeParty(F => F.setParty(memberId, goes));
+    if (!r.ok) { showToast(r.msg || r.blockedByRule || 'O grupo não mudou.', 'warn'); return; }
+    redraw();
+    if (window.lucide) lucide.createIcons();
+    const again = memberId ? /** @type {HTMLElement|null} */ (document.querySelector(`[data-party-member="${memberId}"]`)) : null;
+    if (again) again.focus({ preventScroll: true });
+  };
+  fold.querySelectorAll('[data-party-member]').forEach(b => b.addEventListener('click', () => set(b.dataset.partyMember, b.dataset.partyGoes === '1')));
+  fold.querySelectorAll('[data-party-auto]').forEach(b => b.addEventListener('click', () => set(null, true)));
+}
+
 /** Placar da luta (Arena): vida do capitão e de 1 a 6 inimigos, bando somente leitura, detalhes, ordens e golpes por ramo. */
 function fightCardHtml(f) {
   const bar = (name, hp, max, lost, color) => {
@@ -457,6 +547,7 @@ function fightCardHtml(f) {
       <div class="uvp-arena-meter" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
   };
   const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga', fuga_inimigo: 'O inimigo fugiu', objetivo: 'Objetivo cumprido' };
+  const RESULTS_GROUP = { rendicao: 'O outro lado se rendeu', fuga_inimigo: 'O outro lado fugiu' };
   const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
   const crew = Array.isArray(f.crew) ? f.crew : [];
   const live = f.active && state.enginesV6 && state.enginesV6.combat ? state.enginesV6.combat.fight : null;
@@ -465,12 +556,12 @@ function fightCardHtml(f) {
     ? f.enemies.slice(0, 6)
     : [{ name: f.enemy, hp: f.foeHp, maxHp: f.foeMaxHp, lost: f.dealt }];
   return `<div id="cena-luta" class="uvp-arena">
-    <div class="uvp-arena-head">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
+    <div class="uvp-arena-head">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : (foes.length > 1 && RESULTS_GROUP[f.result]) || RESULTS[f.result] || 'Fim da luta')}</div>
     <div class="uvp-arena-bars">
       ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
-      <div class="uvp-arena-foes" data-foes="${foes.length}">${foes.map(foe => bar(foe.name, foe.hp, foe.maxHp, foe.lost, 'bg-rose-500')).join('')}</div>
+      ${fightFoesHtml(f, foes, live, bar)}
     </div>
-    ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="uvp-arena-crew">${crew.map(m => `<li>${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
+    ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="uvp-arena-crew">${crew.map(m => `<li>${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong>${f.active && Number.isFinite(m.grit) && ['luta', 'medo', 'ferido'].includes(m.how) ? `${m.holds ? `, segura ${esc(m.holds)}` : ''}${m.grit < 100 ? ` <span class="text-slate-300">(firmeza ${Number(m.grit)}%)</span>` : ''}` : ''}</li>`).join('')}</ul>` : ''}
     ${dying ? `<div id="cena-luta-risco" class="text-xs font-bold text-rose-200">${esc(dying.name)} pode morrer aqui. ${dying.left > 1 ? `Dá tempo de tirar dali: ${dying.left} rodadas.` : 'É agora ou nunca.'}</div>` : ''}
     ${chiefHtml(f, live)}
     ${fightDetailsHtml(f)}
@@ -981,6 +1072,7 @@ function renderJogar() {
 
       <div id="cena-decisao" class="uvp-decide">
         <h2 class="uvp-decide-title">${fight && fight.active ? 'Sua jogada' : 'O que você faz?'}</h2>
+        ${(fight && fight.active ? !fight.round : s.options.some(o => o.engineAction && o.engineAction.type === 'combat')) ? volunteersHtml(fight && fight.active ? fight.defenderId : s.options.find(o => o.engineAction && o.engineAction.type === 'combat').engineAction.defenderId) + fightPartyHtml('jogar-grupo') : ''}
         <div class="uvp-choices">
           ${shownOptions.map(optionHtml).join('')}
           ${moreOptions.length ? `<details class="uvp-fold uvp-more-choices"><summary><span>Mais escolhas (${moreOptions.length})</span></summary><div class="uvp-choices">${moreOptions.map(optionHtml).join('')}</div></details>` : ''}
@@ -1095,6 +1187,9 @@ function renderJogar() {
   el.querySelectorAll('.opt-btn').forEach(btn => {
     btn.addEventListener('click', () => playOption(btn.dataset.opt, btn));
   });
+  el.querySelectorAll('[data-foe-target]').forEach(b => b.addEventListener('click', () => { if (b.getAttribute('aria-pressed') !== 'true') aimAtFoe(b.dataset.foeTarget); }));
+  bindVolunteers(el);
+  bindFightParty(el, 'jogar-grupo', renderJogar);
   el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
   el.querySelectorAll('[data-fight-move]').forEach(b => b.addEventListener('click', () => sendFightMove(b.dataset.fightMove, b.dataset.fightTech === '1', b.dataset.fightOver === '1')));
   el.querySelectorAll('[data-move-tab]').forEach(tabBtn => tabBtn.addEventListener('click', () => {
@@ -4332,7 +4427,7 @@ function renderTripulacaoV2() {
       <div class="uvp-segments" role="group" aria-label="Partes do bando">
         ${CREW_PARTS.map(p => `<button type="button" data-tsub="${p.subs[0]}" class="tsub-btn uvp-segment${p === partNow ? ' is-on' : ''}" aria-pressed="${p === partNow}">${p.label}</button>`).join('')}
       </div>
-      ${tripSubTab === 'fichas' ? '' : subChipsHtml}
+      ${tripSubTab === 'fichas' ? fightPartyHtml('trip-grupo') : subChipsHtml}
       <div class="space-y-3">${bodyHtml}</div>
       ${tripSubTab === 'fichas' && subChipsHtml ? '<h3 class="uvp-map-note">Mais do bando</h3>' + subChipsHtml : ''}
     </div>
@@ -4340,6 +4435,7 @@ function renderTripulacaoV2() {
 
   const bindS = (id, fn) => { const f = el.querySelector(id); if (f) bindSheet(f, fn); };
   bindS('#trip-ficha-fold', (open) => { if (!open && selectedCrewSheetName) { selectedCrewSheetName = null; renderTripulacaoV2(); } });
+  bindFightParty(el, 'trip-grupo', renderTripulacaoV2);
   bindS('#trip-roles-fold', (open) => { tripRolesOpen = open; });
   bindS('#trip-vida-log-fold', (open) => { tripVidaLogOpen = open; });
   bindS('#trip-oficina-fold', (open) => { tripOficinaOpen = open; });
