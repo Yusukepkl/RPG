@@ -19,7 +19,7 @@ const DRIVER = `const E = UVP_CREW_ENGINE; const ID = 'CREW-T0-combatente'; cons
   const day = (n) => { for (let i = 0; i < n; i++) UVP_WORLD_SIM.advanceDays(1); }; const seed = (s) => T.tx(() => { state.meta.campaignSeed = s; });
   const rest = () => T.tx(() => { state.crew.forEach(m => { m.stamina = 100; m.lastActivity = null; m.restedThisScene = false; }); });
   const cap = state.meta.captainName; const trust = (id, a, t) => T.tx(() => { const k = crewRelationKey(cap, mem(id).name); state.crewRelations[k] = { affinity: a, tension: t || 0 }; });
-  const foe = (rank, id) => T.tx(() => { state.npcs = state.npcs.filter(n => n.id !== id); state.npcs.push({ id, name: 'Alvo ' + id, kind: 'combatente', origin: 'Original', relationScore: -2, alive: true, role: 'Pirata', rank, islandCode: state.islandCode }); });
+  const foe = (rank, id) => T.tx(() => { state.npcs = state.npcs.filter(n => n.id !== id); state.npcs.push({ id, name: 'Alvo ' + id, kind: 'combatente', origin: 'Original', relationScore: -2, alive: true, role: 'Pirata', rank, sozinho: true, islandCode: state.islandCode }); });
   let n = 0; const win = (rank) => { n += 1; const id = 'NPC-ALVO-' + n; foe(rank, id); rest(); T.set('PLAYER', 100); T.set(id, 40);
     for (let i = 0; i < 40; i++) { T.set('PLAYER', 100); rest(); const o = UVP_COMBAT_RESOLVER.exchange({ defenderId: id, act: 'golpe' }); if (!o.ok) throw new Error(JSON.stringify(o)); if (o.ended) return o; } throw new Error('luta sem fim'); };
   day(1);`;
