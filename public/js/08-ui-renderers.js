@@ -226,6 +226,10 @@ function renderWorstGenerationCard() {
 
 /** Leva a tela para o começo da cena aberta, logo abaixo do cabeçalho fixo. */
 function scrollToCurrentScene() {
+  const narr = document.getElementById('cena-narracao');
+  const dec = document.getElementById('cena-decisao');
+  if (narr) narr.scrollTop = 0;
+  if (dec) dec.scrollTop = 0;
   const scene = document.getElementById('cena-atual');
   if (!scene || typeof scene.scrollIntoView !== 'function') return;
   const header = document.querySelector('.app-header');
@@ -312,8 +316,8 @@ function fightDetailsHtml(f) {
   if (!ground) return '';
   const low = f.breath < COMBAT_ROUND.breath.shortAt;
   const cracked = f.captainOpen || f.guard <= COMBAT_ROUND.guard.onCaptain.golpe;
-  const chip = (label, value, bad) => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${label} <strong class="${bad ? 'text-rose-200' : 'text-emerald-200'}">${value}</strong></li>`;
-  const live = f.active ? `<ul id="cena-luta-corpo" aria-label="Fôlego e guarda do capitão" class="flex flex-wrap gap-1.5 text-xs">${chip('Fôlego', `${Number(f.breath)}%`, low)}${chip('Guarda', f.captainOpen ? 'aberta' : `${Number(f.guard)}%`, cracked)}</ul>` : '';
+  const chip = (label, value, bad) => `<li>${label} <strong class="${bad ? 'text-rose-200' : 'text-emerald-200'}">${value}</strong></li>`;
+  const live = f.active ? `<ul id="cena-luta-corpo" aria-label="Fôlego e guarda do capitão" class="uvp-arena-chips">${chip('Fôlego', `${Number(f.breath)}%`, low)}${chip('Guarda', f.captainOpen ? 'aberta' : `${Number(f.guard)}%`, cracked)}</ul>` : '';
   const g = f.goal;
   const goal = g ? `<p id="cena-luta-objetivo" class="text-xs text-amber-200"><strong>Objetivo:</strong> ${esc(g.title)}${f.active ? ` (${Number(g.step)} de ${Number(g.need)})${g.left ? `. <span class="text-slate-300">${g.left === 1 ? 'Falta 1 rodada' : `Faltam ${Number(g.left)} rodadas`}; o risco é ${esc(g.lose)}.</span>` : ''}` : g.done ? ': cumprido' : ''}</p>` : '';
   const sight = f.sight || {};
@@ -329,11 +333,11 @@ function fightDetailsHtml(f) {
   const skies = (f.skies || []).map(id => BATTLE_SKIES[id]).filter(Boolean);
   const place = `<details class="uvp-fold text-xs"><summary><span id="cena-luta-lugar" class="text-slate-300">Lugar: <strong class="text-slate-100">${esc([ground.label].concat(skies.map(x => x.label.toLowerCase())).join(', '))}</strong></span></summary><ul class="space-y-0.5 pt-1 text-slate-300">${[ground].concat(skies).map(x => `<li><strong class="text-slate-100">${esc(x.label)}.</strong> ${esc(x.hint.charAt(0).toUpperCase() + x.hint.slice(1))}.</li>`).join('')}${hereText ? `<li id="cena-luta-lugar-elementos"><strong class="text-slate-100">Elementos aqui.</strong> ${esc(upFirst(hereText))}.</li>` : ''}</ul></details>`;
   const order = Array.isArray(f.order) && f.order.length ? `<div class="text-xs text-slate-300">Ordem desta rodada, pela velocidade:<ol id="cena-luta-ordem" class="flex flex-wrap gap-1.5">${f.order.map((t, i) => `<li class="${t.acted ? 'text-slate-200' : 'text-slate-400'}">${i + 1}. ${esc(t.who)} <strong class="tabular-nums">${t.first ? 'na frente' : Number(t.speed)}</strong>${t.acted ? '' : ' (não agiu)'}${i < f.order.length - 1 ? ',' : ''}</li>`).join('')}</ol></div>` : '';
-  return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${foeElement}${order}${place}`;
+  return `<div class="uvp-arena-meta">${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${foeElement}${order}${place}</div>`;
 }
 
 /** Botão de uma ordem da luta (sendFightOrder). */
-function fightOrderBtn(cmd, label) { return `<button type="button" data-fight-order="${cmd}" class="${DESK_BTN} bg-sky-500/20 border-sky-400/40 text-sky-200">${label}</button>`; }
+function fightOrderBtn(cmd, label) { return `<button type="button" data-fight-order="${cmd}" class="uvp-arena-order-btn">${label}</button>`; }
 
 /** Luta com um chefe: o jeito dele agora e, com o golpe forte anunciado, no que daria cada resposta. */
 function chiefHtml(f, live) {
@@ -348,7 +352,7 @@ function chiefHtml(f, live) {
       <p>Defender segura a maior parte e gasta a guarda.</p>
       <p>Sair da frente: força ${c.dodge.force} de ${c.needs}, ${c.dodge.ok ? 'dá certo' : 'não dá certo'}.</p>
       ${c.clash ? `<p>Bater forte junto: ${c.clash.mine} contra ${c.clash.his}, ${meet[c.clash.how]}.</p>` : '<p>Bater forte junto: falta fôlego.</p>'}
-      <div class="flex flex-wrap gap-1.5">${fightOrderBtn('defender', 'Defender')}${fightOrderBtn('esquivar', 'Sair da frente')}${c.clash ? fightOrderBtn('choque', 'Bater forte junto') : ''}</div>
+      <div class="uvp-arena-orders">${fightOrderBtn('defender', 'Defender')}${fightOrderBtn('esquivar', 'Sair da frente')}${c.clash ? fightOrderBtn('choque', 'Bater forte junto') : ''}</div>
     </div>`;
 }
 
@@ -365,7 +369,7 @@ function fightOrdersHtml(f, live) {
       <p>${esc(state.meta.shipName)}: ${parts(wear.hull, wear.rigging, wear.weapons)}.</p>
       <p>Navio de ${esc(f.enemy)}: ${parts(sea.hull / sea.maxHull * 100, sea.sails, sea.guns)}.</p>
       <p>Gastar a vez do capitão nos canhões. Mirar em:</p>
-      <div class="flex flex-wrap gap-1.5">${btn('casco', 'Casco')}${btn('velas', 'Velas')}${btn('canhoes', 'Canhões')}</div>
+      <div class="uvp-arena-orders">${btn('casco', 'Casco')}${btn('velas', 'Velas')}${btn('canhoes', 'Canhões')}</div>
     </div>` : '';
   const duel = ask.why ? '' : `<div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-300">${btn('duelo', 'Propor um duelo')}<span id="cena-luta-duelo">Força ${ask.force} de ${COMBAT_ROUND.needs}: ${ask.ok ? 'vai aceitar' : 'vai recusar'}.</span></div>`;
   const eyes = live.crowd === undefined ? '' : `<p id="cena-luta-olhares" class="text-xs text-slate-300">Quem olha: ${esc(WITNESS_RULES.labels[live.crowd])}.</p>`;
@@ -398,9 +402,12 @@ function sendFightOrder(cmd) {
   });
 }
 
+/** Ramo selecionado no menu de golpes da arena (só tela, ADR 0007). */
+let fightMoveTabId = '';
+
 /**
- * O menu de golpes (ADR 0037): todos os golpes que o capitão aprendeu, por galho, com fôlego, acerto, elemento e efeito; a barra do
- * especial e como cada ponta está (status e atributos). Sem limite de quantidade: cada galho dobra para caber no celular.
+ * O menu de golpes (ADR 0037): todos os golpes que o capitão aprendeu, por ramo em abas compactas, com fôlego, acerto, elemento e efeito;
+ * a barra do especial e como cada ponta está (status e atributos). Sem limite de quantidade.
  */
 function fightMovesHtml(f, live) {
   if (!live || !f.active) return '';
@@ -409,15 +416,22 @@ function fightMovesHtml(f, live) {
   const sideText = (s) => s.fx.map(x => `${x.label} (${x.left})`).concat(s.st.map(x => `${x.label} ${x.step > 0 ? '+' : '−'}${Math.abs(x.step)}`)).join(', ');
   const who = [[state.meta.captainName || 'Capitão', v.cap], [f.enemy, v.foe]].filter(x => sideText(x[1])).map(x => `<p class="text-xs text-slate-300"><strong class="text-slate-100">${esc(x[0])}:</strong> ${esc(sideText(x[1]))}</p>`).join('');
   const pct = Math.round(v.gauge / Math.max(1, v.gaugeMax) * 100);
-  const gauge = `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-amber-200">Especial</strong><span class="tabular-nums text-slate-300">${v.gauge}/${v.gaugeMax}</span></div>
-    <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Barra do golpe especial" aria-valuemin="0" aria-valuemax="${v.gaugeMax}" aria-valuenow="${v.gauge}"><div class="h-full bg-amber-500" style="width:${pct}%"></div></div></div>`;
+  const gauge = `<div><div class="uvp-arena-bar-row"><strong class="text-amber-200">Especial</strong><span class="tabular-nums text-slate-300">${v.gauge}/${v.gaugeMax}</span></div>
+    <div class="uvp-arena-meter" role="meter" aria-label="Barra do golpe especial" aria-valuemin="0" aria-valuemax="${v.gaugeMax}" aria-valuenow="${v.gauge}"><div class="h-full bg-amber-500" style="width:${pct}%"></div></div></div>`;
   const detail = (m) => [`fôlego ${m.cost}`, m.acc === null ? '' : m.grazes ? `acerto ${m.acc}, vai roçar` : `acerto ${m.acc}`,
     m.element ? ELEMENT_TABLE[m.element].label + (m.edge > 1 ? ', fere mais' : m.edge < 1 ? ', fere menos' : '') : '', m.status || '', m.stat || '', m.overexert ? 'passa do limite' : ''].filter(Boolean).join(' · ');
   const btn = (m) => `<button type="button" data-fight-move="${esc(m.id)}" data-fight-tech="${m.tech ? '1' : ''}" data-fight-over="${m.overexert ? '1' : ''}" ${m.ready ? '' : 'disabled'} title="${esc(m.why || m.note || '')}"
-    class="${DESK_BTN} text-left bg-sky-500/20 border-sky-400/40 text-sky-200${m.ready ? '' : ' opacity-50'}"><strong class="block">${esc(m.name)}</strong><span class="block text-slate-300">${esc(m.ready ? detail(m) : m.why)}</span></button>`;
-  const groups = menu.groups.map((g, i) => `<details class="uvp-fold text-xs"${i === 0 ? ' open' : ''}><summary><span class="text-slate-100 font-semibold">${esc(g.label)} (${g.moves.length})</span></summary>
-    <div class="flex flex-wrap gap-1.5 pt-1">${g.moves.map(btn).join('')}</div></details>`).join('');
-  return `<div id="cena-luta-golpes" class="space-y-1.5">${gauge}${who}${groups}</div>`;
+    class="uvp-move-btn"><strong class="block">${esc(m.name)}</strong><span class="block">${esc(m.ready ? detail(m) : m.why)}</span></button>`;
+  const activeId = menu.groups.some(g => g.id === fightMoveTabId) ? fightMoveTabId : (menu.groups[0] ? menu.groups[0].id : '');
+  const tabs = `<div class="uvp-move-tabs" role="tablist" aria-label="Ramos de golpes">${menu.groups.map(g => {
+    const on = g.id === activeId;
+    return `<button type="button" role="tab" data-move-tab="${esc(g.id)}" aria-selected="${on ? 'true' : 'false'}" class="uvp-move-tab${on ? ' is-on' : ''}">${esc(g.label)} (${g.moves.length})</button>`;
+  }).join('')}</div>`;
+  const panels = menu.groups.map(g => {
+    const on = g.id === activeId;
+    return `<div role="tabpanel" data-move-panel="${esc(g.id)}" class="uvp-move-grid"${on ? '' : ' hidden'}>${g.moves.map(btn).join('')}</div>`;
+  }).join('');
+  return `<div id="cena-luta-golpes" class="space-y-1.5">${gauge}${who}${tabs}${panels}</div>`;
 }
 
 /** O capitão usa um golpe do menu: é a vez dele na rodada, pela mesma ação de golpe da lista de escolhas. */
@@ -435,23 +449,28 @@ function sendFightMove(id, tech, over) {
   playAndShowScene(`Usar ${m.name} em ${foe}`, `${cap} escolhe o momento e usa ${m.name}.`, { engineAction, expectedSceneNumber: num, idempotencyKey: 'ui-move-' + num + '-' + id });
 }
 
-/** Placar da luta: a vida dos dois lados, o que a última troca tirou de cada um e o que pesa na próxima (fightDetailsHtml). */
+/** Placar da luta (Arena): vida do capitão e de 1 a 6 inimigos, bando somente leitura, detalhes, ordens e golpes por ramo. */
 function fightCardHtml(f) {
   const bar = (name, hp, max, lost, color) => {
     const pct = Math.max(0, Math.min(100, Math.round((Number(hp) / Math.max(1, Number(max))) * 100)));
-    return `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-slate-100">${esc(name)}</strong><span class="tabular-nums text-slate-300">${Number(hp)}/${Number(max)}${lost > 0 ? ` <span class="text-rose-300">−${Number(lost)}</span>` : ''}</span></div>
-      <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
+    return `<div><div class="uvp-arena-bar-row"><strong class="text-slate-100">${esc(name)}</strong><span class="tabular-nums text-slate-300">${Number(hp)}/${Number(max)}${lost > 0 ? ` <span class="text-rose-300">−${Number(lost)}</span>` : ''}</span></div>
+      <div class="uvp-arena-meter" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
   };
   const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga', fuga_inimigo: 'O inimigo fugiu', objetivo: 'Objetivo cumprido' };
   const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
   const crew = Array.isArray(f.crew) ? f.crew : [];
   const live = f.active && state.enginesV6 && state.enginesV6.combat ? state.enginesV6.combat.fight : null;
   const dying = live && live.dying ? live.dying : null;
-  return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
-    <div class="text-xs font-bold text-rose-200">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
-    ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
-    ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
-    ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
+  const foes = Array.isArray(f.enemies) && f.enemies.length
+    ? f.enemies.slice(0, 6)
+    : [{ name: f.enemy, hp: f.foeHp, maxHp: f.foeMaxHp, lost: f.dealt }];
+  return `<div id="cena-luta" class="uvp-arena">
+    <div class="uvp-arena-head">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
+    <div class="uvp-arena-bars">
+      ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
+      <div class="uvp-arena-foes" data-foes="${foes.length}">${foes.map(foe => bar(foe.name, foe.hp, foe.maxHp, foe.lost, 'bg-rose-500')).join('')}</div>
+    </div>
+    ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="uvp-arena-crew">${crew.map(m => `<li>${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
     ${dying ? `<div id="cena-luta-risco" class="text-xs font-bold text-rose-200">${esc(dying.name)} pode morrer aqui. ${dying.left > 1 ? `Dá tempo de tirar dali: ${dying.left} rodadas.` : 'É agora ou nunca.'}</div>` : ''}
     ${chiefHtml(f, live)}
     ${fightDetailsHtml(f)}
@@ -521,6 +540,9 @@ let readingSpokenScene = null;
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
+    if (typeof document !== 'undefined' && document.body) {
+      document.body.classList.remove('uvp-tab-jogar', 'uvp-in-combat');
+    }
     // Campanha nova: nada a resumir nesta abertura.
     openingRecapShown = true;
     const CC = window.UVP_CHARACTER_CREATION;
@@ -914,9 +936,13 @@ function renderJogar() {
   // Cena nova no celular começa sem a folha por cima; na tela larga a dobra segue como o jogador deixou.
   if (playMoreScene !== s.id && usesSheets()) playMoreOpen = false;
   playMoreScene = s.id;
-  el.innerHTML = `${s.arcMoment ? arcCard : ''}${recapHtml}
+  if (typeof document !== 'undefined' && document.body) {
+    document.body.classList.toggle('uvp-tab-jogar', _uvpGetActiveTab() === 'jogar' && Boolean(state.started));
+    document.body.classList.toggle('uvp-in-combat', Boolean(fight && fight.active));
+  }
+  el.innerHTML = `
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
-      ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
+      ${sceneIsland ? illustrationButton('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI, box: 'uvp-hero-art' }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
       <div class="uvp-hero-shade" aria-hidden="true"></div>
       <div class="uvp-hero-top">
       <div class="uvp-hero-captain">
@@ -942,6 +968,7 @@ function renderJogar() {
           <div class="uvp-reading-bar">
             <button type="button" id="btn-modo-leitura" class="uvp-reading-toggle" aria-pressed="${reading ? 'true' : 'false'}">${reading ? 'Modo leitura ligado' : 'Modo leitura'}</button>
           </div>
+          ${s.arcMoment ? arcCard : ''}${recapHtml}
           ${fight ? `<div class="uvp-fight">${fightCardHtml(fight)}</div>` : ''}
           ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
           <div class="uvp-paper-text">
@@ -961,17 +988,17 @@ function renderJogar() {
           <summary class="uvp-free-open"><i data-lucide="pencil" aria-hidden="true"></i> Fazer outra coisa</summary>
           <div class="uvp-free-body">
             <label for="free-move-input" class="uvp-free-label">Escreva o que o capitão faz</label>
-            <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: jogo areia nos olhos dele e bato' : 'Ex.: pergunto ao estivador sobre o farol'}" class="uvp-input"></textarea>
+            <textarea id="free-move-input" maxlength="240" rows="${fight && fight.active ? '1' : '2'}" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: jogo areia nos olhos dele e bato' : 'Ex.: pergunto ao estivador sobre o farol'}" class="uvp-input"></textarea>
             <p id="free-move-ask" role="status" class="uvp-free-ask empty:hidden"></p>
             <button type="button" id="btn-submit-free-move" class="uvp-btn-main">Fazer isso</button>
           </div>
         </details>
       </div>
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
-          ${rumoCard}
           <details id="jogar-mais" class="uvp-fold uvp-play-more" data-no-fold="1"${playMoreOpen ? ' open' : ''}>
-          <summary id="jogar-mais-abrir"><span class="text-sm font-bold">Mais desta cena: bando, arco, imagens e voz</span></summary>
+          <summary id="jogar-mais-abrir"><span class="text-sm font-bold">Mais desta cena: rumo, bando, arco, imagens e voz</span></summary>
           ${sheetHtml('jogar-mais', 'Mais desta cena', `
+          ${rumoCard}
           ${crewActsCardHtml(s)}
           ${s.arcMoment ? '' : arcCard}
           ${castStrip}
@@ -1069,6 +1096,20 @@ function renderJogar() {
   });
   el.querySelectorAll('[data-fight-order]').forEach(b => b.addEventListener('click', () => sendFightOrder(b.dataset.fightOrder)));
   el.querySelectorAll('[data-fight-move]').forEach(b => b.addEventListener('click', () => sendFightMove(b.dataset.fightMove, b.dataset.fightTech === '1', b.dataset.fightOver === '1')));
+  el.querySelectorAll('[data-move-tab]').forEach(tabBtn => tabBtn.addEventListener('click', () => {
+    const id = tabBtn.dataset.moveTab || '';
+    fightMoveTabId = id;
+    const host = document.getElementById('cena-luta-golpes');
+    if (!host) return;
+    host.querySelectorAll('[data-move-tab]').forEach(t => {
+      const on = t.dataset.moveTab === id;
+      t.classList.toggle('is-on', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    host.querySelectorAll('[data-move-panel]').forEach(p => {
+      p.hidden = p.dataset.movePanel !== id;
+    });
+  }));
   document.getElementById('btn-submit-free-move').onclick = () => {
     const input = document.getElementById('free-move-input');
     const move = window.UVP_NARRATIVE_ENGINE.readFreeMove(input.value);
@@ -5172,6 +5213,9 @@ function _uvpActivateTab(tab) {
   const safeTab = String(tab || 'jogar');
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === safeTab));
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('hidden', p.id !== `tab-${safeTab}`));
+  if (typeof document !== 'undefined' && document.body) {
+    document.body.classList.toggle('uvp-tab-jogar', safeTab === 'jogar' && Boolean(typeof state !== 'undefined' && state && state.started));
+  }
   mobProSyncThumbBar(safeTab);
   if (typeof _uvpDirtyTabs !== 'undefined' && _uvpDirtyTabs.has(safeTab)) {
     _uvpRenderTabById(safeTab);
