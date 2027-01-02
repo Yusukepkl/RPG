@@ -1,8 +1,8 @@
 # ADR-0043: Música feita na hora
 
-- **Status:** Accepted (2027-01-01, PR 418, feito pelo Antigravity). Registro escrito depois, a partir do código na main. **Em aberto:** contraria a
-  decisão do Jhon de 2026-12-20, de usar faixas de bibliotecas livres (`docs/audio/trilha-e-efeitos-sonoros.md`, seções 1, 10 e 14). Ele ainda não
-  escolheu entre as duas.
+- **Status:** Accepted (2027-01-01, PR 418, feito pelo Antigravity). Registro escrito depois, a partir do código na main. **Provisório:** o
+  Jhon confirmou em 2027-01-01 que a música vem de faixas de bibliotecas livres (`docs/audio/trilha-e-efeitos-sonoros.md`, seções 1, 10 e 14). A
+  sintetizada toca até as faixas entrarem; barramento, volume, botão e escolha do clima pelo estado podem ser aproveitados.
 - **Contexto:** o ADR 0006 ligou ambiente e efeitos sintetizados, mas a música ficou sem barramento porque não havia arquivos de faixa.
 
 ## Decisões
