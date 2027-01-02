@@ -44,6 +44,11 @@ Dois capitães com o mesmo poder não jogam igual. Ninguém tem tudo, e ninguém
     vez, com treino e uso, nunca todas na subida de estágio. A criação mostra as primeiras que cada caminho ensina, a ficha
     mostra as aprendidas e a próxima, e a cena conta o que se vê quando uma acontece.
 
+14. **Regras próprias de cada cultura (Bloco 6, PR 417, ADR-0042).** Números no motor para Dial, Senjutsu, Energia Reversa, Cortina e Domínio,
+    Restrição Celeste, espírito elemental, Kidō, Bankai partida, voto, Zetsu e En, glicínia e Marca Solar, Semente Verde, Automail e
+    Alcahestria, Escala Ômega, Darkin e eco Hextec. Nenhuma anula tudo. **Ainda não chegam à partida:** falta a cena ou a luta chamar.
+15. **Petricita** segura só mana. Fruta se segura com Kairouseki.
+
 ## 4. Fórmulas
 
 - Domínio ganho = base × talento × rank da fruta × mestre (1,25 com mestre). Limiares: 60, 180, 400, 800.
