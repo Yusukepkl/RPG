@@ -2,8 +2,8 @@
 
 > **Status:** direção de 2026-12-20, ligada em parte. Ambiente, efeitos e música tocam por `UVP_AUDIO` (06), todos
 > sintetizados no aparelho (PRs 38 e 418). Nenhum arquivo de som entrou no repositório.
-> **Música:** a do PR 418 é sintetizada e provisória (ADR 0043). O Jhon confirmou em 2027-01-01 as faixas de bibliotecas
-> livres deste guia (seções 1, 10 e 14); elas entram no lugar dela.
+> **Música:** fica a sintetizada do PR 418 (ADR 0043), por decisão do Jhon em 2027-01-01. Onde este guia manda buscar
+> música em biblioteca livre (seções 4, 10 e 14), vale essa decisão; o clima descrito para cada lugar continua valendo.
 > **Decisões do Jhon (2026-12-20):** som **ligado** por padrão; músicas e efeitos
 > de **bibliotecas livres**; o tema do bando **ganha um instrumento a cada
 > tripulante**. Ver seção 14.
@@ -490,7 +490,8 @@ Tudo em dados (um `audio-config` em JSON ou no catálogo), nunca no meio do cód
 
 1. **Som ligado por padrão**, começando no primeiro toque (seção 2, regra 5). A
    regra antiga `B11-I001` cai.
-2. **Músicas e efeitos de bibliotecas livres** (seção 10). A única música montada
+2. **Músicas e efeitos de bibliotecas livres** (seção 10). *Para a música, trocado em
+   2027-01-01: fica a sintetizada (ADR 0043).* A única música montada
    para o jogo é o tema do bando, feito com amostras livres de instrumentos.
 3. **O tema do bando ganha um instrumento a cada tripulante** (seção 6), e perde o
    instrumento de quem sai ou morre.
