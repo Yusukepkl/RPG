@@ -28,6 +28,7 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 ## Ainda sem versão (vai ser a 0.14.0)
 
 **Entrou**
+- Tela única, parte 2 (UI-2): no celular em pé (`<= 767px` e `orientation: portrait`), aba Aventura travada em 1 tela real (`100dvh`, `scrollHeight === 844 px`, zero scroll global), cabeçalho em 1 faixa (`53 px`), `#cena-atual` compacto com miniatura clicável (`openViewer`), rolagem só em `#cena-narracao` e `#cena-decisao`, barra fina `"Mais desta cena"` (`42 px`) e Arena de Combate azul-marinho + dourado com lista pronta para 1–6 inimigos, bando somente leitura e golpes em abas compactas por ramo.
 - Tela única, parte 1 (UI-1): no celular em pé (`orientation: portrait`), casca em `100dvh` com scroll na página, folha única interna (`data-sheet`, `data-no-fold`, `z-index: 76` acima do rodapé e dos avisos, abertura após a animação `transform` de 0,28 s da aba) aplicada a "Mais desta cena" e limpeza de CSS legado (ADR 0044).
 - Zonas de alto risco (PR 417): 36 zonas perigosas das culturas, 9 pontos do Portal do Vazio, o Portal do Inferno e o Inferno têm contenção
   que cai e sobe com os dias, invasões que entram no histórico da ilha e criaturas da própria cultura, com rank até SSS (ADR 0042).
